@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Badge from '../components/Badge.astro';
 import Icon from '../components/Icon.astro';
 import Settings from '../components/Settings.astro';
-import { allBriefings, period, stamp, statusLabel, topStatus, type Status } from '../lib/brief';
+import { allBriefings, period, stamp, statusLabel, topicDefs, topStatus, type Status } from '../lib/brief';
 import { statuses } from '../content.config';
 
 const briefings = await allBriefings();
@@ -27,8 +27,8 @@ for (const b of briefings) {
 const statusCount = (s: Status) => briefings.filter((b) => topStatus(b) === s).length;
 
 // Topics conocidos, para la figura.
-const topics = new Map<string, string>();
-for (const b of briefings) for (const t of b.data.topics) topics.set(t.id, t.name);
+// Topics de topics.yaml.
+const defs = await topicDefs();
 
 // Rejilla de la figura: últimos 14 briefings × topic.
 const grid = briefings.slice(0, 14).reverse();
@@ -37,7 +37,7 @@ const grid = briefings.slice(0, 14).reverse();
 <Base title="Briefings">
   <main class="page">
     <nav class="topbar" aria-label="Herramientas">
-      <Settings topics={[...topics].map(([id, name]) => ({ id, name }))} />
+      <Settings topics={defs} />
     </nav>
 
     <header class="hero">
@@ -49,13 +49,13 @@ const grid = briefings.slice(0, 14).reverse();
         <div class="section-label mono">/ Filtros</div>
 
         <details class="folder" open>
-          <summary><Icon name="chevron" size={12} /><Icon name="folder" /> Fecha</summary>
+          <summary><Icon name="chevron-down" size={12} /><Icon name="folder" /> Fecha</summary>
           <ul>
             {[...tree.values()].map((y) => (
               <li>
                 <details class="folder folder--nested" open>
                   <summary>
-                    <Icon name="chevron" size={12} />
+                    <Icon name="chevron-down" size={12} />
                     <label><input type="checkbox" name="period" value={`year:${y.key}`} /> {y.label} ({y.count})</label>
                   </summary>
                   <ul>
@@ -63,7 +63,7 @@ const grid = briefings.slice(0, 14).reverse();
                       <li>
                         <details class="folder folder--nested" open>
                           <summary>
-                            <Icon name="chevron" size={12} />
+                            <Icon name="chevron-down" size={12} />
                             <label><input type="checkbox" name="period" value={`month:${m.key}`} /> {m.label} ({m.count})</label>
                           </summary>
                           <ul>
@@ -84,7 +84,7 @@ const grid = briefings.slice(0, 14).reverse();
         </details>
 
         <details class="folder" open>
-          <summary><Icon name="chevron" size={12} /><Icon name="folder" /> Estado</summary>
+          <summary><Icon name="chevron-down" size={12} /><Icon name="folder" /> Estado</summary>
           <ul>
             {statuses.map((s) => (
               <li>
@@ -108,9 +108,9 @@ const grid = briefings.slice(0, 14).reverse();
             <table class="heat">
               <caption class="visually-hidden">Estado por topic en los últimos briefings</caption>
               <tbody data-topic-list>
-                {[...topics].map(([id, name]) => (
+                {defs.map(({ id, name, icon }) => (
                   <tr data-topic={id}>
-                    <th scope="row" class="mono">{name}</th>
+                    <th scope="row" class="mono"><Icon name={icon} /> {name}</th>
                     {grid.map((b) => {
                       const s = b.data.topics.find((x) => x.id === id)?.status ?? 'sin-novedad';
                       return (
@@ -149,7 +149,7 @@ const grid = briefings.slice(0, 14).reverse();
                     {b.data.topics.map((t) => <span data-topic={t.id}><Badge status={t.status} compact /></span>)}
                   </span>
                   <button class="row__toggle" type="button" aria-expanded="false" aria-controls={`more-${b.id}`} aria-label="Ver resumen">
-                    <Icon name="plus" size={14} />
+                    <Icon name="plus" size={12} />
                   </button>
                 </div>
                 <div class="row__more" id={`more-${b.id}`} hidden>
@@ -159,6 +159,7 @@ const grid = briefings.slice(0, 14).reverse();
                       <li data-topic={t.id}>
                         <a href={`/briefings/${b.id}/#${t.id}`}>
                           <Badge status={t.status} compact />
+                          <Icon name={t.icon} />
                           <span class="mono">{t.name}</span>
                         </a>
                       </li>

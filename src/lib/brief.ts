@@ -1,20 +1,63 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { statuses } from '../content.config';
+import topicsYaml from '../../topics.yaml?raw';
 
 type Entry = CollectionEntry<'briefings'>;
 type RawTopic = Entry['data']['topics'][number];
+type Answer = Entry['data']['answers'][number];
 
+export type TopicDef = CollectionEntry<'topics'>['data'];
 export type Status = (typeof statuses)[number];
-export type Topic = RawTopic & { status: Status };
-export type Briefing = Omit<Entry, 'data'> & {
-  data: Omit<Entry['data'], 'topics'> & { topics: Topic[] };
+export type Topic = RawTopic & { name: string; icon: string; status: Status };
+// Una PIR de topics.yaml con la respuesta de este informe.
+export type Question = Omit<Answer, 'pir'> & {
+  id: string;
+  topic: string;
+  question: string;
+  priority: TopicDef['pirs'][number]['priority'];
 };
-export type Question = Entry['data']['questions'][number];
+export type Briefing = Omit<Entry, 'data'> & {
+  data: Omit<Entry['data'], 'topics' | 'answers'> & { topics: Topic[]; questions: Question[] };
+};
 
 // Como mucho un topic "importante" por informe: si todo es importante, nada lo es.
 const IMPORTANT_BUDGET = 1;
 
 const confRank = { alta: 2, media: 1, baja: 0 } as const;
+
+// Topics en el orden de topics.yaml (la colección no lo garantiza).
+export async function topicDefs(): Promise<TopicDef[]> {
+  const pos = (id: string) => topicsYaml.indexOf(`- id: ${id}\n`);
+  return (await getCollection('topics')).map((t) => t.data).sort((a, b) => pos(a.id) - pos(b.id));
+}
+
+// Une el informe con topics.yaml: nombre e icono de cada topic, y una pregunta por PIR con su
+// respuesta. Falla si falta un topic en topics.yaml o una respuesta a una PIR.
+function join(e: Entry, defs: TopicDef[]): Briefing {
+  const d = e.data;
+  const byId = new Map(defs.map((t) => [t.id, t]));
+  const answers = new Map(d.answers.map((a) => [a.pir, a]));
+  const where = `src/content/briefings/${e.id}.md`;
+
+  const questions: Question[] = [];
+  for (const t of d.topics) {
+    const def = byId.get(t.id);
+    if (!def) throw new Error(`${where}: el topic "${t.id}" no está en topics.yaml`);
+    for (const pir of def.pirs) {
+      const a = answers.get(pir.id);
+      if (!a) throw new Error(`${where}: falta la respuesta a la PIR ${pir.id} (${def.name})`);
+      const { pir: _, ...rest } = a;
+      questions.push({ ...rest, id: pir.id, topic: t.id, question: pir.question, priority: pir.priority });
+      answers.delete(pir.id);
+    }
+  }
+  if (answers.size) {
+    throw new Error(`${where}: respuestas a PIR que no existen: ${[...answers.keys()].join(', ')}`);
+  }
+
+  const topics = d.topics.map((t) => ({ ...t, name: byId.get(t.id)!.name, icon: byId.get(t.id)!.icon }));
+  return withStatus(e, topics, questions);
+}
 
 // Importancia de cada topic, calculada:
 // - sin-novedad: sin cambios o sin hechos.
@@ -22,8 +65,11 @@ const confRank = { alta: 2, media: 1, baja: 0 } as const;
 //   media o alta, y responde una PIR de prioridad alta. Gana la confianza más alta y, a igualdad,
 //   la mayor parte de hechos confirmados por otra fuente.
 // - ligera: el resto con novedad.
-function withStatus(e: Entry): Briefing {
-  const d = e.data;
+function withStatus(
+  e: Entry,
+  raw: (RawTopic & { name: string; icon: string })[],
+  questions: Question[],
+): Briefing {
   const hasNews = (t: RawTopic) =>
     t.points.length > 0 && t.delta !== 'SIN CAMBIOS' && t.delta !== 'NO DISPONIBLE';
   const confirmed = (t: RawTopic) => {
@@ -32,12 +78,12 @@ function withStatus(e: Entry): Briefing {
   };
 
   const important = new Set(
-    d.topics
+    raw
       .filter(
         (t) =>
           hasNews(t) &&
           (t.confidence === 'alta' || t.confidence === 'media') &&
-          d.questions.some((q) => q.topic === t.id && q.priority === 'alta' && q.state === 'respondida'),
+          questions.some((q) => q.topic === t.id && q.priority === 'alta' && q.state === 'respondida'),
       )
       .sort(
         (a, b) =>
@@ -47,11 +93,12 @@ function withStatus(e: Entry): Briefing {
       .map((t) => t.id),
   );
 
-  const topics = d.topics.map((t) => ({
+  const topics = raw.map((t) => ({
     ...t,
     status: (important.has(t.id) ? 'importante' : hasNews(t) ? 'ligera' : 'sin-novedad') as Status,
   }));
-  return { ...e, data: { ...d, topics } };
+  const { answers: _, ...data } = e.data;
+  return { ...e, data: { ...data, topics, questions } };
 }
 
 export const statusLabel: Record<Status, string> = {
@@ -127,6 +174,6 @@ export function period(d: Date) {
 }
 
 export async function allBriefings(): Promise<Briefing[]> {
-  const all = await getCollection('briefings');
-  return all.map(withStatus).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+  const [all, defs] = await Promise.all([getCollection('briefings'), topicDefs()]);
+  return all.map((e) => join(e, defs)).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }

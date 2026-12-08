@@ -1,41 +1,40 @@
 ---
-// Iconos de línea a 1px, como los de stripe.dev.
+// Icono de pixelarticons (https://pixelarticons.com), inline. `name` es el fichero svg/<name>.svg
+// del paquete. Dibujan en una rejilla de 24 con píxeles de 2: tamaños 12, 24 o 36 quedan nítidos.
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+
 interface Props {
-  name: 'folder' | 'chevron' | 'plus' | 'copy' | 'doc' | 'arrow-left' | 'expand' | 'globe';
-  size?: number;
+  name: string;
+  size?: 12 | 24 | 36;
+  class?: string;
 }
 
-const { name, size = 16 } = Astro.props;
+const { name, size = 12, class: className } = Astro.props;
+
+let svg: string;
+try {
+  svg = readFileSync(createRequire(import.meta.url).resolve(`pixelarticons/svg/${name}.svg`), 'utf8');
+} catch {
+  throw new Error(`Icono "${name}" no existe en pixelarticons`);
+}
+const body = svg.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
 ---
 
 <svg
-  class="icon"
+  class:list={['icon', className]}
   width={size}
   height={size}
-  viewBox="0 0 16 16"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="1"
+  viewBox="0 0 24 24"
+  fill="currentColor"
   aria-hidden="true"
->
-  {name === 'folder' && <path d="M1.5 4.5v8h13v-7H7.5l-1.5-1.5h-4.5zM1.5 6.5h13" />}
-  {name === 'chevron' && <path d="M4.5 6.5l3.5 3.5 3.5-3.5" />}
-  {name === 'plus' && <path d="M8 3v10M3 8h10" />}
-  {name === 'copy' && <path d="M5.5 5.5h7v8h-7zM3.5 10.5v-8h7" />}
-  {name === 'doc' && <path d="M3.5 1.5h6l3 3v10h-9zM9.5 1.5v3h3M5.5 8h5M5.5 10h5M5.5 12h3" />}
-  {name === 'arrow-left' && <path d="M13 8H3M7 4L3 8l4 4" />}
-  {name === 'expand' && <path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10" />}
-  {name === 'globe' && (
-    <>
-      <circle cx="8" cy="8" r="6.5" />
-      <path d="M1.5 8h13M8 1.5c-2 2-2.5 4-2.5 6.5s.5 4.5 2.5 6.5M8 1.5c2 2 2.5 4 2.5 6.5s-.5 4.5-2.5 6.5M2.5 4.5h11M2.5 11.5h11" />
-    </>
-  )}
-</svg>
+  set:html={body}
+/>
 
 <style>
   .icon {
     flex: none;
     vertical-align: middle;
+    shape-rendering: crispEdges;
   }
 </style>

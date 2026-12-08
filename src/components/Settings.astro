@@ -6,7 +6,7 @@
 import Icon from './Icon.astro';
 
 interface Props {
-  topics: { id: string; name: string }[];
+  topics: { id: string; name: string; icon: string }[];
 }
 
 const { topics } = Astro.props;
@@ -30,6 +30,7 @@ const { topics } = Astro.props;
         <li>
           <label>
             <input type="checkbox" data-topic-toggle={t.id} checked />
+            <Icon name={t.icon} />
             <span>{t.name}</span>
           </label>
         </li>

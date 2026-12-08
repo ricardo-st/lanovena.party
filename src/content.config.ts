@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 // Importancia de un topic en el briefing. No va en los datos: la calcula src/lib/brief.ts.
@@ -44,9 +44,9 @@ const point = z.object({
   deadline: z.string().optional(),
 });
 
+// Lo que el informe dice de un topic. Nombre, icono y PIR están en topics.yaml.
 const topic = z.object({
   id: z.string(),
-  name: z.string(),
   delta: z.enum(['NUEVO', 'ACTUALIZADO', 'REVISADO', 'REVERTIDO', 'SIN CAMBIOS', 'NO DISPONIBLE']),
   confidence: z.enum(confidences).optional(),
   confidenceWhy: z.string().optional(),
@@ -63,12 +63,10 @@ const topic = z.object({
   background: z.array(background).default([]),
 });
 
-// Cada PIR tiene una respuesta en cada informe, aunque sea "nada en la ventana".
-const question = z.object({
-  id: z.string(),
-  topic: z.string(),
-  question: z.string(),
-  priority: z.enum(['alta', 'media']),
+// Respuesta del informe a una PIR de topics.yaml. Cada PIR tiene una en cada informe,
+// aunque sea "Nada en la ventana": src/lib/brief.ts lo comprueba.
+const answer = z.object({
+  pir: z.string(),
   state: z.enum(answerStates),
   answer: z.string(),
   confidence: z.enum(confidences).optional(),
@@ -91,9 +89,26 @@ const briefings = defineCollection({
     lede: z.string(),
     summary: z.array(z.string()),
     watch: z.string().optional(),
-    questions: z.array(question),
+    answers: z.array(answer),
     topics: z.array(topic),
   }),
 });
 
-export const collections = { briefings };
+// topics.yaml en la raíz: topics, icono (pixelarticons) y PIR.
+const topics = defineCollection({
+  loader: file('./topics.yaml'),
+  schema: z.object({
+    id: z.string(),
+    name: z.string(),
+    icon: z.string(),
+    pirs: z.array(
+      z.object({
+        id: z.string(),
+        priority: z.enum(['alta', 'media']),
+        question: z.string(),
+      }),
+    ),
+  }),
+});
+
+export const collections = { briefings, topics };

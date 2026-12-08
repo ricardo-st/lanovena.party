@@ -10,16 +10,15 @@ pnpm build    # sale en dist/
 
 ## Contenido
 
-Un fichero por briefing en `src/content/briefings/AAAA-MM-DD.md`. El esquema está en
-`src/content.config.ts`:
-
-- frontmatter: metadata del informe (`date`, `cutoff`, `window`, `run`, `credits`, `model`...),
-  `summary[]`, `topics[]` y `questions[]`.
-- topic: `delta`, `confidence`,
-  `context`, `bluf`, `points[]` (hecho, juicio, asunción, sin juicio, con código Admiralty y `[n]`),
-  `why`, `gaps`, `cites[]` con su contraste y `background[]`.
-- questions: una por PIR, y cada una lleva `answer` en cada informe (aunque sea "Nada en la ventana").
-- el cuerpo Markdown, si lo hay, se añade a la pestaña Resumen.
+- `topics.yaml` (raíz): los topics en orden de pestaña, su icono de
+  [pixelarticons](https://pixelarticons.com) y sus PIR (id, prioridad, pregunta).
+- `src/content/briefings/AAAA-MM-DD.md`: un informe por fichero. El esquema está en
+  `src/content.config.ts`: metadata (`date`, `cutoff`, `window`, `run`, `credits`, `model`...),
+  `summary[]`, `topics[]` (lo que el informe dice de cada topic: `delta`, `confidence`, `context`,
+  `bluf`, `points[]`, `why`, `gaps`, `cites[]`, `background[]`) y `answers[]`.
+- `answers[]`: una respuesta (`pir`, `state`, `answer`, `confidence`) por cada PIR de cada topic del
+  informe, aunque sea "Nada en la ventana". Si falta una, o un topic no está en `topics.yaml`, el
+  build falla.
 
 `2026-12-08.md` es el informe real de la prueba del 8/12 a las 16:03 (`sucio/informe-2026-12-08-1603`).
 Las respuestas a las PIR están escritas a mano: el workflow aún no las genera.
@@ -40,6 +39,16 @@ confirmados por otra fuente. El resto con novedad es `ligera`; sin hechos, `sin-
 - `[C] Configurar` (en las dos páginas): el lector oculta topics, o con "Ocultar este topic" en la
   pestaña. Se guarda en `localStorage` (`elbrief.hiddenTopics`); los ocultos salen al final y en gris.
 - `/briefings/<fecha>.md`: el briefing en Markdown (lo usa "Copiar para LLM").
+
+## Despliegue (Cloudflare Workers)
+
+`wrangler.jsonc` sirve `dist/` como sitio estático. En Workers Builds:
+
+- build command: `pnpm build`
+- deploy command: `pnpm exec wrangler deploy`
+- el nombre del Worker en el panel debe ser el de `wrangler.jsonc` (`lanovena-party`).
+
+A mano: `pnpm build && pnpm exec wrangler deploy`.
 
 ## Fuentes
 

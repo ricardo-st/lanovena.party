@@ -1,0 +1,12 @@
+// Despliegue en Cloudflare Workers como sitio estático: solo sirve dist/.
+// En Workers Builds: build command "pnpm build", deploy command "pnpm exec wrangler deploy".
+// "name" debe coincidir con el nombre del Worker en el panel de Cloudflare.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "lanovena-party",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}

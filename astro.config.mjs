@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'http://localhost:4321',
+  site: 'https://lanovena.party',
   devToolbar: { enabled: false },
 });

@@ -37,7 +37,7 @@ const hasBody = Boolean(briefing.body?.trim());
 
 const tabs = [
   { id: 'resumen', key: 'R', label: 'Resumen' },
-  ...d.topics.map((t, i) => ({ id: t.id, key: String(i + 1), label: t.name, status: t.status })),
+  ...d.topics.map((t, i) => ({ id: t.id, key: String(i + 1), label: t.name, status: t.status, icon: t.icon })),
 ];
 
 const stateCount = Object.fromEntries(
@@ -71,7 +71,7 @@ const pirGroups = d.topics
       <span class="cross cross--br" aria-hidden="true">+</span>
       <h1 class="hero__title">{d.title}</h1>
       <div class="hero__marks" aria-hidden="true">
-        <span class="circle"><Icon name="globe" size={30} /></span>
+        <span class="circle"><Icon name="globe" size={24} /></span>
         <span class={`circle circle--${topStatus(briefing)}`}>{stamp(d.date).slice(5)}</span>
       </div>
     </header>
@@ -100,7 +100,7 @@ const pirGroups = d.topics
             <dt class="mono">Topics:</dt>
             <dd class="meta__topics" data-topic-list>
               {d.topics.map((t) => (
-                <a href={`#${t.id}`} data-tab-link={t.id} data-topic={t.id}><Badge status={t.status} compact /><span class="tag">{t.name}</span></a>
+                <a href={`#${t.id}`} data-tab-link={t.id} data-topic={t.id}><Badge status={t.status} compact /><Icon name={t.icon} /><span class="tag">{t.name}</span></a>
               ))}
             </dd>
           </div>
@@ -111,8 +111,8 @@ const pirGroups = d.topics
           <div class="meta__row meta__row--stack">
             <dt class="mono">Agentes:</dt>
             <dd class="meta__buttons">
-              <button class="pill" type="button" data-copy={`/briefings/${briefing.id}.md`}><Icon name="copy" size={14} /> <span>Copiar para LLM</span></button>
-              <a class="pill" href={`/briefings/${briefing.id}.md`}><Icon name="doc" size={14} /> Ver como Markdown</a>
+              <button class="pill" type="button" data-copy={`/briefings/${briefing.id}.md`}><Icon name="copy" size={12} /> <span>Copiar para LLM</span></button>
+              <a class="pill" href={`/briefings/${briefing.id}.md`}><Icon name="file" size={12} /> Ver como Markdown</a>
             </dd>
           </div>
         </dl>
@@ -133,7 +133,7 @@ const pirGroups = d.topics
               data-topic={t.id === 'resumen' ? undefined : t.id}
               data-key={t.key.toLowerCase()}
             >
-              [{t.key}] {t.label}
+              [{t.key}] {'icon' in t && t.icon && <Icon name={t.icon} />} {t.label}
               {'status' in t && t.status && <Badge status={t.status} compact />}
             </button>
           ))}
@@ -161,7 +161,7 @@ const pirGroups = d.topics
                 <li data-topic={t.id}>
                   <a href={`#${t.id}`} data-tab-link={t.id}>
                     <Badge status={t.status} compact />
-                    <span class="glance__name">{t.name}</span>
+                    <span class="glance__name"><Icon name={t.icon} /> {t.name}</span>
                     <span class="glance__reading">{t.reading ?? '—'}</span>
                     <span class="glance__chips">
                       {t.delta === 'NUEVO' ? <span class="chip chip--nuevo">{t.delta}</span> : <span class="chip chip--sin-respuesta">{t.delta}</span>}
@@ -178,7 +178,7 @@ const pirGroups = d.topics
         {d.topics.map((t) => (
           <div class="panel" role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden>
             <div class="section-label mono">
-              <span>/ {t.name}</span>
+              <span class="panel__title"><Icon name={t.icon} /> / {t.name}</span>
               <span class="panel__chips">
                 {t.confidence && <span class={`chip chip--${t.confidence}`}>Confianza {t.confidence}</span>}
                 <Badge status={t.status} />
@@ -306,7 +306,7 @@ const pirGroups = d.topics
               <span class="chip chip--respondida">{stateCount['respondida']} respondidas</span>
               <span class="chip chip--parcial">{stateCount['parcial']} parciales</span>
               <span class="chip chip--sin-respuesta">{stateCount['sin-respuesta']} sin respuesta</span>
-              <Icon name="plus" size={14} />
+              <Icon name="plus" size={12} />
             </span>
           </summary>
 
@@ -315,7 +315,7 @@ const pirGroups = d.topics
               <section class="pir__group" data-topic={g.topic.id}>
                 <h3 class="pir__topic mono">
                   <Badge status={g.topic.status} compact />
-                  <a href={`#${g.topic.id}`} data-tab-link={g.topic.id}>{g.topic.name}</a>
+                  <a href={`#${g.topic.id}`} data-tab-link={g.topic.id}><Icon name={g.topic.icon} /> {g.topic.name}</a>
                 </h3>
                 <ol>
                   {g.questions.map((q) => (

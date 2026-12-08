@@ -1,0 +1,116 @@
+# Topics del brief, en el orden de las pestañas.
+#
+# - id: el mismo que en la config de MorningBrief (nix/hosts/scout/morningbrief.nix).
+# - icon: nombre de un icono de https://pixelarticons.com (fichero svg/<icon>.svg del paquete).
+# - pirs: las preguntas que el brief intenta responder. Cada informe debe traer una respuesta
+#   para cada PIR de cada topic que incluye; si falta una, el build falla.
+
+- id: europa-politica
+  name: 'Política europea'
+  icon: euro
+  pirs:
+    - id: U1
+      priority: alta
+      question: '¿Qué decisiones de la UE avanzan o se bloquean y afectan a España?'
+    - id: U2
+      priority: media
+      question: '¿Hay crisis de gobierno o elecciones en un Estado grande?'
+    - id: U3
+      priority: alta
+      question: '¿Qué casos de corrupción en instituciones de la UE o en Estados grandes avanzan (Fiscalía Europea, OLAF, registros, imputaciones, sentencias)?'
+
+- id: es-politica
+  name: 'Política española'
+  icon: megaphone
+  pirs:
+    - id: E1
+      priority: alta
+      question: '¿Se sostienen los apoyos del Gobierno (votaciones, presupuestos)?'
+    - id: E2
+      priority: media
+      question: '¿Se mueve la intención de voto (dos o más encuestas)?'
+    - id: E3
+      priority: alta
+      question: '¿Qué normas de impacto general publica el BOE?'
+    - id: E4
+      priority: alta
+      question: '¿Qué casos de corrupción avanzan (registros, imputaciones, procesamientos, juicios, sentencias) y a qué cargos o partidos afectan?'
+
+- id: madrid-politica
+  name: 'Política de Madrid'
+  icon: building-community
+  pirs:
+    - id: M1
+      priority: alta
+      question: '¿Qué decisiones aprueban o anuncian el Gobierno de la Comunidad (Ayuso, Consejo de Gobierno, Asamblea) y el Ayuntamiento (Almeida, Pleno, Junta de Gobierno): presupuestos, vivienda, transporte, sanidad, educación?'
+    - id: M2
+      priority: media
+      question: '¿Se mueve la opinión pública madrileña (encuestas, huelgas, protestas, conflictos con el Gobierno central)?'
+
+- id: startups-madrid
+  name: 'Industria y startups en Madrid'
+  icon: briefcase
+  pirs:
+    - id: S1
+      priority: alta
+      question: '¿Hay rondas de 1 M€ o más, adquisiciones o cierres de startups de Madrid?'
+    - id: S2
+      priority: media
+      question: '¿Qué programas o ayudas públicas nuevas hay para startups (ENISA, CDTI, Neotec, Comunidad o Ayuntamiento de Madrid)?'
+
+- id: hubs-espana
+  name: 'Hubs de emprendimiento en España'
+  icon: map-pin
+  pirs:
+    - id: H1
+      priority: alta
+      question: '¿Abren o cierran hubs, aceleradoras o incubadoras, o abren una convocatoria nueva?'
+    - id: H2
+      priority: media
+      question: '¿Cambia la Ley de Startups, ENISA o el régimen de visados?'
+
+- id: quantum
+  name: 'Computación cuántica'
+  icon: test-tube
+  pirs:
+    - id: Q1
+      priority: alta
+      question: '¿Hay resultados de corrección de errores con qubits lógicos y datos experimentales?'
+    - id: Q2
+      priority: media
+      question: '¿Hay récords de fidelidad o de escala verificables?'
+    - id: Q3
+      priority: media
+      question: '¿Hay algoritmos con ventaja demostrada?'
+
+- id: ia-modelos
+  name: 'Carrera de modelos de IA'
+  icon: robot
+  pirs:
+    - id: A1
+      priority: alta
+      question: '¿Sale un modelo de pesos abiertos y de tamaño conocido que cabe en 128 GB de memoria unificada (hasta unos 120B en Q4, o un MoE con pocos parámetros activos), y con qué benchmarks?'
+    - id: A2
+      priority: alta
+      question: '¿Qué cambia en los motores de inferencia (llama.cpp, vLLM, SGLang, Lemonade, ROCm, Vulkan) para AMD gfx1151 o Vulkan, en velocidad o en soporte?'
+    - id: A3
+      priority: media
+      question: '¿Qué optimizaciones nuevas (cuantización, decodificación especulativa, MTP, caché de KV) tienen cifras medidas?'
+    - id: A4
+      priority: media
+      question: '¿Cómo se mueve la frontera de los modelos cerrados frente a los abiertos, con benchmarks públicos?'
+
+- id: eventos-madrid
+  name: 'Eventos y cultura en Madrid'
+  icon: party-popper
+  pirs:
+    - id: V1
+      priority: alta
+      question: '¿Qué exposiciones de arte contemporáneo abren o se anuncian (Matadero, La Casa Encendida, Reina Sofía, Tabacalera, CentroCentro, Conde Duque, galerías de Lavapiés)?'
+    - id: V2
+      priority: alta
+      question: '¿Qué conciertos se anuncian en Madrid de artistas independientes o en salas pequeñas, con fecha y venta de entradas?'
+    - id: V3
+      priority: media
+      question: '¿Qué teatro pequeño o cine de autor se estrena (Teatro del Barrio, Cuarta Pared, Nave 73, Sala Mirador, Cineteca, Cine Doré, Cines Embajadores)?'
+
