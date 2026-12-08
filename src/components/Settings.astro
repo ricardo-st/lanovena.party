@@ -1,0 +1,255 @@
+---
+// Botón [C] Configurar y su modal. El lector oculta topics; se guarda en localStorage.
+// Las listas con data-topic-list ponen sus hijos con data-topic ocultos al final y en gris.
+// Un elemento con data-topic-muted solo se pone en gris. Un botón con data-hide-topic
+// oculta o muestra ese topic.
+import Icon from './Icon.astro';
+
+interface Props {
+  topics: { id: string; name: string }[];
+}
+
+const { topics } = Astro.props;
+---
+
+<button class="key-button" type="button" data-open-settings>[C] Configurar</button>
+
+<dialog class="settings" aria-labelledby="settings-title">
+  <div class="settings__bar mono">
+    <span class="settings__dot" aria-hidden="true"></span>
+    <span id="settings-title">[ Configurar ]</span>
+    <button class="settings__close" type="button" data-close-settings aria-label="Cerrar">
+      <Icon name="plus" size={12} />
+    </button>
+  </div>
+  <div class="settings__body">
+    <div class="section-label mono">/ Topics visibles</div>
+    <p class="settings__hint">Los topics que ocultes salen al final y en gris. Se guarda en este navegador.</p>
+    <ul>
+      {topics.map((t) => (
+        <li>
+          <label>
+            <input type="checkbox" data-topic-toggle={t.id} checked />
+            <span>{t.name}</span>
+          </label>
+        </li>
+      ))}
+    </ul>
+    <div class="settings__actions">
+      <button class="pill" type="button" data-show-all>Mostrar todos</button>
+      <button class="pill pill--solid" type="button" data-close-settings>Hecho</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const KEY = 'elbrief.hiddenTopics';
+
+  function load(): Set<string> {
+    try {
+      return new Set(JSON.parse(localStorage.getItem(KEY) ?? '[]'));
+    } catch {
+      return new Set();
+    }
+  }
+
+  function save(hidden: Set<string>) {
+    try {
+      localStorage.setItem(KEY, JSON.stringify([...hidden]));
+    } catch {
+      // Sin almacenamiento (modo privado): vale para esta visita.
+    }
+  }
+
+  let hidden = load();
+
+  function apply() {
+    for (const list of document.querySelectorAll<HTMLElement>('[data-topic-list]')) {
+      const items = [...list.children].filter((el): el is HTMLElement => !!(el as HTMLElement).dataset.topic);
+      items.forEach((el, i) => (el.dataset.order ??= String(i)));
+      items.sort(
+        (a, b) =>
+          Number(hidden.has(a.dataset.topic!)) - Number(hidden.has(b.dataset.topic!)) ||
+          Number(a.dataset.order) - Number(b.dataset.order),
+      );
+      for (const el of items) {
+        el.classList.toggle('is-muted', hidden.has(el.dataset.topic!));
+        list.append(el);
+      }
+    }
+    for (const el of document.querySelectorAll<HTMLElement>('[data-topic-muted]')) {
+      el.classList.toggle('is-muted', hidden.has(el.dataset.topicMuted!));
+    }
+    for (const el of document.querySelectorAll<HTMLElement>('[data-hidden-note]')) {
+      el.hidden = !hidden.has(el.dataset.hiddenNote!);
+    }
+    for (const box of document.querySelectorAll<HTMLInputElement>('[data-topic-toggle]')) {
+      box.checked = !hidden.has(box.dataset.topicToggle!);
+    }
+    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-hide-topic]')) {
+      const off = hidden.has(button.dataset.hideTopic!);
+      button.textContent = off ? 'Mostrar este topic' : 'Ocultar este topic';
+      button.setAttribute('aria-pressed', String(off));
+    }
+  }
+
+  function set(id: string, off: boolean) {
+    if (off) hidden.add(id);
+    else hidden.delete(id);
+    save(hidden);
+    apply();
+  }
+
+  const dialog = document.querySelector<HTMLDialogElement>('dialog.settings')!;
+
+  document.querySelectorAll('[data-open-settings]').forEach((b) => b.addEventListener('click', () => dialog.showModal()));
+  document.querySelectorAll('[data-close-settings]').forEach((b) => b.addEventListener('click', () => dialog.close()));
+  // Clic fuera del recuadro cierra.
+  dialog.addEventListener('click', (e) => {
+    if (e.target === dialog) dialog.close();
+  });
+
+  for (const box of document.querySelectorAll<HTMLInputElement>('[data-topic-toggle]')) {
+    box.addEventListener('change', () => set(box.dataset.topicToggle!, !box.checked));
+  }
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-hide-topic]')) {
+    button.addEventListener('click', () => set(button.dataset.hideTopic!, !hidden.has(button.dataset.hideTopic!)));
+  }
+  document.querySelector('[data-show-all]')!.addEventListener('click', () => {
+    hidden = new Set();
+    save(hidden);
+    apply();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key.toLowerCase() !== 'c' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if ((e.target as HTMLElement).closest('input, textarea, [contenteditable]') || dialog.open) return;
+    e.preventDefault();
+    dialog.showModal();
+  });
+
+  // Otra pestaña cambió la configuración.
+  window.addEventListener('storage', (e) => {
+    if (e.key !== KEY) return;
+    hidden = load();
+    apply();
+  });
+
+  apply();
+</script>
+
+<style>
+  .settings {
+    width: min(420px, calc(100vw - 32px));
+    padding: 3px;
+    color: var(--ink);
+    background: var(--frame);
+    border: 1px solid var(--ink);
+  }
+  .settings::backdrop {
+    background: color-mix(in srgb, var(--bg) 55%, transparent);
+    backdrop-filter: blur(2px);
+  }
+
+  .settings__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 18px;
+    padding: 0 3px 3px;
+    font-size: 9px;
+  }
+  .settings__dot {
+    width: 9px;
+    height: 9px;
+    border: 1px solid var(--ink);
+  }
+  .settings__close {
+    display: grid;
+    place-items: center;
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    color: var(--ink);
+    background: none;
+    border: 1px solid var(--ink);
+    cursor: pointer;
+  }
+  .settings__close .icon {
+    transform: rotate(45deg);
+  }
+
+  .settings__body {
+    padding: 12px 14px 14px;
+    background: var(--bg);
+    border: 1px solid var(--ink);
+  }
+
+  .settings__hint {
+    margin: 10px 0 8px;
+    font-size: 13px;
+    color: var(--inactive);
+  }
+
+  .settings ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .settings li {
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .settings label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 36px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .settings label:has(input:not(:checked)) span {
+    color: var(--inactive);
+    text-decoration: line-through;
+  }
+  .settings input {
+    appearance: none;
+    flex: none;
+    width: 26px;
+    height: 14px;
+    margin: 0;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    background: var(--imp-none-bg);
+    position: relative;
+    cursor: pointer;
+  }
+  .settings input::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--inactive);
+    transition: transform 0.15s;
+  }
+  .settings input:checked {
+    background: var(--conf-alta-bg);
+  }
+  .settings input:checked::after {
+    background: var(--conf-alta-fg);
+    transform: translateX(12px);
+  }
+
+  .settings__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 6px;
+    margin-top: 14px;
+  }
+  .pill--solid {
+    background: var(--ink);
+    color: var(--ink-invert);
+  }
+</style>

@@ -1,0 +1,261 @@
+/* Söhne si está en public/fonts (licencia aparte); si no, Inter + IBM Plex Mono. */
+@font-face {
+  font-family: sohne-var;
+  src: url(/fonts/Sohne.woff2) format('woff2-variations');
+  font-weight: 1 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: sohne-mono;
+  src: url(/fonts/SohneMono-Buch.woff2) format('woff2');
+  font-weight: 300 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: sohne-mono;
+  src: url(/fonts/SohneMono-Kraftig.woff2) format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --sans: sohne-var, 'Inter Variable', 'Helvetica Neue', Arial, sans-serif;
+  --mono: sohne-mono, 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+
+  --ink: #1e1e1e;
+  --ink-invert: #eaeaea;
+  --inactive: #8d8d8d;
+  --border-light: #1e1e1e44;
+  --border-faint: #1e1e1e1f;
+  --button: #1e1e1e11;
+  --frame: #dcdcdc;
+  --bg: #f2f1f2;
+
+  /* Paleta pálida. Importancia: gris → azul → rosa. Confianza: salvia, arena, malva. */
+  --imp-none-bg: #ebeae7;
+  --imp-none-fg: #76736d;
+  --imp-light-bg: #dce8f2;
+  --imp-light-fg: #2d5675;
+  --imp-high-bg: #f5dcd5;
+  --imp-high-fg: #8c3523;
+  --conf-alta-bg: #dceadb;
+  --conf-alta-fg: #2f5e37;
+  --conf-media-bg: #f2e7c9;
+  --conf-media-fg: #6b5416;
+  --conf-baja-bg: #ebe0ef;
+  --conf-baja-fg: #5f406c;
+  /* Subrayado de las negritas y selección. */
+  --mark: #f2e7c9;
+
+  --gutter: 12px;
+  --side: 300px;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --ink: #eaeaea;
+    --ink-invert: #1e1e1e;
+    --inactive: #7a7a7a;
+    --border-light: #eaeaea44;
+    --border-faint: #eaeaea1f;
+    --button: #eaeaea14;
+    --frame: #2a2a2a;
+    --bg: #141414;
+    --imp-none-bg: #2a2927;
+    --imp-none-fg: #9c9890;
+    --imp-light-bg: #1f3040;
+    --imp-light-fg: #b6d2ea;
+    --imp-high-bg: #43261f;
+    --imp-high-fg: #f2c3b6;
+    --conf-alta-bg: #213224;
+    --conf-alta-fg: #bddcbf;
+    --conf-media-bg: #3a321c;
+    --conf-media-fg: #e9d9a6;
+    --conf-baja-bg: #33263a;
+    --conf-baja-fg: #dcc6e6;
+    --mark: #4a3f22;
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --ink: #eaeaea;
+  --ink-invert: #1e1e1e;
+  --inactive: #7a7a7a;
+  --border-light: #eaeaea44;
+  --border-faint: #eaeaea1f;
+  --button: #eaeaea14;
+  --frame: #2a2a2a;
+  --bg: #141414;
+  --imp-none-bg: #2a2927;
+  --imp-none-fg: #9c9890;
+  --imp-light-bg: #1f3040;
+  --imp-light-fg: #b6d2ea;
+  --imp-high-bg: #43261f;
+  --imp-high-fg: #f2c3b6;
+  --conf-alta-bg: #213224;
+  --conf-alta-fg: #bddcbf;
+  --conf-media-bg: #3a321c;
+  --conf-media-fg: #e9d9a6;
+  --conf-baja-bg: #33263a;
+  --conf-baja-fg: #dcc6e6;
+  --mark: #4a3f22;
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* El degradado suave de stripe.dev: rosa arriba, lavanda en medio, gris verdoso abajo. */
+  background:
+    radial-gradient(120% 60% at 85% 0%, color-mix(in srgb, #f6e9ec 80%, var(--bg)), transparent 70%),
+    radial-gradient(90% 60% at 60% 55%, color-mix(in srgb, #ebe9f6 70%, var(--bg)), transparent 70%),
+    radial-gradient(100% 50% at 10% 100%, color-mix(in srgb, #e9efec 70%, var(--bg)), transparent 70%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--mark);
+}
+
+.mono {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+/* "/ METADATA", "/ ARTICLE"... */
+.section-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 28px;
+  border-bottom: 1px solid var(--ink);
+}
+
+.tag {
+  display: inline-block;
+  padding: 1px 4px;
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  background: var(--button);
+  border: 1px solid var(--border-faint);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 8px;
+  white-space: nowrap;
+  font: 500 13px/1 var(--sans);
+  color: var(--ink);
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.pill:hover {
+  background: var(--ink);
+  color: var(--ink-invert);
+}
+
+/* Botón con atajo, como la barra de stripe.dev: [R] RESUMEN */
+.key-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 25px;
+  padding: 0 7px;
+  font-family: var(--mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--button);
+  border: 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.key-button:hover,
+.key-button[aria-selected='true'] {
+  background: var(--ink);
+  color: var(--ink-invert);
+}
+
+:focus-visible {
+  outline: 2px solid var(--imp-light-fg);
+  outline-offset: 1px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Chips de importancia y confianza: fondo pálido, texto del mismo tono. */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 17px;
+  padding: 0 5px;
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-radius: 2px;
+}
+.chip--alta { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }
+.chip--media { background: var(--conf-media-bg); color: var(--conf-media-fg); }
+.chip--baja { background: var(--conf-baja-bg); color: var(--conf-baja-fg); }
+.chip--respondida { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }
+.chip--parcial { background: var(--conf-media-bg); color: var(--conf-media-fg); }
+.chip--sin-respuesta { color: var(--imp-none-fg); border: 1px dashed var(--border-light); }
+.chip--prio-alta { background: var(--imp-high-bg); color: var(--imp-high-fg); }
+.chip--prio-media { background: var(--imp-none-bg); color: var(--imp-none-fg); }
+.chip--nuevo { background: var(--imp-light-bg); color: var(--imp-light-fg); }
+
+/* Topic oculto por el lector: al final y en gris. */
+.is-muted {
+  opacity: 0.38;
+  filter: grayscale(1);
+  transition: opacity 0.2s;
+}
+.is-muted:hover,
+.is-muted:focus-within {
+  opacity: 0.7;
+}

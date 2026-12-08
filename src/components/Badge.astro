@@ -1,0 +1,74 @@
+---
+import { statusLabel, type Status } from '../lib/brief';
+
+interface Props {
+  status: Status;
+  compact?: boolean;
+}
+
+const { status, compact = false } = Astro.props;
+---
+
+<span class:list={['badge', `badge--${status}`, { 'badge--compact': compact }]} title={statusLabel[status]}>
+  <span class="badge__mark" aria-hidden="true"></span>
+  {!compact && <span class="badge__text">{statusLabel[status]}</span>}
+</span>
+
+<style>
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 17px;
+    padding: 0 5px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    line-height: 1;
+    white-space: nowrap;
+    border-radius: 2px;
+  }
+
+  .badge__mark {
+    width: 6px;
+    height: 6px;
+    flex: none;
+  }
+
+  /* Sin novedad: gris pálido, marco discontinuo, marca hueca. */
+  .badge--sin-novedad {
+    color: var(--imp-none-fg);
+    border: 1px dashed var(--border-light);
+  }
+  .badge--sin-novedad .badge__mark {
+    border: 1px solid currentColor;
+  }
+
+  /* Novedades ligeras: azul pálido, marca redonda. */
+  .badge--ligera {
+    color: var(--imp-light-fg);
+    background: var(--imp-light-bg);
+  }
+  .badge--ligera .badge__mark {
+    background: currentColor;
+    border-radius: 50%;
+  }
+
+  /* Importante: rosa pálido, marca cuadrada llena. */
+  .badge--importante {
+    color: var(--imp-high-fg);
+    background: var(--imp-high-bg);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--imp-high-fg) 30%, transparent);
+  }
+  .badge--importante .badge__mark {
+    background: currentColor;
+  }
+
+  .badge--compact {
+    padding: 0;
+    width: 13px;
+    height: 13px;
+    justify-content: center;
+  }
+</style>

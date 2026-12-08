@@ -1,0 +1,1098 @@
+---
+import { render } from 'astro:content';
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import Badge from '../../components/Badge.astro';
+import Icon from '../../components/Icon.astro';
+import Settings from '../../components/Settings.astro';
+import {
+  allBriefings,
+  kindLabel,
+  originalSources,
+  stamp,
+  stateLabel,
+  topStatus,
+  type Briefing,
+} from '../../lib/brief';
+import { answerStates } from '../../content.config';
+
+export const getStaticPaths = (async () => {
+  const briefings = await allBriefings();
+  return briefings.map((b, i) => ({
+    params: { slug: b.id },
+    props: { briefing: b, newer: briefings[i - 1], older: briefings[i + 1] },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  briefing: Briefing;
+  newer?: Briefing;
+  older?: Briefing;
+}
+
+const { briefing, newer, older } = Astro.props;
+const d = briefing.data;
+const { Content } = await render(briefing as unknown as Parameters<typeof render>[0]);
+const hasBody = Boolean(briefing.body?.trim());
+
+const tabs = [
+  { id: 'resumen', key: 'R', label: 'Resumen' },
+  ...d.topics.map((t, i) => ({ id: t.id, key: String(i + 1), label: t.name, status: t.status })),
+];
+
+const stateCount = Object.fromEntries(
+  answerStates.map((s) => [s, d.questions.filter((q) => q.state === s).length]),
+);
+const answered = stateCount['respondida'];
+
+// PIR agrupadas por topic, en el orden de las pestañas.
+const pirGroups = d.topics
+  .map((t) => ({ topic: t, questions: d.questions.filter((q) => q.topic === t.id) }))
+  .filter((g) => g.questions.length > 0);
+---
+
+<Base title={`${stamp(d.date)} · ${d.title}`} description={d.lede}>
+  <main class="page">
+    <nav class="topbar" aria-label="Navegación">
+      <a class="key-button" href="/" data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Briefings</a>
+      <span class="topbar__pager">
+        {newer ? <a class="key-button" href={`/briefings/${newer.id}/`} data-key="k">[K] Más reciente</a> : <span class="key-button is-off">[K] Más reciente</span>}
+        {older ? <a class="key-button" href={`/briefings/${older.id}/`} data-key="j">[J] Anterior</a> : <span class="key-button is-off">[J] Anterior</span>}
+        <Settings topics={d.topics} />
+      </span>
+    </nav>
+
+    <header class="hero">
+      <span class="cross cross--tl" aria-hidden="true">+</span>
+      <span class="cross cross--tm" aria-hidden="true">+</span>
+      <span class="cross cross--tr" aria-hidden="true">+</span>
+      <span class="cross cross--bl" aria-hidden="true">+</span>
+      <span class="cross cross--bm" aria-hidden="true">+</span>
+      <span class="cross cross--br" aria-hidden="true">+</span>
+      <h1 class="hero__title">{d.title}</h1>
+      <div class="hero__marks" aria-hidden="true">
+        <span class="circle"><Icon name="globe" size={30} /></span>
+        <span class={`circle circle--${topStatus(briefing)}`}>{stamp(d.date).slice(5)}</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="meta">
+        <div class="section-label mono">/ Metadata</div>
+        <dl>
+          <div class="meta__row"><dt class="mono">Fecha:</dt><dd class="mono">{stamp(d.date)} · {d.cutoff}</dd></div>
+          <div class="meta__row"><dt class="mono">Ventana:</dt><dd class="mono">{d.window}</dd></div>
+          <div class="meta__row">
+            <dt class="mono">Ejecución:</dt>
+            <dd><span class:list={['tag', { 'tag--test': d.run === 'prueba' }]}>{d.run}</span></dd>
+          </div>
+          <div class="meta__row"><dt class="mono">Lectura:</dt><dd class="mono">{d.readingMinutes} min</dd></div>
+          <div class="meta__row">
+            <dt class="mono">Fuentes:</dt>
+            <dd class="mono">{originalSources(briefing)} citas · {d.credits} créditos</dd>
+          </div>
+          <div class="meta__row">
+            <dt class="mono">Caídas:</dt>
+            <dd class="mono">{d.failedSources.length ? d.failedSources.join(', ') : 'ninguna'}</dd>
+          </div>
+          {d.model && <div class="meta__row"><dt class="mono">Modelo:</dt><dd><span class="tag">{d.model}</span></dd></div>}
+          <div class="meta__row">
+            <dt class="mono">Topics:</dt>
+            <dd class="meta__topics" data-topic-list>
+              {d.topics.map((t) => (
+                <a href={`#${t.id}`} data-tab-link={t.id} data-topic={t.id}><Badge status={t.status} compact /><span class="tag">{t.name}</span></a>
+              ))}
+            </dd>
+          </div>
+          <div class="meta__row">
+            <dt class="mono">PIR:</dt>
+            <dd class="mono"><a href="#pir" data-open-pir>{answered}/{d.questions.length} respondidas</a></dd>
+          </div>
+          <div class="meta__row meta__row--stack">
+            <dt class="mono">Agentes:</dt>
+            <dd class="meta__buttons">
+              <button class="pill" type="button" data-copy={`/briefings/${briefing.id}.md`}><Icon name="copy" size={14} /> <span>Copiar para LLM</span></button>
+              <a class="pill" href={`/briefings/${briefing.id}.md`}><Icon name="doc" size={14} /> Ver como Markdown</a>
+            </dd>
+          </div>
+        </dl>
+      </aside>
+
+      <section class="article">
+        <div class="tabs" role="tablist" aria-label="Secciones del briefing" data-topic-list>
+          {tabs.map((t, i) => (
+            <button
+              class="key-button tab"
+              type="button"
+              role="tab"
+              id={`tab-${t.id}`}
+              aria-controls={`panel-${t.id}`}
+              aria-selected={i === 0 ? 'true' : 'false'}
+              tabindex={i === 0 ? 0 : -1}
+              data-tab={t.id}
+              data-topic={t.id === 'resumen' ? undefined : t.id}
+              data-key={t.key.toLowerCase()}
+            >
+              [{t.key}] {t.label}
+              {'status' in t && t.status && <Badge status={t.status} compact />}
+            </button>
+          ))}
+        </div>
+
+        <!-- Resumen -->
+        <div class="panel" role="tabpanel" id="panel-resumen" aria-labelledby="tab-resumen">
+          <div class="section-label mono"><span>/ Resumen</span><Icon name="expand" size={12} /></div>
+          <ul class="summary">
+            {d.summary.map((s) => <li>{s}</li>)}
+          </ul>
+          {d.watch && (
+            <p class="watch"><span class="mono">Vigilar hoy</span> {d.watch}</p>
+          )}
+          {hasBody && (
+            <div class="prose">
+              <Content />
+            </div>
+          )}
+
+          <div class="glance">
+            <div class="section-label mono">/ De un vistazo</div>
+            <ul data-topic-list>
+              {d.topics.map((t) => (
+                <li data-topic={t.id}>
+                  <a href={`#${t.id}`} data-tab-link={t.id}>
+                    <Badge status={t.status} compact />
+                    <span class="glance__name">{t.name}</span>
+                    <span class="glance__reading">{t.reading ?? '—'}</span>
+                    <span class="glance__chips">
+                      {t.delta === 'NUEVO' ? <span class="chip chip--nuevo">{t.delta}</span> : <span class="chip chip--sin-respuesta">{t.delta}</span>}
+                      {t.confidence && <span class={`chip chip--${t.confidence}`}>Conf. {t.confidence}</span>}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <!-- Un panel por topic -->
+        {d.topics.map((t) => (
+          <div class="panel" role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden>
+            <div class="section-label mono">
+              <span>/ {t.name}</span>
+              <span class="panel__chips">
+                {t.confidence && <span class={`chip chip--${t.confidence}`}>Confianza {t.confidence}</span>}
+                <Badge status={t.status} />
+                <button class="hide-topic" type="button" data-hide-topic={t.id}>Ocultar este topic</button>
+              </span>
+            </div>
+
+            <p class="hidden-note" data-hidden-note={t.id} hidden>
+              Has ocultado este topic: sale al final y en gris. <button type="button" data-hide-topic={t.id}>Mostrar este topic</button>
+            </p>
+
+            {t.points.length === 0 ? (
+              <div class="quiet" data-topic-muted={t.id}>
+                <p class="quiet__title">{t.delta === 'SIN CAMBIOS' ? 'Sin cambios.' : t.delta}</p>
+                <p>No hay hechos nuevos en la ventana {d.window}. El silencio no se interpreta como señal.</p>
+              </div>
+            ) : (
+              <article class="topic" data-topic-muted={t.id}>
+                {t.headline && <h2 class="topic__headline">{t.headline}</h2>}
+                {t.confidenceWhy && (
+                  <p class="topic__conf">
+                    <span class="chip chip--nuevo">{t.delta}</span>
+                    {t.confidence && <span class={`chip chip--${t.confidence}`}>Confianza {t.confidence}</span>}
+                    <span>{t.confidenceWhy}</span>
+                  </p>
+                )}
+
+                {t.context && (
+                  <p class="context"><span class="mono">Contexto</span> {t.context}</p>
+                )}
+                {t.bluf && (
+                  <p class="bluf"><span class="mono">BLUF</span> {t.bluf}</p>
+                )}
+
+                <ol class="points">
+                  {t.points.map((p) => (
+                    <li class={`point point--${p.kind}`}>
+                      <div class="point__meta">
+                        <span class="tag">{kindLabel[p.kind]}</span>
+                        {p.grade && <span class="tag" title="Código Admiralty de la fuente">{p.grade}</span>}
+                        {p.probability && <span class="chip chip--media">{p.probability}</span>}
+                      </div>
+                      <p class="point__text">
+                        {p.text}
+                        {p.ref && <a class="ref" href={`#cite-${t.id}-${p.ref}`} data-cite>[{p.ref}]</a>}
+                      </p>
+                      {p.deadline && <p class="point__note mono">Plazo: {p.deadline}</p>}
+                      {p.confirmedBy.length > 0 && (
+                        <p class="point__note"><span class="mono">Confirman</span> {p.confirmedBy.join(' · ')}</p>
+                      )}
+                      {p.nuance && (
+                        <p class="point__note"><span class="mono">Matiza</span> {p.nuance.outlet}{p.nuance.note && `: ${p.nuance.note}`}</p>
+                      )}
+                      {p.kind === 'hecho' && p.confirmedBy.length === 0 && !p.nuance && (
+                        <p class="point__note mono">Sin contraste</p>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+
+                {t.why && (
+                  <div class="why">
+                    <div class="section-label mono">/ Por qué importa</div>
+                    <p>{t.why}</p>
+                  </div>
+                )}
+
+                {(t.sourcesLine || t.gaps) && (
+                  <div class="audit">
+                    {t.sourcesLine && <p class="mono">{t.sourcesLine}</p>}
+                    {t.gaps && <p class="audit__gaps"><span class="mono">Sesgo / gaps</span> {t.gaps}</p>}
+                  </div>
+                )}
+
+                {(t.cites.length > 0 || t.background.length > 0) && (
+                  <details class="cites">
+                    <summary class="mono">
+                      <span>/ Citas y contraste ({t.cites.length})</span>
+                      <Icon name="plus" size={12} />
+                    </summary>
+                    <ol>
+                      {t.cites.map((c) => (
+                        <li id={`cite-${t.id}-${c.n}`}>
+                          <span class="cite__n mono">[{c.n}]</span>
+                          <div>
+                            <p class="cite__main">
+                              {c.url ? <a class="tag" href={c.url} rel="noreferrer">{c.outlet}</a> : <span class="tag">{c.outlet}</span>}
+                              <q>{c.quote}</q>
+                            </p>
+                            {c.echoes.length > 0 && (
+                              <ul class="echoes">
+                                {c.echoes.map((e) => (
+                                  <li>
+                                    <span class:list={['chip', e.verb === 'confirma' ? 'chip--alta' : e.verb === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{e.verb}</span>
+                                    <span class="echo__outlet">{e.outlet}</span>
+                                    <q>{e.quote}</q>
+                                    {e.note && <span class="echo__note">— {e.note}</span>}
+                                  </li>
+                                ))}
+                              </ul>
+                            )}
+                          </div>
+                        </li>
+                      ))}
+                    </ol>
+                    {t.background.length > 0 && (
+                      <ul class="background">
+                        {t.background.map((b) => (
+                          <li><span class="mono">Contexto · {b.outlet} · {b.date}</span> <q>{b.quote}</q></li>
+                        ))}
+                      </ul>
+                    )}
+                  </details>
+                )}
+              </article>
+            )}
+          </div>
+        ))}
+
+        <!-- PIR: desplegable al final del informe -->
+        <details class="pir" id="pir">
+          <summary data-key="p">
+            <span class="mono">[P] / Preguntas (PIR) · {d.questions.length}</span>
+            <span class="pir__counts">
+              <span class="chip chip--respondida">{stateCount['respondida']} respondidas</span>
+              <span class="chip chip--parcial">{stateCount['parcial']} parciales</span>
+              <span class="chip chip--sin-respuesta">{stateCount['sin-respuesta']} sin respuesta</span>
+              <Icon name="plus" size={14} />
+            </span>
+          </summary>
+
+          <div class="pir__body" data-topic-list>
+            {pirGroups.map((g) => (
+              <section class="pir__group" data-topic={g.topic.id}>
+                <h3 class="pir__topic mono">
+                  <Badge status={g.topic.status} compact />
+                  <a href={`#${g.topic.id}`} data-tab-link={g.topic.id}>{g.topic.name}</a>
+                </h3>
+                <ol>
+                  {g.questions.map((q) => (
+                    <li class="pir__q">
+                      <span class="tag pir__id">{q.id}</span>
+                      <div>
+                        <p class="pir__question">{q.question}</p>
+                        <p class:list={['pir__answer', { 'is-empty': q.state === 'sin-respuesta' }]}>{q.answer}</p>
+                      </div>
+                      <span class="pir__chips">
+                        <span class={`chip chip--prio-${q.priority}`}>Prio. {q.priority}</span>
+                        <span class={`chip chip--${q.state}`}>{stateLabel[q.state]}</span>
+                        {q.confidence && <span class={`chip chip--${q.confidence}`}>Conf. {q.confidence}</span>}
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            ))}
+          </div>
+        </details>
+      </section>
+    </div>
+  </main>
+</Base>
+
+<script>
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+  const ids = tabs.map((t) => t.dataset.tab!);
+  const pir = document.querySelector<HTMLDetailsElement>('#pir')!;
+
+  function select(id: string, focus = false) {
+    if (!ids.includes(id)) return;
+    for (const tab of tabs) {
+      const on = tab.dataset.tab === id;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')!)!.hidden = !on;
+      if (on && focus) tab.focus();
+    }
+    history.replaceState(null, '', id === 'resumen' ? location.pathname : `#${id}`);
+  }
+
+  function route() {
+    const id = location.hash.slice(1);
+    if (id === 'pir') {
+      pir.open = true;
+      return;
+    }
+    select(id || 'resumen');
+  }
+
+  for (const tab of tabs) {
+    tab.addEventListener('click', () => select(tab.dataset.tab!));
+    tab.addEventListener('keydown', (e) => {
+      const i = tabs.indexOf(tab);
+      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!step) return;
+      e.preventDefault();
+      select(ids[(i + step + ids.length) % ids.length], true);
+    });
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-tab-link]')) {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      select(link.dataset.tabLink!);
+      document.querySelector('.tabs')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-open-pir]')) {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      pir.open = true;
+      pir.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+
+  // [n] abre el desplegable de citas y baja a la cita.
+  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-cite]')) {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = document.querySelector<HTMLElement>(link.hash)!;
+      target.closest('details')!.open = true;
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      target.classList.add('is-flash');
+      setTimeout(() => target.classList.remove('is-flash'), 1200);
+    });
+  }
+
+  pir.addEventListener('toggle', () => {
+    if (pir.open) pir.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  route();
+  window.addEventListener('hashchange', route);
+
+  // Atajos: R y 1-9 para pestañas, P para las PIR, J/K para navegar, Esc al índice.
+  document.addEventListener('keydown', (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if ((e.target as HTMLElement).closest('input, textarea, [contenteditable]')) return;
+    if (document.querySelector('dialog[open]')) return;
+    const key = e.key === 'Escape' ? 'Escape' : e.key.toLowerCase();
+    const target = document.querySelector<HTMLElement>(`[data-key="${key}"]`);
+    if (!target) return;
+    e.preventDefault();
+    target.click();
+  });
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>('[data-copy]')) {
+    button.addEventListener('click', async () => {
+      const label = button.querySelector('span')!;
+      try {
+        const text = await (await fetch(button.dataset.copy!)).text();
+        await navigator.clipboard.writeText(text);
+        label.textContent = 'Copiado';
+      } catch {
+        label.textContent = 'No se pudo copiar';
+      }
+      setTimeout(() => (label.textContent = 'Copiar para LLM'), 1600);
+    });
+  }
+</script>
+
+<style>
+  .page {
+    padding: 12px var(--gutter) 120px;
+  }
+
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .topbar__pager {
+    display: flex;
+    gap: 4px;
+  }
+  .is-off {
+    color: var(--inactive);
+    pointer-events: none;
+  }
+
+  /* ---- Título con cruces de registro ---- */
+
+  .hero {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 32px;
+    padding: 14px 0 18px;
+  }
+
+  .cross {
+    position: absolute;
+    font-family: var(--mono);
+    font-size: 12px;
+    line-height: 1;
+    color: var(--ink);
+    transform: translate(-50%, -50%);
+  }
+  .cross--tl, .cross--bl { left: 0; transform: translate(-2px, -50%); }
+  .cross--tm, .cross--bm { left: 62%; }
+  .cross--tr, .cross--br { right: 0; transform: translate(2px, -50%); }
+  .cross--tl, .cross--tm, .cross--tr { top: 0; }
+  .cross--bl, .cross--bm, .cross--br { top: 100%; }
+
+  .hero__title {
+    max-width: 16ch;
+    margin: 0;
+    font-size: clamp(44px, 7.4vw, 108px);
+    font-weight: 560;
+    line-height: 0.93;
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+
+  .hero__marks {
+    display: flex;
+    flex: none;
+    gap: 4px;
+    padding-top: 6px;
+  }
+
+  .circle {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    font-family: var(--mono);
+    font-size: 11px;
+    border: 1px solid var(--ink);
+    border-radius: 50%;
+  }
+  .circle--importante {
+    background: var(--imp-high-bg);
+    color: var(--imp-high-fg);
+  }
+  .circle--ligera {
+    background: var(--imp-light-bg);
+    color: var(--imp-light-fg);
+  }
+
+  /* ---- Rejilla ---- */
+
+  .layout {
+    display: grid;
+    grid-template-columns: var(--side) minmax(0, 1fr);
+    gap: 50px;
+    margin-top: 40px;
+    align-items: start;
+  }
+
+  /* ---- Metadata ---- */
+
+  .meta {
+    position: sticky;
+    top: var(--gutter);
+  }
+
+  .meta dl {
+    margin: 0;
+  }
+
+  .meta__row {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 8px;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .meta__row--stack {
+    grid-template-columns: 1fr;
+    border-bottom: 0;
+  }
+
+  .meta dt,
+  .meta dd {
+    margin: 0;
+  }
+
+  .meta dd a {
+    text-underline-offset: 3px;
+  }
+
+  .meta__topics {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+  .meta__topics a {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+  }
+
+  .meta__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .meta__buttons .pill {
+    flex: 1 1 auto;
+    font-size: 12px;
+  }
+
+  .tag--test {
+    background: var(--conf-media-bg);
+    color: var(--conf-media-fg);
+    border-color: transparent;
+  }
+
+  /* ---- Pestañas ---- */
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 18px;
+    scroll-margin-top: 12px;
+  }
+
+  .tab :global(.badge) {
+    margin-left: 2px;
+  }
+
+  /* ---- Paneles ---- */
+
+  .panel > .section-label {
+    margin-bottom: 18px;
+  }
+
+  .hide-topic,
+  .hidden-note button {
+    height: 17px;
+    padding: 0 6px;
+    font: 10px/1 var(--mono);
+    text-transform: uppercase;
+    color: var(--inactive);
+    background: transparent;
+    border: 1px solid var(--border-light);
+    border-radius: 2px;
+    cursor: pointer;
+  }
+  .hide-topic:hover,
+  .hidden-note button:hover {
+    color: var(--ink);
+    border-color: var(--ink);
+  }
+
+  .hidden-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: -6px 0 16px;
+    font-size: 13px;
+    color: var(--inactive);
+  }
+  .hidden-note[hidden] {
+    display: none;
+  }
+
+  .panel__chips {
+    display: inline-flex;
+    gap: 4px;
+  }
+
+  .summary {
+    max-width: 760px;
+    margin: 0 0 18px;
+    padding: 0;
+    list-style: none;
+  }
+  .summary li {
+    position: relative;
+    padding: 0 0 12px 22px;
+    font-size: clamp(20px, 2vw, 26px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  .summary li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.45em;
+    width: 7px;
+    height: 7px;
+    background: var(--ink);
+  }
+
+  .watch {
+    margin: 0 0 8px;
+    font-size: 15px;
+  }
+  .watch .mono {
+    margin-right: 8px;
+  }
+
+  .prose {
+    max-width: 610px;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+  .prose :global(p) {
+    margin: 0 0 1.1em;
+  }
+  .prose :global(h2) {
+    margin: 1.6em 0 0.5em;
+    font-size: clamp(30px, 3.4vw, 44px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+  .prose :global(strong) {
+    font-weight: 500;
+    background: linear-gradient(transparent 60%, var(--mark) 60%);
+  }
+
+  .glance {
+    margin-top: 40px;
+    max-width: 980px;
+  }
+  .glance ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .glance li {
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .glance a {
+    display: grid;
+    grid-template-columns: 13px 220px 1fr auto;
+    gap: 14px;
+    align-items: center;
+    min-height: 44px;
+    text-decoration: none;
+  }
+  .glance a:hover .glance__reading {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .glance__name {
+    font-family: var(--mono);
+    font-size: 11px;
+    text-transform: uppercase;
+  }
+  .glance__reading {
+    font-size: 17px;
+    letter-spacing: -0.01em;
+  }
+  .glance__chips {
+    display: inline-flex;
+    gap: 4px;
+  }
+
+  /* ---- Topic ---- */
+
+  .topic {
+    max-width: 680px;
+  }
+
+  .topic__headline {
+    max-width: 760px;
+    margin: 0 0 14px;
+    font-size: clamp(30px, 3.4vw, 44px);
+    font-weight: 500;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+  }
+
+  .topic__conf {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    margin: 0 0 22px;
+    font-size: 13px;
+    color: var(--inactive);
+  }
+
+  .context,
+  .bluf {
+    margin: 0 0 16px;
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .context {
+    padding: 12px 14px;
+    background: var(--button);
+    border-left: 2px solid var(--ink);
+  }
+  .bluf {
+    font-size: 19px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  .context .mono,
+  .bluf .mono {
+    margin-right: 8px;
+  }
+
+  .points {
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: point;
+  }
+  .point {
+    position: relative;
+    padding: 0 0 22px 34px;
+    counter-increment: point;
+  }
+  .point::before {
+    content: counter(point, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 2px;
+    font-family: var(--mono);
+    font-size: 11px;
+  }
+  .point__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .point__text {
+    margin: 8px 0 6px;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+  .point--sin-juicio .point__text,
+  .point--asuncion .point__text {
+    color: var(--inactive);
+  }
+  .point__note {
+    margin: 2px 0 0;
+    font-size: 14px;
+    color: var(--inactive);
+  }
+  .point__note .mono {
+    margin-right: 6px;
+    color: var(--ink);
+  }
+
+  .ref {
+    margin-left: 4px;
+    font-family: var(--mono);
+    font-size: 11px;
+    vertical-align: super;
+    text-decoration: none;
+  }
+  .ref:hover {
+    text-decoration: underline;
+  }
+
+  .why {
+    margin-top: 12px;
+  }
+  .why p {
+    margin: 12px 0 0;
+    font-size: 17px;
+    line-height: 1.45;
+  }
+
+  .audit {
+    margin-top: 28px;
+  }
+  .audit p {
+    margin: 0 0 8px;
+  }
+  .audit .mono {
+    font-size: 10px;
+    color: var(--inactive);
+  }
+  .audit__gaps {
+    padding: 10px 12px;
+    font-size: 14px;
+    background: var(--conf-media-bg);
+    color: var(--conf-media-fg);
+  }
+  .audit__gaps .mono {
+    margin-right: 6px;
+    color: inherit;
+  }
+
+  /* Citas */
+
+  .cites {
+    margin-top: 28px;
+  }
+  .cites summary,
+  .pir summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    list-style: none;
+    cursor: pointer;
+  }
+  .cites summary::-webkit-details-marker,
+  .pir summary::-webkit-details-marker {
+    display: none;
+  }
+  .cites summary {
+    height: 28px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .cites summary .icon,
+  .pir summary .icon {
+    transition: transform 0.2s;
+  }
+  .cites[open] summary .icon,
+  .pir[open] summary .icon {
+    transform: rotate(45deg);
+  }
+
+  .cites ol {
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .cites ol > li {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-faint);
+    transition: background 0.3s;
+  }
+  .cites ol > li.is-flash {
+    background: var(--mark);
+  }
+  .cite__n {
+    padding-top: 2px;
+  }
+  .cite__main {
+    margin: 0;
+    font-size: 15px;
+  }
+  .cite__main .tag {
+    margin-right: 6px;
+    text-decoration: none;
+  }
+  .cite__main a.tag:hover {
+    background: var(--ink);
+    color: var(--ink-invert);
+  }
+  .echoes,
+  .background {
+    margin: 6px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .echoes li,
+  .background li {
+    padding: 3px 0;
+    font-size: 13px;
+    color: var(--inactive);
+  }
+  .echoes .chip {
+    margin-right: 6px;
+  }
+  .echo__outlet {
+    margin-right: 6px;
+    color: var(--ink);
+  }
+  .background {
+    margin-top: 12px;
+  }
+  .background .mono {
+    margin-right: 6px;
+    font-size: 10px;
+    color: var(--ink);
+  }
+
+  .quiet {
+    max-width: 610px;
+    padding: 28px 24px;
+    border: 1px dashed var(--border-light);
+    color: var(--inactive);
+  }
+  .quiet p {
+    margin: 0;
+  }
+  .quiet__title {
+    margin-bottom: 6px !important;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+  }
+
+  /* ---- PIR ---- */
+
+  .pir {
+    margin-top: 72px;
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--ink);
+    scroll-margin-top: 12px;
+  }
+  .pir summary {
+    min-height: 47px;
+    flex-wrap: wrap;
+  }
+  .pir summary:hover .mono {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .pir__counts {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .pir__counts .icon {
+    margin-left: 8px;
+  }
+
+  .pir__body {
+    padding-bottom: 12px;
+  }
+  .pir__group {
+    margin-top: 24px;
+  }
+  .pir__topic {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 4px;
+    padding-bottom: 6px;
+    font-weight: 400;
+    border-bottom: 1px solid var(--border-light);
+  }
+  .pir__topic a {
+    text-decoration: none;
+  }
+  .pir__topic a:hover {
+    text-decoration: underline;
+  }
+  .pir__group ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .pir__q {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) 260px;
+    gap: 14px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .pir__id {
+    align-self: start;
+    justify-self: start;
+  }
+  .pir__question {
+    margin: 0 0 4px;
+    font-size: 17px;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+  .pir__answer {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  .pir__answer.is-empty {
+    color: var(--inactive);
+  }
+  .pir__chips {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-content: start;
+    gap: 4px;
+  }
+
+  @media (max-width: 900px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+    }
+    .meta {
+      position: static;
+    }
+    .hero__marks,
+    .cross--tm,
+    .cross--bm {
+      display: none;
+    }
+    .hero__title {
+      font-size: 40px;
+      overflow-wrap: anywhere;
+    }
+    .glance a {
+      grid-template-columns: 13px 1fr auto;
+      gap: 4px 10px;
+      padding: 8px 0;
+    }
+    .glance__reading {
+      grid-column: 2 / -1;
+      grid-row: 2;
+    }
+    .pir__q {
+      grid-template-columns: 40px minmax(0, 1fr);
+    }
+    .pir__chips {
+      grid-column: 2;
+      justify-content: flex-start;
+    }
+    .topbar__pager .key-button {
+      font-size: 10px;
+    }
+  }
+</style>

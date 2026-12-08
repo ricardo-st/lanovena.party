@@ -1,0 +1,563 @@
+---
+import Base from '../layouts/Base.astro';
+import Badge from '../components/Badge.astro';
+import Icon from '../components/Icon.astro';
+import Settings from '../components/Settings.astro';
+import { allBriefings, period, stamp, statusLabel, topStatus, type Status } from '../lib/brief';
+import { statuses } from '../content.config';
+
+const briefings = await allBriefings();
+
+// Árbol año → mes → semana, con cuántos briefings hay en cada nodo.
+type Node = { key: string; label: string; count: number; children: Map<string, Node> };
+const tree = new Map<string, Node>();
+const node = (map: Map<string, Node>, key: string, label: string) => {
+  const n = map.get(key) ?? { key, label, count: 0, children: new Map() };
+  n.count++;
+  map.set(key, n);
+  return n;
+};
+for (const b of briefings) {
+  const p = period(b.data.date);
+  const y = node(tree, p.year, p.year);
+  const m = node(y.children, p.month, p.monthLabel);
+  node(m.children, p.week, p.weekLabel);
+}
+
+const statusCount = (s: Status) => briefings.filter((b) => topStatus(b) === s).length;
+
+// Topics conocidos, para la figura.
+const topics = new Map<string, string>();
+for (const b of briefings) for (const t of b.data.topics) topics.set(t.id, t.name);
+
+// Rejilla de la figura: últimos 14 briefings × topic.
+const grid = briefings.slice(0, 14).reverse();
+---
+
+<Base title="Briefings">
+  <main class="page">
+    <nav class="topbar" aria-label="Herramientas">
+      <Settings topics={[...topics].map(([id, name]) => ({ id, name }))} />
+    </nav>
+
+    <header class="hero">
+      <h1 class="hero__title">Briefings<sup class="hero__count">({briefings.length})</sup></h1>
+    </header>
+
+    <div class="layout">
+      <aside class="side">
+        <div class="section-label mono">/ Filtros</div>
+
+        <details class="folder" open>
+          <summary><Icon name="chevron" size={12} /><Icon name="folder" /> Fecha</summary>
+          <ul>
+            {[...tree.values()].map((y) => (
+              <li>
+                <details class="folder folder--nested" open>
+                  <summary>
+                    <Icon name="chevron" size={12} />
+                    <label><input type="checkbox" name="period" value={`year:${y.key}`} /> {y.label} ({y.count})</label>
+                  </summary>
+                  <ul>
+                    {[...y.children.values()].map((m) => (
+                      <li>
+                        <details class="folder folder--nested" open>
+                          <summary>
+                            <Icon name="chevron" size={12} />
+                            <label><input type="checkbox" name="period" value={`month:${m.key}`} /> {m.label} ({m.count})</label>
+                          </summary>
+                          <ul>
+                            {[...m.children.values()].map((w) => (
+                              <li>
+                                <label><input type="checkbox" name="period" value={`week:${w.key}`} /> {w.label} ({w.count})</label>
+                              </li>
+                            ))}
+                          </ul>
+                        </details>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              </li>
+            ))}
+          </ul>
+        </details>
+
+        <details class="folder" open>
+          <summary><Icon name="chevron" size={12} /><Icon name="folder" /> Estado</summary>
+          <ul>
+            {statuses.map((s) => (
+              <li>
+                <label>
+                  <input type="checkbox" name="status" value={s} />
+                  <Badge status={s} compact />
+                  {statusLabel[s]} ({statusCount(s)})
+                </label>
+              </li>
+            ))}
+          </ul>
+        </details>
+
+        <figure class="window">
+          <div class="window__bar mono">
+            <span class="window__dot" aria-hidden="true"></span>
+            <span>[ Fig. 1 ]</span>
+            <span class="window__dot" aria-hidden="true"></span>
+          </div>
+          <div class="window__body">
+            <table class="heat">
+              <caption class="visually-hidden">Estado por topic en los últimos briefings</caption>
+              <tbody data-topic-list>
+                {[...topics].map(([id, name]) => (
+                  <tr data-topic={id}>
+                    <th scope="row" class="mono">{name}</th>
+                    {grid.map((b) => {
+                      const s = b.data.topics.find((x) => x.id === id)?.status ?? 'sin-novedad';
+                      return (
+                        <td>
+                          <a href={`/briefings/${b.id}/#${id}`} class={`cell cell--${s}`} title={`${stamp(b.data.date)} · ${statusLabel[s]}`}></a>
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <figcaption class="mono">Topic × día</figcaption>
+        </figure>
+      </aside>
+
+      <section class="list" aria-label="Briefings">
+        <div class="list__head mono">
+          <span>/ Fecha</span>
+          <span>/ Titular</span>
+          <span class="list__head-status">/ Estado</span>
+        </div>
+
+        <ol class="rows">
+          {briefings.map((b) => {
+            const top = topStatus(b);
+            const p = period(b.data.date);
+            return (
+              <li class="row" data-periods={`year:${p.year} month:${p.month} week:${p.week}`} data-status={top}>
+                <div class="row__main">
+                  <span class={`row__bullet row__bullet--${top}`} aria-hidden="true"></span>
+                  <time class="row__date mono" datetime={b.data.date.toISOString().slice(0, 10)}>{stamp(b.data.date)}</time>
+                  <a class="row__title" href={`/briefings/${b.id}/`}>{b.data.title}</a>
+                  <span class="row__badges" data-topic-list>
+                    {b.data.topics.map((t) => <span data-topic={t.id}><Badge status={t.status} compact /></span>)}
+                  </span>
+                  <button class="row__toggle" type="button" aria-expanded="false" aria-controls={`more-${b.id}`} aria-label="Ver resumen">
+                    <Icon name="plus" size={14} />
+                  </button>
+                </div>
+                <div class="row__more" id={`more-${b.id}`} hidden>
+                  <p>{b.data.lede}</p>
+                  <ul class="row__topics" data-topic-list>
+                    {b.data.topics.map((t) => (
+                      <li data-topic={t.id}>
+                        <a href={`/briefings/${b.id}/#${t.id}`}>
+                          <Badge status={t.status} compact />
+                          <span class="mono">{t.name}</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  <a class="pill" href={`/briefings/${b.id}/`}>Leer briefing</a>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+        <p class="empty mono" hidden>Ningún briefing con esos filtros.</p>
+      </section>
+    </div>
+  </main>
+</Base>
+
+<script>
+  const rows = [...document.querySelectorAll<HTMLLIElement>('.row')];
+  const empty = document.querySelector<HTMLElement>('.empty')!;
+
+  function checked(name: string) {
+    return [...document.querySelectorAll<HTMLInputElement>(`input[name="${name}"]:checked`)].map((i) => i.value);
+  }
+
+  // Un briefing pasa si cae en cualquiera de los periodos marcados y en cualquiera de los estados.
+  function filter() {
+    const periods = checked('period');
+    const states = checked('status');
+    let shown = 0;
+    for (const row of rows) {
+      const own = row.dataset.periods!.split(' ');
+      const ok =
+        (periods.length === 0 || periods.some((p) => own.includes(p))) &&
+        (states.length === 0 || states.includes(row.dataset.status!));
+      row.hidden = !ok;
+      if (ok) shown++;
+    }
+    empty.hidden = shown > 0;
+  }
+
+  document.querySelectorAll('.side input').forEach((i) => i.addEventListener('change', filter));
+
+  // Marcar la casilla de un nodo no debe abrir ni cerrar su carpeta.
+  document.querySelectorAll('.folder--nested > summary label').forEach((label) =>
+    label.addEventListener('click', (e) => e.stopPropagation()),
+  );
+
+  for (const button of document.querySelectorAll<HTMLButtonElement>('.row__toggle')) {
+    button.addEventListener('click', () => {
+      const open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      document.getElementById(button.getAttribute('aria-controls')!)!.hidden = !open;
+    });
+  }
+</script>
+
+<style>
+  .page {
+    padding: 0 var(--gutter) 80px;
+  }
+
+  .topbar {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 12px;
+  }
+
+  .hero {
+    padding: 36px 0 40px;
+  }
+
+  .hero__title {
+    margin: 0;
+    font-size: clamp(64px, 9vw, 112px);
+    font-weight: 560;
+    line-height: 0.9;
+    letter-spacing: -0.055em;
+  }
+
+  .hero__count {
+    margin-left: 0.25em;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0;
+    vertical-align: top;
+    position: relative;
+    top: -0.3em;
+  }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 60px;
+    align-items: start;
+  }
+
+  /* ---- Filtros ---- */
+
+  .side {
+    position: sticky;
+    top: var(--gutter);
+  }
+
+  .folder {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+
+  .folder summary {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    cursor: pointer;
+  }
+  .folder summary::-webkit-details-marker {
+    display: none;
+  }
+  .folder:not([open]) > summary > .icon:first-child {
+    transform: rotate(-90deg);
+  }
+
+  .folder ul {
+    margin: 8px 0 0 9px;
+    padding: 0 0 0 10px;
+    list-style: none;
+    border-left: 1px solid var(--border-faint);
+  }
+
+  .folder li {
+    font-size: 13px;
+    line-height: 22px;
+    color: var(--inactive);
+  }
+
+  .folder--nested {
+    margin-top: 0;
+  }
+  .folder--nested summary {
+    gap: 2px;
+    margin-left: -4px;
+  }
+  .folder--nested summary .icon {
+    color: var(--inactive);
+  }
+  .folder--nested ul {
+    margin-top: 0;
+  }
+
+  .folder label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  .folder label:hover,
+  .folder label:has(:checked) {
+    color: var(--ink);
+  }
+
+  .folder input {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    margin: 0;
+    border: 1px solid var(--border-light);
+    border-radius: 2px;
+    background: transparent;
+    cursor: pointer;
+  }
+  .folder input:checked {
+    background: var(--ink);
+    border-color: var(--ink);
+    box-shadow: inset 0 0 0 2px var(--bg);
+  }
+
+  /* ---- Ventana [ FIG. 1 ] ---- */
+
+  .window {
+    margin: 36px 0 0;
+    border: 1px solid var(--ink);
+    background: var(--frame);
+    padding: 3px;
+  }
+
+  .window__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 14px;
+    padding: 0 3px 3px;
+    font-size: 8px;
+  }
+
+  .window__dot {
+    width: 8px;
+    height: 8px;
+    border: 1px solid var(--ink);
+  }
+
+  .window__body {
+    padding: 10px 8px;
+    border: 1px solid var(--ink);
+    background-color: var(--bg);
+    background-image: radial-gradient(var(--border-light) 0.6px, transparent 0.6px);
+    background-size: 8px 8px;
+  }
+
+  .window figcaption {
+    padding: 4px 3px 1px;
+    font-size: 8px;
+    color: var(--inactive);
+  }
+
+  .heat {
+    border-collapse: separate;
+    border-spacing: 2px;
+  }
+  .heat th {
+    padding-right: 6px;
+    font-size: 8px;
+    text-align: left;
+    white-space: nowrap;
+  }
+  .heat td {
+    padding: 0;
+  }
+
+  .cell {
+    display: block;
+    width: 9px;
+    height: 9px;
+  }
+  .cell--sin-novedad {
+    border: 1px dashed var(--border-light);
+  }
+  .cell--ligera {
+    background: var(--imp-light-bg);
+    border: 1px solid var(--imp-light-fg);
+  }
+  .cell--importante {
+    background: var(--imp-high-bg);
+    border: 1px solid var(--imp-high-fg);
+  }
+
+  /* ---- Lista ---- */
+
+  .list__head,
+  .row__main {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr) auto 20px;
+    align-items: center;
+  }
+
+  .list__head {
+    height: 28px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .list__head-status {
+    grid-column: 3 / 5;
+    text-align: right;
+  }
+
+  .rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .row {
+    border-bottom: 1px solid var(--ink);
+  }
+
+  .row__main {
+    position: relative;
+    min-height: 47px;
+  }
+
+  .row__bullet {
+    position: absolute;
+    left: 0;
+    width: 7px;
+    height: 7px;
+    background: var(--ink);
+  }
+  .row__bullet--importante {
+    background: var(--imp-high-fg);
+  }
+  .row__bullet--ligera {
+    background: var(--imp-light-fg);
+  }
+  .row__bullet--sin-novedad {
+    background: transparent;
+    outline: 1px solid var(--inactive);
+    outline-offset: -1px;
+  }
+
+  .row__date {
+    padding-left: 16px;
+  }
+
+  .row__title {
+    overflow: hidden;
+    font-size: 24px;
+    font-weight: 430;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .row__title:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+
+  .row__badges {
+    display: flex;
+    gap: 3px;
+    padding: 0 16px;
+  }
+
+  .row__toggle {
+    display: grid;
+    place-items: center;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .row__toggle .icon {
+    transition: transform 0.2s;
+  }
+  .row__toggle[aria-expanded='true'] .icon {
+    transform: rotate(45deg);
+  }
+
+  .row__more {
+    padding: 4px 0 20px 120px;
+    max-width: calc(120px + 680px);
+  }
+  .row__more p {
+    margin: 0 0 14px;
+    font-size: 17px;
+  }
+
+  .row__topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 0 0 18px;
+    padding: 0;
+    list-style: none;
+  }
+  .row__topics a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+
+  .empty {
+    padding: 16px 0;
+    color: var(--inactive);
+  }
+
+  @media (max-width: 860px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 32px;
+    }
+    .side {
+      position: static;
+    }
+    .window {
+      display: none;
+    }
+    .list__head,
+    .row__main {
+      grid-template-columns: 96px minmax(0, 1fr) 20px;
+    }
+    .list__head-status,
+    .row__badges {
+      display: none;
+    }
+    .row__main {
+      padding: 10px 0;
+    }
+    .row__title {
+      font-size: 18px;
+      white-space: normal;
+    }
+    .row__more {
+      padding-left: 0;
+    }
+  }
+</style>
