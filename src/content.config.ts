@@ -12,6 +12,7 @@ const echo = z.object({
   verb: z.enum(['confirma', 'matiza', 'reproduce']),
   quote: z.string(),
   note: z.string().optional(),
+  url: z.string().url().optional(),
 });
 
 // Cita literal numerada: [n] en los puntos.
@@ -28,6 +29,7 @@ const background = z.object({
   outlet: z.string(),
   date: z.string(),
   quote: z.string(),
+  url: z.string().url().optional(),
 });
 
 const point = z.object({

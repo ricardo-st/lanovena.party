@@ -126,6 +126,14 @@ export function topStatus(b: Briefing): Status {
   );
 }
 
+// URL del artículo de un medio que confirma o matiza un hecho del topic, si el informe la trae.
+export function outletUrl(t: Topic, outlet: string): string | undefined {
+  for (const c of t.cites) {
+    const e = c.echoes.find((x) => x.outlet === outlet && x.url);
+    if (e) return e.url;
+  }
+}
+
 // Fuentes originales citadas en todo el briefing.
 export function originalSources(b: Briefing): number {
   return b.data.topics.reduce((n, t) => n + t.cites.length, 0);

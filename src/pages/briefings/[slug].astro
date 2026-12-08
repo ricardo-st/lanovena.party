@@ -11,6 +11,7 @@ import {
   allBriefings,
   kindLabel,
   originalSources,
+  outletUrl,
   stamp,
   answeredLabel,
   topStatus,
@@ -231,10 +232,29 @@ const pirGroups = d.topics
                       </p>
                       {p.deadline && <p class="point__note mono">Plazo: {p.deadline}</p>}
                       {p.confirmedBy.length > 0 && (
-                        <p class="point__note"><span class="mono">Confirman</span> {p.confirmedBy.join(' · ')}</p>
+                        <p class="point__note">
+                          <span class="mono">Confirman</span>
+                          {p.confirmedBy.map((o, i) => {
+                            const url = outletUrl(t, o);
+                            return (
+                              <>
+                                {i > 0 && ' · '}
+                                {url ? <a class="outlet-link" href={url} target="_blank" rel="noreferrer">{o}</a> : o}
+                              </>
+                            );
+                          })}
+                        </p>
                       )}
                       {p.nuance && (
-                        <p class="point__note"><span class="mono">Matiza</span> {p.nuance.outlet}{p.nuance.note && `: ${p.nuance.note}`}</p>
+                        <p class="point__note">
+                          <span class="mono">Matiza</span>
+                          {outletUrl(t, p.nuance.outlet) ? (
+                            <a class="outlet-link" href={outletUrl(t, p.nuance.outlet)} target="_blank" rel="noreferrer">{p.nuance.outlet}</a>
+                          ) : (
+                            p.nuance.outlet
+                          )}
+                          {p.nuance.note && `: ${p.nuance.note}`}
+                        </p>
                       )}
                       {p.kind === 'hecho' && p.confirmedBy.length === 0 && !p.nuance && (
                         <p class="point__note mono">Sin contraste</p>
@@ -283,8 +303,18 @@ const pirGroups = d.topics
                                 {c.echoes.map((e) => (
                                   <li>
                                     <span class:list={['chip', e.verb === 'confirma' ? 'chip--alta' : e.verb === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{e.verb}</span>
-                                    <span class="echo__outlet">{e.outlet}</span>
-                                    <q>{e.quote}</q>
+                                    {e.url ? (
+                                      <a class="echo__link" href={e.url} target="_blank" rel="noreferrer">
+                                        <span class="echo__outlet">{e.outlet}</span>
+                                        <q>{e.quote}</q>
+                                        <Icon name="external-link" />
+                                      </a>
+                                    ) : (
+                                      <>
+                                        <span class="echo__outlet">{e.outlet}</span>
+                                        <q>{e.quote}</q>
+                                      </>
+                                    )}
                                     {e.note && <span class="echo__note">— {e.note}</span>}
                                   </li>
                                 ))}
@@ -297,7 +327,14 @@ const pirGroups = d.topics
                     {t.background.length > 0 && (
                       <ul class="background">
                         {t.background.map((b) => (
-                          <li><span class="mono">Contexto · {b.outlet} · {b.date}</span> <q>{b.quote}</q></li>
+                          <li>
+                            <span class="mono">Contexto · {b.outlet} · {b.date}</span>{' '}
+                            {b.url ? (
+                              <a class="echo__link" href={b.url} target="_blank" rel="noreferrer"><q>{b.quote}</q> <Icon name="external-link" /></a>
+                            ) : (
+                              <q>{b.quote}</q>
+                            )}
+                          </li>
                         ))}
                       </ul>
                     )}
@@ -1000,6 +1037,34 @@ const pirGroups = d.topics
   .echoes .chip {
     margin-right: 6px;
   }
+  .outlet-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 3px;
+  }
+  .outlet-link:hover {
+    color: var(--ink);
+    text-decoration-color: var(--ink);
+  }
+
+  .echo__link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .echo__link q {
+    text-decoration: underline;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 3px;
+  }
+  .echo__link:hover q {
+    color: var(--ink);
+    text-decoration-color: var(--ink);
+  }
+  .echo__link .icon {
+    margin-left: 2px;
+  }
+
   .echo__outlet {
     margin-right: 6px;
     color: var(--ink);

@@ -33,7 +33,10 @@ export function toMarkdown(b: Briefing): string {
     }
     if (t.why) out.push('', `Por qué importa. ${t.why}`);
     if (t.gaps) out.push('', `Sesgo/gaps: ${t.gaps}`);
-    for (const c of t.cites) out.push(`[${c.n}] ${c.outlet}: «${c.quote}»${c.url ? ` ${c.url}` : ''}`);
+    for (const c of t.cites) {
+      out.push(`[${c.n}] ${c.outlet}: «${c.quote}»${c.url ? ` ${c.url}` : ''}`);
+      for (const e of c.echoes) out.push(`  - ${e.outlet}, ${e.verb}: «${e.quote}»${e.url ? ` ${e.url}` : ''}`);
+    }
     out.push('');
   }
 
