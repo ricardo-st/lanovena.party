@@ -1,0 +1,61 @@
+---
+// Configuración en el sidebar, como una ventana más. En móvil se esconde: allí está el botón
+// [C] Configurar de Settings.astro, que abre lo mismo en un modal.
+import TopicToggles from './TopicToggles.astro';
+
+interface Props {
+  topics: { id: string; name: string; icon: string }[];
+  label: string;
+}
+
+const { topics, label } = Astro.props;
+---
+
+<figure class="window settings-panel" id="settings-panel">
+  <div class="window__bar mono">
+    <span class="window__dot" aria-hidden="true"></span>
+    <span>[ {label} ]</span>
+    <span class="window__dot" aria-hidden="true"></span>
+  </div>
+  <div class="window__body settings-panel__body">
+    <div class="settings-panel__head mono">
+      <span>/ Configurar</span>
+      <button type="button" data-show-all>Mostrar todos</button>
+    </div>
+    <TopicToggles topics={topics} />
+  </div>
+  <figcaption class="mono">Ocultos: al final y en gris · se guarda en este navegador</figcaption>
+</figure>
+
+<style>
+  .settings-panel__body {
+    padding: 6px 8px 2px;
+    background-image: none;
+  }
+  .settings-panel__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .settings-panel__head button {
+    padding: 0;
+    font: inherit;
+    text-transform: uppercase;
+    color: var(--inactive);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .settings-panel__head button:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+
+  @media (max-width: 900px) {
+    .settings-panel {
+      display: none;
+    }
+  }
+</style>

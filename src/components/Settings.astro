@@ -1,9 +1,12 @@
 ---
-// Botón [C] Configurar y su modal. El lector oculta topics; se guarda en localStorage.
-// Las listas con data-topic-list ponen sus hijos con data-topic ocultos al final y en gris.
-// Un elemento con data-topic-muted solo se pone en gris. Un botón con data-hide-topic
-// oculta o muestra ese topic.
+// Configuración de topics ocultos (localStorage). En escritorio vive en el sidebar
+// (SettingsPanel.astro); en móvil, el botón [C] Configurar abre lo mismo en un modal.
+// Este componente lleva el script que lo hace funcionar en toda la página:
+// - las listas con data-topic-list ponen sus hijos con data-topic ocultos al final y en gris;
+// - un elemento con data-topic-muted solo se pone en gris;
+// - un botón con data-hide-topic oculta o muestra ese topic.
 import Icon from './Icon.astro';
+import TopicToggles from './TopicToggles.astro';
 
 interface Props {
   topics: { id: string; name: string; icon: string }[];
@@ -12,30 +15,20 @@ interface Props {
 const { topics } = Astro.props;
 ---
 
-<button class="key-button" type="button" data-open-settings>[C] Configurar</button>
+<button class="key-button settings-open" type="button" data-open-settings>[C] Configurar</button>
 
 <dialog class="settings" aria-labelledby="settings-title">
   <div class="settings__bar mono">
     <span class="settings__dot" aria-hidden="true"></span>
     <span id="settings-title">[ Configurar ]</span>
     <button class="settings__close" type="button" data-close-settings aria-label="Cerrar">
-      <Icon name="plus" size={12} />
+      <Icon name="close" size={12} />
     </button>
   </div>
   <div class="settings__body">
     <div class="section-label mono">/ Topics visibles</div>
     <p class="settings__hint">Los topics que ocultes salen al final y en gris. Se guarda en este navegador.</p>
-    <ul>
-      {topics.map((t) => (
-        <li>
-          <label>
-            <input type="checkbox" data-topic-toggle={t.id} checked />
-            <Icon name={t.icon} />
-            <span>{t.name}</span>
-          </label>
-        </li>
-      ))}
-    </ul>
+    <TopicToggles topics={topics} />
     <div class="settings__actions">
       <button class="pill" type="button" data-show-all>Mostrar todos</button>
       <button class="pill pill--solid" type="button" data-close-settings>Hecho</button>
@@ -116,17 +109,26 @@ const { topics } = Astro.props;
   for (const button of document.querySelectorAll<HTMLButtonElement>('[data-hide-topic]')) {
     button.addEventListener('click', () => set(button.dataset.hideTopic!, !hidden.has(button.dataset.hideTopic!)));
   }
-  document.querySelector('[data-show-all]')!.addEventListener('click', () => {
-    hidden = new Set();
-    save(hidden);
-    apply();
-  });
+  for (const button of document.querySelectorAll('[data-show-all]')) {
+    button.addEventListener('click', () => {
+      hidden = new Set();
+      save(hidden);
+      apply();
+    });
+  }
 
   document.addEventListener('keydown', (e) => {
     if (e.key.toLowerCase() !== 'c' || e.metaKey || e.ctrlKey || e.altKey) return;
     if ((e.target as HTMLElement).closest('input, textarea, [contenteditable]') || dialog.open) return;
     e.preventDefault();
-    dialog.showModal();
+    // En escritorio el panel está en el sidebar: se va a él. En móvil, el modal.
+    const panel = document.getElementById('settings-panel');
+    if (panel && panel.offsetParent !== null) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      panel.querySelector<HTMLInputElement>('input')?.focus({ preventScroll: true });
+    } else {
+      dialog.showModal();
+    }
   });
 
   // Otra pestaña cambió la configuración.
@@ -140,6 +142,12 @@ const { topics } = Astro.props;
 </script>
 
 <style>
+  @media (min-width: 901px) {
+    .settings-open {
+      display: none;
+    }
+  }
+
   .settings {
     width: min(420px, calc(100vw - 32px));
     padding: 3px;
@@ -176,9 +184,6 @@ const { topics } = Astro.props;
     border: 1px solid var(--ink);
     cursor: pointer;
   }
-  .settings__close .icon {
-    transform: rotate(45deg);
-  }
 
   .settings__body {
     padding: 12px 14px 14px;
@@ -190,57 +195,6 @@ const { topics } = Astro.props;
     margin: 10px 0 8px;
     font-size: 13px;
     color: var(--inactive);
-  }
-
-  .settings ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .settings li {
-    border-bottom: 1px solid var(--border-faint);
-  }
-  .settings label {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    min-height: 36px;
-    font-size: 15px;
-    cursor: pointer;
-  }
-  .settings label:has(input:not(:checked)) span {
-    color: var(--inactive);
-    text-decoration: line-through;
-  }
-  .settings input {
-    appearance: none;
-    flex: none;
-    width: 26px;
-    height: 14px;
-    margin: 0;
-    border: 1px solid var(--ink);
-    border-radius: 999px;
-    background: var(--imp-none-bg);
-    position: relative;
-    cursor: pointer;
-  }
-  .settings input::after {
-    content: '';
-    position: absolute;
-    top: 2px;
-    left: 2px;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--inactive);
-    transition: transform 0.15s;
-  }
-  .settings input:checked {
-    background: var(--conf-alta-bg);
-  }
-  .settings input:checked::after {
-    background: var(--conf-alta-fg);
-    transform: translateX(12px);
   }
 
   .settings__actions {

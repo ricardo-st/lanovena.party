@@ -36,8 +36,8 @@ confirmados por otra fuente. El resto con novedad es `ligera`; sin hechos, `sin-
 - `/briefings/<fecha>/`: metadata a la izquierda; pestañas Resumen y una por topic; las PIR en un
   desplegable al final. Atajos: `R`, `1`–`9`, `P` (PIR), `J`/`K` (anterior/siguiente), `Esc` (índice).
   `#<topic>` abre esa pestaña y `#pir` el desplegable.
-- `[C] Configurar` (en las dos páginas): el lector oculta topics, o con "Ocultar este topic" en la
-  pestaña. Se guarda en `localStorage` (`elbrief.hiddenTopics`); los ocultos salen al final y en gris.
+- Configurar: en escritorio es una ventana del sidebar; en móvil, el botón `[C] Configurar` abre un
+  modal. El lector oculta topics, o con "Ocultar este topic" en la pestaña. Se guarda en `localStorage` (`elbrief.hiddenTopics`); los ocultos salen al final y en gris.
 - `/briefings/<fecha>.md`: el briefing en Markdown (lo usa "Copiar para LLM").
 
 ## Despliegue (Cloudflare Workers)

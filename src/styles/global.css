@@ -46,6 +46,7 @@
   --conf-baja-fg: #5f406c;
   /* Subrayado de las negritas y selección. */
   --mark: #f2e7c9;
+  --heart: #e0302a;
 
   --gutter: 12px;
   --side: 300px;
@@ -76,6 +77,7 @@
     --conf-baja-bg: #33263a;
     --conf-baja-fg: #dcc6e6;
     --mark: #4a3f22;
+    --heart: #ff6159;
     color-scheme: dark;
   }
 }
@@ -101,6 +103,7 @@
   --conf-baja-bg: #33263a;
   --conf-baja-fg: #dcc6e6;
   --mark: #4a3f22;
+  --heart: #ff6159;
   color-scheme: dark;
 }
 
@@ -255,4 +258,42 @@ a {
 .is-muted:hover,
 .is-muted:focus-within {
   opacity: 0.7;
+}
+
+/* Ventana con marco, como [ FIG. 3 ] de stripe.dev. */
+
+.window {
+  margin: 36px 0 0;
+  border: 1px solid var(--ink);
+  background: var(--frame);
+  padding: 3px;
+}
+
+.window__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 14px;
+  padding: 0 3px 3px;
+  font-size: 8px;
+}
+
+.window__dot {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--ink);
+}
+
+.window__body {
+  padding: 10px 8px;
+  border: 1px solid var(--ink);
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--border-light) 0.6px, transparent 0.6px);
+  background-size: 8px 8px;
+}
+
+.window figcaption {
+  padding: 4px 3px 1px;
+  font-size: 8px;
+  color: var(--inactive);
 }

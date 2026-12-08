@@ -3,6 +3,8 @@ import Base from '../layouts/Base.astro';
 import Badge from '../components/Badge.astro';
 import Icon from '../components/Icon.astro';
 import Settings from '../components/Settings.astro';
+import SettingsPanel from '../components/SettingsPanel.astro';
+import Brand from '../components/Brand.astro';
 import { allBriefings, period, stamp, statusLabel, topicDefs, topStatus, type Status } from '../lib/brief';
 import { statuses } from '../content.config';
 
@@ -37,6 +39,7 @@ const grid = briefings.slice(0, 14).reverse();
 <Base title="Briefings">
   <main class="page">
     <nav class="topbar" aria-label="Herramientas">
+      <Brand />
       <Settings topics={defs} />
     </nav>
 
@@ -126,6 +129,8 @@ const grid = briefings.slice(0, 14).reverse();
           </div>
           <figcaption class="mono">Topic × día</figcaption>
         </figure>
+
+        <SettingsPanel topics={defs} label="Fig. 2" />
       </aside>
 
       <section class="list" aria-label="Briefings">
@@ -224,7 +229,8 @@ const grid = briefings.slice(0, 14).reverse();
 
   .topbar {
     display: flex;
-    justify-content: flex-end;
+    align-items: center;
+    justify-content: space-between;
     padding-top: 12px;
   }
 
@@ -262,6 +268,9 @@ const grid = briefings.slice(0, 14).reverse();
   .side {
     position: sticky;
     top: var(--gutter);
+    max-height: calc(100vh - 2 * var(--gutter));
+    overflow-y: auto;
+    scrollbar-width: none;
   }
 
   .folder {
@@ -335,44 +344,6 @@ const grid = briefings.slice(0, 14).reverse();
     background: var(--ink);
     border-color: var(--ink);
     box-shadow: inset 0 0 0 2px var(--bg);
-  }
-
-  /* ---- Ventana [ FIG. 1 ] ---- */
-
-  .window {
-    margin: 36px 0 0;
-    border: 1px solid var(--ink);
-    background: var(--frame);
-    padding: 3px;
-  }
-
-  .window__bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    height: 14px;
-    padding: 0 3px 3px;
-    font-size: 8px;
-  }
-
-  .window__dot {
-    width: 8px;
-    height: 8px;
-    border: 1px solid var(--ink);
-  }
-
-  .window__body {
-    padding: 10px 8px;
-    border: 1px solid var(--ink);
-    background-color: var(--bg);
-    background-image: radial-gradient(var(--border-light) 0.6px, transparent 0.6px);
-    background-size: 8px 8px;
-  }
-
-  .window figcaption {
-    padding: 4px 3px 1px;
-    font-size: 8px;
-    color: var(--inactive);
   }
 
   .heat {
@@ -531,7 +502,7 @@ const grid = briefings.slice(0, 14).reverse();
     color: var(--inactive);
   }
 
-  @media (max-width: 860px) {
+  @media (max-width: 900px) {
     .layout {
       grid-template-columns: minmax(0, 1fr);
       gap: 32px;

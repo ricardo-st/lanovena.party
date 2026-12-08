@@ -5,6 +5,8 @@ import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
 import Icon from '../../components/Icon.astro';
 import Settings from '../../components/Settings.astro';
+import SettingsPanel from '../../components/SettingsPanel.astro';
+import Brand from '../../components/Brand.astro';
 import {
   allBriefings,
   kindLabel,
@@ -50,7 +52,10 @@ const pirGroups = d.topics
 <Base title={`${stamp(d.date)} · ${d.title}`} description={d.lede}>
   <main class="page">
     <nav class="topbar" aria-label="Navegación">
-      <a class="key-button" href="/" data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Briefings</a>
+      <span class="topbar__left">
+        <Brand />
+        <a class="key-button" href="/" data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Briefings</a>
+      </span>
       <span class="topbar__pager">
         {newer ? <a class="key-button" href={`/briefings/${newer.id}/`} data-key="k">[K] Más reciente</a> : <span class="key-button is-off">[K] Más reciente</span>}
         {older ? <a class="key-button" href={`/briefings/${older.id}/`} data-key="j">[J] Anterior</a> : <span class="key-button is-off">[J] Anterior</span>}
@@ -112,6 +117,8 @@ const pirGroups = d.topics
             </dd>
           </div>
         </dl>
+
+        <SettingsPanel topics={d.topics} label="Fig. 1" />
       </aside>
 
       <section class="article">
@@ -263,7 +270,13 @@ const pirGroups = d.topics
                           <div>
                             <p class="cite__main">
                               {c.url ? <a class="tag" href={c.url} rel="noreferrer">{c.outlet}</a> : <span class="tag">{c.outlet}</span>}
-                              <q>{c.quote}</q>
+                              {c.url ? (
+                                <a class="cite__quote" href={c.url} target="_blank" rel="noreferrer">
+                                  <q>{c.quote}</q> <Icon name="external-link" />
+                                </a>
+                              ) : (
+                                <q>{c.quote}</q>
+                              )}
                             </p>
                             {c.echoes.length > 0 && (
                               <ul class="echoes">
@@ -468,6 +481,12 @@ const pirGroups = d.topics
     justify-content: space-between;
     gap: 8px;
   }
+  .topbar__left {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
   .topbar__pager {
     display: flex;
     gap: 4px;
@@ -553,6 +572,9 @@ const pirGroups = d.topics
   .meta {
     position: sticky;
     top: var(--gutter);
+    max-height: calc(100vh - 2 * var(--gutter));
+    overflow-y: auto;
+    scrollbar-width: none;
   }
 
   .meta dl {
@@ -937,6 +959,24 @@ const pirGroups = d.topics
     margin: 0;
     font-size: 15px;
   }
+  .cite__quote {
+    text-decoration: none;
+  }
+  .cite__quote q {
+    text-decoration: underline;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 3px;
+  }
+  .cite__quote:hover q {
+    text-decoration-color: var(--ink);
+  }
+  .cite__quote .icon {
+    color: var(--inactive);
+  }
+  .cite__quote:hover .icon {
+    color: var(--ink);
+  }
+
   .cite__main .tag {
     margin-right: 6px;
     text-decoration: none;
