@@ -1,0 +1,380 @@
+---
+// Cómo se hizo un briefing: una caja por unidad (topic · PIR). Los datos los escribe Publish en
+// src/content/analisis/DAY.json; sin fichero no hay página.
+import { getCollection, type CollectionEntry } from 'astro:content';
+import type { GetStaticPaths } from 'astro';
+import Base from '../../../layouts/Base.astro';
+import Brand from '../../../components/Brand.astro';
+import Icon from '../../../components/Icon.astro';
+import Outlet from '../../../components/Outlet.astro';
+import { allBriefings, allDefs, headlineOf, longDate, type Briefing } from '../../../lib/brief';
+import { findMedio, statusLabel } from '../../../lib/medios';
+
+export const getStaticPaths = (async () => {
+  const [entries, briefings] = await Promise.all([getCollection('analisis'), allBriefings()]);
+  return entries.map((e) => ({
+    params: { slug: e.data.day },
+    props: { entry: e, briefing: briefings.find((b) => b.id === e.data.day) },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: CollectionEntry<'analisis'>;
+  briefing?: Briefing;
+}
+
+const { entry, briefing } = Astro.props;
+const a = entry.data;
+const defs = await allDefs();
+
+// Nombre del topic y etiqueta de la PIR, para el título de cada unidad.
+const topicName = (id: string) => defs.find((t) => t.id === id)?.name ?? id;
+const pirLabel = (topic: string, pir: string) =>
+  defs.find((t) => t.id === topic)?.pirs.find((p) => p.id === pir)?.label;
+
+const date = new Date(`${a.day}T12:00:00Z`);
+const seconds = (n: number) => (n >= 60 ? `${Math.floor(n / 60)} min ${Math.round(n % 60)} s` : `${Math.round(n)} s`);
+
+// Medios revisados, con su ficha si existe.
+const vetted = await Promise.all(a.vetted.map(async (v) => ({ ...v, card: await findMedio(v.domain) })));
+---
+
+<Base title={`Análisis · ${longDate(date)}`} description="Cómo se hizo el briefing: fuentes, análisis, contraste y revisión.">
+  <main class="page">
+    <nav class="topbar" aria-label="Navegación">
+      <Brand />
+      <a class="key-button" href={`/briefings/${a.day}/`} data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Briefing</a>
+    </nav>
+
+    <header class="hero">
+      <p class="mono hero__label">/ Análisis · {longDate(date)}</p>
+      <h1 class="hero__title">{briefing ? headlineOf(briefing) : 'Cómo se hizo el briefing'}</h1>
+    </header>
+
+    <div class="layout">
+      <aside class="side">
+        <div class="section-label mono">/ Unidades ({a.units.length})</div>
+        <ul class="toc">
+          {a.units.map((u) => (
+            <li>
+              <a href={`#u-${u.topic}-${u.pir}`} class="mono">{u.pir} · {pirLabel(u.topic, u.pir) ?? topicName(u.topic)}</a>
+            </li>
+          ))}
+          {vetted.length > 0 && <li><a href="#vetted" class="mono">Medios revisados ({vetted.length})</a></li>}
+        </ul>
+      </aside>
+
+      <div class="units">
+        {a.units.length === 0 && <p class="empty">Este día no tiene unidades de análisis.</p>}
+
+        {a.units.map((u) => (
+          <section class="unit" id={`u-${u.topic}-${u.pir}`}>
+            <div class="section-label mono">
+              <span>/ {topicName(u.topic)} · {u.pir} {pirLabel(u.topic, u.pir)}</span>
+              {u.pool !== undefined && <span>{u.pool} historias en el pool</span>}
+            </div>
+
+            {u.analysis?.title && <h2 class="unit__title">{u.analysis.title}</h2>}
+            {u.analysis?.answer && (
+              <p class="unit__answer">
+                <span class="chip chip--nuevo">{u.analysis.answer.state}</span>
+                {u.analysis.answer.text}
+              </p>
+            )}
+            {u.analysis?.bluf && <p class="bluf"><span class="mono">BLUF</span> {u.analysis.bluf}</p>}
+
+            <h3 class="mono h">Historias elegidas ({u.picked.length})</h3>
+            {u.picked.length > 0 ? (
+              <ol class="picked">
+                {u.picked.map((p) => (
+                  <li>
+                    {p.letter && <span class="tag" title="Fiabilidad de la fuente (Admiralty)">{p.letter}</span>}
+                    {p.url ? <a href={p.url} target="_blank" rel="noreferrer">{p.title} <Icon name="external-link" /></a> : p.title}
+                    {p.outlet && <span class="picked__outlet">· <Outlet name={p.outlet} /></span>}
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              <p class="empty">Ninguna: no había historias para esta PIR.</p>
+            )}
+
+            {u.gap && (u.gap.query || u.gap.reason) && (
+              <p class="note">
+                <span class="mono">Búsqueda de huecos{u.gap.kind ? ` · ${u.gap.kind}` : ''}</span>
+                {u.gap.query && <code>{u.gap.query}</code>}
+                {u.gap.reason}
+              </p>
+            )}
+
+            {u.analysis && u.analysis.facts.length > 0 && (
+              <>
+                <h3 class="mono h">Hechos ({u.analysis.facts.length})</h3>
+                <ol class="facts">
+                  {u.analysis.facts.map((f) => (
+                    <li>
+                      <p>
+                        {f.type && <span class="tag">{f.type}</span>}
+                        {f.unverified && <span class="chip chip--media">sin verificar</span>}
+                        {f.text}
+                      </p>
+                      {f.quote && <q>{f.quote}</q>}
+                    </li>
+                  ))}
+                </ol>
+              </>
+            )}
+
+            {u.analysis?.judgment && (
+              <p class="note"><span class="mono">Juicio{u.analysis.term ? ` · ${u.analysis.term}` : ''}</span> {u.analysis.judgment}</p>
+            )}
+            {u.analysis?.assumption && <p class="note"><span class="mono">Asunción</span> {u.analysis.assumption}</p>}
+
+            {u.lint.length > 0 && (
+              <>
+                <h3 class="mono h">Avisos del lint ({u.lint.length})</h3>
+                <ul class="lint">{u.lint.map((l) => <li>{l}</li>)}</ul>
+              </>
+            )}
+
+            {u.contrast.length > 0 && (
+              <>
+                <h3 class="mono h">Contraste ({u.contrast.length})</h3>
+                <ul class="contrast">
+                  {u.contrast.map((c) => (
+                    <li>
+                      {c.fact !== undefined && <span class="mono">Hecho {c.fact}</span>}
+                      <span class:list={['chip', c.stance === 'confirma' ? 'chip--alta' : c.stance === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{c.stance}</span>
+                      <Outlet name={c.outlet} />
+                      {c.quote && <q>{c.quote}</q>}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+
+            {u.redteam && (
+              <>
+                <h3 class="mono h">Revisión crítica{u.redteam.verdict ? ` · ${u.redteam.verdict}` : ''}</h3>
+                <dl class="redteam">
+                  {u.redteam.headline && <><dt class="mono">Titular</dt><dd>{u.redteam.headline}</dd></>}
+                  {u.redteam.unsupported && <><dt class="mono">Sin respaldo</dt><dd>{u.redteam.unsupported}</dd></>}
+                  {u.redteam.alternative && <><dt class="mono">Alternativa</dt><dd>{u.redteam.alternative}</dd></>}
+                  {u.redteam.missing && <><dt class="mono">Falta</dt><dd>{u.redteam.missing}</dd></>}
+                </dl>
+              </>
+            )}
+
+            {Object.keys(u.durations).length > 0 && (
+              <p class="durations mono">
+                {Object.entries(u.durations).map(([k, v]) => `${k} ${seconds(v)}`).join(' · ')}
+              </p>
+            )}
+          </section>
+        ))}
+
+        {vetted.length > 0 && (
+          <section class="unit" id="vetted">
+            <div class="section-label mono">/ Medios revisados ({vetted.length})</div>
+            <ul class="vetted">
+              {vetted.map((v) => (
+                <li>
+                  <span class={`chip chip--${v.status}`}>{statusLabel[v.status]}</span>
+                  {v.card ? <a class="mono" href={`/medios/${v.card}/`}>{v.domain}</a> : <span class="mono">{v.domain}</span>}
+                  {v.reason && <span class="vetted__reason">{v.reason}</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </div>
+    </div>
+  </main>
+</Base>
+
+<script>
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelector<HTMLElement>('[data-key="Escape"]')!.click();
+  });
+</script>
+
+<style>
+  .page {
+    padding: 12px var(--gutter) 120px;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero {
+    padding: 36px 0 32px;
+  }
+  .hero__label {
+    margin: 0 0 12px;
+    color: var(--inactive);
+  }
+  .hero__title {
+    max-width: 26ch;
+    margin: 0;
+    font-size: clamp(30px, 4.6vw, 64px);
+    font-weight: 560;
+    letter-spacing: -0.045em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 60px;
+    align-items: start;
+  }
+  .side {
+    position: sticky;
+    top: var(--gutter);
+  }
+  .toc {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .toc li {
+    padding: 4px 0;
+  }
+  .toc a {
+    text-decoration: none;
+  }
+  .toc a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .units {
+    display: grid;
+    gap: 64px;
+    max-width: 720px;
+  }
+  .unit {
+    scroll-margin-top: 12px;
+  }
+  .unit__title {
+    margin: 22px 0 10px;
+    font-size: clamp(24px, 2.6vw, 34px);
+    font-weight: 500;
+    letter-spacing: -0.035em;
+    line-height: 1.1;
+  }
+  .unit__answer,
+  .bluf,
+  .note {
+    margin: 12px 0 0;
+    font-size: 16px;
+  }
+  .unit__answer .chip {
+    margin-right: 8px;
+  }
+  .bluf .mono,
+  .note .mono {
+    margin-right: 6px;
+    color: var(--inactive);
+  }
+  .note code {
+    margin-right: 6px;
+    font-family: var(--mono);
+    font-size: 13px;
+    background: var(--button);
+    padding: 0 4px;
+  }
+  .h {
+    margin: 28px 0 8px;
+    padding-bottom: 4px;
+    font-weight: 400;
+    color: var(--inactive);
+    border-bottom: 1px solid var(--border-faint);
+  }
+  ol,
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .picked li,
+  .lint li,
+  .contrast li,
+  .vetted li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+    padding: 6px 0;
+    font-size: 15px;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .picked a {
+    text-decoration: none;
+  }
+  .picked a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .picked__outlet {
+    color: var(--inactive);
+  }
+  .facts li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-faint);
+    font-size: 15px;
+  }
+  .facts p {
+    margin: 0;
+  }
+  .facts .tag,
+  .facts .chip {
+    margin-right: 6px;
+  }
+  .facts q {
+    display: block;
+    margin-top: 4px;
+    color: var(--inactive);
+    font-size: 14px;
+  }
+  .contrast q {
+    flex-basis: 100%;
+    color: var(--inactive);
+    font-size: 14px;
+  }
+  .redteam {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 6px 12px;
+    margin: 0;
+    font-size: 15px;
+  }
+  .redteam dd {
+    margin: 0;
+  }
+  .durations {
+    margin: 22px 0 0;
+    color: var(--inactive);
+  }
+  .vetted__reason {
+    color: var(--inactive);
+  }
+  .empty {
+    margin: 8px 0 0;
+    color: var(--inactive);
+    font-size: 15px;
+  }
+
+  @media (max-width: 800px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+    }
+    .side {
+      position: static;
+    }
+    .redteam {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

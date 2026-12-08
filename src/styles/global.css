@@ -223,6 +223,9 @@ a {
 .chip--respondida { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }
 .chip--sin-respuesta { color: var(--imp-none-fg); border: 1px dashed var(--border-light); }
 .chip--nuevo { background: var(--imp-light-bg); color: var(--imp-light-fg); }
+.chip--aprobado { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }
+.chip--revisar { background: var(--conf-media-bg); color: var(--conf-media-fg); }
+.chip--vetado { background: var(--imp-high-bg); color: var(--imp-high-fg); }
 
 /* Topic oculto por el lector: al final y en gris. */
 .is-muted {

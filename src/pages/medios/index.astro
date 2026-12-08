@@ -1,0 +1,155 @@
+---
+import Base from '../../layouts/Base.astro';
+import Brand from '../../components/Brand.astro';
+import Icon from '../../components/Icon.astro';
+import { outletStatuses } from '../../content.config';
+import { allMedios, kindLabel, orientationLabel, statusLabel } from '../../lib/medios';
+import { longDate } from '../../lib/brief';
+
+const medios = await allMedios();
+const count = (s: string) => medios.filter((m) => m.status === s).length;
+---
+
+<Base title="Medios" description="Registro de medios: ficha, veredicto y motivos de cada fuente del brief.">
+  <main class="page">
+    <nav class="topbar" aria-label="Navegación">
+      <Brand />
+      <a class="key-button" href="/" data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Briefings</a>
+    </nav>
+
+    <header class="hero">
+      <h1 class="hero__title">Medios<sup class="hero__count">({medios.length})</sup></h1>
+      <p class="hero__lede">Una ficha por dominio. Solo los aprobados entran en el brief y sirven de contraste.</p>
+    </header>
+
+    <div class="filters" role="group" aria-label="Filtrar por estado">
+      <button class="key-button is-on" type="button" data-filter="todos">Todos ({medios.length})</button>
+      {outletStatuses.map((s) => (
+        <button class="key-button" type="button" data-filter={s}>{statusLabel[s]} ({count(s)})</button>
+      ))}
+    </div>
+
+    <div class="scroll">
+      <table class="medios">
+        <thead class="mono">
+          <tr>
+            <th>/ Dominio</th>
+            <th>Nombre</th>
+            <th>Estado</th>
+            <th>Tipo</th>
+            <th title="Fiabilidad de la fuente (Admiralty)">Adm.</th>
+            <th>Orientación</th>
+            <th>Revisado</th>
+            <th>Por</th>
+          </tr>
+        </thead>
+        <tbody>
+          {medios.map((m) => (
+            <tr data-status={m.status}>
+              <td class="mono"><a href={`/medios/${m.domain}/`}>{m.domain}</a></td>
+              <td>{m.name}</td>
+              <td><span class={`chip chip--${m.status}`}>{statusLabel[m.status]}</span></td>
+              <td>{kindLabel[m.kind]}</td>
+              <td class="mono">{m.admiralty ?? '—'}</td>
+              <td>{orientationLabel[m.orientation]}</td>
+              <td class="mono" title={longDate(m.vettedAt)}>{m.vettedAt.toISOString().slice(0, 10)}</td>
+              <td class="mono">{m.vettedBy}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </main>
+</Base>
+
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const rows = [...document.querySelectorAll<HTMLElement>('tbody tr')];
+
+  function filter(value: string) {
+    for (const b of buttons) b.classList.toggle('is-on', b.dataset.filter === value);
+    for (const r of rows) r.hidden = value !== 'todos' && r.dataset.status !== value;
+  }
+
+  for (const b of buttons) b.addEventListener('click', () => filter(b.dataset.filter!));
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelector<HTMLElement>('[data-key="Escape"]')!.click();
+  });
+</script>
+
+<style>
+  .page {
+    padding: 12px var(--gutter) 120px;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero {
+    padding: 36px 0 28px;
+  }
+  .hero__title {
+    margin: 0;
+    font-size: clamp(56px, 9vw, 112px);
+    font-weight: 560;
+    letter-spacing: -0.055em;
+    line-height: 0.9;
+  }
+  .hero__count {
+    margin-left: 0.25em;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0;
+    vertical-align: top;
+    position: relative;
+    top: -0.3em;
+  }
+  .hero__lede {
+    margin: 16px 0 0;
+    font-size: 16px;
+    color: var(--inactive);
+  }
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+  .filters .is-on {
+    background: var(--ink);
+    color: var(--ink-invert);
+  }
+  .scroll {
+    overflow-x: auto;
+  }
+  .medios {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .medios th {
+    height: 28px;
+    padding: 0 12px 0 0;
+    font-weight: 400;
+    text-align: left;
+    border-bottom: 1px solid var(--ink);
+  }
+  .medios td {
+    padding: 9px 12px 9px 0;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .medios tr[hidden] {
+    display: none;
+  }
+  .medios td a {
+    text-decoration: none;
+  }
+  .medios td a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

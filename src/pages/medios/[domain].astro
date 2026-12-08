@@ -1,0 +1,200 @@
+---
+import type { GetStaticPaths } from 'astro';
+import Base from '../../layouts/Base.astro';
+import Brand from '../../components/Brand.astro';
+import Icon from '../../components/Icon.astro';
+import { allMedios, citedBy, kindLabel, orientationLabel, statusLabel, type Medio } from '../../lib/medios';
+import { headlineOf, longDate, type Briefing } from '../../lib/brief';
+
+export const getStaticPaths = (async () => {
+  const [medios, cited] = await Promise.all([allMedios(), citedBy()]);
+  return medios.map((m) => ({ params: { domain: m.domain }, props: { medio: m, briefings: cited.get(m.domain) ?? [] } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  medio: Medio;
+  briefings: Briefing[];
+}
+
+const { medio: m, briefings } = Astro.props;
+---
+
+<Base title={`${m.name} · Medios`} description={m.reasons[0]}>
+  <main class="page">
+    <nav class="topbar" aria-label="Navegación">
+      <Brand />
+      <span class="topbar__right">
+        <a class="key-button" href="/medios/" data-key="Escape"><Icon name="arrow-left" size={12} /> [Esc] Medios</a>
+      </span>
+    </nav>
+
+    <header class="hero">
+      <p class="mono hero__domain">{m.domain}</p>
+      <h1 class="hero__title">{m.name}</h1>
+      <p class="hero__chips">
+        <span class={`chip chip--${m.status}`}>{statusLabel[m.status]}</span>
+        <span class="tag">{kindLabel[m.kind]}</span>
+        {m.admiralty && <span class="tag" title="Fiabilidad de la fuente (Admiralty)">Admiralty {m.admiralty}</span>}
+      </p>
+    </header>
+
+    <div class="layout">
+      <aside class="meta">
+        <div class="section-label mono">/ Ficha</div>
+        <dl>
+          <div class="meta__row"><dt class="mono">País:</dt><dd class="mono">{m.country ?? '—'}</dd></div>
+          <div class="meta__row"><dt class="mono">Idioma:</dt><dd class="mono">{m.language ?? '—'}</dd></div>
+          {m.owner && <div class="meta__row"><dt class="mono">Dueño:</dt><dd>{m.owner}</dd></div>}
+          <div class="meta__row"><dt class="mono">Orientación:</dt><dd class="mono">{orientationLabel[m.orientation]}</dd></div>
+          <div class="meta__row"><dt class="mono">Revisado:</dt><dd>{longDate(m.vettedAt)}</dd></div>
+          <div class="meta__row"><dt class="mono">Por:</dt><dd><span class="tag">{m.vettedBy}</span></dd></div>
+        </dl>
+      </aside>
+
+      <section class="body">
+        <div class="section-label mono">/ Motivos</div>
+        {m.reasons.length > 0 ? (
+          <ul class="reasons">{m.reasons.map((r) => <li>{r}</li>)}</ul>
+        ) : (
+          <p class="empty">Sin motivos anotados.</p>
+        )}
+
+        <div class="section-label mono">/ Evidencia</div>
+        {m.evidence.length > 0 ? (
+          <ul class="evidence">
+            {m.evidence.map((e) => (
+              <li><a href={e.url} target="_blank" rel="noreferrer">{e.label} <Icon name="external-link" /></a></li>
+            ))}
+          </ul>
+        ) : (
+          <p class="empty">Sin enlaces de evidencia.</p>
+        )}
+
+        <div class="section-label mono">/ Citado en ({briefings.length})</div>
+        {briefings.length > 0 ? (
+          <ul class="cited">
+            {briefings.map((b) => (
+              <li>
+                <a href={`/briefings/${b.id}/`}>
+                  <span class="mono">{longDate(b.data.date)}</span>
+                  <span>{headlineOf(b)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p class="empty">Ningún briefing lo cita todavía.</p>
+        )}
+      </section>
+    </div>
+  </main>
+</Base>
+
+<script>
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    document.querySelector<HTMLElement>('[data-key="Escape"]')!.click();
+  });
+</script>
+
+<style>
+  .page {
+    padding: 12px var(--gutter) 120px;
+  }
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .hero {
+    padding: 36px 0 32px;
+  }
+  .hero__domain {
+    margin: 0 0 10px;
+    color: var(--inactive);
+  }
+  .hero__title {
+    margin: 0;
+    font-size: clamp(44px, 7vw, 88px);
+    font-weight: 560;
+    letter-spacing: -0.05em;
+    line-height: 0.95;
+  }
+  .hero__chips {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 18px 0 0;
+  }
+  .layout {
+    display: grid;
+    grid-template-columns: var(--side) minmax(0, 1fr);
+    gap: 60px;
+    align-items: start;
+  }
+  dl {
+    margin: 0;
+  }
+  .meta__row {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-faint);
+    font-size: 14px;
+  }
+  .meta__row dt,
+  .meta__row dd {
+    margin: 0;
+  }
+  .body {
+    max-width: 680px;
+  }
+  .body .section-label:not(:first-child) {
+    margin-top: 40px;
+  }
+  ul {
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .reasons li {
+    padding: 8px 0;
+    font-size: 17px;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .evidence li {
+    padding: 6px 0;
+    font-size: 15px;
+  }
+  .cited a {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: 12px;
+    padding: 9px 0;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border-faint);
+    font-size: 15px;
+  }
+  .cited a:hover span:last-child {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .empty {
+    margin: 14px 0 0;
+    color: var(--inactive);
+    font-size: 15px;
+  }
+
+  @media (max-width: 800px) {
+    .layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 32px;
+    }
+    .cited a {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2px;
+    }
+  }
+</style>

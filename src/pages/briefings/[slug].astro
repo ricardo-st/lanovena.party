@@ -1,5 +1,5 @@
 ---
-import { render } from 'astro:content';
+import { getCollection, render } from 'astro:content';
 import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Badge from '../../components/Badge.astro';
@@ -7,11 +7,15 @@ import Icon from '../../components/Icon.astro';
 import Settings from '../../components/Settings.astro';
 import SettingsPanel from '../../components/SettingsPanel.astro';
 import Brand from '../../components/Brand.astro';
+import Outlet from '../../components/Outlet.astro';
 import {
   allBriefings,
   kindLabel,
   originalSources,
   outletUrl,
+  headlineOf,
+  longDate,
+  splitSections,
   stamp,
   answeredLabel,
   topStatus,
@@ -35,6 +39,8 @@ interface Props {
 const { briefing, newer, older } = Astro.props;
 const d = briefing.data;
 const { Content } = await render(briefing as unknown as Parameters<typeof render>[0]);
+// Página de análisis: solo si el worker escribió src/content/analisis/DAY.json.
+const hasAnalysis = (await getCollection('analisis')).some((e) => e.id === briefing.id);
 const hasBody = Boolean(briefing.body?.trim());
 
 const tabs = [
@@ -50,7 +56,7 @@ const pirGroups = d.topics
   .filter((g) => g.questions.length > 0);
 ---
 
-<Base title={`${stamp(d.date)} · ${d.title}`} description={d.lede}>
+<Base title={`${longDate(d.date)} · ${headlineOf(briefing)}`} description={d.lede}>
   <main class="page">
     <nav class="topbar" aria-label="Navegación">
       <span class="topbar__left">
@@ -60,7 +66,8 @@ const pirGroups = d.topics
       <span class="topbar__pager">
         {newer ? <a class="key-button" href={`/briefings/${newer.id}/`} data-key="k">[K] Más reciente</a> : <span class="key-button is-off">[K] Más reciente</span>}
         {older ? <a class="key-button" href={`/briefings/${older.id}/`} data-key="j">[J] Anterior</a> : <span class="key-button is-off">[J] Anterior</span>}
-        <Settings topics={d.topics} />
+        <a class="key-button" href="/medios/"><Icon name="book-open" size={12} /> Medios</a>
+        <Settings topics={d.topics.filter((t) => !t.archived)} />
       </span>
     </nav>
 
@@ -71,7 +78,10 @@ const pirGroups = d.topics
       <span class="cross cross--bl" aria-hidden="true">+</span>
       <span class="cross cross--bm" aria-hidden="true">+</span>
       <span class="cross cross--br" aria-hidden="true">+</span>
-      <h1 class="hero__title">{d.title}</h1>
+      <div class="hero__text">
+        <h1 class="hero__title">{headlineOf(briefing)}</h1>
+        <p class="hero__date mono">{longDate(d.date)}</p>
+      </div>
       <div class="hero__marks" aria-hidden="true">
         <span class="circle"><Icon name="globe" size={24} /></span>
         <span class={`circle circle--${topStatus(briefing)}`}>{stamp(d.date).slice(5)}</span>
@@ -82,7 +92,7 @@ const pirGroups = d.topics
       <aside class="meta">
         <div class="section-label mono">/ Metadata</div>
         <dl>
-          <div class="meta__row"><dt class="mono">Fecha:</dt><dd class="mono">{stamp(d.date)} · {d.cutoff}</dd></div>
+          <div class="meta__row"><dt class="mono">Fecha:</dt><dd class="mono">{longDate(d.date)} · {d.cutoff}</dd></div>
           <div class="meta__row"><dt class="mono">Ventana:</dt><dd class="mono">{d.window}</dd></div>
           <div class="meta__row">
             <dt class="mono">Ejecución:</dt>
@@ -110,6 +120,12 @@ const pirGroups = d.topics
             <dt class="mono">PIR:</dt>
             <dd class="mono"><a href="#pir" data-open-pir>{answered}/{d.questions.length} respondidas</a></dd>
           </div>
+          {hasAnalysis && (
+            <div class="meta__row">
+              <dt class="mono">Análisis:</dt>
+              <dd class="mono"><a href={`/briefings/${briefing.id}/analisis/`}>Cómo se hizo</a></dd>
+            </div>
+          )}
           <div class="meta__row meta__row--stack">
             <dt class="mono">Agentes:</dt>
             <dd class="meta__buttons">
@@ -119,7 +135,7 @@ const pirGroups = d.topics
           </div>
         </dl>
 
-        <SettingsPanel topics={d.topics} label="Fig. 1" />
+        <SettingsPanel topics={d.topics.filter((t) => !t.archived)} label="Fig. 1" />
       </aside>
 
       <section class="article">
@@ -180,7 +196,9 @@ const pirGroups = d.topics
         </div>
 
         <!-- Un panel por topic -->
-        {d.topics.map((t) => (
+        {d.topics.map((t) => {
+          const { news, quiet } = splitSections(t);
+          return (
           <div class="panel" role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden>
             <div class="section-label mono">
               <span class="panel__title"><Icon name={t.icon} /> / {t.name}</span>
@@ -195,31 +213,37 @@ const pirGroups = d.topics
               Has ocultado este topic: sale al final y en gris. <button type="button" data-hide-topic={t.id}>Mostrar este topic</button>
             </p>
 
-            {t.points.length === 0 ? (
+            {news.length === 0 ? (
               <div class="quiet" data-topic-muted={t.id}>
                 <p class="quiet__title">{t.delta === 'SIN CAMBIOS' ? 'Sin cambios.' : t.delta}</p>
                 <p>No hay hechos nuevos en la ventana {d.window}. El silencio no se interpreta como señal.</p>
               </div>
             ) : (
-              <article class="topic" data-topic-muted={t.id}>
-                {t.headline && <h2 class="topic__headline">{t.headline}</h2>}
-                {t.confidenceWhy && (
+              news.map((s) => (
+              <article class="topic" id={`sec-${t.id}-${s.key}`} data-topic-muted={t.id}>
+                {(s.headline || s.pir) && (
+                  <h2 class="topic__headline">
+                    {s.pir && <span class="topic__pir">{s.pir} · {s.label ?? s.pir}{s.headline && ' — '}</span>}
+                    {s.headline}
+                  </h2>
+                )}
+                {s.confidenceWhy && (
                   <p class="topic__conf">
-                    <span class="chip chip--nuevo">{t.delta}</span>
-                    {t.confidence && <span class={`chip chip--${t.confidence}`}>Confianza {t.confidence}</span>}
-                    <span>{t.confidenceWhy}</span>
+                    <span class="chip chip--nuevo">{s.delta}</span>
+                    {s.confidence && <span class={`chip chip--${s.confidence}`}>Confianza {s.confidence}</span>}
+                    <span>{s.confidenceWhy}</span>
                   </p>
                 )}
 
-                {t.context && (
-                  <p class="context"><span class="mono">Contexto</span> {t.context}</p>
+                {s.context && (
+                  <p class="context"><span class="mono">Contexto</span> {s.context}</p>
                 )}
-                {t.bluf && (
-                  <p class="bluf"><span class="mono">BLUF</span> {t.bluf}</p>
+                {s.bluf && (
+                  <p class="bluf"><span class="mono">BLUF</span> {s.bluf}</p>
                 )}
 
                 <ol class="points">
-                  {t.points.map((p) => (
+                  {s.points.map((p) => (
                     <li class={`point point--${p.kind}`}>
                       <div class="point__meta">
                         <span class="tag">{kindLabel[p.kind]}</span>
@@ -228,18 +252,18 @@ const pirGroups = d.topics
                       </div>
                       <p class="point__text">
                         {p.text}
-                        {p.ref && <a class="ref" href={`#cite-${t.id}-${p.ref}`} data-cite>[{p.ref}]</a>}
+                        {p.ref && <a class="ref" href={`#cite-${t.id}-${s.key}-${p.ref}`} data-cite>[{p.ref}]</a>}
                       </p>
                       {p.deadline && <p class="point__note mono">Plazo: {p.deadline}</p>}
                       {p.confirmedBy.length > 0 && (
                         <p class="point__note">
                           <span class="mono">Confirman</span>
                           {p.confirmedBy.map((o, i) => {
-                            const url = outletUrl(t, o);
+                            const url = outletUrl(s, o);
                             return (
                               <>
                                 {i > 0 && ' · '}
-                                {url ? <a class="outlet-link" href={url} target="_blank" rel="noreferrer">{o}</a> : o}
+                                <Outlet name={o} url={url} />
                               </>
                             );
                           })}
@@ -248,11 +272,7 @@ const pirGroups = d.topics
                       {p.nuance && (
                         <p class="point__note">
                           <span class="mono">Matiza</span>
-                          {outletUrl(t, p.nuance.outlet) ? (
-                            <a class="outlet-link" href={outletUrl(t, p.nuance.outlet)} target="_blank" rel="noreferrer">{p.nuance.outlet}</a>
-                          ) : (
-                            p.nuance.outlet
-                          )}
+                          <Outlet name={p.nuance.outlet} url={outletUrl(s, p.nuance.outlet)} />
                           {p.nuance.note && `: ${p.nuance.note}`}
                         </p>
                       )}
@@ -263,33 +283,33 @@ const pirGroups = d.topics
                   ))}
                 </ol>
 
-                {t.why && (
+                {s.why && (
                   <div class="why">
                     <div class="section-label mono">/ Por qué importa</div>
-                    <p>{t.why}</p>
+                    <p>{s.why}</p>
                   </div>
                 )}
 
-                {(t.sourcesLine || t.gaps) && (
+                {(s.sourcesLine || s.gaps) && (
                   <div class="audit">
-                    {t.sourcesLine && <p class="mono">{t.sourcesLine}</p>}
-                    {t.gaps && <p class="audit__gaps"><span class="mono">Sesgo / gaps</span> {t.gaps}</p>}
+                    {s.sourcesLine && <p class="mono">{s.sourcesLine}</p>}
+                    {s.gaps && <p class="audit__gaps"><span class="mono">Sesgo / gaps</span> {s.gaps}</p>}
                   </div>
                 )}
 
-                {(t.cites.length > 0 || t.background.length > 0) && (
+                {(s.cites.length > 0 || s.background.length > 0) && (
                   <details class="cites">
                     <summary class="mono">
-                      <span>/ Citas y contraste ({t.cites.length})</span>
+                      <span>/ Citas y contraste ({s.cites.length})</span>
                       <Icon name="plus" size={12} />
                     </summary>
                     <ol>
-                      {t.cites.map((c) => (
-                        <li id={`cite-${t.id}-${c.n}`}>
+                      {s.cites.map((c) => (
+                        <li id={`cite-${t.id}-${s.key}-${c.n}`}>
                           <span class="cite__n mono">[{c.n}]</span>
                           <div>
                             <p class="cite__main">
-                              {c.url ? <a class="tag" href={c.url} rel="noreferrer">{c.outlet}</a> : <span class="tag">{c.outlet}</span>}
+                              <span class="tag"><Outlet name={c.outlet} /></span>
                               {c.url ? (
                                 <a class="cite__quote" href={c.url} target="_blank" rel="noreferrer">
                                   <q>{c.quote}</q> <Icon name="external-link" />
@@ -303,17 +323,14 @@ const pirGroups = d.topics
                                 {c.echoes.map((e) => (
                                   <li>
                                     <span class:list={['chip', e.verb === 'confirma' ? 'chip--alta' : e.verb === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{e.verb}</span>
+                                    <span class="echo__outlet"><Outlet name={e.outlet} /></span>
                                     {e.url ? (
                                       <a class="echo__link" href={e.url} target="_blank" rel="noreferrer">
-                                        <span class="echo__outlet">{e.outlet}</span>
                                         <q>{e.quote}</q>
                                         <Icon name="external-link" />
                                       </a>
                                     ) : (
-                                      <>
-                                        <span class="echo__outlet">{e.outlet}</span>
-                                        <q>{e.quote}</q>
-                                      </>
+                                      <q>{e.quote}</q>
                                     )}
                                     {e.note && <span class="echo__note">— {e.note}</span>}
                                   </li>
@@ -324,11 +341,11 @@ const pirGroups = d.topics
                         </li>
                       ))}
                     </ol>
-                    {t.background.length > 0 && (
+                    {s.background.length > 0 && (
                       <ul class="background">
-                        {t.background.map((b) => (
+                        {s.background.map((b) => (
                           <li>
-                            <span class="mono">Contexto · {b.outlet} · {b.date}</span>{' '}
+                            <span class="mono">Contexto · <Outlet name={b.outlet} /> · {b.date}</span>{' '}
                             {b.url ? (
                               <a class="echo__link" href={b.url} target="_blank" rel="noreferrer"><q>{b.quote}</q> <Icon name="external-link" /></a>
                             ) : (
@@ -340,10 +357,20 @@ const pirGroups = d.topics
                     )}
                   </details>
                 )}
+                {hasAnalysis && s.pir && (
+                  <p class="topic__analysis mono"><a href={`/briefings/${briefing.id}/analisis/#u-${t.id}-${s.pir}`}>Ver cómo se hizo (análisis de {s.pir})</a></p>
+                )}
               </article>
+              ))
+            )}
+            {news.length > 0 && quiet.length > 0 && (
+              <p class="quiet-line mono" data-topic-muted={t.id}>
+                Sin novedad: {quiet.map((q) => (q.pir ? `${q.pir} ${q.label ?? ''}`.trim() : t.name)).join(', ')}
+              </p>
             )}
           </div>
-        ))}
+          );
+        })}
 
         <!-- PIR: desplegable al final del informe -->
         <details class="pir" id="pir">
@@ -559,13 +586,18 @@ const pirGroups = d.topics
   .cross--bl, .cross--bm, .cross--br { top: 100%; }
 
   .hero__title {
-    max-width: 16ch;
+    max-width: 26ch;
     margin: 0;
-    font-size: clamp(44px, 7.4vw, 108px);
+    font-size: clamp(30px, 4.6vw, 64px);
     font-weight: 560;
-    line-height: 0.93;
-    letter-spacing: -0.055em;
+    line-height: 1;
+    letter-spacing: -0.045em;
     text-wrap: balance;
+  }
+  .hero__date {
+    margin: 14px 0 0;
+    font-size: 13px;
+    color: var(--inactive);
   }
 
   .hero__marks {
@@ -826,6 +858,30 @@ const pirGroups = d.topics
     font-weight: 500;
     line-height: 1.05;
     letter-spacing: -0.04em;
+  }
+
+  .topic__pir {
+    font-family: var(--mono);
+    font-size: 0.45em;
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    vertical-align: 0.35em;
+    color: var(--inactive);
+  }
+  .topic + .topic {
+    margin-top: 56px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border-light);
+  }
+  .topic__analysis {
+    margin: 22px 0 0;
+    font-size: 12px;
+  }
+  .quiet-line {
+    margin: 40px 0 0;
+    font-size: 12px;
+    color: var(--inactive);
   }
 
   .topic__conf {
@@ -1193,7 +1249,7 @@ const pirGroups = d.topics
       display: none;
     }
     .hero__title {
-      font-size: 40px;
+      font-size: 28px;
       overflow-wrap: anywhere;
     }
     .glance a {

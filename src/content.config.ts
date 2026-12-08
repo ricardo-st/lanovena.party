@@ -45,10 +45,11 @@ const point = z.object({
   deadline: z.string().optional(),
 });
 
-// Lo que el informe dice de un topic. Nombre, icono y PIR están en topics.yaml.
-const topic = z.object({
-  id: z.string(),
-  delta: z.enum(['NUEVO', 'ACTUALIZADO', 'REVISADO', 'REVERTIDO', 'SIN CAMBIOS', 'NO DISPONIBLE']),
+const deltas = ['NUEVO', 'ACTUALIZADO', 'REVISADO', 'REVERTIDO', 'SIN CAMBIOS', 'NO DISPONIBLE'] as const;
+
+// Contenido de un análisis: una PIR (sección) en v2, o todo el topic en v1.
+const body = {
+  delta: z.enum(deltas),
   confidence: z.enum(confidences).optional(),
   confidenceWhy: z.string().optional(),
   headline: z.string().optional(),
@@ -62,6 +63,17 @@ const topic = z.object({
   gaps: z.string().optional(),
   cites: z.array(cite).default([]),
   background: z.array(background).default([]),
+};
+
+// Sección de un topic (v2): una PIR. Sin novedad lleva solo `pir` y `delta: SIN CAMBIOS`.
+const section = z.object({ pir: z.string(), ...body });
+
+// Lo que el informe dice de un topic. Nombre, icono y PIR están en topics.yaml.
+// v1: campos planos (un topic = una sección). v2: `sections`.
+const topic = z.object({
+  id: z.string(),
+  ...body,
+  sections: z.array(section).default([]),
 });
 
 // Respuesta del informe a una PIR de topics.yaml. Cada PIR tiene una en cada informe,
@@ -85,10 +97,14 @@ const briefings = defineCollection({
     credits: z.number().int().nonnegative().default(0),
     model: z.string().optional(),
     readingMinutes: z.number().int().positive(),
+    // Mini resumen de todo el informe, escrito por el worker. Sin él, vale la primera línea del resumen.
+    headline: z.string().optional(),
     // Una frase para el índice.
     lede: z.string(),
     summary: z.array(z.string()),
     watch: z.string().optional(),
+    // Dominios de las fichas de medios que escribió este informe.
+    newOutlets: z.array(z.string()).default([]),
     answers: z.array(answer),
     topics: z.array(topic),
   }),
@@ -101,14 +117,128 @@ const topics = defineCollection({
     id: z.string(),
     name: z.string(),
     icon: z.string(),
+    // Topic retirado: sigue en el fichero para los briefings viejos, pero no se ofrece.
+    archived: z.boolean().default(false),
     pirs: z.array(
       z.object({
         id: z.string(),
         priority: z.enum(['alta', 'media']),
+        // 1 a 3 palabras, título de la sección.
+        label: z.string().optional(),
+        // Consultas de búsqueda de la PIR: las usa el worker, el sitio solo las acepta.
+        searches: z.array(z.string()).optional(),
         question: z.string(),
       }),
     ),
   }),
 });
 
-export const collections = { briefings, topics };
+// Ficha de un medio (design v2, sección 4). Una por dominio registrable.
+export const outletStatuses = ['aprobado', 'revisar', 'vetado'] as const;
+export const outletKinds = [
+  'agencia', 'diario', 'television', 'radio', 'digital', 'oficial', 'academico', 'preprint',
+  'empresa', 'organizador', 'nota-de-prensa', 'blog', 'agregador',
+] as const;
+
+const medios = defineCollection({
+  // El id es el dominio: el slug por defecto le quitaría los puntos.
+  loader: glob({
+    pattern: '*.yaml',
+    base: './src/content/medios',
+    generateId: ({ data }) => String(data.domain),
+  }),
+  schema: z.object({
+    domain: z.string(),
+    name: z.string(),
+    status: z.enum(outletStatuses),
+    kind: z.enum(outletKinds),
+    country: z.string().optional(),
+    language: z.string().optional(),
+    owner: z.string().optional(),
+    orientation: z.enum(['izq', 'cen-izq', 'cen', 'cen-der', 'der', 'n/a']).default('n/a'),
+    admiralty: z.string().regex(/^[A-F]$/).optional(),
+    reasons: z.array(z.string()).default([]),
+    evidence: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+    vettedAt: z.coerce.date(),
+    vettedBy: z.enum(['config', 'modelo', 'humano']),
+  }),
+});
+
+// Cómo se hizo un briefing: lo escribe Publish en src/content/analisis/DAY.json.
+const stance = z.enum(['confirma', 'matiza', 'contradice', 'no-aborda']).or(z.string());
+
+const unit = z.object({
+  topic: z.string(),
+  pir: z.string(),
+  pool: z.number().int().nonnegative().optional(),
+  picked: z
+    .array(
+      z.object({
+        title: z.string(),
+        outlet: z.string().optional(),
+        url: z.string().optional(),
+        letter: z.string().optional(),
+      }),
+    )
+    .default([]),
+  gap: z.object({ query: z.string().optional(), reason: z.string().optional(), kind: z.string().optional() }).nullish(),
+  analysis: z
+    .object({
+      title: z.string().optional(),
+      bluf: z.string().optional(),
+      facts: z
+        .array(
+          z.object({
+            text: z.string(),
+            quote: z.string().optional(),
+            type: z.string().optional(),
+            unverified: z.boolean().optional(),
+          }),
+        )
+        .default([]),
+      judgment: z.string().optional(),
+      term: z.string().optional(),
+      assumption: z.string().optional(),
+      answer: z.object({ state: z.string(), text: z.string().optional() }).optional(),
+    })
+    .nullish(),
+  lint: z.array(z.string()).default([]),
+  contrast: z
+    .array(
+      z.object({
+        fact: z.number().int().optional(),
+        outlet: z.string(),
+        stance,
+        quote: z.string().optional(),
+      }),
+    )
+    .default([]),
+  redteam: z
+    .object({
+      headline: z.string().optional(),
+      unsupported: z.string().optional(),
+      verdict: z.string().optional(),
+      alternative: z.string().optional(),
+      missing: z.string().optional(),
+    })
+    .nullish(),
+  // Segundos por fase.
+  durations: z.record(z.string(), z.number()).default({}),
+});
+
+const analisis = defineCollection({
+  loader: glob({
+    pattern: '*.json',
+    base: './src/content/analisis',
+    generateId: ({ data }) => String(data.day),
+  }),
+  schema: z.object({
+    day: z.string(),
+    vetted: z
+      .array(z.object({ domain: z.string(), status: z.enum(outletStatuses), reason: z.string().optional() }))
+      .default([]),
+    units: z.array(unit).default([]),
+  }),
+});
+
+export const collections = { briefings, topics, medios, analisis };

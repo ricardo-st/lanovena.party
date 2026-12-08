@@ -1,0 +1,48 @@
+---
+// Nombre de un medio. Enlaza a su ficha (/medios/<dominio>/) si existe; `url` es el artículo
+// concreto, que sale como enlace externo al lado (o en el nombre si no hay ficha).
+import Icon from './Icon.astro';
+import { findMedio } from '../lib/medios';
+
+interface Props {
+  name: string;
+  url?: string;
+}
+
+const { name, url } = Astro.props;
+const domain = await findMedio(name);
+---
+
+{
+  domain ? (
+    <>
+      <a class="outlet-card" href={`/medios/${domain}/`} title="Ficha del medio">{name}</a>
+      {url && (
+        <a class="outlet-ext" href={url} target="_blank" rel="noreferrer" aria-label={`Artículo en ${name}`}>
+          <Icon name="external-link" />
+        </a>
+      )}
+    </>
+  ) : url ? (
+    <a class="outlet-card" href={url} target="_blank" rel="noreferrer">{name}</a>
+  ) : (
+    name
+  )
+}
+
+<style>
+  .outlet-card {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 3px;
+  }
+  .outlet-card:hover {
+    color: var(--ink);
+    text-decoration-color: var(--ink);
+  }
+  .outlet-ext {
+    margin-left: 2px;
+    color: inherit;
+  }
+</style>
