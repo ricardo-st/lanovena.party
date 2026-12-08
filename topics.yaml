@@ -2,12 +2,110 @@
 #
 # - id: el mismo que en la config de MorningBrief (nix/hosts/scout/morningbrief.nix).
 # - icon: nombre de un icono de https://pixelarticons.com (fichero svg/<icon>.svg del paquete).
+# - archived: true para un topic retirado. Se queda en el fichero para que los briefings viejos
+#   sigan compilando, pero no sale en el índice, la configuración ni los interruptores, y el
+#   worker lo salta.
 # - pirs: las preguntas que el brief intenta responder. Cada informe debe traer una respuesta
 #   para cada PIR de cada topic que incluye; si falta una, el build falla.
+#   - label: 1 a 3 palabras, para el título de la sección ("P2 · Corrupción").
+#   - searches (opcional): consultas de Google News de esta PIR; sustituyen a las de los ajustes Nix.
+
+- id: politica
+  name: 'Política'
+  icon: megaphone
+  pirs:
+    - id: P1
+      priority: alta
+      label: 'Gobierno'
+      question: '¿Avanza la formación del Gobierno de España (investidura, pactos, traspaso) y qué normas de impacto general publica el BOE?'
+    - id: P2
+      priority: alta
+      label: 'Corrupción'
+      question: '¿Qué casos de corrupción en España o en la UE avanzan (registros, imputaciones, procesamientos, juicios, sentencias, Fiscalía Europea, OLAF) y a qué cargos o partidos afectan?'
+    - id: P3
+      priority: alta
+      label: 'Unión Europea'
+      question: '¿Qué decisiones de la UE avanzan o se bloquean y afectan a España, y hay crisis de gobierno o elecciones en un Estado grande?'
+    - id: P4
+      priority: media
+      label: 'Madrid'
+      question: '¿Qué deciden o anuncian la Comunidad de Madrid (Ayuso, Consejo de Gobierno, Asamblea) y el Ayuntamiento (Almeida, Pleno, Junta de Gobierno): presupuestos, vivienda, transporte, sanidad, educación?'
+    - id: P5
+      priority: media
+      label: 'Opinión pública'
+      question: '¿Se mueve la opinión pública en España o en Madrid (dos o más encuestas, huelgas, protestas)?'
+
+- id: tecnologia
+  name: 'Tecnología'
+  icon: robot
+  pirs:
+    - id: T1
+      priority: alta
+      label: 'Modelos abiertos'
+      question: '¿Sale un modelo de pesos abiertos y de tamaño conocido que cabe en 128 GB de memoria unificada (hasta unos 120B en Q4, o un MoE con pocos parámetros activos), y con qué benchmarks?'
+    - id: T2
+      priority: alta
+      label: 'Motores de inferencia'
+      question: '¿Qué cambia en los motores de inferencia (llama.cpp, vLLM, SGLang, Lemonade, ROCm, Vulkan) para AMD gfx1151 o Vulkan, en velocidad o en soporte?'
+    - id: T3
+      priority: media
+      label: 'Optimizaciones'
+      question: '¿Qué optimizaciones nuevas (cuantización, decodificación especulativa, MTP, caché de KV) tienen cifras medidas?'
+    - id: T4
+      priority: media
+      label: 'Frontera'
+      question: '¿Cómo se mueve la frontera de los modelos cerrados frente a los abiertos, con benchmarks públicos?'
+    - id: T5
+      priority: alta
+      label: 'Corrección de errores'
+      question: '¿Hay resultados de corrección de errores cuántica con qubits lógicos y datos experimentales?'
+    - id: T6
+      priority: media
+      label: 'Récords cuánticos'
+      question: '¿Hay récords de fidelidad o de escala verificables, o algoritmos cuánticos con ventaja demostrada?'
+
+- id: startups
+  name: 'Startups'
+  icon: briefcase
+  pirs:
+    - id: S1
+      priority: alta
+      label: 'Rondas y operaciones'
+      question: '¿Hay rondas de 1 M€ o más, adquisiciones o cierres de startups de Madrid?'
+    - id: S2
+      priority: media
+      label: 'Ayudas y normas'
+      question: '¿Qué ayudas o programas públicos nuevos hay para startups (ENISA, CDTI, Neotec, Comunidad o Ayuntamiento de Madrid), o cambia la Ley de Startups o el régimen de visados?'
+    - id: S3
+      priority: media
+      label: 'Hubs y aceleradoras'
+      question: '¿Abren o cierran hubs, aceleradoras o incubadoras en España, o abren una convocatoria nueva?'
+
+- id: planes-madrid
+  name: 'Planes en Madrid'
+  icon: party-popper
+  pirs:
+    - id: V1
+      priority: alta
+      label: 'Exposiciones'
+      question: '¿Qué exposiciones de arte contemporáneo abren o se anuncian en Centro, Moratalaz, Legazpi/Arganzuela o Usera (Matadero, La Casa Encendida, Reina Sofía, Tabacalera, CentroCentro, Conde Duque, galerías de Lavapiés)?'
+    - id: V2
+      priority: alta
+      label: 'Conciertos'
+      question: '¿Qué conciertos de artistas independientes o en salas pequeñas se anuncian en Centro, Moratalaz, Legazpi/Arganzuela o Usera, con fecha y venta de entradas?'
+    - id: V3
+      priority: media
+      label: 'Teatro'
+      question: '¿Qué teatro pequeño se estrena en Centro, Moratalaz, Legazpi/Arganzuela o Usera (Teatro del Barrio, Cuarta Pared, Nave 73, Sala Mirador)?'
+    - id: V4
+      priority: media
+      label: 'Cine'
+      question: '¿Qué cine de autor o ciclos de cine se anuncian en Centro, Moratalaz, Legazpi/Arganzuela o Usera (Cineteca, Cine Doré, Cines Embajadores)?'
 
 - id: europa-politica
   name: 'Política europea'
   icon: euro
+  archived: true
   pirs:
     - id: U1
       priority: alta
@@ -22,6 +120,7 @@
 - id: es-politica
   name: 'Política española'
   icon: megaphone
+  archived: true
   pirs:
     - id: E1
       priority: alta
@@ -39,6 +138,7 @@
 - id: madrid-politica
   name: 'Política de Madrid'
   icon: building-community
+  archived: true
   pirs:
     - id: M1
       priority: alta
@@ -50,6 +150,7 @@
 - id: startups-madrid
   name: 'Industria y startups en Madrid'
   icon: briefcase
+  archived: true
   pirs:
     - id: S1
       priority: alta
@@ -61,6 +162,7 @@
 - id: hubs-espana
   name: 'Hubs de emprendimiento en España'
   icon: map-pin
+  archived: true
   pirs:
     - id: H1
       priority: alta
@@ -72,6 +174,7 @@
 - id: quantum
   name: 'Computación cuántica'
   icon: test-tube
+  archived: true
   pirs:
     - id: Q1
       priority: alta
@@ -86,6 +189,7 @@
 - id: ia-modelos
   name: 'Carrera de modelos de IA'
   icon: robot
+  archived: true
   pirs:
     - id: A1
       priority: alta
@@ -103,6 +207,7 @@
 - id: eventos-madrid
   name: 'Eventos y cultura en Madrid'
   icon: party-popper
+  archived: true
   pirs:
     - id: V1
       priority: alta
@@ -113,4 +218,3 @@
     - id: V3
       priority: media
       question: '¿Qué teatro pequeño o cine de autor se estrena (Teatro del Barrio, Cuarta Pared, Nave 73, Sala Mirador, Cineteca, Cine Doré, Cines Embajadores)?'
-
