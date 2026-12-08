@@ -1,4 +1,4 @@
-import { kindLabel, stamp, stateLabel, statusLabel, type Briefing } from './brief';
+import { answeredLabel, kindLabel, stamp, statusLabel, type Briefing } from './brief';
 
 // Versión en texto plano del briefing, para "Ver como Markdown" y "Copiar para LLM".
 export function toMarkdown(b: Briefing): string {
@@ -39,7 +39,7 @@ export function toMarkdown(b: Briefing): string {
 
   out.push('## Preguntas (PIR)', '');
   for (const q of d.questions) {
-    out.push(`- ${q.id} (${q.priority}) ${q.question}`, `  ${stateLabel[q.state]}: ${q.answer}`);
+    out.push(`- ${q.id} ${q.question}`, `  ${answeredLabel(q.answered)}: ${q.answer}`);
   }
   out.push('');
 

@@ -16,7 +16,7 @@ pnpm build    # sale en dist/
   `src/content.config.ts`: metadata (`date`, `cutoff`, `window`, `run`, `credits`, `model`...),
   `summary[]`, `topics[]` (lo que el informe dice de cada topic: `delta`, `confidence`, `context`,
   `bluf`, `points[]`, `why`, `gaps`, `cites[]`, `background[]`) y `answers[]`.
-- `answers[]`: una respuesta (`pir`, `state`, `answer`, `confidence`) por cada PIR de cada topic del
+- `answers[]`: una respuesta (`pir`, `answered` true/false, `answer`) por cada PIR de cada topic del
   informe, aunque sea "Nada en la ventana". Si falta una, o un topic no está en `topics.yaml`, el
   build falla.
 

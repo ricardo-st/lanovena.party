@@ -83,7 +83,7 @@ function withStatus(
         (t) =>
           hasNews(t) &&
           (t.confidence === 'alta' || t.confidence === 'media') &&
-          questions.some((q) => q.topic === t.id && q.priority === 'alta' && q.state === 'respondida'),
+          questions.some((q) => q.topic === t.id && q.priority === 'alta' && q.answered),
       )
       .sort(
         (a, b) =>
@@ -107,11 +107,7 @@ export const statusLabel: Record<Status, string> = {
   importante: 'Importante',
 };
 
-export const stateLabel: Record<Question['state'], string> = {
-  respondida: 'Respondida',
-  parcial: 'Parcial',
-  'sin-respuesta': 'Sin respuesta',
-};
+export const answeredLabel = (answered: boolean) => (answered ? 'Respondida' : 'No respondida');
 
 export const kindLabel: Record<Topic['points'][number]['kind'], string> = {
   hecho: 'Hecho',

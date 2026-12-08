@@ -10,11 +10,10 @@ import {
   kindLabel,
   originalSources,
   stamp,
-  stateLabel,
+  answeredLabel,
   topStatus,
   type Briefing,
 } from '../../lib/brief';
-import { answerStates } from '../../content.config';
 
 export const getStaticPaths = (async () => {
   const briefings = await allBriefings();
@@ -40,10 +39,7 @@ const tabs = [
   ...d.topics.map((t, i) => ({ id: t.id, key: String(i + 1), label: t.name, status: t.status, icon: t.icon })),
 ];
 
-const stateCount = Object.fromEntries(
-  answerStates.map((s) => [s, d.questions.filter((q) => q.state === s).length]),
-);
-const answered = stateCount['respondida'];
+const answered = d.questions.filter((q) => q.answered).length;
 
 // PIR agrupadas por topic, en el orden de las pestañas.
 const pirGroups = d.topics
@@ -130,6 +126,7 @@ const pirGroups = d.topics
               aria-selected={i === 0 ? 'true' : 'false'}
               tabindex={i === 0 ? 0 : -1}
               data-tab={t.id}
+              data-name={t.label}
               data-topic={t.id === 'resumen' ? undefined : t.id}
               data-key={t.key.toLowerCase()}
             >
@@ -301,11 +298,10 @@ const pirGroups = d.topics
         <!-- PIR: desplegable al final del informe -->
         <details class="pir" id="pir">
           <summary data-key="p">
-            <span class="mono">[P] / Preguntas (PIR) · {d.questions.length}</span>
+            <span class="mono">[P] / Preguntas (PIR)<span data-pir-scope></span> · <span data-pir-total>{d.questions.length}</span></span>
             <span class="pir__counts">
-              <span class="chip chip--respondida">{stateCount['respondida']} respondidas</span>
-              <span class="chip chip--parcial">{stateCount['parcial']} parciales</span>
-              <span class="chip chip--sin-respuesta">{stateCount['sin-respuesta']} sin respuesta</span>
+              <span class="chip chip--respondida"><span data-pir-yes>{answered}</span> respondidas</span>
+              <span class="chip chip--sin-respuesta"><span data-pir-no>{d.questions.length - answered}</span> no respondidas</span>
               <Icon name="plus" size={12} />
             </span>
           </summary>
@@ -319,16 +315,14 @@ const pirGroups = d.topics
                 </h3>
                 <ol>
                   {g.questions.map((q) => (
-                    <li class="pir__q">
+                    <li class="pir__q" data-answered={String(q.answered)}>
                       <span class="tag pir__id">{q.id}</span>
                       <div>
                         <p class="pir__question">{q.question}</p>
-                        <p class:list={['pir__answer', { 'is-empty': q.state === 'sin-respuesta' }]}>{q.answer}</p>
+                        <p class:list={['pir__answer', { 'is-empty': !q.answered }]}>{q.answer}</p>
                       </div>
                       <span class="pir__chips">
-                        <span class={`chip chip--prio-${q.priority}`}>Prio. {q.priority}</span>
-                        <span class={`chip chip--${q.state}`}>{stateLabel[q.state]}</span>
-                        {q.confidence && <span class={`chip chip--${q.confidence}`}>Conf. {q.confidence}</span>}
+                        <span class:list={['chip', q.answered ? 'chip--respondida' : 'chip--sin-respuesta']}>{answeredLabel(q.answered)}</span>
                       </span>
                     </li>
                   ))}
@@ -357,6 +351,28 @@ const pirGroups = d.topics
       if (on && focus) tab.focus();
     }
     history.replaceState(null, '', id === 'resumen' ? location.pathname : `#${id}`);
+    scopePirs(id);
+  }
+
+  // En la pestaña de un topic, el desplegable de PIR solo enseña las de ese topic.
+  function scopePirs(id: string) {
+    const all = id === 'resumen';
+    let yes = 0;
+    let total = 0;
+    for (const group of document.querySelectorAll<HTMLElement>('.pir__group')) {
+      group.hidden = !all && group.dataset.topic !== id;
+      if (group.hidden) continue;
+      for (const q of group.querySelectorAll<HTMLElement>('.pir__q')) {
+        total++;
+        if (q.dataset.answered === 'true') yes++;
+      }
+    }
+    const tab = tabs.find((t) => t.dataset.tab === id);
+    document.querySelector('[data-pir-scope]')!.textContent = all ? '' : ` de ${tab?.dataset.name ?? id}`;
+    document.querySelector('[data-pir-total]')!.textContent = String(total);
+    document.querySelector('[data-pir-yes]')!.textContent = String(yes);
+    document.querySelector('[data-pir-no]')!.textContent = String(total - yes);
+    pir.hidden = total === 0;
   }
 
   function route() {
@@ -1027,7 +1043,7 @@ const pirGroups = d.topics
   }
   .pir__q {
     display: grid;
-    grid-template-columns: 44px minmax(0, 1fr) 260px;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
     gap: 14px;
     padding: 12px 0;
     border-bottom: 1px solid var(--border-faint);

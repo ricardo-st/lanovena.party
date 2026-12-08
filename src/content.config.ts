@@ -5,7 +5,6 @@ import { z } from 'astro/zod';
 // Importancia de un topic en el briefing. No va en los datos: la calcula src/lib/brief.ts.
 export const statuses = ['sin-novedad', 'ligera', 'importante'] as const;
 export const confidences = ['alta', 'media', 'baja'] as const;
-export const answerStates = ['respondida', 'parcial', 'sin-respuesta'] as const;
 
 // Medio que repite, confirma o matiza la cita original.
 const echo = z.object({
@@ -67,9 +66,8 @@ const topic = z.object({
 // aunque sea "Nada en la ventana": src/lib/brief.ts lo comprueba.
 const answer = z.object({
   pir: z.string(),
-  state: z.enum(answerStates),
+  answered: z.boolean(),
   answer: z.string(),
-  confidence: z.enum(confidences).optional(),
 });
 
 const briefings = defineCollection({
