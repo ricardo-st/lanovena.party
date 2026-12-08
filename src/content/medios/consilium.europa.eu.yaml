@@ -1,0 +1,13 @@
+domain: consilium.europa.eu
+name: 'Consejo de la UE'
+status: aprobado
+kind: oficial
+country: EU
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

@@ -1,0 +1,13 @@
+domain: scottaaronson.blog
+name: 'Shtetl-Optimized'
+status: aprobado
+kind: blog
+country: US
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

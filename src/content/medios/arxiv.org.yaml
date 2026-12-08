@@ -1,0 +1,13 @@
+domain: arxiv.org
+name: 'arXiv'
+status: aprobado
+kind: preprint
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

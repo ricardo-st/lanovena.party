@@ -1,0 +1,13 @@
+domain: boe.es
+name: 'BOE'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

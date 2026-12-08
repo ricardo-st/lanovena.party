@@ -1,0 +1,13 @@
+domain: theobjective.com
+name: 'The Objective'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: C
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

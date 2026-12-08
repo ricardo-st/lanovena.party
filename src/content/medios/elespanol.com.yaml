@@ -1,0 +1,13 @@
+domain: elespanol.com
+name: 'El Español'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: cen-der
+admiralty: C
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

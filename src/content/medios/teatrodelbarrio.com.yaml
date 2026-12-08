@@ -1,0 +1,13 @@
+domain: teatrodelbarrio.com
+name: 'Teatro del Barrio'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

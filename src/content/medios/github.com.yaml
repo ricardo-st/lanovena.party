@@ -1,0 +1,13 @@
+domain: github.com
+name: 'GitHub (releases de proyectos)'
+status: aprobado
+kind: empresa
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config

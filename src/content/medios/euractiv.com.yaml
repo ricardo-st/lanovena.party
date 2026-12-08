@@ -1,0 +1,13 @@
+domain: euractiv.com
+name: 'Euractiv'
+status: aprobado
+kind: digital
+country: BE
+language: en
+orientation: cen
+admiralty: B
+reasons:
+  - 'Fuente configurada a mano en el brief.'
+evidence: []
+vettedAt: 2026-12-08
+vettedBy: config
