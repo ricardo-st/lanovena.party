@@ -29,7 +29,7 @@
   --border-faint: #1e1e1e1f;
   --button: #1e1e1e11;
   --frame: #dcdcdc;
-  --bg: #f2f1f2;
+  --bg: #ffffff;
 
   /* Paleta pálida. Importancia: gris → azul → rosa. Confianza: salvia, arena, malva. */
   --imp-none-bg: #ebeae7;
@@ -54,33 +54,8 @@
   color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --ink: #eaeaea;
-    --ink-invert: #1e1e1e;
-    --inactive: #7a7a7a;
-    --border-light: #eaeaea44;
-    --border-faint: #eaeaea1f;
-    --button: #eaeaea14;
-    --frame: #2a2a2a;
-    --bg: #141414;
-    --imp-none-bg: #2a2927;
-    --imp-none-fg: #9c9890;
-    --imp-light-bg: #1f3040;
-    --imp-light-fg: #b6d2ea;
-    --imp-high-bg: #43261f;
-    --imp-high-fg: #f2c3b6;
-    --conf-alta-bg: #213224;
-    --conf-alta-fg: #bddcbf;
-    --conf-media-bg: #3a321c;
-    --conf-media-fg: #e9d9a6;
-    --conf-baja-bg: #33263a;
-    --conf-baja-fg: #dcc6e6;
-    --mark: #4a3f22;
-    --heart: #ff6159;
-    color-scheme: dark;
-  }
-}
+/* Siempre claro, con fondo blanco. El tema oscuro solo con data-theme="dark". */
+
 :root[data-theme='dark'] {
   --ink: #eaeaea;
   --ink-invert: #1e1e1e;
