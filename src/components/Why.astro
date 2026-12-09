@@ -1,0 +1,253 @@
+---
+// Fuentes y razonamiento de una frase o de una sección entera. Va en un <template>: el drawer
+// (Drawer.astro) lo copia cuando el lector pulsa la frase y pone arriba la frase pulsada.
+// Una frase puede salir de varios puntos: sale cada uno con su fuente y su contraste. Una frase
+// escrita por el worker trae sus citas literales: salen ellas.
+import Outlet from './Outlet.astro';
+import { kindLabel, type Section } from '../lib/brief';
+import { gradeLabel, saidId, sectionId, type Said, type Unit } from '../lib/trace';
+
+interface Props {
+  topic: { id: string; name: string };
+  section: Section;
+  unit?: Unit;
+  // Índices de los puntos de la frase. Sin ellos, la sección entera.
+  points?: number[];
+  // Una frase con citas y su número en la sección.
+  said?: Said & { n: number };
+  analysis?: string;
+}
+
+const { topic, section: s, unit, points = [], said, analysis } = Astro.props;
+const picked = points.map((i) => s.points[i]).filter((p) => p && p.kind !== 'sin-juicio');
+const where = s.pir ? `${s.pir} · ${s.label ?? topic.name}` : topic.name;
+const red = unit?.redteam;
+const id = said
+  ? saidId(topic.id, s, said, said.n)
+  : picked.length
+    ? saidId(topic.id, s, { points, quotes: [] }, 0)
+    : sectionId(topic.id, s);
+const saidLabel: Record<string, string> = {
+  hecho: 'Hecho', contexto: 'Contexto', juicio: 'Juicio', asuncion: 'Asunción', nota: 'Nota del analista',
+};
+const citeOf = (n?: number) => (n ? s.cites.find((c) => c.n === n) : undefined);
+const verbChip = (v: string) => (v === 'confirma' ? 'chip--alta' : v === 'matiza' ? 'chip--media' : 'chip--sin-respuesta');
+---
+
+<template id={id}>
+  <div class="why">
+    <p class="why__where mono">{where}</p>
+    <blockquote class="why__sentence" data-why-sentence>{said ? said.text : picked.map((p) => p.text).join(' ')}</blockquote>
+
+    {said ? (
+      <>
+        <section>
+          <h4 class="mono">{saidLabel[said.kind ?? 'hecho']} · {said.quotes.length === 1 ? 'cita literal' : `${said.quotes.length} citas literales`}</h4>
+          {said.quotes.map((q) => (
+            <>
+              <p><Outlet name={q.outlet} url={q.url} /></p>
+              <p class="why__quote">«{q.text}»</p>
+            </>
+          ))}
+        </section>
+        {s.confidence && (
+          <p class="why__note"><span class={`chip chip--${s.confidence}`}>Confianza {s.confidence}</span> {s.confidenceWhy}</p>
+        )}
+        <button class="why__more mono" type="button" data-why={sectionId(topic.id, s)}>
+          Todas las fuentes de {s.pir ?? topic.name} →
+        </button>
+      </>
+    ) : picked.length ? (
+      <>
+        {picked.map((p) => {
+          const cite = citeOf(p.ref);
+          return (
+            <section class="why__point">
+              <h4 class="mono">
+                {kindLabel[p.kind]}
+                {p.grade && ` · ${p.grade} ${gradeLabel(p.grade)}`}
+              </h4>
+              {picked.length > 1 && <p class="why__note">{p.text}</p>}
+              {p.probability && <p>{p.probability}{p.deadline && `, ${p.deadline}`}.</p>}
+              {cite && (
+                <>
+                  <p><span class="mono">[{cite.n}]</span> <Outlet name={cite.outlet} url={cite.url} /></p>
+                  <p class="why__quote">«{cite.quote}»</p>
+                </>
+              )}
+              {cite?.echoes.map((e) => (
+                <p class="why__note">
+                  <span class:list={['chip', verbChip(e.verb)]}>{e.verb}</span> <Outlet name={e.outlet} url={e.url} />: «{e.quote}»{e.note && ` ${e.note}`}
+                </p>
+              ))}
+              {p.kind === 'hecho' && !cite?.echoes.length && <p class="why__note">Ninguna otra fuente lo confirma ni lo matiza.</p>}
+              {p.kind === 'juicio' && red?.verdict && <p class="why__note">Revisión crítica ({red.verdict}): {red.unsupported ?? red.alternative}</p>}
+            </section>
+          );
+        })}
+
+        {s.confidence && (
+          <p class="why__note"><span class={`chip chip--${s.confidence}`}>Confianza {s.confidence}</span> {s.confidenceWhy}</p>
+        )}
+
+        <button class="why__more mono" type="button" data-why={sectionId(topic.id, s)}>
+          Todas las fuentes de {s.pir ?? topic.name} ({s.cites.length}) →
+        </button>
+      </>
+    ) : (
+      <>
+        {s.confidence && (
+          <p class="why__note"><span class={`chip chip--${s.confidence}`}>Confianza {s.confidence}</span> {s.confidenceWhy}</p>
+        )}
+
+        {s.cites.length > 0 && (
+          <section>
+            <h4 class="mono">Fuentes ({s.cites.length})</h4>
+            <ol class="why__cites">
+              {s.cites.map((c) => (
+                <li>
+                  <span class="mono">[{c.n}]</span>
+                  <div>
+                    <p><Outlet name={c.outlet} url={c.url} /></p>
+                    <p class="why__quote">«{c.quote}»</p>
+                    {c.echoes.map((e) => (
+                      <p class="why__note">
+                        <span class:list={['chip', e.verb === 'confirma' ? 'chip--alta' : e.verb === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{e.verb}</span>{' '}
+                        <Outlet name={e.outlet} url={e.url} />: «{e.quote}»
+                      </p>
+                    ))}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
+
+        {s.background.length > 0 && (
+          <section>
+            <h4 class="mono">Contexto anterior</h4>
+            <ul class="why__plain">
+              {s.background.map((b) => (
+                <li><span class="mono">{b.date}</span> <Outlet name={b.outlet} url={b.url} />: «{b.quote}»</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {unit && unit.picked.length > 0 && (
+          <section>
+            <h4 class="mono">Titulares leídos ({unit.picked.length}{unit.pool ? ` de ${unit.pool}` : ''})</h4>
+            <ul class="why__plain">
+              {unit.picked.map((h) => (
+                <li>
+                  {h.letter && <span class="tag">{h.letter}</span>}{' '}
+                  {h.url ? <a href={h.url} target="_blank" rel="noreferrer">{h.title}</a> : h.title}
+                  {h.outlet && <span class="why__muted"> · {h.outlet}</span>}
+                </li>
+              ))}
+            </ul>
+            {unit.gap?.reason && <p class="why__note">Hueco: {unit.gap.reason}{unit.gap.query && ` Búsqueda: «${unit.gap.query}».`}</p>}
+          </section>
+        )}
+
+        {red && (red.headline || red.alternative || red.missing) && (
+          <section>
+            <h4 class="mono">Revisión crítica{red.verdict && ` · ${red.verdict}`}</h4>
+            {red.headline && <p class="why__note">{red.headline}</p>}
+            {red.alternative && <p class="why__note"><span class="mono">Alternativa</span> {red.alternative}</p>}
+            {red.missing && <p class="why__note"><span class="mono">Falta</span> {red.missing}</p>}
+          </section>
+        )}
+
+        {(s.gaps || s.sourcesLine) && (
+          <section>
+            <h4 class="mono">Sesgo y huecos</h4>
+            {s.sourcesLine && <p class="why__note mono">{s.sourcesLine}</p>}
+            {s.gaps && <p class="why__note">{s.gaps}</p>}
+          </section>
+        )}
+
+        {analysis && s.pir && (
+          <a class="why__more mono" href={`${analysis}#u-${topic.id}-${s.pir}`}>Cómo se hizo →</a>
+        )}
+      </>
+    )}
+  </div>
+</template>
+
+<style>
+  .why {
+    display: grid;
+    gap: 22px;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .why section {
+    display: grid;
+    gap: 6px;
+  }
+  .why h4 {
+    margin: 0;
+    padding-bottom: 4px;
+    font-weight: 400;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .why p {
+    margin: 0;
+  }
+  .why__where {
+    color: var(--inactive);
+  }
+  .why__sentence:empty {
+    display: none;
+  }
+  .why__sentence {
+    margin: 0;
+    padding-left: 12px;
+    font-size: 16px;
+    line-height: 1.4;
+    border-left: 2px solid var(--ink);
+  }
+  .why__quote {
+    color: var(--inactive);
+  }
+  .why__note,
+  .why__muted {
+    color: var(--inactive);
+  }
+  .why__note .mono {
+    margin-right: 4px;
+    color: var(--ink);
+  }
+  .why__plain,
+  .why__cites {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .why__cites li {
+    display: grid;
+    grid-template-columns: 26px 1fr;
+  }
+  .why__cites li > div {
+    display: grid;
+    gap: 3px;
+  }
+  .why a {
+    color: inherit;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--border-light);
+  }
+  .why__more {
+    justify-self: start;
+    padding: 0;
+    color: var(--ink);
+    background: none;
+    border: 0;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    cursor: pointer;
+  }
+</style>

@@ -1,0 +1,150 @@
+---
+// Panel lateral con las fuentes y el razonamiento de una frase. Un elemento con
+// data-why="ID" lo abre con el contenido de <template id="ID"> (Why.astro).
+// En móvil sale desde abajo. Esc o la X lo cierran. El hash (#why-…) permite enlazarlo.
+import Icon from './Icon.astro';
+---
+
+<aside class="drawer" aria-label="Fuentes y razonamiento" aria-hidden="true" tabindex="-1">
+  <div class="drawer__bar mono">
+    <span>/ Fuentes y razonamiento</span>
+    <button class="drawer__close" type="button" data-close-why aria-label="Cerrar">[Esc] <Icon name="close" size={12} /></button>
+  </div>
+  <div class="drawer__body" data-why-body></div>
+</aside>
+
+<script>
+  const drawer = document.querySelector<HTMLElement>('.drawer')!;
+  const body = drawer.querySelector<HTMLElement>('[data-why-body]')!;
+  let active: HTMLElement | null = null;
+
+  function open(id: string, from?: HTMLElement) {
+    const tpl = document.getElementById(id);
+    if (!(tpl instanceof HTMLTemplateElement)) return;
+
+    body.replaceChildren(tpl.content.cloneNode(true));
+    body.scrollTop = 0;
+
+    // Arriba, la frase exacta que se pulsó, no el punto del análisis del que sale.
+    const said = body.querySelector<HTMLElement>('[data-why-sentence]');
+    if (said && from?.matches('.said')) said.textContent = from.textContent;
+    active?.classList.remove('is-active');
+    active = from ?? document.querySelector<HTMLElement>(`[data-why="${id}"]`);
+    active?.classList.add('is-active');
+
+    drawer.classList.add('is-open');
+    drawer.setAttribute('aria-hidden', 'false');
+    document.documentElement.classList.add('has-drawer');
+    history.replaceState(null, '', `#${id}`);
+  }
+
+  function close() {
+    if (!drawer.classList.contains('is-open')) return;
+    drawer.classList.remove('is-open');
+    drawer.setAttribute('aria-hidden', 'true');
+    document.documentElement.classList.remove('has-drawer');
+    active?.classList.remove('is-active');
+    active?.focus({ preventScroll: true });
+    active = null;
+    history.replaceState(null, '', location.pathname);
+  }
+
+  // Un clic en una frase, en una nota o en un botón "Todas las fuentes" del propio drawer.
+  // Un clic en un enlace de dentro de la frase sigue el enlace.
+  document.addEventListener('click', (e) => {
+    const target = e.target as HTMLElement;
+    if (target.closest('[data-close-why]')) return close();
+    const el = target.closest<HTMLElement>('[data-why]');
+    if (!el || (target.closest('a') && !target.closest('a')!.matches('[data-why]'))) return;
+    e.preventDefault();
+    if (el === active && drawer.classList.contains('is-open')) return close();
+    open(el.dataset.why!, drawer.contains(el) ? undefined : el);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    const el = (e.target as HTMLElement).closest<HTMLElement>('[data-why]');
+    if (el && (e.key === 'Enter' || e.key === ' ') && el.tagName !== 'BUTTON') {
+      e.preventDefault();
+      open(el.dataset.why!, el);
+      return;
+    }
+    // Esc cierra el drawer antes que cualquier otro atajo de la página.
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      close();
+    }
+  }, true);
+
+  const start = location.hash.slice(1);
+  if (start.startsWith('why-')) open(start);
+</script>
+
+<style>
+  .drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+    width: min(440px, 100vw);
+    height: 100vh;
+    background: var(--bg);
+    border-left: 1px solid var(--ink);
+    transform: translateX(100%);
+    transition: transform 0.2s ease;
+    visibility: hidden;
+  }
+  .drawer.is-open {
+    transform: none;
+    visibility: visible;
+  }
+
+  .drawer__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    padding: 0 16px;
+    border-bottom: 1px solid var(--ink);
+  }
+  .drawer__close {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    font: inherit;
+    color: var(--inactive);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .drawer__close:hover {
+    color: var(--ink);
+  }
+
+  .drawer__body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 18px 16px 48px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .drawer {
+      transition: none;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .drawer {
+      top: auto;
+      bottom: 0;
+      width: 100vw;
+      height: 78vh;
+      border-top: 1px solid var(--ink);
+      border-left: 0;
+      transform: translateY(100%);
+    }
+  }
+</style>

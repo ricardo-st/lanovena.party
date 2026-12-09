@@ -63,6 +63,26 @@ const body = {
   gaps: z.string().optional(),
   cites: z.array(cite).default([]),
   background: z.array(background).default([]),
+  // La sección contada en prosa: título corto y párrafos de frases. Una frase de hecho o de
+  // contexto lleva sus citas literales; un juicio, una asunción o una nota del analista, no.
+  // `points` (índices de `points`, desde 0) es el formato del prototipo del 9 de diciembre.
+  // Con `skip`, la sección no sale: no cuenta nada nuevo o ningún hecho pasó la verificación.
+  story: z
+    .object({
+      title: z.string().optional(),
+      skip: z.string().optional(),
+      paragraphs: z.array(
+        z.array(
+          z.object({
+            text: z.string(),
+            kind: z.enum(['hecho', 'contexto', 'juicio', 'asuncion', 'nota']).optional(),
+            points: z.array(z.number().int().nonnegative()).default([]),
+            quotes: z.array(z.object({ outlet: z.string(), url: z.string().url().optional(), text: z.string() })).default([]),
+          }),
+        ),
+      ),
+    })
+    .optional(),
 };
 
 // Sección de un topic (v2): una PIR. Sin novedad lleva solo `pir` y `delta: SIN CAMBIOS`.

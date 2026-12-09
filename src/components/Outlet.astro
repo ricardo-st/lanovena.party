@@ -16,7 +16,7 @@ const domain = await findMedio(name);
 {
   domain ? (
     <>
-      <a class="outlet-card" href={`/medios/${domain}/`} title="Ficha del medio">{name}</a>
+      <a class="outlet-card" href={`/medios/${domain}/`}>{name}</a>
       {url && (
         <a class="outlet-ext" href={url} target="_blank" rel="noreferrer" aria-label={`Artículo en ${name}`}>
           <Icon name="external-link" />

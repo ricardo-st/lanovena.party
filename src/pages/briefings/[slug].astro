@@ -7,21 +7,20 @@ import Icon from '../../components/Icon.astro';
 import Settings from '../../components/Settings.astro';
 import SettingsPanel from '../../components/SettingsPanel.astro';
 import Brand from '../../components/Brand.astro';
-import Outlet from '../../components/Outlet.astro';
+import Drawer from '../../components/Drawer.astro';
+import Why from '../../components/Why.astro';
 import {
   allBriefings,
-  kindLabel,
   originalSources,
-  outletUrl,
   headlineOf,
   longDate,
-  splitSections,
   stamp,
   answerLabel,
   answerState,
   topStatus,
   type Briefing,
 } from '../../lib/brief';
+import { hasStory, kindMark, saidId, sectionId, storyOf, trace, unitsOf } from '../../lib/trace';
 
 export const getStaticPaths = (async () => {
   const briefings = await allBriefings();
@@ -42,19 +41,32 @@ const d = briefing.data;
 const { Content } = await render(briefing as unknown as Parameters<typeof render>[0]);
 // Página de análisis: solo si el worker escribió src/content/analisis/DAY.json.
 const hasAnalysis = (await getCollection('analisis')).some((e) => e.id === briefing.id);
+const analysis = hasAnalysis ? `/briefings/${briefing.id}/analisis/` : undefined;
+const units = await unitsOf(briefing.id);
 const hasBody = Boolean(briefing.body?.trim());
 
-const tabs = [
-  { id: 'resumen', key: 'R', label: 'Resumen' },
-  ...d.topics.map((t, i) => ({ id: t.id, key: String(i + 1), label: t.name, status: t.status, icon: t.icon })),
-];
+// El texto de un minuto, frase a frase, con el detalle del que sale cada una.
+const lede = trace(briefing, d.text?.length ? d.text : [d.lede]);
 
-const answered = d.questions.filter((q) => q.answered).length;
+// Una sección descartada por la redacción (no cuenta nada nuevo) va con las que no tienen novedad.
+const topics = d.topics.map((t) => ({ t, news: t.sections.filter(hasStory), quiet: t.sections.filter((s) => !hasStory(s)) }));
+const withNews = topics.filter((x) => x.news.length > 0);
+const quiet = topics.filter((x) => x.news.length === 0);
 
-// PIR agrupadas por topic, en el orden de las pestañas.
-const pirGroups = d.topics
-  .map((t) => ({ topic: t, questions: d.questions.filter((q) => q.topic === t.id) }))
-  .filter((g) => g.questions.length > 0);
+// Una PIR "sin respuesta" cuya sección cuenta una noticia (informes hasta el 9 de diciembre de
+// 2026): la primera frase de la sección la responde en parte.
+const questions = d.questions.map((q) => {
+  const s = d.topics.find((t) => t.id === q.topic)?.sections.find((x) => x.pir === q.id);
+  if (answerState(q) !== 'sin-respuesta' || !s || !hasStory(s)) return q;
+  const lead = storyOf(s).paragraphs[0]?.[0]?.text;
+  return lead ? { ...q, state: 'parcial' as const, answer: lead } : q;
+});
+const answered = questions.filter((q) => answerState(q) !== 'sin-respuesta').length;
+const pirOpen = questions.filter((q) => answerState(q) !== 'sin-respuesta');
+const pirEmpty = questions.filter((q) => answerState(q) === 'sin-respuesta');
+const topicName = new Map(d.topics.map((t) => [t.id, t.name]));
+
+const pad = (n: number) => String(n).padStart(2, '0');
 ---
 
 <Base title={`${longDate(d.date)} · ${headlineOf(briefing)}`} description={d.lede}>
@@ -68,447 +80,186 @@ const pirGroups = d.topics
         {newer ? <a class="key-button" href={`/briefings/${newer.id}/`} data-key="k">[K] Más reciente</a> : <span class="key-button is-off">[K] Más reciente</span>}
         {older ? <a class="key-button" href={`/briefings/${older.id}/`} data-key="j">[J] Anterior</a> : <span class="key-button is-off">[J] Anterior</span>}
         <a class="key-button" href="/medios/"><Icon name="book-open" size={12} /> Medios</a>
-        <Settings topics={d.topics.filter((t) => !t.archived)} />
+        <Settings topics={d.topics.filter((t) => !t.archived)} always />
       </span>
     </nav>
 
     <header class="hero">
       <span class="cross cross--tl" aria-hidden="true">+</span>
-      <span class="cross cross--tm" aria-hidden="true">+</span>
       <span class="cross cross--tr" aria-hidden="true">+</span>
       <span class="cross cross--bl" aria-hidden="true">+</span>
-      <span class="cross cross--bm" aria-hidden="true">+</span>
       <span class="cross cross--br" aria-hidden="true">+</span>
       <div class="hero__text">
-        <h1 class="hero__title">{headlineOf(briefing)}</h1>
         <p class="hero__date mono">{longDate(d.date)}</p>
+        <h1 class="hero__title">{headlineOf(briefing)}</h1>
       </div>
-      <div class="hero__marks" aria-hidden="true">
-        <span class="circle"><Icon name="globe" size={24} /></span>
-        <span class={`circle circle--${topStatus(briefing)}`}>{stamp(d.date).slice(5)}</span>
-      </div>
+      <span class={`circle circle--${topStatus(briefing)}`} aria-hidden="true">{stamp(d.date).slice(5)}</span>
     </header>
 
-    <div class="layout">
-      <aside class="meta">
-        <div class="section-label mono">/ Metadata</div>
+    <!-- Metadata: plegada. Una línea con lo esencial; el resto al abrir. -->
+    <details class="meta">
+      <summary>
+        <span class="mono">/ Metadata</span>
+        <span class="meta__line mono">
+          {d.cutoff} · {d.readingMinutes} min · {originalSources(briefing)} citas · {answered}/{d.questions.length} PIR
+          {d.run === 'prueba' && <span class="tag tag--test">prueba</span>}
+        </span>
+        <Icon name="plus" size={12} />
+      </summary>
+      <div class="meta__body">
         <dl>
-          <div class="meta__row"><dt class="mono">Fecha:</dt><dd class="mono">{longDate(d.date)} · {d.cutoff}</dd></div>
-          <div class="meta__row"><dt class="mono">Ventana:</dt><dd class="mono">{d.window}</dd></div>
-          <div class="meta__row">
-            <dt class="mono">Ejecución:</dt>
-            <dd><span class:list={['tag', { 'tag--test': d.run === 'prueba' }]}>{d.run}</span></dd>
-          </div>
-          <div class="meta__row"><dt class="mono">Lectura:</dt><dd class="mono">{d.readingMinutes} min</dd></div>
-          <div class="meta__row">
-            <dt class="mono">Fuentes:</dt>
-            <dd class="mono">{originalSources(briefing)} citas · {d.credits} créditos</dd>
-          </div>
-          <div class="meta__row">
-            <dt class="mono">Caídas:</dt>
-            <dd class="mono">{d.failedSources.length ? d.failedSources.join(', ') : 'ninguna'}</dd>
-          </div>
-          {d.model && <div class="meta__row"><dt class="mono">Modelo:</dt><dd><span class="tag">{d.model}</span></dd></div>}
-          <div class="meta__row">
-            <dt class="mono">Topics:</dt>
-            <dd class="meta__topics" data-topic-list>
-              {d.topics.map((t) => (
-                <a href={`#${t.id}`} data-tab-link={t.id} data-topic={t.id}><Badge status={t.status} compact /><Icon name={t.icon} /><span class="tag">{t.name}</span></a>
-              ))}
-            </dd>
-          </div>
-          <div class="meta__row">
-            <dt class="mono">PIR:</dt>
-            <dd class="mono"><a href="#pir" data-open-pir>{answered}/{d.questions.length} respondidas</a></dd>
-          </div>
-          {hasAnalysis && (
-            <div class="meta__row">
-              <dt class="mono">Análisis:</dt>
-              <dd class="mono"><a href={`/briefings/${briefing.id}/analisis/`}>Cómo se hizo</a></dd>
-            </div>
-          )}
-          <div class="meta__row meta__row--stack">
-            <dt class="mono">Agentes:</dt>
+          <div><dt class="mono">Ventana</dt><dd>{d.window}</dd></div>
+          <div><dt class="mono">Ejecución</dt><dd>{d.run}</dd></div>
+          <div><dt class="mono">Créditos</dt><dd>{d.credits}</dd></div>
+          <div><dt class="mono">Caídas</dt><dd>{d.failedSources.length ? d.failedSources.join(', ') : 'ninguna'}</dd></div>
+          {d.model && <div><dt class="mono">Modelo</dt><dd>{d.model}</dd></div>}
+          {analysis && <div><dt class="mono">Análisis</dt><dd><a href={analysis}>Cómo se hizo</a></dd></div>}
+          <div>
+            <dt class="mono">Agentes</dt>
             <dd class="meta__buttons">
               <button class="pill" type="button" data-copy={`/briefings/${briefing.id}.md`}><Icon name="copy" size={12} /> <span>Copiar para LLM</span></button>
-              <a class="pill" href={`/briefings/${briefing.id}.md`}><Icon name="file" size={12} /> Ver como Markdown</a>
+              <a class="pill" href={`/briefings/${briefing.id}.md`}><Icon name="file" size={12} /> Markdown</a>
             </dd>
           </div>
         </dl>
+        <SettingsPanel topics={d.topics.filter((t) => !t.archived)} label="Topics" />
+      </div>
+    </details>
 
-        <SettingsPanel topics={d.topics.filter((t) => !t.archived)} label="Fig. 1" />
-      </aside>
-
-      <section class="article">
-        <div class="tabs" role="tablist" aria-label="Secciones del briefing" data-topic-list>
-          {tabs.map((t, i) => (
-            <button
-              class="key-button tab"
-              type="button"
-              role="tab"
-              id={`tab-${t.id}`}
-              aria-controls={`panel-${t.id}`}
-              aria-selected={i === 0 ? 'true' : 'false'}
-              tabindex={i === 0 ? 0 : -1}
-              data-tab={t.id}
-              data-name={t.label}
-              data-topic={t.id === 'resumen' ? undefined : t.id}
-              data-key={t.key.toLowerCase()}
-            >
-              [{t.key}] {'icon' in t && t.icon && <Icon name={t.icon} />} {t.label}
-              {'status' in t && t.status && <Badge status={t.status} compact />}
-            </button>
-          ))}
-        </div>
-
-        <!-- Resumen -->
-        <div class="panel" role="tabpanel" id="panel-resumen" aria-labelledby="tab-resumen">
-          <div class="section-label mono"><span>/ Resumen</span><Icon name="expand" size={12} /></div>
+    <article class="report">
+      <!-- 00 Resumen: el texto de un minuto. Cada frase abre sus fuentes. -->
+      <section class="row" id="resumen">
+        <div class="row__label"><div><span class="row__n mono">00</span><span class="mono">Resumen</span></div></div>
+        <div class="row__body">
           <div class="lede">
-            {(d.text?.length ? d.text : [d.lede]).map((p) => <p>{p}</p>)}
-          </div>
-          {d.watch && (
-            <p class="watch"><span class="mono">Vigilar hoy</span> {d.watch}</p>
-          )}
-          {hasBody && (
-            <div class="prose">
-              <Content />
-            </div>
-          )}
-
-          <div class="glance">
-            <div class="section-label mono">/ De un vistazo</div>
-            <ul data-topic-list>
-              {d.topics.map((t) => (
-                <li data-topic={t.id}>
-                  <a href={`#${t.id}`} data-tab-link={t.id}>
-                    <Badge status={t.status} compact />
-                    <span class="glance__name"><Icon name={t.icon} /> {t.name}</span>
-                    <span class="glance__reading">{t.reading ?? '—'}</span>
-                    <span class="glance__chips">
-                      {t.delta === 'NUEVO' ? <span class="chip chip--nuevo">{t.delta}</span> : <span class="chip chip--sin-respuesta">{t.delta}</span>}
-                      {t.confidence && <span class={`chip chip--${t.confidence}`}>Conf. {t.confidence}</span>}
-                    </span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-
-        <!-- Un panel por topic -->
-        {d.topics.map((t) => {
-          const { news, quiet } = splitSections(t);
-          return (
-          <div class="panel" role="tabpanel" id={`panel-${t.id}`} aria-labelledby={`tab-${t.id}`} hidden>
-            <div class="section-label mono">
-              <span class="panel__title"><Icon name={t.icon} /> / {t.name}</span>
-              <span class="panel__chips">
-                {t.confidence && <span class={`chip chip--${t.confidence}`}>Confianza {t.confidence}</span>}
-                <Badge status={t.status} />
-                <button class="hide-topic" type="button" data-hide-topic={t.id}>Ocultar este topic</button>
-              </span>
-            </div>
-
-            <p class="hidden-note" data-hidden-note={t.id} hidden>
-              Has ocultado este topic: sale al final y en gris. <button type="button" data-hide-topic={t.id}>Mostrar este topic</button>
-            </p>
-
-            {news.length === 0 ? (
-              <div class="quiet" data-topic-muted={t.id}>
-                <p class="quiet__title">{t.delta === 'SIN CAMBIOS' ? 'Sin cambios.' : t.delta}</p>
-                <p>No hay hechos nuevos en la ventana {d.window}. El silencio no se interpreta como señal.</p>
-              </div>
-            ) : (
-              news.map((s) => (
-              <article class="topic" id={`sec-${t.id}-${s.key}`} data-topic-muted={t.id}>
-                {(s.headline || s.pir) && (
-                  <h2 class="topic__headline">
-                    {s.pir && <span class="topic__pir">{s.pir} · {s.label ?? s.pir}{s.headline && ' — '}</span>}
-                    {s.headline}
-                  </h2>
-                )}
-                {s.confidenceWhy && (
-                  <p class="topic__conf">
-                    <span class="chip chip--nuevo">{s.delta}</span>
-                    {s.confidence && <span class={`chip chip--${s.confidence}`}>Confianza {s.confidence}</span>}
-                    <span>{s.confidenceWhy}</span>
-                  </p>
-                )}
-
-                {s.context && (
-                  <p class="context"><span class="mono">Contexto</span> {s.context}</p>
-                )}
-                {s.bluf && (
-                  <p class="bluf"><span class="mono">BLUF</span> {s.bluf}</p>
-                )}
-
-                <ol class="points">
-                  {s.points.map((p) => (
-                    <li class={`point point--${p.kind}`}>
-                      <div class="point__meta">
-                        <span class="tag">{kindLabel[p.kind]}</span>
-                        {p.grade && <span class="tag" title="Código Admiralty de la fuente">{p.grade}</span>}
-                        {p.probability && <span class="chip chip--media">{p.probability}</span>}
-                      </div>
-                      <p class="point__text">
-                        {p.text}
-                        {p.ref && <a class="ref" href={`#cite-${t.id}-${s.key}-${p.ref}`} data-cite>[{p.ref}]</a>}
-                      </p>
-                      {p.deadline && <p class="point__note mono">Plazo: {p.deadline}</p>}
-                      {p.confirmedBy.length > 0 && (
-                        <p class="point__note">
-                          <span class="mono">Confirman</span>
-                          {p.confirmedBy.map((o, i) => {
-                            const url = outletUrl(s, o);
-                            return (
-                              <>
-                                {i > 0 && ' · '}
-                                <Outlet name={o} url={url} />
-                              </>
-                            );
-                          })}
-                        </p>
-                      )}
-                      {p.nuance && (
-                        <p class="point__note">
-                          <span class="mono">Matiza</span>
-                          <Outlet name={p.nuance.outlet} url={outletUrl(s, p.nuance.outlet)} />
-                          {p.nuance.note && `: ${p.nuance.note}`}
-                        </p>
-                      )}
-                      {p.kind === 'hecho' && p.confirmedBy.length === 0 && !p.nuance && (
-                        <p class="point__note mono">Sin contraste</p>
-                      )}
-                    </li>
-                  ))}
-                </ol>
-
-                {s.why && (
-                  <div class="why">
-                    <div class="section-label mono">/ Por qué importa</div>
-                    <p>{s.why}</p>
-                  </div>
-                )}
-
-                {(s.sourcesLine || s.gaps) && (
-                  <div class="audit">
-                    {s.sourcesLine && <p class="mono">{s.sourcesLine}</p>}
-                    {s.gaps && <p class="audit__gaps"><span class="mono">Sesgo / gaps</span> {s.gaps}</p>}
-                  </div>
-                )}
-
-                {(s.cites.length > 0 || s.background.length > 0) && (
-                  <details class="cites">
-                    <summary class="mono">
-                      <span>/ Citas y contraste ({s.cites.length})</span>
-                      <Icon name="plus" size={12} />
-                    </summary>
-                    <ol>
-                      {s.cites.map((c) => (
-                        <li id={`cite-${t.id}-${s.key}-${c.n}`}>
-                          <span class="cite__n mono">[{c.n}]</span>
-                          <div>
-                            <p class="cite__main">
-                              <span class="tag"><Outlet name={c.outlet} /></span>
-                              {c.url ? (
-                                <a class="cite__quote" href={c.url} target="_blank" rel="noreferrer">
-                                  <q>{c.quote}</q> <Icon name="external-link" />
-                                </a>
-                              ) : (
-                                <q>{c.quote}</q>
-                              )}
-                            </p>
-                            {c.echoes.length > 0 && (
-                              <ul class="echoes">
-                                {c.echoes.map((e) => (
-                                  <li>
-                                    <span class:list={['chip', e.verb === 'confirma' ? 'chip--alta' : e.verb === 'matiza' ? 'chip--media' : 'chip--sin-respuesta']}>{e.verb}</span>
-                                    <span class="echo__outlet"><Outlet name={e.outlet} /></span>
-                                    {e.url ? (
-                                      <a class="echo__link" href={e.url} target="_blank" rel="noreferrer">
-                                        <q>{e.quote}</q>
-                                        <Icon name="external-link" />
-                                      </a>
-                                    ) : (
-                                      <q>{e.quote}</q>
-                                    )}
-                                    {e.note && <span class="echo__note">— {e.note}</span>}
-                                  </li>
-                                ))}
-                              </ul>
-                            )}
-                          </div>
-                        </li>
-                      ))}
-                    </ol>
-                    {s.background.length > 0 && (
-                      <ul class="background">
-                        {s.background.map((b) => (
-                          <li>
-                            <span class="mono">Contexto · <Outlet name={b.outlet} /> · {b.date}</span>{' '}
-                            {b.url ? (
-                              <a class="echo__link" href={b.url} target="_blank" rel="noreferrer"><q>{b.quote}</q> <Icon name="external-link" /></a>
-                            ) : (
-                              <q>{b.quote}</q>
-                            )}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </details>
-                )}
-                {hasAnalysis && s.pir && (
-                  <p class="topic__analysis mono"><a href={`/briefings/${briefing.id}/analisis/#u-${t.id}-${s.pir}`}>Ver cómo se hizo (análisis de {s.pir})</a></p>
-                )}
-              </article>
-              ))
-            )}
-            {news.length > 0 && quiet.length > 0 && (
-              <p class="quiet-line mono" data-topic-muted={t.id}>
-                Sin novedad: {quiet.map((q) => (q.pir ? `${q.pir} ${q.label ?? ''}`.trim() : t.name)).join(', ')}
+            {lede.map((p) => (
+              <p>
+                {p.map((s, i) => (
+                  <>
+                    {i > 0 && ' '}
+                    {s.why ? <span class="said" data-why={s.why} role="button" tabindex="0">{s.text}</span> : s.text}
+                  </>
+                ))}
               </p>
-            )}
-          </div>
-          );
-        })}
-
-        <!-- PIR: desplegable al final del informe -->
-        <details class="pir" id="pir">
-          <summary data-key="p">
-            <span class="mono">[P] / Preguntas (PIR)<span data-pir-scope></span> · <span data-pir-total>{d.questions.length}</span></span>
-            <span class="pir__counts">
-              <span class="chip chip--respondida"><span data-pir-yes>{answered}</span> respondidas</span>
-              <span class="chip chip--sin-respuesta"><span data-pir-no>{d.questions.length - answered}</span> no respondidas</span>
-              <Icon name="plus" size={12} />
-            </span>
-          </summary>
-
-          <div class="pir__body" data-topic-list>
-            {pirGroups.map((g) => (
-              <section class="pir__group" data-topic={g.topic.id}>
-                <h3 class="pir__topic mono">
-                  <Badge status={g.topic.status} compact />
-                  <a href={`#${g.topic.id}`} data-tab-link={g.topic.id}><Icon name={g.topic.icon} /> {g.topic.name}</a>
-                </h3>
-                <ol>
-                  {g.questions.map((q) => (
-                    <li class="pir__q" data-answered={String(q.answered)} data-state={answerState(q)}>
-                      <span class="tag pir__id">{q.id}</span>
-                      <div>
-                        <p class="pir__question">{q.question}</p>
-                        <p class:list={['pir__answer', { 'is-empty': answerState(q) === 'sin-respuesta' }]}>{q.answer}</p>
-                      </div>
-                      <span class="pir__chips">
-                        <span class={`chip chip--${answerState(q)}`}>{answerLabel[answerState(q)]}</span>
-                      </span>
-                    </li>
-                  ))}
-                </ol>
-              </section>
             ))}
           </div>
-        </details>
+          {d.watch && <p class="watch"><span class="mono">Vigilar hoy</span> {d.watch}</p>}
+          {hasBody && <div class="prose"><Content /></div>}
+        </div>
       </section>
-    </div>
+
+      <!-- Un bloque por topic con novedad. Los ocultos van al final y en gris. -->
+      <div data-topic-list>
+        {withNews.map(({ t, news, quiet: still }, n) => (
+          <section class="row" id={t.id} data-topic={t.id}>
+            <div class="row__label">
+              <div>
+                <span class="row__n mono">{pad(n + 1)}</span>
+                <span class="row__name mono"><Icon name={t.icon} /> {t.name}</span>
+                <Badge status={t.status} />
+                <a class="row__key" href={`#${t.id}`} data-key={String(n + 1)} tabindex="-1" aria-hidden="true"></a>
+              </div>
+            </div>
+            <div class="row__body">
+              {news.map((s) => {
+                const unit = s.pir ? units.get(`${t.id}/${s.pir}`) : undefined;
+                const story = storyOf(s, t.sections);
+                // Una plantilla por punto (el resumen de arriba las usa) y otra por cada grupo de
+                // puntos que comparte una frase.
+                const singles = s.points.flatMap((p, i) => (p.kind === 'sin-juicio' ? [] : [[i]]));
+                const groups = story.paragraphs.flat().map((x) => x.points).filter((g) => g.length > 1);
+                const sets = [...new Map([...singles, ...groups].map((g) => [g.join('-'), g])).values()];
+                const refs = (points: number[]) => [...new Set(points.map((i) => s.points[i]?.ref).filter(Boolean))];
+                // Cada frase con su número en la sección: la plantilla de sus citas lo lleva.
+                const said = story.paragraphs.map((para, k) =>
+                  para.map((x, i) => ({ ...x, n: story.paragraphs.slice(0, k).flat().length + i })),
+                );
+                return (
+                  <div class="sec" id={`sec-${t.id}-${s.key}`}>
+                    <h2 class="sec__title">
+                      {s.pir && <span class="sec__pir mono">{s.pir} · {s.label ?? s.pir}</span>}
+                      {story.title}
+                    </h2>
+
+                    {said.map((para) => (
+                      <p class="say">
+                        {para.map((x, i) => (
+                          <>
+                            {i > 0 && ' '}
+                            <span class:list={['said', x.kind && `said--${x.kind}`]} data-why={saidId(t.id, s, x, x.n)} role="button" tabindex="0">
+                              {x.text}
+                              {x.kind && kindMark[x.kind] && <sup class="mark mono">{kindMark[x.kind]}</sup>}
+                              {refs(x.points).length > 0 && <sup class="fn">{refs(x.points).join(',')}</sup>}
+                            </span>
+                          </>
+                        ))}
+                      </p>
+                    ))}
+
+                    <button class="sec__more mono" type="button" data-why={sectionId(t.id, s)}>
+                      {s.confidence && `Confianza ${s.confidence} · `}{s.cites.length} {s.cites.length === 1 ? 'fuente' : 'fuentes'} →
+                    </button>
+
+                    <Why topic={t} section={s} unit={unit} analysis={analysis} />
+                    {sets.map((g) => <Why topic={t} section={s} unit={unit} points={g} analysis={analysis} />)}
+                    {said.flat().filter((x) => x.quotes.length > 0).map((x) => <Why topic={t} section={s} unit={unit} said={x} analysis={analysis} />)}
+                  </div>
+                );
+              })}
+              {still.length > 0 && (
+                <p class="quiet-line mono">Sin novedad: {still.map((q) => `${q.pir ?? ''} ${q.label ?? ''}`.trim()).join(', ')}</p>
+              )}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      {quiet.length > 0 && (
+        <section class="row row--quiet">
+          <div class="row__label"><div><span class="row__n mono">—</span><span class="mono">Sin novedad</span></div></div>
+          <div class="row__body">
+            <p class="quiet-topics" data-topic-list>
+              {quiet.map(({ t }) => <span data-topic={t.id}><Icon name={t.icon} /> {t.name}</span>)}
+            </p>
+          </div>
+        </section>
+      )}
+
+      <!-- Preguntas: las que tienen respuesta, abiertas; las demás, plegadas. -->
+      <section class="row" id="pir">
+        <div class="row__label"><div><span class="row__n mono">P</span><span class="mono">Preguntas</span><span class="row__sub mono">{answered}/{d.questions.length} con respuesta</span></div></div>
+        <div class="row__body">
+          <ol class="pirs">
+            {pirOpen.map((q) => (
+              <li class="pir">
+                <p class="pir__q"><span class="tag">{q.id}</span> {q.question}</p>
+                <p class="pir__a"><span class={`chip chip--${answerState(q)}`}>{answerLabel[answerState(q)]}</span> {q.answer}</p>
+              </li>
+            ))}
+          </ol>
+          {pirEmpty.length > 0 && (
+            <details class="pir-empty" data-pir-empty>
+              <summary class="mono" data-key="p">[P] Sin respuesta ({pirEmpty.length}) <Icon name="plus" size={12} /></summary>
+              <ol class="pirs">
+                {pirEmpty.map((q) => (
+                  <li class="pir">
+                    <p class="pir__q"><span class="tag">{q.id}</span> {q.question} <span class="pir__topic mono">{topicName.get(q.topic)}</span></p>
+                    <p class="pir__a is-empty">{q.answer}</p>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          )}
+        </div>
+      </section>
+    </article>
   </main>
+
+  <Drawer />
 </Base>
 
 <script>
-  const tabs = [...document.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
-  const ids = tabs.map((t) => t.dataset.tab!);
-  const pir = document.querySelector<HTMLDetailsElement>('#pir')!;
-
-  function select(id: string, focus = false) {
-    if (!ids.includes(id)) return;
-    for (const tab of tabs) {
-      const on = tab.dataset.tab === id;
-      tab.setAttribute('aria-selected', String(on));
-      tab.tabIndex = on ? 0 : -1;
-      document.getElementById(tab.getAttribute('aria-controls')!)!.hidden = !on;
-      if (on && focus) tab.focus();
-    }
-    history.replaceState(null, '', id === 'resumen' ? location.pathname : `#${id}`);
-    scopePirs(id);
-  }
-
-  // En la pestaña de un topic, el desplegable de PIR solo enseña las de ese topic.
-  function scopePirs(id: string) {
-    const all = id === 'resumen';
-    let yes = 0;
-    let total = 0;
-    for (const group of document.querySelectorAll<HTMLElement>('.pir__group')) {
-      group.hidden = !all && group.dataset.topic !== id;
-      if (group.hidden) continue;
-      for (const q of group.querySelectorAll<HTMLElement>('.pir__q')) {
-        total++;
-        if (q.dataset.answered === 'true') yes++;
-      }
-    }
-    const tab = tabs.find((t) => t.dataset.tab === id);
-    document.querySelector('[data-pir-scope]')!.textContent = all ? '' : ` de ${tab?.dataset.name ?? id}`;
-    document.querySelector('[data-pir-total]')!.textContent = String(total);
-    document.querySelector('[data-pir-yes]')!.textContent = String(yes);
-    document.querySelector('[data-pir-no]')!.textContent = String(total - yes);
-    pir.hidden = total === 0;
-  }
-
-  function route() {
-    const id = location.hash.slice(1);
-    if (id === 'pir') {
-      pir.open = true;
-      return;
-    }
-    select(id || 'resumen');
-  }
-
-  for (const tab of tabs) {
-    tab.addEventListener('click', () => select(tab.dataset.tab!));
-    tab.addEventListener('keydown', (e) => {
-      const i = tabs.indexOf(tab);
-      const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-      if (!step) return;
-      e.preventDefault();
-      select(ids[(i + step + ids.length) % ids.length], true);
-    });
-  }
-
-  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-tab-link]')) {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      select(link.dataset.tabLink!);
-      document.querySelector('.tabs')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
-
-  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-open-pir]')) {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      pir.open = true;
-      pir.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  }
-
-  // [n] abre el desplegable de citas y baja a la cita.
-  for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-cite]')) {
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      const target = document.querySelector<HTMLElement>(link.hash)!;
-      target.closest('details')!.open = true;
-      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      target.classList.add('is-flash');
-      setTimeout(() => target.classList.remove('is-flash'), 1200);
-    });
-  }
-
-  pir.addEventListener('toggle', () => {
-    if (pir.open) pir.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-
-  route();
-  window.addEventListener('hashchange', route);
-
-  // Atajos: R y 1-9 para pestañas, P para las PIR, J/K para navegar, Esc al índice.
+  // Atajos: 1-9 van a cada topic, P abre las preguntas sin respuesta, J/K navegan, Esc al índice.
   document.addEventListener('keydown', (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey) return;
     if ((e.target as HTMLElement).closest('input, textarea, [contenteditable]')) return;
@@ -517,6 +268,10 @@ const pirGroups = d.topics
     const target = document.querySelector<HTMLElement>(`[data-key="${key}"]`);
     if (!target) return;
     e.preventDefault();
+    if (target.matches('.row__key')) {
+      document.getElementById(target.getAttribute('href')!.slice(1))!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
     target.click();
   });
 
@@ -551,9 +306,9 @@ const pirGroups = d.topics
     align-items: center;
     gap: 14px;
   }
-
   .topbar__pager {
     display: flex;
+    flex-wrap: wrap;
     gap: 4px;
   }
   .is-off {
@@ -567,49 +322,39 @@ const pirGroups = d.topics
     position: relative;
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
     gap: 24px;
-    margin-top: 32px;
-    padding: 14px 0 18px;
+    margin-top: 40px;
+    padding: 18px 0 22px;
   }
-
   .cross {
     position: absolute;
     font-family: var(--mono);
     font-size: 12px;
     line-height: 1;
-    color: var(--ink);
-    transform: translate(-50%, -50%);
   }
   .cross--tl, .cross--bl { left: 0; transform: translate(-2px, -50%); }
-  .cross--tm, .cross--bm { left: 62%; }
   .cross--tr, .cross--br { right: 0; transform: translate(2px, -50%); }
-  .cross--tl, .cross--tm, .cross--tr { top: 0; }
-  .cross--bl, .cross--bm, .cross--br { top: 100%; }
+  .cross--tl, .cross--tr { top: 0; }
+  .cross--bl, .cross--br { top: 100%; }
 
   .hero__title {
-    max-width: 26ch;
-    margin: 0;
-    font-size: clamp(30px, 4.6vw, 64px);
+    max-width: 24ch;
+    margin: 10px 0 0;
+    font-size: clamp(30px, 4.4vw, 60px);
     font-weight: 560;
-    line-height: 1;
+    line-height: 1.02;
     letter-spacing: -0.045em;
     text-wrap: balance;
   }
   .hero__date {
-    margin: 14px 0 0;
-    font-size: 13px;
+    margin: 0;
     color: var(--inactive);
-  }
-
-  .hero__marks {
-    display: flex;
-    flex: none;
-    gap: 4px;
-    padding-top: 6px;
   }
 
   .circle {
     display: grid;
+    flex: none;
     place-items: center;
     width: 42px;
     height: 42px;
@@ -627,635 +372,336 @@ const pirGroups = d.topics
     color: var(--imp-light-fg);
   }
 
-  /* ---- Rejilla ---- */
-
-  .layout {
-    display: grid;
-    grid-template-columns: var(--side) minmax(0, 1fr);
-    gap: 50px;
-    margin-top: 40px;
-    align-items: start;
-  }
-
-  /* ---- Metadata ---- */
+  /* ---- Metadata plegada ---- */
 
   .meta {
-    position: sticky;
-    top: var(--gutter);
-    max-height: calc(100vh - 2 * var(--gutter));
-    overflow-y: auto;
-    scrollbar-width: none;
-  }
-
-  .meta dl {
-    margin: 0;
-  }
-
-  .meta__row {
-    display: grid;
-    grid-template-columns: 112px 1fr;
-    gap: 8px;
-    padding: 9px 0;
+    border-top: 1px solid var(--ink);
     border-bottom: 1px solid var(--border-faint);
   }
-  .meta__row--stack {
-    grid-template-columns: 1fr;
-    border-bottom: 0;
+  .meta summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 32px;
+    list-style: none;
+    cursor: pointer;
+  }
+  .meta summary::-webkit-details-marker {
+    display: none;
+  }
+  .meta__line {
+    flex: 1;
+    color: var(--inactive);
+  }
+  .meta summary .icon {
+    transition: transform 0.2s;
+  }
+  .meta[open] summary .icon {
+    transform: rotate(45deg);
+  }
+  .meta summary:hover .meta__line {
+    color: var(--ink);
   }
 
-  .meta dt,
+  .meta__body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 40px;
+    padding: 8px 0 20px;
+  }
+  .meta dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 0 24px;
+    margin: 0;
+    align-content: start;
+  }
+  .meta dl > div {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 8px;
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border-faint);
+  }
+  .meta dt {
+    padding-top: 2px;
+    color: var(--inactive);
+  }
   .meta dd {
     margin: 0;
   }
-
-  .meta dd a {
-    text-underline-offset: 3px;
-  }
-
-  .meta__topics {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 3px;
-  }
-  .meta__topics a {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    text-decoration: none;
-  }
-
   .meta__buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 4px;
   }
-  .meta__buttons .pill {
-    flex: 1 1 auto;
-    font-size: 12px;
+  .meta :global(.window) {
+    margin: 0;
   }
-
   .tag--test {
+    margin-left: 6px;
     background: var(--conf-media-bg);
     color: var(--conf-media-fg);
     border-color: transparent;
   }
 
-  /* ---- Pestañas ---- */
+  /* ---- Informe: filas etiqueta | texto ---- */
 
-  .tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px;
-    margin-bottom: 18px;
+  .report {
+    margin-top: 48px;
+  }
+  .row {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 680px);
+    gap: 56px;
+    padding: 36px 0;
+    border-top: 1px solid var(--border-faint);
     scroll-margin-top: 12px;
   }
-
-  .tab :global(.badge) {
-    margin-left: 2px;
+  .report > .row:first-child {
+    padding-top: 0;
+    border-top: 0;
   }
-
-  /* ---- Paneles ---- */
-
-  .panel > .section-label {
-    margin-bottom: 18px;
+  .row__label > div {
+    position: sticky;
+    top: 24px;
+    display: grid;
+    justify-items: start;
+    gap: 6px;
   }
-
-  .hide-topic,
-  .hidden-note button {
-    height: 17px;
-    padding: 0 6px;
-    font: 10px/1 var(--mono);
-    text-transform: uppercase;
+  .row__n,
+  .row__sub {
     color: var(--inactive);
-    background: transparent;
-    border: 1px solid var(--border-light);
-    border-radius: 2px;
-    cursor: pointer;
   }
-  .hide-topic:hover,
-  .hidden-note button:hover {
-    color: var(--ink);
-    border-color: var(--ink);
-  }
-
-  .hidden-note {
-    display: flex;
-    flex-wrap: wrap;
+  .row__name {
+    display: inline-flex;
     align-items: center;
-    gap: 8px;
-    margin: -6px 0 16px;
-    font-size: 13px;
-    color: var(--inactive);
+    gap: 6px;
   }
-  .hidden-note[hidden] {
+  .row__key {
     display: none;
   }
 
-  .panel__chips {
-    display: inline-flex;
-    gap: 4px;
+  /* Frase con fuentes: se marca al pasar y queda marcada con el drawer abierto. */
+  .said {
+    cursor: pointer;
+    border-radius: 2px;
+    transition: background 0.15s;
+  }
+  .said:hover,
+  .said:focus-visible {
+    background: color-mix(in srgb, var(--mark) 55%, transparent);
+    outline: none;
+  }
+  .said.is-active {
+    background: var(--mark);
   }
 
-  /* El informe en prosa: se lee en un minuto. */
   .lede {
-    max-width: 680px;
-    margin: 0 0 18px;
-    font-size: clamp(18px, 1.6vw, 21px);
-    line-height: 1.45;
+    font-size: clamp(19px, 1.7vw, 22px);
+    line-height: 1.5;
+    letter-spacing: -0.01em;
   }
   .lede p {
-    margin: 0 0 12px;
+    margin: 0 0 14px;
+  }
+  .lede .said {
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 5px;
+    text-decoration-thickness: 1px;
   }
 
   .watch {
-    margin: 0 0 8px;
+    margin: 10px 0 0;
     font-size: 15px;
   }
   .watch .mono {
     margin-right: 8px;
+    color: var(--inactive);
   }
 
   .prose {
-    max-width: 610px;
+    margin-top: 24px;
     font-size: 17px;
-    line-height: 1.45;
+    line-height: 1.5;
   }
   .prose :global(p) {
     margin: 0 0 1.1em;
   }
-  .prose :global(h2) {
-    margin: 1.6em 0 0.5em;
-    font-size: clamp(30px, 3.4vw, 44px);
-    font-weight: 500;
-    line-height: 1.05;
-    letter-spacing: -0.04em;
-  }
-  .prose :global(strong) {
-    font-weight: 500;
-    background: linear-gradient(transparent 60%, var(--mark) 60%);
-  }
 
-  .glance {
-    margin-top: 40px;
-    max-width: 980px;
-  }
-  .glance ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .glance li {
-    border-bottom: 1px solid var(--border-faint);
-  }
-  .glance a {
-    display: grid;
-    grid-template-columns: 13px 220px 1fr auto;
-    gap: 14px;
-    align-items: center;
-    min-height: 44px;
-    text-decoration: none;
-  }
-  .glance a:hover .glance__reading {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .glance__name {
-    font-family: var(--mono);
-    font-size: 11px;
-    text-transform: uppercase;
-  }
-  .glance__reading {
-    font-size: 17px;
-    letter-spacing: -0.01em;
-  }
-  .glance__chips {
-    display: inline-flex;
-    gap: 4px;
-  }
+  /* ---- Una sección (una PIR) ---- */
 
-  /* ---- Topic ---- */
-
-  .topic {
-    max-width: 680px;
+  .sec + .sec {
+    margin-top: 48px;
   }
-
-  .topic__headline {
-    max-width: 760px;
-    margin: 0 0 14px;
-    font-size: clamp(30px, 3.4vw, 44px);
-    font-weight: 500;
-    line-height: 1.05;
-    letter-spacing: -0.04em;
-  }
-
-  .topic__pir {
-    font-family: var(--mono);
-    font-size: 0.45em;
-    font-weight: 500;
-    letter-spacing: 0;
-    text-transform: uppercase;
-    vertical-align: 0.35em;
-    color: var(--inactive);
-  }
-  .topic + .topic {
-    margin-top: 56px;
-    padding-top: 32px;
-    border-top: 1px solid var(--border-light);
-  }
-  .topic__analysis {
-    margin: 22px 0 0;
-    font-size: 12px;
-  }
-  .quiet-line {
-    margin: 40px 0 0;
-    font-size: 12px;
-    color: var(--inactive);
-  }
-
-  .topic__conf {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 4px 6px;
-    margin: 0 0 22px;
-    font-size: 13px;
-    color: var(--inactive);
-  }
-
-  .context,
-  .bluf {
+  .sec__title {
     margin: 0 0 16px;
-    font-size: 16px;
-    line-height: 1.45;
+    font-size: clamp(22px, 2vw, 28px);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
   }
-  .context {
-    padding: 12px 14px;
-    background: var(--button);
-    border-left: 2px solid var(--ink);
+  .sec__pir {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--inactive);
+    letter-spacing: 0;
   }
-  .bluf {
+
+  .say {
+    margin: 0 0 14px;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+  .say:first-of-type {
     font-size: 19px;
-    line-height: 1.35;
-    letter-spacing: -0.01em;
+    line-height: 1.5;
   }
-  .context .mono,
-  .bluf .mono {
-    margin-right: 8px;
+  /* Un juicio o una asunción: no es un hecho y lo dice. */
+  .said--juicio,
+  .said--asuncion {
+    font-style: italic;
   }
-
-  .points {
-    margin: 24px 0 0;
-    padding: 0;
-    list-style: none;
-    counter-reset: point;
-  }
-  .point {
-    position: relative;
-    padding: 0 0 22px 34px;
-    counter-increment: point;
-  }
-  .point::before {
-    content: counter(point, decimal-leading-zero);
-    position: absolute;
-    left: 0;
-    top: 2px;
-    font-family: var(--mono);
-    font-size: 11px;
-  }
-  .point__meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 4px;
-  }
-  .point__text {
-    margin: 8px 0 6px;
-    font-size: 17px;
-    line-height: 1.45;
-  }
-  .point--sin-juicio .point__text,
-  .point--asuncion .point__text {
-    color: var(--inactive);
-  }
-  .point__note {
-    margin: 2px 0 0;
-    font-size: 14px;
-    color: var(--inactive);
-  }
-  .point__note .mono {
-    margin-right: 6px;
-    color: var(--ink);
-  }
-
-  .ref {
+  .mark {
     margin-left: 4px;
-    font-family: var(--mono);
-    font-size: 11px;
-    vertical-align: super;
-    text-decoration: none;
-  }
-  .ref:hover {
-    text-decoration: underline;
-  }
-
-  .why {
-    margin-top: 12px;
-  }
-  .why p {
-    margin: 12px 0 0;
-    font-size: 17px;
-    line-height: 1.45;
-  }
-
-  .audit {
-    margin-top: 28px;
-  }
-  .audit p {
-    margin: 0 0 8px;
-  }
-  .audit .mono {
-    font-size: 10px;
+    font-size: 9px;
+    font-style: normal;
+    line-height: 0;
     color: var(--inactive);
   }
-  .audit__gaps {
-    padding: 10px 12px;
-    font-size: 14px;
-    background: var(--conf-media-bg);
-    color: var(--conf-media-fg);
-  }
-  .audit__gaps .mono {
-    margin-right: 6px;
-    color: inherit;
+
+  .fn {
+    margin-left: 2px;
+    font-family: var(--mono);
+    font-size: 10px;
+    line-height: 0;
+    color: var(--inactive);
   }
 
-  /* Citas */
-
-  .cites {
-    margin-top: 28px;
-  }
-  .cites summary,
-  .pir summary {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    list-style: none;
+  .sec__more {
+    margin-top: 2px;
+    padding: 0;
+    color: var(--inactive);
+    background: none;
+    border: 0;
     cursor: pointer;
   }
-  .cites summary::-webkit-details-marker,
-  .pir summary::-webkit-details-marker {
-    display: none;
-  }
-  .cites summary {
-    height: 28px;
-    border-bottom: 1px solid var(--ink);
-  }
-  .cites summary .icon,
-  .pir summary .icon {
-    transition: transform 0.2s;
-  }
-  .cites[open] summary .icon,
-  .pir[open] summary .icon {
-    transform: rotate(45deg);
+  .sec__more:hover,
+  .sec__more.is-active {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
-  .cites ol {
-    margin: 14px 0 0;
-    padding: 0;
-    list-style: none;
+  .quiet-line {
+    margin: 36px 0 0;
+    color: var(--inactive);
   }
-  .cites ol > li {
-    display: grid;
-    grid-template-columns: 30px 1fr;
-    padding: 8px 0;
-    border-bottom: 1px solid var(--border-faint);
-    transition: background 0.3s;
-  }
-  .cites ol > li.is-flash {
-    background: var(--mark);
-  }
-  .cite__n {
-    padding-top: 2px;
-  }
-  .cite__main {
-    margin: 0;
+
+  .quiet-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 0 0 8px;
     font-size: 15px;
   }
-  .cite__quote {
-    text-decoration: none;
-  }
-  .cite__quote q {
-    text-decoration: underline;
-    text-decoration-color: var(--border-light);
-    text-underline-offset: 3px;
-  }
-  .cite__quote:hover q {
-    text-decoration-color: var(--ink);
-  }
-  .cite__quote .icon {
-    color: var(--inactive);
-  }
-  .cite__quote:hover .icon {
-    color: var(--ink);
-  }
-
-  .cite__main .tag {
-    margin-right: 6px;
-    text-decoration: none;
-  }
-  .cite__main a.tag:hover {
-    background: var(--ink);
-    color: var(--ink-invert);
-  }
-  .echoes,
-  .background {
-    margin: 6px 0 0;
-    padding: 0;
-    list-style: none;
-  }
-  .echoes li,
-  .background li {
-    padding: 3px 0;
-    font-size: 13px;
-    color: var(--inactive);
-  }
-  .echoes .chip {
-    margin-right: 6px;
-  }
-  .outlet-link {
-    color: inherit;
-    text-decoration: underline;
-    text-decoration-color: var(--border-light);
-    text-underline-offset: 3px;
-  }
-  .outlet-link:hover {
-    color: var(--ink);
-    text-decoration-color: var(--ink);
-  }
-
-  .echo__link {
-    color: inherit;
-    text-decoration: none;
-  }
-  .echo__link q {
-    text-decoration: underline;
-    text-decoration-color: var(--border-light);
-    text-underline-offset: 3px;
-  }
-  .echo__link:hover q {
-    color: var(--ink);
-    text-decoration-color: var(--ink);
-  }
-  .echo__link .icon {
-    margin-left: 2px;
-  }
-
-  .echo__outlet {
-    margin-right: 6px;
-    color: var(--ink);
-  }
-  .background {
-    margin-top: 12px;
-  }
-  .background .mono {
-    margin-right: 6px;
-    font-size: 10px;
-    color: var(--ink);
-  }
-
-  .quiet {
-    max-width: 610px;
-    padding: 28px 24px;
-    border: 1px dashed var(--border-light);
-    color: var(--inactive);
-  }
-  .quiet p {
-    margin: 0;
-  }
-  .quiet__title {
-    margin-bottom: 6px !important;
-    font-size: 30px;
-    font-weight: 500;
-    letter-spacing: -0.035em;
-    color: var(--ink);
-  }
-
-  /* ---- PIR ---- */
-
-  .pir {
-    margin-top: 72px;
-    border-top: 1px solid var(--ink);
-    border-bottom: 1px solid var(--ink);
-    scroll-margin-top: 12px;
-  }
-  .pir summary {
-    min-height: 47px;
-    flex-wrap: wrap;
-  }
-  .pir summary:hover .mono {
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-  .pir__counts {
+  .quiet-topics span {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
-  }
-  .pir__counts .icon {
-    margin-left: 8px;
+    gap: 6px;
   }
 
-  .pir__body {
-    padding-bottom: 12px;
-  }
-  .pir__group {
-    margin-top: 24px;
-  }
-  .pir__topic {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 0 0 4px;
-    padding-bottom: 6px;
-    font-weight: 400;
-    border-bottom: 1px solid var(--border-light);
-  }
-  .pir__topic a {
-    text-decoration: none;
-  }
-  .pir__topic a:hover {
-    text-decoration: underline;
-  }
-  .pir__group ol {
+  /* ---- Preguntas ---- */
+
+  .pirs {
+    display: grid;
+    gap: 18px;
     margin: 0;
     padding: 0;
     list-style: none;
   }
-  .pir__q {
-    display: grid;
-    grid-template-columns: 44px minmax(0, 1fr) auto;
-    gap: 14px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--border-faint);
-  }
-  .pir__id {
-    align-self: start;
-    justify-self: start;
-  }
-  .pir__question {
-    margin: 0 0 4px;
-    font-size: 17px;
-    line-height: 1.3;
-    letter-spacing: -0.01em;
-  }
-  .pir__answer {
+  .pir p {
     margin: 0;
-    font-size: 15px;
-    line-height: 1.4;
   }
-  .pir__answer.is-empty {
+  .pir__q {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+  .pir__q .tag {
+    margin-right: 4px;
+  }
+  .pir__a {
+    margin-top: 6px !important;
+    font-size: 15px;
+    line-height: 1.45;
     color: var(--inactive);
   }
-  .pir__chips {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    align-content: start;
-    gap: 4px;
+  .pir__a .chip {
+    margin-right: 4px;
+  }
+  .pir__topic {
+    margin-left: 4px;
+    color: var(--inactive);
+  }
+  .pir-empty {
+    margin-top: 28px;
+  }
+  .pir-empty summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    cursor: pointer;
+    color: var(--inactive);
+  }
+  .pir-empty summary::-webkit-details-marker {
+    display: none;
+  }
+  .pir-empty summary:hover {
+    color: var(--ink);
+  }
+  .pir-empty[open] summary .icon {
+    transform: rotate(45deg);
+  }
+  .pir-empty .pirs {
+    margin-top: 16px;
+  }
+
+  /* Con el drawer abierto en escritorio, el texto deja sitio. */
+  @media (min-width: 1300px) {
+    :global(html.has-drawer) .page {
+      padding-right: 460px;
+    }
   }
 
   @media (max-width: 900px) {
-    .layout {
+    .row {
       grid-template-columns: minmax(0, 1fr);
-      gap: 36px;
+      gap: 12px;
+      padding: 28px 0;
     }
-    .meta {
+    .row__label > div {
       position: static;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
     }
-    .hero__marks,
-    .cross--tm,
-    .cross--bm {
+    .meta__body {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .meta :global(.settings-panel) {
       display: none;
     }
     .hero__title {
-      font-size: 28px;
+      font-size: 30px;
       overflow-wrap: anywhere;
     }
-    .glance a {
-      grid-template-columns: 13px 1fr auto;
-      gap: 4px 10px;
-      padding: 8px 0;
-    }
-    .glance__reading {
-      grid-column: 2 / -1;
-      grid-row: 2;
-    }
-    .pir__q {
-      grid-template-columns: 40px minmax(0, 1fr);
-    }
-    .pir__chips {
-      grid-column: 2;
-      justify-content: flex-start;
+    .circle {
+      display: none;
     }
     .topbar__pager .key-button {
       font-size: 10px;

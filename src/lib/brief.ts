@@ -175,9 +175,13 @@ export const statusLabel: Record<Status, string> = {
 
 export type AnswerState = NonNullable<Answer['state']>;
 
-// Estado de una respuesta. Sin `state` (informes v1), solo hay dos.
-export const answerState = (q: Pick<Answer, 'answered' | 'state'>): AnswerState =>
-  q.state ?? (q.answered ? 'respondida' : 'sin-respuesta');
+// Respuesta vacía que el worker escribe cuando no hay nada.
+const noAnswer = 'Nada en la ventana.';
+
+// Estado de una respuesta. Sin `state` (informes hasta el 9 de diciembre de 2026) hay que
+// deducirlo: entonces `answered: false` también marcaba las respuestas a medias, que sí traen texto.
+export const answerState = (q: Pick<Answer, 'answered' | 'state' | 'answer'>): AnswerState =>
+  q.state ?? (q.answered ? 'respondida' : q.answer.trim() && q.answer.trim() !== noAnswer ? 'parcial' : 'sin-respuesta');
 
 export const answerLabel: Record<AnswerState, string> = {
   respondida: 'Respondida',

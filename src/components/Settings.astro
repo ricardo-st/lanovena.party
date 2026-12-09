@@ -10,12 +10,14 @@ import TopicToggles from './TopicToggles.astro';
 
 interface Props {
   topics: { id: string; name: string; icon: string }[];
+  // Sin panel en el sidebar: el botón sale también en escritorio.
+  always?: boolean;
 }
 
-const { topics } = Astro.props;
+const { topics, always = false } = Astro.props;
 ---
 
-<button class="key-button settings-open" type="button" data-open-settings>[C] Configurar</button>
+<button class:list={['key-button', 'settings-open', { 'settings-open--always': always }]} type="button" data-open-settings>[C] Configurar</button>
 
 <dialog class="settings" aria-labelledby="settings-title">
   <div class="settings__bar mono">
@@ -27,7 +29,6 @@ const { topics } = Astro.props;
   </div>
   <div class="settings__body">
     <div class="section-label mono">/ Topics visibles</div>
-    <p class="settings__hint">Los topics que ocultes salen al final y en gris. Se guarda en este navegador.</p>
     <TopicToggles topics={topics} />
     <div class="settings__actions">
       <button class="pill" type="button" data-show-all>Mostrar todos</button>
@@ -143,7 +144,7 @@ const { topics } = Astro.props;
 
 <style>
   @media (min-width: 901px) {
-    .settings-open {
+    .settings-open:not(.settings-open--always) {
       display: none;
     }
   }
@@ -189,12 +190,6 @@ const { topics } = Astro.props;
     padding: 12px 14px 14px;
     background: var(--bg);
     border: 1px solid var(--ink);
-  }
-
-  .settings__hint {
-    margin: 10px 0 8px;
-    font-size: 13px;
-    color: var(--inactive);
   }
 
   .settings__actions {
