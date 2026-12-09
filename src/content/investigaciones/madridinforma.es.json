@@ -3,7 +3,7 @@
   "status": "revisar",
   "vettedAt": "2026-12-09",
   "vettedBy": "modelo",
-  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "reasoning": "Madridinforma se presenta como un diario digital madrileño (E1, E2), pero no hay ninguna prueba externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E3). El aviso legal (E2) tampoco identifica propietario ni equipo editorial concreto. La estructura del sitio —secciones muy genéricas tipo SEO (trámites, empleo, becas, BOE)— recuerda a una granja de contenido o agregador, aunque no hay pruebas firmes para confirmarlo. Sin verificación externa alguna y con indicios de posible agregación SEO, no puede aprobarse; la falta de datos impide vetar con certeza. Se clasifica como 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -17,14 +17,14 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://madridinforma.es/aviso-legal/",
       "own": true,
-      "text": "Saltar al contenido Menú Actualidad Tiempo AEMET Ciencia Deportes Alimentación Empleo Formación Prestaciones Hacienda SEPE IMSERSO Pensiones Seguridad Social Trámites Becas BOCM BOE Cita Previa Renta Motor DGT ÚLTIMAS NOTICIAS Cómo solicitar las ayudas de hasta 3.000 euros para cambiar las ventanas de casa en la Comunidad de Madrid Fecha de publicación: 9 de diciembre de 2026 a las 10:22 Metro de Madrid refuerza desde este miércoles 6 líneas con hasta un 39 % más de trenes Fecha de publicación: 9 de diciembre de 2026 a las 08:16 AEMET alerta del frío en Madrid este miércoles con temperaturas bajo cero en varios municipios Fecha de publicación: 9 de diciembre de 2026 a las 07:31 Cobras una pensión y alquilas un piso en Madrid: el complemento de la Seguridad Social que puedes perder Fecha de…"
+      "text": "Saltar al contenido Menú Actualidad Tiempo AEMET Ciencia Deportes Alimentación Empleo Formación Prestaciones Hacienda SEPE IMSERSO Pensiones Seguridad Social Trámites Becas BOCM BOE Cita Previa Renta Motor DGT ÚLTIMAS NOTICIAS RTVE sorprende con los 3 elegidos para dar las Campanadas desde la Puerta del Sol Fecha de publicación: 9 de diciembre de 2026 a las 17:02 Tetuán abre este miércoles las inscripciones para sus colonias gratuitas de Navidad Fecha de publicación: 9 de diciembre de 2026 a las 15:31 Móstoles ofrece 8 días de cuidado infantil gratuito en Navidad y ya se pueden solicitar las plazas Fecha de publicación: 9 de diciembre de 2026 a las 14:02 Aviso a las familias de Madrid: 3 becas educativas que deben revisar antes de que acabe diciembre Fecha de publicación: 9 de diciembre de…"
     },
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22madridinforma.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22madridinforma.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "El Supremo desmonta el falso autónomo de la carne: si solo pone el cuchillo, es trabajador - Madridinforma (Madridinforma) | El negocio del clickbait: cuando las noticias falsas ganan audiencia y dinero - Madridinforma (Madridinforma) | Porsche instalará un sonido de V8 falso en el nuevo Cayenne eléctrico: ¿estupidez o estrategia? - Madridinforma (Madridinforma) | Sorpresa por el despido de una peluquera que seguía las órdenes y turnos del centro como una empleada más - Madridinforma (Madridinforma) | Día de las Bibliotecas en Madrid: talleres, cuentacuentos y marionetas gratis el 24 y 25 de octubre - Madridinforma (Madridinforma)"
+      "text": "Sin resultados."
     }
   ],
   "failures": [

@@ -22,9 +22,9 @@
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22mnews.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22mnews.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "Caso Loan: detuvieron por falso testimonio a un testigo clave que trasladó a Laudelina a declarar la versión del accidente - Mnews (Mnews) | 'Yo nunca tuve un bebé': la increíble mentira de los meses de engaño, el falso robo en Ciudad y un operativo millonario en la mira - Mnews (Mnews) | La Justicia de San Juan investiga una red de difusión de fotos íntimas de mujeres en Telegram: hay más de 50 denunciantes - Mnews (Mnews) | Balotaje: Lula y Flávio Bolsonaro se enfrentan en el último debate televisivo en TV Globo - Mnews (Mnews) | El Gobierno desmintió los rumores sobre exigencias protocolares y exclusiones políticas de cara a la visita del papa León XIV - Mnews (Mnews)"
+      "text": "Sin resultados."
     }
   ],
   "failures": [

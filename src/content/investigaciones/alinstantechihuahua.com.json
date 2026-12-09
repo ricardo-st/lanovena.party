@@ -22,9 +22,9 @@
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22alinstantechihuahua.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22alinstantechihuahua.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "“Es categóricamente falso”: Chihuahua exige a The New York Times corregir reportaje que vincula campaña de Maru Campos con el crimen - Al Instante Chihuahua.com (Al Instante Chihuahua.com) | “Es completamente falso”: Maru niega señalamientos de presunto financiamiento ilícito de Zuany a su campaña - Al Instante Chihuahua.com (Al Instante Chihuahua.com) | El Universal desmiente publicación apócrifa y emprende acciones legales por uso indebido de su marca - Al Instante Chihuahua.com (Al Instante Chihuahua.com) | Descarta FGE investigación contra el INE en Chihuahua; ofrece colaborar con la FGR - Al Instante Chihuahua.com (Al Instante Chihuahua.com) | Denuncia Juan Carlos Loera aislamiento político y cerco burocrático - Al Instante Chihuahua.com (Al Instante Chihuahua.com)"
+      "text": "Sin resultados."
     }
   ],
   "failures": [

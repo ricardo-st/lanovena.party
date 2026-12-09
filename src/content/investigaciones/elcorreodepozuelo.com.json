@@ -3,7 +3,7 @@
   "status": "revisar",
   "vettedAt": "2026-12-08",
   "vettedBy": "modelo",
-  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "reasoning": "E2 muestra que el medio se presenta como un periódico digital local de Pozuelo de Alarcón, dirigido por una sola persona (Anacleto Rodríguez) bajo un seudónimo. No hay prueba externa (Wikipedia, Wikidata ni verificadores) que confirme su identidad editorial ni fiabilidad; E3 confirma ausencia total de resultados en verificadores. La falta de página legal agrava la opacidad sobre el propietario y la estructura editorial. Sin embargo, tampoco hay indicios claros de granja de contenido o desinformación deliberada. Al faltar pruebas externas que sostengan la aprobación, el veredicto es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -22,9 +22,9 @@
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22elcorreodepozuelo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22elcorreodepozuelo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "¿VERDADERO O FALSO?: Puntualizaciones sobre la reunión de la alcaldesa de Pozuelo de Alarcón Paloma Tejero con los vecinos de la Avda de Europa afectados por el Recinto Ferial - El Correo de Pozuelo (El Correo de Pozuelo) | Isabel Díaz Ayuso pide al PP \"no dar pasos en falso\" en la búsqueda de apoyos para una moción de censura: \"Dudo que algún socio vaya a romper la baraja\" - El Correo de Pozuelo (El Correo de Pozuelo) | La Justicia obliga a la sectaria e irreconocible RTVE a rectificar una noticia del programa de Javier Ruiz “Mañaneros” tras la publicación de un bulo sobre la Comunidad de Madrid - El Correo de Pozuelo (El Correo de Pozuelo) | El inefable ministro Óscar Puente denuncia el colapso del metro de Madrid con una foto del de París en su perfil de X y, cobardemente, borra el mens…"
+      "text": "Sin resultados."
     }
   ],
   "failures": [

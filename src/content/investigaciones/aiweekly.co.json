@@ -3,7 +3,7 @@
   "status": "revisar",
   "vettedAt": "2026-12-08",
   "vettedBy": "modelo",
-  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "reasoning": "No se ha podido obtener la página legal ni datos RDAP del dominio, por lo que se desconoce el propietario y la redacción. E1 muestra un sitio de agregación/ranking de noticias de IA, pero sin información sobre quién lo opera ni cuál es su equipo editorial. No hay verificaciones externas (E2) y no existe entrada en Wikipedia o Wikidata que respalde su fiabilidad. La ausencia de página legal, propietario identificable y respaldo externo impide aprobarlo; se deriva a revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -15,7 +15,7 @@
     {
       "id": "E2",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22aiweekly.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22aiweekly.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
     }

@@ -29,9 +29,9 @@
     {
       "id": "E4",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22mezha.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22mezha.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "Elecciones presidenciales: Francia se prepara para ciberataques y operaciones de desinformación - Mezha.net (Mezha.net) | El despeje falso de Bremen High School encabeza el resumen deportivo del lunes - Mezha.net (Mezha.net) | El presidente de Colombia califica de «falso» un reportaje de The New York Times sobre una operación de EE. UU. - Mezha.net (Mezha.net) | Zelenski está buscado y Ucrania es parte de Rusia: cómo los rusos usaron GTA 6 para difundir noticias falsas - Mezha.net (Mezha.net) | Oleksii Honcharenko pide a los investigadores que examinen el testimonio de un general de la SBU - Mezha.net (Mezha.net)"
+      "text": "UE kier sanciona companianan cu usa flota ruso cu registro falso cu bandera di Aruba - NoticiaCla (NoticiaCla)"
     }
   ],
   "failures": [

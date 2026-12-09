@@ -1,6 +1,6 @@
 domain: a2ztaxcorp.net
 name: 'A2Z Taxcorp LLP'
-status: revisar
+status: vetado
 kind: empresa
 language: en
 orientation: n/a
@@ -11,5 +11,5 @@ reasons:
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/a2ztaxcorp.net' }
   - { label: 'Página principal', url: 'https://a2ztaxcorp.net/' }
-vettedAt: 2026-12-08
-vettedBy: modelo
+vettedAt: 2026-12-09
+vettedBy: humano

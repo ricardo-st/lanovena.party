@@ -3,7 +3,7 @@
   "status": "vetado",
   "vettedAt": "2026-12-08",
   "vettedBy": "modelo",
-  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "reasoning": "No hay prueba externa (Wikipedia, Wikidata o verificadores) que respalde la fiabilidad del medio. El aviso legal (E3) no identifica propietario ni redacción, solo describe la finalidad de la web como agenda de conciertos. La estructura con emojis, navegación SEO y listado masivo de fechas futuras sugiere un agregador/granja de contenido optimizada para buscadores. Sin verificaciones externas y sin identidad editorial identificable, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -29,9 +29,9 @@
     {
       "id": "E4",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22conciertospormadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22conciertospormadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
-      "text": "Ocean Colour Scene en La Riviera – Madrid 2026 – Crónica y fotos del concierto - Conciertos por Madrid (Conciertos por Madrid)"
+      "text": "Sin resultados."
     }
   ],
   "failures": []

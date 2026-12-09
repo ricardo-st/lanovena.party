@@ -1,9 +1,9 @@
 {
   "domain": "a2ztaxcorp.net",
-  "status": "revisar",
-  "vettedAt": "2026-12-08",
-  "vettedBy": "modelo",
-  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "status": "vetado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "humano",
+  "reasoning": "El RDAP (E1) muestra un registro muy reciente (diciembre 2024). La página principal (E2) presenta contenido confuso y desordenado, sin estructura editorial clara, con restos de texto que parecen copiados o generados. No hay verificaciones externas (E3), no se encontró página legal, no consta propietario ni redacción identificable. Se trata de una web sin criterio editorial aparente, posiblemente granja de contenido SEO. Veredicto: vetado.",
   "evidence": [
     {
       "id": "E1",
@@ -17,12 +17,12 @@
       "label": "Página principal",
       "url": "https://a2ztaxcorp.net/",
       "own": true,
-      "text": "título: A2Z Taxcorp LLP; og:site_name: A2ztaccorp; descripción: 02 / CUSTOMS \u0026 TRADECustoms \u0026 Foreign TradeCustoms valuation, trade agreements, export incentives, DGFT matters and support during departmental"
+      "text": "título: A2Z Taxcorp LLP; og:site_name: A2ztaccorp; descripción: 02 / CUSTOMS & TRADECustoms & Foreign TradeCustoms valuation, trade agreements, export incentives, DGFT matters and support during departmental"
     },
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22a2ztaxcorp.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22a2ztaxcorp.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
     }
