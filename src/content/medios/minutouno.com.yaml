@@ -1,0 +1,21 @@
+domain: minutouno.com
+name: 'Minuto Uno'
+status: aprobado
+kind: digital
+country: AR
+language: es
+owner: 'Grupo Indalo'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como portal de noticias argentino (publicación periódica) con web oficial en este dominio.'
+  - 'Propietario identificado: fundado por Gelblung, vendido al Grupo Indalo; redacción referenciada.'
+  - 'Verificadores no lo señalan como medio falso; aparece como fuente legítima en Google News.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/minutouno.com' }
+  - { label: 'Página principal', url: 'https://www.minutouno.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Minutouno.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q21499733' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22minutouno.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

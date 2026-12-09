@@ -1,0 +1,14 @@
+domain: arnoticias.com.mx
+name: 'ArNoticias'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin pruebas externas (RDAP, verificadores, Wikipedia) que identifiquen propietario ni redacción.'
+  - 'El sitio no responde; no se puede verificar actividad editorial real.'
+evidence: []
+vettedAt: 2026-12-09
+vettedBy: modelo

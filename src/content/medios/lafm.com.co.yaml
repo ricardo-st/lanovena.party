@@ -1,0 +1,19 @@
+domain: lafm.com.co
+name: 'La FM'
+status: aprobado
+kind: radio
+country: CO
+language: es
+owner: 'RCN Radio'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican La FM como emisora de radio colombiana, propiedad de RCN Radio, con web oficial en este dominio.'
+  - 'Los resultados de verificadores no señalan al medio por desinformación; los titulares encontrados son sobre otros actores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lafm.com.co/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_FM' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2840179' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lafm.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

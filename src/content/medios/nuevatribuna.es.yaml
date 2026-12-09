@@ -1,0 +1,17 @@
+domain: nuevatribuna.es
+name: 'Nueva Tribuna'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: cen-izq
+admiralty: D
+reasons:
+  - 'Wikidata lo identifica como medio de comunicación digital desde 2008, pero un verificador externo lo señala por difundir bulos (E2).'
+  - 'Un verificador externo (''Patriotas del bulo'') documenta contenido falso repetido; no llega a veto total pero sí resta fiabilidad.'
+  - 'No consta propietario ni redacción identificada en las pruebas disponibles.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q121046342' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nuevatribuna.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

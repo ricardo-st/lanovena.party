@@ -1,0 +1,16 @@
+domain: jornada.com.mx
+name: 'La Jornada'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: izq
+admiralty: B
+reasons:
+  - 'Wikidata confirma que La Jornada es un diario mexicano con web oficial en jornada.com.mx, fundado en 1984.'
+  - 'Los verificadores no lo señalan como fuente de desinformación; los resultados son artículos del propio medio analizados por fact-checkers, no condenas al medio.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2496821' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22jornada.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

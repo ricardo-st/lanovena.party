@@ -1,0 +1,19 @@
+domain: laveulliure.ad
+name: 'La Veu Lliure'
+status: revisar
+kind: digital
+country: AD
+language: ca
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio registrado el 2025-08-23, extremadamente reciente; sin historial verificable.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni propietario; solo autodescripción del propio medio.'
+  - 'Titulares de Google News y del sitio incluyen contenido promocional/disfrazado de noticia, lo que sugiere posible agregador o blog sin criterio editorial sólido.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/laveulliure.ad' }
+  - { label: 'Página principal', url: 'https://laveulliure.ad/ca' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://laveulliure.ad/ca/article/lusda-denuncia-que-funcio-publica-imposa-requisits-als-sindicats-sense-una-cobertura-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laveulliure.ad%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

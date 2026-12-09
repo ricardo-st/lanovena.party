@@ -1,0 +1,16 @@
+domain: elcongresista.mx
+name: 'El Congresista'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Aparece en Google News con titulares propios, pero no se encontró ficha en Wikipedia ni Wikidata.'
+  - 'La web oficial no responde (timeout) y RDAP devuelve 404; no se puede verificar la existencia operativa del medio.'
+  - 'Sin propietario ni redacción identificados; las pruebas no permiten aprobarlo.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elcongresista.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

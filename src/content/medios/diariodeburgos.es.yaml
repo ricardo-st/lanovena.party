@@ -1,0 +1,19 @@
+domain: diariodeburgos.es
+name: 'Diario de Burgos'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio.'
+  - 'Medio establecido, sin señalamiento por verificadores; cobertura local reconocida.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariodeburgos.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariodeburgos.es/seccion/nosotros,+los+emigrantes' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_de_Burgos' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805373' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodeburgos.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

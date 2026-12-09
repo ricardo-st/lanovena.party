@@ -1,0 +1,20 @@
+domain: mundiario.com
+name: 'Mundiario'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata describen Mundiario como un periódico español con web oficial en este dominio, sin señalamiento de verificadores.'
+  - 'Propietario identificado por prueba externa: periodista José Luis Gómez Gómez (fundador, enero 2013).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mundiario.com' }
+  - { label: 'Página principal', url: 'https://www.mundiario.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.mundiario.com/opiniones/moncloa-tacha-ilegales-93-exigencias-pp-gobierno-funciones/20261208183744457356.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mundiario' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q106021085' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mundiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

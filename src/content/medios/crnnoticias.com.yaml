@@ -1,0 +1,17 @@
+domain: crnnoticias.com
+name: 'CRN Noticias'
+status: revisar
+kind: digital
+country: GT
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que identifique el medio; solo autodescripción y fecha de registro RDAP.'
+  - 'No se localizó página legal ni propietario identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/crnnoticias.com' }
+  - { label: 'Página principal', url: 'https://crnnoticias.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22crnnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

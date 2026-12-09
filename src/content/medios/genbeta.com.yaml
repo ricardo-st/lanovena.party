@@ -1,0 +1,19 @@
+domain: genbeta.com
+name: 'Genbeta'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Webedia'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Medio con propietario (Webedia) y redacción identificados; aparece en Google News citando sus artículos.'
+  - 'Dominio registrado desde 2005, con trayectoria editorial continua de tecnología a generalista.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/genbeta.com' }
+  - { label: 'Página principal', url: 'https://www.genbeta.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.genbeta.com/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22genbeta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

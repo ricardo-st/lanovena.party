@@ -1,0 +1,21 @@
+domain: elindependiente.com
+name: 'El Independiente'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Park Row Digital, S.L.'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico digital español con web oficial en este dominio; los verificadores no lo señalan.'
+  - 'Propietario (Park Row Digital, S.L.) y director (Casimiro García-Abadillo) identificados en aviso legal propio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elindependiente.com' }
+  - { label: 'Página principal', url: 'https://www.elindependiente.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elindependiente.com/aviso-legal-terminos-uso/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Independiente' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q135012540' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elindependiente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

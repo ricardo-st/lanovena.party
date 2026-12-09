@@ -1,0 +1,19 @@
+domain: diariolasamericas.com
+name: 'Diario Las Américas'
+status: aprobado
+kind: diario
+country: US
+language: es
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como diario en español fundado en 1953 en el sur de Florida, con web oficial en este dominio.'
+  - 'Verificadores (Google News) recogen artículos del medio sin señalarlo como falso ni desaconsejarlo.'
+  - 'Medio histórico con redacción identificable; propietario no consta en las pruebas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariolasamericas.com' }
+  - { label: 'Página principal', url: 'https://www.diariolasamericas.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805311' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariolasamericas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

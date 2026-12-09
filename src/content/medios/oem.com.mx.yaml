@@ -1,0 +1,16 @@
+domain: oem.com.mx
+name: 'El Sol de México (OEM)'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Aparece en Google News como medio mexicano con titulares verificables; redacción identificable.'
+  - 'Publica notas propias sobre Fiscalía Anticorrupción, coherente con actividad periodística real.'
+  - 'Parte del grupo Milenio Communications; sin prueba externa adicional (Wikipedia/Wikidata) que confirme propietario.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22oem.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

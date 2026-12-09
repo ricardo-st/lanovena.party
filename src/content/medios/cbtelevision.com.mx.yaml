@@ -1,0 +1,16 @@
+domain: cbtelevision.com.mx
+name: 'CB Televisión'
+status: revisar
+kind: television
+country: MX
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio de televisión local con más de 35 años de experiencia, indexado en Google News con titulares verificables.'
+  - 'No hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identidad del propietario.'
+evidence:
+  - { label: 'Página principal', url: 'https://cbtelevision.com.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cbtelevision.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

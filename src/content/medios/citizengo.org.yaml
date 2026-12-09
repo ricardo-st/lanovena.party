@@ -1,0 +1,20 @@
+domain: citizengo.org
+name: 'CitizenGO'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: D
+reasons:
+  - 'Wikipedia y Wikidata lo describen como organización ultraconservadora y grupo de presión, no como medio informativo (periódico, agencia, revista).'
+  - 'EL PAÍS señala que la IA creada por su líder genera desinformación; sus contenidos son campañas de lobby con sesgo ideológico marcado.'
+  - 'No es un medio de comunicación convencional sino una plataforma de activismo político; no procede aprobarlo como fuente informativa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/citizengo.org' }
+  - { label: 'Página principal', url: 'https://citizengo.org/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/CitizenGo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q18643996' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22citizengo.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

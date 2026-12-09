@@ -1,0 +1,16 @@
+domain: evynchihuahua.com
+name: 'EVyN Chihuahua'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad del medio.'
+  - 'Titulares en Google News sugieren contenido de baja calidad y sensacionalismo; no hay redacción ni propietario identificables.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/evynchihuahua.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22evynchihuahua.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

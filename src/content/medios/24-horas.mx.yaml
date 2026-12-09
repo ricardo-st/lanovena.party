@@ -1,0 +1,17 @@
+domain: 24-horas.mx
+name: '24 Horas'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'No se identifica propietario ni redacción; sin página legal accesible y sin entrada en Wikipedia sobre el medio.'
+  - 'Aparece en Google News con titulares de verificación, lo que indica actividad periodística real, pero no basta como prueba externa suficiente.'
+evidence:
+  - { label: 'Página principal', url: 'https://24-horas.mx/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/24_horas' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%2224-horas.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: madridiario.es
+name: 'Madridiario'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'MADRIDIARIO SL'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico digital español con web oficial en este dominio desde 2000.'
+  - 'El aviso legal indica titularidad de MADRIDIARIO SL, CIF y registro mercantil identificados.'
+  - 'Aparece citado por otros medios en Google News sin señalamiento de verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.madridiario.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.madridiario.es/condiciones_uso.asp' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q61948838' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridiario.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

@@ -1,0 +1,21 @@
+domain: mariskalrock.com
+name: 'MariskalRock.com'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Claxon Records Producciones SA'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia confirma que MariskalRock.com es un portal de internet real vinculado al periodista Mariskal Romero.'
+  - 'El aviso legal identifica a Claxon Records Producciones SA como responsable del sitio web.'
+  - 'Aparece en Google News con titulares propios, lo que indica presencia editorial reconocible; no hay señales de vetadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mariskalrock.com' }
+  - { label: 'Página principal', url: 'https://mariskalrock.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://mariskalrock.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mariscal_Romero' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mariskalrock.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: mundodeportivo.com
+name: 'Mundo Deportivo'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Godó'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico diario deportivo español editado por Grupo Godó, con web oficial en este dominio.'
+  - 'Verificadores no señalan desinformación repetida; los resultados de Google News son titulares normales del medio.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mundo_Deportivo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1458864' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mundodeportivo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

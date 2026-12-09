@@ -1,0 +1,20 @@
+domain: hch.tv
+name: 'HCH Televisión Digital'
+status: aprobado
+kind: television
+country: HN
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata confirma que HCH es un canal de televisión hondureño con web oficial en hch.tv; verificadores (Google News) lo citan sin señalarlo como fuente desinformadora.'
+  - 'Wikipedia menciona HCH como canal de televisión de Honduras, aunque solo en página de desambiguación. Wikidata y verificadores externos respaldan la identidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hch.tv' }
+  - { label: 'Página principal', url: 'https://hch.tv/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://hch.tv/quienes-somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/HCH' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q55190162' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hch.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

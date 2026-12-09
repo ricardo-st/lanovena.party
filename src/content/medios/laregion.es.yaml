@@ -1,0 +1,18 @@
+domain: laregion.es
+name: 'La Región'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia identifican La Región como periódico español editado en Orense, con web oficial en este dominio.'
+  - 'Aparece citado como fuente legítima en Google News sin señalamiento de verificadores por desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.laregion.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Regi%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2841026' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laregion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

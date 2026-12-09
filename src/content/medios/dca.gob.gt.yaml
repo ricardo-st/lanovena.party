@@ -1,0 +1,20 @@
+domain: dca.gob.gt
+name: 'Diario de Centro América'
+status: aprobado
+kind: diario
+country: GT
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico oficial de Guatemala, fundado en 1880, con web oficial en este dominio.'
+  - 'El propio medio se describe como órgano editorial para difusión de información e publicación de leyes; redacción con nombres identificados.'
+  - 'No hay señalamientos de verificadores por desinformación; los resultados en Google News son referencias normales.'
+evidence:
+  - { label: 'Página principal', url: 'https://dca.gob.gt/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dca.gob.gt/sobre-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_de_Centro_Am%C3%A9rica' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5271869' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dca.gob.gt%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

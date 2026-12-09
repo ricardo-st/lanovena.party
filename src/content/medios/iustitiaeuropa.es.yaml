@@ -1,0 +1,18 @@
+domain: iustitiaeuropa.es
+name: 'Iustitia Europa'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Iustitia Europa (CIF G70855945)'
+orientation: der
+admiralty: D
+reasons:
+  - 'Se identifica como un "antipartido" político, no como medio informativo profesional; su contenido editorial está al servicio de la línea política del partido.'
+  - 'Sin redacción periodística identificable ni propietario independiente del partido; titularidad directa de IUSTITIA EUROPA con CIF propio.'
+evidence:
+  - { label: 'Página principal', url: 'https://iustitiaeuropa.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://iustitiaeuropa.es/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22iustitiaeuropa.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

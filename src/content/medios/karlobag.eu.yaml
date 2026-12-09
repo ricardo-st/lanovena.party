@@ -1,0 +1,19 @@
+domain: karlobag.eu
+name: 'KarloBag.eu'
+status: revisar
+kind: digital
+country: HR
+language: hr
+owner: 'CRODODO, obrt za e-usluge (vl. Domagoj Skledar)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario y redactor jefe identificados (Domagoj Skledar); registrado en el AEM croata con ISSN.'
+  - 'Aparece en Google News pero sin verificación externa independiente (Wikipedia, verificadores de hecho).'
+  - 'Contenido centrado en entradas y eventos; tipo agregador/portal comercial más que redacción periodística.'
+evidence:
+  - { label: 'Página principal', url: 'https://karlobag.eu/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://karlobag.eu/impressum/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22karlobag.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

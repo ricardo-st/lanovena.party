@@ -1,0 +1,20 @@
+domain: libertaddigital.com
+name: 'Libertad Digital'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Libertad Digital, S.A.'
+orientation: der
+admiralty: C
+reasons:
+  - 'Wikipedia y Wikidata lo describen como periódico digital español con propietario identificado (Libertad Digital, S.A.) y web oficial en este dominio.'
+  - 'Se define explícitamente como liberal; cobertura sesgada a derecha. Sin señalamiento de verificadores por desinformación sistemática, pero la línea editorial marcada resta fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/libertaddigital.com' }
+  - { label: 'Página principal', url: 'https://www.libertaddigital.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Libertad_Digital' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3101925' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22libertaddigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

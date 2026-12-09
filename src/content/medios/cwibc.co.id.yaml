@@ -1,0 +1,17 @@
+domain: cwibc.co.id
+name: 'cwibc.co.id'
+status: vetado
+kind: digital
+country: ID
+language: id
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin verificación externa: no aparece en Google News, Wikipedia ni verificadores; sin página legal ni propietario identificable.'
+  - 'El propio sitio muestra incoherencias (dominio cwibc vs og:site_name cwbc) y mezcla contenido genérico indonesio con titulares en inglés, patrón típico de granja de contenido o agregador SEO.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cwibc.co.id' }
+  - { label: 'Página principal', url: 'https://cwibc.co.id/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cwibc.co.id%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: pagina12.com.ar
+name: 'Página/12'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Grupo Octubre (Fundación Octubre de Trabajadores de Edificios)'
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como diario argentino con web oficial en este dominio, propietario Grupo Octubre.'
+  - 'Los verificadores no señalan desinformación repetida; los resultados son artículos normales del propio medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/pagina12.com.ar' }
+  - { label: 'Página principal', url: 'https://www.pagina12.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/P%C3%A1gina%2F12' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1731205' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pagina12.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

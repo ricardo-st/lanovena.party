@@ -1,0 +1,19 @@
+domain: yahoo.com
+name: 'Yahoo'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Verizon Communications, Yahoo Inc.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata confirma que Yahoo es un portal de Internet y empresa global de medios con propietario identificado (Verizon Communications, Yahoo Inc.) y web oficial en este dominio.'
+  - 'Yahoo aparece como distribuidor legítimo en Google News; no hay señalamiento de verificadores por desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/yahoo.com' }
+  - { label: 'Página principal', url: 'https://www.yahoo.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q37093' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22yahoo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: themetalcircus.com
+name: 'The Metal Circus'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio especializado en metal con actividad continuada desde 2002, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique a su propietario.'
+  - 'El aviso legal no facilita datos de propietario ni equipo editorial identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/themetalcircus.com' }
+  - { label: 'Página principal', url: 'https://www.themetalcircus.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.themetalcircus.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22themetalcircus.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

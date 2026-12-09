@@ -1,0 +1,866 @@
+{
+  "day": "2026-12-09",
+  "vetted": [
+    {
+      "domain": "crnnoticias.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que identifique el medio; solo autodescripción y fecha de registro RDAP."
+    },
+    {
+      "domain": "cwibc.co.id",
+      "status": "vetado",
+      "reason": "Sin verificación externa: no aparece en Google News, Wikipedia ni verificadores; sin página legal ni propietario identificable."
+    },
+    {
+      "domain": "genbeta.com",
+      "status": "aprobado",
+      "reason": "Medio con propietario (Webedia) y redacción identificados; aparece en Google News citando sus artículos."
+    },
+    {
+      "domain": "madrid.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican madrid.es como web oficial del Ayuntamiento de Madrid, institución pública."
+    },
+    {
+      "domain": "orcarouter.ai",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores). Solo autodescripción y titulares propios."
+    },
+    {
+      "domain": "karlobag.eu",
+      "status": "revisar",
+      "reason": "Propietario y redactor jefe identificados (Domagoj Skledar); registrado en el AEM croata con ISSN."
+    },
+    {
+      "domain": "24-horas.mx",
+      "status": "revisar",
+      "reason": "No se identifica propietario ni redacción; sin página legal accesible y sin entrada en Wikipedia sobre el medio."
+    },
+    {
+      "domain": "yahoo.com",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que Yahoo es un portal de Internet y empresa global de medios con propietario identificado (Verizon Communications, Yahoo Inc.) y web oficial en este dominio."
+    },
+    {
+      "domain": "madridiario.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico digital español con web oficial en este dominio desde 2000."
+    },
+    {
+      "domain": "arnoticias.com.mx",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (RDAP, verificadores, Wikipedia) que identifiquen propietario ni redacción."
+    },
+    {
+      "domain": "madridinforma.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; el aviso legal no aporta datos editoriales."
+    },
+    {
+      "domain": "autonomosyemprendedor.es",
+      "status": "revisar",
+      "reason": "Medio digital con contenido temático sobre autónomos y pymes, presente en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique propietario."
+    },
+    {
+      "domain": "mariskalrock.com",
+      "status": "aprobado",
+      "reason": "Wikipedia confirma que MariskalRock.com es un portal de internet real vinculado al periodista Mariskal Romero."
+    },
+    {
+      "domain": "cbtelevision.com.mx",
+      "status": "revisar",
+      "reason": "Medio de televisión local con más de 35 años de experiencia, indexado en Google News con titulares verificables."
+    },
+    {
+      "domain": "themetalcircus.com",
+      "status": "revisar",
+      "reason": "Medio especializado en metal con actividad continuada desde 2002, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique a su propietario."
+    },
+    {
+      "domain": "citizengo.org",
+      "status": "revisar",
+      "reason": "Wikipedia y Wikidata lo describen como organización ultraconservadora y grupo de presión, no como medio informativo (periódico, agencia, revista)."
+    },
+    {
+      "domain": "timeout.es",
+      "status": "revisar",
+      "reason": "Aparece en Google News como fuente reconocida (Time Out, Time Out Worldwide), lo que confirma su existencia y actividad editorial."
+    },
+    {
+      "domain": "correodelsur.com",
+      "status": "revisar",
+      "reason": "El propio medio se identifica como diario de Sucre, Bolivia (E2), con titulares activos (E4, E5), pero no hay prueba externa independiente que confirme su identidad periodística: la entrada de Wikipedia corresponde a una novela homónima (E3)."
+    },
+    {
+      "domain": "diariocambio22.mx",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "diariodeburgos.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio."
+    },
+    {
+      "domain": "diariolasamericas.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como diario en español fundado en 1953 en el sur de Florida, con web oficial en este dominio."
+    },
+    {
+      "domain": "elconfidencialdigital.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como diario digital español con web oficial en el dominio evaluado."
+    },
+    {
+      "domain": "elcongresista.mx",
+      "status": "revisar",
+      "reason": "Aparece en Google News con titulares propios, pero no se encontró ficha en Wikipedia ni Wikidata."
+    },
+    {
+      "domain": "elindependiente.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico digital español con web oficial en este dominio; los verificadores no lo señalan."
+    },
+    {
+      "domain": "elpueblo.com",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como sitio web de noticias mexicano con dominio elpueblo.com, pero no lo describe como periódico formal."
+    },
+    {
+      "domain": "enredaccion.com.ar",
+      "status": "revisar",
+      "reason": "Medio digital argentino con secciones definidas, columnistas y presencia en Google News; parece un diario digital activo."
+    },
+    {
+      "domain": "evynchihuahua.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "gobernarte.com.mx",
+      "status": "revisar",
+      "reason": "Se presenta como consultora de estrategia política, no como medio informativo; su sección 'Revista' es contenido promocional de servicios."
+    },
+    {
+      "domain": "hch.tv",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que HCH es un canal de televisión hondureño con web oficial en hch.tv; verificadores (Google News) lo citan sin señalarlo como fuente desinformadora."
+    },
+    {
+      "domain": "iustitiaeuropa.es",
+      "status": "revisar",
+      "reason": "Se identifica como un \"antipartido\" político, no como medio informativo profesional; su contenido editorial está al servicio de la línea política del partido."
+    },
+    {
+      "domain": "jornada.com.mx",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que La Jornada es un diario mexicano con web oficial en jornada.com.mx, fundado en 1984."
+    },
+    {
+      "domain": "lafm.com.co",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican La FM como emisora de radio colombiana, propiedad de RCN Radio, con web oficial en este dominio."
+    },
+    {
+      "domain": "laregion.es",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia identifican La Región como periódico español editado en Orense, con web oficial en este dominio."
+    },
+    {
+      "domain": "larepublica.ec",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como publicación periódica con web oficial en este dominio."
+    },
+    {
+      "domain": "laveulliure.ad",
+      "status": "revisar",
+      "reason": "Dominio registrado el 2025-08-23, extremadamente reciente; sin historial verificable."
+    },
+    {
+      "domain": "libertaddigital.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como periódico digital español con propietario identificado (Libertad Digital, S.A.) y web oficial en este dominio."
+    },
+    {
+      "domain": "minutouno.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como portal de noticias argentino (publicación periódica) con web oficial en este dominio."
+    },
+    {
+      "domain": "mnews.com.ar",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; sin página legal, sin título en la portada y con titulares que sugieren contenido de agregación o IA."
+    },
+    {
+      "domain": "mundiario.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata describen Mundiario como un periódico español con web oficial en este dominio, sin señalamiento de verificadores."
+    },
+    {
+      "domain": "mundodeportivo.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico diario deportivo español editado por Grupo Godó, con web oficial en este dominio."
+    },
+    {
+      "domain": "nuevatribuna.es",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como medio de comunicación digital desde 2008, pero un verificador externo lo señala por difundir bulos (E2)."
+    },
+    {
+      "domain": "dca.gob.gt",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico oficial de Guatemala, fundado en 1880, con web oficial en este dominio."
+    },
+    {
+      "domain": "oem.com.mx",
+      "status": "aprobado",
+      "reason": "Aparece en Google News como medio mexicano con titulares verificables; redacción identificable."
+    },
+    {
+      "domain": "pagina12.com.ar",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como diario argentino con web oficial en este dominio, propietario Grupo Octubre."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 72,
+      "picked": [
+        {
+          "title": "La Moncloa y PP negocian el traspaso de poderes blindados bajo el recelo mutuo",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOU1sOGtqUU1jQ1U4VkpVcHRJaEctV1F6ZzBvbG1FZERjZlFGWEY5YnRkUGdpSjJxSGdCcThCVVZxY0hRYlVTODZWckkwbVVWZWtqWDAzQXFwaVhJLW9USEJtMk1RemlXU3RxN1pBdnIzZC1oVTFWT0VuYnYyUHhKRWhIY3QzV3FyaXVMUHZuck96TWdzZjNqM2hwUzV6WXFXMDJFd2doVG9PelVhREFSLVRuRGt1Nm5FM0szONIBwgFBVV95cUxOMHJMSHowRkhvb05oWlpCZ25sQnRkdU1xR2VNclBDSm9MeXV2OWFicHNsaVpva1JvMnNvRGdNVzY0NWIwaTJWMUt4dnBxaU03cGduVEtRMjJiaGhwWlk3T1BJaFpfbzUwWXlUR05odHdRVzBiRmRHRXhPZktNdTJjaWVkWG40NWNLdEJjZ1B2cVVDaW5oc3BvTEl2SmZyN3dVV1RQSE51Qm10eGVpTnI3YmpTXzFzTnhBVEpDZVh3YVlEZw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
+          "letter": "B"
+        },
+        {
+          "title": "El escenario fiscal que encontrará Feijóo: récord de recaudación y un gasto disparado",
+          "outlet": "Expansión",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzFqczJjak4tTE5OeXFxdENZcG4wWVJTOGRxblVRY0lCZDAyQmVIQWo1SGpCN3VBNjJoeW9KMjRTbnNVMkhiYUk5ZEZ5bGV4NURpZF9jMklQamkwbHItUVh3NkFOTzI4MUlybkh0Ykk0TjVCRGIxOTBfQmRmcFdqUHJCbXJnaFY0ZkgwZ25fNVhZVVo1NXU5eUloNFl0TlpzY0dpZnJOVXYyQTFvemFEbmhXOS1wSkF4YkVVNdIBvAFBVV95cUxOVzFqczJjak4tTE5OeXFxdENZcG4wWVJTOGRxblVRY0lCZDAyQmVIQWo1SGpCN3VBNjJoeW9KMjRTbnNVMkhiYUk5ZEZ5bGV4NURpZF9jMklQamkwbHItUVh3NkFOTzI4MUlybkh0Ykk0TjVCRGIxOTBfQmRmcFdqUHJCbXJnaFY0ZkgwZ25fNVhZVVo1NXU5eUloNFl0TlpzY0dpZnJOVXYyQTFvemFEbmhXOS1wSkF4YkVVNQ?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
+          "letter": "B"
+        },
+        {
+          "title": "Las \"cloacas\" buscaron a través del expresidente del Córdoba CF trapos sucios de jueces y fiscales",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdzcwX25NMG5CN19JalFDVWdDRmpMUGl6b1VuUDlUZWtnMTZCLWFydnJHa0NLUnJEUTVyRXFIQUVLVndhbEJEb0I0RGQ5U1R1NF9zNUV0b1ZzZE9ZTFJQa0ZRRzVFLWt3LS1YOWxWZnFKbHJHcnNxTmNldDZmNDJNZFV3VlVoaDlseGdhR041dUxzbUpNdnFPYlZtNHJJaXlzWGNnYlFpaWxwRGV6XzVrQ0x5UWhLVW5LdlNNZHVOSDF3NHdGN1VzUmQ0d0ktZEJqalY5alhhT1dNUdIB7gFBVV95cUxOYWpZem5UTU56ODFocldaNFB3dmxJUFpTelE3Qmw1UWxObHI4eVFiYjdISTFTVGxUVE1kMkYxRWh5azM2cWFYVlZJT3MzS0JkWlc5QTIyQ3JvOXA3VG9JT2N2SjFqZlhlRGlrOWM2Z2l2SURfQ0ZoYkJSVFNPdkROZGI4OWh6TlkxRy15WW1EUVNneElPbEFfWVI5ajdRQkhWN2U3LVBQekN0bG5wR2w5NUx3UHJVZklkem43dWlMOXZmM1JwczVjUFZiWmN2WjFYbVhqdjEtLTZvc0VqYWh1ckFubkg1Rk1CeFNlLUl3?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "BOE 9 diciembre 2026 normas publicadas gobierno funciones",
+        "reason": "La pregunta incluye expresamente qué normas de impacto general publica el BOE y ningún titular cubre esa faceta.",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Mundiario informa que La Moncloa y el PP negocian el traspaso de poderes",
+        "bluf": "Mundiario informa: La Moncloa y el PP negocian el traspaso de poderes, con recelo mutuo. El Mundo afirma que Vox entrará en el Gobierno de Feijóo; von der Leyen lo felicitó. Nada sobre el BOE.",
+        "facts": [
+          {
+            "text": "Mundiario informa el 9 de diciembre de 2026 de que La Moncloa y el PP negocian el traspaso de poderes, un proceso que el medio sitúa bajo recelo mutuo entre ambas partes.",
+            "quote": "La Moncloa y PP negocian el traspaso de poderes blindados bajo el recelo mutuo",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo afirma que la llegada de Alberto Núñez Feijóo, líder del PP, a la presidencia del Gobierno lleva aparejado el desembarco de Vox en el Gobierno y en algún Ministerio, y que la presidenta de la Comisión Europea, Ursula von der Leyen, envió a Feijóo un mensaje de felicitación.",
+            "quote": "La llegada de Feijóo llevará asimismo aparejado el desembarco de Vox en el Gobierno […] la propia presidenta de la Comisión, Ursula von der Leyen, hizo una referencia a los \"valores que constituyen el corazón de la Unión\" en el mensaje de felicitación a Feijóo",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo accede a la presidencia del Gobierno con Vox dentro del Ejecutivo y el traspaso de poderes entre La Moncloa y el PP se cierra antes de esa fecha.",
+        "term": "probable",
+        "assumption": "Que la negociación del traspaso que informa Mundiario llega a acuerdo y no se rompe por el reparto de carteras con Vox.",
+        "answer": {
+          "state": "parcial",
+          "text": "Mundiario informa el 9 de diciembre de 2026 de que La Moncloa y el PP negocian el traspaso de poderes. El Mundo afirma que la llegada de Feijóo al Gobierno lleva aparejado el desembarco de Vox. Ninguna fuente informa de normas del BOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "matiza",
+          "quote": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\""
+        },
+        {
+          "fact": 2,
+          "outlet": "La FM",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "La República EC",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen atribuye a El Mundo que Vox entrará en el Gobierno de Feijóo y que von der Leyen lo felicitó, pero el fragmento citado solo trata del descrédito de Sánchez en Bruselas y no menciona ni a Vox ni esa felicitación (ni la fecha del hecho 1).",
+        "unsupported": "(a): el juicio no fija plazo real ('antes de esa fecha' no remite a ninguna fecha del informe) y da por cerrado ('se cierra', 'accede') un proceso que las fuentes solo describen como negociación en curso y bajo conflicto abierto.",
+        "verdict": "retirar",
+        "alternative": "El Mundo podría estar reflejo solo de expectativas del entorno de Feijóo y de la prensa diplomática: la negociación puede romperse por el reparto de carteras con Vox, cerrarse sin él, o la investidura no llegar.",
+        "missing": "El texto íntegro de El Mundo que respalda el hecho 2 (Vox en el Gobierno y felicitación de von der Leyen), la fecha del juicio y la versión de La Moncloa/PSOE; no hay fuente de izquierda."
+      },
+      "durations": {
+        "analyse": 232.9,
+        "bodies": 0.4,
+        "contrast": 11.1,
+        "gather": 0.3,
+        "redteam": 137.8,
+        "triage": 8.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 72,
+      "picked": [
+        {
+          "title": "La Policía eleva a 180.000 euros la financiación supuestamente ilegal de la campaña de Alvise a las elecciones europeas",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/policia-eleva-180-000-euros-financiacion-supuestamente-ilegal-campana-alvise-elecciones-europeas_1_13717752.html",
+          "letter": "B"
+        },
+        {
+          "title": "Dos atestados de la policía judicial implican a Rajoy en el caso Tándem sin que nadie proponga su imputación",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/atestados-policia-judicial-implican-rajoy-caso-tandem-nadie-proponga-imputacion_1_13721666.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "La Policía eleva a 180.713 euros la financiación sospechosa de la campaña de Alvise Pérez",
+        "bluf": "La Policía eleva a 180.713 euros la financiación sospechosa de la campaña de Alvise Pérez y pide diligencias al Supremo. En Tándem, dos atestados citan a Rajoy sin propuesta de imputación.",
+        "facts": [
+          {
+            "text": "La Comisaría General de Información de la Policía Nacional entregó al juez del Tribunal Supremo un informe de casi cien páginas que eleva a 180.713 euros el dinero bajo sospecha con el que el eurodiputado Alvise Pérez financió la campaña de las elecciones europeas de 2024, y pide diligencias sobre el origen de los fondos.",
+            "quote": "La Policía eleva a 180.713 euros el dinero bajo sospecha con el que Alvise Pérez financió la campaña de las europeas de 2024, su mayor hito electoral hasta el momento.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Dos atestados de Asuntos Internos, del 8 de septiembre de 2022 y del 10 de septiembre de 2026, en las piezas 31 y 34 del caso Tándem de la Audiencia Nacional, implican a Mariano Rajoy, expresidente del Gobierno; según elDiario.es, ni esa unidad ni la Fiscalía Anticorrupción han propuesto investigarlo.",
+            "quote": "Ninguno de estos informes incorporados a la macrocausa judicial hace propuestas de investigar a Rajoy. Ni la unidad policial que elaboraba el atestado para el juez, ni la Fiscalía Anticorrupción […] han considerado oportuno profundizar en el papel desempeñado por el expresidente del Gobierno",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La UCO de la Guardia Civil, dirigida por el coronel Antonio Balas, ha pedido al juez Santiago Pedraz, en el caso Leire Díez, que investigue al presidente del Gobierno en funciones, Pedro Sánchez; según elDiario.es, la Fiscalía Anticorrupción no apoya de momento esa imputación.",
+            "quote": "Dirigida por el coronel Antonio Balas, la UCO ha pedido al juez instructor, Santiago Pedraz, que se investigue al actual presidente del Gobierno en funciones, Pedro Sánchez. […] La Fiscalía no apoya de momento la imputación",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El juez del Tribunal Supremo admite al menos parte de las diligencias sobre el origen de los fondos de la campaña de 2024 de SALF y amplía el número de empresarios señalados sin imputarlos; Mariano Rajoy no entra como investigado en las piezas 31 y 34 del caso Tándem mientras esta se instruya.",
+        "term": "probable",
+        "assumption": "El instructor del Supremo sigue a la Policía en la ampliación de diligencias y la Audiencia Nacional mantiene su criterio sobre Rajoy y sobre la petición de investigar a Sánchez."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La República EC",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 dice que la Fiscalía 'no apoya de momento' la imputación de Sánchez, pero la fuente lo condiciona: no apoya la imputación 'hasta conocer la versión' de Leire Díez, Pérez Dolset y Santos Cerdán; se omite esa condición. El título y el resumen sí se sostienen.",
+        "verdict": "mantener",
+        "alternative": "El instructor puede limitarse a archivar o no dar curso a la petición policial (sin ampliar a más empresarios), y asimismo el juez de Tándem podría valorar por sí mismo los atestados y citar a Rajoy aunque ni Asuntos Internos ni Anticorrupción lo propongan.",
+        "missing": "Falta contraste de fuentes de centro y derecha (El País, ABC, El Mundo) y la versión del juez instructor, de los empresarios señalados y de la defensa de Rajoy y de Alvise Pérez."
+      },
+      "durations": {
+        "analyse": 343,
+        "bodies": 0.5,
+        "contrast": 5.1,
+        "gather": 0.1,
+        "redteam": 76.4,
+        "triage": 3.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 72,
+      "picked": [
+        {
+          "title": "Oficial: la UE cambia las reglas y, desde el 11 de mayo de 2028, obligará a España a proteger el dinero de los clientes de los bancos en caso de quiebra",
+          "outlet": "Mundo Deportivo",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMm9DYzRCYXdIWFdlR3F2S1FOVGY5RldmTThWVnBsOGswNHMtVDVLM3d1X3JsUHIwcmNScnY0Vks0cmljNENCNDZvX0FRVnRjdHAtd3hfa2hVeHFIdFdHTVhuRTV4R0ZIelhwMmFfQk40Z3JMSXI4RWdZZm9PS2dOd2dmcXExZVBjU1VHT3FlWWNJTlF3cTRMUkZoQjBfcHE4alkzUUk4QlFhQl9zZ3JUQlZxR0dKRzNzUGdlUEt3elI4M3NtZC03VkRvYno0VThBTUx6TjU0bVl5ZUtjbjd4bGdmQmdRZXYyQVFNZkNZQTNoeVFxSnBUYURRM2VaZHlhVkFBR1hwdHcxZ9IBlwJBVV95cUxNMGEwWG11SEVlTzhRSFhpVU4zdEw1OVIxN2lyMnZtUE1wTHpnNG9HV1k2cGV4R2lkVXN0Q2IzUGhlMEVRQ1QwVjZsZ29nYUlmdlNqMUdfaUZfU0RJWktsdWVrbnBCT0sxSzFDMzBVbml6R0pDN0I0RjdZRTV1dVFadmlBY3pQdk5mUFI0SUNKdFY3cGp6TXJDMVFVRVpvaFhjVHVmOExZbWlDbDRwVVVHUmpCREIzcnFGRGhINnpScGtrak9DMWplb2dpVG1ZNXJfbTRtX1BhcnFQVzNKM2RTczNOVmpRUVpaTjBoZXBKSi1TTGdKeHR2c3kyekJfOU5iNDJTelgzTHZGTndZTGsyVllhc3hMQ3c?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Países de la UE pactan su posición para simplificar las normas sobre productos médicos",
+          "outlet": "Diario Las Américas",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlF6bUlSdFBZbmRwNmRaSEJjZV9fQTNBeXBhZlJVT2ROd3ctUTlpemNDS1haV3ZtQ0M4NHdYOVlXY2s3MjJMNGUxMl91ak41SFpYbjRYNUVWU3JIU3dHWkhVYXQ1dUo3WUM0VVFCMVBmX0MtYVpwLW4xbFpDTlFydW04U0ZfZmszaURPbDdrVy1XSklNS19NRlZsS29mX0FCUTFpenB5ZkpNbEZQaktXazZWU2RVLU1HYUlJTWxn0gHDAUFVX3lxTE11WlM1Q2tDNWZodVItb0R5X0NjWWRRc3ctQ3MtU05XZlZvOTNLd1FuZzZaNjFPdDhkNGNhZXR4S0JYOGtmOW9ISlh0TkxwODFveGNWM3Q5QVlQSTdqdmRHUU5VaG5sS0dVOWFUS0pVZGdNTS1VNFl1cjVLREhMYUlsY1ZXdUZzOEo5WldCS3A3Mnc0aktiaFpPOURscjlQYTZaLXR4SmlocXhGQUg2T0lnbWloSkpONGtxRWxYcmhuRHFtWQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras imponer sin votos el presupuesto",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRVRlU3p1MFI3cms1eFg2UUtXZDNIbUpOTW03d0RkSG1sVEJ1Xzd5LUM1LXpRbHBUZWk4RjNqLVB5LUhRX1ZpTEhQYk5mZXpIakhnMEJ2czdIUDZxajFFMDgzcmd3S3NXaXJyV1ctVVI5c3dWUlh4VXMzbkMxX3RaR09wZjdJdTZNWkR1TUdjdE1CdmhUT2tnVzdUUlV3ZXVIbjhzaURxMlRsYTVKdEMzTWE0RUV6NGJMMW9HbDYtUm1md3RTNkQyQVhEaFNkd3FTdV9wQ2F5WTBaR0lvMjRENVo2aHA1aERfUzhEdHNMQXNlZUJyZC1aN0RHMNIBlgJBVV95cUxOVEdnTHZyUFdPMXRuM2FiYlNCblFxRWxSSjA2SUp4Y3FTLXZSYkJBT21pVGhic0VtMTFjZUFNaUd2dnFFODl0OXFINW4xN2pJQ29IQ1hDdXhhVExFUk0wMnl1TVBnbkFDM1l6V2ZxajFYVFhwLUhIaHFUUEVCeldJOUJkNUFFX1RtZEIyUTNmcnh1eF83NGx6QmMzUFNRR3daTlJjWXpwUFllRGhXaDR6ZGYxS2h4NnN1b2F2R3BIZm1IRzhhelBIX2F1OXJyVk5jRmRQNXFxN3drSGR3QTdXNl9YM3piWUdWTnNESmRSYlRYZDZPUUhKYVdvU1JXeXY1Ung2NUx6eXZ3RDdSbkFTeEJmNEltdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La UE obliga a España a proteger depósitos bancarios desde mayo de 2028",
+        "bluf": "La UE obligará a España a proteger dinero de clientes bancarios desde el 11 de mayo de 2028. Países de la UE pactan posición sobre productos médicos. El Gobierno francés se expone a una censura.",
+        "facts": [
+          {
+            "text": "Mundo Deportivo informa de que la UE cambia las reglas y de que, desde el 11 de mayo de 2028, España deberá proteger el dinero de los clientes de los bancos en caso de quiebra.",
+            "quote": "la UE cambia las reglas y, desde el 11 de mayo de 2028, obligará a España a proteger el dinero de los clientes de los bancos en caso de quiebra",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Diario Las Américas informa de que países de la UE pactan su posición para simplificar las normas sobre productos médicos. La fuente no informa de fecha de votación.",
+            "quote": "Países de la UE pactan su posición para simplificar las normas sobre productos médicos",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Infobae informa de que el Gobierno francés se expone a una moción de censura tras imponer el presupuesto sin votos, a meses de las elecciones.",
+            "quote": "A meses de las elecciones, el Gobierno francés se expone a una moción de censura tras imponer sin votos el presupuesto",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Gobierno francés rechaza la moción de censura y continúa en el cargo.",
+        "term": "tan probable como no",
+        "assumption": "La oposición no suma votos suficientes para derribar al Gobierno francés tras imponer el presupuesto sin votos.",
+        "answer": {
+          "state": "parcial",
+          "text": "Avanzan dos decisiones: España deberá proteger el dinero de los clientes bancarios en quiebra desde el 11 de mayo de 2028, y países de la UE pactan posición para simplificar normas de productos médicos. En Francia hay amenaza de moción, sin caída de Gobierno confirmada."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El Gobierno francés podría sostenerse no por falta de votos de la oposición, sino por un acuerdo puntual con algún grupo o porque la cámara archive la moción; y la norma bancaria de 2028 podría ser la entrada en vigor de un reglamento ya aprobado, no una obligación nueva 'impuesta' a España.",
+        "missing": "Falta el texto del reglamento europeo o otra cabecera que confirme la fecha de 2028, y datos sobre los votos de que dispone cada bloque ante la moción de censura."
+      },
+      "durations": {
+        "analyse": 131.8,
+        "bodies": 0.1,
+        "contrast": 1.4,
+        "gather": 0.1,
+        "redteam": 103.5,
+        "triage": 2.7
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 72,
+      "picked": [
+        {
+          "title": "De la calle y los centros de acogida a un hogar propio: el plan de Almeida con ayudas económicas y 'acompañante' para romper el círculo del sinhogarismo",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xeVdhNXJhRkN2OTJOM0otdHpoUTB3TUtZX3NYMVZJeElsUHpZekR3ejV4QnB1cFppR1B3Vnh1NllNbHlTSHk5R0JMRnlhV3pFRzBZSTZSY3U0a2FuQ1JwVExsZVRzNGtkSmxKTFYydFdmMUlmM0NvdU130gF6QVVfeXFMTTF5V2E1cmFGQ3Y5Mk4zSi10emhRMHdNS1lfc1gxVkl4SWxQell6RHd6NXhCcHVwWmlHUHdWeHU2WU1seVNIeTlHQkxGeWFXekVHMFlJNlJjdTRrYW5DUnBUTGxlVHM0a2RKbEpMVjJ0V2YxSWYzQ291TXc?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tMnF6RnlVdFZyWUZFWkd5Ui1OMk5za01vOEQzZnZXdWtkVXVVR1NBYWRVdDkxb044b1h3Uk84eUtsOEJPTDZRcjJubWV2cWdCLUEtbENTOHY2dkJYLUdCcmFfRlNVUF9JU2s3ZFBNM2JTaHdrVDJzNFBR0gF6QVVfeXFMTW0ycXpGeVV0VnJZRkVaR3lSLU4yTnNrTW84RDNmdld1a2RVdVVHU0FhZFV0OTFvTjhvWHdSTzh5S2w4Qk9MNlFyMm5tZXZxZ0ItQS1sQ1M4djZ2QlgtR0JyYV9GU1VQX0lTazdkUE0zYlNod2tUMnM0UFE?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid abrirá en diciembre los túneles de la A-5 y Castellana Norte",
+          "outlet": "Confidencial Digital",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHpRc0Q1VC1IZGpGZVdVMTZuMjZaaFVPLXdfUVFjRk05dG12TjdsbDNSMXhFNnRra1JRc2J6RVFlLXZkNzlaTk55RmhEOWJfR1o5WHJlWENNTkhCdXJ0STQzYkVhakZncmdwRVQ1V3dRYVk3ODJiNmpUSU9QbmZucW1QQXFyLWlpdjc5RGQ0TmUxbFp2QmY2amhtN0FCejExWmplU0tzWnZZRm9tbDBOblFhWnJNcklFN2p0QTJDZF93VkJn0gHEAUFVX3lxTFBEelFzRDVULUhkakZlV1UxNm4yNlpoVU8td19RUWNGTTl0bXZON2xsM1IxeEU2dGtrUlFzYnpFUWUtdmQ3OVpOTnlGaEQ5Yl9HWjlYcmVYQ01OSEJ1cnRJNDNiRWFqRmdyZ3BFVDVXd1FhWTc4MmI2alRJT1BuZm5xbVBBcXItaWl2NzlEZDROZTFsWnZCZjZqaG03QUJ6MTFaamVTS3NadllGb21sME5uUWFack1ySUU3anRBMkNkX3dWQmc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Las ocho brechas en las normas antipantallas del PP: en Galicia se prohíben las tabletas en las aulas hasta los 10 años mientras en Madrid es hasta los 12 años",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b129d2121efa074378b45b1.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Almeida saca 12 parcelas al mercado para 240 viviendas y anuncia plan de sinhogarismo",
+        "bluf": "El Ayuntamiento saca 12 parcelas al mercado para 240 viviendas libres y anuncia un plan de sinhogarismo con ayudas y acompañante; los túneles de la A-5 y Castellana Norte abren en diciembre.",
+        "facts": [
+          {
+            "text": "El Mundo informa de un plan de José Luis Martínez-Almeida, alcalde de Madrid, para que personas que duermen en la calle o en centros de acogida pasen a un hogar propio, con ayudas económicas y un 'acompañante'. La fuente no detalla coste ni plazo.",
+            "quote": "De la calle y los centros de acogida a un hogar propio: el plan de Almeida con ayudas económicas y 'acompañante' para romper el círculo del sinhogarismo",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo informa de que el Ayuntamiento de Madrid saca al mercado 12 parcelas en desuso, en zonas como Arganzuela y Barajas, para construir 240 viviendas de uso residencial libre. La fuente no da fecha de licitación ni precio.",
+            "quote": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Confidencial Digital informa de que Madrid abrirá en diciembre los túneles de la A-5 y de Castellana Norte. La fuente no concreta el día ni la empresa responsable.",
+            "quote": "Madrid abrirá en diciembre los túneles de la A-5 y Castellana Norte",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El decreto de 2025 de la Comunidad de Madrid prohíbe el uso individual de dispositivos en Primaria y fija uso compartido de una hora semanal en primer ciclo, hora y media en segundo y dos horas en tercero; en Secundaria los centros deciden. El Mundo compara esa norma con siete autonomías más.",
+            "quote": "La Comunidad de Madrid no permite el uso individual en Primaria, pero admite un uso compartido (por ejemplo, para hacer un trabajo con un ordenador que utilicen varios niños a la vez) de una hora a la semana como máximo para los alumnos del primer ciclo de Primaria (de seis a ocho años)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Almeida sostiene su calendario de 2026: las 12 parcelas se comercializan y parte de las 240 viviendas se saca a licitación antes de que termine 2027, y los túneles de la A-5 y Castellana Norte abren en diciembre de 2026. No hay anuncio municipal ni autonómico sobre presupuestos o sanidad en esta ventana.",
+        "term": "probable",
+        "assumption": "Ningún recurso de promotores, empresas ni grupos municipales retira las parcelas del mercado ni suspende la apertura de los túneles."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "matiza",
+          "quote": "el Área municipal de Políticas Sociales, Familia e Igualdad, que encabeza José Fernández, incorporará en 2027 una novedad [...] La iniciativa combinará acompañamiento profesional, ayudas económicas para afrontar los gastos iniciales"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo Madrid",
+          "stance": "matiza",
+          "quote": "se busca favorecer la construcción de al menos 240 viviendas sin protección (tienen un uso residencial libre)"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen presenta como hecho que los túneles \"abren en diciembre\" cuando la única fuente (Confidencial Digital) solo lo anuncia, sin día ni año; y el título atribuye a Almeida el plan de sinhogarismo que la propia fuente del área achaca a José Fernández. El \"240\" es \"al menos 240\" o \"hasta 240\" según el medio.",
+        "verdict": "mantener",
+        "alternative": "El plan de sinhogarismo podría ser una iniciativa del concejal de Políticas Sociales sin crédito asignado, y la salida a licitación de las parcelas podría quedar supeditada a su venta previa o a la tramitación urbanística, retrasándose más allá de 2027; los túneles podrían abrirse en diciembre de otro año o aplazarse por obra.",
+        "missing": "Falta fuente oficial del Ayuntamiento/DGT que fije el mes y año de apertura de los túneles y el calendario de licitación; no hay ninguna fuente de izquierda o centro que contraste."
+      },
+      "durations": {
+        "analyse": 90.4,
+        "bodies": 0.3,
+        "contrast": 52.2,
+        "gather": 0.1,
+        "redteam": 58.9,
+        "triage": 3.3
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 11,
+      "picked": [
+        {
+          "title": "v2026.50.10 (release candidate)",
+          "outlet": "Lemonade releases",
+          "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.50.10",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Lemonade añade Qwen4-35B-A3B en llama.cpp y Loom para Strix Halo",
+        "bluf": "La candidata a versión Lemonade Server v2026.50.10, del 9 de diciembre de 2026, incorpora Qwen4-35B-A3B para Loom y llama.cpp, con variantes -Loom y -GGUF, y cita Strix Halo y R9700. La nota no da benchmarks.",
+        "facts": [
+          {
+            "text": "Las notas de la candidata a versión Lemonade Server v2026.50.10, del 9 de diciembre de 2026, indican que Qwen4 está disponible en Loom y llama.cpp, con las variantes Qwen4-35B-A3B-Loom y Qwen4-35B-A3B-GGUF, y citan Strix Halo y R9700 entre las plataformas. La fuente no da cifras de benchmarks.",
+            "quote": "Qwen4 supported on Loom and llama.cpp! Strix Halo and R9700: for the fastest speeds, use Loom with lemonade pull Qwen4-35B-A3B-Loom llama.cpp users on all platforms, use lemonade pull Qwen4-35B-A3B-GGUF",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La variante GGUF de Qwen4-35B-A3B se descargará y ejecutará en local en un Strix Halo de 128 GB con llama.cpp o Lemonade; su rendimiento no está medido en ninguna fuente.",
+        "term": "probable",
+        "assumption": "La candidata a versión pasa a estable y la variante GGUF se carga en llama.cpp sin requisitos adicionales de memoria.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 9 de diciembre de 2026 las notas de Lemonade Server v2026.50.10 indican Qwen4-35B-A3B disponible en Loom y llama.cpp, con variantes -Loom y -GGUF, citando Strix Halo y R9700. La fuente no da benchmarks ni dice si los pesos son abiertos."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El texto citado no da fecha: el \"9 de diciembre de 2026\" del resumen y del hecho 1 no es verificable con la fuente (la nota se identifica sólo como \"candidate-v2026.50.10\"), y el título da como añadido algo publicado únicamente en candidata a versión; el resto se sostiene.",
+        "verdict": "mantener",
+        "alternative": "La nota asocia Strix Halo con el uso de Loom para máxima velocidad y no afirma que el GGUF rinda allí: la variante podría exigir ajustes de cuantización o memoria, y la candidata podría no publicarse como estable tal cual.",
+        "missing": "Falta la nota completa con su fecha y estado, y pruebas independientes (benchmarks) en Strix Halo; hay una sola fuente, la del propio proveedor, sin contraste externo."
+      },
+      "durations": {
+        "analyse": 157.2,
+        "bodies": 0.1,
+        "contrast": 0.2,
+        "gather": 0.1,
+        "redteam": 134.4,
+        "triage": 3.2
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 11,
+      "picked": [
+        {
+          "title": "v2026.50.10",
+          "outlet": "Lemonade releases",
+          "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.50.10",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Lemonade lanza la versión v2026.50.10 sin notas de cambios",
+        "bluf": "La lista de lanzamientos de Lemonade registra la versión v2026.50.10 el 9 de diciembre de 2026. La fuente no aporta notas, cifras de velocidad ni menciones a AMD gfx1151 o Vulkan.",
+        "facts": [
+          {
+            "text": "La lista de lanzamientos de Lemonade registra la versión v2026.50.10, fechada el 9 de diciembre de 2026. La fuente no informa de cambios, cifras de velocidad ni referencias a AMD gfx1151 o Vulkan.",
+            "quote": "cita no verificada",
+            "type": "ausencia",
+            "unverified": true
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen y el hecho 1 atribuyen a la fuente una fecha, 9 de diciembre de 2026, que no aparece en el texto citado, donde solo se lee 'v2026.50.10. Lemonade v2026.50.10'.",
+        "verdict": "mantener",
+        "alternative": "La fecha puede proceder de la página completa de lanzamientos (columna o encabezado del tag) que el fragmento citado no recoge, y no de una invención del informe.",
+        "missing": "Falta el capture completo de la página de lanzamientos (con fechas) y una segunda fuente, como el repositorio o el tag del proyecto, para confirmar la fecha."
+      },
+      "durations": {
+        "analyse": 23.3,
+        "bodies": 1.8,
+        "contrast": 0.2,
+        "gather": 0.1,
+        "redteam": 41.5,
+        "triage": 1.9
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T6",
+      "pool": 11,
+      "picked": [
+        {
+          "title": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum's Helios using AI",
+          "outlet": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNUIyd1lDWkhRYnVfeEEzcGZ2by0xRlNjRGZsY0U3NDRzYjAycmY4X1V1eGh2dkhrVVprTzRkUW8wOFFuZE1qZUdxT203RVFDV1pCV1BhVnNHczgwVkxlMzBscVVKMVNpRmxLRXRrQzNWTjQ4Sjk4T0J3LVM1Zy1fRy1QZHJ4bkk1c1IwNm11V2RPV2YtZXMySkp4UFNOd25kM0hTTWU3QWg?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "BlueQubit y RIKEN anuncian ventaja cuántica con IA en Helios, de Quantinuum",
+        "bluf": "Yahoo Finance informa, el 8 de diciembre de 2026, que BlueQubit y RIKEN lograron ventaja cuántica en Helios, de Quantinuum, usando IA. La fuente no da fidelidad, qubits ni benchmark. No hay récord verificable.",
+        "facts": [
+          {
+            "text": "El 8 de diciembre de 2026, BlueQubit y RIKEN anuncian, según Yahoo Finance, ventaja cuántica en Helios, el sistema de Quantinuum, usando IA. La fuente no informa de tasa de error, fidelidad, número de qubits ni del benchmark usado.",
+            "quote": "BlueQubit and RIKEN Achieve Quantum Advantage on Quantinuum's Helios using AI",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El detalle del resultado (instancia resuelta, qubits de Helios empleados y baseline clásico) se publicará por separado del anuncio antes del 31 de enero de 2027.",
+        "term": "probable",
+        "assumption": "El titular procede de un comunicado de BlueQubit y RIKEN; la documentación técnica va aparte."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen y el hecho 1 fechan la nota el 8 de diciembre de 2026, fecha que no consta en el texto aportado, que además es solo el titular (duplicado) de un comunicado, sin contenido que detalle el resultado.",
+        "unsupported": "Falla (b): la base solo indica que la fuente no da detalle técnico; de esa ausencia no se sigue que vayan a publicarse por separado unos detalles ni el plazo del 31 de enero de 2027.",
+        "verdict": "retirar",
+        "alternative": "La falta de detalle se explica por lo breve del titular en un agregador; el resultado puede proceder de un paper ya publicado, de un dato promocional del comunicado o simplemente no llegar a documentarse.",
+        "missing": "Falta el comunicado o preprint original de BlueQubit/RIKEN y Quantinuum, y una segunda fuente independiente que feche y verifique el anuncio."
+      },
+      "durations": {
+        "analyse": 71.3,
+        "bodies": 0.3,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "redteam": 52.5,
+        "triage": 2.3
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 56,
+      "picked": [
+        {
+          "title": "AI safety startup White Circle raises $60m at $500m valuation",
+          "outlet": "Sifted",
+          "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+          "letter": "B"
+        },
+        {
+          "title": "Porsche Ventures lanza un fondo de capital riesgo de 150 millones de euros dedicado a tecnología avanzada",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/venture-capital/porsche-ventures-lanza-un-fondo-de-capital-riesgo-de-150-millones-de-euros-dedicado-a-tecnologia-avanzada/",
+          "letter": "C"
+        },
+        {
+          "title": "Noviembre suma 365M€ de inversión al ecosistema a un 2026 marcado por las grandes operaciones",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/noviembre-suma-365me-de-inversion-al-ecosistema-a-un-2026-marcado-por-las-grandes-operaciones/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid registró 129,75M€ en noviembre en cuatro operaciones, con REVEL y Devengo",
+        "bluf": "El Referente da a Madrid 129,75M€ en noviembre de 2026, el 35,5% del total español. REVEL aporta 120M€ y Devengo 5M€. Sin REVEL, Madrid moviliza 9,75M€ en las otras tres operaciones.",
+        "facts": [
+          {
+            "text": "El Referente informa de que la Comunidad de Madrid cerró noviembre de 2026 con 129,75M€ en cuatro operaciones, el 35,5% de la financiación española del mes. REVEL aporta 120M€, Devengo 5M€, Alpha Unmanned Systems 4M€ y Reversa 750.000€.",
+            "quote": "La Comunidad de Madrid ocupa la segunda posición con 129,75M€ en cuatro operaciones , lo que equivale al 35,5% del total mensual […] La mayor parte procede de REVEL (120M€)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Madrid seguirá concentrando su financiación en un grupo reducido de compañías: las rondas de 1M€ o más las pondrán empresas ya visibles de movilidad, fintech y aeroespacial, y no aparecerán cierres de startups madrileñas en el registro mensual.",
+        "term": "probable",
+        "assumption": "Las cifras mensuales de El Referente recogen todas las operaciones españolas y su asignación por comunidad autónoma.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sí. El Referente da a Madrid 129,75M€ en cuatro operaciones en noviembre de 2026: REVEL (120M€), Devengo (5M€), Alpha Unmanned Systems (4M€) y Reversa (750.000€). REVEL combina ampliación, compra de participaciones de socios y conversión de convertibles. La fuente no informa de cierres."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El texto fuente solo da el total estatal (365,07M€ en 20 operaciones) y las tres mayores operaciones; no menciona reparto por comunidad autónoma, los 129,75M€ de Madrid, el 35,5%, ni las operaciones de Devengo, Alpha Unmanned Systems y Reversa.",
+        "unsupported": "Falla (b) y (a): el hecho 1 (un solo mes y sus importes) no contiene información sectorial ni sobre rondas bajo 1M€, y el juicio afirma en futuro cerrado que no habrá cierres madrileños pequeños y sin plazo definido.",
+        "verdict": "retirar",
+        "alternative": "El pico de noviembre puede deberse a una única operación muy grande (REVEL) y no a un patrón estructural del ecosistema madrileño; en otros meses pueden aparecer rondas pequeñas de startups de la región.",
+        "missing": "Falta el desglose autonómico original de El Referente y al menos una segunda fuente que confirme las cuatro operaciones madrileñas, sus sectores y los meses anteriores."
+      },
+      "durations": {
+        "analyse": 119.4,
+        "bodies": 2,
+        "contrast": 3.3,
+        "gather": 0.1,
+        "redteam": 89.8,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 56,
+      "picked": [
+        {
+          "title": "La Terminal abre convocatoria para la VI edición de Take Off, el programa que convierte ideas tecnológicas en negocios validados",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "La Terminal de Zaragoza abre convocatoria de Take Off, gratuita y de ámbito nacional",
+        "bluf": "La Terminal abrió la inscripción de Take Off, VI edición: programa gratuito y nacional de once semanas, hasta el 13 de diciembre de 2026. Seleccionará 10 proyectos, que comunicará el 29 de diciembre.",
+        "facts": [
+          {
+            "text": "La Terminal, incubadora-aceleradora de startups del Ayuntamiento de Zaragoza gestionada por Fundación hiberus e hiberus, ha abierto la inscripción de Take Off, VI edición, un programa de validación gratuito y de ámbito nacional, abierto hasta el 13 de diciembre de 2026 a las 23:59:59.",
+            "quote": "La Terminal, la incubadora-aceleradora de startups tecnológicas del Ayuntamiento de Zaragoza, gestionada por Fundación hiberus e hiberus, ha abierto el plazo de inscripción de la VI edición de Take Off",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Terminal comunicará por correo electrónico los 10 proyectos seleccionados el 29 de diciembre y cerrará la edición con un Demo Day presencial en Etopia, Centro de Emprendimiento, Tecnología e Innovación de Zaragoza. María Lozano, directora de La Terminal, dice que el programa es una oportunidad para quienes tienen una idea y necesitan pasar a la acción.",
+            "quote": "Los proyectos seleccionados se comunicarán por correo electrónico el 29 de diciembre",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Otras incubadoras y aceleradoras españinas abrirán antes del 31 de marzo de 2027 convocatorias de apoyo a startups con inscripción en línea y selección de proyectos.",
+        "term": "probable",
+        "assumption": "Que lo anunciado por La Terminal representa la actividad habitual del ecosistema público de incubación español en 2027."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (b): el único hecho de la base describe la convocatoria de una sola incubadora municipal de Zaragoza; no hay ningún hecho ni fuente sobre convocatorias de otras incubadoras y aceleradoras españolas, y el juicio se apoya en la asunción declarada, no en la base.",
+        "verdict": "retirar",
+        "alternative": "Que La Terminal abra su VI edición solo refleja su propio ciclo anual: nada indica que el resto del ecosistema tenga calendario de inscripciones en ese plazo, ni que sus programas incluyan selección de proyectos por convocatoria abierta.",
+        "missing": "Falta el final del texto de la fuente (gratuidad, 10 proyectos, 29 de diciembre, Demo Day en Etopia) y cualquier fuente sobre convocatorias de otras incubadoras españolas."
+      },
+      "durations": {
+        "analyse": 42.6,
+        "bodies": 0.1,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "redteam": 67.2,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 25,
+      "picked": [
+        {
+          "title": "Can You Hear the Sound?",
+          "outlet": "Mondo Sonoro",
+          "url": "https://www.mondosonoro.com/criticas/discos-musica/head-holes-can-you-hear-the-sound/",
+          "letter": "C"
+        },
+        {
+          "title": "Las pequeñas salas de Madrid se suman a las quejas vecinales por el “chorreo” de macroeventos: “Baja la facturación”",
+          "outlet": "Genbeta",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRTdjX2NuVTR6OHJZWnRuZmFFZDdjSHhZWnd2NENnMDJza0pBdG1Pd01qNk9nM1RjR2JXVEtTc1NERWhtdVllUklycWMtQVZzRWJGYmtJR3hyd2VRZEViWHlDYVFub25Pek9LOFBIX0ZVOVowSzNNOE4ya3dreENxbGFpcWNnZE5hd2kxd25OY2g0MU5CWEhlUVJrUWhNZmZZSkh2bkVDOHM1OWJNazc4M0dXU21kY096c1hHdzR30gG-AUFVX3lxTE9FN2NfY25VNHo4clladG5mYUVkN2NIeFlad3Y0Q2cwMnNrSkF0bU93TWo2T2czVGNHYldUS1NzU0RFaG11WWVSSXJxYy1BVnNFYkZia0lHeHJ3ZVFkRWJYeUNhUW5vbk96T0s4UEhfRlU5WjBLM004TjJrd2t4Q3FsYWlxY2dkTmF3aTF3bk5jaDQxTkJYSGVRUmtRaE1mZllKSHZuRUM4czU5Yk1rNzgzR1dTbWRjT3pzWEd3NHc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Arte joven en Madrid: exposiciones, festivales y oportunidades",
+          "outlet": "Madridiario",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTmE0dzFmY0YxWmRLNU5XdGZUb1dEWFZXZjEta1VtNE9WbkV0N0NuQ2c4UzV3ZjNmcnRzZFZCY2FWQzhGTnUyNzJMS0JQa0Q2bExXeXFqbFdKMWprc25iZ2NnWTdPQzc1N055VmJNYWszdzVwSnJKUjREV0IwYXJGNFlFbmxOd1NtdUIzQXM4Z0pHUVVCUnM5cS1BSXNpQnJOMW1JRHJDeVhSQ2w0blhib3Y4Z05UU2pwMVcxYlVjbk9VeW1BOFA4SEp3eThqVWlDUGxKcDgyWXlGRFlqb01fLXlJUEltcTFzS1RaWEhEZ2k2WDZWdVA4ak5MWUEzMUI2b284enNVOWo1dkFJUjRNYUkyUzk?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "programa exposiciones La Casa Encendida Matadero CentroCentro diciembre 2026",
+        "reason": "V1 prioridad alta sin titulares con eventos concretos en las zonas de interés",
+        "kind": "primario"
+      },
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 111.6,
+        "triage": 3
+      }
+    }
+  ]
+}

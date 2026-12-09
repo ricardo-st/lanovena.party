@@ -1,0 +1,20 @@
+domain: larepublica.ec
+name: 'La República EC'
+status: aprobado
+kind: digital
+country: EC
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo describe como publicación periódica con web oficial en este dominio.'
+  - 'Aparece citado en Google News con titulares reales, sin señalamiento de verificadores.'
+  - 'El aviso legal no identifica propietario ni redacción; titular actual sobre política española genera duda sobre relevancia editorial para Ecuador.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/larepublica.ec' }
+  - { label: 'Página principal', url: 'https://www.larepublica.ec/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.larepublica.ec/quienes-somos/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16587746' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22larepublica.ec%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

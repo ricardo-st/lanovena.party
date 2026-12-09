@@ -1,0 +1,18 @@
+domain: correodelsur.com
+name: 'Correo del Sur'
+status: revisar
+kind: diario
+country: BO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'El propio medio se identifica como diario de Sucre, Bolivia (E2), con titulares activos (E4, E5), pero no hay prueba externa independiente que confirme su identidad periodística: la entrada de Wikipedia corresponde a una novela homónima (E3).'
+  - 'Los verificadores han encontrado en Correo del Sur contenidos señalados como falsos o no verificados por el propio medio y por terceros.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/correodelsur.com' }
+  - { label: 'Página principal', url: 'https://correodelsur.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Correo_del_Sur' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22correodelsur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

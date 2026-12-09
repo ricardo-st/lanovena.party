@@ -1,0 +1,18 @@
+domain: madrid.es
+name: 'Ayuntamiento de Madrid'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+owner: 'Ayuntamiento de Madrid'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican madrid.es como web oficial del Ayuntamiento de Madrid, institución pública.'
+  - 'Los titulares del propio sitio se refieren a Almeida (alcalde) y actividades municipales, coherente con fuente institucional oficial.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Madrid' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2807' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

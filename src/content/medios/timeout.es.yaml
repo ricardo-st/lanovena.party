@@ -1,0 +1,15 @@
+domain: timeout.es
+name: 'Time Out Barcelona / España'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Aparece en Google News como fuente reconocida (Time Out, Time Out Worldwide), lo que confirma su existencia y actividad editorial.'
+  - 'No se ha podido verificar propietario ni redacción con pruebas externas independientes (RDAP falla, home da 403).'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22timeout.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

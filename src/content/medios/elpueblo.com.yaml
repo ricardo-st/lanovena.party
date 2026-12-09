@@ -1,0 +1,21 @@
+domain: elpueblo.com
+name: 'El Pueblo'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como sitio web de noticias mexicano con dominio elpueblo.com, pero no lo describe como periódico formal.'
+  - 'Solo se conoce un propietario (director general), sin empresa editora identificada; falta verificación externa adicional.'
+  - 'Los titulares en Google News que aparecen son desmentidos de desinformación publicados por el medio, no señalamientos contra él; verificadores independientes no encontrados.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elpueblo.com' }
+  - { label: 'Página principal', url: 'https://elpueblo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elpueblo.com/pages/anunciate.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_pueblo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q87119320' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elpueblo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo

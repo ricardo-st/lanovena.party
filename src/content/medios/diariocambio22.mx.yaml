@@ -1,0 +1,15 @@
+domain: diariocambio22.mx
+name: 'Diario CAMBIO22'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'No se pudo acceder a la home page (HTTP 403) ni obtener datos RDAP; propietario y redacción no identificados.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariocambio22.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-09
+vettedBy: modelo
