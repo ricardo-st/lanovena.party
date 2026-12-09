@@ -1,0 +1,19 @@
+domain: madridactual.es
+name: 'Madrid Actual'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Info Madrid Comunicación y Prensa, S.L.'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico en línea español con web oficial en este dominio; aparece citado en Google News sin señalamiento de verificadores.'
+  - 'Propietario identificado en aviso legal: Info Madrid Comunicación y Prensa, S.L., con CIF y domicilio social.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.madridactual.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.madridactual.es/aviso-legal-y-contacto' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q142367026' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridactual.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

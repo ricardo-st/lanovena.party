@@ -1,0 +1,17 @@
+domain: aqui.madrid
+name: 'Aquí Madrid'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital con redacción identificable y presencia en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/aqui.madrid' }
+  - { label: 'Página principal', url: 'https://aqui.madrid/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://aqui.madrid/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aqui.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

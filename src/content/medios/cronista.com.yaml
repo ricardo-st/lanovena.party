@@ -1,0 +1,21 @@
+domain: cronista.com
+name: 'El Cronista'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Grupo América / Francisco de Narváez'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican El Cronista como periódico argentino con web oficial en cronista.com, propietario y fundación documentados desde 1908.'
+  - 'Verificadores no señalan desinformación; los resultados de Google News muestran titulares legítimos del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cronista.com' }
+  - { label: 'Página principal', url: 'https://www.cronista.com/espana/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cronista.com/institucionales/contacto/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Cronista_(Buenos_Aires)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q778813' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cronista.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

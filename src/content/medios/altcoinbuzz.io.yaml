@@ -1,0 +1,16 @@
+domain: altcoinbuzz.io
+name: 'Altcoin Buzz'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin resultados en verificadores ni en Wikipedia/Wikidata; no hay prueba externa que respalde la fiabilidad del medio.'
+  - 'El propio medio se autodenomina ''independent'' pero no consta propietario ni redacción identificada con claridad editorial verificable.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.altcoinbuzz.io/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.altcoinbuzz.io/bitcoin-falls-about-21-in-a-week-can-40-833-hold' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22altcoinbuzz.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

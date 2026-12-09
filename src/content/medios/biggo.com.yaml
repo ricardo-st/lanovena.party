@@ -1,0 +1,20 @@
+domain: biggo.com
+name: 'BigGo'
+status: revisar
+kind: digital
+country: TW
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikidata lo describe como sitio de comparación de precios, no como medio informativo ni agencia.'
+  - 'Su contenido principal es comparador de precios y asistente de compras; los titulares citados parecen agregados de terceros, no producción editorial propia.'
+  - 'Sin resultados en verificadores ni referencias externas que respalden su fiabilidad periodística.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/biggo.com' }
+  - { label: 'Página principal', url: 'https://biggo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://biggo.com/official/aboutus' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q97582246' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22biggo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

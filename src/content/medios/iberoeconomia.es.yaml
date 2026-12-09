@@ -1,0 +1,16 @@
+domain: iberoeconomia.es
+name: 'Iberoeconomía'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Portal digital especializado en economía; aparece en Google News, pero no hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identidad del propietario.'
+  - 'Sin página legal ni datos de propietario identificables; se desconoce quién opera el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.iberoeconomia.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22iberoeconomia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

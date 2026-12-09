@@ -1,0 +1,17 @@
+domain: citybiz.co
+name: 'citybiz'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como publicación de noticias de negocios en línea con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores; falta de resultados no prueba fiabilidad pero no hay indicios negativos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.citybiz.co/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q140034918' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22citybiz.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

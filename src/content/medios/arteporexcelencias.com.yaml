@@ -1,0 +1,17 @@
+domain: arteporexcelencias.com
+name: 'Arte por Excelencias'
+status: revisar
+kind: digital
+country: CU
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio cultural sobre arte del Caribe y las Américas, presente en Google News con artículos propios, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad.'
+  - 'Sin página legal ni propietario identificable; dominio registrado desde 2009 pero eso no basta para aprobar.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/arteporexcelencias.com' }
+  - { label: 'Página principal', url: 'https://www.arteporexcelencias.com/es' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22arteporexcelencias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: elbebe.com
+name: 'Elbebe.com'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio especializado en embarazo y crianza sin propietario ni redacción identificados.'
+  - 'Dominio antiguo (1999) y presencia mínima en Google News, pero sin verificación externa que confirme fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elbebe.com' }
+  - { label: 'Página principal', url: 'https://www.elbebe.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elbebe.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

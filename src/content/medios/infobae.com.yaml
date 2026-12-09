@@ -1,0 +1,20 @@
+domain: infobae.com
+name: 'Infobae'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Daniel Hadad'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata describen Infobae como un diario en línea argentino con web oficial en infobae.com, propietario Daniel Hadad desde 2002.'
+  - 'El medio muestra redacción activa con secciones temáticas y cobertura internacional (España, Argentina, México, etc.).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/infobae.com' }
+  - { label: 'Página principal', url: 'https://www.infobae.com/espana/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.infobae.com/espana/2026/12/06/el-gobierno-de-sanchez-festeja-una-constitucion-que-estara-con-nosotros-blindando-y-ampliando-nuestros-derechos-siempre-y-el-pp-de-feijoo-pide-celebrarla-uniendonos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Infobae' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5915760' }
+vettedAt: 2026-12-08
+vettedBy: modelo

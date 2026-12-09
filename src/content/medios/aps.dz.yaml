@@ -1,0 +1,17 @@
+domain: aps.dz
+name: 'Agencia de Prensa Argelina (APS)'
+status: revisar
+kind: agencia
+country: DZ
+language: ar
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikidata confirma que es agencia de noticias internacional con sede en Argel desde 1961; Google News la referencia como fuente.'
+  - 'Propiedad estatal argelina; Argelia no cuenta con prensa libre consolidada, por lo que se aplica el criterio de Estado sin prensa libre → revisar.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.aps.dz/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1162323' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aps.dz%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

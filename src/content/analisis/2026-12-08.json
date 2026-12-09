@@ -1,0 +1,882 @@
+{
+  "day": "2026-12-08",
+  "vetted": [
+    {
+      "domain": "moncloa.com",
+      "status": "revisar",
+      "reason": "Sin página legal ni propietario identificado; Wikipedia solo ofrece una página de desambiguación, no confirma que sea un medio."
+    },
+    {
+      "domain": "quantumzeitgeist.com",
+      "status": "revisar",
+      "reason": "Sin verificación externa: no aparece en Wikipedia, Wikidata ni verificadores (E4). Solo se conoce por su propia descripción (E2, E3)."
+    },
+    {
+      "domain": "ecosistemastartup.com",
+      "status": "revisar",
+      "reason": "Declara explícitamente que opera con IA y automatización, lo que sugiere granja de contenido."
+    },
+    {
+      "domain": "conciertospormadrid.com",
+      "status": "vetado",
+      "reason": "Agenda SEO con uso intensivo de emojis y keywords, sin propietario ni redacción identificada."
+    },
+    {
+      "domain": "larazon.es",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que La Razón es un periódico español (1998-) con web oficial larazon.es, propiedad de Grupo Planeta; Wikipedia lo describe como periódico editado en Madrid desde 1998."
+    },
+    {
+      "domain": "01net.it",
+      "status": "revisar",
+      "reason": "Sin verificación externa (sin resultados en verificadores, sin Wikipedia ni Wikidata)."
+    },
+    {
+      "domain": "emprendedores.es",
+      "status": "revisar",
+      "reason": "Aparece en Google News como «Revista Emprendedores», lo que indica publicación reconocida, pero no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio."
+    },
+    {
+      "domain": "infobae.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata describen Infobae como un diario en línea argentino con web oficial en infobae.com, propietario Daniel Hadad desde 2002."
+    },
+    {
+      "domain": "biggo.com",
+      "status": "revisar",
+      "reason": "Wikidata lo describe como sitio de comparación de precios, no como medio informativo ni agencia."
+    },
+    {
+      "domain": "aps.dz",
+      "status": "revisar",
+      "reason": "Wikidata confirma que es agencia de noticias internacional con sede en Argel desde 1961; Google News la referencia como fuente."
+    },
+    {
+      "domain": "actualtv.es",
+      "status": "revisar",
+      "reason": "No se identifica propietario ni redacción en el aviso legal; solo se describe como 'medio de comunicación digital' sin titular concreto."
+    },
+    {
+      "domain": "cronista.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican El Cronista como periódico argentino con web oficial en cronista.com, propietario y fundación documentados desde 1908."
+    },
+    {
+      "domain": "blockchain.news",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio ni de su propietario."
+    },
+    {
+      "domain": "iberoeconomia.es",
+      "status": "revisar",
+      "reason": "Portal digital especializado en economía; aparece en Google News, pero no hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identidad del propietario."
+    },
+    {
+      "domain": "albaceteabierto.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como diario español con web oficial en este dominio; aparece en Google News sin señalamiento de verificadores."
+    },
+    {
+      "domain": "aqui.madrid",
+      "status": "revisar",
+      "reason": "Medio digital con redacción identificable y presencia en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad."
+    },
+    {
+      "domain": "neoteo.com",
+      "status": "revisar",
+      "reason": "Medio digital de tecnología con secciones temáticas definidas y presencia en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique propietario."
+    },
+    {
+      "domain": "arteinformado.com",
+      "status": "revisar",
+      "reason": "Portal de arte contemporáneo iberoamericano con actividad editorial verificable desde al menos 2011."
+    },
+    {
+      "domain": "cantabrialiberal.com",
+      "status": "revisar",
+      "reason": "Medio digital regional con secciones variadas y contenido de opinión marcado; sin embargo, no se identifica propietario ni redacción en pruebas externas."
+    },
+    {
+      "domain": "pasqualepillitteri.it",
+      "status": "revisar",
+      "reason": "Es el sitio personal de un ingeniero informático de Palermo, no un medio con redacción identificable."
+    },
+    {
+      "domain": "territoriofintech.com",
+      "status": "revisar",
+      "reason": "Aparece en Google News con titulares sobre fintech y banca, lo que indica actividad editorial real."
+    },
+    {
+      "domain": "arteporexcelencias.com",
+      "status": "revisar",
+      "reason": "Medio cultural sobre arte del Caribe y las Américas, presente en Google News con artículos propios, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad."
+    },
+    {
+      "domain": "elcorreodepozuelo.com",
+      "status": "revisar",
+      "reason": "Blog local autogestionado por una sola persona (seudónimo \"Capitán Possuelo\") sin redacción identificable ni página legal; no consta en Wikipedia, Wikidata ni verificadores externos."
+    },
+    {
+      "domain": "247wallst.com",
+      "status": "revisar",
+      "reason": "Wikidata lo describe como sitio web financiero, no como periódico ni agencia con redacción acreditada."
+    },
+    {
+      "domain": "webpicking.com",
+      "status": "revisar",
+      "reason": "Portal especializado en logística con fundadores identificados y contenido propio verificable, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad periodística."
+    },
+    {
+      "domain": "cineytele.com",
+      "status": "revisar",
+      "reason": "Medio especializado en cine y televisión con dominio desde 1997 e indexado en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni propietario."
+    },
+    {
+      "domain": "lasprovincias.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico español fundado en 1866, propiedad de Vocento, con web oficial en este dominio."
+    },
+    {
+      "domain": "aiweekly.co",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificables; el aviso legal no aporta datos editoriales."
+    },
+    {
+      "domain": "cotilleo.es",
+      "status": "revisar",
+      "reason": "No se identifica propietario ni redacción; el aviso legal no aporta datos de empresa editora."
+    },
+    {
+      "domain": "madridactual.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico en línea español con web oficial en este dominio; aparece citado en Google News sin señalamiento de verificadores."
+    },
+    {
+      "domain": "altcoinbuzz.io",
+      "status": "revisar",
+      "reason": "Sin resultados en verificadores ni en Wikipedia/Wikidata; no hay prueba externa que respalde la fiabilidad del medio."
+    },
+    {
+      "domain": "cronicanorte.es",
+      "status": "revisar",
+      "reason": "Propietario (Muchas Tablas S.L.) y director identificados en aviso legal del propio medio."
+    },
+    {
+      "domain": "mezha.net",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como medio de noticias ucraniano independiente con web oficial en este dominio; verificadores no lo señalan."
+    },
+    {
+      "domain": "berkeley.edu",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que es una universidad pública de investigación en EE. UU., fundada en 1868."
+    },
+    {
+      "domain": "elbebe.com",
+      "status": "revisar",
+      "reason": "Medio especializado en embarazo y crianza sin propietario ni redacción identificados."
+    },
+    {
+      "domain": "valencianoticias.com",
+      "status": "revisar",
+      "reason": "Medio digital activo desde 2013 con presencia en Google News y titulares de actualidad local verificables, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique propietario."
+    },
+    {
+      "domain": "citybiz.co",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como publicación de noticias de negocios en línea con web oficial en este dominio."
+    },
+    {
+      "domain": "elenanorabioso.com",
+      "status": "revisar",
+      "reason": "Se identifica como revista cultural underground independiente, pero no consta propietario ni equipo redactor en las pruebas."
+    },
+    {
+      "domain": "alinstantechihuahua.com",
+      "status": "revisar",
+      "reason": "Medio digital local de Chihuahua que publica noticias; se identifica como medio periodístico."
+    },
+    {
+      "domain": "cryptobriefing.com",
+      "status": "revisar",
+      "reason": "Medio digital especializado en criptoactivos activo desde 2017, pero sin prueba externa que confirme propietario ni redacción."
+    },
+    {
+      "domain": "andaluciainformacion.es",
+      "status": "aprobado",
+      "reason": "Wikipedia lo describe como emisora de radio andaluza (RAI) y Wikidata lo cataloga como diario español con web oficial en este dominio."
+    },
+    {
+      "domain": "explainx.ai",
+      "status": "revisar",
+      "reason": "Plataforma de aprendizaje de IA y noticias generadas; sin verificación externa (sin Wikipedia, Wikidata ni verificadores)."
+    },
+    {
+      "domain": "epe.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico español propiedad de Prensa Ibérica, con web oficial en epe.es."
+    },
+    {
+      "domain": "a2ztaxcorp.net",
+      "status": "revisar",
+      "reason": "Dominio registrado en diciembre de 2024, muy reciente; sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la entidad."
+    },
+    {
+      "domain": "antena3.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como canal de televisión español, propiedad de Atresmedia, con web oficial en este dominio."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 255,
+      "picked": [
+        {
+          "title": "Feijóo busca perfiles técnicos y con experiencia de gestión para su Gobierno, y no pedirá el carnet de afiliado del PP",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-busca-perfiles-tecnicos-experiencia-gestion-gobierno-no-pedira-carnet-afiliado-pp-20261208095949.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo, entre las prisas por gobernar y no precipitarse para ganar poder territorial en mayo",
+          "outlet": "infoLibre",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZERWTzVzVEpaTzNJTWJhYVN1OXQzaFpsMjNtNnVNV3BlTGZrN2h6VFYyTmppODhqenFCSVdZREV2d0xtdmNmUnNlSkZSMmRCNzVtLTdQclNfVEZ6a0xYNTJLcXY4VjR5RmFKVHZ2UENacUE2TnFqaE84b3pKeE4wcXpadWNFWHJWaGV2aUJ4YzRFaURnWXhsbGttZkF0SnpwdlZ5Z3JRblBDUHVvUWFz?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "Oficial | El BOE recoge una ayuda de hasta 15.000 euros para comprar casa antes de cumplir 36 años: el requisito del municipio que puede dejarte fuera",
+          "outlet": "El Cronista",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNMlZCd0MzZnlaQXh6UWxuV01VNjFYQlJIQjVkUm4tN1gtdkFDRGVPVVA0NWptVzBMeGRTMHpzSUNEVElEM3Y4Ym5xeVAwM0IxNTJRVFdLQUVoQ0FCelgyZ3p5ZF9EZldDbFN1M2VLZ1Q1UmdTbDZvMHBOOUJ3Z3hRS3dhVmVVSFFYWkZFZFg5U0VfOFZwcndWU01vNFRSZm1BSzVLY0xhc1h1VXh4cVg0THc2YTJWalFQd19YMTNzOGtReUtiTGpabEE2SnM3ampvNnp3b3BySndCU2hseGY4RzQxLUJGbGgzZ01ybm9XaDZrMjI3Q2thTDlRTWNsRTBJaHNzeVJScGhULUNFb2t5UE0zdS1uTmJIel9CS1Rn0gG4AkFVX3lxTE5RNkVpekZxVXkxM1k2WmdEYTdKZVcwZDZfV0RBX3EtaGwwV0NDSXZ1V2FvQTA5ZUtlWHRxRXZlUGwxTUxkV0duZ3F4cHotaFItNkZEOVdibXA3eHQzZmpTYUpFcl9hUnhyZkR2VWJiVVFUeFROOTZXTHBCNU42eHpyTjhmTVVzcXlpVUlFTGc3QlBNUkVFOExEclc4VjFMUlJXRFdQamFpbjluU0ZtZkotZEZ5WFBWc2ZvZ2RKbV9aenpMYjZ4a3FlWVRPOExwOEJuV1g1eFREV2xBaDZ2a3N2cWc4TGtpc3gteGFNMklEVzB5NnJ0NS04S0wzU28tQ3BpZ0VaME5uTW8xbmVqSkhsd3M2b1lveVlqTnI2eUFacFZmdWMyVnVjNEt5eFkwTGRyV18tTjdhWg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/08/6b185b93e9cf4aab558b457b.html",
+          "letter": "B"
+        },
+        {
+          "title": "La historia contará de Pedro Sánchez que empoderó a Abascal",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/08/6b17f41ee85ece7f3a8b4588.html",
+          "letter": "B"
+        }
+      ],
+      "gap": {
+        "query": "BOE 8 diciembre 2026 normas publicadas Real Decreto-ley",
+        "reason": "P1 pide normas de impacto general del BOE; los titulares 5/7/8 parecen explicaciones o referencias a normativa vigente,无",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Feijóo negocia con Vox un compromiso de cuatro o cinco Presupuestos",
+        "bluf": "Feijóo negocia con Vox un compromiso de cuatro o cinco Presupuestos. Busca técnicos sin carné del PP para un Ejecutivo de 14 o 15 carteras. El BOE recoge una ayuda de 15.000 euros de vivienda.",
+        "facts": [
+          {
+            "text": "Feijóo negocia con Vox un acuerdo de legislatura. Fuentes conocedoras de los primeros contactos indicaron a El Mundo que negocian un compromiso de cuatro Presupuestos Generales del Estado, que pueden ser cinco, según El Mundo del 8 de diciembre de 2026.",
+            "quote": "Una de las claves de la negociación entre el PP y Vox para cerrar un 'pacto de legislatura' son los compromisos de 'estabilidad'. […] Feijóo quiere que Abascal se comprometa a aprobar […] hasta cinco Presupuestos Generales del Estado.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El BOE recoge una ayuda de hasta 15.000 euros para comprar casa antes de cumplir 36 años, con un requisito del municipio que puede dejar fuera a solicitantes, según El Cronista del 8 de diciembre de 2026. La fuente no informa de la norma ni de su fecha de publicación.",
+            "quote": "Oficial | El BOE recoge una ayuda de hasta 15.000 euros para comprar casa antes de cumplir 36 años: el requisito del municipio que puede dejarte fuera",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "PP y Vox firmarán un acuerdo de legislatura con un compromiso de entre cuatro y cinco Presupuestos antes de que Feijóo constituya Gobierno, y ese Gobierno tendrá 14 o 15 carteras con ministros de perfil técnico sin carné del PP.",
+        "term": "probable",
+        "assumption": "Vox apoya la investidura de Feijóo y pone el compromiso de presupuestos como condición, dentro o fuera del Gobierno.",
+        "answer": {
+          "state": "parcial",
+          "text": "Feijóo busca técnicos sin carné del PP para un Ejecutivo de 14 o 15 carteras (Europa Press, 8-XII-2026). El Mundo informa de contactos PP-Vox para un pacto con cuatro o cinco Presupuestos. El BOE recoge una ayuda de 15.000 euros de vivienda."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "Ni el título ni el resumen se sostienen: el texto de El Mundo aportado es solo un sondeo postelectoral sobre si Vox entra en el Gobierno y no menciona ninguna negociación de un compromiso de cuatro o cinco PGE; ninguna fuente habla de técnicos sin carné ni de 14-15 carteras.",
+        "unsupported": "Falla (b): la base (hecho 1) solo cubre una negociación de cuatro o cinco PGE; no contiene nada sobre el número de carteras ni sobre ministros técnicos sin carné del PP, y el juicio da por hecho esa segunda parte.",
+        "verdict": "retirar",
+        "alternative": "Los datos de El Mundo reflejan preferencias de votantes, no contactos cerrados: Vox puede deciden por apoyo externo (6,4% de su electorado ya lo prefiere), negociar fuera del Gobierno o aplazar su decisión, y el número de carteras fijarse另.",
+        "missing": "Falta el texto completo de la información de El Mundo sobre los contactos PP-Vox (el fragmento es solo la encuesta), la fecha de la norma del BOE y la versión de Vox sobre el compromiso de Presupuestos y el reparto de车."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 255,
+      "picked": [
+        {
+          "title": "Dos atestados de la policía judicial implican a Rajoy en el caso Tándem sin que nadie proponga su imputación",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/atestados-policia-judicial-implican-rajoy-caso-tandem-nadie-proponga-imputacion_1_13721666.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Policía eleva a 180.000 euros la financiación supuestamente ilegal de la campaña de Alvise a las elecciones europeas",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/policia-eleva-180-000-euros-financiacion-supuestamente-ilegal-campana-alvise-elecciones-europeas_1_13717752.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "La Policía eleva a 180.713 euros la financiación supuestamente ilegal de Alvise Pérez",
+        "bluf": "La Policía eleva a 180.713 euros la financiación supuestamente ilegal de Alvise Pérez y pide diligencias al Supremo. Dos atestados citan a Rajoy en Tándem sin proponer su imputación; la UCO pidió investigar a Sánchez.",
+        "facts": [
+          {
+            "text": "Un informe de casi cien páginas de la Comisaría General de Información de la Policía Nacional, aportado al juez del Tribunal Supremo, eleva a 180.713 euros el dinero bajo sospecha con el que Alvise Pérez, eurodiputado y líder de Se Acabó La Fiesta, financió su campaña europea de 2024.",
+            "quote": "La Policía eleva a 180.713 euros el dinero bajo sospecha con el que Alvise Pérez financió la campaña de las europeas de 2024 […] Los investigadores piden al magistrado diligencias para comprobar el origen de los fondos.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El informe policial da por acreditado que Alvise Pérez recibió 110.000 euros de Álvaro Romillo, imputado en la Audiencia Nacional por el hundimiento de su plataforma de inversiones: 10.000 euros en abril de 2024 y un segundo cobro en efectivo de 100.000 euros.",
+            "quote": "El documento policial, de casi cien páginas, da por acreditado que el agitador ultra recibió un total de 110.000 euros de Álvaro Romillo –hoy imputado en la Audiencia Nacional por el hundimiento de su plataforma de inversiones–",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El juez del Tribunal Supremo admite diligencias sobre el origen de los fondos y amplía la instrucción contra Alvise Pérez y su partido por la campaña europea de 2024.",
+        "term": "probable",
+        "assumption": "El magistrado del Tribunal Supremo sigue el criterio de la Comisaría General de Información y admite diligencias solicitadas en causas de financiación de campañas."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Cronista",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Cronista",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen añade que \"dos atestados citan a Rajoy en Tándem sin proponer su imputación\" y que \"la UCO pidió investigar a Sánchez\": nada de eso consta en la única fuente aportada (elDiario.es), que trata solo de Alvise Pérez y SALF.",
+        "verdict": "mantener",
+        "alternative": "El instructor podría limitarse a tener por recibido el informe policial, sobreseer la parte relativa a los fondos o practicar solo diligencias ya propuestas, sin abrir pieza nueva contra el partido.",
+        "missing": "Falta contraste ajeno a elDiario.es y cualquier fuente sobre el estado del procedimiento en el Tribunal Supremo (autos del instructor, versión de Pérez y de SALF)."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 255,
+      "picked": [
+        {
+          "title": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+          "outlet": "El País",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOLW1kU01KVk9LNzB5THEtUkdHeFQtdDdtemtkNk9uc1BmZlIxeFVmUmJzQ3RJZ0s4RHZSUEhqSkhDM3k2bXN6MnEyN24taDZUbTdIYzJzcFROMzI1MkxtWk80cWNTdHNPcEMyN1AxYmhPY0ZaR0lrb2pQMzBVT1RUUEd5MjlCS05IT2owd3FhRi1UQlBkLW5MU2VSb0gwc2FUcXl0Nnl0TGt6dldrRmJ1RnB4V290RExDQjB3M1VDOFdTSE1rVlUtclpWSnJrWi0yRUZCZDZZVjdHcFMwcDJ3RDVESDV2aVF4SVdqU09UTEU1T2M0NU1YcdIBjAJBVV95cUxNSzY1MzNJTzdBTGthazdXTmJoSkZMdFRtdW00Ylh0NGg5Uk1IY2hNVFp2VjBJQkxXdVpPZU56cHd1a0hzN3R2aUlIVVcwT3h5OHZ1c1BwWjNKXzdwQ3Q0bFlDTG03RTZZazdCdVh5YWlmOE14YnQxZFdWZVRhcmtma1p0LWN1OFVSRTRkQUxaVFdFd05kdGpIejk3Z2F1cUNYcWxmZC11MnE1TGRsMGNySnE3QUlyM2Y3OXZRVVljMko5UTU2YmRCdUFWLXdQRFpNN2ZrUEZIRFlBT1RPVVF1NFBsTnliUFh5Q0ZNVGNvTFd2NDNrRVFTVjlCN1JoTWNhZC1MaGg5OWpyUXZq?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La Comisión Europea asume un papel más importante en las negociaciones del presupuesto de la UE",
+          "outlet": "Mezha (Межа)",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWGFVUUZiMmp0dFhQWm5UQTRheUtwS0Vad0RkUkUwU0tLSm52ZGkya0lLVTlhUWd3dUd6aDB4akdZcndGdHA5eTRpNU1RQUhkbDNGb3c4c3NRck9kdVUzSWxWempZdHRhYlQzZHU0MG1wUl9jNHZ0d1BnbGd3eGtmMTR3Xy1aZ3hlOXI5bHlpdHFOOFJnMW9N?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Council backs simpler EU rules for medical devices while safeguarding patient safety",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/08/council-backs-simpler-eu-rules-for-medical-devices-while-safeguarding-patient-safety/",
+          "letter": "A"
+        },
+        {
+          "title": "El Pentágono prepara el repliegue de 80.000 militares de EE UU en Europa ante un cierre del Gobierno",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOM2dKeV9kUkpxUEdMZUFHdDFuTjhrYlZQWlZEMDB0dnhsSlE4U1dBRDdKM1piSWNuQzZva1VRRVZyY2dRNURURUtfNC1DNXA0SWxQSXI5a1BoT2FTaE1KLTNKZHY5WXhmWE9KMks4b2hrWFRaTVF3R2h0ZnJDSnJMZGJ1OEU3UGcwY1BBcFB6MlBCeEw0VVNKaXppZjlJSk9XOW8tU0NDVDdlMnppMklaN19jVGl4enpBVjh4MFN2bFBlQWJod3hFM3RsZW5NcEJhcWJQOHFqZV_SAewBQVVfeXFMTXk4STRBVm9kLVFzZGNIWWpvZWotdk5FRDdpT1duTWt3ZW5QcnZicmZFZkhsVi0zX3d6ZVhvcWVxY0lHVGRxT290VXJFbjdNODNEUkJvTTJvbUZWU3RQaFlvRXF6UXRmM1RiTldUMm5aTC14ZjM2QkUzRDNpMnB3NWxGYmcxckpmVkRybHFUTHdpc2JpbFk3NHZlb0F4azBhQkg1bER3R2Z6UWRtSG8xSmVhRkh2RDdManNlaWd2VC13NGVtdG8xaWpPdzJzeW1EbmdYbU9SR3hNejY1bldUN0dDN1EtRkFoLXg0T2U?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Lecornu recurre al decreto para aprobar los presupuestos franceses con riesgo de censura",
+        "bluf": "El País informa de que Lecornu aprueba por decreto los presupuestos franceses y se arriesga a una moción de censura. El Consejo de la UE acordó su posición sobre dispositivos médicos. La Comisión asume más peso en el presupuesto europeo.",
+        "facts": [
+          {
+            "text": "El País informa de que el presidente del Gobierno francés, Sébastien Lecornu, recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe al Ejecutivo.",
+            "quote": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Mezha informa de que la Comisión Europea asume un papel más importante en las negociaciones del presupuesto de la UE. La fuente no da cifras ni nombres de los Estados implicados.",
+            "quote": "La Comisión Europea asume un papel más importante en las negociaciones del presupuesto de la UE",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Consejo de la UE acordó el 8 de diciembre de 2026 su posición sobre la revisión de las normas de dispositivos médicos y diagnóstico in vitro. Retira la recertificación rutinaria cada cinco años, salvo valoración única en dispositivos de riesgo alto, y refuerza el aviso de interrupciones de suministro.",
+            "quote": "The Council has agreed its position on the proposed revision of the regulations on medical devices and in vitro diagnostic devices, which aims to streamline the current regulatory framework",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Razón informa de que el Pentágono prepara el repliegue de 80.000 militares de EE UU en Europa ante un cierre del Gobierno. La fuente no informa de un calendario.",
+            "quote": "El Pentágono prepara el repliegue de 80.000 militares de EE UU en Europa ante un cierre del Gobierno",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Gobierno francés de Lecornu sale del curso de presupuestos sin moción de censura aprobada y mantiene el cargo hasta al menos febrero de 2027.",
+        "term": "probable",
+        "assumption": "Ningún grupo de la Asamblea Nacional reúne mayoría para una moción de censura que derribe al Ejecutivo en los próximos meses."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "matiza",
+          "quote": "El primer ministro francés, Sébastien Lecornu, aprobó los Presupuestos de la Seguridad Social mediante el artículo 49.3, evitando la votación parlamentaria. La Francia Insumisa y el Partido Socialista han anunciado que presentarán una moción de censura que podría hacer caer al Gobierno."
+        },
+        {
+          "fact": 3,
+          "outlet": "Euractiv",
+          "stance": "matiza",
+          "quote": "Council backs medical devices deal, disputes head to trilogue"
+        },
+        {
+          "fact": 4,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "El Pentágono prepara la retirada de tropas de Europa y el corte de ayuda militar a Ucrania si hay cierre del Gobierno de EEUU"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen dice que Lecornu \"aprueba por decreto\" los presupuestos, pero la fuente solo afirma que recurre al decreto para aprobarlos (medio adoptado, resultado no confirmado) y sitúa la censura como riesgo pendiente; el hecho 1 además lo llama \"presidente del Gobierno\" cuando las fuentes lo identifican como primer ministro.",
+        "unsupported": "Falla (b): la base (hecho 1) solo reporta el uso del decreto y el riesgo de censura; no aporta cálculo parlamentario ni ningún horizonte temporal, y la permanencia \"hasta al menos febrero de 2027\" procede de una asunción no verificada por ninguna fuente.",
+        "verdict": "retirar",
+        "alternative": "El riesgo de censura puede ser palanca de negociación: Lecornu podría superar un primer intento de moción y seguir gobernando con pactos o cambios, o, por el contrario, ceder antes de que el decreto llegue a votación.",
+        "missing": "Falta El Español (citado en el contraste) y el reparto de grupos y el historial de mociones en la Asamblea Nacional para sostener que no hay mayoría derogatoria ni el plazo de febrero de 2027."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 255,
+      "picked": [
+        {
+          "title": "De la calle y los centros de acogida a un hogar propio: el plan de Almeida con ayudas económicas y 'acompañante' para romper el círculo del sinhogarismo",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hWjVUN090XzZZREJ5aFRJLWdHNGI3ZFZlZnBkQW9RaEwxQ0t1Zmk2LTk1ZWNaR3lkblQ2RTJtQUExMm9TREowdkplLXNDSkdHUThuZ1k0bEp3dlBEdlVvejU4bVVoZEhPZ0lkR216X0dOVEM4dlRmdU930gF6QVVfeXFMTTF5V2E1cmFGQ3Y5Mk4zSi10emhRMHdNS1lfc1gxVkl4SWxQell6RHd6NXhCcHVwWmlHUHdWeHU2WU1seVNIeTlHQkxGeWFXekVHMFlJNlJjdTRrYW5DUnBUTGxlVHM0a2RKbEpMVjJ0V2YxSWYzQ291TXc?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "De Arganzuela a Barajas: Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vRk9hRVdVMlJRcG0tZlVOVU14c1B1QktxQVdYMDdDMzR2dktZZHM4TW9xRzVkZ0x6dlkwTlQzQTFLTXlfZGkyRXgzUlVHamx3TTlpMElvVGdDS1N0eXV4R3lFWDlhTzM4T2RWSEdhWEFZdVd5ZEdpUU5n0gF6QVVfeXFMTW0ycXpGeVV0VnJZRkVaR3lSLU4yTnNrTW84RDNmdld1a2RVdVVHU0FhZFV0OTFvTjhvWHdSTzh5S2w4Qk9MNlFyMm5tZXZxZ0ItQS1sQ1M4djZ2QlgtR0JyYV9GU1VQX0lTazdkUE0zYlNod2tUMnM0UFE?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid saca 12 parcelas para 240 viviendas y anuncia un plan de sinhogarismo",
+        "bluf": "El Mundo informa el 8 de diciembre de 2026 de dos medidas del Ayuntamiento: un plan contra el sinhogarismo con ayudas económicas y 'acompañante', y 12 parcelas en desuso para 240 viviendas de uso residencial libre.",
+        "facts": [
+          {
+            "text": "José Luis Martínez-Almeida, alcalde de Madrid, tiene un plan con ayudas económicas y un 'acompañante' para que las personas en la calle o en centros de acogida pasen a un hogar propio, según El Mundo del 8 de diciembre de 2026.",
+            "quote": "el plan de Almeida con ayudas económicas y 'acompañante' para romper el círculo del sinhogarismo",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo informa el 8 de diciembre de 2026 de que el Ayuntamiento de Madrid saca al mercado 12 parcelas en desuso, de Arganzuela a Barajas, para construir 240 viviendas de uso residencial libre.",
+            "quote": "Madrid pone en el mercado 12 parcelas en desuso para construir 240 viviendas de uso residencial libre",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Ayuntamiento de Madrid ejecutará la salida al mercado de las 12 parcelas y aprobará las ayudas del plan contra el sinhogarismo antes del final de 2027.",
+        "term": "probable",
+        "assumption": "Que el plan y la salida de parcelas reciban crédito presupuestario en los plenos municipales y no queden condicionados a financiación externa."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "reproduce",
+          "quote": "De la calle y los centros de acogida a un hogar propio: el plan de Almeida con ayudas económicas y 'acompañante' para romper el círculo del sinhogarismo"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo Madrid",
+          "stance": "confirma",
+          "quote": "el Ayuntamiento de Madrid, a través del Ärea de Urbanismo, Medio Ambiente y Movilidad, que encabeza Borja Carabante, lanza a concurso público 12 parcelas sin uso del Patrimonio Municipal del Suelo, para proceder a su enajenación. […] se busca favorecer la construcción de al menos 240 viviendas sin protección (tienen un"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Ambas medidas podrían quedarse en anuncio: la salida de parcelas depende de tramitación urbanística y de que la demanda de suelo libre encaje, y el plan podría financiarearse con fondos europeos o estatales y retrasarse o aprobarse en versión distinta.",
+        "missing": "Falta el texto completo de las notas (solo hay titulares), el calendario de los plenos y la partida presupuestaria, y fuentes del propio Ayuntamiento o de izquierda/centro para contrastar alcance y plazos."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 31,
+      "picked": [
+        {
+          "title": "b13079",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13079",
+          "letter": "A"
+        },
+        {
+          "title": "Ubuntu 26.10 vs. Windows 11 On HP ZBook Ultra G1a Shows Dominant Strix Halo Performance For Linux",
+          "outlet": "Phoronix",
+          "url": "https://www.phoronix.com/review/windows-linux-zbook-g1a-2026",
+          "letter": "B"
+        },
+        {
+          "title": "AMD's FastFlowLM NPU Backend For Ryzen AI Now \"Fully Open-Source\"",
+          "outlet": "Phoronix",
+          "url": "https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Mesa 26.3 y kernel 7.4 mejoran Strix Halo frente a Windows 11 según Phoronix",
+        "bluf": "Phoronix: Strix Halo con 128 GB rinde más bajo Ubuntu 26.10 con kernel 7.4 y Mesa 26.3 que bajo Windows 11. FastFlowLM 1.0.15 abre su backend NPU; llama.cpp corrige una lectura asíncrona de tamaño cero.",
+        "facts": [
+          {
+            "text": "Phoronix midió en un HP ZBook Ultra G1a con AMD Ryzen AI Max+ PRO 395, 128 GB de LPDDR5-8000 y Radeon 8060S el rendimiento bajo Windows 11 Pro y Ubuntu 26.10: el rendimiento es mayor en Ubuntu 26.10 y más aún con el kernel Linux 7.4 y Mesa 26.3-devel.",
+            "quote": "On Ubuntu 26.10 and even more so when moving to Linux 7.4 and Mesa 26.3-devel, the Strix Halo laptop performance is even stronger against Windows when looking at the ZBook Ultra G1a OS comparison in 2025.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Phoronix informa el 8 de diciembre de 2026 de FastFlowLM 1.0.15: el backend NPU de Ryzen AI pasa a código abierto completo (bibliotecas del motor, kernels .xclbin y conversor de pesos en flm-dev-kit/) y añade el modelo de visión MoE qwen4:35b-a3b (35B), optimizaciones de rendimiento y mejoras del backend GPU. Lo usa Lemonade.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          }
+        ],
+        "judgment": "El rendimiento iGPU de Strix Halo (gfx1151) medido en Ubuntu 26.10 mejora al pasar de Mesa 26.2 a Mesa 26.3 con kernel 7.4, y esa mejora se confirma en las versiones finales.",
+        "term": "probable",
+        "assumption": "La mejora medida con Mesa 26.3-devel y kernel 7.4 se mantiene en las versiones finales y en cargas de inferencia local.",
+        "answer": {
+          "state": "parcial",
+          "text": "llama.cpp del 8 de diciembre de 2026 corrige lecturas asíncronas de tamaño cero en ggml, con builds Vulkan y ROCm 10.0. Phoronix mide más rendimiento de Strix Halo en Ubuntu 26.10 con Mesa 26.3 que en Windows 11. FastFlowLM 1.0.15 abre su backend NPU."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen añade una corrección de llama.cpp (lectura asíncrona de tamaño cero) que no aparece en ninguna de las fuentes del informe, y el hecho 2 fecha la noticia el 8 de diciembre cuando la fuente indica el 7 de diciembre de 2026.",
+        "verdict": "rebajar",
+        "alternative": "La mejora podría deberse al salto de kernel 7.3 a 7.4 y a otros componentes por defecto de Ubuntu, no a Mesa 26.3, y el propio artículo solo la mide como ventaja relativa frente a Windows 11 en una sola máquina.",
+        "missing": "Faltan los resultados por prueba del artículo de Phoronix y cualquier fuente que respalde el dato de llama.cpp del resumen."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 31,
+      "picked": [
+        {
+          "title": "v0.35.0",
+          "outlet": "vLLM releases",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "vLLM 0.35.0 suma modelos abiertos como Inkling 2 Small 594B-A17B y cifras de throughput",
+        "bluf": "vLLM 0.35.0 (8 de diciembre de 2026) lista modelos abiertos —Inkling 2 Small 594B-A17B, MiniCPM5-15B-A2.5B, HY4, Kimi K3.1 Pro— y ganancias de decode de 2.16x a 2.63x. La fuente no da benchmarks de calidad.",
+        "facts": [
+          {
+            "text": "Las notas de vLLM 0.35.0, de 8 de diciembre de 2026, listan modelos con pesos abiertos ya servibles: Thinking Machines Inkling 2 Small (594B-A17B, contexto 1M), MiniCPM5-15B-A2.5B, Tencent HY4 y HY4 Flash, Kimi K3.1 Pro y DeepSeek-V4.1 en A100 y H100.",
+            "quote": "Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "En AMD, vLLM 0.35.0 indica que DeepSeek-V4.1-Flash con TP8 y monokernel en gfx942 da 2.16x en el paso de decode a concurrencia 1 y 1.71x a concurrencia 4 en 8x MI300X; la KV cache mxfp4_mla da 3.76x tokens por GiB frente a BF16.",
+            "quote": "DeepSeek-V4.1-Flash TP8 --monokernel on gfx942 (2.16x faster decode step at c=1, 1.71x at c=4 on 8x MI300X, #67540)",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Las notas de vLLM 0.35.0, del 8 de diciembre de 2026, dan cifras de throughput y de decode por modelo; la fuente no informa de puntuaciones en benchmarks de calidad ni de comparación con modelos cerrados.",
+            "quote": "New models : Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ],
+        "judgment": "Los motores de inferencia moverán la frontera abierta por capacidad de servir modelos grandes y por throughput medido antes que por puntuaciones de calidad frente a modelos cerrados, y así seguirá siendo la métrica de referencia al menos hasta el primer trimestre de 2027.",
+        "term": "probable",
+        "assumption": "que las notas de versión de vLLM sigan midiendo throughput y latencia en lugar de calidad de tarea."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Phoronix",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Phoronix",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Phoronix",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "La fuente solo los lista como 'New models': no afirma que sean de 'pesos abiertos'. Y 'la fuente no da benchmarks de calidad' convierte la ausencia de puntuaciones en un extracto truncado en un 'no' afirmado.",
+        "unsupported": "Falla (b): la base (hechos 1 y 2) solo describe qué lista la release de vLLM y sus cifras de decode; no trata puntuaciones de calidad ni modelos cerrados, que es lo que el juicio compara y proyecta hasta el primer trimestre de 2027.",
+        "verdict": "retirar",
+        "alternative": "Que las notas midan throughput responde a su naturaleza de changelog técnico, no a una jerarquía del sector; la frontera abierta puede seguir midiéndose por calidad en leaderboards, o desplazarse al costo por token y a la eficiencia energética.",
+        "missing": "Fecha y texto íntegro de la release, y fuentes de otras engines (TensorRT-LLM, SGLang) y leaderboards de calidad abiertos frente a cerrados."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 51,
+      "picked": [
+        {
+          "title": "Porsche Ventures lanza un fondo de capital riesgo de 150 millones de euros dedicado a tecnología avanzada",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/venture-capital/porsche-ventures-lanza-un-fondo-de-capital-riesgo-de-150-millones-de-euros-dedicado-a-tecnologia-avanzada/",
+          "letter": "C"
+        },
+        {
+          "title": "Noviembre suma 365M€ de inversión al ecosistema a un 2026 marcado por las grandes operaciones",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/noviembre-suma-365me-de-inversion-al-ecosistema-a-un-2026-marcado-por-las-grandes-operaciones/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid capta 129,75M€ en cuatro operaciones en noviembre, según El Referente",
+        "bluf": "El Referente registra 129,75M€ en cuatro operaciones madrileñas en noviembre de 2026. REVEL, renting digital, cerró más de 120M€ liderados por Openbank; Devengo sumó 5M€ y Alpha Unmanned Systems 4M€.",
+        "facts": [
+          {
+            "text": "El Referente registra en noviembre de 2026 129,75 millones de euros de inversión en startups de la Comunidad de Madrid, en cuatro operaciones, el 35,5% del total mensual español.",
+            "quote": "La Comunidad de Madrid ocupa la segunda posición con 129,75M€ en cuatro operaciones, lo que equivale al 35,5% del total mensual.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El número mensual de rondas madrileñas de 1 M€ o más seguirá en un dígito durante el primer trimestre de 2027 y su volumen dependerá de una o dos operaciones grandes.",
+        "term": "probable",
+        "assumption": "Que no se cierre en Madrid otra operación de más de 100 M€ entre diciembre de 2026 y marzo de 2027.",
+        "answer": {
+          "state": "respondida",
+          "text": "Sí. El Referente registra en noviembre de 2026 cuatro operaciones madrileñas por 129,75M€: REVEL (más de 120M€, liderada por Openbank), Devengo (5M€), Alpha Unmanned Systems (4M€) y Reversa (750.000€). REVEL combina ampliación de capital y adquisición de participaciones. La fuente no informa de cierres."
+        }
+      },
+      "lint": [
+        "startups: BLUF: 'revel' verbo cargado que ninguna cita tiene, regla R6"
+      ],
+      "contrast": [],
+      "redteam": {
+        "headline": "El extracto de El Referente solo da el dato estatal (365,07M€ en 20 operaciones) y cita Stark Future (150M€) y REVEL (120M€); no menciona la Comunidad de Madrid, los 129,75M€, las cuatro operaciones, el 35,5% ni los importes de Devengo y Alpha Unmanned Systems.",
+        "verdict": "mantener",
+        "alternative": "El volumen de noviembre puede deberse a un cierre de ejercicio estacional y a dos tickets muy grandes, no a una estructura estable; en el primer trimestre podrían cerrarse más rondas madrileñas de las previstas.",
+        "missing": "El desglose autonómico del informe completo de El Referente (y una segunda fuente económica) para verificar 129,75M€, cuatro operaciones, Devengo 5M€ y Alpha 4M€."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S2",
+      "pool": 51,
+      "picked": [
+        {
+          "title": "La Terminal abre convocatoria para la VI edición de Take Off, el programa que convierte ideas tecnológicas en negocios validados",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/ecosistema/la-terminal-abre-convocatoria-para-la-vi-edicion-de-take-off-el-programa-que-convierte-ideas-tecnologicas-en-negocios-validados/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Zaragoza abre la convocatoria gratuita Take Off VI de su incubadora municipal",
+        "bluf": "La Terminal, incubadora del Ayuntamiento de Zaragoza, abrió Take Off VI, gratuita y nacional, hasta el 13 de diciembre de 2026. La fuente no informa de ENISA, CDTI, Neotec, Madrid ni visados.",
+        "facts": [
+          {
+            "text": "La Terminal, incubadora-aceleradora de startups tecnológicas del Ayuntamiento de Zaragoza, ha abierto la inscripción de la VI edición de Take Off, de ámbito nacional y gratuita, con plazo hasta el 13 de diciembre de 2026.",
+            "quote": "La Terminal abre convocatoria para la VI edición de Take Off, el programa que convierte ideas tecnológicas en negocios validados",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El plazo de inscripción se cerrará el 13 de diciembre de 2026, La Terminal comunicará los 10 proyectos el 29 de diciembre y repetirá una convocatoria gratuita equivalente en su edición de 2027.",
+        "term": "probable",
+        "assumption": "El Ayuntamiento de Zaragoza mantiene la financiación y la gestión de La Terminal a través de Fundación hiberus."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (b): la base (hecho 1) solo acredita la apertura del plazo hasta el 13 de diciembre de 2026; no menciona 10 proyectos ni su comunicación el 29 de diciembre ni una edición 2027, y encima da por hecho el cierre del plazo.",
+        "verdict": "retirar",
+        "alternative": "Otra explicación: el calendario de selección publicado podría ser otro, la próxima edición podría no llamarse Take Off VII, no ser gratuita ni equivaler en formato, o simplemente aún no haberse convocado.",
+        "missing": "Falta el texto íntegro de la nota (aparece truncada) para verificar la gratuidad y el calendario de selección, y confirmación oficial de La Terminal sobre 2027."
+      },
+      "durations": {
+        "analyse": 0,
+        "bodies": 0,
+        "contrast": 0,
+        "gather": 0,
+        "redteam": 0,
+        "triage": 0
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 28,
+      "picked": [
+        {
+          "title": "Arte joven en Madrid: exposiciones, festivales y oportunidades",
+          "outlet": "madridiario.es",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTmE0dzFmY0YxWmRLNU5XdGZUb1dEWFZXZjEta1VtNE9WbkV0N0NuQ2c4UzV3ZjNmcnRzZFZCY2FWQzhGTnUyNzJMS0JQa0Q2bExXeXFqbFdKMWprc25iZ2NnWTdPQzc1N055VmJNYWszdzVwSnJKUjREV0IwYXJGNFlFbmxOd1NtdUIzQXM4Z0pHUVVCUnM5cS1BSXNpQnJOMW1JRHJDeVhSQ2w0blhib3Y4Z05UU2pwMVcxYlVjbk9VeW1BOFA4SEp3eThqVWlDUGxKcDgyWXlGRFlqb01fLXlJUEltcTFzS1RaWEhEZ2k2WDZWdVA4ak5MWUEzMUI2b284enNVOWo1dkFJUjRNYUkyUzk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Las madrileñas que quieren sacar el arte de las galerías y llevarlo a las calles",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMXc0b1JVMGtKYnJtR2dsM2piT0Q1Z3JGVDRxV0NjbjVrY044bDJ3UWhVNmdiaXlreWVpd0huZkpTdlQwSVRqR1dKWklULW8xVkVRSXBySF9xYVdJVE5XaGZDMTlZSUpiaDl6Q2Q4VFBTNEdLeXljdlBNeXhaOGlheHBXbmV1WTlfX004LUFQQ092QXdaWERQSkVKWXlMWGNEMG9JNXZ2dUVnTnpoSWhaYTZBTGd0MEJOVDhHVGQwSHNWeDVESDFfbnotUnZiNVFnRE9PeXdLTznSAdgBQVVfeXFMUDF3NG9SVTBrSmJybUdnbDNqYk9ENWdyRlQ0cVdDY241a2NOOGwyd1FoVTZnYml5a3llaXdIbmZKU3ZUMElUakdXSlpJVC1vMVZFUUlwckhfcWFXSVROV2hmQzE5WUlKYmg5ekNkOFRQUzRHS3l5Y3ZQTXl4WjhpYXhwV25ldVk5X19NOC1BUENPdkF3WlhEUEpFSll5TFhjRDBvSTV2dnVFZ056aEloWmE2QUxndDBCTlQ4R1RkMEhzVng1REgxX256LVJ2YjVRZ0RPT3l3S085?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "10 planes para hacer en Madrid esta semana",
+          "outlet": "timeout.es",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNzY4WTQ3R3Jia3lrYW8yWUNyY1NpTlAtLURHaTFjbzQ4cXFXdUNESTlwNjRpUUJZT1hmODFyM1FxSVUwODlVYXhWSHB4VmFXdF9zclFzNzBsaDl6RFUyc3hna0tTSFE3bEJjNFIzSWdXeWZlaGs1VWh5RUwxbFJvQ3o3UldEWDJCc013Rg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Exposiciones en Madrid: qué ver en diciembre y enero, de Dalí a Marta Minujín",
+          "outlet": "revistalagunas.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUZEelY5NkJKOG1JTXZKWG12Y2xJdmxiRDJyaUsyUW9heFRHNk9qczhEUk5ULXdNRjY0NzViSTRNSHJCWVd6T2FMblpDZUMzTEFiaFZJRVhXbHlMLUtGc1RiZmU0a2VobWtSZFlsLWg2X2FMektjU2RsVXdQNmtWajZTQzUxMzhzNTRtbnpRMVBhQTRVWlFydVNXSTMwbkZfWkhlYk1YZnk0RTBQR1E0eg?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "La Casa Encendida Matadero CentroCentro exposiciones diciembre 2026 Madrid",
+        "reason": "V1 prioridad alta sin titulares con eventos concretos en los equipamientos clave; falta el texto oficial de programación",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "5 planes para elegir, hasta el 22 dic 2026",
+        "facts": [
+          {
+            "text": "«Exposición «Escenas de fuego y llanto. El cine y la Guerra Civil española»» en Sala de exposiciones de Filmoteca Española (Centro), del 8 dic 2026 al 22 dic 2026, gratis: Muestra gratuita sobre la representación cinematográfica de la Guerra Civil, con el 90 aniversario de su inicio.",
+            "quote": "puede visitarse gratuitamente desde el pasado 26 de noviembre en la sala de exposiciones de Filmoteca Española, en la calle Magdalena, 10",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Trilogía del Dólar de Sergio Leone: Por un puñado de dólares» en Cine Doré (Filmoteca Española) (Centro), el 9 dic 2026, precio no indicado: Proyección del primer título de la Trilogía del Dólar, dentro de la retrospectiva de wésterns de Filmoteca.",
+            "quote": "Por un puñado de dólares : 3 y 9 de diciembre.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«La muerte tenía un precio (Sergio Leone)» en Cine Doré (Filmoteca Española) (Centro), el 10 dic 2026, precio no indicado: Segunda entrega de la Trilogía del Dólar recuperada en copia restaurada.",
+            "quote": "La muerte tenía un precio : 4 y 10 de diciembre.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Jornadas Relatos del Ruido: músicas experimentales y arte sonoro» en Cineteca Madrid (Matadero) (Arganzuela), el 15 dic 2026, precio no indicado: Jornadas sobre música experimental y arte sonoro en España, con mesas redondas y sesiones audibles.",
+            "quote": "Diciembre : Mar-15 (18:00, 20:00)",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "««Sostener el ruido»: apoyo y difusión del arte sonoro» en Cineteca Madrid (Matadero) (Arganzuela), el 16 dic 2026, precio no indicado: Conferencia de Chema de Francisco sobre coleccionismo de arte sonoro y músicas experimentales, más sesión de cine experimental.",
+            "quote": "Diciembre : Mié-16 (18:00, 18:00, 20:00)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 0,
+        "triage": 0
+      }
+    }
+  ]
+}

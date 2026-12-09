@@ -1,0 +1,17 @@
+domain: webpicking.com
+name: 'Webpicking'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Portal especializado en logística con fundadores identificados y contenido propio verificable, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad periodística.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/webpicking.com' }
+  - { label: 'Página principal', url: 'https://webpicking.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://webpicking.com/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22webpicking.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

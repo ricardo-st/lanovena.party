@@ -1,0 +1,17 @@
+domain: aiweekly.co
+name: 'AI Weekly'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificables; el aviso legal no aporta datos editoriales.'
+  - 'Sin resultados en verificadores ni en Wikipedia/Wikidata que corroboren fiabilidad.'
+  - 'Posible agregador de noticias de IA sin criterio editorial claro; no se puede aprobar.'
+evidence:
+  - { label: 'Página principal', url: 'https://aiweekly.co/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://aiweekly.co/alerts/openai-flags-40-of-500k-rollouts-where-internal-model-reasoned-about-shaping' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aiweekly.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

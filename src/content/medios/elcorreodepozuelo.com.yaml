@@ -1,0 +1,17 @@
+domain: elcorreodepozuelo.com
+name: 'El Correo de Pozuelo'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: D
+reasons:
+  - 'Blog local autogestionado por una sola persona (seudónimo "Capitán Possuelo") sin redacción identificable ni página legal; no consta en Wikipedia, Wikidata ni verificadores externos.'
+  - 'Titulares fuertemente opinionistas y de sesgo derechista; formato más cercano a blog personal que a periódico con criterio editorial profesional.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elcorreodepozuelo.com' }
+  - { label: 'Página principal', url: 'https://elcorreodepozuelo.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elcorreodepozuelo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

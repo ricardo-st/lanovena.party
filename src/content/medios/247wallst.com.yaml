@@ -1,0 +1,19 @@
+domain: 247wallst.com
+name: '24/7 Wall St.'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: cen-der
+admiralty: D
+reasons:
+  - 'Wikidata lo describe como sitio web financiero, no como periódico ni agencia con redacción acreditada.'
+  - 'Sin propietario identificado; el contenido (preguntas a IA sobre mercados) sugiere posible producción masiva o agregación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/247wallst.com' }
+  - { label: 'Página principal', url: 'https://247wallst.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://247wallst.com/about-us/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q68896999' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22247wallst.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

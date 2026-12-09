@@ -1,0 +1,17 @@
+domain: valencianoticias.com
+name: 'Valencia Noticias'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital activo desde 2013 con presencia en Google News y titulares de actualidad local verificables, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique propietario.'
+  - 'Sin página legal accesible; se desconoce quién es el editor responsable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/valencianoticias.com' }
+  - { label: 'Página principal', url: 'https://valencianoticias.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22valencianoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

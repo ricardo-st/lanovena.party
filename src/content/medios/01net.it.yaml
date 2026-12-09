@@ -1,0 +1,14 @@
+domain: 01net.it
+name: '01net.it'
+status: revisar
+kind: digital
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin verificación externa (sin resultados en verificadores, sin Wikipedia ni Wikidata).'
+  - 'La home page devuelve 403 y RDAP 404; no se puede confirmar identidad ni propietario.'
+  - 'El contenido visible en titulares es tecnología en inglés bajo un dominio .it, lo cual genera dudas sobre la coherencia editorial.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%2201net.it%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

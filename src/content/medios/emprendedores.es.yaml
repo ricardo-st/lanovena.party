@@ -1,0 +1,15 @@
+domain: emprendedores.es
+name: 'Revista Emprendedores'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Aparece en Google News como «Revista Emprendedores», lo que indica publicación reconocida, pero no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio.'
+  - 'No se pudo acceder a la home page ni obtener RDAP; propietario y redacción sin confirmar.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22emprendedores.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

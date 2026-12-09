@@ -1,0 +1,17 @@
+domain: pasqualepillitteri.it
+name: 'Pasquale Pillitteri'
+status: revisar
+kind: blog
+country: IT
+language: it
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Es el sitio personal de un ingeniero informático de Palermo, no un medio con redacción identificable.'
+  - 'Publica noticias de ciberseguridad e IA en italiano e inglés sin estructura editorial clara; contenido tipo blog de nicho.'
+evidence:
+  - { label: 'Página principal', url: 'https://pasqualepillitteri.it/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q139076500' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pasqualepillitteri.it%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

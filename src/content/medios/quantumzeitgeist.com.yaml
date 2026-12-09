@@ -1,0 +1,17 @@
+domain: quantumzeitgeist.com
+name: 'Quantum Zeitgeist'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin verificación externa: no aparece en Wikipedia, Wikidata ni verificadores (E4). Solo se conoce por su propia descripción (E2, E3).'
+  - 'Propietario y equipo editorial no identificados con pruebas externas; solo autodescripción vaga (E3). Titulares parecen ser reescrituras de otras fuentes (E5), sin prueba de originalidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/quantumzeitgeist.com' }
+  - { label: 'Página principal', url: 'https://quantumzeitgeist.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://quantumzeitgeist.com/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22quantumzeitgeist.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

@@ -1,0 +1,19 @@
+domain: conciertospormadrid.com
+name: 'Conciertos por Madrid'
+status: vetado
+kind: agregador
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Agenda SEO con uso intensivo de emojis y keywords, sin propietario ni redacción identificada.'
+  - 'El aviso legal no identifica empresa editora ni responsable; solo menciona la LSSI genéricamente.'
+  - 'Sin prueba externa (Wikipedia, verificadores) que avale su fiabilidad periodística.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/conciertospormadrid.com' }
+  - { label: 'Página principal', url: 'https://conciertospormadrid.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://conciertospormadrid.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22conciertospormadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

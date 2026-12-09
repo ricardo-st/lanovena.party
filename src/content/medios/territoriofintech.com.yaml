@@ -1,0 +1,16 @@
+domain: territoriofintech.com
+name: 'Territorio Fintech'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Aparece en Google News con titulares sobre fintech y banca, lo que indica actividad editorial real.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme propietario ni redacción; la web no respondió al intento de acceso.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/territoriofintech.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22territoriofintech.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

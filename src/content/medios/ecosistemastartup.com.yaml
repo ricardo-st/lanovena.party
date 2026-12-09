@@ -1,0 +1,19 @@
+domain: ecosistemastartup.com
+name: 'El Ecosistema Startup'
+status: revisar
+kind: digital
+language: es
+owner: 'Cristian Tala Sanchez (Founder)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Declara explícitamente que opera con IA y automatización, lo que sugiere granja de contenido.'
+  - 'Equipo reducido (un founder y tres socios) sin redacción periodística identificable más allá del propio medio.'
+  - 'Sin verificación externa; solo aparece como fuente primaria en Google News sobre sus propios titulares.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ecosistemastartup.com' }
+  - { label: 'Página principal', url: 'https://ecosistemastartup.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://ecosistemastartup.com/sobre-nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ecosistemastartup.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

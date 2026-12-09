@@ -1,0 +1,15 @@
+domain: a2ztaxcorp.net
+name: 'A2Z Taxcorp LLP'
+status: revisar
+kind: empresa
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio registrado en diciembre de 2024, muy reciente; sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la entidad.'
+  - 'Se identifica como firma de consultoría fiscal aduanera india (LLP), no como medio de comunicación; no hay página legal ni verificaciones disponibles.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/a2ztaxcorp.net' }
+  - { label: 'Página principal', url: 'https://a2ztaxcorp.net/' }
+vettedAt: 2026-12-08
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: cineytele.com
+name: 'Cine y Tele'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio especializado en cine y televisión con dominio desde 1997 e indexado en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni propietario.'
+  - 'El aviso legal no identifica propietario ni redacción de forma clara.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cineytele.com' }
+  - { label: 'Página principal', url: 'https://www.cineytele.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cineytele.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cineytele.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

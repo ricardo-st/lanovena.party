@@ -1,0 +1,17 @@
+domain: alinstantechihuahua.com
+name: 'Al Instante Chihuahua.com'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital local de Chihuahua que publica noticias; se identifica como medio periodístico.'
+  - 'Sin verificación externa independiente (Wikipedia, Wikidata o verificadores) que confirme fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/alinstantechihuahua.com' }
+  - { label: 'Página principal', url: 'https://alinstantechihuahua.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22alinstantechihuahua.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

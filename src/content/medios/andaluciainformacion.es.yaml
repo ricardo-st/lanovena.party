@@ -1,0 +1,18 @@
+domain: andaluciainformacion.es
+name: 'Andalucía Información'
+status: aprobado
+kind: radio
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo describe como emisora de radio andaluza (RAI) y Wikidata lo cataloga como diario español con web oficial en este dominio.'
+  - 'Los verificadores no señalan contenido falso repetido; los resultados de Google News muestran titulares normales del propio medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.andaluciainformacion.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Radio_Andaluc%C3%ADa_Informaci%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q99309563' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22andaluciainformacion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

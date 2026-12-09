@@ -1,0 +1,19 @@
+domain: albaceteabierto.es
+name: 'Albacete Abierto'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Marino Martínez Calero'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo describe como diario español con web oficial en este dominio; aparece en Google News sin señalamiento de verificadores.'
+  - 'Titularidad identificada (Marino Martínez Calero), pero se trata de un medio local pequeño con único propietario, sin redacción visible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.albaceteabierto.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.albaceteabierto.es/condiciones_uso.asp' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q98969609' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22albaceteabierto.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

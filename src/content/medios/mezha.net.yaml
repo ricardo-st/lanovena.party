@@ -1,0 +1,18 @@
+domain: mezha.net
+name: 'Mezha (Межа)'
+status: aprobado
+kind: digital
+country: UA
+language: uk
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como medio de noticias ucraniano independiente con web oficial en este dominio; verificadores no lo señalan.'
+  - 'Propietario y redacción no identificados; sin página legal accesible, pero actividad editorial consistente desde 2023.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mezha.net' }
+  - { label: 'Página principal', url: 'https://mezha.net/ua/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q141735859' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mezha.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

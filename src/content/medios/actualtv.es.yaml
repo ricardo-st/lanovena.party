@@ -1,0 +1,17 @@
+domain: actualtv.es
+name: 'ActualTV'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'No se identifica propietario ni redacción en el aviso legal; solo se describe como ''medio de comunicación digital'' sin titular concreto.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad; las apariciones en Google News no constituyen validación independiente.'
+evidence:
+  - { label: 'Página principal', url: 'https://actualtv.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://actualtv.es/condiciones-y-aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22actualtv.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

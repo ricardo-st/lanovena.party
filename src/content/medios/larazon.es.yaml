@@ -1,0 +1,19 @@
+domain: larazon.es
+name: 'La Razón'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Planeta'
+orientation: der
+admiralty: C
+reasons:
+  - 'Wikidata confirma que La Razón es un periódico español (1998-) con web oficial larazon.es, propiedad de Grupo Planeta; Wikipedia lo describe como periódico editado en Madrid desde 1998.'
+  - 'Propietario identificado (Grupo Planeta) y redacción activa con titulares de actualidad. Sin señalamiento por verificadores de desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.larazon.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Raz%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q191433' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22larazon.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

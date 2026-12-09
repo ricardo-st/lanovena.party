@@ -1,0 +1,17 @@
+domain: blockchain.news
+name: 'Blockchain.News'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio ni de su propietario.'
+  - 'La página presenta rasgos de agregador/SEO: secciones masivas (400+ herramientas IA), predicciones automatizadas, multipágina con traducciones automáticas y contenido generado en masa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/blockchain.news' }
+  - { label: 'Página principal', url: 'https://blockchain.news/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://blockchain.news/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22blockchain.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

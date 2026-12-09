@@ -1,0 +1,19 @@
+domain: berkeley.edu
+name: 'University of California, Berkeley'
+status: aprobado
+kind: academico
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que es una universidad pública de investigación en EE. UU., fundada en 1868.'
+  - 'Web oficial de la universidad (berkeley.edu), fuente primaria académica.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.berkeley.edu/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.berkeley.edu/about/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q168756' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22berkeley.edu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

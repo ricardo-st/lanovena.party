@@ -1,0 +1,17 @@
+domain: neoteo.com
+name: 'NeoTeo'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital de tecnología con secciones temáticas definidas y presencia en Google News, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifique propietario.'
+  - 'Registro antiguo (2005) pero insuficiente por sí solo para aprobar; no hay redacción identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/neoteo.com' }
+  - { label: 'Página principal', url: 'https://www.neoteo.com/en' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.neoteo.com/en/about-neoteo' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22neoteo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

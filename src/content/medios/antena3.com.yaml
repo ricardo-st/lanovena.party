@@ -1,0 +1,20 @@
+domain: antena3.com
+name: 'Antena 3'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Atresmedia'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo describen como canal de televisión español, propiedad de Atresmedia, con web oficial en este dominio.'
+  - 'Verificadores no lo señalan; referencias externas colaboran con el medio sin alertas de desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/antena3.com' }
+  - { label: 'Página principal', url: 'https://www.antena3.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Antena_3' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q571833' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22antena3.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

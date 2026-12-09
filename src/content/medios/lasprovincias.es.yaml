@@ -1,0 +1,18 @@
+domain: lasprovincias.es
+name: 'Las Provincias'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Vocento'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español fundado en 1866, propiedad de Vocento, con web oficial en este dominio.'
+  - 'Verificadores no señalan problemas; aparece citado en Google News sin alertas de desinformación.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Las_Provincias' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2748855' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lasprovincias.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

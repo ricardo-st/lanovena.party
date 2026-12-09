@@ -1,0 +1,18 @@
+domain: cantabrialiberal.com
+name: 'Cantabria Liberal'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: D
+reasons:
+  - 'Medio digital regional con secciones variadas y contenido de opinión marcado; sin embargo, no se identifica propietario ni redacción en pruebas externas.'
+  - 'Los resultados de verificadores (Google News) son titulares del propio medio que desmienten a otros, no verificaciones independientes sobre Cantabria Liberal.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cantabrialiberal.com' }
+  - { label: 'Página principal', url: 'https://cantabrialiberal.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cantabrialiberal.com/aviso-legal.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cantabrialiberal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo

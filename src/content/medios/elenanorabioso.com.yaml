@@ -1,0 +1,18 @@
+domain: elenanorabioso.com
+name: 'El Enano Rabioso'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como revista cultural underground independiente, pero no consta propietario ni equipo redactor en las pruebas.'
+  - 'Aparece en Google News con crónicas de conciertos y festivales, lo que indica actividad editorial real.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su fiabilidad; solo auto-presentación y resultados de búsqueda.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elenanorabioso.com' }
+  - { label: 'Página principal', url: 'https://www.elenanorabioso.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elenanorabioso.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elenanorabioso.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-08
+vettedBy: modelo
