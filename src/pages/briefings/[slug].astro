@@ -17,7 +17,8 @@ import {
   longDate,
   splitSections,
   stamp,
-  answeredLabel,
+  answerLabel,
+  answerState,
   topStatus,
   type Briefing,
 } from '../../lib/brief';
@@ -163,9 +164,9 @@ const pirGroups = d.topics
         <!-- Resumen -->
         <div class="panel" role="tabpanel" id="panel-resumen" aria-labelledby="tab-resumen">
           <div class="section-label mono"><span>/ Resumen</span><Icon name="expand" size={12} /></div>
-          <ul class="summary">
-            {d.summary.map((s) => <li>{s}</li>)}
-          </ul>
+          <div class="lede">
+            {(d.text?.length ? d.text : [d.lede]).map((p) => <p>{p}</p>)}
+          </div>
           {d.watch && (
             <p class="watch"><span class="mono">Vigilar hoy</span> {d.watch}</p>
           )}
@@ -392,14 +393,14 @@ const pirGroups = d.topics
                 </h3>
                 <ol>
                   {g.questions.map((q) => (
-                    <li class="pir__q" data-answered={String(q.answered)}>
+                    <li class="pir__q" data-answered={String(q.answered)} data-state={answerState(q)}>
                       <span class="tag pir__id">{q.id}</span>
                       <div>
                         <p class="pir__question">{q.question}</p>
-                        <p class:list={['pir__answer', { 'is-empty': !q.answered }]}>{q.answer}</p>
+                        <p class:list={['pir__answer', { 'is-empty': answerState(q) === 'sin-respuesta' }]}>{q.answer}</p>
                       </div>
                       <span class="pir__chips">
-                        <span class:list={['chip', q.answered ? 'chip--respondida' : 'chip--sin-respuesta']}>{answeredLabel(q.answered)}</span>
+                        <span class={`chip chip--${answerState(q)}`}>{answerLabel[answerState(q)]}</span>
                       </span>
                     </li>
                   ))}
@@ -756,27 +757,15 @@ const pirGroups = d.topics
     gap: 4px;
   }
 
-  .summary {
-    max-width: 760px;
+  /* El informe en prosa: se lee en un minuto. */
+  .lede {
+    max-width: 680px;
     margin: 0 0 18px;
-    padding: 0;
-    list-style: none;
+    font-size: clamp(18px, 1.6vw, 21px);
+    line-height: 1.45;
   }
-  .summary li {
-    position: relative;
-    padding: 0 0 12px 22px;
-    font-size: clamp(20px, 2vw, 26px);
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-  }
-  .summary li::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 0.45em;
-    width: 7px;
-    height: 7px;
-    background: var(--ink);
+  .lede p {
+    margin: 0 0 12px;
   }
 
   .watch {

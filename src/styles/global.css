@@ -221,6 +221,7 @@ a {
 .chip--media { background: var(--conf-media-bg); color: var(--conf-media-fg); }
 .chip--baja { background: var(--conf-baja-bg); color: var(--conf-baja-fg); }
 .chip--respondida { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }
+.chip--parcial { background: var(--conf-media-bg); color: var(--conf-media-fg); }
 .chip--sin-respuesta { color: var(--imp-none-fg); border: 1px dashed var(--border-light); }
 .chip--nuevo { background: var(--imp-light-bg); color: var(--imp-light-fg); }
 .chip--aprobado { background: var(--conf-alta-bg); color: var(--conf-alta-fg); }

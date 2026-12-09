@@ -1,4 +1,4 @@
-import { answeredLabel, headlineOf, kindLabel, longDate, splitSections, statusLabel, type Briefing, type Section } from './brief';
+import { answerLabel, answerState, headlineOf, kindLabel, longDate, splitSections, statusLabel, type Briefing, type Section } from './brief';
 
 // Versión en texto plano del briefing, para "Ver como Markdown" y "Copiar para LLM".
 export function toMarkdown(b: Briefing): string {
@@ -10,8 +10,7 @@ export function toMarkdown(b: Briefing): string {
     '',
     '## Resumen',
     '',
-    ...d.summary.map((s) => `- ${s}`),
-    '',
+    ...(d.text?.length ? d.text.flatMap((p) => [p, '']) : [...d.summary.map((s) => `- ${s}`), '']),
   ];
   if (d.watch) out.push(`Vigilar hoy: ${d.watch}`, '');
 
@@ -26,7 +25,7 @@ export function toMarkdown(b: Briefing): string {
 
   out.push('## Preguntas (PIR)', '');
   for (const q of d.questions) {
-    out.push(`- ${q.id} ${q.question}`, `  ${answeredLabel(q.answered)}: ${q.answer}`);
+    out.push(`- ${q.id} ${q.question}`, `  ${answerLabel[answerState(q)]}: ${q.answer}`);
   }
   out.push('');
 

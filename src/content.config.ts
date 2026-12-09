@@ -81,6 +81,8 @@ const topic = z.object({
 const answer = z.object({
   pir: z.string(),
   answered: z.boolean(),
+  // Tres estados. Los informes anteriores al 9 de diciembre de 2026 no lo tienen: vale `answered`.
+  state: z.enum(['respondida', 'parcial', 'sin-respuesta']).optional(),
   answer: z.string(),
 });
 
@@ -101,6 +103,8 @@ const briefings = defineCollection({
     headline: z.string().optional(),
     // Una frase para el índice.
     lede: z.string(),
+    // El informe en prosa, un párrafo por tema: se lee en un minuto. Los informes v1 no lo tienen.
+    text: z.array(z.string()).optional(),
     summary: z.array(z.string()),
     watch: z.string().optional(),
     // Dominios de las fichas de medios que escribió este informe.

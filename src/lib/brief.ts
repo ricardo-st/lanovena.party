@@ -173,7 +173,17 @@ export const statusLabel: Record<Status, string> = {
   importante: 'Importante',
 };
 
-export const answeredLabel = (answered: boolean) => (answered ? 'Respondida' : 'No respondida');
+export type AnswerState = NonNullable<Answer['state']>;
+
+// Estado de una respuesta. Sin `state` (informes v1), solo hay dos.
+export const answerState = (q: Pick<Answer, 'answered' | 'state'>): AnswerState =>
+  q.state ?? (q.answered ? 'respondida' : 'sin-respuesta');
+
+export const answerLabel: Record<AnswerState, string> = {
+  respondida: 'Respondida',
+  parcial: 'Parcial',
+  'sin-respuesta': 'Sin respuesta',
+};
 
 export const kindLabel: Record<Section['points'][number]['kind'], string> = {
   hecho: 'Hecho',
