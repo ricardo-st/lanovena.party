@@ -1,0 +1,47 @@
+{
+  "domain": "teatrodelbarrio.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/teatrodelbarrio.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-10-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://teatrodelbarrio.com/",
+      "own": true,
+      "text": "título: Teatro del Barrio - Premio Nacional de teatro 2024; og:site_name: Teatro del Barrio; descripción: Somos un teatro feminista de muchas para muchas. Un espacio político y micro político que se nutre del movimiento ciudadano."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Teatro_del_Barrio",
+      "own": false,
+      "text": "Teatro del Barrio. teatro en Madrid. El Teatro del Barrio es un espacio cultural y teatral español ubicado en el barrio de Lavapiés, en Madrid. Fue inaugurado en diciembre de 2013 y se caracteriza por ser una plataforma artística, política y cultural. Su enfoque se centra en el uso del teatro como herramienta de transformación social y en la participación ciudadana en los cambios culturales y políticos contemporáneos. En septiembre de 2024, fue galardonado con el Premio Nacional de Teatro, en reconocimiento a su labor en la escena cultural y su compromiso social."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q25400165",
+      "own": false,
+      "text": "Teatro del Barrio: teatro en Madrid. Es: teatro. País: España. Desde: 2013. Web oficial: https://teatrodelbarrio.com/ (el dominio teatrodelbarrio.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22teatrodelbarrio.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "DYSO. Presenta \"Inquiéntud\" - Teatro del Barrio (Teatro del Barrio) | Las posiciones. Los Torreznos - Teatro del Barrio (Teatro del Barrio) | Infiltrado en VOX - Teatro del Barrio (Teatro del Barrio) | Crónicas Ibéricas - Teatro del Barrio (Teatro del Barrio) | Infiltrado en VOX - Teatro del Barrio (Teatro del Barrio)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

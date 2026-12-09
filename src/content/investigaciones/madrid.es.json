@@ -1,0 +1,34 @@
+{
+  "domain": "madrid.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 confirman que madrid.es es la web oficial del Ayuntamiento de Madrid, institución pública. Se trata de una fuente oficial (gobierno local), lo que encaja directamente en los criterios de aprobación para fuentes oficiales. E3 muestra que el propio Ayuntamiento aparece como fuente citada en contexto de verificación de desinformación, sin señales negativas. Al ser un organismo público oficial, no se requiere prueba externa adicional de verificadores para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Madrid",
+      "own": false,
+      "text": "Madrid. capital de España. Madrid es un municipio y una ciudad de España. La localidad, con categoría histórica de villa, es la capital del Estado y de la Comunidad de Madrid. En su término municipal, es el más poblado del país, siendo su población de 3 506 730 habitantes, constituyéndose como la segunda ciudad más poblada de la Unión Europea, así como su área metropolitana, con 6 779 888 habitantes empadronados."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2807",
+      "own": false,
+      "text": "Madrid: capital de España. Es: municipio de España. País: España. Web oficial: https://www.madrid.es/ (el dominio madrid.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Editatona de mujeres contra la desinformación con Carolina Pecharromán - Ayuntamiento de Madrid (Ayuntamiento de Madrid) | Estos videos no muestran operaciones policiales para expulsar inmigrantes tras el 29N: son antiguos - RTVE.es (RTVE.es) | Anuario Dircom 2026: la inteligencia artificial y la desinformación refuerzan el papel de Comunicación - El Diario de Madrid (El Diario de Madrid) | La APM organiza la Jornada 'Ceuta: cobertura informativa, desinformación e inteligencia artificial', impartida por Carmela Ríos - APM - Asociación de la Prensa de Madrid (APM - Asociación de la Prensa de Madrid) | Estos vídeos no se corresponden con la celebración de los resultados de las elecciones generales del 29N - RTVE.es (RTVE.es)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "elmundo.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elmundo.es/",
+      "own": true,
+      "text": "título: EL MUNDO - Diario online l\ufffdder de informaci\ufffdn en espa\ufffdol; og:site_name: El Mundo; descripción: Noticias, actualidad, \ufffdlbumes, debates, sociedad, servicios, entretenimiento y \ufffdltima hora en Espa\ufffda y el mundo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elmundo.es/registro/avisolegal.html",
+      "own": true,
+      "text": "y class=\" default registro\"\u003e Es noticia �ltimas noticias Actualidad pol�tica Espa�a Vox obrero Abascal Ulrich Siegmund Granada Anthropic Harry Potter Panchita Brooks Nader Pantalones Zara Asesinato Milan Renfe Antonio Machado Arsenal Real Madrid PSV Atl�tico Comprobar Loteria Navidad Comprobar Loteria Ni�o 2026 Programaci�n TV Portada Portada Saltar a navegación principal (Pulse Enter) Saltar a contenido (Pulse Enter) Portada SUSCRÍBETE Iniciar sesión Compartir en Facebook Compartir en Twitter Enviar por email Secciones Espa�a Espa�a Madrid Andaluc�a Sevilla M�laga Arag�n Baleares Ibiza Catalu�a C. Valenciana Valencia Alicante Castell�n al d�a Galicia Extremadura R. Murcia Pa�s Vasco El panel EM/Sigmados Opini�n Opini�n Editoriales Cartas al director Columnistas Blogs Actualidad Econ�mica…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Mundo",
+      "own": false,
+      "text": "El Mundo. página de desambiguación de Wikimedia. El Mundo hace referencia a varios artículos:"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q921217",
+      "own": false,
+      "text": "El Mundo: diario español. Es: diario. Propietario: Unidad Editorial. País: España. Desde: 1989. Web oficial: https://www.elmundo.es/ (el dominio elmundo.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmundo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Altavoz Necesario: anatomía de la cuenta de izquierdas que arrasa en Instagram con un bulo compartido 167.000 veces - El Mundo (El Mundo) | El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\" - El Mundo (El Mundo) | Ramón Salaverría: \"Quien más alimenta la desinformación es la clase política, no los medios periodísticos\" - El Mundo (El Mundo) | ¿El gazpacho es un ultraprocesado lleno de azúcar? El peligroso bulo televisivo que ha indignado a los nutricionistas: \"Es muy grave\" - El Mundo (El Mundo) | Interior responde con una operación de desinformación tras el dossier que señala a Marruecos y hunde el relato de las \"mafias\" - El Mundo (El Mundo)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

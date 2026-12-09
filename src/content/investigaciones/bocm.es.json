@@ -1,0 +1,34 @@
+{
+  "domain": "bocm.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://bocm.es/",
+      "own": true,
+      "text": "título: Sede Oficial del Boletín de la Comunidad de Madrid |; og:site_name: Sede Oficial del Boletín de la Comunidad de Madrid"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5731459",
+      "own": false,
+      "text": "Boletín Oficial de la Comunidad de Madrid: diario oficial (1983-). Es: diario oficial. Desde: 1983. Web oficial: http://www.bocm.es (el dominio bocm.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22bocm.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

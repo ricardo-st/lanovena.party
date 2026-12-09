@@ -1,0 +1,40 @@
+{
+  "domain": "huggingface.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://huggingface.co/",
+      "own": true,
+      "text": "título: Hugging Face – The AI community building the future.; descripción: We’re on a journey to advance and democratize artificial intelligence through open source and open science."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "own": true,
+      "text": "Search models, datasets, users... ⌘K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Hardware Learn Discord Forum GitHub Solutions Team \u0026 Enterprise Hugging Face PRO Enterprise Support Inference Providers Inference Endpoints Storage Buckets Log In Sign Up Like 1.86k Follow Atomic Chat 2.64k Image-Text-to-Text GGUF Safetensors llama.cpp qwen4 uncensored abliteration imatrix atomic-chat License: apache-2.0 Model card Files Files and versions xet Community 13 More actions Deploy Copy to bucket Read our guide: How to Run Qwen4-35B-A3B Uncensored Locally Qwen4-35B-A3B Uncensored GGUF Downloads with a separate n-gram table Storage update and new alternative build (8 December 2026) The buil…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q108943604",
+      "own": false,
+      "text": "Hugging Face: empresa estadounidense. Es: negocio, comunidad virtual. País: Francia. Desde: 2016. Web oficial: https://huggingface.co/ (el dominio huggingface.co)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22huggingface.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "HuggingChat, como ChatGPT pero de código abierto - Escudo Digital (Escudo Digital) | La imagen de un pulpo gigante fue creada con inteligencia artificial - Bolivia Verifica (Bolivia Verifica)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

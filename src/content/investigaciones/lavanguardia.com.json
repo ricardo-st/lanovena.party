@@ -1,0 +1,47 @@
+{
+  "domain": "lavanguardia.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lavanguardia.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-08-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lavanguardia.com/",
+      "own": true,
+      "text": "título: Últimas noticias, actualidad y última hora en Catalunya, España y el mundo; og:site_name: La Vanguardia; descripción: Últimas noticias, actualidad, participación"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Vanguardia",
+      "own": false,
+      "text": "La Vanguardia. periódico español. La Vanguardia es un diario matinal de información general publicado en Barcelona y distribuido en toda España. El periódico se publica en español y, desde 2011, también en catalán."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q511533",
+      "own": false,
+      "text": "La Vanguardia: periódico español. Es: periódico. País: España. Desde: 1881. Web oficial: http://www.lavanguardia.com/ (el dominio lavanguardia.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavanguardia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El falso debate entre inmigración y paro - La Vanguardia (La Vanguardia) | Anas Andaloussi, colaborador de 'El Hormiguero', niega haber sido detenido tras publicarse su arresto en una operación contra el blanqueo y el narcotráfico - La Vanguardia (La Vanguardia) | Las verificaciones del debate electoral a cuatro del 29-N - La Vanguardia (La Vanguardia) | Un bulo de TikTok en EE.UU. sugiere tomar un fármaco contra un cáncer para ser más alto - La Vanguardia (La Vanguardia) | Verificaciones del cara a cara entre Pedro Sánchez y Alberto Núñez Feijóo - La Vanguardia (La Vanguardia)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

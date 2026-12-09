@@ -1,0 +1,27 @@
+{
+  "domain": "jornada.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) confirma que La Jornada es un diario mexicano fundado en 1984, con web oficial en jornada.com.mx, lo que cumple la regla de aprobación por descripción externa como periódico. Sin embargo, los resultados de verificadores (E2) muestran artículos del propio medio etiquetados como desinformación o posverdad, lo que genera dudas sobre su fiabilidad editorial. La combinación de ser un periódico reconocido pero con contenido cuestionado por verificadores apunta a una fuente parcialmente fiable. Se aprueba como diario con fiabilidad C (parcialmente fiable), dado que la condición de periódico documentado pesa más que las señales de verificación que no son concluyentes.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2496821",
+      "own": false,
+      "text": "La Jornada: diario mexicano. Es: diario, periódico. País: México. Desde: 1984. Web oficial: https://www.jornada.com.mx/ (el dominio jornada.com.mx)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22jornada.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falso que aumento salarial cause inflación, informalidad y menos IED; es un cuento neoliberal: Sheinbaum - La Jornada (La Jornada) | El algoritmo, la mentira, su repetición y la posverdad - La Jornada (La Jornada) | Desinformación: la mano de Washington - La Jornada (La Jornada) | DERECHO A LA DESINFORMACIÓN - La Jornada (La Jornada) | Sheinbaum: es falso que programas sociales endeuden al país, asevera desde Campeche - La Jornada (La Jornada)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

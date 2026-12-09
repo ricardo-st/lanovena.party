@@ -1,0 +1,38 @@
+{
+  "domain": "ecosistemastartup.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ecosistemastartup.com",
+      "own": false,
+      "text": "Dominio registrado el 2022-11-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ecosistemastartup.com/",
+      "own": true,
+      "text": "título: Startups, tecnología e IA en español | El Ecosistema Startup; og:site_name: El Ecosistema Startup; descripción: El medio del ecosistema emprendedor hispanohablante: startups, tecnología, inteligencia artificial y financiamiento, cada día."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://ecosistemastartup.com/sobre-nosotros/",
+      "own": true,
+      "text": "Saltar al contenido Menu Menu Noticias Glosario Directorio Newsletter Tu mano derecha con IA ↗ 2026 Nosotros El Ecosistema Startup es el medio de referencia para emprendedores e inversionistas de habla hispana. Cubrimos noticias, convocatorias y tendencias del ecosistema startup latinoamericano, operado con IA y automatización. Si quieres usar la IA para ganar más y recuperar tiempo en tu negocio, recibe el Kit «tu mano derecha con IA» de Cristian Tala: un video de 11 minutos y una ficha para dejar a tu primer agente trabajando. Sale de Cágala, Aprende, Repite (CAR), su comunidad, que está cerrada por ahora. Conoce al equipo Cristian Tala Sanchez Founder /Capitán Pirata Shalimar Caceres Socia \u0026 Asistente Ejecutiva Felipe Rosas Vera Socio Valentina Prado Gavilán Socia Nuestra Misión Nuestra…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ecosistemastartup.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Google crea un internet falso para entrenar agentes de IA - El Ecosistema Startup (El Ecosistema Startup) | Empresas y CEO: el 85% de los ataques de desinformación - El Ecosistema Startup (El Ecosistema Startup) | HuntRole: falso reclutador instala malware en VS Code - El Ecosistema Startup (El Ecosistema Startup) | Google crea un internet falso para probar sus agentes de IA - El Ecosistema Startup (El Ecosistema Startup) | Claude Code falso en Cursor afectó a 5.000 usuarios - El Ecosistema Startup (El Ecosistema Startup)"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,38 @@
+{
+  "domain": "webpicking.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E3 identifica a los fundadores (Rodolfo Fiadone y Fabio Contino) con perfiles profesionales en logística, lo que descarta anonimato. E1 muestra un dominio registrado desde 1999, lo cual es positivo pero no basta por sí solo. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad editorial del medio; las únicas referencias externas son titulares propios en Google News (E4), lo que no constituye verificación independiente. El sitio se autodefine como portal de logística (E2) y tiene contenido especializado real, pero sin respaldo externo suficiente para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/webpicking.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-09-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://webpicking.com/",
+      "own": true,
+      "text": "título: Webpicking – Logistica en internet"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://webpicking.com/quienes-somos/",
+      "own": true,
+      "text": "Ir al contenido miércoles 9 de diciembre de 2026 · Buenos Aires Quiénes Somos Media Kit Sé Anunciante Contacto Quiénes Somos Rodolfo Fiadone Socio fundador y director de Webpicking.com; creador y co-conductor del video podcast “Hablemos de Logística”. Ex editor de la revista oficial de la Asociación Argentina de Logística Empresaria (ARLOG), Concepto Logístico. Propietario y director de la publicación “Guía Vidal de Transportes y Logística”. Co-autor del libro “Historia de la Logística en la Argentina”. Docente en Universidad Tecnológica Nacional (UTN) Regional Pacheco y en el Instituto del Transporte de la Universidad Nacional de San Martín (UNSAM). Consultor para organismos privados y públicos, ha realizado trabajos para los ministerios argentinos de Transporte, Economía, Agricultura, y…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22webpicking.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Los puntos de dolor de la gestión logística en 5 sectores clave - Webpicking (Webpicking) | ¿Qué países participan del tren bioceánico? - Webpicking (Webpicking) | Puerto Bush recibirá $us 700 millones de inversión - Webpicking (Webpicking) | Bolivia y Suiza firmarán acuerdo para impulsar tren bioceánico - Webpicking (Webpicking) | Bolivia afirma el valor del tren bioceánico - Webpicking (Webpicking)"
+    }
+  ],
+  "failures": []
+}

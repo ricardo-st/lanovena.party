@@ -1,0 +1,47 @@
+{
+  "domain": "lasprovincias.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Las Provincias es un periódico español fundado en 1866, propiedad de Vocento, con web oficial en lasprovincias.es. La prueba E3 describe su tendencia regionalista conservadora y reformista moderada, lo que sitúa su orientación en centro-derecha. Los verificadores (E5) no señalan problemas de desinformación; los titulares citados son noticias legítimas. Al ser un diario histórico reconocido por fuentes externas (Wikipedia y Wikidata) y sin alertas de verificadores, cumple los criterios de aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lasprovincias.es/",
+      "own": true,
+      "text": "título: Las Provincias - Diario de noticias y actualidad de Valencia; og:site_name: Las Provincias; descripción: Periódico digital con las noticias de Valencia, Alicante y Castellón. Ultima hora de la Comunidad Valenciana. Deportes, ocio, política, economía y mucho más."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lasprovincias.es/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Newsletters Tiempo Vivienda Valencia CF Sucesos Elecciones generales Televisión Horóscopo Cupón Diario de la ONCE Euromillones La Bonoloto Precio de la luz Valencia Valencia Ciudad Comunitat Valencia Alicante Castellón Comarcas L'Horta Camp de Morvedre Camp de Túria La Marina Alta La Marina Baixa La Safor La Ribera - La Costera L'Alcoià - Comtat Otras Comarcas Alicante Castellón Sociedad Salud Vida Sana Bienestar Canal sin gluten Lo más grandes Educación A la carrera Mascotas Mundo Viral Sucesos Crónica negra Política Tablero político Mundo Europa Estados Unidos América Latina Opinión Economía Agricultura Deportes Fútbol Baloncesto Atletismo Ciclismo Pilota Valencia CF Levante UD Valencia Basket Ciencia Culturas Aulas de Cultura Cine Televisión Tecnología…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Las_Provincias",
+      "own": false,
+      "text": "Las Provincias. periódico de Valencia. Las Provincias es un periódico español editado en Valencia fundado en 1866. Es de tendencia regionalista, de inspiración conservadora y reformista moderado. Es el segundo diario más antiguo de España de los que se publican en papel y nacieron con edición diaria, por detrás del Norte de Castilla."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2748855",
+      "own": false,
+      "text": "Las Provincias: periódico de Valencia. Es: diario. Propietario: Vocento. País: España. Desde: 1866. Web oficial: http://www.lasprovincias.es/ (el dominio lasprovincias.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lasprovincias.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El PP recela de la colaboración de l'Eliana en la investigación del título falso de su exalcalde - Las Provincias (Las Provincias) | Condenan a un acusado del bulo del Bar España por calumniar a la jueza - Las Provincias (Las Provincias) | La Fiscalía del Supremo no aprecia delito de falso testimonio en la comparecencia de Mazón por la dana en el Congreso - Las Provincias (Las Provincias) | Maldita.es fomenta el pensamiento crítico y la lucha contra la desinformación - Las Provincias (Las Provincias) | La Policía alerta de la nueva estafa del falso accidente: así vacían tu cuenta en solo unos minutos - Las Provincias (Las Provincias)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

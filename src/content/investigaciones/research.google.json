@@ -1,0 +1,38 @@
+{
+  "domain": "research.google",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/research.google",
+      "own": false,
+      "text": "Dominio registrado el 2019-05-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://research.google/",
+      "own": true,
+      "text": "título: Google Research - Explore Our Latest Research in Science and AI; descripción: Discover Google Research. We publish research papers across a wide range of domains and share our latest developments in AI and science research."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://research.google/careers/",
+      "own": true,
+      "text": "Skip to main content Explore our many areas of focus Explore all research areas Applied AI \u0026 sciences Earth AI Health AI Science AI Sustainability \u0026 crisis resilience Foundational ML \u0026 algorithms Algorithms \u0026 theory Information retrieval Machine intelligence Machine perception Natural language processing People, systems \u0026 quantum AI Human-computer interaction and visualization Networking Quantum AI Responsible AI Anti abuse Software engineering Software systems Learn More Publications Projects Resources Building a collaborative ecosystem Datasets Access high-quality datasets to accelerate your research. Tools \u0026 services Explore our latest AI models and products. Open source Discover open-source code and collaborate with the community. Try Deep Review Get detailed AI feedback on complex doc…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22research.google%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

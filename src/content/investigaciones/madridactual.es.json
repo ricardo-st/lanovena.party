@@ -1,0 +1,40 @@
+{
+  "domain": "madridactual.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (Wikidata) describe Madrid Actual como periódico en línea español con web oficial en este dominio, lo que cumple la regla de aprobación por prueba externa. E2 confirma propietario identificado: Info Madrid Comunicación y Prensa, S.L., con CIF y domicilio social. E4 muestra presencia en Google News con titulares de sucesos y política local coherentes con un medio real. No hay señales de vetado en ninguna prueba. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.madridactual.es/",
+      "own": true,
+      "text": "título: Noticias de Madrid hoy: última hora | Madrid Actual; og:site_name: Madrid Actual; descripción: Lo que pasa hoy en Madrid: última hora, sucesos, transporte y política de la capital y de los 179 municipios de la Comunidad."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madridactual.es/aviso-legal-y-contacto",
+      "own": true,
+      "text": "Temas Hemeroteca Suscripción ¿Qué estás buscando? Etiquetas populares Isabel Díaz Ayuso Real Madrid Guardia Civil Atlético de Madrid Metro de Madrid Renfe Puerta del Sol plaza de Cibeles ACTUALIDAD Madrid Política en Madrid Transportes Economía Sucesos Educación Sanidad en Madrid Tribunales Medio Ambiente MUNICIPIOS OPINIÓN OCIO y CULTURA Horóscopo guasón DEPORTES SOCIEDAD Comunicación Tecnología Religión Salud Motor QUÉ HACER... Exposiciones Teatro Conciertos Festivales ESPAÑA Política Nacional Economía INTERNACIONAL INFO ÚTIL Teléfonos útiles Farmacias Hospitales Colegios Tanatorios El Tiempo Bus Apuestas RADIO Boletín horario Aviso legal Compartir en Facebook Compartir en X (Twitter) Compartir en WhatsApp Compartir en LinkedIn Recibir el boletín Enviar el enlace por correo En cumplimien…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q142367026",
+      "own": false,
+      "text": "Madrid Actual: Spanish online newspaper. Es: periódico en línea. País: España. Desde: 2010. Web oficial: https://www.madridactual.es (el dominio madridactual.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridactual.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La Policía atribuye a 'Alcasec' desde Estremera la dirección de una red que enviaba droga en folios - Madrid Actual (Madrid Actual) | Ayuso reconoce que la explicación del ático fue un error - Madrid Actual (Madrid Actual) | Mariana Sández compone una melodía evasiva en “Falso nocturno” - Madrid Actual (Madrid Actual) | Falso abogado detenido en Madrid por acosar a nueve mujeres - Madrid Actual (Madrid Actual) | Dávila tacha de \"propaganda\" el decreto sobre las familias monoparentales - Madrid Actual (Madrid Actual)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "domain": "hch.tv",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) identifica HCH como canal de televisión hondureño con web oficial hch.tv, lo cual cumple la regla de aprobación por descripción externa. Wikipedia (E4) también menciona HCH como canal de televisión en Honduras. Los resultados de Google News (E6) muestran que el medio publica activamente verificaciones y notas informativas, sin ser señalado por verificadores independientes como fuente de desinformación. No hay pruebas de sanciones UE ni de granja de contenido. Sin embargo, no se ha identificado propietario ni redacción de forma independiente, y los titulares de E6 provienen del propio medio, por lo que no constituyen prueba externa de fiabilidad editorial. La ausencia de una prueba externa adicional más allá de Wikidata/Wikipedia hace prudente mantenerlo en aprobado pero con Admiralty B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hch.tv",
+      "own": false,
+      "text": "Dominio registrado el 2015-08-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://hch.tv/",
+      "own": true,
+      "text": "título: HCH · Noticias de Honduras en vivo; og:site_name: HCH; descripción: Noticias de Honduras y el mundo: sucesos, política, deportes y entretenimiento, en vivo las 24 horas."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://hch.tv/quienes-somos/",
+      "own": true,
+      "text": "Saltar al contenido Mié, 9 dic Miércoles 9 de diciembre de 2026 Tegucigalpa, 18 °C ☁ Datos de MET Norway Sucesos Accidentes Clima y emergencias Política Finanzas Salud Internacional Sucesos Crímenes Capturas y operativos Accidentes Tragedias Sorteos Nacionales Política Judiciales Denuncias Comunidad Migrantes hondureños Salud Educación Clima y emergencias Más Nacionales Política Judiciales Denuncias Comunidad Migrantes hondureños Salud Educación Clima y emergencias Economía Combustibles Canasta básica Empleo Energía Negocios Sucesos Crímenes Capturas y operativos Accidentes Tragedias Deportes Fútbol de Honduras Fútbol internacional Otros deportes Internacionales Estados Unidos España Centroamérica México y Canadá Latinoamérica Europa Vaticano Asia y Oceanía Medio Oriente y África Entreteni…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/HCH",
+      "own": false,
+      "text": "HCH. página de desambiguación de Wikimedia. HCH y sus variantes, Hch y hch, pueden referirse a:HCH (Honduras), canal de televisión. Abreviatura de los Hechos de los Apóstoles. Código ISO del Idioma huichol, lengua de la familia utoazteca hablada en México por los huicholes. Lindano, conocido como gamma-hexachlorociclohexano (γ-HCH). Herbert Hoover, presidente de los Estados Unidos. Honda Civic Hybrid, versión híbrida del Honda Civic."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q55190162",
+      "own": false,
+      "text": "HCH Televisión Digital: canal de televisión hondureño. Es: emisora de televisión. País: Honduras. Web oficial: https://hch.tv/ (el dominio hch.tv)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hch.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Ocho agentes enfrentan medidas por informe policial falso - HCH (HCH) | ¡Está tranquila en casa! Es falso que Xiomara Castro haya sido requerida en México - HCH (HCH) | La ley de Malvinas que contempla cárcel por «desinformación» despierta alertas en Argentina - HCH (HCH) | ¿Verdadero o falso? Entregan cartas que aseguran que la MS13 dejó la extorsión y pide denunciar a quienes aún la cometen - HCH (HCH) | Secuestro falso: mujer habría fingido dos casos con IA - HCH (HCH)"
+    }
+  ],
+  "failures": []
+}

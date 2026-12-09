@@ -1,0 +1,40 @@
+{
+  "domain": "albaceteabierto.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.albaceteabierto.es/",
+      "own": true,
+      "text": "título: Albaceteabierto Noticias Albacete | Periódico Digital Albacete | Albaceteabierto; descripción: Noticias de Albacete las tienes en nuestro el periódico digital de Albacete. Sigue la actualidad y las últimas noticias de Albacete en Albacete Abierto."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.albaceteabierto.es/condiciones_uso.asp",
+      "own": true,
+      "text": "Portada Castilla La-Mancha Cultura y Universidad Deportes Albacete Provincia Ciudad Real Cuenca Guadalajara Toledo Sociedad Opinión Editorial Firmas Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.albaceteabierto.es, en adelante la Web, cuya titularidad corresponde a Marino Martínez Calero , con domicilio social en Doctor Ferrán, 33 - 02004 Albacete . Si desea contactar con Marino Martínez Calero puede hacerlo por escrito en la dirección facilitada anteriormente, o si lo prefiere, a través nuestro apartado de contacto o a través de la dirección de correo electrónico [email protected] . El acceso y utilización de la Web le atribuyen la condición…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q98969609",
+      "own": false,
+      "text": "Albacete Abierto: Periódico español. Es: diario. País: España. Desde: 2014. Web oficial: https://www.albaceteabierto.es/ (el dominio albaceteabierto.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22albaceteabierto.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "UCLM organiza curso de verano en Albacete sobre divulgación y redes sociales - Albaceteabierto (Albaceteabierto) | Falso abogado: investigan a un hombre de 73 años - Albaceteabierto (Albaceteabierto) | Illescas renueva su compromiso con ciudades justas - Albaceteabierto (Albaceteabierto) | La UCLM lanza la Cátedra de Memoria Democrática en Albacete - Albaceteabierto (Albaceteabierto) | Ley de Urbanismo y Vivienda: Negociaciones Exitosas en CLM - Albaceteabierto (Albaceteabierto)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

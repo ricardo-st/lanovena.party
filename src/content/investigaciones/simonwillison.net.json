@@ -1,0 +1,45 @@
+{
+  "domain": "simonwillison.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/simonwillison.net",
+      "own": false,
+      "text": "Dominio registrado el 2005-03-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://simonwillison.net/",
+      "own": true,
+      "text": "título: Simon Willison’s Weblog; og:site_name: Simon Willison’s Weblog"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://simonwillison.net/about/",
+      "own": true,
+      "text": "Simon Willison’s Weblog Newsletter Sponsored by: Oracle — Give your AI a second brain every tool can share via MCP. Build yours Sponsored banner color scheme: About me Here's my most recent conference bio: Simon Willison is an independent open source developer who writes about LLMs, coding agents and AI security at simonwillison.net , a blog he has authored since 2002. He coined the terms “prompt injection” and “the lethal trifecta”, to describe the security risks inherent in building systems powered by LLMs. Simon is the creator of Datasette , an open source tool for exploring and publishing data, and LLM , a command-line tool and Python library for working with large language models. He is also a co-creator of the Django Web Framework. Before going independent, Simon was an engineering d…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7520062",
+      "own": false,
+      "text": "Simon Willison: programador informático británico. Es: ser humano. Web oficial: https://simonwillison.net (el dominio simonwillison.net)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22simonwillison.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

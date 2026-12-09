@@ -1,0 +1,38 @@
+{
+  "domain": "neoteo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad notable (E1, 2005) y la web se presenta como medio de tecnología y ciencia (E2). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad ni identifiquen a su propietario o redacción. El aviso legal (E3) está prácticamente vacío de información editorial útil. Los resultados de Google News (E4) muestran solo referencias genéricas sin verificaciones de terceros. La ausencia de pruebas externas impide aprobarlo; tampoco hay elementos para vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/neoteo.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-06-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.neoteo.com/en",
+      "own": true,
+      "text": "título: NeoTeo | Tech, Science and Smartphone News; og:site_name: NeoTeo; descripción: The latest in technology, science, space and AI, with in-depth analysis, comparisons and full smartphone specs to help you choose better."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.neoteo.com/en/about-neoteo",
+      "own": true,
+      "text": "): the login items give way to the account. */ html.neoteo-signed-in [data-neoteo-guest-only] { display: none !important; } Technology Hardware Software AI Security Internet Networks Gadgets Systems Games PC Consoles Retro Emulation Industry Mods Steam Business Companies Startups Market Acquisitions Regulation Work Productivity Science Space Energy Ecology Robotics Biotech Physics Future Culture Film Series Geek History Curiosities Design Art Mobility Cars Electric Transport Concepts Drones Resources Tutorials Tools Downloads Recommendations Guides Search About NeoTeo Contact EN ES FR DE IT PT NL PL Login NeoTeo Home Devices Games Search About NeoTeo Contact Topics Login toast.show($el))\" x-transition:enter-start=\"translate-y-12 opacity-0\" x-transition:enter-end=\"translate-y-0 opacity-100\"…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22neoteo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desinformación vietnamita en Facebook: hallazgos - NeoTeo (NeoTeo) | Estafa en Facebook: cómo detectar al falso FBI - NeoTeo (NeoTeo) | Estudio TikTok: paracetamol, autismo y desinformación - NeoTeo (NeoTeo) | Anuncios de dinero falso en TikTok: qué halló Forbes - NeoTeo (NeoTeo) | El repetidor WiFi más falso que hayas visto - NeoTeo (NeoTeo)"
+    }
+  ],
+  "failures": []
+}

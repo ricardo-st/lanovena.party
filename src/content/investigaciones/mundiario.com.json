@@ -1,0 +1,52 @@
+{
+  "domain": "mundiario.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Mundiario como un periódico español, fundado en 2013 por José Luis Gómez Gómez, con web oficial en el dominio mundiario.com. La prueba E6 muestra que aparece en Google News con titulares habituales de prensa generalista sin señalamientos por desinformación. Los verificadores no lo apuntan como medio problemático. Cumple la regla de aprobación: Wikipedia y Wikidata lo identifican como diario con la web oficial en este dominio, y no hay señales negativas de los verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mundiario.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-10-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.mundiario.com/",
+      "own": true,
+      "text": "título: MUNDIARIO; og:site_name: MUNDIARIO; descripción: MUNDIARIO | Primer periódico global de análisis y opinión"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.mundiario.com/opiniones/moncloa-tacha-ilegales-93-exigencias-pp-gobierno-funciones/20261208183744457356.html",
+      "own": true,
+      "text": "09 dic 2026 Feijóo Doomsday Mourinho Netanyahu Sánchez Eisenkot Verstappen Machado Orgullo y prejuicio Xurxo Lobato Armengol Moncloa OPINIÓN CINE\u0026SERIES DEPORTES MUNDISTYLE GALICIA OPINIÓN OPINIÓN Opinión Opiniones Podcast Humor Cartas X Aniversario España España Sondeos Galicia Galicia En Galego Camino de Santiago Corredor Atlántico Galicia Debate Internacional Internacional Marca-País Cátedra Iberoamericana Claves de China Economía Economía Motor Infoemprensas Ciencia y tecnología Cine \u0026 Series Portada Cine\u0026Series Netflix HBO Max Movistar+ Prime Video Disney+ Filmin AppleTV Tráilers Mundistyle Portada Belleza Bienestar Moda Viajes Sociedad Sociedad Gente Álbumes Cultura Cultura Mundiediciones El Catón Deportes Deportes Fórmula 1 Salud Opinión Opinión Cartas de los lectores España España…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mundiario",
+      "own": false,
+      "text": "Mundiario. periódico global. Mundiario es un periódico español global de opinión y análisis, fundado en enero de 2013 por el periodista José Luis Gómez Gómez. Redactado en español, incluye algunos artículos en portugués e inglés. Desde octubre del 2020 con la sección claves de China, es el primer periódico español que incluye una sección diaria, específica sobre China."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q106021085",
+      "own": false,
+      "text": "Mundiario: periódico global. Es: diario, periódico. País: España. Desde: 2013. Web oficial: https://www.mundiario.com/ (el dominio mundiario.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mundiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Rusia utiliza un bulo sobre Macron para acusar a Europa de preparar una guerra nuclear - MUNDIARIO (MUNDIARIO) | Transición Ecológica planta cara a la desinformación climática con una unidad - MUNDIARIO (MUNDIARIO) | Bong Joon Ho rescata The Host en 4K y avisa de que la historia se repite - MUNDIARIO (MUNDIARIO) | La democracia ante una nueva amenaza autoritaria - MUNDIARIO (MUNDIARIO) | El falso emprendedor: ¿facturar mucho convierte automáticamente en empresario? - MUNDIARIO (MUNDIARIO)"
+    }
+  ],
+  "failures": []
+}

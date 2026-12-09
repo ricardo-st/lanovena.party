@@ -1,0 +1,47 @@
+{
+  "domain": "diariodeburgos.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen Diario de Burgos como un periódico español matutino con web oficial en diariodeburgos.es, lo que cumple la regla de aprobación por prueba externa. El aviso legal (E2) menciona pertenencia al Grupo Noticias (Gru…), aunque no se identifica claramente el propietario editorial. Los verificadores (E5) no señalan desinformación repetida ni granja de contenido; los resultados son noticias locales ordinarias. No hay sanciones UE ni señales de propiedad anónima. Se trata de un diario regional establecido con criterio editorial reconocible.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodeburgos.es/",
+      "own": true,
+      "text": "título: Diario de Burgos. Noticias de Burgos y provincia | diariodeburgos.es; og:site_name: Diario de Burgos; descripción: Noticias de Burgos y provincia. Actualidad, información local y última hora sobre Burgos"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariodeburgos.es/seccion/nosotros,+los+emigrantes",
+      "own": true,
+      "text": "Has decidido rechazar las cookies Cuando acepta las cookies no solo acepta publicidad personalizada, también respalda un servicio gratuito de información veraz y contribuye a que Diario de Burgos siga ofreciéndole con rigor la actualidad de su ciudad y su provincia sin necesidad de pagos ni suscripciones. Si quiere, puede aceptarlas en el botón inferior. Siempre tendrá la opción de volver a rechazarlas a través del apartado ‘Privacidad’ que encontrará en la esquina inferior derecha. Volver para aceptar Nosotros, los emigrantes Nosotros, los emigrantes María Cámara y Ramiro Gallego (Dubái) Vivir y volar hacia otro futuro M.S.B. / Burgos Nosotros, los emigrantes Eduardo Merino Barga (Alemania) Crecer entre coches y números M.S.B. / Burgos Nosotros, los emigrantes Ignacio Quintanilla Ezquerro…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_Burgos",
+      "own": false,
+      "text": "Diario de Burgos. periódico español. El Diario de Burgos es un periódico español matutino, diario y de pago, cuyo ámbito de difusión corresponde a la provincia de Burgos, en la comunidad autónoma de Castilla y León. Además de una edición para Burgos capital, el periódico cuenta con dos ediciones, una para la ciudad de Aranda de Duero y otra para Miranda de Ebro. Además, cuenta con pequeñas delegaciones en las comarcas de Bureba y Merindades, que completan la información provincial con secciones propias cada día."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805373",
+      "own": false,
+      "text": "Diario de Burgos: periódico español. Es: periódico. País: España. Web oficial: http://www.diariodeburgos.es (el dominio diariodeburgos.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodeburgos.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El bulo de Burgos sobre el crimen de la anciana en su piso de Gamonal - Diario de Burgos (Diario de Burgos) | Seis meses de cárcel a un falso constructor que estafó 7.300 euros a una pareja en Burgos - Diario de Burgos (Diario de Burgos) | A prisión por estafar a un anciano al 'revisarle' la luz - Diario de Burgos (Diario de Burgos) | Los falsos acusados del crimen de la anciana irán a juicio - Diario de Burgos (Diario de Burgos) | Detenida por estafar un millón con un falso seguro de vida - Diario de Burgos (Diario de Burgos)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "domain": "24-horas.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se identifica como '24 Horas – El Diario Sin Límites', pero es auto-declaración. Wikipedia (E2) no tiene artículo sobre este medio, solo una desambigación que no lo menciona. Las verificaciones en Google News (E3) muestran que aparece en resultados de noticias y algunos titulares parecen ser refutaciones de bulos, lo cual sugiere que el medio puede publicar contenido cuestionable o al menos ser usado en contextos de desinformación. No hay RDAP ni página legal accesibles, por lo que no se puede identificar propietario ni redacción. Sin prueba externa verificable (Wikipedia, Wikidata o verificadores independientes), no procede aprobarlo; las señales son insuficientes para vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://24-horas.mx/",
+      "own": true,
+      "text": "título: 24 Horas; og:site_name: 24 Horas; descripción: El Diario Sin Límites"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/24_horas",
+      "own": false,
+      "text": "24 horas. desambiguación de Wikipedia. La expresión 24 horas, así como 24h, 24 h y apócopes similares, pueden referirse a:La duración del día terrestre; 24 (serie de televisión), la serie protagonizada por Kiefer Sutherland; 24 Hours (episodio de ER), episodio de la serie televisiva ER. 24/7, también conocido como 24 horas, servicios disponibles en cualquier momento del día."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%2224-horas.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desinformación erosiona las libertades democráticas, alertan en foro sobre manipulación de información - 24-horas (24-horas) | FDA señala falso positivo de Taylor Farms por casos de diarrea explosiva - 24-horas.mx (24-horas.mx) | Falso que AMLO vaya a iniciar una gira: Sheinbaum - 24-horas (24-horas) | ¡No lo consumas! Cofepris alerta por venta de Duvalín falso en internet - 24-horas.mx (24-horas.mx) | Marina del Pilar señala ser víctima de engaño de falso gestor al intentar regularizar su visa - 24-horas (24-horas)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: HTTP 403"
+  ]
+}

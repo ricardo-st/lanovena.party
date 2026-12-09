@@ -1,0 +1,40 @@
+{
+  "domain": "lamoncloa.gob.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lamoncloa.gob.es/Paginas/index.aspx",
+      "own": true,
+      "text": "título: La Moncloa. Gobierno de España; descripción: Página web oficial del Presidente del Gobierno y el Consejo de Ministros."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lamoncloa.gob.es/Paginas/es_AvisoLegal.aspx",
+      "own": true,
+      "text": "Presidente Gobierno Consejo de Ministros Prensa España Info DANA CIEn Cerrar Presidente Actividad Noticias sobre la actividad del presidente del Gobierno Agenda Listado diario de las actividades del presidente del Gobierno Intervenciones Transcripciones de actos y comparecencias; entrevistas y artículos del presidente Biografía Presentación y curriculum vitae del jefe del Ejecutivo Escribir al presidente Opciones de contacto con el presidente del Gobierno Presidentes desde 1978 Relación de presidentes del Gobierno de la democracia Figura del presidente y sus funciones Nombramiento y funciones del presidente; estructura de la Presidencia del Gobierno Gobierno Agenda Listado diario de las actividades de los miembros del Ejecutivo Composición del Gobierno Presidente, vicepresidentes y ministr…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1194749",
+      "own": false,
+      "text": "Gobierno de España: Órgano constitucional que encabeza el poder ejecutivo del Reino de España. Es: poder ejecutivo. País: España. Web oficial: http://www.lamoncloa.gob.es/ (el dominio lamoncloa.gob.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lamoncloa.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿De qué hablamos cuando hablamos de desinformación? - La Moncloa. Gobierno de España (La Moncloa. Gobierno de España) | Incendios forestales y desinformación: cuáles son los bulos más habituales y cómo evitarlos - La Moncloa. Gobierno de España (La Moncloa. Gobierno de España) | 'Los tontos del bulo alimentan los incendios' - El Independiente de Granada (El Independiente de Granada) | El Gobierno actualiza la ley del derecho de rectificación para garantizar la información veraz - La Moncloa. Gobierno de España (La Moncloa. Gobierno de España) | ¿Qué son los discursos de odio y cómo podemos combatirlos? - La Moncloa. Gobierno de España (La Moncloa. Gobierno de España)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

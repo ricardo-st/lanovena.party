@@ -1,0 +1,40 @@
+{
+  "domain": "cotilleo.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 identifican claramente la línea editorial de Cotilleo como portal de prensa del corazón y famosos en España. E4 muestra que medios reconocidos (RTVE, El Economista, Lecturas) citan sus contenidos, lo que confirma su existencia y actividad periodística real. Sin embargo, no se ha encontrado una entrada en Wikipedia sobre el medio (E3 solo define la palabra 'cotilleo'), ni propietario identificado, ni verificación externa de fiabilidad. Al faltar prueba externa que confirme la identidad del medio como periódico/digital con criterio editorial, y no poder verificar propietario, aplico la regla de dudar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cotilleo.es/",
+      "own": true,
+      "text": "título: ✅ Últimas Noticias de Corazón, Famosos ➠ Cotilleo; og:site_name: Cotilleo; descripción: ➠ Últimas Noticias de Corazón, Famosos Televisión y Rumores Información diaria del mundo del Corazón, Famosos Televisión y Rumores"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cotilleo.es/condiciones-y-aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram Telegram TikTok X Youtube Actualidad Casa Real El Kiosko Televisión GH MasterChef Operación Triunfo Sálvame Supervivientes Moda Belleza Cocina Influencers Cotilleo.tv Buscar Últimas Noticias - Noticias Cotilleo: Miley Cyrus llora al recoger el premio de su madri... Oprah Winfrey rompe a llorar y confiesa por qué nu... El vestido verde oliva de Alaïa con el que Hailey ... Rosalía despide el blanco de 'Lux' con un nuevo es... Taylor Swift, Sabrina Carpenter y los secretos de ... Julianne Hough rompe el silencio sobre su ruptura ... Letizia y Sofía juntas diez años después: el reenc... Asraf Beno Supervivientes: el plan de vuelta al gi... El crucero de lujo de Marta Peñate y Tony Spina: m... Fichajes de Mediaset: cinco presentadoras dicen no... Javier Calvo responde a las c…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Murmuraci%C3%B3n",
+      "own": false,
+      "text": "Murmuración. chisme. La murmuración es una actividad humana que consiste en hablar de alguien o algo, tan bien como mal, aunque generalmente de forma desfavorable, sin que la persona en cuestión esté presente. Algunos sinónimos son habladuría, comadreo, rumor, chisme o cotilleo."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cotilleo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Pádel, coches y rutinas separadas: lo que los vecinos de Pablo Iglesias e Irene Montero ven en Galapagar - Cotilleo (Cotilleo) | Kim Kardashian reincide en su teoría del alunizaje falso ante la científica Kate Biberdorf - Cotilleo (Cotilleo) | Laura Escanes en 'Play Zeta' sobre la prensa rosa: \"Sé que es parte del juego, pero a veces lo paso fatal\" - RTVE.es (RTVE.es) | ¿Es Jesús Cintora el nuevo Jorge Javier? 'Sálvame' ha cambiado el famoseo por la política pero mantiene el mismo tono y productores - El Economista (El Economista) | María Jesús Ruiz planta cara a Anabel Gil tras su polémica entrevista - Lecturas (Lecturas)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

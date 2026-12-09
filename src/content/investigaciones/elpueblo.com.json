@@ -1,0 +1,52 @@
+{
+  "domain": "elpueblo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que El Pueblo es un sitio web de noticias mexicano con el dominio elpueblo.com, lo que valida su existencia como medio. Sin embargo, la entrada de Wikipedia (E4) es una página de desambiguación que no menciona este medio específico de Chihuahua, por lo que no hay un artículo enciclopédico externo que lo describa. Las verificaciones en Google News (E6) muestran titulares del propio medio, algunos etiquetados con términos como 'falsa' o 'falso', lo que sugiere que otros verificadores han tratado sus contenidos. El aviso legal (E3) identifica a un director general pero no revela propietario ni empresa editora clara. La falta de un artículo de Wikipedia dedicado y la ausencia de información sobre propiedad editorial impiden otorgar un aprobado; las señales de verificación son ambiguas. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elpueblo.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-02-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elpueblo.com/",
+      "own": true,
+      "text": "título: El Pueblo - La noticia como es; og:site_name: El Pueblo; descripción: El pueblo, la noticia como es, noticias de chihuahua y la region, noticias al instante. Sociales, Policiaca Internacionales y Mucho mas."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elpueblo.com/pages/anunciate.html",
+      "own": true,
+      "text": "Local Regionales Nacionales Internacionales Política Policiaca Deportes Farándula Insólito Ildefonso Chávez Olveda - Director General Envía tu audio o video al WhatsApp: 614 600 8527 Chihuahua, martes 08, diciembre de 2026 | 21:03 | ℃ Local Regionales Nacionales Internacionales Política Policiaca Deportes Farándula Insólito Términos y Condiciones Contáctenos Anúnciate con nosotros Aviso de Privacidad © Copyright El Pueblo 2026. Todos los derechos reservados. Anúnciate Con Nosotros Tu mensaje ha sido enviado correctamente. En breve, nos estaremos contactando contigo. Volver a la Home Tu nombre Apellido Email Consulta Enviar Cancelar Visión Ser el periódico de Internet, con mayor éxito en el mundo. Misión Brindar la mayor información con un enfoque objetivo que trascienda y fomente los valor…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_pueblo",
+      "own": false,
+      "text": "El pueblo. página de desambiguación de Wikimedia. El Pueblo se puede referir a:El Pueblo, periódico valenciano que se publicó desde 1894 hasta la Guerra Civil. El Pueblo, periódico catalán publicado en Tortosa entre 1901 y 1938. El Pueblo, periódico mexicano publicado en México por Isidro Fabela en 1912. El Pueblo, periódico gallego publicado en Vigo entre 1913 y 1914. El Pueblo Manchego, periódico español editado en Ciudad Real entre 1911 y 1938. El Pueblo, periódico arequipeño emblemático de la ciudad, fundado en 1905. El Pueblo, antiguo periódico argentino (1900-1960). El Pueblo, periódico chileno de la región de Coquimbo. El Pueblo, periódico colombiano. El Pueblo, antiguo periódico uruguayo. El Pueblo, periódico uruguayo de Salto (Uruguay). El pueblo, serie de televisión española de c…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q87119320",
+      "own": false,
+      "text": "El Pueblo: Mexican news website. Es: sitio web de noticias. País: México. Web oficial: http://www.elpueblo.com/ (el dominio elpueblo.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elpueblo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "FGR: Falsa, incineración de personas en rancho Izaguirre - El Pueblo - La noticia como es (El Pueblo - La noticia como es) | Cajera es estafada con billete falso de 520 pesos - El Pueblo - La noticia como es (El Pueblo - La noticia como es) | Falso que Duarte tenga hermanos narcos: Belmonte - El Pueblo - La noticia como es (El Pueblo - La noticia como es) | Mujer es sentenciada por falsear su agresión sexual - El Pueblo - La noticia como es (El Pueblo - La noticia como es) | Andrea Chávez denuncia campaña de desinformación del PAN - El Pueblo - La noticia como es (El Pueblo - La noticia como es)"
+    }
+  ],
+  "failures": []
+}

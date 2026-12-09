@@ -1,0 +1,26 @@
+{
+  "domain": "territoriofintech.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que Territorio Fintech aparece en Google News con varios artículos sobre fintech y banca, lo que indica actividad editorial real. Sin embargo, no se ha podido acceder a la home page del dominio (E1 solo aporta la fecha de registro). No hay pruebas externas como Wikipedia, Wikidata o verificadores que confirmen la identidad del propietario, la redacción ni el carácter periodístico del medio. La imposibilidad de cargar la web impide verificar si es un medio con criterio editorial o una operación SEO/agregador. Sin pruebas suficientes para aprobar ni para vetar, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/territoriofintech.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-11-10."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22territoriofintech.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Por qué tu banco comprueba ahora el nombre del destinatario antes de enviar una transferencia? - Territorio Fintech (Territorio Fintech) | Fraudes con Bizum: las estafas más habituales y cómo evitar perder dinero al aceptar un pago - Territorio Fintech (Territorio Fintech) | El 76% de los padres españoles considera el ciberacoso un riesgo para sus hijos, según Orange - Territorio Fintech (Territorio Fintech) | Entra en vigor. La banca deberá verificar el IBAN de las transferencias. Si falla, te devolverá el dinero - Territorio Fintech (Territorio Fintech) | Alerta de la CNMV. Detecta un clon de Trade Republic en España y ocho chiringuitos financieros más - Territorio Fintech (Territorio Fintech)"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://territoriofintech.com/\": context deadline exceeded"
+  ]
+}

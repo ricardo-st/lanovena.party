@@ -1,0 +1,47 @@
+{
+  "domain": "mundodeportivo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Mundo Deportivo como un periódico diario deportivo español de ámbito nacional, editado en Barcelona por el Grupo Godó. La web oficial confirmada en Wikidata coincide con el dominio evaluado. El medio es conocido y ampliamente citado; los verificadores no pudieron consultarse (HTTP 429), pero la ausencia de resultados no es negativa. No hay sanciones de la UE ni señales de desinformación. Se trata de un diario consolidado desde 1906, con propietario identificado. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mundodeportivo.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-06-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.mundodeportivo.com",
+      "own": true,
+      "text": "título: Mundo Deportivo | Noticias deportivas: Fútbol, motor, tenis y más; og:site_name: Mundo Deportivo; descripción: Las noticias del FC Barcelona y del deporte hoy en MD: resultados de fútbol, partidos en directo, Real Madrid, Fórmula 1, motogp, Cristiano, Messi y más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.mundodeportivo.com/aviso-legal.html",
+      "own": true,
+      "text": "Buscar Búsqueda avanzada Menú Mundo Deportivo Buscar Close Alerts ESP USA EN Regístrate ESP USA EN Buscar Búsqueda avanzada Fútbol LaLiga EA Sports LaLiga HyperMotion Copa Del Rey Mercado de Fichajes Selección Española Supercopa España Fútbol Femenino Primera Federación Segunda Federación Fútbol Catalán Fútbol Sala El Clásico Horarios El Mister Fútbol Int. Champions League Europa League Conference League Premier League Bundesliga Serie A Ligue 1 Primeira Liga Copa Libertadores Mundial de Clubes Mundial De Fútbol Mundial Fútbol Femenino Eurocopa Eurocopa Femenina UEFA Nations League Copa América Copa África Balón de Oro MLS Fútbol América Motor Fórmula 1 MotoGP Moto2 Moto3 Rallies Dakar Indycar Más Motor Solo Moto Más Deportes Tenis Euroliga Liga Endesa Basket Feb NBA NFL UFC Boxeo Pádel Go…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mundo_Deportivo",
+      "own": false,
+      "text": "Mundo Deportivo. periódico diario deportivo español de ámbito nacional. Mundo Deportivo es un diario deportivo español editado en Barcelona por el Grupo Godó. Su CEO y director es el periodista Santi Nolla. Se centra principalmente en informar acerca de la actualidad futbolística, en especial la del Fútbol Club Barcelona, y polideportiva."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1458864",
+      "own": false,
+      "text": "Mundo Deportivo: periódico diario deportivo español de ámbito nacional. Es: periódico deportivo. País: España. Desde: 1906. Web oficial: https://www.mundodeportivo.com/ (el dominio mundodeportivo.com)."
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

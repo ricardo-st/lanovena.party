@@ -1,0 +1,52 @@
+{
+  "domain": "elindependiente.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) clasifica El Independiente como periódico digital español fundado en 2016 con web oficial en este dominio. La página del propio medio (E2, E3) identifica a Casimiro García-Abadillo como director y fundador y a Park Row Digital, S.L. como responsable editorial. Los resultados de Google News (E6) muestran cobertura periodística seria sobre temas españoles de actualidad. No hay señalamientos de verificadores ni indicios de desinformación. La regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, es aprobado; aunque E4 es solo una página de desambiguación, E5 sí lo describe como periódico digital. Se aprueba con fiabilidad B por tratarse de un medio relativamente joven sin trayectoria larga contrastada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elindependiente.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-03-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elindependiente.com/",
+      "own": true,
+      "text": "título: El Independiente | El diario digital global en español; og:site_name: El Independiente; descripción: Diario digital con las últimas noticias de política, economía, salud, ciencia, cultura y tendencias. Director y fundador Casimiro García-Abadillo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elindependiente.com/aviso-legal-terminos-uso/",
+      "own": true,
+      "text": "Destacamos: Últimas noticias Sánchez UCO cloacas VOX equipos ministerios Edmundo González Venezuela CEO Nvidia China Congreso elección PSOE Marruecos España Mundial Escrutinio voto CERA Dune PSOE PP IRPF Ayuso Aceite de oliva Marruecos El tiempo en tu ciudad Suscríbete Iniciar sesión Suscríbete Últimas noticias Opinión España Madrid Andalucía Cataluña País Vasco C. Valenciana Otras Tribunales Economía Pymes y Autónomos Empresas Finanzas Vivienda Trabajo Funcionarios Transporte Internacional Estados Unidos Europa América Latina Asia Ciencia Inteligencia Artificial Investigación Medio Ambiente Meteorología Astronomía Sociedad Sucesos Educación Mujeres Consumo Gente Deportes Fútbol Tenis Ciclismo Tendencias Cultura Arte Cine Música Literatura Fotografía Historia Televisión Comunicación y Medi…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Independiente",
+      "own": false,
+      "text": "El Independiente. página de desambiguación de Wikimedia. El Independiente puede referirse a:"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q135012540",
+      "own": false,
+      "text": "El Independiente: Diario digital fundado en España en 2016. Es: periódico digital, periódico. País: España. Desde: 2016. Web oficial: https://www.elindependiente.com/ (el dominio elindependiente.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elindependiente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Qué le pasa a Christina Applegate? Las incógnitas tras su falso diagnóstico de esclerosis múltiple - El Independiente (El Independiente) | Seis acusados ante el juez por el bulo que vinculó a dirigentes del PP con una red de pederastia - El Independiente (El Independiente) | Óscar Puente tacha de \"bulo\" el informe de la Guardia Civil sobre la causa de la tragedia de Adamuz - El Independiente (El Independiente) | Marruecos achaca la crisis de Ceuta a las mafias y la desinformación sobre la sentencia del Supremo - El Independiente (El Independiente) | Leire quería acabar con Peinado por un supuesto informe falso de un agente de la UDEF en el caso de Nervis Villalobos - El Independiente (El Independiente)"
+    }
+  ],
+  "failures": []
+}

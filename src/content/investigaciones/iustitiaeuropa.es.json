@@ -1,0 +1,33 @@
+{
+  "domain": "iustitiaeuropa.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma que iustitiaeuropa.es es la web de un partido político llamado IUSTITIA EUROPA, con CIF y domicilio en Málaga. E1 muestra que se presenta como 'antipartido' con objetivos políticos explícitos. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que describan este medio como periódico, agencia o revista; E3 no aporta resultados relevantes sobre el dominio. Al ser un sitio de un partido político y no una empresa ni un organizador cultural, no encaja en las categorías de aprobación automática. Sin verificación externa y sin redacción periodística identificable, la evidencia no permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://iustitiaeuropa.es/",
+      "own": true,
+      "text": "título: El Antipartido: Una alternativa real de la sociedad civil | Iustitia Europa; og:site_name: El Antipartido: Una alternativa real de la sociedad civil | Iustitia Europa; descripción: Iustitia Europa: un antipartido 🛑 que impulsa un reinicio moral y ciudadano de la política española. Es la hora de la sociedad civil."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://iustitiaeuropa.es/aviso-legal/",
+      "own": true,
+      "text": "Zonas de Bajas Emisiones Transparencia Ley de Nietos Contrato 1. Por un reinicio moral en España 2. SUPERAR EL RÉGIMEN DEL 78 . 3. DESPARTIDIZACIÓN DEL ESTADO 4. LUCHA CONTRA LA CORRUPCIÓN. ACCIÓN POPULAR. LEGITIMACIÓN DE LA SOCIEDAD EN LA JUSTICIA 5. MÁS ESPAÑA Y MENOS UNIÓN EUROPEA 6. POLÍTICA ECONÓMICA: “EL TIJERETAZO” 7. INMIGRACIÓN. ESPAÑA DECIDE. ESPAÑA CONTROLA. ESPAÑA SEGURA 8. SEGURIDAD. UN NUEVO MODELO POLICIAL PARA ESPAÑA 9. EDUCACIÓN, SIN IDEOLOGÍA 10. SALUD. POR UN NUEVO MODELO DE SALUD PÚBLICA EN ESPAÑA 11. JUSTICIA, TARDÍA, NO ES JUSTICIA. POR LA MODERNIZACIÓN, LA PRIORIDAD 12. ENERGÍA. APAGA EL GLOBALISMO, ENCIENDE ESPAÑA 13. DEFENSA DEL SECTOR PRIMARIO ESPAÑOL 14. CONTRA LA AGENDA 2030 Y LAS ORGANIZACIONES SUPRANACIONALES 15. DEFENSA DERECHOS FUNDAMENTALES Y LAS LIBERTADES…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22iustitiaeuropa.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Qué es una emergencia de salud pública de importancia internacional y por qué la OMS la ha declarado para la viruela del mono - Maldita.es (Maldita.es)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

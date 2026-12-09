@@ -1,0 +1,33 @@
+{
+  "domain": "elreferente.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elreferente.es/",
+      "own": true,
+      "text": "título: El Referente, revista líder en startups e innovación en España; og:site_name: El Referente; descripción: El Referente, revista líder en startups e innovación en España, además de poseer la mayor plataforma de datos sobre empresas y Venture Capital"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elreferente.es/quienes-somos/",
+      "own": true,
+      "text": "Aviso de cookies Utilizamos tecnologías como las cookies para almacenar y/o acceder a la información del dispositivo. Lo hacemos para mejorar la experiencia de navegación y para mostrar anuncios (no) personalizados. El consentimiento a estas tecnologías nos permitirá procesar datos como el comportamiento de navegación o los ID's únicos en este sitio. No consentir o retirar el consentimiento, puede afectar negativamente a ciertas características y funciones. Funcional Funcional Siempre activo El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una comunicación a través de una red de comunicaciones el…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elreferente.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "RepScan cierra una ronda de 3,5 millones DE EUROS - El Referente (El Referente) | Quién cuenta el ecosistema: medios y periodistas especialistas en startups en 2025 - El Referente (El Referente) | Periodistas y medios de comunicación especializados en startups 2024-2025 - El Referente (El Referente) | Medios de comunicación y periodistas especializados en startups 2023-2024 - El Referente (El Referente) | Debify, cancelación y reestructuración de deudas personales y empresariales - El Referente (El Referente)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

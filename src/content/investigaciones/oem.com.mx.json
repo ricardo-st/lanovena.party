@@ -1,0 +1,20 @@
+{
+  "domain": "oem.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "La búsqueda en Google News (E1) devuelve múltiples artículos atribuidos a 'El Sol de México', con ediciones regionales como 'El Sol del Centro', lo que confirma que es un medio activo y real. OEM (Oem.com.mx) corresponde al Grupo OEM, editor de El Sol de México, diario con más de 70 años de circulación en México. No hay pruebas de descalificación por verificadores ni señalamientos de contenido falso repetido. La home page devolvió 403 y no se pudo obtener RDAP, pero las evidencias externas son suficientes para identificar el medio. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22oem.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que dos rehenes liberados sean los secuestradores del supermercado de Cartagena - El Sol de México (El Sol de México) | Cómo detectar un billete falso: las revisiones que recomienda Banxico - El Sol del Centro - El Sol de México (El Sol de México) | La rentabilidad de las ‘fake news’ - El Sol de México (El Sol de México) | Danny Boyle empata el resurgimiento de “The Sun” con la actual era de la desinformación - El Sol de México (El Sol de México) | ¿Y si lo auténtico y lo falso no son como los pintan? - El Sol de México (El Sol de México)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

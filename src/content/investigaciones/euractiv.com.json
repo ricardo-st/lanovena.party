@@ -1,0 +1,26 @@
+{
+  "domain": "euractiv.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/euractiv.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-07-21."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22euractiv.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Comisión Europea: la propaganda rusa ha penetrado profundamente en los países de la UE - StopFake (StopFake)"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "mariskalrock.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mariskalrock.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-08-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mariskalrock.com/",
+      "own": true,
+      "text": "título: MariskalRock | Noticias y mucho más sobre rock y heavy metal; og:site_name: MariskalRock.com; descripción: Todas las noticias, crónicas, entrevistas y críticas de rock y heavy metal. Radio 24 horas y la revista La Heavy. Líderes del sector."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://mariskalrock.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido Contacto general y redacción Contacto para bandas Mailing Noticias Volumen Brutal Lanzamientos Cara a Cara Artículos Conciertos Podcast La Heavy Tienda Contacta Contacto general y redacción Contacto para bandas Mailing Escuchar la Radio LO ÚLTIMO Efemérides de la semana 07/12 - 13/12: Robe, Extremoduro, The Beatles, The Rolling Stones, Pantera, AC/DC, Mötley Crüe, Slipknot, Accept, Megadeth, Ilegales… Facebook X-twitter Youtube Instagram Spotify Sobre Mariskal Romero Buscar Aviso Legal LEY DE LOS SERVICIOS DE LA SOCIEDAD DE LA INFORMACIÓN (LSSI) CLAXON RECORDS PRODUCCIONES SA, responsable del sitio web, en adelante RESPONSABLE, pone a disposición de los usuarios el presente documento, con el que pretende dar cumplimiento a las obligaciones dispuestas en la Ley 34/2002, de 1…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mariscal_Romero",
+      "own": false,
+      "text": "Mariscal Romero. Vicente Mariscal Romero, también conocido como el Mariskal Romero, es un periodista, productor y locutor de radio español, actualmente director de la revista \"La Heavy\" y del portal de internet MariskalRock.com."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mariskalrock.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Bulo, la banda de los músicos de Robe (Extremoduro) Lorenzo González y Woody Amores, lanza \"Vértigo\", con la colaboración de Carlitos Pérez - MariskalRock.com (MariskalRock.com) | Bulo abrirá el concierto de Loquillo en Badajoz, enmarcado en la gira \"Corazones legendarios 2026\" - MariskalRock.com (MariskalRock.com) | Joey DeMaio cumple 72 años: Diez canciones de Manowar para gritar puño en alto ¡muerte al falso metal! - MariskalRock.com (MariskalRock.com) | Crítica de Etorkizun Beltza: Garrasi Hutsak - MariskalRock.com (MariskalRock.com) | Bulo, la banda con tres músicos de Robe, lanza su nuevo single, \"Ingravidez\" - MariskalRock.com (MariskalRock.com)"
+    }
+  ],
+  "failures": []
+}

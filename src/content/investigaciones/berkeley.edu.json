@@ -1,0 +1,47 @@
+{
+  "domain": "berkeley.edu",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (Wikipedia) confirma que UC Berkeley es una universidad pública de investigación en Berkeley, California, fundada en 1868. La prueba E4 (Wikidata) corrobora esa descripción y señala berkeley.edu como web oficial. Se trata de una institución académica reconocida internacionalmente, no un medio de comunicación convencional, pero sus publicaciones y comunicados son fuente primaria fiable. No hay señales de contenido falso ni sanciones. Al ser una universidad pública estadounidense de primer nivel, se aprueba con fiabilidad máxima.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.berkeley.edu/",
+      "own": true,
+      "text": "título: University of California, Berkeley: Home; og:site_name: University of California, Berkeley; descripción: UC Berkeley pushes the boundaries of knowledge, challenges convention and expands opportunity to create the leaders of tomorrow."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.berkeley.edu/about/",
+      "own": true,
+      "text": "Skip to content Skip to main menu Skip to main menu"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/University_of_California%2C_Berkeley",
+      "own": false,
+      "text": "University of California, Berkeley. Public university in Berkeley, California. The University of California, Berkeley is a public land-grant research university in Berkeley, California, United States. Founded in 1868 and named after the Anglo-Irish philosopher and clergyman George Berkeley, it is the state's first land-grant university and the founding campus of the University of California system."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q168756",
+      "own": false,
+      "text": "Universidad de California en Berkeley: universidad pública de Estados Unidos. Es: universidad pública de investigación, universidad de concesión de tierras, institución educativa pública de los Estados Unidos, biblioteca de depósito de las Naciones Unidas, undesirable foreign organization in Russia. País: Estados Unidos. Desde: 1868. Web oficial: https://berkeley.edu (el dominio berkeley.edu)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22berkeley.edu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Investigación: Líderes científicos emiten una advertencia urgente sobre los combustibles fósiles - UC Berkeley School of Public Health (UC Berkeley School of Public Health) | ¿Derechos humanos o golpe suave? El caso Berkeley contra AMLO - puntodereferencia.mx (puntodereferencia.mx)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

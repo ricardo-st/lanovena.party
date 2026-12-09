@@ -1,0 +1,52 @@
+{
+  "domain": "cronista.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican El Cronista como un periódico argentino económico, con web oficial en cronista.com, fundado en 1908. Los verificadores de Google News (E6) no señalan desinformación ni falta de rigor; los resultados solo contienen la palabra 'falso' en titulares legítimos. El RDAP (E1) confirma antigüedad del dominio desde 1996. Las pruebas externas convergen en que es un medio establecido con redacción identificable (E3 muestra contacto de redacción y secciones editoriales). No hay señales negativas de verificadores independientes.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cronista.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-05-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cronista.com/espana/",
+      "own": true,
+      "text": "título: Cronista España - El Cronista; og:site_name: El Cronista; descripción: El Cronista es uno de los Diarios Económicos de Argentina más valoraEs la fuente más confiable de información sobre Economía, Finanzas y Negocios."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cronista.com/institucionales/contacto/",
+      "own": true,
+      "text": "Últimas noticias Dólar Members Notas Exclusivas Quién es quién 2026 Suscribite Financial Times Descargá la APP Foro Economía y Política Finanzas y Mercados Mercados Online Dólar Acciones ADRs argentinos Bonos Monedas Índices Tasas Commodities Criptomonedas Negocios Transport y Cargo Real Estate Columnistas Otras secciones Información general Salud Internacionales Deportes Newsletters Podcast Avisos Legales Golf Brand Strategy Apertura Las 100 mejores Empresas Emprendedores Infotechnology Actualidad Gadgets Innovación Mundo CIO IT Business Entreprenerds Clase Break Gourmet Series y Peliculas Trendy Eventos Corporativos Feriados El Cronista Studio Mediakit abre en nueva pestaña Edición: Argentina Argentina España México USA Uruguay ¡Navegá sin limites! Suscribite Menú Dolar Inicio Foro Conta…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Cronista_(Buenos_Aires)",
+      "own": false,
+      "text": "El Cronista (Buenos Aires). periódico argentino. El Cronista, llamado El Cronista Comercial hasta 1989, es un periódico argentino sobre economía, finanzas y negocios que se publica en Buenos Aires."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q778813",
+      "own": false,
+      "text": "El Cronista: periódico argentino. Es: periódico. Propietario: Francisco de Narváez, Grupo América, Grupo Recoletos. País: Argentina. Desde: 1908. Web oficial: https://www.cronista.com/ (el dominio cronista.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronista.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cuando la sospecha pesa más que la verdad, demostrar que algo es falso no siempre alcanza - El Cronista (El Cronista) | Llega la Luz zodiacal 2026: cuándo ver el falso amanecer y cómo observarlo desde el país - El Cronista (El Cronista) | La fuerte crítica de Marcos Galperin al Gobierno por una norma del BCRA: “Falso e incorrecto” - El Cronista (El Cronista) | La señal que revela que un comprobante de Mercado Pago es falso y casi nadie revisa - El Cronista (El Cronista) | Ordenan retirar de todos los supermercados el dentífrico más popular por ser un producto falso - El Cronista (El Cronista)"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,52 @@
+{
+  "domain": "nature.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/nature.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-08-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.nature.com",
+      "own": true,
+      "text": "título: Nature; og:site_name: Nature; descripción: First published in 1869, Nature is the world’s leading multidisciplinary science journal. Nature publishes the finest peer-reviewed research that drives ground-breaking discovery, and is read by thought-leaders and decision-makers around the world."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.nature.com/nature-portfolio/about",
+      "own": true,
+      "text": "Skip to main content Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript. Advertisement Saved research Search Log in nature nature portfolio about nature portfolio About Nature Portfolio About Nature Portfolio Careers Diversity Commitment Offices Partnerships and Services Press Nature Books About Nature Portfolio Nature Portfolio is here to serve the research community by publishing its most significant discoveries: findings that advance knowledge and address some of the greatest challenges that we face as a socie…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Nature",
+      "own": false,
+      "text": "Nature. revista científica. Nature es una de las más prestigiosas revistas científicas a nivel mundial, que fue fundada por el astrónomo británico Joseph Norman Lockyer. Su primer número fue publicado el 4 de noviembre de 1869."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q180445",
+      "own": false,
+      "text": "Nature: revista científica. Es: revista científica, revista académica. Desde: 1869. Web oficial: https://www.nature.com/ (el dominio nature.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22nature.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Científica inventó una enfermedad. La IA la trató como real - DW.com (DW.com) | ¿Se puede “vacunar” contra la desinformación? La teoría de la inoculación y una nueva estrategia para anticiparse a las noticias falsas - INFOMED (INFOMED) | Las Ilustraciones científicas del SARS-CoV-2 en los medios de comunicación: imagedemia en las pantallas - RTVE.es (RTVE.es) | Una buena noticia: los médicos seguimos siendo la fuente más confiable en información sanitaria - infomed.com.ar (infomed.com.ar) | Huellas de 166 millones de años. Te mostramos el descubrimiento. 😳👉🏻https://bbc.in/4nRPn0R - Facebook (Facebook)"
+    }
+  ],
+  "failures": []
+}

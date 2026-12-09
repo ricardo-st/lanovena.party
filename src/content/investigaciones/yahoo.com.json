@@ -1,0 +1,45 @@
+{
+  "domain": "yahoo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Yahoo es una empresa global de medios estadounidense, clasificada como portal de Internet y servicio web, con propietario Verizon Communications/Yahoo Inc. y dominio oficial yahoo.com. El registro RDAP es muy antiguo, desde 1995 (E1). Los resultados de verificadores en Google News (E5) muestran que Yahoo funciona como agregador/portal que redistribuye contenido de otras fuentes, sin señalamientos por desinformación o granjas de contenido. Sin embargo, no está clasificado explícitamente como periódico, diario o agencia en Wikidata, sino como 'portal de Internet', lo que introduce cierta ambigüedad sobre su criterio editorial propio. Su condición de agregador de noticias de terceros resta fiabilidad como fuente primaria para citas en un informe de inteligencia. Se aprueba con Admiralty B por su reconocimiento internacional y antigüedad, pero su naturaleza agregadora debe tenerse en cuenta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/yahoo.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-01-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.yahoo.com/",
+      "own": true,
+      "text": "título: Yahoo | Mail, Weather, Search, Politics, News, Finance, Sports \u0026 Videos; descripción: Latest news coverage, email, free stock quotes, live scores and video are just the beginning. Discover more every day at Yahoo!"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://legal.yahoo.com/us/en/yahoo/privacy/adinfo/index.html",
+      "own": true,
+      "text": "1 2 3 4 5 6 7 8 9 10 11 12"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q37093",
+      "own": false,
+      "text": "Yahoo: empresa estadounidense global de medios. Es: portal de Internet, servicio web. Propietario: Verizon Communications, Yahoo Inc.. País: Estados Unidos. Desde: 1994. Web oficial: https://www.yahoo.com/ (el dominio yahoo.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22yahoo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Francia convoca al embajador iraní por la \"desinformación\" sobre las protestas estudiantiles - Yahoo (Yahoo) | Drones, ciberataques y desinformación: la \"guerra híbrida\" de la que se acusa a Rusia en Europa - Yahoo (Yahoo) | Un informe falso elaborado con IA movilizó a Estados Unidos contra un buque chino - Yahoo (Yahoo) | Es falso que video muestre una “guerra civil” en Arequipa: imágenes fueron grabadas en Ecuador - Yahoo (Yahoo) | Falso actor coreano estafa a una fan por 20 mil dólares - Yahoo en Español Vida y Estilo (Yahoo en Español Vida y Estilo)"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "politico.eu",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.politico.eu/",
+      "own": true,
+      "text": "título: POLITICO – European Politics, Policy, Government News; og:site_name: POLITICO; descripción: POLITICO Europe covers the politics, policy and personalities of the European Union. Our coverage includes breaking news, opinion pieces, and features."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.politico.eu/about-us/",
+      "own": true,
+      "text": "Skip to main content Menu Search for: Search Edition: Europe Europe UK France Germany Spain US Australia Policy areas Agriculture and Food Central Banker Competition and Industrial Policy Cybersecurity and Data Protection Defense Energy and Climate Energy and Climate UK Energie et Climat France Energie \u0026 Klima DE Financial Services Financial Services UK Gesundheit Health Care Industrie \u0026 Handel DE Mobility Paris Influence Sustainability Technology Tech France Technologie \u0026 KI Technology UK Trade Trade UK Newsletters Berlin Playbook Brussels Playbook Brussels Playbook Capitals Dimanchissime EU Influence Forecast Global Playbook Global Policy Lab: Living Cities Global Security Le Weekly London Influence London Playbook Madrid Playbook Playbook Paris Sunday Crunch Podcasts Brussels Playbook P…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Politico",
+      "own": false,
+      "text": "Politico. American digital newspaper company. Politico, known originally as The Politico, is an American political digital newspaper company founded by American banker and media executive Robert Allbritton in 2007. Politico covers politics and public policy in the United States and internationally, including news coverage in the U.S., European Union, United Kingdom, and Canada. Primarily providing distributed news, analysis, and opinion online, it also produces printed newspapers, radio, and podcasts. Politico's coverage focuses on topics such as the federal government, lobbying, campaign finance, and the media."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3109740",
+      "own": false,
+      "text": "Politico: organización de periodismo político con sede en el Condado de Arlington, Virginia. Es: periódico, revista, sitio web de noticias. Propietario: Capitol News Company, Axel Springer SE. País: Estados Unidos. Desde: 2007. Web oficial: https://www.politico.eu/ (el dominio politico.eu)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22politico.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Algunas promesas, muchas entrevistas y demasiados bulos - politico.eu (politico.eu) | He soñado que la campaña empieza hoy - politico.eu (politico.eu) | [Hemeroteca retirada] Todas las veces que el PP y Feijóo han prometido “construir un millón de viviendas” - Maldita.es (Maldita.es) | Es falso que España sea el primer país que \"tomó medidas de confinamiento en todo Occidente\" como dice Pedro Sánchez - Maldita.es (Maldita.es) | Ozempic: Alertan por la venta masiva de dos fármacos falsos para adelgazar - Diario HOY – En Paraguay y el Mundo (Diario HOY – En Paraguay y el Mundo)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

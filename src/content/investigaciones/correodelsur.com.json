@@ -1,0 +1,40 @@
+{
+  "domain": "correodelsur.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) se identifica como 'Diario Correo del Sur: Noticias de Sucre, Bolivia y el Mundo', un diario regional boliviano con dominio registrado desde 1999 (E1). Sin embargo, no existe entrada en Wikipedia sobre este medio periodístico; la única entrada encontrada (E3) corresponde a una novela de Saint-Exupéry, por lo que no hay prueba externa independiente que confirme la identidad editorial. Los resultados de verificadores (E4) muestran TCP desmintiendo informaciones del medio, lo cual indica que ha publicado contenido falso al menos una vez, aunque también parece haber colaborado en desmentidos. Al no contar con prueba externa (Wikipedia, Wikidata o verificadores) que identifique formalmente al medio como periódico, no puedo aprobarlo según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/correodelsur.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-07-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://correodelsur.com/",
+      "own": true,
+      "text": "título: Diario Correo del Sur: Noticias de Sucre, Bolivia y el Mundo; og:site_name: Correo del Sur; descripción: Noticias de Sucre, Bolivia y el Mundo"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Correo_del_Sur",
+      "own": false,
+      "text": "Correo del Sur. libro de Antoine de Saint-Exupéry. Correo del Sur es la primera novela del escritor francés Antoine de Saint-Exupéry, publicada en 1929 bajo el sello Éditions Gallimard."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22correodelsur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falso: No existe decreto en Afganistán para borrar los nombres de las mujeres - Correo del Sur (Correo del Sur) | TCP denuncia circulación de fallo falso y a funcionario que cobraba - Correo del Sur (Correo del Sur) | Hallan a un hombre acribillado y un cartel de amenaza en un cementerio del trópico - Correo del Sur (Correo del Sur) | Caso Beller toca al entorno de Evo - Correo del Sur (Correo del Sur) | Investigación por presunta droga en madera boliviana sigue en curso mientras sector denuncia “falso positivo” - Correo del Sur (Correo del Sur)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

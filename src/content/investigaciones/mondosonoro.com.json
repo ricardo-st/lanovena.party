@@ -1,0 +1,47 @@
+{
+  "domain": "mondosonoro.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mondosonoro.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-06-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.mondosonoro.com/",
+      "own": true,
+      "text": "título: MondoSonoro; og:site_name: MondoSonoro; descripción: Visita MondoSonoro e infórmate de todo lo relacionado con la música independiente."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mondosonoro",
+      "own": false,
+      "text": "Mondosonoro. Revista musical. Mondosonoro es una revista musical independiente y gratuita fundada en octubre de 1994 en Barcelona por la editorial Sister Sonic, que se constituyó para comenzar a distribuir la publicación."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q980244",
+      "own": false,
+      "text": "Mondosonoro: Revista musical. Es: revista de música. País: España. Web oficial: http://www.mondosonoro.com (el dominio mondosonoro.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mondosonoro.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Yard Act, crónica de su concierto en Madrid (2026) - MondoSonoro (MondoSonoro) | Vampire Weekend, entrevista en Mondo Sonoro (2024) - MondoSonoro (MondoSonoro) | Taylor Swift acusada de nazi en una campana de fake news - MondoSonoro (MondoSonoro) | 2025 - MondoSonoro (MondoSonoro) | Sanguijuelas del Guadiana estrenan “Volvió la luz” - MondoSonoro (MondoSonoro)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

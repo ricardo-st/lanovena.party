@@ -1,0 +1,20 @@
+{
+  "domain": "timeout.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que timeout.es es la edición en español de Time Out, una revista internacional de cultura y ocio con sede en Londres, reconocida globalmente. Aparece citada en Google News junto a otras ediciones internacionales (Time Out Worldwide), lo que confirma su pertenencia a la marca. Sin embargo, no se dispone de prueba externa adicional como Wikipedia o Wikidata que confirme el propietario ni la redacción actual de la edición española, y la home page devolvió HTTP 403. La marca Time Out es bien conocida y verificable, pero la falta de prueba externa directa sobre esta edición concreta impide aprobarla con confianza plena. Se clasifica como 'revisar' por precaución.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22timeout.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Arde Bogotá actuará por sorpresa en el Cruïlla 2026 tras anunciarse con un nombre falso en el cartel - Time Out (Time Out) | Santoku Barrio - Time Out (Time Out) | Adiós a una de las mejores vermuterías de Barcelona: cierra Varmuteo y un icono del Gòtic desmiente su cierre - Time Out (Time Out) | Presentación del libro 'Error 404' de Esther Paniagua en CASA SEAT - Time Out Worldwide (Time Out Worldwide) | Il Cafè di Pietro - www.timeout.es (www.timeout.es)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

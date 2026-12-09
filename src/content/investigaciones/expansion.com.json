@@ -1,0 +1,52 @@
+{
+  "domain": "expansion.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/expansion.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-10-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.expansion.com/",
+      "own": true,
+      "text": "título: Expansión - Diario Económico e información de mercados; og:site_name: EXPANSION; descripción: Noticias económicas de última hora, información de mercados, opinión y mucho más, en el portal del diario líder de información de mercados, economía y política en español"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.expansion.com/contacto/index.html",
+      "own": true,
+      "text": "omia economia-parent\"\u003e Es noticia Econom�a nuevo Gobierno Ibex 35 Ibex 35 hoy �ltima hora Puestos empresas nuevo Gobierno Valores Ibex Euribor hoy Riesgos IA bancos D�nde invertir Bolsa Cesta Navidad Inditex Cr�nica Bolsa Orange y Vodafone Precio de la luz hoy Precio Bitcoin hoy Precio Gasolina hoy Localizador d�cimos Navidad Conversor de moneda Expansión SUSCRÍBETE Pódcast Mercados Secciones IBEX 35 Bolsa de Madrid Índices mundiales Euríbor Renta fija Divisas Criptomonedas Recomendaciones Fondos Crónica de Bolsa Materias primas Pensiones Dividendos Warrants BME Growth El foco del día Encuentros Inversión Secciones Ahorro Pensiones Fondos Diccionario Calculadora sueldo Conversor divisas Finanzas personales Empresas Secciones Fusiones y adquisiciones Banca Energía Motor Empresas Telecomunic…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Expansion",
+      "own": false,
+      "text": "Expansion. Topics referred to by the same term. Expansion may refer to:"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q556902",
+      "own": false,
+      "text": "Expansión: diario económico español lanzado en 1986. Es: periódico. Propietario: Unidad Editorial. País: España. Desde: 1986. Web oficial: https://www.expansion.com/ (el dominio expansion.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22expansion.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El desahucio de Maricarmen: Mucho buitre (político) y poco fondo - Expansión (Expansión) | La IA convierte imágenes satelitales en desinformación - Expansión (Expansión) | Así funciona la estafa del \"falso comprador\" de Wallapop - Expansión (Expansión) | Nacho Abad pide perdón en directo tras difundir un bulo sobre Irene Montero en 'En boca de todos' - SincroGuia TV (SincroGuia TV) | Mañaneros desmonta el bulo de Hermann Tertsch sobre TVE - SincroGuia TV (SincroGuia TV)"
+    }
+  ],
+  "failures": []
+}

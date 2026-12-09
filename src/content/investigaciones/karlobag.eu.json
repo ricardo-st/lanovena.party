@@ -1,0 +1,33 @@
+{
+  "domain": "karlobag.eu",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra una ficha editorial completa: propietario identificado (CRODODO, vl. Domagoj Skledar), redactor jefe nombrado, ISSN 3043-839X y registro en el Upisnik de la Agencia Croata de Medios (AEM). E3 confirma presencia en Google News con artículos propios. Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio; solo hay autodeclaración. El contenido visible en E1 parece orientado a comparativas de entradas y temas de entretenimiento, lo que podría indicar un portal de afiliados más que un periodismo convencional. La ausencia de verificación externa impide aprobarlo con confianza; se deja en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://karlobag.eu/",
+      "own": true,
+      "text": "título: KarloBag.eu · Tvoja torba puna doživljaja; og:site_name: KarloBag.eu; descripción: Usporedi cijene ulaznica partnera za utakmice, koncerte, festivale i stand-up. Vijesti iz sporta, glazbe, zabave, putovanja, događanja i tehnologije."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://karlobag.eu/impressum/",
+      "own": true,
+      "text": "Prati nas na Facebooku HR EN DE PL FR ES EUR € ▾ EUR € USD $ GBP £ CHF PLN zł HUF Ft CZK Kč Ulaznice ▾ Sport Koncerti Festivali Stand-up Trenutno HOT ↓ Početna / Impresum KarloBag . eu Tvoja torba puna doživljaja. O portalu O nama Redakcija Impresum Oglašavanje Registrirani digitalni medij ISSN 3043-839X Rubrike Sport Glazba Stand-up Putovanja Događanja Zabava Tehnologija Ulaznice Sport Koncerti Festivali Stand-up Pomoć i pravno Kontakt Uvjeti korištenja Privatnost Kolačići Mapa stranice RSS kanal KarloBag.eu — elektronička publikacija upisana u Upisnik pružatelja elektroničkih publikacija Agencije za medije (AEM), ISSN 3043-839X. Nakladnik: CRODODO, obrt za e-usluge, vl. Domagoj Skledar, Vilima Korajca 5, Zagreb · Glavni urednik: Domagoj Skledar KarloBag.eu · Tvoja torba puna doživljaja.…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22karlobag.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Gentlr: el falso servicio de IA detrás de The Replica - KarloBag.eu (KarloBag.eu) | Žanamari: perfil falso de Telegram y suplantación digital - KarloBag.eu (KarloBag.eu) | De la nada a ninguna parte: estreno en la Kinoteka - KarloBag.eu (KarloBag.eu) | KO66 y el falso fondo VinFast: así operaba la estafa - KarloBag.eu (KarloBag.eu) | Phishing: correo falso de Volksbanken Raiffeisenbanken - KarloBag.eu (KarloBag.eu)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

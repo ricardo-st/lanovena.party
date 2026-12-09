@@ -1,0 +1,52 @@
+{
+  "domain": "libertaddigital.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Libertad Digital como un diario digital español en activo desde 2000, con propietario conocido (Libertad Digital, S.A.) y web oficial en el dominio evaluado. La propia cabecera (E2, E3) confirma la línea editorial y la estructura de redacción con secciones definidas. Sin embargo, los resultados de verificadores (E6) muestran una concentración inusual de titulares que etiquetan a medios públicos o adversarios políticos como portadores de \"bulos\", lo que revela una fuerte sesgo partidista y una tendencia a instrumentalizar la etiqueta de desinformación. Al ser un medio descrito por fuentes externas como periódico, sin sanciones UE ni anonymous ownership, no procede el veto; pero la orientación declaradamente combativa y los patrones editoriales observados justifican una calificación C en la escala almiralty. Veredicto: aprobado como fuente citable, con fiabilidad moderada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/libertaddigital.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-12-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.libertaddigital.com/",
+      "own": true,
+      "text": "título: Diario online con noticias de última hora y opinión; og:site_name: Libertad Digital; descripción: Noticias de última hora sobre la actualidad en España y el mundo, deportes, cultura, economía, política, opinión, sociedad y tecnología en Libertad Digital"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.libertaddigital.com/sucesos/2026-12-09/cae-una-banda-en-toledo-con-marihuana-valorada-en-465-000-euros-y-enganches-ilegales-7503179/",
+      "own": true,
+      "text": "Es Noticia Exposición Interior Berlanga Niñas Lotería de Navidad Deuda por inquiokupación en Móstoles Elección palabra del año Coste pensiones 2027 Ejecución fondos vivienda Programa económico de Lisnard Investigación solar Antártida Compra de cazas F-35A Origen de las postales navideñas Directo esRadio Colabora Iniciar Sesión Opinión España Libre Mercado Invierte en Defensa Internacional Deportes Chic Cultura A la carta esRadio ClubLD Sucesos Cae una banda en Toledo con marihuana valorada en 465.000 euros y enganches ilegales Varios detenidos e incautados cientos de plantas de cannabis tras un golpe de la Benemérita contra el narcotráfico en la provincia de Toledo. Libertad Digital 09/12/2026 - 09:49 Compartir Tuitear Enviar Enviar Síguenos Pexels/CC0/Mark Stebnicki El Área de Investigaci…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Libertad_Digital",
+      "own": false,
+      "text": "Libertad Digital. publicación digital de España. Libertad Digital (LD) es un diario de Internet editado íntegramente en español desde el 8 de marzo de 2000. Se define explícitamente como liberal."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3101925",
+      "own": false,
+      "text": "Libertad Digital: publicación digital de España. Es: publicación periódica, periódico en línea, periódico digital. Propietario: Libertad Digital, S.A.. País: España. Desde: 2000. Web oficial: http://www.libertaddigital.com/ (el dominio libertaddigital.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22libertaddigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La izquierda se vuelca en el bulo de \"calladita\" en el último día de campaña - Libertad Digital (Libertad Digital) | El falso 'Tiburón 3' de Castellari, con Víctor Matellano y el documental que descubre sus secretos - esRadio (esRadio) | Ábalos se suma al bulo \"calladita\" contra Feijóo: \"Siete veces más feminista que él\" - Libertad Digital (Libertad Digital) | Ester Muñoz deja planchada a TVE por publicar un bulo contra ella - Libertad Digital (Libertad Digital) | La SER alienta al bulo de que Ayuso hace sonar el reloj de la Puerta del Sol para molestar a los acampados - Libertad Digital (Libertad Digital)"
+    }
+  ],
+  "failures": []
+}

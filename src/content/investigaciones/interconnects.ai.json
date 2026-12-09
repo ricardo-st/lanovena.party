@@ -1,0 +1,33 @@
+{
+  "domain": "interconnects.ai",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/interconnects.ai",
+      "own": false,
+      "text": "Dominio registrado el 2023-04-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.interconnects.ai/",
+      "own": true,
+      "text": "título: Interconnects AI | Nathan Lambert | Substack; descripción: The cutting edge of AI, from inside the frontier AI labs, minus the hype. The border between high-level and technical thinking. Read by leading engineers, researchers, and investors. Click to read Interconnects AI, a Substack publication with tens of thousands of subscribers."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22interconnects.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

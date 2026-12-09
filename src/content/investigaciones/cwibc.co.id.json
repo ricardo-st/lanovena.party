@@ -1,0 +1,33 @@
+{
+  "domain": "cwibc.co.id",
+  "status": "vetado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio cwibc.co.id se registró el 11 de septiembre de 2026 (E1), lo cual es una fecha futura, lo que resulta sospechoso o indica un error en los datos RDAP. La página principal (E2) describe un sitio de noticias generales sobre Indonesia sin identificar propietario ni redacción, y presenta una discrepancia entre el título del sitio (cwibc.co.id) y el og:site_name (cwbc.co.id), lo que sugiere posible confusión intencionada o descuido grave. No hay resultados en verificadores externos (E3), no existe página legal, y no se encuentra ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad ni fiabilidad del medio. Sin propietario identificable, sin redacción visible, sin presencia en verificadores y con indicios de ser un sitio agregador o granja de contenido SEO, se emite un veredicto de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cwibc.co.id",
+      "own": false,
+      "text": "Dominio registrado el 2026-09-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cwibc.co.id/",
+      "own": true,
+      "text": "título: cwibc.co.id - Champions World in Breaking Coverage; og:site_name: cwbc.co.id; descripción: Indeks berita terkini dan terbaru hari ini dari peristiwa, kecelakaan, kriminal, hukum, berita unik, Politik, dan liputan khusus di Indonesia dan Internasional"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cwibc.co.id%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

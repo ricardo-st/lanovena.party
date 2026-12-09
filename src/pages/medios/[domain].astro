@@ -3,20 +3,33 @@ import type { GetStaticPaths } from 'astro';
 import Base from '../../layouts/Base.astro';
 import Brand from '../../components/Brand.astro';
 import Icon from '../../components/Icon.astro';
-import { allMedios, citedBy, kindLabel, orientationLabel, statusLabel, type Medio } from '../../lib/medios';
+import {
+  allMedios, citedBy, citeSpans, evidenceAnchor, investigationOf, kindLabel, orientationLabel, statusLabel,
+  type Investigation, type Medio,
+} from '../../lib/medios';
 import { headlineOf, longDate, type Briefing } from '../../lib/brief';
 
 export const getStaticPaths = (async () => {
   const [medios, cited] = await Promise.all([allMedios(), citedBy()]);
-  return medios.map((m) => ({ params: { domain: m.domain }, props: { medio: m, briefings: cited.get(m.domain) ?? [] } }));
+  return Promise.all(
+    medios.map(async (m) => ({
+      params: { domain: m.domain },
+      props: { medio: m, briefings: cited.get(m.domain) ?? [], inv: await investigationOf(m.domain) },
+    })),
+  );
 }) satisfies GetStaticPaths;
 
 interface Props {
   medio: Medio;
   briefings: Briefing[];
+  inv?: Investigation;
 }
 
-const { medio: m, briefings } = Astro.props;
+const { medio: m, briefings, inv } = Astro.props;
+
+// Las citas "E2" de los motivos y del razonamiento saltan a su prueba.
+const ids = new Set(inv?.evidence.map((e) => e.id) ?? []);
+const spans = (text: string) => citeSpans(text, ids);
 ---
 
 <Base title={`${m.name} · Medios`} description={m.reasons[0]}>
@@ -54,20 +67,73 @@ const { medio: m, briefings } = Astro.props;
       <section class="body">
         <div class="section-label mono">/ Motivos</div>
         {m.reasons.length > 0 ? (
-          <ul class="reasons">{m.reasons.map((r) => <li>{r}</li>)}</ul>
+          <ul class="reasons">{m.reasons.map((r) => <li>{spans(r).map((p) => (p.id ? <a class="cite mono" href={`#${evidenceAnchor(p.id)}`}>{p.text}</a> : p.text))}</li>)}</ul>
         ) : (
           <p class="empty">Sin motivos anotados.</p>
         )}
 
-        <div class="section-label mono">/ Evidencia</div>
-        {m.evidence.length > 0 ? (
-          <ul class="evidence">
-            {m.evidence.map((e) => (
-              <li><a href={e.url} target="_blank" rel="noreferrer">{e.label} <Icon name="external-link" /></a></li>
-            ))}
-          </ul>
+        {inv ? (
+          <>
+            <div class="section-label mono">/ Razonamiento</div>
+            {inv.reasoning ? (
+              <p class="reasoning">
+                {spans(inv.reasoning).map((p) => (p.id ? <a class="cite mono" href={`#${evidenceAnchor(p.id)}`}>{p.text}</a> : p.text))}
+              </p>
+            ) : (
+              <p class="empty">Sin razonamiento guardado.</p>
+            )}
+
+            <div class="section-label mono">/ Investigación ({inv.evidence.length})</div>
+            {inv.evidence.length > 0 ? (
+              <ol class="proofs">
+                {inv.evidence.map((e) => (
+                  <li id={evidenceAnchor(e.id)}>
+                    <p class="proof__head">
+                      <span class="mono proof__id">{e.id}</span>
+                      <span class="proof__label">{e.label}</span>
+                      {e.own && <span class="tag" title="Lo dice el propio medio de sí mismo">Dice el propio medio</span>}
+                    </p>
+                    {e.text && (
+                      <details>
+                        <summary class="mono">Texto</summary>
+                        <p class="proof__text">{e.text}</p>
+                      </details>
+                    )}
+                    {e.url && (
+                      <a class="proof__link" href={e.url} target="_blank" rel="noreferrer">{e.url} <Icon name="external-link" /></a>
+                    )}
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              <p class="empty">No se reunió ninguna prueba.</p>
+            )}
+
+            {inv.failures.length > 0 && (
+              <>
+                <div class="section-label mono">/ No se pudo obtener ({inv.failures.length})</div>
+                <ul class="failures">{inv.failures.map((f) => <li>{f}</li>)}</ul>
+              </>
+            )}
+
+            <p class="vetdate mono">Investigación del {longDate(inv.vettedAt)} · {inv.vettedBy}</p>
+          </>
         ) : (
-          <p class="empty">Sin enlaces de evidencia.</p>
+          <>
+            <div class="section-label mono">/ Investigación</div>
+            <p class="empty">Sin investigación guardada.</p>
+
+            <div class="section-label mono">/ Evidencia</div>
+            {m.evidence.length > 0 ? (
+              <ul class="evidence">
+                {m.evidence.map((e) => (
+                  <li><a href={e.url} target="_blank" rel="noreferrer">{e.label} <Icon name="external-link" /></a></li>
+                ))}
+              </ul>
+            ) : (
+              <p class="empty">Sin enlaces de evidencia.</p>
+            )}
+          </>
         )}
 
         <div class="section-label mono">/ Citado en ({briefings.length})</div>
@@ -91,6 +157,14 @@ const { medio: m, briefings } = Astro.props;
 </Base>
 
 <script>
+  // Una cita (E2) que salta a una prueba plegada la abre.
+  function openTarget() {
+    const el = document.getElementById(location.hash.slice(1));
+    el?.querySelector('details')?.setAttribute('open', '');
+  }
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     document.querySelector<HTMLElement>('[data-key="Escape"]')!.click();
@@ -167,6 +241,75 @@ const { medio: m, briefings } = Astro.props;
   .evidence li {
     padding: 6px 0;
     font-size: 15px;
+  }
+  .cite {
+    font-size: 0.85em;
+    text-decoration: underline;
+    text-decoration-color: var(--border-light);
+    text-underline-offset: 3px;
+  }
+  .cite:hover {
+    text-decoration-color: var(--ink);
+  }
+  .reasoning {
+    margin: 14px 0 0;
+    font-size: 17px;
+  }
+  .proofs li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border-faint);
+    font-size: 15px;
+    scroll-margin-top: 12px;
+  }
+  .proofs li:target {
+    background: var(--button);
+  }
+  .proof__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 8px;
+    margin: 0;
+  }
+  .proof__id {
+    color: var(--inactive);
+  }
+  details {
+    margin-top: 6px;
+  }
+  summary {
+    cursor: pointer;
+    color: var(--inactive);
+  }
+  .proof__text {
+    margin: 6px 0 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+  }
+  .proof__link {
+    display: inline-block;
+    margin-top: 6px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    color: var(--inactive);
+    font-size: 13px;
+    text-decoration: none;
+  }
+  .proof__link:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .failures li {
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border-faint);
+    color: var(--inactive);
+    font-size: 14px;
+  }
+  .vetdate {
+    margin: 22px 0 0;
+    color: var(--inactive);
   }
   .cited a {
     display: grid;

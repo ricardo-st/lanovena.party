@@ -1,0 +1,33 @@
+{
+  "domain": "arteporexcelencias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una revista digital sobre artes y cultura del Caribe y las Américas (E2), con antigüedad desde 2009 (E1) y presencia en Google News (E3). Sin embargo, no se ha encontrado ninguna prueba externa verificable: no hay Wikipedia, Wikidata ni verificadores que avalen su fiabilidad. No se pudo acceder a la página legal, por lo que no se conoce propietario ni equipo redaccional. Al tratarse de un medio cubano sin pruebas externas independientes, los criterios indican 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/arteporexcelencias.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-01-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.arteporexcelencias.com/es",
+      "own": true,
+      "text": "título: Arte por Excelencias; og:site_name: Arte por Excelencias; descripción: Arte por Excelencias refleja el acontecer de las artes y otras manifestaciones culturales del Caribe y las Américas."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22arteporexcelencias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "“Meter La Habana en Guanabacoa, una exposición para trascender límites” - Arte por Excelencias (Arte por Excelencias) | Fernando Cabreja, el poeta, la luna y la guitarra - Arte por Excelencias (Arte por Excelencias) | Historias de Iberoamérica tomaron vida en el Festival Gabo - Arte por Excelencias (Arte por Excelencias) | Desde la Costa Caribe, INDEPENDIENTEMENTE. 42 Salón Nacional de Artistas de Colombia - Arte por Excelencias (Arte por Excelencias) | Rodar con Arte. Nicolás Cage y el Ford Mustang en \"60 segundos\" - Arte por Excelencias (Arte por Excelencias)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

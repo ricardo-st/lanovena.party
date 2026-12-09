@@ -1,0 +1,33 @@
+{
+  "domain": "crnnoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad razonable (E1, registrado en 2012) y la página principal se presenta como un medio de noticias guatemalteco (E2). Sin embargo, no se ha podido acceder a la página legal ni identificar propietario ni redacción. No hay evidencia externa de Wikipedia, Wikidata ni verificadores que confirmen su fiabilidad editorial. Los titulares encontrados en Google News (E3) parecen ser noticias legítimas sobre Guatemala, pero eso no basta para aprobar sin una prueba externa verificable. Al faltar datos críticos como propietario y validación independiente, corresponde marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/crnnoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-11-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://crnnoticias.com/",
+      "own": true,
+      "text": "título: CRN Noticias | Información que llega más; og:site_name: CRN Noticias; descripción: Noticias de Guatemala y el mundo. Información de última hora sobre política, economía, deportes, sucesos y actualidad en CRN Noticias."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22crnnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cruce de declaraciones entre Arbeloa y Laporta por los árbitros - CRN Noticias (CRN Noticias) | VIDEO: Trump comparte video falso generado con IA que muestra a Obama siendo arrestado - CRN Noticias (CRN Noticias) | Presidencia aclara estado de salud de Bernardo Arévalo en medio de la emergencia - CRN Noticias (CRN Noticias) | Justicia de EE.UU. solicita información sobre empresa vinculada a la AFA - CRN Noticias (CRN Noticias) | Caso Claudina Velásquez: ligan a proceso al expadrastro de Pedro Samayoa - CRN Noticias (CRN Noticias)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

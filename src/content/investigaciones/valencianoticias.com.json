@@ -1,0 +1,33 @@
+{
+  "domain": "valencianoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro desde 2013 (E1) y aparece en Google News con titulares de actualidad local (E3), lo que indica actividad editorial real. Sin embargo, no se ha encontrado página legal (no link found), por lo que el propietario y la redacción siguen siendo desconocidos. Tampoco hay entradas en Wikipedia ni Wikidata que confirmen su condición de medio establecido. La ausencia de verificadores externos y de información sobre propiedad impide aprobarlo con confianza. Se queda en 'revisar' hasta contar con datos sobre quién opera el medio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/valencianoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-03-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://valencianoticias.com/",
+      "own": true,
+      "text": "título: Valencia Noticias - Valencia Noticias - Noticias de última hora, actualidad, cultura, deportes y sucesos en Valencia y la Comunidad Valenciana; og:site_name: Valencia noticias; descripción: Valencia Noticias - Noticias de última hora, actualidad, cultura, deportes y sucesos en Valencia y la Comunidad Valenciana"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22valencianoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El Tribunal Supremo pide documentación sobre Carlos Mazón antes de decidir si le investiga por falso testimonio en el Congreso - valencianoticias.com (valencianoticias.com) | Así ha sido el examen de Inglés de la PAU 2026 en la Comunitat Valenciana: móviles, tecnología y adicción digital - Valencia Noticias (Valencia Noticias) | La Fiscalía del Supremo pide archivar la querella contra Mazón - Valencia Noticias (Valencia Noticias) | Emergencias activa un aviso especial por fuertes lluvias en la Comunitat Valenciana para el fin de semana - Valencia Noticias (Valencia Noticias) | Orriols, La Petxina y Sant Isidre: qué pasa con cada centro - valencianoticias.com (valencianoticias.com)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

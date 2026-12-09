@@ -1,0 +1,38 @@
+{
+  "domain": "enredaccion.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "ENREDACCIÓN es un medio digital de Córdoba, Argentina, con secciones de noticias, columnistas y análisis (E2, E3). Aparece en Google News con titulares verificables (E4), lo que indica una presencia editorial real. Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni identifiquen a su propietario. Los titulares en Google News sugieren contenido de opinión política con tono crítico hacia el oficialismo, apuntando a una orientación centrorrevisora. Al faltar prueba externa confirmatoria, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/enredaccion.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2016-06-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://enredaccion.com.ar/",
+      "own": true,
+      "text": "título: Home - ENREDACCIÓN - Córdoba - Argentina; og:site_name: ENREDACCIÓN - Córdoba - Argentina; descripción: Noticias, Temas y Servicios de Córdoba y los cordobeses."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://enredaccion.com.ar/quienes-somos/",
+      "own": true,
+      "text": "Secciones Noticias Columnistas Novedades Dossier360 Análisis del editor Quiénes somos La Tienda Contacto Suscribite al Newsletter Mi cuenta Hacete socio Conéctate con nosotros Hola que estas buscando"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22enredaccion.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Paraguay: Amplían imputación contra el expresidente Peña por el caso del Ueno Bank e incluyen asociación criminal - ENREDACCIÓN (ENREDACCIÓN) | Héctor Vergez: confesiones de un capitán indecente - ENREDACCIÓN (ENREDACCIÓN) | El Banco de Córdoba contrató al que era Jefe de Policía cuando mataron a Blas Correas - ENREDACCIÓN (ENREDACCIÓN) | La economía argentina manejada por el Banco JP Morgan - ENREDACCIÓN (ENREDACCIÓN) | Repudio a NODIO: Critica radical al rechazo del oficialismo - ENREDACCIÓN (ENREDACCIÓN)"
+    }
+  ],
+  "failures": []
+}

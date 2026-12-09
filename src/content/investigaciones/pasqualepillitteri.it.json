@@ -1,0 +1,34 @@
+{
+  "domain": "pasqualepillitteri.it",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma en Wikidata que Pasquale Pillitteri es un ingeniero informático italiano de Palermo, no un medio de comunicación. E1 muestra que la web es una página personal de servicios (desarrollo software, ciberseguridad, pericias informáticas). E3 indica que aparece en Google News con artículos sobre seguridad informática, pero eso no convierte el sitio en un medio con redacción ni criterio editorial verificable. No hay prueba de propietario como entidad editorial ni de estructura periodística. Al ser un blog personal sin redacción identificable ni verificación externa como medio, se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://pasqualepillitteri.it/",
+      "own": true,
+      "text": "título: Pasquale Pillitteri | Ingegnere Informatico Software Palermo; og:site_name: Pasquale Pillitteri; descripción: Ingegnere informatico a Palermo: sviluppo software e siti web, intelligenza artificiale, cybersecurity e perizie informatiche giurate per aziende e privati."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q139076500",
+      "own": false,
+      "text": "Pasquale Pillitteri: Italian computer engineer and innovation manager from Palermo. Es: ser humano. Web oficial: https://pasqualepillitteri.it (el dominio pasqualepillitteri.it)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pasqualepillitteri.it%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Mercedes registra una patente de escape falso con llamas para eléctricos - Pasquale Pillitteri (Pasquale Pillitteri) | Falso login de Microsoft Teams, un investigador pide bloquear teams-cloud.live - Pasquale Pillitteri (Pasquale Pillitteri) | Sitio falso de Amazon, cómo reconocerlo cuando solo cambia una letra - Pasquale Pillitteri (Pasquale Pillitteri) | Un GPT personalizado falso en ChatGPT instala un troyano de acceso remoto vía ClickFix - Pasquale Pillitteri (Pasquale Pillitteri) | ClickFix, el falso CAPTCHA que te hace instalar el malware tú mismo - Pasquale Pillitteri (Pasquale Pillitteri)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

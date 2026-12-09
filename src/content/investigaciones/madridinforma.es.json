@@ -1,0 +1,33 @@
+{
+  "domain": "madridinforma.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://madridinforma.es/",
+      "own": true,
+      "text": "título: Madridinforma · Diario digital madrileño; og:site_name: Madridinforma; descripción: Portal de información en Madrid. Información actualizada sobre tramites, ofertas de empleo, prestaciones, jubilación, estilo de vida."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://madridinforma.es/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido Menú Actualidad Tiempo AEMET Ciencia Deportes Alimentación Empleo Formación Prestaciones Hacienda SEPE IMSERSO Pensiones Seguridad Social Trámites Becas BOCM BOE Cita Previa Renta Motor DGT ÚLTIMAS NOTICIAS Cómo solicitar las ayudas de hasta 3.000 euros para cambiar las ventanas de casa en la Comunidad de Madrid Fecha de publicación: 9 de diciembre de 2026 a las 10:22 Metro de Madrid refuerza desde este miércoles 6 líneas con hasta un 39 % más de trenes Fecha de publicación: 9 de diciembre de 2026 a las 08:16 AEMET alerta del frío en Madrid este miércoles con temperaturas bajo cero en varios municipios Fecha de publicación: 9 de diciembre de 2026 a las 07:31 Cobras una pensión y alquilas un piso en Madrid: el complemento de la Seguridad Social que puedes perder Fecha de…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridinforma.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El Supremo desmonta el falso autónomo de la carne: si solo pone el cuchillo, es trabajador - Madridinforma (Madridinforma) | El negocio del clickbait: cuando las noticias falsas ganan audiencia y dinero - Madridinforma (Madridinforma) | Porsche instalará un sonido de V8 falso en el nuevo Cayenne eléctrico: ¿estupidez o estrategia? - Madridinforma (Madridinforma) | Sorpresa por el despido de una peluquera que seguía las órdenes y turnos del centro como una empleada más - Madridinforma (Madridinforma) | Día de las Bibliotecas en Madrid: talleres, cuentacuentos y marionetas gratis el 24 y 25 de octubre - Madridinforma (Madridinforma)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

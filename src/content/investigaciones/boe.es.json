@@ -1,0 +1,47 @@
+{
+  "domain": "boe.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://boe.es/",
+      "own": true,
+      "text": "título: BOE.es - Agencia Estatal Boletín Oficial del Estado; descripción: Agencia Estatal Bolet\u0026iacute;n Oficial del Estado"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://boe.es/informacion/aviso_legal/index.php",
+      "own": true,
+      "text": "Agencia Estatal Boletín Oficial del Estado Ir a contenido Consultar el diario oficial BOE Idioma actual: Castellano / es Puede seleccionar otro idioma: es / Castellano ca / Català gl / Galego eu / Euskara va / Valencià en / English fr / Français Buscar Mi BOE Desconectado. Pulse para acceder al servicio 'Mi BOE' Menú Menú Diarios Oficiales BOE BORME Otros diarios oficiales Información Jurídica Todo el Derecho Biblioteca Jurídica Digital Otros servicios Notificaciones Edictos judiciales Portal de subastas Anunciantes Datos abiertos Está Vd. en Inicio La sede electrónica Aviso legal Aviso legal Sobre la sede electrónica Condiciones de reutilización Sobre el diario oficial Boletín Oficial del Estado (BOE) Sobre el diario oficial Boletín Oficial del Registro Mercantil (BORME) Sobre la sede ele…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Agencia_Estatal_Bolet%C3%ADn_Oficial_del_Estado",
+      "own": false,
+      "text": "Agencia Estatal Boletín Oficial del Estado. organismo público español encargado de la publicación del Boletín Oficial del Estado. La Agencia Estatal Boletín Oficial del Estado (AEBOE) es un organismo público español, dependiente del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes, que se encarga de la edición, impresión, publicación y difusión del Boletín Oficial del Estado (BOE) y del Boletín Oficial del Registro Mercantil (BORME), así como de la gestión de su sede electrónica."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2029273",
+      "own": false,
+      "text": "Boletín Oficial del Estado: diario oficial del Reino de España, en el que se publican las leyes, disposiciones y actos de inserción obligatoria. Es: diario oficial. País: España. Desde: 1661. Web oficial: http://www.boe.es/ (el dominio boe.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22boe.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "\"El BOE dice que…\": así se utilizan las publicaciones (o no) del Boletín Oficial del Estado para difundir desinformación - Maldita.es (Maldita.es) | Cómo se utiliza el BOE para difundir desinformación – Agur Fakes - tele7.tv (tele7.tv) | No, este documento del 31 de julio de 2026 sobre \"vacunación internacional\" no se ha publicado en el BOE: es un proyecto lanzando a consulta pública por el Ministerio de Sanidad - Maldita.es (Maldita.es) | La contratación de sobres electorales publicada en el BOE no implica un adelanto de las elecciones, es un bulo - RTVE.es (RTVE.es) | Pedro Sánchez no ha puesto a su hermano al frente de la dirección de fotografía del BOE - Newtral (Newtral)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

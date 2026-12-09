@@ -1,0 +1,20 @@
+{
+  "domain": "arnoticias.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "La única prueba disponible (E1) muestra que AR Noticias aparece en Google News con titulares de sucesos locales en Chihuahua, México. Sin embargo, no se pudo acceder a la página web ni al registro RDAP del dominio, y no existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su identidad editorial, propietario o trayectoria. La imposibilidad de verificar datos básicos del medio impide otorgar una calificación de fiabilidad alta. Al faltar pruebas externas decisivas, el veredicto es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22arnoticias.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "#Chihuahua | Resulta falso robo de auto en la Palestina; fue venta con cheque sin fondos - AR Noticias (AR Noticias) | #Cuauhtemoc | Engañan a mujer de 78 años con falso boleto ganador y le quitan 40 mil pesos - AR Noticias (AR Noticias) | #Cuauhtemoc | Choque entre tren y vehículo de La Norteñita deja un muerto y un lesionado - AR Noticias (AR Noticias) | #Guerrero | Interviene educación en reclamo de padres en escuela SCOP de La Junta - AR Noticias (AR Noticias) | #Chihuahua | Confirman identidad de mujer encontrada sin v1da en Los Naranjos - AR Noticias (AR Noticias)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://arnoticias.com.mx/\": context deadline exceeded"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "abc.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.abc.es/",
+      "own": true,
+      "text": "título: ABC - Últimas noticias de España y el mundo hoy; og:site_name: Diario ABC; descripción: Sigue la última hora y la actualidad de España y el mundo, todas las noticias de deportes, economía, internacional, cultura, sociedad, tecnología, motor, televisión, gente y las firmas y la opinión más completa"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.abc.es/contacto/aviso-legal.html",
+      "own": true,
+      "text": "Elige una edición: Nacional Sevilla Es noticia Aemet Vicente Vallés Albert Rivera Ana Belén Carlos Herrera Juan del Val Toni Nadal Arsenal - Real Madrid PSV - Atlético de Madrid Alineación Real Madrid Enrique Tomás Li Ping Sebastián La Rosa Festivo España Lotería de Navidad Horóscopo hoy Portada ABC Sevilla Pasión en Sevilla Enfoque Historias visuales España Casa Real Andalucía Asturias Aragón Baleares Canarias Cantabria Castilla y León Cataluña Castilla - La Mancha C. Valenciana Extremadura Galicia La Rioja Navarra Murcia País Vasco Elecciones 29N Opinión La Tercera de ABC Cartas al Director Fe de ratas Madrid Agenda Internacional Economía Cuentas Corrientes Inmobiliario Formación Finanzas Préstamos personales Cuentas remuneradas Depósitos a plazo fijo Cuentas de ahorro Apps de trading Me…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/ABC_(peri%C3%B3dico)",
+      "own": false,
+      "text": "ABC (periódico). periódico español de información general editado en Madrid y Sevilla fundado en 1903. ABC es un diario español de tendencia conservadora y monárquica, propiedad de Vocento. Fue fundado en 1903 y ha venido editándose desde entonces. Entre sus señas de identidad destaca el formato: se edita con grapa y en formato folio, arrevistado; también la presencia de un artículo de opinión de la tercera página, denominado genéricamente «La Tercera». ABC cuenta con once ediciones en España, entre las que destacan especialmente, por antigüedad y presencia, las de Madrid y Sevilla."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q287076",
+      "own": false,
+      "text": "ABC: periódico español de información general editado en Madrid y Sevilla fundado en 1903. Es: diario. Propietario: Vocento. País: España. Desde: 1903. Web oficial: https://abc.es (el dominio abc.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22abc.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Así puedes comprobar si tu décimo de la Lotería de Navidad es falso: las cinco características principales - ABC (ABC) | El falso apagón de este martes: cómo prepararse ante un 'shock' real para sobrevivir - ABC (ABC) | La Junta de Page exige al presidente de Canarias que rectifique: «Es falso que no seamos solidarios con los menas» - ABC (ABC) | China lleva dos décadas engañando a los consumidores europeos con un falso sello de calidad - ABC (ABC) | José Manuel Soto dice sobre Pedro Sánchez lo que muchos españoles piensan tras ver el cara a cara con Feijóo: «Es un trilero. Todo en él es falso e impostado» - ABC (ABC)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

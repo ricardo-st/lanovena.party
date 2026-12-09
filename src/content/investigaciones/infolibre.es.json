@@ -1,0 +1,27 @@
+{
+  "domain": "infolibre.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.infolibre.es/",
+      "own": true,
+      "text": "título: infoLibre – Somos resistencia; descripción: Periodismo de calidad, honesto, riguroso y comprometido. Noticias, investigación y análisis sobre política, economía, cultura y medios en España"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infolibre.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "74%: ciudadanos alarmados por los bulos por Jesús Maraña - infoLibre (infoLibre) | No es desinformación, son mentiras por Miguel Lorente Acosta - infoLibre (infoLibre) | Los Enemigos: \"Es todo falso, vivimos la era del sucedáneo, nosotros aportamos un baño de realidad\" - infoLibre (infoLibre) | Cuando basta un nombre en euskera: anatomía del bulo que puso a una ONG (y a Fermin Muguruza) en la diana - infoLibre (infoLibre) | Las contradicciones de Génova, el papel de Durán y los pagos de Inda: el ‘caso Koldo’ apunta al PP - infoLibre (infoLibre)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no text"
+  ]
+}

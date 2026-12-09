@@ -1,0 +1,26 @@
+{
+  "domain": "evynchihuahua.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es relativamente reciente (2023, E1) y la página principal devuelve HTTP 403, lo que impide verificar propietario ni redacción. En Google News aparece con titulares sobre seguridad, política local y eventos en Chihuahua (E2), lo que sugiere una actividad editorial real, pero no hay prueba externa de Wikipedia, Wikidata ni verificadores que confirmen su identidad como medio. Los propios titulares incluyen uno sobre un cartel falso de un concierto, lo cual no compromete al medio en sí. Sin embargo, la ausencia total de verificación externa y la imposibilidad de acceder a la home impiden aprobarlo; tampoco hay señales claras de granja de contenido o desinformación sistemática. Queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/evynchihuahua.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-04-21."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22evynchihuahua.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Disparan contra camioneta que esquivó falso retén en la Ojinaga–Aldama; un pasajero resulta lesionado - EVyN Chihuahua (EVyN Chihuahua) | Gobierno de Chihuahua exige al New York Times rectificar nota sobre Maru Campos y el caso Zuany - EVyN Chihuahua (EVyN Chihuahua) | 🚨 ¡ALERTA EN CHIHUAHUA! Cartel de concierto de Cristian Castro es FALSO - EVyN Chihuahua (EVyN Chihuahua) | Rodeo Internacional EXPOGAN 2026: 10 disciplinas, Cowboy Protection y cartel el 24 y 25 de octubre - EVyN Chihuahua (EVyN Chihuahua) | Ciudad Juárez hace suyo el mensaje de que la Patria no se vende, se ama y se defiende: Cuauhtémoc Estrada - EVyN Chihuahua (EVyN Chihuahua)"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

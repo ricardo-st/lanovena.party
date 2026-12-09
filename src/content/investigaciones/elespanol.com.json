@@ -1,0 +1,41 @@
+{
+  "domain": "elespanol.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elespanol.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-02-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elespanol.com/",
+      "own": true,
+      "text": "título: EL ESPAÑOL - Diario digital, plural, libre, indomable, tuyo; og:site_name: El Español; descripción: Últimas noticias y toda la actualidad en el nuevo periódico digital de Pedro J. Ramírez."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Espa%C3%B1ol",
+      "own": false,
+      "text": "El Español. página de desambiguación de Wikimedia. El Español puede hacer referencia a:"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20652713",
+      "own": false,
+      "text": "El Español: periódico digital de España. Es: periódico en línea. Propietario: Pedro J. Ramírez. País: España. Desde: 2015. Web oficial: http://www.elespanol.com/ (el dominio elespanol.com)."
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

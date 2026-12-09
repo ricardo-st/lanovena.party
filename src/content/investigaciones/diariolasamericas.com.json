@@ -1,0 +1,40 @@
+{
+  "domain": "diariolasamericas.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) identifica claramente a Diario Las Américas como un diario en español fundado en 1953 en el sur de Florida, con web oficial en diariolasamericas.com. La página principal (E2) confirma que es un medio de noticias con cobertura de Miami, Venezuela, Cuba y Colombia. Los resultados de verificadores (E4) muestran artículos legítimos del diario en Google News sin señalamientos por desinformación. El dominio tiene una antigüedad registral desde 1996 (E1), coherente con la trayectoria del medio. No se ha podido acceder a la página legal (404), pero la evidencia externa de Wikidata y los verificadores son suficientes para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariolasamericas.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-04-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diariolasamericas.com/",
+      "own": true,
+      "text": "título: Home - Diario Las Américas; og:site_name: diariolasamericas.com; descripción: Noticias de Miami, Venezuela, Cuba, Colombia y el mundo. Última hora, videos, blogs. Información local, dinero, deportes, entretenimiento y más"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805311",
+      "own": false,
+      "text": "Diario Las Américas: Spanish-language newspaper founded in South Florida. Es: diario. País: Estados Unidos. Desde: 1953. Web oficial: http://www.diariolasamericas.com/ (el dominio diariolasamericas.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariolasamericas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "De un escándalo por un falso testigo a aspirante al TSJ: el historial de Gilberto Landaeta - Diario Las Américas (Diario Las Américas) | Sánchez: Desinformación y maniobras estudiadas en Cuba - Diario Las Américas (Diario Las Américas) | TikTok contribuyó a expandir el bulo sobre la relación entre el paracetamol y el autismo - Diario Las Américas (Diario Las Américas) | DeSantis niega que Enmienda 3 vaya a encarecer alquileres en Florida - Diario Las Américas (Diario Las Américas) | La inteligencia artificial, la desinformación y la nueva guerra cognitiva - Diario Las Américas (Diario Las Américas)"
+    }
+  ],
+  "failures": [
+    "legal page: HTTP 404"
+  ]
+}

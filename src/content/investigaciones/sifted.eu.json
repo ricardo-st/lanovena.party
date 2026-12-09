@@ -1,0 +1,40 @@
+{
+  "domain": "sifted.eu",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://sifted.eu/",
+      "own": true,
+      "text": "título: Sifted: European Tech News, Startups \u0026 Venture Capital; descripción: Sifted covers European tech, startups and venture capital with independent news, analysis, data and insights for founders, investors and operators."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://sifted.eu/about",
+      "own": true,
+      "text": "About Sifted Advertising Pitch Your Story Careers Contact Us About Sifted Advertising Pitch Your Story Careers Contact Us Sifted is the intelligence layer for European tech. Backed by the Financial Times. Our journalists and analysts sit close to the ecosystem: reporting, verified data and judgement that tell you what matters, why it matters and what changed. Backed by the Financial Times. Our mission is to be the critical friend of Europe's startup community, and to amplify and empower the founders, investors and startup operators driving innovation from the front. Bringing you the news that matters. Sifted tells the stories that matter in Europe's startup scene. Pitch your story Indispensable analysis on startup Europe. Our reports and briefings provide you with the insights and analysis…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q128802786",
+      "own": false,
+      "text": "Sifted: media company focused on startups. Es: organización. Web oficial: https://sifted.eu/ (el dominio sifted.eu)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22sifted.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

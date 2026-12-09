@@ -1,0 +1,41 @@
+{
+  "domain": "laregion.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que La Región es un periódico español editado en Orense, con web oficial en laregion.es y fundado en 1910. Wikipedia (E2) incluye una entrada específica para el periódico de Ourense dentro de su página de desambiguación. Los resultados de verificadores (E4) muestran artículos legítimos del medio sin señalamientos por desinformación. No se ha encontrado información sobre el propietario concreto, aunque E1 menciona 'Grupo La Región'. Al cumplir los criterios de periódico descrito por Wikidata/Wikipedia con web oficial coincidente y sin problemas en verificadores, procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.laregion.es/",
+      "own": true,
+      "text": "título: La Región | Diario de Ourense y su provincia, fundado en 1910; og:site_name: La Región; descripción: Mantente informado con La Región, el Diario de Ourense y su provincia, parte del Grupo La Región. Información de calidad al alcance de todos."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Regi%C3%B3n",
+      "own": false,
+      "text": "La Región. página de desambiguación de Wikimedia. La Región es el nombre de varios periódicos:La Región: periódico de Santander (España), en circulación entre 1924 y mediados de 1936; La Región: periódico chileno fundado en 2004 y editado en la ciudad de Coquimbo; La Región: periódico boliviano fundado en 2012 y editado en la ciudad de Santa Cruz de la Sierra; La Región, periódico editado en la ciudad española de Orense; La Región, periódico de la ciudad de Zitácuaro, en México; La Región, periódico de la ciudad de Iquitos, Perú; La Región, periódico de las ciudades de Los Teques, Venezuela. La Región, periódico de Paraguay, con sede en Coronel Oviedo y con cobertura regional en Caaguazú,Guaira,Cordillera, San Pedro y Alto Paraná. Diario VI Región', periódico de San Fernando (Chile) que ha…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2841026",
+      "own": false,
+      "text": "La Región: periódico español editado en Orense. Es: periódico, publicación periódica. País: España. Desde: 1910. Web oficial: https://www.laregion.es/ (el dominio laregion.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laregion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Formación contra la desinformación y las “fake news” con la charla \"Hackeando tu cerebro\" en el IES Blanco Amor - La Región (La Región) | El negocio de la esclavitud sexual en Ourense: medio millón de euros al año tras un falso \"personal shopper\" - La Región (La Región) | Condenada por presentar ante la Policía Nacional de Ourense un documento falso - La Región (La Región) | Abren una investigación por las amenazas de bomba en colegios de A Coruña - La Región (La Región) | A juicio el falso fichaje en el COB de un joven deportista ourensano: “Me destrozó la vida” - La Región (La Región)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

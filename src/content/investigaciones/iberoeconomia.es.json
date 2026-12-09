@@ -1,0 +1,27 @@
+{
+  "domain": "iberoeconomia.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que se presenta como un portal especializado en economía y emprendimiento. La prueba E2 confirma que aparece en Google News con artículos de opinión y análisis, lo que sugiere cierta presencia editorial. Sin embargo, no hay página legal accesible ni datos de RDAP, por lo que se desconoce el propietario y la estructura editorial. Tampoco hay pruebas externas (Wikipedia, Wikidata o verificadores) que corroboren su fiabilidad. Al faltar datos sobre propietario y redacción, y no existir verificación externa, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.iberoeconomia.es/",
+      "own": true,
+      "text": "título: Iberoeconomía | Emprendimiento y Economía en España y Latinoamerica; og:site_name: Iberoeconomía | Emprendimiento y Economía en España y Latinoamérica; descripción: Iberoeconomía ● Portal Especializado en noticias de Economía, Emprendimiento, Negocios e Inversión en España y América Latina"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22iberoeconomia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Los jóvenes no han abandonado la política. La política tiene que volver a encontrarlos - Iberoeconomía (Iberoeconomía) | Inteligencia artificial y educación superior: del e-learning a los agentes de IA - Iberoeconomía (Iberoeconomía) | Huelga de maquinistas de Renfe el 29 de octubre: motivos, horario y posibles efectos para los viajeros - Iberoeconomía (Iberoeconomía) | ¿Qué pasaría si Ceuta cayera en manos de Marruecos? Las consecuencias que tendría para España, Europa y el Mediterráneo - Iberoeconomía (Iberoeconomía) | Sánchez, las cifras que no aparecen y la regularización masiva: ¿transparencia o conveniencia política? - Iberoeconomía (Iberoeconomía)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

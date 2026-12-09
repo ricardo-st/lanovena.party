@@ -3,10 +3,10 @@ import Base from '../../layouts/Base.astro';
 import Brand from '../../components/Brand.astro';
 import Icon from '../../components/Icon.astro';
 import { outletStatuses } from '../../content.config';
-import { allMedios, kindLabel, orientationLabel, statusLabel } from '../../lib/medios';
+import { allMedios, evidenceCounts, kindLabel, orientationLabel, statusLabel } from '../../lib/medios';
 import { longDate } from '../../lib/brief';
 
-const medios = await allMedios();
+const [medios, proofs] = await Promise.all([allMedios(), evidenceCounts()]);
 const count = (s: string) => medios.filter((m) => m.status === s).length;
 ---
 
@@ -39,6 +39,7 @@ const count = (s: string) => medios.filter((m) => m.status === s).length;
             <th>Tipo</th>
             <th title="Fiabilidad de la fuente (Admiralty)">Adm.</th>
             <th>Orientación</th>
+            <th title="Pruebas de la investigación guardada">Pruebas</th>
             <th>Revisado</th>
             <th>Por</th>
           </tr>
@@ -52,6 +53,7 @@ const count = (s: string) => medios.filter((m) => m.status === s).length;
               <td>{kindLabel[m.kind]}</td>
               <td class="mono">{m.admiralty ?? '—'}</td>
               <td>{orientationLabel[m.orientation]}</td>
+              <td class="mono">{proofs.get(m.domain) ?? '—'}</td>
               <td class="mono" title={longDate(m.vettedAt)}>{m.vettedAt.toISOString().slice(0, 10)}</td>
               <td class="mono">{m.vettedBy}</td>
             </tr>
@@ -127,7 +129,7 @@ const count = (s: string) => medios.filter((m) => m.status === s).length;
   }
   .medios {
     width: 100%;
-    min-width: 760px;
+    min-width: 820px;
     border-collapse: collapse;
     font-size: 14px;
   }

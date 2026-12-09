@@ -1,0 +1,47 @@
+{
+  "domain": "dca.gob.gt",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El Diario de Centro América es el diario oficial del Estado de Guatemala, publicado en la Tipografía Nacional (E3). Wikidata confirma que es un periódico con web oficial en dca.gob.gt desde 1880 (E4). El dominio .gob.gt indica su carácter gubernamental. E5 muestra cobertura en Google News sin señalamientos de verificadores por desinformación. Al ser el órgano oficial de publicación de leyes y normativa jurídica de Guatemala, con identidad institucional clara y verificada externamente, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://dca.gob.gt/",
+      "own": true,
+      "text": "título: Diario de Centro América; og:site_name: Diario de Centro América; descripción: Diario de Centro América. Somos un órgano editorial para la difusión escrita de información de interés general y publicación de leyes y demás normativa jurídica. Mantenemos una línea de comunicación abierta entre las instituciones de Gobierno, Empresa Privada y población en general contribuyendo al desarrollo del país a través del acceso a la información que consolida la transparencia en la gestió…"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dca.gob.gt/sobre-nosotros/",
+      "own": true,
+      "text": "Saltar al contenido EN EL PAÍS PORTADA MUNDO DEPORTES DEPORTES MUNDIAL 2026 CRITERIOS CRITERIOS EDITORIAL ______________________________________ KARIN HERRERA LUIS ASSARDO PATRICIA LETONA RAUL FIGUEROA SARTI ONEIDA NAJARRO FRANK GÁLVEZ MARIELOS CARRANZA MEJÍA ANA SILVIA MONZÓN EDGAR ORTÍZ ROMERO CONADI MIGUEL RETOLAZA LUCÍA RAMAZZINI OSCAR PELÁEZ ALMENGOR SAULO DE DE LEÓN DURAN ECONÓMICAS ARTES INFOGRAFÍAS GOLPE AL TERRORISMO SUPLEMENTO NAVIDEÑO REPORTES ESPECIALES ZONA REINA SEGURIDAD INSTITUCIONAL CREDIBILIDAD CC SELLO INFORMATIVO DCA INFRAESTRUCTURA DE SALUD MECANISMO DE BÚSQUEDA HUMANITARIA GUATEMALA FORTALECE SU PRODUCTIVIDAD CRECEN LOS CULTIVOS DE CACAO Y AGUACATE ICTA PROTEGE PATRIMONIO GENÉTICO AGRÍCOLA DEL PAÍS ARÉVALO FIRMA 17 ACUERDOS CON PUEBLOS INDÍGENAS ESTAFAS POR WHATSAPP Y…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_Centro_Am%C3%A9rica",
+      "own": false,
+      "text": "Diario de Centro América. diario oficial de Guatemala. El Diario de Centro América es el periódico oficial de la República de Guatemala. Fue fundado en 1880. Su nombre está relacionado con la desaparecida República Federal de Centro América y es impreso en la Tipografía Nacional de Guatemala."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5271869",
+      "own": false,
+      "text": "Diario de Centro América: diario oficial de Guatemala. Es: periódico. Desde: 1880. Web oficial: http://www.dca.gob.gt/ (el dominio dca.gob.gt)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dca.gob.gt%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Un algoritmo multiplica sesgos y desinformación de género - Diario de Centro América (Diario de Centro América) | TikTok contribuyó a expandir el bulo sobre la relación entre el paracetamol y el autismo - Diario de Centro América (Diario de Centro América) | TSE anuncia Coalición contra la Desinformación de cara a las próximas elecciones - Diario de Centro América (Diario de Centro América) | Caen cuatro salvadoreños de la Mara Salvatrucha en Amatitlán - Diario de Centro América (Diario de Centro América) | Salvadoreños celebran a San Simón, el santo de los excluidos, y le piden salud y suerte - Diario de Centro América (Diario de Centro América)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

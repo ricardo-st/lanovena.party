@@ -1,0 +1,33 @@
+{
+  "domain": "blockchain.news",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "No hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad de este medio. La propia web (E2, E3) muestra una estructura con múltiples secciones automatizadas ('AI Radar 24/7 Live Wire', 'Daily arXiv Papers', 'Stock \u0026 Crypto Forecast Matrix'), lo que recuerda a una granja de contenido SEO generada parcialmente con IA. El aviso legal no identifica propietario ni redacción. Los verificadores no pudieron consultarse (HTTP 429), por lo que no hay confirmación negativa pero tampoco positiva. Sin ninguna validación externa y con señales de contenido masivo automatizado, la fuente no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/blockchain.news",
+      "own": false,
+      "text": "Dominio registrado el 2015-07-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://blockchain.news/",
+      "own": true,
+      "text": "título: Latest News on AI, Crypto, Stocks and Blockchain - Blockchain.News; og:site_name: Blockchain News; descripción: Blockchain.News delivers real-time cryptocurrency and stock market news, Wall Street equity trends, ETF insights, and data-driven price predictions."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://blockchain.news/about",
+      "own": true,
+      "text": "Skip to main content Light Dark Automatic 🌐 English ▾ EN English 中 中文 ES Español DE Deutsch FR Français JA 日本語 KO 한국어 PT Português RU Русский 🌐 English ▾ EN English 中 中文 ES Español DE Deutsch FR Français JA 日本語 KO 한국어 PT Português RU Русский Login / Join Menu News Crypto News Bitcoin News Ethereum News Cardano News Ripple News SHIB News Stablecoin News CBDC News DeFi News Industry News AI News ChatGPT News NFT News Web3 News Metaverse News Exchange News Regulatory News Regulation Legal Cybercrime Tech News Enterprise Blockchain Application Mining Stocks All stocks AI CapEx \u0026 SEC Filing Research Macro \u0026 Yield Curve Monitor Hot stocks PLTR COIN MSTR AMD SPY META Predictions 📊 Stock \u0026 Crypto Forecast Matrix (226) ⚡ Short Squeeze \u0026 Funding Radar 🔓 Token Unlocks \u0026 Catalyst Calendar 📈 Latest Pri…"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

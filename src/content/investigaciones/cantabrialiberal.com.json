@@ -1,0 +1,38 @@
+{
+  "domain": "cantabrialiberal.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y la web muestra una estructura editorial extensa con secciones, columnistas firmados y contenido variado sobre Cantabria (E3). Sin embargo, no hay prueba externa alguna (Wikipedia, Wikidata, verificadores) que confirme su condición de medio. E4 muestra resultados de Google News pero son titulares del propio medio o verificaciones que hacen referencia a desmentidos de otros medios, no validaciones externas del mismo. La ausencia de propietario identificado y la falta de respaldo externo impiden aprobarlo; la evidencia es insuficiente para vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cantabrialiberal.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-12-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cantabrialiberal.com/",
+      "own": true,
+      "text": "título: Noticias de Cantabria - Cantabria Liberal; descripción: Actualidad y análisis político de Cantabria en clave liberal. Últimas noticias y análisis sobre Cantabria, Opinión, Economía, Cultura, Salud, Deporte"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cantabrialiberal.com/aviso-legal.html",
+      "own": true,
+      "text": "secciones Cantabria Santander Región Castro Urdiales Noja Marina de Cudeyo Medio Cudeyo Laredo Torrelavega Nacional Mundo Economía Deportes Golf Vela Fútbol RCMS Cultura Agenda Actos y Exposiciones Entrevistas CL Sodercan Crónica Negra El recetario de Paco Quirós Salud Crítica gastronómica R. Rincón Editorial El criticón El mensaje CMM Los monólogos de Carlos Agenda Corazón para un siglo Signos del Zodiaco RFEV Salud y bienestar Ferias y mercados Astillero Entrevistas Santa María de Cayón Tertulias CL Encuestas Sanidad Cantabria Salud. Naturaleza Cantabria Gastronomía Playas de Cantabria Vídeo-Tribunas Ramales de la Victoria Coronavirus Tribunales Opinión Conceptos que aprendí Suscribete Contacto Portada Cantabria Torrelavega Opinión Cultura Economía Deportes Entrevistas Sanidad Cantabria…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cantabrialiberal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Puente tacha de \"falso\" que el Gobierno engañara a Europa con el cambio del LZB por el sistema ERTMS - Cantabria Liberal (Cantabria Liberal) | Los sindicatos califican como un \"éxito\" la huelga parcial en Cantabria, algo absolutamente falso - Cantabria Liberal (Cantabria Liberal) | Barbón evita el debate sobre cuándo elegir al sucesor de Sánchez pero apuesta por \"ampliar\" el poder territorial - Cantabria Liberal (Cantabria Liberal) | Muerte política del pueblo español.©Mariano Cabrero Bárcena es escritor - Cantabria Liberal (Cantabria Liberal) | Armengol pide unidad para defender la Constitución y los valores democráticos y cerrar brechas al odio y la injusticia - Cantabria Liberal (Cantabria Liberal)"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,52 @@
+{
+  "domain": "github.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/github.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-10-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://github.com/",
+      "own": true,
+      "text": "título: GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub; og:site_name: GitHub; descripción: Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances humanity."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://github.com/about",
+      "own": true,
+      "text": "Skip to content Sign in Products Platform GitHub Repository hosting, code review, and collaboration Copilot AI coding agent for tasks, projects, and automated work Build \u0026 Ship Actions CI/CD and automation Code Quality Quality analysis, fixes, and enforcement Codespaces Cloud development environments Secure Code Security Vulnerability detection and remediation Secret Protection Secret scanning and leak prevention All Features Developers Learn Documentation Training Certifications Build Build with Copilot Customize Copilot Integrations Explore Trending repos GitHub Sponsors Developer articles Changelog Changelog Your source for the latest features, improvements, and fixes across GitHub products, all in one place. Businesses By Stage Enterprises Small and medium teams Startups Nonprofits By…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/GitHub",
+      "own": false,
+      "text": "GitHub. plataforma de software para alojar proyectos usando el sistema Git. GitHub es una forja para alojar proyectos utilizando el sistema de control de versiones Git. Se utiliza principalmente para la creación de código fuente de programas de computadora. El software que opera GitHub fue escrito en Ruby on Rails. Desde enero de 2010, GitHub opera bajo el nombre de GitHub, Inc. Anteriormente era conocida como Logical Awesome LLC. El código de los proyectos alojados en GitHub se almacena generalmente de forma pública."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q364",
+      "own": false,
+      "text": "GitHub: plataforma de software para alojar proyectos usando el sistema Git. Es: servicio de internet, forja, repositorio de datos, Proveedor de identidad, aplicación web, repository hosting service, repository web interface, servicio de red social, proyecto crowdsourcing, sitio web, sistema de seguimiento de incidentes, code reviewing software, software para wikis, software de integración continua, comunidad en línea, empresa tecnológica. Propietario: Microsoft. País: Estados Unidos. Desde: 2007. Web oficial: https://github.com (el dominio github.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22github.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Software falso en GitHub y SourceForge distribuye Deno RAT. - Malwarebytes (Malwarebytes) | Emuladores de PS5 falsos en GitHub, ataque infostealer a quien busca AnyPS5 - Pasquale Pillitteri (Pasquale Pillitteri) | Los aficionados a los videojuegos retro son el nuevo objetivo del malware falso de GitHub. - Malwarebytes (Malwarebytes) | Las mejores alternativas gratis a Spotify para disfrutar de tu música de forma legal y sin tener que pagar - Xataka (Xataka) | REA, la ingeniería inversa con IA que bate récords en GitHub, qué es cierto y qué no - Pasquale Pillitteri (Pasquale Pillitteri)"
+    }
+  ],
+  "failures": []
+}

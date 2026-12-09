@@ -1,0 +1,52 @@
+{
+  "domain": "theobjective.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/theobjective.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-10-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://theobjective.com/",
+      "own": true,
+      "text": "título: The Objective | Noticias exclusivas y opiniones libres en abierto; og:site_name: The Objective; descripción: The Objective es un diario digital independiente de tipo generalista centrado en publicar noticias exclusivas y opiniones libres."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://theobjective.com/quienes-somos/",
+      "own": true,
+      "text": "× Seguir a este autor Para continuar necesitas iniciar sesión o crear una cuenta Iniciar sesión Crear una cuenta Email o usuario Contraseña Recuérdame ¿Olvidaste tu contraseña? Iniciar sesión Email Contraseña Mínimo 8 caracteres Repite la contraseña Crear cuenta Al registrarte aceptas nuestra política de privacidad . ¿Quieres dejar de seguir este autor? Sí Cancelar"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/The_Objective",
+      "own": false,
+      "text": "The Objective. Periódico digital español. The Objective es un periódico digital español fundado en 2013 y de acceso exento de abono. Es marca editorial de The Objective Media."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30034736",
+      "own": false,
+      "text": "The Objective: Periódico digital español. Es: periódico en línea, revista en línea. Propietario: The Objective Media. País: España. Desde: 2013. Web oficial: https://theobjective.com (el dominio theobjective.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22theobjective.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cinco grandes bulos que el Gobierno y sus medios afines han difundido en esta legislatura - The Objective (The Objective) | La Policía desmonta el bulo de Sánchez sobre la crisis de Ceuta - The Objective (The Objective) | Sánchez vuelve a señalar a la «desinformación» como origen de la situación en Ceuta - The Objective (The Objective) | El Kremlin entra en la campaña electoral del 29-N a través de sus redes de desinformación - The Objective (The Objective) | La ministra y el bulo de la xenofobia - The Objective (The Objective)"
+    }
+  ],
+  "failures": []
+}

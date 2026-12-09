@@ -1,0 +1,45 @@
+{
+  "domain": "larepublica.ec",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe La República como publicación periódica desde 2011 con web oficial en larepublica.ec, lo que cumple la regla de aprobación por descripción externa. Google News (E5) muestra cobertura activa y continua del medio. Sin embargo, el aviso legal / quiénes somos (E3) no identifica propietario ni equipo redactor, solo contenido genérico de cookies. Aun así, la regla establece que si Wikidata o Wikipedia describen el medio como periódico/revista/digital con la web oficial en este dominio y los verificadores no lo señalan negativamente, es aprobado. No hay verificaciones independientes que confirmen identidad editorial más allá de Wikidata, pero la combinación de E4 y E5 es suficiente según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/larepublica.ec",
+      "own": false,
+      "text": "Dominio registrado el 2011-02-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.larepublica.ec/",
+      "own": true,
+      "text": "título: La República EC; og:site_name: La RepúblicaEC; descripción: Portal digital de noticias del Ecuador y del mundo. LaRepublica.ec"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.larepublica.ec/quienes-somos/",
+      "own": true,
+      "text": "miércoles 9 de diciembre de 2026 Facebook Twitter LinkedIn YouTube Instagram RSS Utilizamos cookies para ofrecerte un mejor servicio en nuestra web. Si sigues navegando en este sitio asumiremos que estás de acuerdo. OK Política de privacidad"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16587746",
+      "own": false,
+      "text": "La República. Es: publicación periódica. Desde: 2011. Web oficial: http://www.larepublica.ec/ (el dominio larepublica.ec)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22larepublica.ec%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Prohibir redes sociales a niños y jovenes? Urgen debate sobre regulación en Latinoamérica - La República EC (La República EC) | Petro elimina video falso hecho con IA contra Noboa - La República EC (La República EC) | Lasso dice que enfrenta nueva campaña de desinformación - La República EC (La República EC) | La desinformación se atrinchera en Telegram - La República EC (La República EC) | Tik Tok tomará medidas para combatir la desinformación - La República EC (La República EC)"
+    }
+  ],
+  "failures": []
+}

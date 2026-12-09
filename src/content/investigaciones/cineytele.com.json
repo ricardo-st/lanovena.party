@@ -1,0 +1,38 @@
+{
+  "domain": "cineytele.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad notable (E1) y aparece en Google News con titulares reales sobre la industria audiovisual española (E4), lo que indica actividad editorial continuada. Sin embargo, el aviso legal (E3) no identifica propietario ni redacción de forma clara. No se ha encontrado ninguna entrada en Wikipedia o Wikidata que confirme su condición de medio. La ausencia de prueba externa verificadora impide otorgar el visto bueno.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cineytele.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-04-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cineytele.com/",
+      "own": true,
+      "text": "título: Cine y Tele – Líderes de la información online a la industria del cine"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cineytele.com/aviso-legal/",
+      "own": true,
+      "text": "Instagram Youtube X-twitter Linkedin Shopping-cart QUIÉNES SOMOS Destacados Destacados Cine Destacados Producción Destacados Tele y Plataformas Destacados NT Corporativas Noticias Noticias de Cine Noticias Producción Noticias de Tele y Plataformas Noticias NT Programación Parrillas Televisión Circuitos de Cine Plataformas VOD Directorio Institucional CineyTele PLAY Contacto QUIÉNES SOMOS Destacados Destacados Cine Destacados Producción Destacados Tele y Plataformas Destacados NT Corporativas Noticias Noticias de Cine Noticias Producción Noticias de Tele y Plataformas Noticias NT Programación Parrillas Televisión Circuitos de Cine Plataformas VOD Directorio Institucional CineyTele PLAY Contacto Saltar al contenido Youtube Linkedin QUIÉNES SOMOS Destacados Destacados Cine Destacados Producci…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cineytele.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Los españoles siguen apostando por la televisión en abierto como fuente informativa - Cine y Tele (Cine y Tele) | ‘La laguna del monstruo’, gana el Premio del Jurado de la primera edición de Darkfest - Cine y Tele (Cine y Tele) | ‘Lo que hacemos en las sombras’, estreno en HBO - Cine y Tele (Cine y Tele) | ‘Wonder Woman’, ‘Maudie’ y ‘Hermanos del viento’ lideran los estrenos de la semana - Cine y Tele (Cine y Tele) | Mar Iglesias asume la presidencia de FORTA - Cine y Tele (Cine y Tele)"
+    }
+  ],
+  "failures": []
+}

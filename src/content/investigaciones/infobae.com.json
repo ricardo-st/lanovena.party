@@ -1,0 +1,47 @@
+{
+  "domain": "infobae.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Infobae como un diario argentino en línea fundado en 2002 por Daniel Hadad, con web oficial en infobae.com. La prueba E1 confirma el registro del dominio desde 2002. La página principal (E2) muestra que opera redacciones en varios países hispanohablantes incluyendo España. Los verificadores no pudieron consultarse por un error técnico, pero la corroboración externa de Wikipedia y Wikidata como periódico es suficiente para aprobar. No hay señales de contenido falso repetido ni sanciones UE.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/infobae.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-04-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.infobae.com/espana/",
+      "own": true,
+      "text": "título: Noticias de España - Infobae; og:site_name: infobae; descripción: El sitio de noticias en español más leído en el mundo. Con redacciones en Ciudad de México, Madrid, Bogotá, Lima y Buenos Aires; y corresponsales en las principales ciudades del mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.infobae.com/espana/2026/12/06/el-gobierno-de-sanchez-festeja-una-constitucion-que-estara-con-nosotros-blindando-y-ampliando-nuestros-derechos-siempre-y-el-pp-de-feijoo-pide-celebrarla-uniendonos/",
+      "own": true,
+      "text": "Buscar en todo el sitio Estas leyendo: España Mundo Argentina Estados Unidos Colombia México Perú Centroamérica Cuba Últimas Noticias Deportes Nacional Economía Cultura Tecno Sociedad Corazón y Estilo Entretenimiento Gastronomía Salud Viajes Tendencias Malditos Nerds Video Bienvenido Por favor, ingresa a tu cuenta. REGISTRARME INICIAR SESIÓN Agregar Infobae en El Gobierno de Sánchez festeja una Constitución “que estará con nosotros blindando y ampliando nuestros derechos siempre” y el PP de Feijóo pide “celebrarla uniéndonos” Es el primer acto institucional desde las elecciones del pasado 29 de noviembre Por Gonzalo García Crespo Seguir Escuchar Puntos clave Resumen La presidenta del Congreso, Francina Armengol (c), y el del Senado, Pedro Rollán (d), presiden el solemne izado de la bandera…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Infobae",
+      "own": false,
+      "text": "Infobae. diario argentino por internet. Infobae es un diario en línea argentino enfocado en temas de actualidad y economía creado en el 2002 por el empresario argentino Daniel Hadad."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5915760",
+      "own": false,
+      "text": "Infobae: diario argentino por internet. Es: sitio web, periódico en línea. Propietario: Daniel Hadad. País: Argentina. Desde: 2002. Web oficial: https://www.infobae.com (el dominio infobae.com)."
+    }
+  ],
+  "failures": [
+    "fact checks: XML syntax error on line 1: unexpected EOF"
+  ]
+}

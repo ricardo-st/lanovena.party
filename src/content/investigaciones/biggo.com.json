@@ -1,0 +1,45 @@
+{
+  "domain": "biggo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E4 confirma en Wikidata que BigGo es un sitio de comparación de precios con web oficial en biggo.com, lo que valida la identidad del dominio. Sin embargo, no es un medio informativo ni periodístico: es una herramienta comercial de comparación de precios (E2, E3). No hay pruebas externas de verificadores (E5), y aunque Wikidata lo describe, su función es agregadora/comercial, no editorial. Al no ser un medio de comunicación propiamente dicho, se clasifica como agregador y se marca para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/biggo.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-05-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://biggo.com/",
+      "own": true,
+      "text": "título: BigGo - Price Smart Search Engine; og:site_name: BigGo; descripción: BigGo - We search everything with a price tag"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://biggo.com/official/aboutus",
+      "own": true,
+      "text": "US ‌ ‌ ‌ US Home Shopping Assistant Product Comparison All Stores Download BigGo APP Install BigGo Shopping Assistant About Us Contact Us User Terms Disclaimer \u0026 Privacy Support Center © 2026 BigGo Shop with confidence! Shop with I want to find the lowest price I want to be a Business Partner Our Mission To help users know all available options with best price/promotions in one glance. Start your shopping journey and save money with BigGo. How could BigGo help you? BigGo’s Users Find the Lowest Price Online BigGo provides the best and highest quality products with the lowest price from a variety of stores online than anyone else. Compare prices with us before shopping. High-quality Experiences With our smart search engine, you could find the right product with the most accurate price and m…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q97582246",
+      "own": false,
+      "text": "BigGo: price comparison website. Es: sitio de comparación de precios. País: República de China. Web oficial: https://biggo.com/ (el dominio biggo.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22biggo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

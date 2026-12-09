@@ -1,0 +1,38 @@
+{
+  "domain": "thequantuminsider.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/thequantuminsider.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-02-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://thequantuminsider.com/",
+      "own": true,
+      "text": "título: The Quantum Insider: Quantum News \u0026 Market Intelligence; og:site_name: The Quantum Insider; descripción: Follow the entire quantum economy in one place: quantum computing news, company and funding data, and expert advisory trusted by 200+ clients."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://thequantuminsider.com/about/",
+      "own": true,
+      "text": "Skip to content Monday · December 7, 2026 Newsletters Resonance network: AI Insider Space Insider Search Intelligence platform Search News Intelligence Advisory Marketing Data About Hub Jobs Intelligence platform Search Search About The Quantum Insider The World’s Premier Quantum Intelligence Platform TQI is the leading source for quantum technology news, data, market intelligence, and strategic analysis for the global quantum ecosystem — covering computing, networking, and sensing. Explore Intelligence Platform Advisory Services Trusted by: 7 + Years of Continuous Coverage 2,300 + Companies Tracked Globally 200 + Global Enterprise Clients Our Mission Bringing clarity to the quantum era We exist to bring clarity to one of the most consequential and complex technology transitions of this ce…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22thequantuminsider.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,33 @@
+{
+  "domain": "gobernarte.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que Gobernarte es en realidad una consultora de estrategia política (cabildeo, campañas electorales, comunicación), no un medio de comunicación tradicional. E1 confirma que ofrece 'encuestas, análisis, revista digital y soluciones políticas'. No hay prueba externa (Wikipedia, Wikidata, verificadores) — E3 no arroja resultados y RDAP falla. Sin propietario identificado con nombre legal ni redacción periodística clara, y al ser una empresa de consultoría política que se presenta como medio, la fuente pierde neutralidad editorial. Las pruebas no permiten aprobarlo; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://gobernarte.com.mx/",
+      "own": true,
+      "text": "título: Inicio - Gobernarte | Encuestas; og:site_name: Gobernarte | Encuestas; descripción: GOBERNARTE Estrategia, datos y contenido que influyen Encuestas, análisis, revista digital y soluciones políticas con método y resultado. Odiseo IAInteligencia aplicada a…"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gobernarte.com.mx/nosotros/",
+      "own": true,
+      "text": "Saltar al contenido info@gobernarte.com.mx +52 1 56 5087 9870 Inicio Soluciones Nosotros Quiénes somos Resultados Odiseo IA Análisis Encuestas México Argentina Colombia Guatemala Revista Agendar conversación Inicio Soluciones Nosotros Quiénes somos Resultados Odiseo IA Análisis Encuestas México Argentina Colombia Guatemala Revista Agendar conversación Inicio / Nosotros Nosotros Poder, estrategia y datos Somos la fuerza que impulsa el liderazgo político con método, tecnología propia y resultados medibles. Bienvenido a GobernArte Poder, estrategia y datos Transformamos gobiernos, ganamos elecciones e influimos en decisiones con impacto social positivo. Agendar conversación 01 ¿Quiénes somos? Somos la fuerza que impulsa el liderazgo político articulando poder, estrategia y datos para transfor…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gobernarte.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

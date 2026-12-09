@@ -1,0 +1,47 @@
+{
+  "domain": "elconfidencial.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elconfidencial.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-09-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elconfidencial.com/",
+      "own": true,
+      "text": "título: El Confidencial - El diario de los lectores influyentes; og:site_name: El Confidencial; descripción: El confidencial - El diario de los lectores influyentes. Encuentra todas las noticias al minuto: España, Europa, Mundo, Economía, Cultura, Ecología y la mejor opinión"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Confidencial",
+      "own": false,
+      "text": "El Confidencial. periódico digital español. El Confidencial es un diario digital español de información general fundado en 2001 y especializado en noticias económicas, financieras y de actualidad política. De carácter conservador, está orientado hacia un público profesional de mediana edad, y se financia sobre todo mediante publicidad, suscripciones, eventos y contenido de marca."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5821545",
+      "own": false,
+      "text": "El Confidencial: periódico digital español. Es: diario. País: España. Desde: 2001. Web oficial: https://www.elconfidencial.com (el dominio elconfidencial.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elconfidencial.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Guerra sucia en el día de reflexión: la izquierda mueve en chats un artículo 'fake' de 'Le Monde' que le da vencedora - El Confidencial (El Confidencial) | 'Le Monde' denuncia la usurpación de su marca para difundir una encuesta falsa que da la victoria a Sánchez - El Confidencial (El Confidencial) | El 29-N y la supresión del falso 'relato' de la amnistía - El Confidencial (El Confidencial) | Seguridad Nacional detecta campañas de desinformación para radicalizar a Policía, Ejército y Guardia Civil - El Confidencial (El Confidencial) | Anatomía de un bulo: este es el camino que recorren las 'fake news' hasta llegar a tu móvil - El Confidencial (El Confidencial)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

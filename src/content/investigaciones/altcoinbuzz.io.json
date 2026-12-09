@@ -1,0 +1,33 @@
+{
+  "domain": "altcoinbuzz.io",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "La propia web (E1, E2) presenta a Altcoin Buzz como medio independiente de criptomonedas con autores identificados y secciones editoriales, lo que sugiere una redacción real. Sin embargo, no hay ninguna prueba externa: Google News no devuelve resultados (E3), no hay ficha en Wikipedia o Wikidata, y el RDAP falla (404). No se puede verificar propietario ni trayectoria. Al faltar pruebas externas confirmatorias y con dudas razonables sobre su estructura editorial, la decisión es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.altcoinbuzz.io/",
+      "own": true,
+      "text": "título: Crypto News, Research \u0026 Technical Analysis | Altcoin Buzz; og:site_name: Altcoin Buzz; descripción: Independent crypto news, research and technical analysis on Bitcoin, Ethereum and altcoins, with live prices and market data, for 600,000+ readers."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.altcoinbuzz.io/espresso-quantum-safe-bitcoin-spend-fees",
+      "own": true,
+      "text": "Skip to content Neutral 50 Markets Altcoin Buzz News Research Analysis Markets Videos Topics Search ⌘K Subscribe Bitcoin Ethereum Altcoins DeFi RWA AI Memecoins Regulation Daily Call New Markets New Crypto News Crypto News Bitcoin BTC Technology Espresso's Quantum-Safe Bitcoin Spends Cost About $2 on Mainnet Espresso's quantum-safe bitcoin spend was mined in block 978,456 for about $2 in fees, with any node able to relay it. Its code remains unaudited research. By Saloni Rathi Senior Editor Dec 9, 2026 3 min read Espresso Systems' quantum-safe bitcoin spend went through Bitcoin's ordinary network and was mined in block 978,456 for about $2 in fees, a payment Espresso says any node could relay rather than a miner taking it by private arrangement. Espresso calls it the first quantum-safe tra…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22altcoinbuzz.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

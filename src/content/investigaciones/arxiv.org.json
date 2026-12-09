@@ -1,0 +1,47 @@
+{
+  "domain": "arxiv.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/arxiv.org",
+      "own": false,
+      "text": "Dominio registrado el 1998-12-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://arxiv.org/",
+      "own": true,
+      "text": "título: arXiv.org e-Print archive"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://info.arxiv.org/about/donate.html",
+      "own": true,
+      "text": "Skip to content arXiv info Give to arXiv Initializing search GitHub arXiv info GitHub Home About About Who we are Governance Governance Board of Directors Operational Guidelines arXiv Advisory Board Science Advisory Council Editorial Advisory Council Institutions Advisory Council Membership Funding Reports Accessibility arXiv Blog Help Help Submit an Article Submit an Article Submit TeX/LaTeX Submit a PDF Legacy Submission System FAQ Status Information Ancillary Files (data, code, images) Availability of submissions Category cross listing Endorsement Adding Journal Reference and DOI Licenses Metadata for Required and Optional Fields Submit a new version of a work Oversized Submissions Submit a Paper List for Conference Proceedings Creating tar and zip Files for Upload What is TeX Proxy / T…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/ArXiv",
+      "own": false,
+      "text": "ArXiv. base de datos y archivo bibliográfico. arXiv es un archivo en línea para las prepublicaciones de artículos científicos en el campo de las matemáticas, física, ciencias de la computación y biología cuantitativa. En muchos campos de las matemáticas y la física, casi todos los artículos científicos se colocan en arXiv. A fecha 27 de julio de 2010, arXiv.org contenía más de 617 767 imprimibles, lo que supone que miles de ellos son añadidos cada mes."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22arxiv.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Tracking mensual sobre confianza en el periodismo, credibilidad, desinformación y transparencia editorial - Laboratorio de Periodismo Luca de Tena (Laboratorio de Periodismo Luca de Tena) | La regla de los 3 segundos antes de compartir - Ecuador Chequea (Ecuador Chequea) | Falsa polémica por la demostración informática de la existencia de Dios con un ‘teorema’ de Gödel - SINC (SINC) | La anomalía de los mesones B en la revista Nature - La Ciencia de la Mula Francis (La Ciencia de la Mula Francis) | VENTAJAS Y RIESGOS DE LAS REDES GENERATIVAS ANTAGÓNICAS - Vértigo Político (Vértigo Político)"
+    }
+  ],
+  "failures": [
+    "Wikidata Q118398: unexpected end of JSON input"
+  ]
+}

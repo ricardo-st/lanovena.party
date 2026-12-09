@@ -1,0 +1,47 @@
+{
+  "domain": "elpais.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elpais.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-03-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elpais.com/",
+      "own": true,
+      "text": "título: EL PAÍS: el periódico global; og:site_name: El País; descripción: Noticias de última hora sobre la actualidad en España y el mundo: política, economía, deportes, cultura, sociedad, tecnología, gente, opinión, viajes, moda, televisión, los blogs y las firmas de EL PAÍS. Además especiales, vídeos, fotos, audios, gráficos, entrevistas, promociones y todos los servicios de EL PAÍS."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Pa%C3%ADs",
+      "own": false,
+      "text": "El País. periódico español fundado en 1976, con sede social y redacción central en Madrid, España. El País es un periódico español fundado en 1976. Se redacta y publica en español, y algunos contenidos en catalán y en inglés. Tiene su sede social y redacción central en Madrid, y cuenta con delegaciones en Barcelona, Valencia, Bruselas o Washington D. C. Su redacción en Ciudad de México edita la edición de El País América y El País México. También cuenta con ediciones en Argentina, Chile y Colombia. La redacción de El País está compuesta por 400 periodistas y cuenta con corresponsales por todo el mundo. Desde 2024 edita El País US, una edición dirigida a la comunidad latina en Estados Unidos."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q50009",
+      "own": false,
+      "text": "El País: periódico español fundado en 1976, con sede social y redacción central en Madrid, España. Es: diario. Propietario: Grupo Prisa, Liberty Acquisition Holdings. País: España. Desde: 1976. Web oficial: http://www.elpais.com/ (el dominio elpais.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elpais.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Un bulo, ocho horas desconectado y una familia angustiada: así intentan callar a la prensa en Argentina - EL PAÍS (EL PAÍS) | Casi un 80% del contenido nutricional en redes sociales es desinformación: ¿cómo podemos identificarlo? - EL PAÍS (EL PAÍS) | La Fiscalía del Supremo pide archivar la querella por falso testimonio contra Mazón: “Las posibles faltas a la verdad no tendrían entidad penal” - EL PAÍS (EL PAÍS) | Más de un 80% de la información nutricional que vemos en redes es desinformación: cómo diferenciar un profesional de un ‘influencer’ - EL PAÍS (EL PAÍS) | Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso - EL PAÍS (EL PAÍS)"
+    }
+  ],
+  "failures": [
+    "legal page: HTTP 403"
+  ]
+}

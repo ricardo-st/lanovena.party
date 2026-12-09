@@ -1,0 +1,45 @@
+{
+  "domain": "phoronix.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/phoronix.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-06-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.phoronix.com/",
+      "own": true,
+      "text": "título: Linux Hardware Reviews \u0026 Performance Benchmarks, Open-Source News - Phoronix; descripción: Phoronix is the leading technology website for Linux hardware reviews, open-source news, Linux benchmarks, open-source benchmarks, and computer hardware performance tests."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.phoronix.com/news/Vino-Driver-Redacted-Back",
+      "own": true,
+      "text": "Articles \u0026 Reviews News Archive Forums Premium Ad-Free Contact Popular Categories Close Articles \u0026 Reviews News Archive Forums Premium Contact Categories Computers Display Drivers Graphics Cards Linux Gaming Memory Motherboards Processors Software Storage Operating Systems Peripherals Open-Source Developer Stands Up Against Synaptics Legal Threats For DisplayLink Driver Written by Michael Larabel in Hardware on 5 December 2026 at 03:36 PM EST. 54 Comments Debuting earlier this year was an open-source, reverse-engineered and AI-assisted Rust driver for modern DisplayLink hardware . This \"Vino\" driver was intended to be an open-source kernel driver for modern DisplayLink USB docks with hopes of eventually going to the mainline kernel. But Synaptics ultimately issued legal threats to take the…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4046864",
+      "own": false,
+      "text": ": Linux news website. Es: sitio web de noticias. Desde: 2004. Web oficial: https://www.phoronix.com/ (el dominio phoronix.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22phoronix.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

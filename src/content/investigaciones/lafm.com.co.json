@@ -1,0 +1,41 @@
+{
+  "domain": "lafm.com.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen La FM como una emisora de radio colombiana, propiedad de RCN Radio, activa desde 1996, con web oficial en lafm.com.co. Los resultados de verificadores (E4) no señalan al medio por desinformación; los titulares aparecen como ejemplos de verificación de hechos ajenos. Se trata de una cadena de radio reconocida con propietario identificado externamente. Cumple los criterios de aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lafm.com.co/",
+      "own": true,
+      "text": "título: Principales noticias de Colombia y el mundo | La FM; og:site_name: La FM; descripción: Entérate de las noticias de Colombia y el mundo al instante. Información de última hora, verificada, análisis y opinión. Mantente bien informado cada día."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_FM",
+      "own": false,
+      "text": "La FM. emisora propiedad de RCN Radio. La FM es una cadena de radio colombiana de programación hablada, propiedad de RCN Radio."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2840179",
+      "own": false,
+      "text": "La FM: emisora propiedad de RCN Radio. Es: emisora de radio. Propietario: RCN Radio. País: Colombia. Desde: 1996. Web oficial: http://www.lafm.com.co/ (el dominio lafm.com.co)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lafm.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Otro título falso? Estrada presentó diploma de un pregrado que no existe en la Universidad de Antioquia - La FM (La FM) | Denuncian a la congresista Verónica Estrada ante la Corte Suprema y la Procuraduría por escándalo de título falso - La FM (La FM) | ¿Quién es Claudia Romero Nader, la representante del Pacto Histórico denunciada por presunto título falso? - La FM (La FM) | Supuesto apagón mundial: A qué se debe el rumor, de dónde surgió y qué es lo realmente ocurrirá - La FM (La FM) | Claudia Romero niega diploma de la Javeriana y dice que es falso - La FM (La FM)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

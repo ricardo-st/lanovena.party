@@ -1,0 +1,52 @@
+{
+  "domain": "quantinuum.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/quantinuum.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-12-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.quantinuum.com/",
+      "own": true,
+      "text": "título: Quantinuum | Accelerating Quantum Computing; descripción: Our trapped ion quantum computers and software solutions are the highest performing in the industry, enabling our users to solve industry's most complex problems."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.quantinuum.com/company/about",
+      "own": true,
+      "text": "Products \u0026 Solutions Quantum Computers Quantinuum Systems Discover the world’s highest performing quantum computers Helios Our Hardware-as-a-Service provides access on-premise, in the cloud, or both System Model H2 Our second-generation quantum computer with a racetrack architecture System Model H1 Our first-generation quantum computer with a linear architecture Roadmaps Explore our accelerated roadmaps aimed at advancing commercial quantum computing Nexus developer platform Nexus Developer Platform Create hybrid quantum-classical applications that scale to fault tolerance and beyond, all on one platform Nexus Console Run jobs on Quantinuum hardware and emulators from the cloud Guppy Toolkit Guppy Selene TKET Guppy FT Guppy Algorithms Hybrid Workflows Applications InQuanto Accelerate quant…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Quantinuum",
+      "own": false,
+      "text": "Quantinuum. Computing company founded in 2014. Quantinuum Inc. is a quantum computing company formed by the merger of Cambridge Quantum and Honeywell Quantum Solutions. The company's H-Series trapped-ion quantum computers set the highest quantum volume to date of 33,554,432 in September 2025. This architecture supports all-to-all qubit connectivity, allowing entangled states to be created between all qubits, and enables a high fidelity of quantum states."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111444392",
+      "own": false,
+      "text": "Quantinuum: quantum computing company spun off from Honeywell. Es: negocio. País: Estados Unidos. Desde: 2021. Web oficial: https://www.quantinuum.com/ (el dominio quantinuum.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22quantinuum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

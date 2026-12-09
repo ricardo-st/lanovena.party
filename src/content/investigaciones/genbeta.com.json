@@ -1,0 +1,38 @@
+{
+  "domain": "genbeta.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El modelo volvió a revisar el medio y su veredicto actual no coincide con el de la ficha. La ficha manda hasta que una persona la revise.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/genbeta.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-04-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.genbeta.com/",
+      "own": true,
+      "text": "título: Genbeta: noticias y actualidad para tu día a día; descripción: Noticias y actualidad en España y el mundo: política, economía, trabajo, sociedad, tecnología, ciencia y cultura. Qué pasa y cómo te afecta."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.genbeta.com/quienes-somos",
+      "own": true,
+      "text": "Webedia Genbeta Menú Nuevo ACTUALIDAD INTELIGENCIA ARTIFICIAL LABORAL ESPAÑA Twitter Flipboard Facebook Telegram Quiénes somos Genbeta es el medio de noticias de Webedia que cuenta la actualidad desde una pregunta sencilla: qué ha pasado y qué cambia para ti. Cubrimos política, economía, sociedad, trabajo, tecnología, ciencia, salud y cultura con el mismo cuidado con el que pasamos 20 años explicando internet, el software y la inteligencia artificial. Nacimos en 2005 como una web de software y, como el software, nunca hemos dejado de actualizarnos. En 2026 empezamos la nueva etapa pensada para la generación beta, la que crece en un mundo donde la tecnología lo atraviesa todo. Contacta con nosotros Editores Colaboradores ↓ César Muela Subdirector de Webedia Tecnología. En Genbeta desde Subd…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22genbeta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Seis meses de prisión y una multa superior a 1.000 euros por presentar en el trabajo un parte de baja médico falso - Genbeta (Genbeta) | Cristina Bayés, consultora e ingeniera industrial: \"Decir que dejar la calefacción constantemente encendida sirve para ahorrar es falso\" - Genbeta (Genbeta) | Los hoax o bulos de Internet son los virus sociales de nuestra era. Así podemos detectarlos - Genbeta (Genbeta) | Qué fue de SoftRAM 95, la mayor estafa de software para Windows de la historia - Genbeta (Genbeta) | Ha llegado el día: la portada de El Mundo lleva una imagen creada con inteligencia artificial que parece real. El debate está servido - Genbeta (Genbeta)"
+    }
+  ],
+  "failures": []
+}

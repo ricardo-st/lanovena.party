@@ -1,0 +1,33 @@
+{
+  "domain": "elcongresista.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido obtener información del registro RDAP (HTTP 404), lo que impide verificar la antigüedad o titularidad del dominio. La página de 'quiénes somos' (E2) no identifica propietario ni equipo editorial concreto, solo ofrece una navegación genérica con secciones como Nacional, Política, Editorial y Estados. E3 muestra que aparece en Google News con titulares sobre política mexicana, pero sin verificación externa alguna (Wikipedia, Wikidata, verificadores de hecho). El contenido visible en E2 incluye secciones tipo SEO ('Resultados Tris', 'Hoy No Circula', 'Clima en CDMX hoy') que son típicas de granjas de contenido o sitios de agregación. Sin pruebas externas que avalen su fiabilidad ni identificación de responsable editorial, y ante las señales de posible granja de contenido, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elcongresista.mx/",
+      "own": true,
+      "text": "título: El Congresista — Noticias de política, Congreso y estados de México; og:site_name: El Congresista; descripción: Últimas noticias de política nacional, el Congreso de la Unión y los estados de México. Cobertura diaria de El Congresista."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elcongresista.mx/sobre-nosotros",
+      "own": true,
+      "text": "Saltar al contenido Contacto Nacional Política CDMX Nuevo León Jalisco Editorial Opinión Únete a nuestro Telegram Secciones Nacional Política Editorial Estados Cómo funciona México Guías Frente frío en México Clima en CDMX hoy Tenencia EdoMex Hoy No Circula Pensión Bienestar Becas Benito Juárez Resultados Tris Resultados Melate Resultados Chispazo Sobre nosotros Quiénes somos Estándares editoriales Contacto Anúnciate RSS Legal Aviso de privacidad Términos y condiciones Política de cookies © 2026 El Congresista. Todos los derechos reservados."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcongresista.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La embajada de Francia revela que en México, 66% consulta noticias en redes. Realizan foro sobre desinformación. - El Congresista (El Congresista) | Instagram limitará los audios, imágenes y videos generados con IA que no tengan la etiqueta 'Creado con IA'. - El Congresista (El Congresista) | Claudia Sheinbaum reactiva críticas hacia la FIL de Guadalajara - El Congresista (El Congresista) | Redes sociales transforman la política y generan confusión ciudadana - El Congresista (El Congresista) | Jorge Álvarez Máynez niega romance con exalcaldesa de Valle de Bravo y asegura no conocer su domicilio. - El Congresista (El Congresista)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

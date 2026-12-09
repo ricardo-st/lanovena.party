@@ -168,6 +168,37 @@ const medios = defineCollection({
   }),
 });
 
+// Investigación detrás de una ficha: pruebas, fallos y razonamiento. La escribe Publish en
+// src/content/investigaciones/DOMINIO.json junto a la ficha. Es opcional: no todas las fichas la tienen.
+const investigaciones = defineCollection({
+  loader: glob({
+    pattern: '*.json',
+    base: './src/content/investigaciones',
+    generateId: ({ data }) => String(data.domain),
+  }),
+  schema: z.object({
+    domain: z.string(),
+    status: z.enum(outletStatuses),
+    vettedAt: z.coerce.date(),
+    vettedBy: z.enum(['config', 'modelo', 'humano']),
+    // 3 a 6 frases que sopesan las pruebas por id (E1, E2...) y terminan con el veredicto.
+    reasoning: z.string().default(''),
+    evidence: z
+      .array(
+        z.object({
+          id: z.string(),
+          label: z.string(),
+          url: z.string().url().optional(),
+          // El propio medio lo dice de sí mismo.
+          own: z.boolean().default(false),
+          text: z.string().default(''),
+        }),
+      )
+      .default([]),
+    failures: z.array(z.string()).default([]),
+  }),
+});
+
 // Cómo se hizo un briefing: lo escribe Publish en src/content/analisis/DAY.json.
 const stance = z.enum(['confirma', 'matiza', 'contradice', 'no-aborda']).or(z.string());
 
@@ -245,4 +276,4 @@ const analisis = defineCollection({
   }),
 });
 
-export const collections = { briefings, topics, medios, analisis };
+export const collections = { briefings, topics, medios, investigaciones, analisis };

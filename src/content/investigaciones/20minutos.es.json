@@ -1,0 +1,47 @@
+{
+  "domain": "20minutos.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.20minutos.es/",
+      "own": true,
+      "text": "título: 20minutos.es | Diario abierto | Última hora, local, España y el mundo; og:site_name: www.20minutos.es - Últimas Noticia; descripción: Diario de información general y local más leído de España, consulta las noticias de última hora de España, internacional, local, deportes en 20minutos"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.20minutos.es/estaticos/aviso-legal-condiciones-generales-servicio.html",
+      "own": true,
+      "text": "20minutos Ediciones ESPAÑA CATALUÑA MADRID Valencia Andalucía Iniciar sesión Área Ciudadano20 Mis datos Mis noticias Mi actividad Salir Iniciar sesión EDICIONES Madrid Barcelona Valencia Andalucía / Sevilla 20MINUTOS EN PAPEL Lee y descarga el periódico secciones Nacional Internacional La Información Económica Opinión Gente Televisión Deportes Cultura Cine y Series Ciencia Capaces Animaleros Gonzoo Mi Bolsillo Salud Gastronomía Tecnología Viajes Motor Blogs newsletters Última hora 20AM Versión impresa Mi bolsillo Otras newsletters servicios Eventos Sorteos Horóscopo Minijuegos 20deCompras Pasatiempos Juegos 20m Temas del día Operación salida tráfico directo Recuento voto CERA Sorteo Copa Rey directo Page Warren Buffett Mapa del voto en España Tezanos Karla Sofía Gascón Puigdemont Amaia Mon…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/20_Minutos",
+      "own": false,
+      "text": "20 Minutos. periódico digital español. 20 Minutos es un periódico español de información general y distribución gratuita que se publica de lunes a viernes."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2077548",
+      "own": false,
+      "text": "20 minutos: periódico digital español. Es: publicación periódica, periódico en línea. Propietario: Heraldo de Aragón. Desde: 2000. Web oficial: https://www.20minutos.es/ (el dominio 20minutos.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%2220minutos.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que este vídeo muestre una supuesta deportación de migrantes de Ceuta a Marruecos tras las elecciones del 29N: se grabó en septiembre de 2026 - 20 Minutos (20 Minutos) | Van Damme solo permite que un actor lo mate: \"¿Bruce Willis? Ni Schwarzenegger es lo suficientemente bueno para mí\" - 20 Minutos (20 Minutos) | Rifirrafe en el Parlamento andaluz tras decir María Márquez que \"a Juanma Moreno le cabe el Titanic doblado\": el PP critica su \"grosería\" - 20 Minutos (20 Minutos) | Es falso que se haya ha producido una \"agresión homófoba frente a la sede de Vox en Madrid la noche electoral\" del 29N - 20 Minutos (20 Minutos) | Un año de cárcel para un acusado del bulo del 'caso Bar España' por calumniar a la jueza titular de Castellón que instruyó la causa - 20 Minutos (20 Minutos)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

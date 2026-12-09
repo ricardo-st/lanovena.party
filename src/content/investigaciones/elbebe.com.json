@@ -1,0 +1,33 @@
+{
+  "domain": "elbebe.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad notable (E1) y aparece en Google News con contenido propio (E3), lo que sugiere una web activa. Sin embargo, la página principal (E2) se describe como guía sobre embarazo y bebés, sin carácter periodístico claro. No se ha encontrado página legal ni información sobre propietario o redacción. Tampoco hay pruebas externas de Wikipedia, Wikidata o verificadores que confirmen su condición editorial. La falta de resultados en verificadores no prueba fiabilidad. Sin criterio editorial identificable y sin pruebas externas suficientes, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elbebe.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-02-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elbebe.com/",
+      "own": true,
+      "text": "título: Embarazo, bebés y niños: Guía completa hasta los 11 años | Elbebe.com; og:site_name: Elbebe.com; descripción: La web más completa sobre la emocionante aventura del embarazo, el parto y el desarrollo de tu bebé desde que nace hasta la preadolescencia."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elbebe.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Entrevista a Raquel Sánchez Silva, Tengo los óvulos contados - Elbebe.com (Elbebe.com)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

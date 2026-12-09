@@ -1,0 +1,47 @@
+{
+  "domain": "telemadrid.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.telemadrid.es/",
+      "own": true,
+      "text": "título: Noticias, programas y directos - Telemadrid.es/Radio Televisión Madrid; og:site_name: Telemadrid; descripción: Toda la actualidad al instante: noticias, deportes, programas, vídeos, fotos...Infórmate de lo que sucede en Madrid, España y el mundo en Telemadrid.es."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.telemadrid.es/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido Temas Destacados DIRECTO TLMad+ DIRECTOS Telemadrid La Otra Internacional Onda Madrid Rejilla TV NOTICIAS Madrid Nacional Cultura Sociedad Economía Internacional Deportes Telenoticias Especiales Informativos TELEVISIÓN Programas Cómo ver TLMad ONDA MADRID Archivo Radio RTVM Contacta Sala de prensa Publicidad Atención al espectador Aviso Legal Política de privacidad DIRECTO Corporativo AVISO LEGAL Este portal tiene por finalidad ofrecer información corporativa, de servicios y sobre la programación de televisión y radio difundida por las emisoras de titularidad de RADIO TELEVISIÓN MADRID, S.A. , así como el acceso a noticias y contenidos online, que hayan sido o no generados especialmente para la red. La estructura del presente aviso legal está reflejada en el siguiente í…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Telemadrid",
+      "own": false,
+      "text": "Telemadrid. canal de televisión autonómico de la Comunidad de Madrid. Telemadrid es un canal de televisión español de ámbito autonómico que emite en la Comunidad de Madrid. Pertenece a la radiodifusora pública Radio Televisión Madrid (RTVM) y forma parte de la FORTA. Se trata del quinto canal autonómico instaurado en España, y del tercero más antiguo en la provincia madrileña después de La 1 y La 2."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6456761",
+      "own": false,
+      "text": "Radio Televisión Madrid: empresa pública de radiodifusión de la Comunidad de Madrid, España. Es: empresa pública. Propietario: Gobierno de la Comunidad de Madrid. País: España. Desde: 1984. Web oficial: https://www.telemadrid.es/ (el dominio telemadrid.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telemadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desalojada puntualmente la Puerta del Sol por un falso aviso de bomba - Telemadrid (Telemadrid) | Desinformación: Cómo sé si es verdad - Telemadrid (Telemadrid) | Los usuarios de la línea 3 de Cercanías denuncian desconcierto y desinformación por los cambios en el servicio - Telemadrid (Telemadrid) | El misterio del payaso de Rivas: un bulo generado con IA - Telemadrid (Telemadrid) | Piden juicio ordinario para Óscar López por el mensaje de la bomba lapa de un excapitan de la UCO - Telemadrid (Telemadrid)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

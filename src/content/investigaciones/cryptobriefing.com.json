@@ -1,0 +1,38 @@
+{
+  "domain": "cryptobriefing.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Crypto Briefing se presenta como publicación digital sobre criptomonedas desde 2017 (E2, E3), con dominio registrado en esa fecha (E1). Sin embargo, no hay ninguna prueba externa: no aparece en Wikipedia ni Wikidata, y los verificadores no arrojan resultados (E4). No se identifica propietario ni redacción. La ausencia de verificaciones externas es relevante para un medio de nicho financiero/cripto donde la fiabilidad editorial importa. Sin pruebas suficientes para aprobar, pero tampoco señales claras de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cryptobriefing.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-08-31."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cryptobriefing.com/",
+      "own": true,
+      "text": "título: Crypto Briefing: Bitcoin, crypto, AI, tech and live prices; og:site_name: Crypto Briefing; descripción: Crypto, AI and tech news for people who invest. Bitcoin, Ethereum, stocks, live prices and research since 2017."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cryptobriefing.com/about/",
+      "own": true,
+      "text": "Skip to content Crypto Bitcoin Ethereum Altcoins DeFi Stablecoins Regulation Security Stocks Prediction markets AI Tech Data Newsletter System Light Dark Log in Create account Fear \u0026 Greed 5 Extreme Fear Crypto market $1.77T +0.7% 24h breadth 72 up 173 down Bitcoin $48,447 +1.5% Ethereum $1,443 −0.3% Solana $61 +0.9% XRP $0.800 +0.8% BNB $449 −0.2% Top gainers OPG $0.143 +15.8% ENA $0.103 +14.8% RLB $0.065 +13.9% Top losers STRK $0.044 −19.6% ALGO $0.094 −12.6% NES $0.118 −12.4% Stocks NVDA $130 −0.8% TSLA $365 −0.9% AAPL $354 +1.3% MSFT $477 +4% COIN $99 +0.1% Fear \u0026 Greed 5 Extreme Fear Crypto market $1.77T +0.7% 24h breadth 72 up 173 down Bitcoin $48,447 +1.5% Ethereum $1,443 −0.3% Solana $61 +0.9% XRP $0.800 +0.8% BNB $449 −0.2% Top gainers OPG $0.143 +15.8% ENA $0.103 +14.8% RLB $0.06…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cryptobriefing.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

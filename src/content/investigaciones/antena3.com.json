@@ -1,0 +1,52 @@
+{
+  "domain": "antena3.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Antena 3 como un canal de televisión generalista privado español, propiedad de Atresmedia, con web oficial en antena3.com. El aviso legal del propio medio (E3) confirma que la editorial es Atresmedia Corporación de Medios de Comunicación, S.A., con domicilio social en San Sebastián de los Reyes. Los resultados de verificadores (E6) no señalan desinformación repetida; las apariciones son artículos legítimos del medio sobre casos de estafa u otros hechos noticiosos. La combinación de prueba externa (Wikipedia/Wikidata) describiéndolo como cadena de televisión con propietario identificado cumple los criterios para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/antena3.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-12-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.antena3.com/",
+      "own": true,
+      "text": "título: Antena 3 - La Televisión Líder en España | Noticias, Programas y Series; og:site_name: Antena3; descripción: Descubre todo sobre Antena 3, el canal de televisión más visto en España. En nuestra web oficial, te damos la última hora con Antena 3 Noticias, donde encontrarás cobertura en tiempo real de los eventos más importantes a nivel nacional e internacional. Sumérgete en el mundo del entretenimiento con programas de éxito como El Hormiguero, Pasapalabra, El Desafío y La Voz. Además, no te pierdas nuestr…"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.antena3.com/series/tierra-lejana/acabo-matrimonio-alya-cihan-justicia-razon-boran-separa-legalmente_202612096b1918ae3ff32874f90f7dad.html",
+      "own": true,
+      "text": "Antena 3 En directo PROGRAMACIÓN TV Series Programas Noticias Series Sueños de Libertad Entre Tierras En Tierra Lejana El Secreto Todas las series de Antena3 Programas El Hormiguero La Voz La Mesa Cocina abierta de Karlos Arguiñano Pasapalabra Y ahora, Sonsoles Espejo Público La ruleta de la suerte Todos los programas de Antena 3 Noticias España Sociedad Deportes Mundo Economía Cultura Loterías Últimas noticias Verticales NovaMás Objetivo TV Centímetros Cúbicos Flooxer Now TecnoXplora Viajestic Diariomotor Hablando en plata Otros portales Atreseries laSexta Mega Neox Nova atresplayer Atresmedia Crea Lectura Hazte Eco Levanta la cabeza Ponle Freno Tolerancia cero Objetivo Bienestar Atresmedia Corporación Imperdibles Cristina Pedroche y Alberto Chicote Campanadas 2026-27 De lunes a viernes S…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Antena_3",
+      "own": false,
+      "text": "Antena 3. canal de televisión generalista privado español. Antena 3 es un canal de televisión español en abierto, propiedad de Atresmedia. Sus emisiones regulares comenzaron el 25 de enero de 1990, con un programa presentado por el periodista Miguel Ángel Nieto, que un mes antes había presentado el inicio de las emisiones en pruebas el 25 de diciembre de 1989, siendo el primer canal privado en emitir para toda España."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q571833",
+      "own": false,
+      "text": "Antena 3: canal de televisión generalista privado español. Es: emisora de televisión. Propietario: Atresmedia. País: España. Desde: 1989. Web oficial: https://www.antena3.com/ (el dominio antena3.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22antena3.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Guillermo Infantes, experto en redes sociales en Newtral, analiza la desinformación en campaña electoral - Antena 3 Noticias (Antena 3 Noticias) | Francisco, testigo del falso aviso de bomba en Sevilla: \"Se han metido 50 personas en mi bar por miedo\" - Antena 3 (Antena 3) | Begoña se reúne con el falso Javier Moreno, el supuesto novio de Beatriz: \"Ese niño no es hijo mío\" - Antena 3 (Antena 3) | Condenan a una madre por enviar fotos de su hija desnuda a un falso Cristiano Ronaldo - Antena 3 Noticias (Antena 3 Noticias) | La llamada de un falso párroco al Obispado de Ávila alerta de un intento de estafa por el incendio de Burgohondo - Antena 3 Noticias (Antena 3 Noticias)"
+    }
+  ],
+  "failures": []
+}

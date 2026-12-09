@@ -1,0 +1,47 @@
+{
+  "domain": "europapress.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.europapress.es/",
+      "own": true,
+      "text": "título: Europa Press | Agencia de noticias privada líder en España; og:site_name: Europa Press; descripción: Últimas noticias de hoy en España y el mundo, con información nacional, internacional y autonómica sobre política, sucesos, economía, sociedad, deportes, cultura, salud, ciencia y tecnología."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.europapress.es/avisolegal.html",
+      "own": true,
+      "text": "Nacional Autonomías Comunidades autónomas Andalucía Aragón Asturias Baleares Canarias Cantabria Castilla-La Mancha Castilla y León Catalunya Ceuta y Melilla C. Valenciana Euskadi Extremadura Galicia La Rioja Madrid Murcia Navarra Internacional Economía Deportes Sociedad Cultura Salud Comunicados Acceso abonados Newsletters Buscar Nacional Autonomías Andalucía Aragón Asturias Baleares Canarias Cantabria Castilla-La Mancha Castilla y León Catalunya Ceuta y Melilla C. Valenciana Euskadi Extremadura Galicia La Rioja Madrid Murcia Navarra Internacional Economía Deportes Sociedad Cultura Salud Comunicados Eventos Portada Nacional Internacional Economía Deportes Sociedad Cultura Salud Comunicados Eventos Autonomías Andalucía Aragón Asturias Baleares Canarias Cantabria Castilla-La Mancha Castilla…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Europa_Press",
+      "own": false,
+      "text": "Europa Press. Agencia de noticias española. Europa Press es una agencia de noticias privada española. Fue fundada en 1953 por Torcuato Luca de Tena Brunet y otras personalidades, alguna de las cuales alcanzaron altos cargos gubernamentales durante el segundo franquismo y en la Transición. En 1968 la propiedad de Europa Press pasa a manos del empresario Francisco Martín Fernández de Heredia, fallecido en 2011. El carácter familiar de la agencia se refuerza con la incorporación de Luis Martín Cabiedes, licenciado en Filosofía por la Universidad Complutense de Madrid en 1989, de Asís Martín Cabiedes en 1994 y de Rosario Martín Cabiedes en 2006."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3060712",
+      "own": false,
+      "text": "Europa Press: Agencia de noticias española. Es: agencia de noticias. País: España. Desde: 1953. Web oficial: http://www.europapress.es/ (el dominio europapress.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22europapress.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La desinformación también afecta a la misión de las ONG - Europa Press (Europa Press) | La Fiscalía del Tribunal Supremo pide el archivo de la querella contra Mazón por falso testimonio en el Congreso - Europa Press (Europa Press) | El Supremo confirma la condena a la pareja del falso 'príncipe de Hohenlohe' por una estafa piramidal en Mallorca - Europa Press (Europa Press) | Desalojada puntualmente la Puerta del Sol por un falso aviso de bomba - Europa Press (Europa Press) | Abascal tilda de \"intento de bulo\" el \"calladita\" de Feijóo a Colau: \"No la mandó a callar\" - Europa Press (Europa Press)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

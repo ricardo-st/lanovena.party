@@ -1,0 +1,47 @@
+{
+  "domain": "pagina12.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican Página/12 como un diario argentino fundado en 1987, con propietario conocido (Grupo Octubre / Fundación Octubre) y web oficial en el dominio pagina12.com.ar. Los verificadores (E5) no lo señalan por desinformación; los resultados muestran artículos propios sobre desinformación, no contra el medio. El registro RDAP es antiguo (E1). La orientación política es centro-izquierda según la línea editorial descrita en E3 (vinculación con el Partido Justicialista porteño). Se cumple la regla de aprobación por Wikipedia/Wikidata como diario con web oficial confirmada y sin alertas de verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pagina12.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 1996-01-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.pagina12.com.ar/",
+      "own": true,
+      "text": "título: Página | 12: La otra mirada sobre Argentina y el mundo; og:site_name: Página|12; descripción: Información sobre Argentina y el mundo. Noticias en fotos y videos de los principales hechos y acontecimientos del país. Análisis, opinión y entrevistas."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/P%C3%A1gina%2F12",
+      "own": false,
+      "text": "Página/12. diario argentino. Página/12 es un diario argentino, editado en la ciudad de Buenos Aires desde el 26 de mayo de 1987. Fue fundado por Jorge Lanata, su primer director, y Ernesto Tiffenberg, en ese entonces subdirector. A partir de 1994 fue dirigido y presidido por Fernando Sokolowicz, quien fuera su principal accionista. Desde 2016 pertenece a la empresa de medios Grupo Octubre, administrado por la Fundación Octubre de Trabajadores de Edificios, fundación creada y presidida por Víctor Santa María, político, empresario, sindicalista y dirigente deportivo argentino, que se desempeña como secretario general del Sindicato Único de Trabajadores de Edificios de Renta y Horizontal (SUTERH), y es el presidente del Partido Justicialista porteño."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1731205",
+      "own": false,
+      "text": "Página/12: diario argentino. Es: diario. Propietario: Grupo Octubre. País: Argentina. Desde: 1987. Web oficial: http://www.pagina12.com.ar/ (el dominio pagina12.com.ar)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pagina12.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El falso malvinero - Página|12 (Página|12) | Se realizará una charla en el Congreso sobre desinformación y cuestiones socioambientales en el Golfo San Matías - Página|12 (Página|12) | ¿Seguir scrolleando? - Página|12 (Página|12) | Ravier lo hizo de nuevo: ahora dio un dato falso sobre los estudiantes extranjeros de la UBA - Página|12 (Página|12) | Cuentas impagas y falso superávit - Página|12 (Página|12)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "domain": "scottaaronson.blog",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/scottaaronson.blog",
+      "own": false,
+      "text": "Dominio registrado el 2021-09-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://scottaaronson.blog/",
+      "own": true,
+      "text": "título: Shtetl-Optimized; og:site_name: Shtetl-Optimized; descripción: The Blog of Scott Aaronson"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://scottaaronson.blog/?p=10425",
+      "own": true,
+      "text": "Shtetl-Optimized The Blog of Scott Aaronson If you take nothing else from this blog: quantum computers won't solve hard problems instantly by just trying all solutions in parallel. Also, please read Zvi Mowshowitz's masterpiece on how to fix K-12 education! --\u003e « Now It Can Be Told Facts only » Two podcasts about the quasi-cryptocalypse! You see what I did with that title? It’s a “quasi” cryptocalypse both because Anthropic’s new quantum algorithm for low-rank module LWE runs in quasipolynomial time, and also because the huge constants as well as the need for a quantum computer make the cryptographic attack not immediately exploitable! Har har! I’m liking the podcast format more and more, as a place to develop my thoughts with hosts who will push back on them, but which doesn’t feel like a…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22scottaaronson.blog%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

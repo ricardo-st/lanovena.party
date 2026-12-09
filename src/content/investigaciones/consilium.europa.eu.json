@@ -1,0 +1,40 @@
+{
+  "domain": "consilium.europa.eu",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.consilium.europa.eu/",
+      "own": true,
+      "text": "título: Consilium; descripción: The European Council and the Council of the EU are the house of the member states. Find out how they influence life in the EU."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.consilium.europa.eu/en/about-site/cookies/",
+      "own": true,
+      "text": "Skip to content European Council Council of the European Union Search Open menu Search Search keywords Current language, EN BG български ES español CS čeština DA dansk DE Deutsch ET eesti EL Ελληνικά EN English FR français GA Gaeilge HR hrvatski IT italiano LV latviešu LT lietuvių HU magyar MT Malti NL Nederlands PL polski PT português RO română SK slovenčina SL slovenščina FI suomi SV svenska About the institutions The European Council António Costa, President of the European Council Members of the European Council European Council conclusions Discover more The Council of the EU What the Council does The Council presidency Council meetings explained Decision-making Search the Council preparatory bodies Discover more Eurogroup Kyriakos Pierrakakis, President of the Eurogroup How the Eurogr…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Consilium",
+      "own": false,
+      "text": "Consilium. página de desambiguación de Wikimedia. Consilium es una palabra latina que puede referirse a:En el ámbito de la Unión Europea, término para designar al Consejo de la Unión Europea. Consilium Aulicum, del Sacro Imperio Romano Germánico. Consilium plebis, una de las asambleas romanas. Consilium et auxilium, las obligaciones del vasallo a su señor en el feudalismo. Consilium de Emendanda Ecclesia, informe de 1536 solicitado por el papa Paulo III sobre los abusos en la Iglesia Consilium para el Cumplimiento de la Constitución de la Sagrada Liturgia, comité de la Curia Romana que desarrolla el Sacrosanctum Concilium, una constitución conciliar del Concilio Vaticano II. Consilium Place, un complejo de oficinas en Scarborough, Toronto, Canadá. Consilium principis, consejo creado por el…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22consilium.europa.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Amenazas híbridas de Rusia: la UE sanciona a dos entidades por actividades de manipulación de la información - Council, European Union (Council, European Union) | Guerra de Rusia contra Ucrania: sanciones de la UE - Council, European Union (Council, European Union) | Una Brújula Estratégica para la Seguridad y la Defensa - Council, European Union (Council, European Union) | Amenazas híbridas rusas: el Consejo sanciona a seis personas por actividades de manipulación informativa - Council, European Union (Council, European Union) | Sanciones de la UE contra Rusia: preguntas y respuestas - Council, European Union (Council, European Union)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

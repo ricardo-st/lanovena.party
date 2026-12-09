@@ -1,0 +1,33 @@
+{
+  "domain": "quantumzeitgeist.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "No se dispone de pruebas externas (Wikipedia, Wikidata ni verificadores) que corroboren la identidad del medio. Las pruebas E2 y E3 son declaraciones propias del sitio: se autodenomina publicación independiente sobre tecnología cuántica fundada en 2018, pero no se identifica propietario ni equipo editorial con nombres concretos. La fecha de registro RDAP (E1, 2019) es coherente con la fundación declarada pero no aporta verificación por sí sola. El fact-check no pudo realizarse (HTTP 429), lo que impide descartar problemas. Sin prueba externa alguna, no puedo aprobarlo; sin embargo, tampoco hay señales claras de granja de contenido o desinformación. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/quantumzeitgeist.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-07-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://quantumzeitgeist.com/",
+      "own": true,
+      "text": "título: Latest Quantum Computing News \u0026 Breakthroughs | Quantum Zeitgeist; og:site_name: Quantum Zeitgeist; descripción: Daily quantum computing news covering IBM, Google, IonQ, Quantinuum and 1000+ companies. Breakthroughs, funding rounds, and analysis, updated every day."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://quantumzeitgeist.com/about-us/",
+      "own": true,
+      "text": "Skip to content Independent quantum technology journalism The quantum industry, reported without compromise. Quantum Zeitgeist is an independent publication covering quantum computing, quantum networking and quantum security. Founded in 2018, we publish daily news, company analysis, market intelligence and long-form features for researchers, engineers, investors, policymakers and technology leaders worldwide. 2018 Founded 940+ Companies tracked 80+ Reader countries 18,000+ Articles published What We Cover How We Work Our Team Standards FAQ Work With Us Quantum Zeitgeist has had one goal since 2018: trusted, expert quantum technology news written by people who know the field. We are independent. We are free to read. And we are not going anywhere. What We Cover Quantum Zeitgeist covers the q…"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

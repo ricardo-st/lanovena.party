@@ -1,0 +1,47 @@
+{
+  "domain": "eldiario.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.eldiario.es/",
+      "own": true,
+      "text": "título: elDiario.es - Noticias de actualidad - Periodismo a pesar de todo; og:site_name: elDiario.es; descripción: Diario digital de noticias de actualidad sobre política y economía, análisis y blogs de opinión. Dirigido por Ignacio Escolar. Periodismo riguroso, independiente y honesto."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldiario.es/politica/policia-eleva-180-000-euros-financiacion-supuestamente-ilegal-campana-alvise-elecciones-europeas_1_13717752.html",
+      "own": true,
+      "text": "Hoy hablamos de... Rajoy Feijóo Alvise Borja Sanjuán Pérez Llorca Afd Alemania La bola negra Pensiones Ocasio-Cortez Audiencias TV Puente Hispania Semana Santa 2027 Pasatiempos Crucigrama Trivial actualidad Palabra del día Lotería de Navidad 2026 Seguir elDiario.es en Google Sudoku Lo más leído por los socios Feijóo está descubriendo que no ha ganado las elecciones Javier Pérez Royo Estupidez Elia Barceló Un procedimiento de pesadilla contra Pedro Sánchez Carlos López-Keller Dos atestados de la policía judicial implican a Rajoy en el caso Tándem sin que nadie proponga su imputación José Manuel Romero ¡Más madera! Bernardo Vergara Más artículos de Alberto Pozas @albert_poux El Supremo rechaza una nueva petición de Vox para imputar a Sánchez y el Gobierno por la crisis de Ceuta Alberto Pozas…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/ElDiario.es",
+      "own": false,
+      "text": "ElDiario.es. periódico digital español. elDiario.es es un medio de comunicación digital español, publicado en español y disponible desde el 18 de septiembre de 2012. Está dirigido por Ignacio Escolar, fundador y antiguo director de Público, y agrupa en su plantilla a antiguos redactores que formaron parte de este último hasta el cierre de su edición en papel. Es editado por Diario de Prensa Digital, S. L. Afirma que en 2024 tuvo unos ingresos de 15 518 183 euros y unos gastos de 13 986 706 euros, dejando un beneficio de 1 531 447 euros. elDiario.es publica cada tres meses una revista monográfica en papel titulada La revista de elDiario.es. El periódico fue creado por Ignacio Escolar. Su línea editorial ha sido definida como «volcada hacia la izquierda, en general orientada hacia una audien…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8774265",
+      "own": false,
+      "text": "El Diario.es: periódico digital español. Es: periódico en línea. País: España. Desde: 2012. Web oficial: https://www.eldiario.es/ (el dominio eldiario.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldiario.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La Fiscalía del Supremo pide el archivo de la querella por falso testimonio contra Mazón: sus mentiras no inducían \"a error\" - elDiario.es (elDiario.es) | Las mentiras de PP y Vox en el debate económico: de la inmigración al falso vaciado de las pensiones - elDiario.es (elDiario.es) | Todas las mentiras del debate a cuatro - elDiario.es (elDiario.es) | \"El bulo del voto por correo es miedo a perder\" y \"que Aznar esté tranquilo\": la entrevista a Pedro Sánchez, en frases - elDiario.es (elDiario.es) | Siete mitos comunes sobre la migración: breve manual contra la desinformación - elDiario.es (elDiario.es)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

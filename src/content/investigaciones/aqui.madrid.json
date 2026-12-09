@@ -1,0 +1,38 @@
+{
+  "domain": "aqui.madrid",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E3 muestra un equipo editorial identificado con nombres y roles (Rafael Jiménez como editor y director, más varios periodistas), lo cual es positivo. E4 confirma que Google News indexa sus artículos, señal de que existe como medio real. Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata o verificadores) que corrobore la fiabilidad del medio ni que identifique al propietario legal. La regla exige al menos una prueba externa para aprobar, y su ausencia impide el visto bueno. El veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/aqui.madrid",
+      "own": false,
+      "text": "Dominio registrado el 2019-12-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://aqui.madrid/",
+      "own": true,
+      "text": "título: Inicio – Aquí Madrid; og:site_name: Aquí Madrid; descripción: Medio de comunicación independiente, centrado en temas relativos a la Comunidad de Madrid, pero también con la mirada puesta en todo lo que ocurre en España y en el mundo. Nace con el único objetivo de ofrecer un periodismo de todos."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://aqui.madrid/quienes-somos/",
+      "own": true,
+      "text": "Facebook Instagram RSS X Youtube Registrarse Madrid España Mundo Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 2.7 C Madrid miércoles, diciembre 9, 2026 Registrarse / Unirse Quiénes somos Política editorial Contacto Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Madrid España Mundo Opinión Facebook Instagram RSS X Youtube Aquí Madrid Quiénes somos Conoce a los fundadores y al equipo de colaboradores.…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aqui.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sindicatos y asociaciones de prensa reclaman trabajo digno ante la precariedad del periodismo en España - Aquí Madrid (Aquí Madrid) | CCOO acusa al Gobierno de Díaz Ayuso de dejar Madrid en manos de la especulación urbanística - Aquí Madrid (Aquí Madrid) | Gobierno y plataformas revisarán trimestralmente la retirada de discursos de odio en redes - Aquí Madrid (Aquí Madrid) | Ley de servicios digitales: medidas de protección contra contenidos ilícitos y nocivos - Aquí Madrid (Aquí Madrid) | COVID-19: Madrid abre un teléfono gratuito para resolver dudas - Aquí Madrid (Aquí Madrid)"
+    }
+  ],
+  "failures": []
+}

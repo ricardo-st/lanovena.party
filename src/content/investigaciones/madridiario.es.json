@@ -1,0 +1,40 @@
+{
+  "domain": "madridiario.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Madridiario es un periódico digital español en línea desde 2000, con web oficial en este dominio. El aviso legal (E2) identifica como titular a MADRIDIARIO SL con CIF y domicilio social en Madrid. Los verificadores de Google News (E4) muestran titulares legítimos sin señalamientos por desinformación. La combinación de prueba externa (Wikidata) como medio de prensa identificado, propietario conocido y ausencia de problemas en verificadores permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.madridiario.es/",
+      "own": true,
+      "text": "título: Madridiario Noticias de Madrid, actualidad y últimas noticias de los municipios de la Comunidad de Madrid | Madridiario.es; descripción: Noticias de Madrid, información de última hora municipios, distritos. sucesos en Madrid, cultura y ocio en Madrid... | Madridiario.es"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madridiario.es/condiciones_uso.asp",
+      "own": true,
+      "text": "Auxiliares de conversación Huelga médicos Helicópteros 112 Tráfico regreso puente Pantallas acústicas Moraleja Rayo-Athletic Florentino Pérez Madrid Comunidad de Madrid Ayuntamiento de Madrid Distritos Arganzuela Barajas Carabanchel Centro Chamartín Chamberí Ciudad Lineal Fuencarral-El Pardo Hortaleza Latina Moncloa-Aravaca Moratalaz Puente de Vallecas Retiro Más distritos Municipios Alcalá de Henares Alcobendas Alcorcón Aranjuez Arganda del Rey Boadilla del Monte Colmenar Viejo Coslada Getafe Fuenlabrada Leganés Móstoles Pozuelo de Alarcón Collado Villalba Las Rozas de Madrid Majadahonda Manzanares el Real Parla Rivas Vaciamadrid San Fernando de Henares San Sebastián de los Reyes Torrejón de Ardoz Valdemoro Más municipios Social Sucesos Educacíon Transportes Politica Economía Deportes Med…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q61948838",
+      "own": false,
+      "text": "Madridiario: periódico digital. Es: periódico en línea. País: España. Desde: 2000. Web oficial: https://www.madridiario.es/ (el dominio madridiario.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridiario.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La caída de un falso techo en la Politécnica reaviva las críticas por la falta de financiación a las universidades públicas - Madridiario (Madridiario) | El Ateneo de Madrid acoge la IV Jornada contra la Desinformación - Madridiario (Madridiario) | Los jugadores del LIV Golf no podrán jugar el PGA Tour - Elperiodigolf (Elperiodigolf) | Un anuncio falso de un piso turístico en Menéndez Pelayo deja a decenas de viajeros con la maleta en la calle - Madridiario (Madridiario) | Detenido un falso abogado por acosar a nueve mujeres y enviarles mensajes obscenos - Madridiario (Madridiario)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "minutouno.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) describe Minutouno.com como un portal de noticias argentino fundado en 2006 y vendido al Grupo Indalo, con propietario e historia documentados. Wikidata (E4) lo clasifica como publicación periódica con web oficial en este dominio. Los verificadores (E5) muestran cobertura en Google News sin señalar problemas de fiabilidad. No hay pruebas de contenido falso repetido ni de granja de contenido. Cumple la regla de aprobación por Wikipedia/Wikidata como periódico digital con dominio coincidente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/minutouno.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-08-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.minutouno.com/",
+      "own": true,
+      "text": "título: Las últimas noticias de Argentina, espectáculos y deportes - minutouno; og:site_name: Minuto Uno; descripción: Las últimas noticias de Argentina, espectáculos y deportes - minutouno"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Minutouno.com",
+      "own": false,
+      "text": "Minutouno.com. MinutoUno.com o Minuto Uno también conocido como M1 es un portal de Internet argentino orientado a la publicación de noticias; incluye información de Espectáculos, Deportes, Tecnología entre otros. Fue fundado en octubre de 2006 por Carlos Miguens y Samuel \"Chiche\" Gelblung, y dirigido por este último hasta 2011 cuando lo vendió al Grupo Indalo. Sin embargo, Gelblung registró la marca el 21 de septiembre de 2006, e inició el trámite para transferir la marca de su propiedad a la de Desarrollos Electrónicos Informáticos S.A., el 27 de agosto de 2007 Según Alexa, es el 41.er sitio más visitado en Argentina. Es uno de los diarios en línea más visitados de Argentina."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21499733",
+      "own": false,
+      "text": "Minuto Uno: Argentine news portal. Es: publicación periódica. Desde: 2007. Web oficial: https://www.minutouno.com/ (el dominio minutouno.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22minutouno.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Asesor estrella de Javier Milei cayó en la trampa de una modelo hecha con IA y el caso llegó al New York Times - MinutoUno (MinutoUno) | Fake News: el video de Haaland apoyando a Argentina contra Inglaterra es falso por una razón inexpugnable - MinutoUno (MinutoUno) | Detuvieron a un profesor de guitarra acusado de grooming en Castelar: aseguran que usaba un perfil falso para contactar a menores - MinutoUno (MinutoUno) | Qué dijeron los principales medios de Ecuador sobre el debut en falso de Marcelo Gallardo - Minutouno (Minutouno) | Estafa virtual: una mujer perdió $9,5 millones tras intentar activar su tarjeta de crédito - MinutoUno (MinutoUno)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

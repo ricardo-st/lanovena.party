@@ -1,0 +1,41 @@
+{
+  "domain": "andaluciainformacion.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Andalucía Información como un diario español con web oficial en este dominio, y Wikipedia (E2) lo vincula a Radio Andalucía Información (RAI), emisora de la comunidad autónoma de Andalucía. Los verificadores de Google News (E4) no señalan al medio por desinformación; los resultados muestran titulares del propio medio sobre verificaciones de terceros. La página principal (E1) confirma su actividad informativa en Andalucía. Aunque Wikidata lo clasifica como 'diario' y Wikipedia como emisora de radio, ambos confirman que es un medio establecido con presencia externa verificable. No consta propietario explícito en las pruebas, pero la evidencia externa de Wikipedia y Wikidata basta para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.andaluciainformacion.es/",
+      "own": true,
+      "text": "título: Noticias de Andalucía, actualidad y última hora - Andalucía Información; og:site_name: Andalucía Información; descripción: Todas las noticias de Andalucía en un solo clic. Actualidad de Sevilla, Jaén, Cádiz, Málaga, Granada, Huelva, Almería y Córdoba."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Radio_Andaluc%C3%ADa_Informaci%C3%B3n",
+      "own": false,
+      "text": "Radio Andalucía Información. emisora de radio andaluza. Radio Andalucía Información, o también conocida como RAI, inaugurada el 17 de septiembre de 1998, es una emisora de la comunidad autónoma de Andalucía dedicada principalmente a la información y la divulgación, si bien los sábados y domingos su programación es más variada, con música, deportes o toros. También es la radio \"comodín\" donde se emiten algunos partidos de fútbol y retransmiten eventos como Carnaval de Cádiz, o toros con el espacio Carrusel Taurino, los fines de semana, desde el Domingo de Resurrección hasta la Feria de San Lucas de Jaén, en octubre)."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q99309563",
+      "own": false,
+      "text": "Andalucía Información: diario español. Es: diario. País: España. Desde: 1988. Web oficial: https://andaluciainformacion.es/ (el dominio andaluciainformacion.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22andaluciainformacion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El falso refuerzo - Andalucía Información (Andalucía Información) | La Misericordia niega estar bloqueando el Miércoles Santo: \"Es totalmente falso\" - Andalucía Información (Andalucía Información) | Sánchez pide frenar la desinformación en Ceuta y evitar que se señale al migrante como enemigo - Andalucía Información (Andalucía Información) | Puente tacha de \"falso\" que el Gobierno engañara a Europa con el cambio del LZB por el sistema ERTMS - Andalucía Información (Andalucía Información) | Landaluce se prepara para su salida: \"Seguiré trabajando hasta que me echen\" - Andalucía Información (Andalucía Información)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

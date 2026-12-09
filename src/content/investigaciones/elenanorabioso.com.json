@@ -1,0 +1,38 @@
+{
+  "domain": "elenanorabioso.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que se autodenomina revista cultural underground independiente sobre música y cine, pero es información propia del medio. E3 (aviso legal) no aporta datos de propietario ni redacción identificada. E1 confirma un registro antiguo (2002), lo cual indica antigüedad pero no fiabilidad. E4 muestra presencia en Google News con crónicas de conciertos y festivales, lo que sugiere actividad editorial real, aunque las fuentes citadas son el propio medio. No hay pruebas externas como Wikipedia, Wikidata o verificadores de hecho que corroboren su criterio editorial ni identifiquen a su responsable. Sin propietario conocido y sin verificación externa, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elenanorabioso.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-12-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elenanorabioso.com/",
+      "own": true,
+      "text": "título: El Enano Rabioso, revista cultural underground; og:site_name: El Enano Rabioso Magazine; descripción: El Enano Rabioso es una web independiente dedicada a informar sobre el mundo de la música, cine y otras actividades artísticas."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elenanorabioso.com/aviso-legal/",
+      "own": true,
+      "text": "Utilizamos cookies propias y de terceros para analizar nuestros servicios y mostrarte publicidad relacionada con tus preferencias en base a un perfil elaborado a partir de tus hábitos de navegación (por ejemplo, páginas visitadas). Puedes obtener más información y configurar tus preferencias en los ajustes. Aceptar Rechazar todas Configuración de cookies Gestionar consentimiento Cerrar Política de cookies Este sitio web utiliza cookies para mejorar su experiencia mientras navega por el sitio web. De estas, las cookies que se clasifican como necesarias se almacenan en su navegador, ya que son esenciales para el funcionamiento de las funcionalidades básicas del sitio web. También utilizamos cookies de terceros que nos ayudan a analizar y comprender cómo utiliza este sitio web. Estas cookies…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elenanorabioso.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Crónica del Canela Party 2026: Something worth waiting for - El Enano Rabioso (El Enano Rabioso) | Crónica del concierto de Aiko el grupo en Palma (Club Mutante) - El Enano Rabioso (El Enano Rabioso) | Crónica Prestoso Fest 2025: el triunfo de la cercanía - elenanorabioso.com (elenanorabioso.com) | Crónica del concierto de Pacífica en Madrid (sala Changó) - El Enano Rabioso (El Enano Rabioso) | Ya está aquí el cartel del Inverfest 2027 - El Enano Rabioso (El Enano Rabioso)"
+    }
+  ],
+  "failures": []
+}

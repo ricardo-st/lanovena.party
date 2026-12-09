@@ -1,0 +1,33 @@
+{
+  "domain": "orcarouter.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 2 de abril de 2026, extremadamente reciente (E1). La página principal se presenta como un producto tecnológico: un gateway de IA compatible con OpenAI (E2), pero los titulares encontrados en Google News son artículos editoriales sobre seguridad e IA (E3), lo que indica una intención de medio informativo o blog. No hay página legal accesible, no se identifica propietario ni redacción, y no existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad. La combinación de dominio recién registrado, falta de transparencia editorial y ausencia de verificación externa impide aprobarlo; tampoco hay pruebas suficientes para vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/orcarouter.ai",
+      "own": false,
+      "text": "Dominio registrado el 2026-04-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.orcarouter.ai/",
+      "own": true,
+      "text": "título: OrcaRouter — Built for Privacy and Security, on every AI Model \u0026 API; og:site_name: OrcaRouter; descripción: One OpenAI-compatible AI gateway for production AI — adaptive routing, load balancing, guardrails, agent firewall, observability and governance across 200+ models."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22orcarouter.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "SubQ Savant vs GLM-5.5: Por qué el rival aún no se ha lanzado - OrcaRouter (OrcaRouter) | Un repositorio falso de OpenAI llegó al n.º 1 en Hugging Face y luego robó datos - OrcaRouter (OrcaRouter) | Cuatro herramientas de IA, una trifecta letal, nueve días de divulgaciones - OrcaRouter (OrcaRouter) | ¿Qué es hackingBuddyGPT? Investigación, no un juguete - OrcaRouter (OrcaRouter) | Claudy Day: cómo se encadenan tres fallos de claude.ai - OrcaRouter (OrcaRouter)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

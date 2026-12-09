@@ -1,0 +1,33 @@
+{
+  "domain": "actualtv.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario digital de entretenimiento con secciones bien definidas (series, cine, teatro, negocio) y presencia activa en redes sociales (E1, E2). Aparece en Google News con titulares coherentes sobre la industria del entretenimiento (E3), lo que indica una actividad editorial real. Sin embargo, no se ha podido confirmar el propietario ni la identidad del equipo redactor a través de fuentes externas: el RDAP no está disponible y las pruebas disponibles son todas autodeclarativas o de agregación. No hay verificación externa independiente (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad institucional. La ausencia de prueba externa impide aprobarlo; las dudas justifican revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://actualtv.es/",
+      "own": true,
+      "text": "título: ActualTV | Infórmate de las novedades del mundo del entretenimiento; og:site_name: ActualTV; descripción: Últimas noticias de series, cine, televisión, teatro, redes sociales y negocio del entretenimiento. Infórmate de las principales noticias sobre el mundo del entretenimiento."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://actualtv.es/condiciones-y-aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram Linkedin TikTok X Youtube Threads Inicio Últimas noticias Programas Series Cine Teatro Negocio Redes Buscar ÚLTIMAS NOTICIAS De Broadway a Madrid: cómo llegan los grandes musicales internacionales a los teatros españoles El negocio de la nostalgia: por qué los musicales, los videojuegos y los parques recuperan personajes de nuestra infancia ‘Animal’ regresa a Netflix en enero: Luis Zahera tendrá una nueva rival en su propia clínica Parque Warner y el desgaste de sus visitantes: cuando pagar la entrada ya no garantiza una buena experiencia La película de Brad Pitt dirigida por David Fincher plantea un nuevo problema para los cines Facebook Instagram Linkedin X Youtube Threads Google Google Inicio Últimas noticias Programas Series Cine Teatro Negocio Redes More Buscar Inic…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22actualtv.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "James Gunn desmiente que Skydance esté rehaciendo 'Man of Tomorrow' tras su salida de DC Studios - ActualTV (ActualTV) | Arranca el rodaje de ‘El Supermercado’, la comedia que une a Prime Video y Movistar Plus+ - ActualTV (ActualTV) | Ali G vuelve al cine: el tráiler de 'Who Iz I?' presenta el debut de Sacha Baron Cohen como director - ActualTV (ActualTV) | Estrenos en streaming del 16 al 19 de abril: series, películas y documentales en Netflix, Prime Video, HBO Max, Disney+, Movistar Plus+, Filmin y Apple TV - ActualTV (ActualTV) | HBO deja el ‘Universo DC’ de James Gunn en una única serie en producción - ActualTV (ActualTV)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

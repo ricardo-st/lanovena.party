@@ -1,0 +1,33 @@
+{
+  "domain": "cronicanorte.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica propietario (Muchas Tablas S.L., NIF B83599027), director (Ángel L. Sánchez Carbonell) y fecha de fundación (2007), lo cual es positivo. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores como Maldita o El Suscriptor) que confirme la fiabilidad del medio; las pruebas disponibles son solo autopresentación (E1, E2) y titulares en Google News (E3). La cobertura se centra en localidades del norte de Madrid, con estructura de contenido local hiperlocal. Al faltar verificación externa, no puedo aprobarlo según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cronicanorte.es/",
+      "own": true,
+      "text": "título: Home - Cronica Norte; og:site_name: Cronica Norte"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cronicanorte.es/transparencia",
+      "own": true,
+      "text": "Instagram Madrid Alcobendas Sanse Tres Cantos Colmenar V. Algete Paracuellos de Jarama Soto del Real Alalpardo Buscar Madrid Alcobendas Sanse Tres Cantos Colmenar V. Algete Paracuellos de Jarama Soto del Real Alalpardo Más localidades Paracuellos de Jarama San Agustin Guadalix El Molar Cobeña Fuente el Saz Manzanares el Real Guadalix de la Sierra Buitrago de Lozoya Bustarviejo El Boalo Cerceda Valdetorres del Jarama Talamanca del Jarama El Casar La Moraleja PAUS-Madrid Norte Sierra Norte Deportes Salud Ecologia Gastro Ciencia Opinión VIVIR+ Cultura Sociedad Consumo Tecno Viajes Ocio Senderismo Moda Mascotas Jardineria Playas Curiosidades Sucesos Videos Madrid Alcobendas Sanse Tres Cantos Colmenar V. Algete Paracuellos de Jarama Soto del Real Alalpardo Buscar Más localidades Paracuellos de…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronicanorte.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Así regula Tres Cantos el fraude en el padrón para asegurar que los recursos municipales lleguen a los - Cronica Norte (Cronica Norte) | Un atardecer de penumbra y contrastes: así vivirá Madrid el eclipse solar total - Cronica Norte (Cronica Norte) | El área natural Valdeloshielos de Tres Cantos se integra en el Arco Verde con la plantación de especies - Cronica Norte (Cronica Norte) | Golpe al narcotráfico en el norte de Madrid: incautados 3.400 kilos de droga y armas de guerra en Alcobendas - Cronica Norte (Cronica Norte) | El asombroso mundo del tigre Dientes de Sable llega a Alcalá de Henares con una exposición gratuita - Cronica Norte (Cronica Norte)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

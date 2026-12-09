@@ -1,0 +1,45 @@
+{
+  "domain": "the-decoder.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/the-decoder.com",
+      "own": false,
+      "text": "Dominio registrado el 2022-06-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://the-decoder.com/",
+      "own": true,
+      "text": "título: Artificial Intelligence: News, Business, Science | THE DECODER; og:site_name: The Decoder; descripción: Artificial Intelligence is changing the world. THE DECODER brings you all the news about AI."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://the-decoder.com/about/",
+      "own": true,
+      "text": "Skip to content The Decoder AI, Menschen, Wirtschaft --\u003e Log In Subscribe See plans DE Switch to German Open menu The Decoder AI, Menschen, Wirtschaft --\u003e Log In Subscribe DE Switch to German Open menu See plans Sign In Subscribe Now The Decoder Discord LinkedIn The Decoder AI, Menschen, Wirtschaft --\u003e Newsletter - THE DECODER Every week, our editors pick the AI news that matters. No hype, no spam. Your email address Subscribe to our Newsletter Discord LinkedIn Information About Advertise Publish with us Login Topics AI and society AI in practice AI research Frontier Radar Short News Legal Privacy Policy Privacy Manager Imprint Terms and Conditions Cancellation \u0026 Refund THE DECODER by DEEP CONTENT by heise | All rights reserved 2026 AI-generated from this article Own question \"Ask AI\" with…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137441601",
+      "own": false,
+      "text": "The Decoder: computing news website. Es: sitio web de noticias. País: Alemania. Web oficial: https://the-decoder.com/ (el dominio the-decoder.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22the-decoder.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

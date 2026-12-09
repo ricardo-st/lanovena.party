@@ -1,0 +1,52 @@
+{
+  "domain": "elconfidencialdigital.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Confidencial Digital como un diario digital español, publicación periódica en castellano desde 2001, con web oficial en el dominio evaluado. Los resultados de verificadores (E6) muestran titulares del propio medio sobre desinformación electoral, sin señalamientos negativos. El aviso legal (E3) muestra una redacción extensa con secciones definidas y principios editoriales. No hay pruebas de contenido falso repetido ni de sanciones. Cumple la regla de aprobación por descripción externa como periódico con dominio coincidente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elconfidencialdigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-02-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elconfidencialdigital.com/",
+      "own": true,
+      "text": "título: Confidencial Digital - La web de las personas informadas que desean estar más informadas; og:site_name: Confidencial Digital; descripción: Contenidos exclusivos para personas informadas que desean estar más informadas."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elconfidencialdigital.com/estaticas/aviso-legal.html",
+      "own": true,
+      "text": "09 dic 2026 ES NOTICIA: MAPA DE NOTICIAS Defensa aplaza la entrega del submarino S-82 Los sindicatos policiales exigen cambios en 100 días Yume conquista Michelin con cebolla y champiñón La Ley de las Bestias entra en Netflix Top 10 Olga completa 7,6 kilómetros del túnel Brenner Telegram Publicidad Hazte Socio Iniciar sesión Crear cuenta Perfil Cerrar sesión Confidencial Digital La web de las personas informadas que desean estar más (y mejor) informadas The online newspaper for informed people who want to be even better informed Monarquía Confidencial Religión Confidencial Confidencial Autonómico Confidencial Judicial Te lo aclaro Política Defensa Medios El Chivato El Chau-Chau Dinero Motor Seguridad Guardia Civil Casas reales Vivir Newsletter Cuenta Hola, Iniciar sesión Crear cuenta Perfi…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Confidencial_Digital",
+      "own": false,
+      "text": "El Confidencial Digital. diario español. Confidencial Digital es un diario digital español, editado íntegramente en castellano que comenzó su publicación en 2001. Tiene una tirada diaria, destacando el formato general, de lunes a viernes, y otro de fin de semana, sábados y domingos. Su lema es la web de las personas informadas que desean estar más informadas."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5821547",
+      "own": false,
+      "text": "Confidencial Digital: diario español. Es: publicación periódica. País: España. Desde: 2000. Web oficial: https://www.elconfidencialdigital.com (el dominio elconfidencialdigital.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elconfidencialdigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La desinformación electoral se dispara en España: el 70% de los mensajes en X son tóxicos - Confidencial Digital (Confidencial Digital) | Guindilla a la desinformación electoral, por disparar la hostilidad en las redes sociales - Confidencial Digital (Confidencial Digital) | Moncloa explica ahora qué es la desinformación - Confidencial Digital (Confidencial Digital) | Campaña de vídeos falsos con peleas entre Gabriel Rufián y la ministra Elma Saiz - Confidencial Digital (Confidencial Digital) | ‘Slopaganda’: el bombardeo de IA en redes que amenaza la campaña electoral - Confidencial Digital (Confidencial Digital)"
+    }
+  ],
+  "failures": []
+}

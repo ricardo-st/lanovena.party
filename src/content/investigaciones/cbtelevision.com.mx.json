@@ -1,0 +1,27 @@
+{
+  "domain": "cbtelevision.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que CB Televisión se presenta como un canal de televisión con más de 35 años de experiencia, dedicado a la cobertura informativa de Morelia y Michoacán. E2 confirma presencia en Google News con titulares reales y verificables sobre sucesos locales. Sin embargo, no hay pruebas externas independientes (Wikipedia, Wikidata ni verificadores) que corroboren su identidad editorial ni su propietario. La ausencia de página legal y el RDAP fallido impiden confirmar datos corporativos. Al tratarse de un medio local mexicano sin prueba externa que lo respalde, corresponde marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://cbtelevision.com.mx/",
+      "own": true,
+      "text": "título: Noticias Morelia Michoacán - CB Televisión; og:site_name: CB Televisión; descripción: Somos un medio informativo con las noticias más importantes hoy de Morelia y de todo Michoacán. Canal de televisión con más de 35 años de experiencia."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cbtelevision.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Rescatan a alicante de casi 2 metros en Morelia - CB Televisión (CB Televisión) | La fuerza de Morena está en el territorio, no en las campañas de desinformación: Torres Piña - CB Televisión (CB Televisión) | Inauguran primer tramo del segundo anillo periférico de Morelia; será gratuito y conectará la zona metropolitana - CB Televisión (CB Televisión) | Balacera de sicarios y policías en la Calzada Benito Juárez de Uruapan - CB Televisión (CB Televisión) | Se expiden actas falsas en establecimientos no oficiales; podrías verte afectado - CB Televisión (CB Televisión)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

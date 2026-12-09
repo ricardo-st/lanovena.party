@@ -1,0 +1,27 @@
+{
+  "domain": "europarl.europa.eu",
+  "status": "aprobado",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "config",
+  "reasoning": "La decisión sobre este medio es manual: la tomó una persona o viene de la configuración, no de un modelo. Las pruebas de abajo se reunieron después, solo para consulta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.europarl.europa.eu/",
+      "own": true,
+      "text": "sin título ni descripción"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22europarl.europa.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desinformación: 10 pasos para protegerse y proteger a los demás | Temas | Parlamento Europeo - European Parliament (European Parliament) | Detectar la desinformación: seis tácticas utilizadas para engañarnos (vídeos) | Temas | Parlamento Europeo - European Parliament (European Parliament) | Injerencias extranjeras: cómo protege el Parlamento la democracia europea | Temas | Parlamento Europeo - European Parliament (European Parliament) | Verificación de datos: lucha contra la desinformación en tiempos de Covid-19 | Noticias | Parlamento Europeo - European Parliament (European Parliament) | Nueva ley de la UE que prohíbe el blanqueo ecológico y la información engañosa | Noticias | Parlamento Europeo - European Parliament (European Parliament)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

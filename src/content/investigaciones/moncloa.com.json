@@ -1,0 +1,40 @@
+{
+  "domain": "moncloa.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-08",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como sitio de política española con antigüedad (E1, 1998), pero la descripción en E2 mezcla 'noticias confidenciales', 'dibujos animados' y referencias a varios partidos, lo que sugiere un portal de contenido amarillo o agregador más que un diario convencional. No hay página legal disponible, por lo que no se identifica propietario ni redacción. Wikipedia solo ofrece una desambiguación (E3), sin confirmar que sea un medio de comunicación reconocido. Google News (E4) muestra titulares sobre juicios y política real, lo que indica actividad periodística, pero tampoco permite verificar fiabilidad editorial ni ownership. Sin verificación externa clara (Wikipedia como periódico, verificadores de hecho), no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/moncloa.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-09-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.moncloa.com/",
+      "own": true,
+      "text": "título: ✅ Últimas Noticias de Política ➠ Moncloa; og:site_name: Moncloa; descripción: ➠ Últimas Noticias de Confidencial de información. Política, poder, pasión.✔ Información diaria de politica del PP, PSOE, Ciudadanos y Podemos ➤ Confidencial politico y dibujos animados"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Moncloa",
+      "own": false,
+      "text": "Moncloa. página de desambiguación de Wikimedia. Moncloa o La Moncloa hace referencia a varios artículos:"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22moncloa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Arranca en Castellón el juicio del bulo del Bar España: la Fiscalía pide 7,5 años y declaran Camps, Oltra y Fabra - MONCLOA.COM (MONCLOA.COM) | Revolut filtración KYC: un email falso desde un dominio estatal real expone selfies y bitcoins - MONCLOA.COM (MONCLOA.COM) | La Fiscalía rechaza el aforamiento de Óscar López y abre la vía ordinaria por el bulo de la bomba lapa - MONCLOA.COM (MONCLOA.COM) | Ferraz desmiente que Begoña Gómez figure en las listas del PSOE para el 29-N - MONCLOA.COM (MONCLOA.COM) | Illa garantiza la acogida en Cataluña de los menores de Ceuta y rechaza el 'falso dilema' entre integración y seguridad - MONCLOA.COM (MONCLOA.COM)"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

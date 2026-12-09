@@ -1,0 +1,27 @@
+{
+  "domain": "autonomosyemprendedor.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-09",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se identifica como 'Diario AyE', un diario económico dirigido a pymes y autónomos, pero no hay prueba externa que confirme su identidad ni fiabilidad. No se ha podido acceder al RDAP ni a ninguna página legal, por lo que se desconoce el propietario y la estructura editorial. Google News (E2) indexa artículos del medio sobre temas de autónomos, lo que indica que tiene algo de presencia, pero tampoco sirve como verificación externa independiente. Sin Wikipedia, Wikidata, verificadores de hecho ni datos de propiedad, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.autonomosyemprendedor.es/",
+      "own": true,
+      "text": "título: Diario AyE - El diario económico de pymes y autónomos; og:site_name: Diario AyE; descripción: Noticias sobre autónomos, pymes y emprendimiento. Conoce la actualidad y última hora sobre Hacienda, Seguridad Social, RENTA y jubilación"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22autonomosyemprendedor.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Los sectores con más falsos autónomos en España, según expertos - Diario AyE (Diario AyE) | El TS aclara cuándo un autónomo puede ser considerado asalariado aún con vehículo propio - Diario AyE (Diario AyE) | Estas son las diferencias entre un autónomo que trabaja para un solo cliente y un falso autónomo - Diario AyE (Diario AyE) | \"El periodismo se está convirtiendo en un mundo de falsos autónomos\" - Diario AyE (Diario AyE) | Cómo detecta la Inspección de Trabajo a los falsos autónomos en 2025 - Diario AyE (Diario AyE)"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}
