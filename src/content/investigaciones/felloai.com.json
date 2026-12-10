@@ -1,0 +1,44 @@
+{
+  "domain": "felloai.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra un dominio registrado en enero de 2024, lo cual es bastante reciente. E2 y E3 revelan que felloai.com es a la vez la web de una empresa (app que agrupa modelos de IA) y un blog con contenido SEO sobre inteligencia artificial (guías, comparativas, listas). No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad periodística. E4 no arroja resultados en verificadores, lo que no aporta confianza. La mezcla de producto propio y granja de contenido SEO tipo blog sin propietario identificable ni redacción conocida encaja mejor como blog/agregador de nicho. Sin pruebas externas concluyentes, se deriva a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/felloai.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-01-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://felloai.com/",
+      "own": true,
+      "text": "título: Fello AI: All the Best AI Models in One Native App; og:site_name: Fello AI; descripción: Fello AI brings Claude, GPT-6, Gemini, DeepSeek, Grok, Kimi and more into one lightweight native app for Mac, iPhone and iPad. Generate reports, images, podcasts and more."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://felloai.com/all-about-ai/",
+      "own": true,
+      "text": "Skip to content Fello AI All About AI Best AI Models Getting Started FAQs Newsletter Download Home › All About AI Fello AI Blog All About AI All you need to know about AI tools like ChatGPT, Claude, Gemini, Grok and DeepSeek. Get the latest news, model comparisons, and practical tips on how to use them efficiently across Mac, iPhone, and iPad. All AI Basics and How-To Guides AI News AI Technical Insights Tips for Mac Prompt Engineering Fello AI Updates People of AI Frequently Asked Questions AI Basics and How-To Guides Gemini Minis: What Google’s New Workspace Agents Do and How to Get One Gemini minis are specialized AI agents inside Google’s Gemini agent for Workspace, launched in preview on 9 December 2026. Personal minis work privately for you… AI Basics and How-To Guides Canva Cora: Wh…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22felloai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "How Much Does AI Cost in 2026? The Complete Pricing Comparison"
+    }
+  ],
+  "failures": []
+}

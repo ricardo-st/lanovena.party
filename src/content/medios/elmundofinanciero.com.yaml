@@ -1,0 +1,17 @@
+domain: elmundofinanciero.com
+name: 'El Mundo Financiero'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Solo hay auto-presentación del medio; falta prueba externa de su condición de diario.'
+  - 'Dominio registrado desde 2004, pero la antigüedad sola no aprueba.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elmundofinanciero.com' }
+  - { label: 'Página principal', url: 'https://www.elmundofinanciero.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elmundofinanciero.com/condiciones_uso.asp' }
+vettedAt: 2026-12-10
+vettedBy: modelo

@@ -1,0 +1,58 @@
+{
+  "domain": "eldebate.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) describe el debate.com como periódico digital español desde 2021, con propietario identificado (Ediciones Catolicos y Vida Pública) y confirma la web oficial en este dominio. Wikipedia (E4) documenta el periódico histórico homónimo (1910-1936), de línea conservadora y católica, lo que contextualiza la continuidad editorial que el propio medio reclama (E2, E3). Los verificadores no señalan nada (E6), aunque su ausencia no prueba fiabilidad. La prueba externa de Wikidata es suficiente para aprobar. La orientación derechista se infiere del historial editorial descrito en Wikipedia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eldebate.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-11-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.eldebate.com/",
+      "own": true,
+      "text": "título: El Debate: El diario de la actualidad en España y el mundo; og:site_name: El Debate; descripción: Descubre El Debate, el nuevo periódico digital de actualidad, heredero del gran diario español fundado en 1910, respetuoso con tus valores."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldebate.com/espana/20261209/gobierno-recurre-constitucional-ayudas-cine-castilla-leon-considerarlas-ilegales_489774.html",
+      "own": true,
+      "text": "Fundado en 1910 Iniciar sesión Cerrar sesión Menú portada españa economía opinión internacional sociedad cultura religión Salud y Bienestar Cerrar Es noticia Sánchez exclusiva zapatero Núcleo duro abascal FIFA soterramiento m-30 obras metro record recaudación hacienda cazaminas español Tienda el debate Santo hoy Portada Últimas noticias España Elecciones generales 29N Madrid Andalucía Cataluña Comunidad Valenciana Galicia Islas Baleares Castilla-La Mancha Castilla y León La Voz de Córdoba Economía Inmobiliario Talento y Empleo Opinión Internacional El Debate en Iberoamérica Canales Salud + Bienestar Motor Defensa Campo y caza Viajar Historia Iberoamérica Sociedad Deportes Cultura Religión Familia Cine, TV y series Gente y estilo de vida Moda Gastronomía Recetas Mi Debate Newsletters Club E…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Debate",
+      "own": false,
+      "text": "El Debate. periódico español (1910-1936). El Debate fue un periódico español editado en Madrid entre 1910 y 1936. Perteneciente a la Editorial Católica, a lo largo de su existencia la publicación mantuvo una línea editorial de corte conservador y católico. El último número salió en julio de 1936, tras el estallido de la guerra civil española; durante la contienda sus instalaciones fueron confiscadas por las autoridades republicanas. Tras el final de la guerra se llegaría a editar una edición especial de El Debate; pero la dictadura franquista no autorizó su puesta en marcha de nuevo, lo que significó su desaparición definitiva."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q114050859",
+      "own": false,
+      "text": "El Debate: periódico digital español desde 2021. Es: periódico en línea, publicación en serie. Propietario: Ediciones Catolicos y Vida Pública. País: España. Desde: 2021. Web oficial: https://www.eldebate.com (el dominio eldebate.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldebate.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Quién es Jesús Villegas, el juez que se enfrenta a un expediente por pedir firmas para que Marlaska no regrese a la judicatura | 'El día en 1 minuto', con Jorge Sanz: «La cloaca del PSOE era tan grande que han tenido que abrir piezas nuevas»"
+    }
+  ],
+  "failures": []
+}

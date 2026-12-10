@@ -1,0 +1,40 @@
+{
+  "domain": "eldiariodemadrid.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) confirma que El Diario de Madrid es un medio digital español fundado en 2024, pero lo describe vagamente como 'medio de comunicación digital' sin clasificarlo explícitamente como periódico o diario. La página principal (E1) se presenta como 'periódico digital', pero no puede aprobarse solo por su autopresentación. No hay página legal ni RDAP que identifique propietario ni redacción. Los verificadores no tienen resultados (E3), lo cual no aporta información positiva. Al ser un proyecto muy reciente (2024), sin propietario identificado y con Wikipedia describiéndolo de forma genérica sin usar los términos que habilitarían la aprobación automática, procede marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.eldiariodemadrid.es/",
+      "own": true,
+      "text": "título: El Diario de Madrid | Noticias, actualidad e información de Madrid; og:site_name: El Diario de Madrid; descripción: Noticias de Madrid y la Comunidad de Madrid. Actualidad, economía, política, cultura, sociedad, empresas, tecnología, entrevistas y análisis en el periódico digital de los madrileños."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Diario_de_Madrid",
+      "own": false,
+      "text": "El Diario de Madrid. Medio de comunicación digital. El Diario de Madrid es un medio de comunicación digital español, fundado en 2024, dedicado a la información local de la ciudad y la Comunidad de Madrid. Retoma el nombre del histórico Diario de Madrid, aunque se trata de un proyecto independiente."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldiariodemadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Hasta 3.000 euros para cambiar ventanas: Madrid activa una nueva convocatoria de ayudas | Caso Leire: Pedraz separa la investigación sobre sumarios judiciales de las operaciones con empresas públicas | Indulto a Álvaro García Ortiz: Madrid lo rechaza y el Gobierno deja abierta su posible revisión | La mitad de los envases de medicamentos en España ya incorpora mejoras para reducir su impacto ambiental | Startup OLÉ Miami 2027 reunirá a inversores y emprendedores de Europa, Estados Unidos y Latinoamérica"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

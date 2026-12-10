@@ -1,0 +1,16 @@
+domain: laganzua.net
+name: 'La Ganzua'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio con más de 20 años de actividad; se autodenomina revista de música independiente.'
+  - 'Sin resultados en verificadores ni fuentes externas de confirmación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/laganzua.net' }
+  - { label: 'Página principal', url: 'https://laganzua.net/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laganzua.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

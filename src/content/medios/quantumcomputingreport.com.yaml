@@ -1,0 +1,17 @@
+domain: quantumcomputingreport.com
+name: 'Quantum Computing Report'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio especializado con contenido propio, pero sin prueba externa que confirme propiedad ni equipo editorial.'
+  - 'Sin resultados en verificadores; la ausencia no equivale a validación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/quantumcomputingreport.com' }
+  - { label: 'Página principal', url: 'https://quantumcomputingreport.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://quantumcomputingreport.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22quantumcomputingreport.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

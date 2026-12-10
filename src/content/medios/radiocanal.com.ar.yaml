@@ -1,0 +1,17 @@
+domain: radiocanal.com.ar
+name: 'Radiocanal'
+status: revisar
+kind: radio
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local argentino sin prueba externa de identidad editorial ni verificaciones.'
+  - 'Dominio con antigüedad (2000) pero sin página legal ni propietario identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/radiocanal.com.ar' }
+  - { label: 'Página principal', url: 'https://radiocanal.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiocanal.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

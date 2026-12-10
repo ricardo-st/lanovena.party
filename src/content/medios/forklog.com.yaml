@@ -1,0 +1,16 @@
+domain: forklog.com
+name: 'ForkLog'
+status: revisar
+kind: digital
+language: ru
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores); solo autodescripción y antigüedad del dominio.'
+  - 'No se identifica propietario ni redacción; sin resultados en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/forklog.com' }
+  - { label: 'Página principal', url: 'https://forklog.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22forklog.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

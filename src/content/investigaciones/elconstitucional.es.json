@@ -1,0 +1,46 @@
+{
+  "domain": "elconstitucional.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (Wikipedia) describe un periódico histórico homónimo (Barcelona, 1837-1843), no el sitio actual. La propia web (E1, E2) muestra una estructura de contenidos muy extensa y heterogénea —desde política hasta moda, móviles, viajes, famosos— con secciones tipo 'MásQueEstilo', 'MásQueMóviles', lo que recuerda a una operación de granja de contenido o agregador SEO más que a un medio editorial tradicional. E4 menciona un lanzamiento por Hugo Pereira vinculado a 'The Objective' o 'El Debate', pero no hay confirmación externa independiente (Wikipedia, verificadores) del medio como proyecto periodístico establecido. No se ha podido consultar RDAP. Sin pruebas externas sólidas que respalden su carácter de medio fiable y sin propietario claramente identificado en una fuente verificable, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elconstitucional.es/",
+      "own": true,
+      "text": "título: ElConstitucional.es - Más que un periódico; og:site_name: el-constitucional; descripción: El Constitucional es un periódico contra la desinformación, por la democracia y los derechos sociales"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elconstitucional.es/es/juicio-expres",
+      "own": true,
+      "text": "El Constitucional Nacional Comunidades Internacional Investigación Opinión Municipios Más + Explora ElConstitucional.es Todas nuestras secciones temáticas ElConstitucional TV Vídeos en directo MásQueTele Televisión y famosos ElConstitucional + Denuncia y explora MásQueEstilo Belleza y moda MásQuePartidos Fútbol y sector MásQueSucesos Sucesos e investigación MásQueMercados Economía y mercados JuicioExprés Legal y tribunales MásQueMaletas Viajes y escapadas MásQueHistoria Memoria y efemérides MásQueMóviles Móviles y tecnología ES CA ES EN Buscar Nacional Política Tribunales Sucesos Crónicas Comunidades Andalucía Aragón Asturias Canarias Cantabria Castilla La Mancha Castilla León Catalunya Ceuta Comunitat Valenciana Euskadi Extremadura Galicia Illes Balears Madrid Melilla Murcia Navarra La Ri…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Constitucional",
+      "own": false,
+      "text": "El Constitucional. periódico de Barcelona (1837-1843). El Constitucional fue un periódico editado en Barcelona durante algo más de seis años en la primera mitad del siglo XIX, concretamente y con alguna interrupción, entre 1837 y 1843."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elconstitucional.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Hugo Pereira lanzará ‘ElConstitucional.es’, que “no hará competencia a ‘The Objective’ o ‘El Debate’” - Elplural.com (Elplural.com) | Renovar el carnet de conducir en 2027: el documento que necesitan los nacidos entre 1957 y 1962 - Howl.Link (Howl.Link) | El BOE lo confirma: si el otro progenitor no paga la pensión de alimentos, el Estado te la adelantará y habrá vía urgente - Howl.Link (Howl.Link) | El SEPE sube el listón: desde el 1 de enero podrás cobrar el subsidio aunque ingreses hasta 964,50 euros al mes - Howl.Link (Howl.Link) | El día más corto del año 2026 está a punto de llegar: cuándo es y a qué hora anochecerá - Howl.Link (Howl.Link)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Quiénes serán los ministros de Feijóo? Los nombres para cada cartera y lo que depende de Vox | Daniel Garbade y Elio Jesús: la poética de lo cotidiano"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

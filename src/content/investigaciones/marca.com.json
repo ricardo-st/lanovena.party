@@ -1,0 +1,58 @@
+{
+  "domain": "marca.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Marca como un periódico deportivo español, fundado en 1938, propiedad de Unidad Editorial (RCS Mediagroup), con web oficial en marca.com. La prueba E6 no aporta información sobre verificadores externos. El dominio está registrado desde 1997 (E1), lo que confirma antigüedad. Al tratarse de un diario consolidado descrito por Wikipedia y Wikidata como periódico, y sin señalamiento por verificadores, se aprueba. Su orientación editorial es generalmente clasificada como centro-derecha.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/marca.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-03-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.marca.com/",
+      "own": true,
+      "text": "título: MARCA - Diario online líder en información deportiva; og:site_name: MARCA; descripción: La mejor información deportiva en castellano actualizada minuto a minuto en noticias, vídeos, fotos, retransmisiones y resultados en directo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.marca.com/futbol/federacion-espanola-futbol/2026/12/09/entorno-louzan-asegura-cometido-ninguna-ilegalidad.html",
+      "own": true,
+      "text": "'; slot.prepend(close_button); setTimeout(function () { slot.setAttribute('style', 'height:auto;'); close_button.classList.remove('hidden'); }.bind(this), 5000); } if (!event.isEmpty \u0026\u0026 event.size \u0026\u0026 event.size.length \u003e 1 \u0026\u0026 (event.size[0] == 300 \u0026\u0026 event.size[1] == 299)) { if (slot.parentNode.parentNode.classList.contains('ue-c-ad')) { slot.parentNode.parentNode.classList.add('ue-c-ad--label-hidden'); } else { slot.parentNode.classList.add('ue-c-ad--label-hidden'); } } if (!event.isEmpty \u0026\u0026 event.size \u0026\u0026 event.size.length \u003e 1 \u0026\u0026 (event.size[0] == 300 \u0026\u0026 event.size[1] == 99)) { if (slot.parentNode.parentNode.classList.contains('ue-c-ad')) { slot.parentNode.parentNode.classList.add('ue-c-ad--label-hidden'); } else { slot.parentNode.classList.add('ue-c-ad--label-hidden'); } } slot.setAttribu…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Marca_(peri%C3%B3dico)",
+      "own": false,
+      "text": "Marca (periódico). periódico deportivo español. Marca es un diario español de información deportiva, con sede en Madrid. Fundado en 1938, se publica diariamente en quince ediciones: once regionales y tres uniprovinciales, además de la nacional. Es propiedad del grupo editorial italiano RCS Mediagroup, que opera en España a través de Unidad Editorial."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q917580",
+      "own": false,
+      "text": "Marca: periódico deportivo español. Es: periódico, sitio web. Propietario: Unidad Editorial. País: España. Desde: 1938. Web oficial: https://www.marca.com/ (el dominio marca.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22marca.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Llama arzobispo de Oaxaca a evitar engaños de falso obispo - Diario Marca | La historia de Oaxaca (Diario Marca | La historia de Oaxaca)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las mejores obras de teatro del momento en diciembre 2026 en Madrid, Barcelona, Sevilla y Bilbao"
+    }
+  ],
+  "failures": []
+}

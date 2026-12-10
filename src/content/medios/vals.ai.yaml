@@ -1,0 +1,18 @@
+domain: vals.ai
+name: 'Vals AI'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad.'
+  - 'Sin resultados en verificadores; ausencia neutra, no aval.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/vals.ai' }
+  - { label: 'Página principal', url: 'https://www.vals.ai/home' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.vals.ai/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vals.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

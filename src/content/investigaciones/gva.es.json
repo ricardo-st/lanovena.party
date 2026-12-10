@@ -1,0 +1,40 @@
+{
+  "domain": "gva.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma en Wikidata que gva.es es la web oficial de la Generalitat Valenciana, gobierno autonómico español. E1 muestra que el portal presenta información institucional del Govern. Se trata de una fuente oficial primaria (tipo gob.es), lo que la convierte en la máxima fiabilidad posible para noticias sobre la propia administración valenciana. No hay señales de problemas en verificadores (E3). Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.gva.es/va/",
+      "own": true,
+      "text": "título: Inici - Portal web de la Generalitat Valenciana - Generalitat Valenciana; og:site_name: GVA.ES"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2477285",
+      "own": false,
+      "text": "Generalidad Valenciana: instituciones de autogobierno de la Comunidad Valenciana (España). Es: gobierno autonómico. País: España. Desde: 1418. Web oficial: https://www.gva.es (el dominio gva.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gva.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La Generalitat lanza una campaña con recomendaciones dirigidas a la ciudadanía para luchar contra la desinformación y las ‘fake news’ en internet - Comunica GVA (Comunica GVA) | La Generalitat coordina con las universidades valencianas la oferta de formación en emergencias con el formato de microcredencial para el próximo curso - Comunica GVA (Comunica GVA) | Elisa Núñez anuncia la intervención por la Policía de la Generalitat de cinco obras falsas de Goya, Juan de Juanes, Miró y Renoir - Comunica GVA (Comunica GVA) | Educación inicia las pruebas para evaluar las competencias lingüísticas y de matemáticas de los alumnos de 4.º de primaria y 2.º de la ESO - Comunica GVA (Comunica GVA) | La Generalitat alerta de un bulo sobre la citación para recibir la vacuna del coronavirus en Valencia - A…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Museo de Bellas Artes de València presenta su programa de exposiciones para 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

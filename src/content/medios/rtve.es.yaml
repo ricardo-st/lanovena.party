@@ -1,0 +1,19 @@
+domain: rtve.es
+name: 'RTVE.es'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Corporación de Radio y Televisión Españolas (RTVE)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Radiodifusora pública española confirmada por Wikidata y Wikipedia, con web oficial en este dominio.'
+  - 'Citada por verificadores como fuente fiable de desmentidos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.rtve.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/RTVE_Digital' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q54829' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rtve.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "laganzua.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y la propia web se presenta como revista de música independiente con más de 20 años de actividad (E2). Sin embargo, no se ha encontrado ninguna prueba externa que confirme su identidad ni fiabilidad: no hay entrada en Wikipedia o Wikidata citada, no aparece en verificadores (E3), y no se pudo acceder a la página legal. No consta propietario ni redacción identificada. Al tratarse de un medio especializado en música que no cubre política, la orientación es n/a. La ausencia de veredicto externo y la falta de datos de propiedad obligan a marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/laganzua.net",
+      "own": false,
+      "text": "Dominio registrado el 2001-09-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://laganzua.net/",
+      "own": true,
+      "text": "título: La Ganzua: Revista de Música Independiente; og:site_name: La Ganzua; descripción: Noticias de Música Independiente en La Ganzua. Actualidad Indie, conciertos, giras y festivales. Llevamos más de 20 años informando de música independiente"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laganzua.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ricardo Arjona en Madrid el miércoles 12 de mayo de 2027"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

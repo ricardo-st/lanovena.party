@@ -1,0 +1,58 @@
+{
+  "domain": "nacion.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que La Nación es un diario de Costa Rica fundado en 1946, con web oficial nacion.com. Wikipedia (E4) incluye una entrada específica para La Nación de Costa Rica como periódico. El dominio tiene registro desde 1995 (E1), lo cual es coherente con un medio establecimiento. Los resultados de verificadores (E6) no señalan al medio por difundir bulos; por el contrario, parecen artículos del propio medio sobre desinformación. La página principal y aviso legal (E2, E3) muestran una redacción extensa con secciones variadas propias de un diario tradicional. No se identifica propietario concreto en las pruebas disponibles. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/nacion.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-07-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.nacion.com/",
+      "own": true,
+      "text": "título: Últimas noticias de Costa Rica | La Nación; og:site_name: La Nación; descripción: Las noticias de Costa Rica: Toda la información de hoy sobre política, economía, sociedad, deportes, farándula, tecnología, gente, opinión y el mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.nacion.com/politica/juzgado-ordena-juicio-contra-exmagistrado-suplente/EFR4XYHIB5E4FJU6EROP5BIZCU/story/",
+      "own": true,
+      "text": "Suscríbase ahora Últimas noticias Edición Impresa (Se abre en una nueva ventana) Juegos (Se abre en una nueva ventana) Newsletters (Se abre en una nueva ventana) Corrillos Políticos Por tanto El Explicador Revista Dominical El País Política Sucesos Economía Puro Deporte Opinión Cartas Columnistas Editorial Foros Internacional Viva El Mundo Mi Bienestar Ciencia Tecnología Áncora Blogs Sabores Revista Perfil Belleza Bienestar Moda Novias Perfiles Revista Perfil Blogs Vida Brandvoice Equilibrio Espacio Ecosistema Tendencia Blogs Bv Motorismo Tico Gamers Empleo Costa Rica Expodcasa Teleguía Tiempo Libre TodoBusco Venta Casas Alquiler Casas Vehículos Venta Vehículos Servicios Empleo Varios Añadir La Nación como fuente preferida en Política Juzgado ordena juicio contra exmagistrado suplente Mois…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Naci%C3%B3n",
+      "own": false,
+      "text": "La Nación. página de desambiguación de Wikimedia. La Nación puede referirse a cualquiera de los siguientes periódicos:La Nación , de Buenos Aires, Argentina. La Nación (Chile), de Santiago, Chile. La Nación (Colombia), de Neiva, Colombia. La Nación , de Llorente, Costa Rica. La Nación (Cuba), de Cuba. La Nación (Ecuador), de Guayaquil, Ecuador. La Nación (1849-1873), de Madrid, España, publicado en dos épocas: 1849-1856 y 1864-1873. La Nación (1916-1918), de Madrid, España, fundado en 1916 y desaparecido en 1918. La Nación (1925-1936), de Madrid, España, fundado en 1925 y desaparecido en 1936. La Nación (México), de la Ciudad de México. La Nación (Paraguay), de Asunción, Paraguay. La Nación (Perú), de Lima, Perú. La Nación (1913-1914), de Lima, Perú, fundado en 1913 y desaparecido en 1914.…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1460840",
+      "own": false,
+      "text": "La Nación: diario de Costa Rica. Es: diario. País: Costa Rica. Desde: 1946. Web oficial: http://www.nacion.com (el dominio nacion.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22nacion.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cómo el Kremlin usa un diálogo falso entre Macron y Burnham para dejar a Europa fuera de la negociación por Ucrania - La Nación (La Nación) | Rusia lanza una operación de propaganda en base a un diálogo falso entre Macron y Burnham: “Plantean una guerra nuclear” - La Nación (La Nación) | ¿Y si la respuesta a la desinformación empieza con una pregunta? - La Nación (La Nación) | El Gobierno defiende las penas por “campañas de desinformación”: “No es para perseguir periodistas; es para protegernos” - La Nación (La Nación) | El otro Mundial: cuando la desinformación juega en equipo - La Nación (La Nación)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PSG es imputado en un caso de tráfico de influencias que involucra a exdiputado de Francia | La corrupción nos afecta a todos y los recortes afectan la investigación, advirte la Fiscalía Adjunta de Probidad y Anticorrupción"
+    }
+  ],
+  "failures": []
+}

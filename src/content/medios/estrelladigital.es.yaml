@@ -1,0 +1,16 @@
+domain: estrelladigital.es
+name: 'Estrella Digital'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico español con esta web oficial.'
+  - 'Contenido periodístico coherente con un diario digital activo.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.estrelladigital.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q98959437' }
+vettedAt: 2026-12-10
+vettedBy: modelo

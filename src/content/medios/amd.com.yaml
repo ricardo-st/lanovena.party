@@ -1,0 +1,21 @@
+domain: amd.com
+name: 'AMD'
+status: aprobado
+kind: empresa
+country: US
+language: en
+owner: 'Advanced Micro Devices, Inc.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que amd.com es la web oficial de Advanced Micro Devices, empresa estadounidense de semiconductores.'
+  - 'Fuente primaria: web oficial de una empresa sobre sus propios productos y noticias corporativas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/amd.com' }
+  - { label: 'Página principal', url: 'https://www.amd.com/es.html' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.amd.com/es/partner/about-partners/partner-ecosystems-solutions.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Advanced_Micro_Devices' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q128896' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22amd.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

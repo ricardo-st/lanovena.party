@@ -1,0 +1,39 @@
+{
+  "domain": "vivirediciones.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "E2 identifica una empresa registrada (VIVIR EDICIONES, S.L., con NIF y datos mercantiles) en Fuenlabrada, dedicada a prensa digital y escrita. E1 muestra que se autodenomina 'periódico gratuito independiente'. Los titulares en E4 son notas informativas sobre la Junta de Andalucía y otras administraciones, sin contenido de opinión marcada. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio: E3 no arroja resultados. Los criterios exigen al menos una prueba externa para aprobar. La falta de verificaciones no es negativa per se, pero tampoco sustituye la validación externa requerida. Se queda en 'revisar' por insuficiencia de pruebas externas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://vivirediciones.es/",
+      "own": true,
+      "text": "título: Portada – vivirEdiciones – TU PERIÓDICO GRATUITO INDEPENDIENTE; og:site_name: vivirEdiciones"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://vivirediciones.es/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido Buscar Aviso legal Portada Aviso legal En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de Julio, de Servicios de la Sociedad de la Información y Comercio Electrónico, a continuación se exponen los datos identificativos de la empresa. NOMBRE / RAZÓN SOCIAL VIVIR EDICIONES, S.L. NIF / CIF B87961397 ACTIVIDAD / OBJETO SOCIAL Prensa digital y escrita, agencia de publicidad y marketing DOMICILIO C/ Oasis 7, 28942 – Fuenlabrada, Madrid TELÉFONO 91 005 39 85 EMAIL [email protected] PÁGINA WEB www.vivirediciones.es DATOS DE INSCRIPCIÓN EN EL REGISTRO MERCANTIL RM diario 91 asiento 264 tomo 36897 folio 174 incrip1ª hoja M – 660122 CONDICIONES GENERALES DE USO Este portal web tiene como objeto facilitar al público, en general, el conocimiento de las actividades que esta…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vivirediciones.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Junta de Andalucía aprueba plan de investigación e innovación en salud pública | Junta de Andalucía aprueba decreto contra agresiones a sanitarios | Junta aprueba colegio profesional de guías de turismo con colegiación voluntaria | Junta aprueba ley para impulsar la ciencia y la tecnología | Andalucía mejorará la financiación de escuelas infantiles sin coste en 2027 | Generalitat destina 7,7 millones a emprendedores valencianos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

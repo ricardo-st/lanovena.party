@@ -1,0 +1,18 @@
+domain: gva.es
+name: 'Generalitat Valenciana (gva.es)'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+owner: 'Generalidad Valenciana'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que gva.es es la web oficial de la Generalitat Valenciana, gobierno autonómico de España.'
+  - 'Fuente oficial gubernamental con máximo nivel de fiabilidad para asuntos de la Comunidad Valenciana.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.gva.es/va/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2477285' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gva.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

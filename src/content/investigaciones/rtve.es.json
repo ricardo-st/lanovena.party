@@ -1,0 +1,47 @@
+{
+  "domain": "rtve.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que RTVE es la radiodifusora pública de España, con web oficial en rtve.es, propiedad de la Sociedad Estatal de Participaciones Industriales. Wikipedia (E2) describe RTVE Digital como el brazo digital de la corporación pública española. E1 muestra contenido periodístico consistente con una cadena pública. Los verificadores (E4) han señalado a RTVE.es como fuente de verificaciones, lo que indica confianza externa. Es la televisión y radio públicas de España, fuente primaria fiable para sus propias noticias y producción informativa. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.rtve.es/",
+      "own": true,
+      "text": "título: Noticias de �ltima hora, programas y series de televisi�n - RTVE.es; og:site_name: RTVE.es; descripción: Noticias, deportes, actualidad, �lbumes, series y programas, y la �ltima hora de Espa�a y el mundo."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/RTVE_Digital",
+      "own": false,
+      "text": "RTVE Digital. La dirección de RTVE Digital, anteriormente denominada Interactivos de la Corporación de Radio y Televisión Española (RTVE) y también conocida como RTVE.es, se ocupa del diseño, lanzamiento y gestión de los productos y servicios digitales de la Corporación y de la estrategia multipantalla de la radiotelevisión pública."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q54829",
+      "own": false,
+      "text": "RTVE: radiodifusora pública de España. Es: empresa estatal, empresa de medios, difusora. Propietario: Sociedad Estatal de Participaciones Industriales. País: España. Desde: 1946. Web oficial: https://www.rtve.es/ (el dominio rtve.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rtve.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Esta imagen de Feijóo con Sito Miñanco no es real, es IA - RTVE.es (RTVE.es)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Congreso retomará la entrega de credenciales a los diputados electos tras el recurso de Vox al voto CERA | Pedraz parte en dos el caso Leire: una por las supuestas mordidas y otra sobre el presunto boicot judicial a causas que afectaban al PSOE | El Congreso retomará la entrega de credenciales a los diputados electos tras el recurso de Vox al voto CERA | Pedraz parte en dos el caso Leire: una por las supuestas mordidas y otra sobre el presunto boicot judicial a causas que afectaban al PSOE"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

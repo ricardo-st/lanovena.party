@@ -1,0 +1,44 @@
+{
+  "domain": "vals.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es reciente (febrero 2024, E1) y el propio medio se presenta como evaluador independiente de modelos de IA (E2, E3), no como un periódico ni agencia de noticias. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad ni identidad de propietario; la página de 'About' no menciona empresa editora ni personas concretas detrás del proyecto. Sin resultados en verificadores (E4), lo cual no aporta información positiva. Podría ser una startup legítima o un agregador con contenido generado, pero sin pruebas externas suficientes para aprobarlo ni elementos para vetarlo. Se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vals.ai",
+      "own": false,
+      "text": "Dominio registrado el 2024-02-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.vals.ai/home",
+      "own": true,
+      "text": "título: AI Benchmarks for Real-World Tasks | Vals AI; descripción: Vals AI independently tests AI models on real-world work. Explore benchmark results, model comparisons and research across coding, finance, law and more."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.vals.ai/about",
+      "own": true,
+      "text": "Benchmarks Models Comparison Vals Smith Government News Incidents Blog About Benchmarks Models Comparison Vals Smith Government News Incidents Blog About About Methodology About Vals The independent evaluator of artificial intelligence. We build the benchmarks and evaluation infrastructure that measure whether models can do the work of lawyers, bankers, engineers, and doctors. Contact us Download Press Kit The Measurement Gap Rapid progress in AI has been driven by a process researchers call hill-climbing : repeatedly defining a measurable objective, identifying shortcomings, and improving against them. Every major advance in AI, from image classification to question-answering to software development, has been measured this way. One hill at a time. The pace of model development is outpacin…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vals.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "An assessment of MiniMax M4’s safety and alignment"
+    }
+  ],
+  "failures": []
+}

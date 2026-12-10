@@ -1,0 +1,16 @@
+domain: indexbox.io
+name: 'IndexBox'
+status: vetado
+kind: agregador
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Plataforma comercial de market intelligence que agrega datos, no un medio periodístico.'
+  - 'Sin verificaciones externas, sin Wikipedia/Wikidata, sin propietario identificable con pruebas independientes.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.indexbox.io/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.indexbox.io/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22indexbox.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

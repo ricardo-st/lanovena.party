@@ -1,0 +1,17 @@
+domain: decrypt.co
+name: 'Decrypt'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad, propiedad o fiabilidad del medio.'
+  - 'No se encontró aviso legal ni RDAP para verificar propietario ni jurisdicción.'
+evidence:
+  - { label: 'Página principal', url: 'https://decrypt.co/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22decrypt.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

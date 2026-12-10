@@ -1,0 +1,58 @@
+{
+  "domain": "amd.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que amd.com es la web oficial de Advanced Micro Devices, empresa tecnológica de semiconductores fundada en 1969 con sede en Estados Unidos. Wikipedia (E4) corrobora que AMD es una gran empresa de semiconductores. La prueba E6 muestra cobertura mediática externa sobre la empresa, lo que confirma su relevancia pública. Al ser la web oficial de una empresa sobre sus propias noticias y productos (E2, E3, E7), encaja en la categoría 'empresa' como fuente primaria. Los verificadores no señalan problemas con el medio. Se aprueba como fuente primaria para información sobre AMD.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/amd.com",
+      "own": false,
+      "text": "Dominio registrado el 1986-11-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.amd.com/es.html",
+      "own": true,
+      "text": "título: AMD ׀ together we advance_AI; og:site_name: AMD; descripción: AMD ofrece soluciones informáticas adaptables y de alto rendimiento líderes para mejorar la IA del centro de datos, las PC con IA, los dispositivos perimetrales inteligentes, la experiencia de juego y mucho más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.amd.com/es/partner/about-partners/partner-ecosystems-solutions.html",
+      "own": true,
+      "text": "Ir al contenido principal Declaración de accesibilidad del sitio web de AMD Centro para socios de AMD Ecosistemas y soluciones de socios Ecosistemas y soluciones de socios En AMD, reconocemos la importancia de que nuestros socios traigan tecnología innovadora al mercado. Nuestra colaboración con los socios permite la entrega de soluciones de alto rendimiento de última generación en todas las industrias. Explora las diversas ofertas de socios a continuación y encuentra la solución adecuada para tu negocio. Distribuidores autorizados de AMD AMD colabora con socios en todo el mundo a fin de proporcionar tecnología para aplicaciones de centro de datos, sistemas integrados, informática personal y gaming. Descubre distribuidores autorizados en tu área que ofrecen procesadores, tarjetas gráficas…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Advanced_Micro_Devices",
+      "own": false,
+      "text": "Advanced Micro Devices. empresa de tecnológica de semiconductores. Advanced Micro Devices, Inc. (AMD) es una empresa tecnológica de semiconductores con sede en Santa Clara (California), Estados Unidos, que desarrolla microprocesadores y productos tecnológicos similares de consumo. Sus productos principales incluyen microprocesadores, chipsets para placas base, circuitos integrados auxiliares, procesadores embebidos y procesadores gráficos para servidores, estaciones de trabajo, computadoras personales, aplicaciones para sistemas embebidos y tarjetas sintonizadoras de televisión."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q128896",
+      "own": false,
+      "text": "AMD: empresa de tecnológica de semiconductores. Es: negocio, empresa, empresa tecnológica. Propietario: The Vanguard Group, BlackRock. País: Estados Unidos. Desde: 1969. Web oficial: https://www.amd.com/ (el dominio amd.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22amd.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Un grupo de extorsión llama por teléfono a empleados para robar sus claves y reclama archivos de AMD y PepsiCo - Infobae (Infobae)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today"
+    }
+  ],
+  "failures": []
+}

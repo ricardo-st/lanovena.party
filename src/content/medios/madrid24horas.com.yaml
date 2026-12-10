@@ -1,0 +1,17 @@
+domain: madrid24horas.com
+name: 'Madrid24Horas'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; no hay prueba externa (Wikipedia, verificadores) que respalde su fiabilidad.'
+  - 'Registro antiguo pero sin página legal ni información institucional verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/madrid24horas.com' }
+  - { label: 'Página principal', url: 'https://www.madrid24horas.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madrid24horas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

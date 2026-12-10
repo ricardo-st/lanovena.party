@@ -1,0 +1,44 @@
+{
+  "domain": "mlq.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2019 (E1), pero la propia web no identifica propietario ni redacción: el aviso legal solo menciona '© 2026 MLQ Intelligence' sin detallar quién está detrás ni quiénes firman los contenidos (E2, E3). No hay pruebas externas (Wikipedia, Wikidata) que corroboren su identidad editorial. Los verificadores no arrojaron resultados (E4), lo cual no aporta confianza. El contenido parece centrado en noticias y análisis sobre IA e inversión, con titulares que sugieren producción automatizada o semiautomatizada (E5). Sin propietario identificable, sin prueba externa y posible generación de contenido asistida por IA, las dudas son suficientes para no aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mlq.ai",
+      "own": false,
+      "text": "Dominio registrado el 2019-04-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mlq.ai/",
+      "own": true,
+      "text": "título: MLQ.ai | AI News, Analysis \u0026 Data; og:site_name: MLQ.ai; descripción: AI news, analysis and data on AI, chips, AI infrastructure, tech stocks and the companies behind them."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://mlq.ai/about/",
+      "own": true,
+      "text": "Skip to content MLQ Home News Analysis Companies Models Investors Filings Infrastructure Tools Academy Following API Subscribe Sign in MLQ.ai © 2026 MLQ Intelligence About Premium Privacy Terms Get AI and market research Join 6,000+ investors Subscribe × × Research Get AI and market research In-depth analysis on the companies driving the AI revolution. Delivered to your inbox. Send Me the Research No spam. Unsubscribe anytime."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mlq.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cloudflare open-sources an AI security-audit skill that finds bugs for $19 a repo | OpenAI Publishes First Dual-Water AI Footprint Study: 0.33 Wh and 0.91 mL Indirect Water per Median Query"
+    }
+  ],
+  "failures": []
+}

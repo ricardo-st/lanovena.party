@@ -1,0 +1,44 @@
+{
+  "domain": "quantumcomputingreport.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una publicación especializada en computación cuántica con análisis de mercado y noticias (E2, E3). El dominio tiene registro desde 2015 (E1), lo que indica cierta antigüedad. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata) que confirme su naturaleza editorial ni identifique a un propietario concreto. Los verificadores no arrojaron resultados (E4), pero la ausencia de hallazgos no avala fiabilidad. La página describe servicios de consultoría e inteligencia (GQI Portal), lo que sugiere un modelo comercial más que periodístico puro. Sin pruebas externas que confirmen propietario, redacción identificable o carácter de medio establecido, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/quantumcomputingreport.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-08-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://quantumcomputingreport.com/",
+      "own": true,
+      "text": "título: Quantum Computing Report - Market Analysis, News \u0026 Resources; og:site_name: Quantum Computing Report; descripción: Market analysis, news and resources pertaining to quantum computing technology. We produce premium content and provide consulting services."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://quantumcomputingreport.com/about/",
+      "own": true,
+      "text": "Skip to content News Analysis Qnalysis Players In GQI Portal Resources All resources Conferences Tools Education Books Other Websites Scorecards In GQI Portal Podcasts Intelligence Portal → GQI’s intelligence platform. Free preview with your QCR account. What’s new About Newsletter Sign in Subscribe Search QCR Search Written by the team at Global Quantum Intelligence News Analysis Qnalysis Resources All resources Conferences Tools Education Books Other Websites Podcasts Search Intelligence Portal GQI’s intelligence platform, from the team that publishes QCR. Your QCR account includes a free preview. Players Scorecards Search QCR Search QCR has a new look Players and Scorecards are in the GQI Portal. What’s new QCR has a new look. The same reporting, on a new homepage and redesigned article…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22quantumcomputingreport.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Atom Computing Raises $355 Million Series D at $5.9 Billion Valuation to Scale Fault-Tolerant Quantum System Manufacturing"
+    }
+  ],
+  "failures": []
+}

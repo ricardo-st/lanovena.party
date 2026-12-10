@@ -1,0 +1,44 @@
+{
+  "domain": "andaluciaeconomica.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y el medio se presenta como revista mensual económica con secciones organizadas (E2, E3). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de medio establecido. Los verificadores no tienen resultados sobre él (E4), lo cual no aporta fiabilidad positiva. El propietario no consta en las pruebas disponibles. La ausencia de validación externa impide aprobarlo con confianza; procede revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/andaluciaeconomica.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-12-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://andaluciaeconomica.com/",
+      "own": true,
+      "text": "título: Inicio - Revista Andalucía Económica; og:site_name: Revista Andalucía Económica; descripción: Andalucía ECONÓMICA es una publicación mensual independiente, líder en su segmento que analiza con rigor temas empresariales de actualidad."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://andaluciaeconomica.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido EMPRESAS Empresas Protagonistas Internacionalización Sostenibilidad Marcas Formación Emprendedor Nombramientos RSC Obra social INVERSIÓN INNOVACIÓN Innovación I+D+i Público – privada ODS 2030 Tecnología ECONOMÍA Economía Finanzas Coyuntura Estadísticas Previsiones Publicaciones JURÍDICA PARA VIVIR ANDALUCÍA Buscar por: Buscar Buscar EMPRESAS Empresas Protagonistas Internacionalización Sostenibilidad Marcas Formación Emprendedor Nombramientos RSC Obra social INVERSIÓN INNOVACIÓN Innovación I+D+i Público – privada ODS 2030 Tecnología ECONOMÍA Economía Finanzas Coyuntura Estadísticas Previsiones Publicaciones JURÍDICA PARA VIVIR ANDALUCÍA Ranking Ranking de las 1200 Mayores Empresas Andaluzas Más información Firmas Enrique Fernández CEO de Efferson. Ignacio Campoy​ CEO de Form…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22andaluciaeconomica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Hub Defensa Andalucía abre nuevas oportunidades de negocio con la industria ucraniana"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+domain: muypymes.com
+name: 'MuyPymes'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital español con trayectoria (desde 2007) y contenido especializado en pymes, pero sin propietario identificado.'
+  - 'No hay página legal accesible ni pruebas externas (Wikipedia, Wikidata) que respalden la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/muypymes.com' }
+  - { label: 'Página principal', url: 'https://www.muypymes.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22muypymes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

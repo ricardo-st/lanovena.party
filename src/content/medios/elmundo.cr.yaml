@@ -1,0 +1,16 @@
+domain: elmundo.cr
+name: 'El Mundo CR'
+status: revisar
+kind: digital
+country: CR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad del medio.'
+  - 'Propietario y redacción no identificados; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://elmundo.cr/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elmundo.cr%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

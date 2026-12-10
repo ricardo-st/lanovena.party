@@ -1,0 +1,32 @@
+{
+  "domain": "clearias.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El único titular disponible (E3) habla de 'Quantum Computing: Amaravati Quantum Valley in India', un tema que no guarda relación con el contenido habitual de un medio de noticias, lo que apunta a una granja de contenido o sitio SEO. No hay pruebas externas que identifiquen propietario, redacción ni línea editorial (E1 solo aporta fecha de registro, E2 confirma ausencia en verificadores). La home page devuelve 403, lo que impide cualquier verificación adicional. Sin identidad del medio y con indicios de contenido ajeno a su supuesto sector, la fuente no puede citarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/clearias.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-06-08."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22clearias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Quantum Computing: Amaravati Quantum Valley in India"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

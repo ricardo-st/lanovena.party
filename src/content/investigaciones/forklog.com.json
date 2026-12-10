@@ -1,0 +1,39 @@
+{
+  "domain": "forklog.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio forklog.com está registrado desde 2014 (E1) y se presenta como un medio digital en ruso sobre criptomonedas e inteligencia artificial (E2). Sin embargo, no hay ninguna prueba externa: no aparece en Wikipedia ni en Wikidata, no se ha encontrado página legal con información del propietario o redacción, y los verificadores no tienen resultados al respecto (E3). El titular analizado en español (E4) es inusual para un sitio predominantemente en ruso. La falta de verificación externa impide aprobarlo; tampoco hay pruebas suficientes para vetarlo. Se clasifica como \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/forklog.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-08-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://forklog.com/",
+      "own": true,
+      "text": "título: ForkLog: криптовалюты, искусственный интеллект, будущее; og:site_name: ForkLog; descripción: ForkLog — ИИ и криптовалюты: новости, аналитика, Web3, AI-агенты, блокчейн-технологии и тренды цифровой экономики."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22forklog.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Google to Install Quantum Computer at MIT Campus"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

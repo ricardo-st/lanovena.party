@@ -1,0 +1,20 @@
+domain: nacion.com
+name: 'La Nación (Costa Rica)'
+status: aprobado
+kind: diario
+country: CR
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que La Nación es un diario costarricense con web oficial en nacion.com.'
+  - 'Los verificadores no señalan al medio por difusión de bulos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/nacion.com' }
+  - { label: 'Página principal', url: 'https://www.nacion.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.nacion.com/politica/juzgado-ordena-juicio-contra-exmagistrado-suplente/EFR4XYHIB5E4FJU6EROP5BIZCU/story/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Naci%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1460840' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nacion.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

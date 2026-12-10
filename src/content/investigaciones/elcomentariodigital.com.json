@@ -1,0 +1,44 @@
+{
+  "domain": "elcomentariodigital.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 2025-10-26 (E1), lo que indica un medio muy reciente. El aviso legal (E3) no identifica propietario ni redactor jefe; solo menciona un CMS llamado 'HimteMedia', que podría ser una plataforma de creación de sitios o una granja de contenido. La página principal (E2) ofrece una descripción genérica ('Toda la actualidad de España a un click') sin credenciales periodísticas. No hay resultados en verificadores (E4), pero tampoco hay pruebas externas como Wikipedia o Wikidata que avalen su existencia como medio legítimo. Los titulares (E5) parecen de contenido político español normal, pero sin propietario identificable y con registro tan reciente, todo apunta a posible agregador o granja de contenido SEO. Sin al menos una prueba externa que respalde la identidad del medio, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elcomentariodigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2025-10-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elcomentariodigital.com/",
+      "own": true,
+      "text": "título: El Comentario digital; og:site_name: El Comentario digital; descripción: Toda la actualidad de España a un click"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elcomentariodigital.com/aviso-legal",
+      "own": true,
+      "text": "10/12/2026 El tiempo · Madrid · 0.8°C TV · La 1 · Noticias 24H TV · La 2 · La Pecera TV · Antena 3 · Galería del coleccionista TV · Cuatro · En el punto de mira Avisos Foro Contacto Edición del día Edición Hoy Toda la actualidad de España a un click Síguenos Facebook Secciones Portada Actualidad autonómica Deportes Economía y Empleo General Nacional Sociedad y Cultura Avisos Foro El periódico Quiénes somos Contacto Aviso legal Privacidad Política de cookies Anunciantes Boletín Recibe las principales noticias en tu correo. Diario Semanal ¿Cuánto es 3 + 2? Suscribirme Personalizar secciones → Otros medios El diario de Asturias Territorio Madrid El Búscolu Ecuraices HIspacams Webcams de Asturias The Spain Reporter La Brújula del Gastronauta Les Asturies Desde Cantabria La Voz Económica © 2026…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcomentariodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "MÉS per Mallorca cuestiona la viabilidad de la Ley de Cogestión Aeroportuaria ante la nueva mayoría del PP y VOX"
+    }
+  ],
+  "failures": []
+}

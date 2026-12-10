@@ -1,0 +1,44 @@
+{
+  "domain": "itsitio.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra un dominio registrado desde 1998, lo cual es antiguo pero no prueba solidez editorial por sí solo. E2 y E3 son autodescripciones del propio medio; se identifica como medio de tecnología IT para Latinoamérica (Argentina, Colombia, Chile, México) y consultora de comunicaciones, pero no se nombra propietario ni empresa editora concreta. E4 indica que no hay resultados en verificadores, lo cual no confirma fiabilidad. No existe prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad editorial ni la propiedad del medio. Sin al menos una prueba externa, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/itsitio.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-05-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.itsitio.com/",
+      "own": true,
+      "text": "título: ITSitio; og:site_name: ITSitio; descripción: 25 de noviembre 2026"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.itsitio.com/nosotros/",
+      "own": true,
+      "text": "Skip to content x linkedin youtube instagram spotify Generic selectors Exact matches only Search in title Search in content Post Type Selectors post Países Argentina Colombia Chile México Latam Categorías Gaming Inteligencia artificial Software Componentes Seguridad Dispositivos Distribución Conectividad y Networking Cloud Fintech Infraestructura Soluciones Inteligencia Artificial Seguridad Nosotros Regístrate Últimas noticias ARGENTINA COLOMBIA CHILE MEXICO LATAM XCHANGE LATAM Países Argentina Colombia Chile México Latam Categorías Gaming Inteligencia artificial Software Componentes Seguridad Dispositivos Distribución Conectividad y Networking Cloud Fintech Infraestructura Soluciones Inteligencia Artificial Seguridad Nosotros Regístrate Últimas noticias Generic selectors Exact matches onl…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22itsitio.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Un posible impuesto a la nube abre un nuevo escenario para el sector tecnológico colombiano"
+    }
+  ],
+  "failures": []
+}

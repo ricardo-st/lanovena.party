@@ -1,0 +1,51 @@
+{
+  "domain": "hispanidad.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica al titular del dominio como Lopez Samanes SL, con CIF y domicilio en Madrid, lo que satisface el requisito de propietario. El medio se autodefine como diario digital (E2) y publica titulares de actualidad política y económica (E6). Sin embargo, la entrada de Wikipedia (E4) no describe un periódico sino el concepto cultural de 'hispanidad', por lo que no hay confirmación externa independiente de su condición de medio. No aparece en verificadores (E5), pero la ausencia de resultados tampoco es positiva. La orientación editorial parece derechista y católica según E3 y E6, aunque no hay una fuente externa que lo confirme. Sin prueba externa que valide al medio como periódico o diario, no puede aprobarse; se deriva a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hispanidad.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-07-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.hispanidad.com/",
+      "own": true,
+      "text": "título: Hispanidad | Noticias de última hora; og:site_name: Hispanidad; descripción: Diario digital Hispanidad. Noticias de última hora de actualidad nacional e internacional sobre economía, política, deportes, tecnología, radio y televisión"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.hispanidad.com/aviso-legal.html",
+      "own": true,
+      "text": "Saltar al contenido principal Destacamos Memes Telefónica Aquel que se salva, sabe Cristianos perseguidos Educación Diario digital de actualidad económica y católica 30 30 Política Economía Sociedad Opinión Buscar Secciones Suscríbase Aviso legal 1. Datos identificativos del titular En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (L.S.S.I.C.E.), se informa de los siguientes datos identificativos: El titular del dominio web www.hispanidad.com es LOPEZ SAMANES SL , en adelante EL TITULAR, con domicilio social en C/ El Greco 11 7B, 28011 - Madrid (Madrid). C.I.F.: B81408692 Correo electrónico de contacto: rocio@hispanidad.com 2. Objeto y ámbito de aplicación El presente aviso legal establece las condici…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Hispanidad",
+      "own": false,
+      "text": "Hispanidad. comunidad y conjunto de pueblos hispánicos como al grupo de características lingüísticas y culturales que estos comparten entre sí. Hispanidad es un término que se refiere a la comunidad y conjunto de pueblos hispánicos o al grupo de características lingüísticas y culturales que comparten entre sí."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hispanidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Irene se iba de la política... pero ya no se va | La Audiencia Nacional divide el 'caso Leire' en dos piezas: una investigará la trama de las cloacas del PSOE y la otra, la corrupción en la SEPI"
+    }
+  ],
+  "failures": []
+}

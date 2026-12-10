@@ -1,0 +1,19 @@
+domain: elplural.com
+name: 'El Plural'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: izq
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como diario digital español con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elplural.com' }
+  - { label: 'Página principal', url: 'https://www.elplural.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Plural' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5822870' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elplural.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

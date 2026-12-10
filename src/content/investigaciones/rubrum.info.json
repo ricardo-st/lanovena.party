@@ -1,0 +1,51 @@
+{
+  "domain": "rubrum.info",
+  "status": "vetado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 muestra que Rubrum se presenta como casa encuestadora, no como medio de comunicación convencional. La prueba E5 es especialmente grave: dos verificadores independientes (Bolivia Verifica y Grupo Animal) han señalado encuestas apócrifas atribuidas a Rubrum, lo que indica un patrón de producción de contenido falso o fraudulento. No hay prueba externa fiable (Wikipedia E4 corresponde a una planta, no al medio). El dominio es reciente (E1) y el propio sitio (E3) no identifica propietario ni equipo editorial concreto. La combinación de falta de transparencia sobre propiedad y verificaciones que señalan encuestas falsas lleva al veredicto de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rubrum.info",
+      "own": false,
+      "text": "Dominio registrado el 2020-08-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://rubrum.info/",
+      "own": true,
+      "text": "título: Inicio Rubrum - RUBRUM; og:site_name: RUBRUM; descripción: RUBRUM - casa encuestadora especializada en medir y analizar los procesos electorales y realizar estudios de opinión pública"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://rubrum.info/somos/",
+      "own": true,
+      "text": "Saltar al contenido Buscar... Buscar... Somos Quiénes Somos Contacto Productos Soluciones Administración pública Procesos electorales Iniciativa Privada Zonificación Encuestas EVALUACIONES Evaluación de Gobernadores Evaluación Municipios por Estados Evaluación Capitales Evaluación Municipios Evaluación de alcaldes Evaluacion de alcaldesas Evaluación por Circunscripción EVALUACIONES POR ESTADO Aguascalientes Baja California Baja California Sur Campeche Chiapas Chihuahua Coahuila Colima Ciudad de México Durango Guanajuato Guerrero Hidalgo Jalisco Estado de México Michoacán Morelos Nayarit Nuevo León Oaxaca Puebla Querétaro Quintana Roo San Luis Potosí Sinaloa Sonora Tabasco Tamaulipas Tlaxcala Veracruz Yucatán Zacatecas Ver todos los estados Ver menos Elecciones 2027 Alcaldías 2027 Aguascali…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Ribes_rubrum",
+      "own": false,
+      "text": "Ribes rubrum. especie de plantas. El grosellero rojo, corinto o parrilla es una especie de arbusto perteneciente a la familia Grossulariaceae."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rubrum.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Rubrum no realizó esta encuesta que refiere un “empate técnico” entre Manfred Reyes Villa y Andrónico Rodríguez - Bolivia Verifica (Bolivia Verifica) | Esta encuesta de preferencia electoral en el Edomex es apócrifa - Grupo Animal (Grupo Animal)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Intención de voto en la elección de alcalde en Metepec, Estado de México – Diciembre 2026 | Intención de voto en la elección de alcalde en Texcoco, Estado de México – Diciembre 2026 | Intención de voto en la elección de alcalde en Tlalnepantla, Estado de México – Diciembre 2026 | Intención de voto en la elección de alcalde en Toluca, Estado de México – Diciembre 2026"
+    }
+  ],
+  "failures": []
+}

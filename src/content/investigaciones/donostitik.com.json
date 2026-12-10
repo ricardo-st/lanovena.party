@@ -1,0 +1,39 @@
+{
+  "domain": "donostitik.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2016 (E1), pero una fecha antigua no aporta credibilidad por sí sola. La página principal apenas ofrece información: sin descripción, sin página legal accesible (E2). No se ha encontrado ninguna verificación externa como Wikipedia o Wikidata que respalde la existencia del medio como publicación reconocida. Los verificadores no tienen resultados al respecto (E3), lo cual tampoco avala su fiabilidad. El contenido visible parece ser de carácter local sobre Donosti con titulares sobre startups (E4), en euskera, pero sin propietario ni redacción identificables. Al faltar pruebas externas y datos de ownership, no puede aprobarse; la ausencia total de información editorial verificable sugiere un blog o sitio de nicho sin criterio editorial claro.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/donostitik.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-08-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.donostitik.com/",
+      "own": true,
+      "text": "título: Portada - Donostitik.com; og:site_name: Donostitik.com; descripción: No Content"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22donostitik.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "BerriUp amplía hasta el lunes el plazo para seleccionar nuevas startups"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

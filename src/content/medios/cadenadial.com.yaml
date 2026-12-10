@@ -1,0 +1,21 @@
+domain: cadenadial.com
+name: 'Cadena Dial'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Grupo Prisa'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Cadena Dial como emisora de radio española propiedad del Grupo Prisa.'
+  - 'El aviso legal confirma datos societarios completos (Sociedad Española de Radiodifusión, S.L.U.).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cadenadial.com' }
+  - { label: 'Página principal', url: 'https://www.cadenadial.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cadenadial.com/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Cadena_Dial' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1700228' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cadenadial.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

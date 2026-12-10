@@ -1,0 +1,51 @@
+{
+  "domain": "vanguardia.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que vanguardia.com es la web oficial de Vanguardia Liberal, un diario colombiano fundado en 1919. El aviso legal del propio medio (E3) describe una operación editorial con tres productos impresos y varios sitios web, lo que corrobora una redacción real. Los resultados de verificadores (E5) corresponden a La Vanguardia española, no a este medio colombiano, por lo que no aportan información relevante ni negativa sobre Vanguardia Liberal. No hay pruebas de granja de contenido, SEO ni sanciones de la UE. Cumple los criterios de aprobación: periódico identificado en Wikidata con web oficial coincidente y sin señalamientos negativos.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vanguardia.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-11-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.vanguardia.com:443/",
+      "own": true,
+      "text": "título: Vanguardia: Noticias de Bucaramanga, Santander, Colombia y el mundo; og:site_name: www.vanguardia.com; descripción: Periódico de noticias de Bucaramanga, Santander y el mundo - Vanguardia"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://portales.vanguardia.com/publicidad/",
+      "own": true,
+      "text": "Paute con nosotros Inicio Tarifario Publicidad --\u003e Tarifario Clasificados Normas Técnicas Contáctenos --\u003e Nuestros productos impresos le ofrecen la mayor efectividad para su publicidad. Actualmente disponemos de tres medios impresos: Vanguardia Q'hubo Gente La prensa es el medio regional de mayor alcalce y cubrimiento y por supuesto mayor penetración. Comparado con otros medios regionales tales como radio y televisión, la penetración de Vanguardia en Bucaramanga y su área metropolitana convierte al periódico en el vehículo publicitario líder en la región. Periódico de gran circulación gracias a sus diferentes ediciones en la ciudades de Bucaramanga, Barrancabermeja y Valledupar. El periódico Q'hubo circula de Lunes a Domingo ofreciendo a sus lectores noticias regionales con los detalles ex…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3554580",
+      "own": false,
+      "text": "Vanguardia Liberal: editorial periodística colombiana. Es: diario. País: Colombia. Desde: 1919. Web oficial: https://www.vanguardia.com/ (el dominio vanguardia.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vanguardia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El falso debate entre inmigración y paro - La Vanguardia (La Vanguardia) | La desinformación y 'fake news' amenazan la convivencia y la cohesión social - La Vanguardia (La Vanguardia) | El bulo como arma electoral - La Vanguardia (La Vanguardia) | Desinformación y pasividad, igual a crisis - La Vanguardia (La Vanguardia) | Rusia usa la “falsa” conversación de Macron y Burnham para justificar que no se puede negociar con los europeos - La Vanguardia (La Vanguardia)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Talento santandereano llegará a París, Milán y Madrid en 2027 | Talento santandereano llegará a París, Milán y Madrid en 2027"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+domain: lavx.hu
+name: 'LavX Managed Systems'
+status: revisar
+kind: empresa
+country: HU
+language: en
+owner: 'LavX Managed Systems (LMS)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se presenta como empresa de ingeniería AI en Budapest, pero no hay prueba externa que lo confirme.'
+  - 'Publica titulares de noticias ajenas, lo que contradice ser solo web corporativa; posible agregador.'
+evidence:
+  - { label: 'Página principal', url: 'https://lavx.hu/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://lavx.hu/company' }
+vettedAt: 2026-12-10
+vettedBy: modelo

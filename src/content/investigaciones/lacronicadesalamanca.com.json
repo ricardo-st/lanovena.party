@@ -1,0 +1,39 @@
+{
+  "domain": "lacronicadesalamanca.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2014 (E1) y el propio medio se presenta como periódico digital de Salamanca (E2), pero no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad. No se pudo acceder a la página legal, por lo que se desconoce el propietario ni el equipo redactor. Los verificadores no tienen resultados sobre este medio (E3), lo cual no es indicativo de fiabilidad. La ausencia de página legal y de información sobre propiedad impide aprobarlo; sin embargo, tampoco hay señales claras de granja de contenido o desinformación. Se clasifica como 'revisar' por falta de pruebas externas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lacronicadesalamanca.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-01-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lacronicadesalamanca.com/",
+      "own": true,
+      "text": "título: La Crónica de Salamanca | Periódico Digital con Noticias y Sucesos; og:site_name: La Crónica de Salamanca; descripción: Diario digital con todas las noticias de Salamanca. Periódico online de actualidad, sucesos, deportes, economía de la provincia de Salamanca. ¡Síguenos!."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lacronicadesalamanca.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PP enreda para ocultar el secreetismode sus concesiones a Vox | Startup OLÉ regresará a Miami para conectar el emprendimiento americano y europeo"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "domain": "estrelladigital.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica Estrella Digital como un periódico español con esta web oficial, lo que cumple la regla de aprobación por prueba externa. La página principal (E1) confirma que se presenta como diario digital en España y los titulares (E3) muestran contenido periodístico habitual sobre política española. No se ha podido consultar verificadores (HTTP 429), pero tampoco hay señales negativas previas. Wikidata no detalla propietario ni orientación política; la cobertura temática sugiere una línea centrista, aunque sin confirmación firme.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.estrelladigital.es/",
+      "own": true,
+      "text": "título: Estrella Digital - El Periódico Decano de la Prensa Digital en España; og:site_name: Estrella Digital; descripción: Noticias de última hora sobre España, economía, opinión, deportes y más en Estrella Digital. El periódico decano de la prensa digital española."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q98959437",
+      "own": false,
+      "text": "Estrella Digital: periódico español. Es: diario. País: España, México. Web oficial: https://www.estrelladigital.es/ (el dominio estrelladigital.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tribunal Constitucional: los candidatos del PP y los tres quintos del Senado | Traspaso Sánchez-Feijóo: qué dice la ley ante las 93 peticiones del PP"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

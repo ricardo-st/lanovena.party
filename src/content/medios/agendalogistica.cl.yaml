@@ -1,0 +1,17 @@
+domain: agendalogistica.cl
+name: 'Agenda Logística'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital chileno especializado en logística; describe equipo editorial pero sin propietario identificado.'
+  - 'Sin resultados en verificadores ni fuentes externas de referencia.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.agendalogistica.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.agendalogistica.cl/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agendalogistica.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

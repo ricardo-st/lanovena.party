@@ -1,0 +1,17 @@
+domain: reporteindigo.com
+name: 'Reporte Indigo'
+status: aprobado
+kind: digital
+country: MX
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico en línea mexicano con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/reporteindigo.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q86493820' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22reporteindigo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

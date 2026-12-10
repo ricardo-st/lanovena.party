@@ -1,0 +1,15 @@
+domain: clearias.com
+name: 'Clearias'
+status: vetado
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Titular sobre quantum computing sin relación apparente con un medio de noticias; posible granja de contenido.'
+  - 'Sin pruebas externas de identidad, propietario ni fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/clearias.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clearias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

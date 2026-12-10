@@ -1,0 +1,39 @@
+{
+  "domain": "reporteindigo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe Reporte Indigo como un periódico en línea mexicano con web oficial en este dominio, lo que cumple la regla de aprobación por descripción externa. Los verificadores no tienen resultados negativos sobre el medio (E3). El dominio tiene antigüedad desde 2006 (E1), lo que refuerza su trayectoria. No se ha identificado propietario ni redacción con nombre concreto, pero la regla establece que si Wikidata o Wikipedia describen el medio como periódico/diario/revista/agencia con web oficial en el dominio y los verificadores no lo señalan, es aprobado aunque no conste el propietario. Los titulares obtenidos (E4) son de contenido político general sin indicios de desinformación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/reporteindigo.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-03-14."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q86493820",
+      "own": false,
+      "text": "Reporte Indigo: sitio web de noticias mexicano. Es: periódico en línea. País: México. Web oficial: https://www.reporteindigo.com/ (el dominio reporteindigo.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22reporteindigo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ley Taddei: Senado de la República alista reforma contra redes de corrupción | Netanyahu llama a los manifestantes de derecha a unirse frente al Parlamento | Ley Taddei: Senado de la República alista reforma contra redes de corrupción | Netanyahu llama a los manifestantes de derecha a unirse frente al Parlamento"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

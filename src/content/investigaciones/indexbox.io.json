@@ -1,0 +1,39 @@
+{
+  "domain": "indexbox.io",
+  "status": "vetado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "IndexBox se presenta como una plataforma de market intelligence que recopila datos de fuentes oficiales y aplica algoritmos de IA para generar informes de mercado (E1, E2). No es un medio periodístico ni una agencia de noticias; su modelo de negocio consiste en agregar y reempaquetar datos estadísticos en informes de pago. No hay prueba externa (Wikipedia, Wikidata) que lo respalde, los verificadores no tienen resultados (E3), y RDAP no está disponible. El titular de ejemplo parece ser contenido generado o agregado sobre otra fuente (E4). Sin propietario identificado con certeza y sin redacción periodística, se trata de un agregador de contenido comercial que no cumple criterios editoriales.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.indexbox.io/",
+      "own": true,
+      "text": "título: IndexBox - Market Intelligence Platform - Data, Tools, and Analytics; descripción: IndexBox is an Ai-driven market intelligence platform. It collects data from dozens of official sources, applies AI-driven algorithms to re-check data accuracy, restores missing statistics, and calculates economic indicators. Here you can find a market size, consumption, production, trade, and prices for more than 10K+ different products."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.indexbox.io/about/",
+      "own": true,
+      "text": "Index BOX Pricing Blog Reports About us Support Search Go to the Platform Sign up English English Deutsch Français Español 简体中文 Русский العربية 日本語 繁體中文 한국어 Italiano Português (Brasil) Index BOX Sign up Pricing Blog Reports About us Support English English Deutsch Français Español 简体中文 Русский العربية 日本語 繁體中文 한국어 Italiano Português (Brasil) Go to the Platform Search IndexBox Search across reports, market insights, and blog stories. × Search All Reports Market insights Blog Type at least 3 characters to see fast results. Press / or ⌘K anytime. Searching… No fast matches found. Press Enter to see full results. About Us Welcome to IndexBox, your one-stop market intelligence platform dedicated to empowering businesses with data-driven insights to thrive in today's global economy. We are a tea…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22indexbox.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "BMO Shows Quantum Utility in Feature Selection on IBM Quantum Computers - News and Statistics"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

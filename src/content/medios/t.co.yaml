@@ -1,0 +1,15 @@
+domain: t.co
+name: 't.co'
+status: revisar
+kind: digital
+orientation: n/a
+admiralty: F
+reasons:
+  - 't.co es un acortador de URL de X/Twitter, no un medio de comunicación.'
+  - 'No se identifica propietario editorial, redacción ni línea editorial propia.'
+evidence:
+  - { label: 'Página principal', url: 'https://t.co/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Linfocito_T' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22t.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

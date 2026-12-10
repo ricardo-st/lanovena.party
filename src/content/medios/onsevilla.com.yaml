@@ -1,0 +1,16 @@
+domain: onsevilla.com
+name: 'OnSevilla'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin página legal, sin propietario identificable y sin verificación externa; no se puede confirmar como medio con redacción y criterio editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/onsevilla.com' }
+  - { label: 'Página principal', url: 'https://onsevilla.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22onsevilla.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

@@ -1,0 +1,40 @@
+{
+  "domain": "t.co",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio t.co es un acortador de URL propiedad de X (Twitter), no un medio de comunicación. E1 confirma que la página redirige a X. E2 es irrelevante (artículo sobre biología). E3 no menciona este dominio como medio. E4 muestra titulares que no corresponden a contenido periodístico propio del medio, sino posiblemente a contenido enlazado vía acortador. No hay propietario identificable como medio editorial, ni redacción, ni línea editorial. Al ser una herramienta de acortamiento sin identidad periodística, no puede aprobarse ni vetarse como medio; se marca 'revisar' con fiabilidad F.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://t.co/",
+      "own": true,
+      "text": "título: t.co / X"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Linfocito_T",
+      "own": false,
+      "text": "Linfocito T. tipo de linfocito. Los linfocitos o células-T son linfocitos producidos en la médula ósea y que luego maduran en el timo, cuyas funciones son parte importante del sistema inmunitario adaptativo. La célula inmadura se denomina timocito, el cual durante el proceso de maduración en el timo se diferencia en linfocito T cooperador (CD4+) o bien en linfocito T citotóxico (CD8+). Los linfocitos así desarrollados circulan posteriormente por la sangre y el sistema linfático hasta que son activados al contactar con un antígeno específico, el cual interactúa con el receptor de linfocitos T que hay en su superficie. Estos antígenos deben ser presentados a los linfocitos T por células presentadoras de antígenos, tales como las células dendríticas o los macrófagos mediante moléculas del com…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22t.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Milei tildó de falso un video del acto en Rosario, pero el autor y nuevas pruebas desmintieron al Presidente - BorderPeriodismo (BorderPeriodismo) | “¡Con razón les dicen Falso Histórico!”: funcionaria, con oficina en la Casa de Nariño, arremetió contra el petrismo - Revista Semana (Revista Semana) | \"Vivimos en el mundo del bulo\": Puente tacha de \"ridículo\" las informaciones falsas que se difundieron sobre Sánchez y el eclipse - El Constitucional (El Constitucional) | Denuncian falso positivo en el asalto al Éxito de Cartagena - Colombia Informa (Colombia Informa) | Denuncian nuevo caso de título falso que involucra a la congresista Claudia Romero Nader del Pacto Histórico - ELHERALDO.CO (ELHERALDO.CO)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Abliteration vs Guardrails: Hardening Self-Hosted Uncensored Models Like Qwen 4 Without Compromising Security + Video | Open-Weights AI Models Reach Frontier Cyber Exploitation Parity as Multi-Agent Enterprise Ecosystems Open Up + Video"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

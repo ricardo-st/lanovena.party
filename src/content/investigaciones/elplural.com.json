@@ -1,0 +1,58 @@
+{
+  "domain": "elplural.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen ElPlural.com como un diario digital español publicado desde 2005, con web oficial en el dominio evaluado. Los verificadores no muestran señalamientos (E6), aunque la ausencia de resultados no prueba fiabilidad. El medio se autodefine progresista (E2, E4), lo que sitúa su orientación a izquierda. No consta propietario externo a la propia web. Cumple la regla de aprobación por descripción externa como periódico con verificadores limpios.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elplural.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-05-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elplural.com/",
+      "own": true,
+      "text": "título: ElPlural.com - Diario digital progresista; og:site_name: El Plural; descripción: ElPlural.com es un periódico digital progresista. Mantente informado con las últimas noticias de política, sociedad, economía y cultura en ElPlural.com"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elplural.com/politica/espana/gobierno-descarta-exigencias-ilegales-pp-quiere-elevar-feijoo-moncloa_806552102",
+      "own": true,
+      "text": "Ir al contenido principal HOY PP Vox elecciones Zapatero Koldo García Adelante Andalucía Rajoy caso Tándem Javier Ruiz Hacienda Lotería Navidad Geely ventas Diario digital progresista con especial enfoque a la actualidad y la política Secciones Buscar Newsletter WhatsApp Hazte socio Iniciar sesión Mi cuenta Salir Política Autonomías Andalucía Cataluña Madrid Galicia Castilla-La Mancha Comunidad Valenciana Economía Sociedad Opinión Política Autonomías Andalucía Cataluña Madrid Galicia Castilla-La Mancha Comunidad Valenciana Economía Sociedad Opinión Newsletter WhatsApp Hazte socio Iniciar sesión Mi cuenta Salir España El Gobierno descarta las exigencias \"ilegales\" con las que PP quiere elevar a Feijóo a La Moncloa El tándem ultraderechista pretende hacerse con información clasificada y conf…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Plural",
+      "own": false,
+      "text": "El Plural. diario digital español. ElPlural.com es un diario de internet editado íntegramente en español desde el 19 de septiembre del año 2005. Se autodefine como medio progresista que conjuga la información con la opinión y que procurará ofrecer a sus lectores noticias propias de interés general. Su linea editorial es de izquierda socialista, contando con columnistas y colaboradores que han trabajado anteriormente con el PSOE."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5822870",
+      "own": false,
+      "text": "El Plural: diario digital español. Es: publicación periódica. País: España. Desde: 2005. Web oficial: https://www.elplural.com (el dominio elplural.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elplural.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno de Ayuso, señalado por la Intervención General de Madrid por su \"habitual\" infrafinanciación de la sanidad pública | 2026, segundo año con más asesinatos por violencia de género desde 2020, con 52 mujeres asesinadas"
+    }
+  ],
+  "failures": []
+}

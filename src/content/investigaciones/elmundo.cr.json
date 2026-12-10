@@ -1,0 +1,33 @@
+{
+  "domain": "elmundo.cr",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que el propio medio se presenta como diario digital costarricense con sede en San José, activo desde 2015. E3 confirma actividad editorial con titulares de encuestas. Sin embargo, no existe ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni fiabilidad del medio. E2 indica que los verificadores no lo tienen en su radar, pero una ausencia de resultados no avala la fuente. Falta página legal y datos de propietario. Sin prueba externa mínima, no puede aprobarse; se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elmundo.cr/",
+      "own": true,
+      "text": "título: Diario Digital El Mundo CR - Primeros en información política; og:site_name: El Mundo CR; descripción: El Mundo CR es un diario digital con sede en San José, Costa Rica. Orientados a ser los primeros en información política, desde el 2015."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmundo.cr%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "ENCUESTA: ¿Por cuál partido votarían los costarricenses en las elecciones municipales de 2028? | ENCUESTA: Si hoy se realizara un referéndum sobre Crucitas, ¿cómo votarían los costarricenses?"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cr/domain/elmundo.cr\": tls: failed to verify certificate: x509: certificate is not valid for any names, but wanted to match rdap.nic.cr",
+    "legal page: no link found"
+  ]
+}

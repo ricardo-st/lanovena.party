@@ -1,0 +1,20 @@
+domain: hispanidad.com
+name: 'Hispanidad'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Lopez Samanes SL'
+orientation: der
+admiralty: C
+reasons:
+  - 'Propietario identificado (Lopez Samanes SL) y redacción con secciones definidas.'
+  - 'Sin prueba externa (Wikipedia no cubre el medio; sin resultados en verificadores).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hispanidad.com' }
+  - { label: 'Página principal', url: 'https://www.hispanidad.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.hispanidad.com/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Hispanidad' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hispanidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

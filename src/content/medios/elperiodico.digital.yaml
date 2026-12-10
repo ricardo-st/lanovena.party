@@ -1,0 +1,17 @@
+domain: elperiodico.digital
+name: 'ElPeriodico.digital'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad del medio.'
+  - 'No se encontró página legal; propietario y redacción desconocidos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodico.digital' }
+  - { label: 'Página principal', url: 'https://www.elperiodico.digital/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodico.digital%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

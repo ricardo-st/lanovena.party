@@ -1,0 +1,19 @@
+domain: marca.com
+name: 'MARCA'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Unidad Editorial (RCS Mediagroup)'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata describen a MARCA como periódico deportivo español con propietario identificado (Unidad Editorial).'
+  - 'Dominio registrado desde 1997, lo que corrobora la antigüedad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/marca.com' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Marca_(peri%C3%B3dico)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q917580' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22marca.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

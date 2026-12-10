@@ -1,0 +1,17 @@
+domain: eldiariodemadrid.es
+name: 'El Diario de Madrid'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikipedia lo describe como medio digital español fundado en 2024, pero sin clasificarlo como periódico/diario ni identificar propietario.'
+  - 'Sin resultados en verificadores; no se puede confirmar fiabilidad externa.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.eldiariodemadrid.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Diario_de_Madrid' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldiariodemadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

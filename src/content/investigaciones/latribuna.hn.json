@@ -1,0 +1,39 @@
+{
+  "domain": "latribuna.hn",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) se identifica como 'Diario La Tribuna', un diario de noticias de Honduras, y los titulares (E4) son de contenido noticioso convencional. El dominio tiene registro desde el año 2000 (E1), lo que indica antigüedad, pero no hay prueba externa independiente: no consta en Wikipedia ni en Wikidata, no hay verificadores que lo hayan analizado (E3), y no se pudo acceder a la página legal del medio. No se identifica propietario ni empresa editora. Sin embargo, la regla establece que si Wikipedia o Wikidata describen el medio como periódico con web oficial en este dominio y los verificadores no lo señalan, puede aprobarse; aquí falta precisamente esa prueba externa. Al no poder verificar de forma independiente su fiabilidad ni su propiedad, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/latribuna.hn",
+      "own": false,
+      "text": "Dominio registrado el 2000-01-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.latribuna.hn/",
+      "own": true,
+      "text": "título: Diario La Tribuna - Noticias de Honduras, Sucesos, Deportes y Más; og:site_name: Diario La Tribuna; descripción: Últimas noticias de Honduras, Latinoamérica y el mundo. Política, Economía, Salud, Deportes, Fútbol, Entretenimiento y Más."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22latribuna.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Capturan a cuatro personas por presunta corrupción en CONDEPOR y OABI | Fiscalía acusa a exjefes de OABI y Condepor por fraude"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

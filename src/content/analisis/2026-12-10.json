@@ -1,0 +1,1938 @@
+{
+  "day": "2026-12-10",
+  "vetted": [
+    {
+      "domain": "vivirediciones.es",
+      "status": "revisar",
+      "reason": "Propietario identificado como VIVIR EDICIONES, S.L. con datos registrales."
+    },
+    {
+      "domain": "lavx.hu",
+      "status": "revisar",
+      "reason": "Se presenta como empresa de ingeniería AI en Budapest, pero no hay prueba externa que lo confirme."
+    },
+    {
+      "domain": "elmundofinanciero.com",
+      "status": "revisar",
+      "reason": "Solo hay auto-presentación del medio; falta prueba externa de su condición de diario."
+    },
+    {
+      "domain": "cadenadial.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican Cadena Dial como emisora de radio española propiedad del Grupo Prisa."
+    },
+    {
+      "domain": "eldiariodemadrid.es",
+      "status": "revisar",
+      "reason": "Wikipedia lo describe como medio digital español fundado en 2024, pero sin clasificarlo como periódico/diario ni identificar propietario."
+    },
+    {
+      "domain": "mlq.ai",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificables en la web del medio."
+    },
+    {
+      "domain": "agendalogistica.cl",
+      "status": "revisar",
+      "reason": "Medio digital chileno especializado en logística; describe equipo editorial pero sin propietario identificado."
+    },
+    {
+      "domain": "elconstitucional.es",
+      "status": "revisar",
+      "reason": "Estructura de contenidos muy extensa y heterogénea (moda, móviles, famosos, viajes…) que sugiere posible granja de contenido o agregador SEO."
+    },
+    {
+      "domain": "rubrum.info",
+      "status": "vetado",
+      "reason": "Verificadores independientes (Bolivia Verifica, Grupo Animal) señalaron encuestas apócrifas atribuidas a Rubrum."
+    },
+    {
+      "domain": "t.co",
+      "status": "revisar",
+      "reason": "t.co es un acortador de URL de X/Twitter, no un medio de comunicación."
+    },
+    {
+      "domain": "andaluciaeconomica.com",
+      "status": "revisar",
+      "reason": "Medio con antigüedad y estructura editorial reconocible, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "guiadelocio.es",
+      "status": "revisar",
+      "reason": "Portal de ocio/agenda, no claramente un medio informativo; sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "democrata.es",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que Demócrata.es es un medio digital español (periódico en línea),满足 criterio de prueba externa."
+    },
+    {
+      "domain": "amd.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que amd.com es la web oficial de Advanced Micro Devices, empresa estadounidense de semiconductores."
+    },
+    {
+      "domain": "donostitik.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide el medio."
+    },
+    {
+      "domain": "gva.es",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que gva.es es la web oficial de la Generalitat Valenciana, gobierno autonómico de España."
+    },
+    {
+      "domain": "eldebate.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico digital español con propietario y web oficial confirmada."
+    },
+    {
+      "domain": "clearias.com",
+      "status": "vetado",
+      "reason": "Titular sobre quantum computing sin relación apparente con un medio de noticias; posible granja de contenido."
+    },
+    {
+      "domain": "elcomentariodigital.com",
+      "status": "revisar",
+      "reason": "Dominio recién registrado (octubre 2025), sin propietario ni redacción identificados, sin verificaciones externas."
+    },
+    {
+      "domain": "laganzua.net",
+      "status": "revisar",
+      "reason": "Dominio con más de 20 años de actividad; se autodenomina revista de música independiente."
+    },
+    {
+      "domain": "elmundo.cr",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad del medio."
+    },
+    {
+      "domain": "felloai.com",
+      "status": "revisar",
+      "reason": "Es a la vez web de una empresa de software y un blog SEO de nicho sobre IA; no hay propietario ni redacción identificados."
+    },
+    {
+      "domain": "lasttour.org",
+      "status": "aprobado",
+      "reason": "Web oficial de Last Tour Concerts S.L., promotora musical identificada con propietario y actividad clara."
+    },
+    {
+      "domain": "elplural.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como diario digital español con web oficial en este dominio."
+    },
+    {
+      "domain": "forklog.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores); solo autodescripción y antigüedad del dominio."
+    },
+    {
+      "domain": "elperiodico.digital",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad del medio."
+    },
+    {
+      "domain": "madrid24horas.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; no hay prueba externa (Wikipedia, verificadores) que respalde su fiabilidad."
+    },
+    {
+      "domain": "estrelladigital.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico español con esta web oficial."
+    },
+    {
+      "domain": "indexbox.io",
+      "status": "vetado",
+      "reason": "Plataforma comercial de market intelligence que agrega datos, no un medio periodístico."
+    },
+    {
+      "domain": "itsitio.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa que identifique propietario ni redacción; solo autodescripción."
+    },
+    {
+      "domain": "marca.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata describen a MARCA como periódico deportivo español con propietario identificado (Unidad Editorial)."
+    },
+    {
+      "domain": "hispanidad.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (Lopez Samanes SL) y redacción con secciones definidas."
+    },
+    {
+      "domain": "quantumcomputingreport.com",
+      "status": "revisar",
+      "reason": "Medio especializado con contenido propio, pero sin prueba externa que confirme propiedad ni equipo editorial."
+    },
+    {
+      "domain": "lacronicadesalamanca.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "onsevilla.com",
+      "status": "revisar",
+      "reason": "Sin página legal, sin propietario identificable y sin verificación externa; no se puede confirmar como medio con redacción y criterio editorial."
+    },
+    {
+      "domain": "latribuna.hn",
+      "status": "revisar",
+      "reason": "Se identifica como diario de Honduras con dominio registrado desde 2000, pero sin prueba externa (Wikipedia, Wikidata) que confirme su condición de medio."
+    },
+    {
+      "domain": "vals.ai",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad."
+    },
+    {
+      "domain": "laopiniondezamora.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como publicación periódica desde 1992 con web oficial en este dominio."
+    },
+    {
+      "domain": "radiocanal.com.ar",
+      "status": "revisar",
+      "reason": "Medio local argentino sin prueba externa de identidad editorial ni verificaciones."
+    },
+    {
+      "domain": "nacion.com",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia confirman que La Nación es un diario costarricense con web oficial en nacion.com."
+    },
+    {
+      "domain": "reporteindigo.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico en línea mexicano con web oficial en este dominio."
+    },
+    {
+      "domain": "muypymes.com",
+      "status": "revisar",
+      "reason": "Medio digital español con trayectoria (desde 2007) y contenido especializado en pymes, pero sin propietario identificado."
+    },
+    {
+      "domain": "vanguardia.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica el dominio como web oficial de Vanguardia Liberal, diario colombiano desde 1919."
+    },
+    {
+      "domain": "decrypt.co",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad, propiedad o fiabilidad del medio."
+    },
+    {
+      "domain": "rtve.es",
+      "status": "aprobado",
+      "reason": "Radiodifusora pública española confirmada por Wikidata y Wikipedia, con web oficial en este dominio."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 367,
+      "picked": [
+        {
+          "title": "Sánchez y Feijóo se reunirán el lunes 14 de diciembre en Moncloa para empezar a trabajar en el traspaso de poderes",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html",
+          "letter": "B"
+        },
+        {
+          "title": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
+          "letter": "B"
+        },
+        {
+          "title": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Las dos grandes exigencias de Feijóo en Moncloa: estado real de las cuentas y 'agujeros' en la política exterior",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva",
+          "outlet": "El País",
+          "url": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Sánchez y Feijóo se reúnen el 14 de diciembre en La Moncloa para el traspaso",
+        "bluf": "Fuentes del Gobierno y del PP confirman la reunión de Sánchez y Feijóo el 14 de diciembre. El PP mantiene 93 exigencias y El Mundo dice que PP y Vox negocian por áreas.",
+        "facts": [
+          {
+            "text": "Pedro Sánchez, presidente del Gobierno en funciones, y Alberto Núñez Feijóo, líder del PP, fijan el 14 de diciembre a las 10:00 una reunión en La Moncloa para empezar a trabajar en el traspaso de poderes, según fuentes del Gobierno y del PP. El PP remitió 93 exigencias y Elma Saiz, portavoz del Ejecutivo, habla de «exigencias inauditas».",
+            "quote": "El presidente del Gobierno en funciones, Pedro Sánchez, y el líder del PP, Alberto Núñez Feijóo, se van a reunir el próximo lunes 14 de diciembre para abordar el traspaso de poderes tras las elecciones generales del 29 de noviembre.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Según El Mundo, los equipos de PP y Vox negocian por áreas y prevén tener el pacto listo en torno al 23 de diciembre, día de la constitución de las Cortes Generales. Feijóo compartirá con Santiago Abascal y su equipo la información del traspaso que reciba de Sánchez.",
+            "quote": "La idea de ambas formaciones es tener listo el pacto de manera «simultánea» a la constitución de las Cortes Generales. Es decir, en torno al 23 de diciembre.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Según ABC, fuentes de PP y Vox insisten en que no se han puesto encima de la mesa nombres ni cargos y que no se ha hablado de ministerios. La fundación Disenso afirma que un gobierno de coalición «deberá contar con lo que Vox aporta». Feijóo ganó las elecciones del 29 de noviembre con 134 diputados.",
+            "quote": "A pesar de que tanto fuentes de PP como Vox insisten en que todavía no se han puesto encima de la mesa nombres ni cargos; que no se ha hablado de ministerios y que ni siquiera se ha abordado con claridad si Vox estará o no en el Consejo de Ministros",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Congreso cerró el miércoles 9 de diciembre la oficina de recepción de credenciales de los diputados elegidos el 29 de noviembre tras los recursos de Vox ante la Junta Electoral Central por el voto de Melilla y del exterior. La Junta da dos días para alegaciones y se reúne el viernes 11 para resolver, según El País y El Confidencial.",
+            "quote": "Al recurso anunciado por Vox ante la Junta Electoral Central […] se sumó la impugnación en todas las provincias del voto exterior por parte del partido de Santiago Abascal, lo que provocó la paralización de la entrega de las credenciales a los futuros diputados",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "PP y Vox cierran su acuerdo con reparto de carteras antes del 23 de diciembre de 2026 y Feijóo es investido presidente del Gobierno en enero de 2027, con el traspaso iniciado el 14 de diciembre.",
+        "term": "probable",
+        "assumption": "La Junta Electoral Central levanta la parálisis de credenciales y la constitución de las Cortes se celebra el 23 de diciembre de 2026.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sí: Sánchez y Feijóo se reúnen el 14 de diciembre en La Moncloa para empezar el traspaso; PP y Vox negocian por áreas y prevén pacto hacia el 23 de diciembre. Sin información sobre normas del BOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Antena 3",
+          "stance": "confirma",
+          "quote": "El presidente del Gobierno en funciones y el líder del PP mantendrán un encuentro el próximo 14 de diciembre a las 10:00 horas para iniciar el traspaso de poderes tras las elecciones generales del 29N."
+        },
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Las fuentes gubernamentales consultadas tildan de «inauditas» las exigencias del PP y la portavoz en funciones, Elma Saiz, acusó a Feijóo de intentar gobernar «de manera anticipada»."
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "el Ejecutivo ha anunciado que Pedro Sánchez y Alberto Núñez Feijóo se reunirán el próximo lunes, a las 10.00 horas, en el Palacio de la Moncloa"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Confidencial",
+          "stance": "confirma",
+          "quote": "Pedro Sánchez y Alberto Núñez Feijóo se verán el próximo lunes, 14 de diciembre, en el Palacio de la Moncloa. […] Así lo han informado fuentes de Moncloa y de Génova"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "El presidente del Gobierno en funciones, Pedro Sánchez, y el presidente del Partido Popular, Alberto Núñez Feijóo, se reunirán el próximo lunes, a las 10 horas, en el Palacio de la Moncloa. \"El objetivo: empezar a trabajar en el traspaso de poderes\""
+        },
+        {
+          "fact": 2,
+          "outlet": "Antena 3",
+          "stance": "confirma",
+          "quote": "Lo que sí ha avanzado Alberto Núñez Feijóo es que espera cerrar las negociaciones antes del próximo 23 de diciembre, fecha en la que se constituyen las nuevas Cortes."
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "ese texto está redactado para hacerse público y solo beneficia a los de Feijóo porque así se pone el foco en esta cuestión y no en la negociación con Vox"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Confidencial",
+          "stance": "matiza",
+          "quote": "todavía tienen que cerrar su acuerdo con Vox"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "Un gobierno de coalición que quiera de verdad que España recupere su papel internacional deberá contar con lo que Vox aporta"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "Un gobierno de coalición que quiera de verdad que España recupere su papel internacional deberá contar con lo que Vox aporta"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Un gobierno de coalición que quiera de verdad que España recupere su papel internacional deberá contar con lo que Vox aporta"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Confidencial",
+          "stance": "matiza",
+          "quote": "La ofensiva de Vox para impugnar el recuento de votos de los residentes en el extranjero ha bloqueado la entrega de credenciales de los 350 diputados electos en las elecciones generales del pasado 29 de noviembre"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "este proceso ha retrasado la expedición de credenciales este miércoles […] La decisión de paralizar las credenciales se ha tomado pasadas las doce y media de la mañana de este miércoles"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "matiza",
+          "quote": "La Junta Electoral Central (JEC) prevé resolver entre este viernes y principios de la próxima semana todos los recursos de Vox que le lleguen sobre el voto CERA"
+        },
+        {
+          "fact": 4,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "a las 12:30 horas ha cerrado la oficina de recepción sin que ningún diputado se hubiera acercado a la Carrera de san Jerónimo"
+        },
+        {
+          "fact": 4,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 añade que Feijóo ganó con 134 diputados, cifra que no aparece en el texto de ABC citado ni en las confirmaciones listadas; el resto (título, resumen y reunión del 14-D) sí está respaldado.",
+        "verdict": "mantener",
+        "alternative": "El 23-D es un reloj que se ponen las propias partes y la presión de Disenso por Exteriores puede alargar la negociación; con 134 escaños, la investidura en enero exigiría apoyos de Vox u otros que la base no cuantifica, y el bloqueo de credenciales podría retrasar la constitución.",
+        "missing": "Faltan escaños de Vox y cálculos de mayoría para la investidura, una fecha de investidura en alguna fuente y la reacción de PSOE/Sumar a la reunión y a las 93 exigencias."
+      },
+      "durations": {
+        "analyse": 298.5,
+        "bodies": 0.3,
+        "contrast": 141.9,
+        "gather": 0.2,
+        "narrate": 58.1,
+        "redteam": 72.3,
+        "triage": 5.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 367,
+      "picked": [
+        {
+          "title": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Policía sitúa el origen del sello de joyas de Zapatero en una joyería de Líbano",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Policía informa al juez de que las joyas de Zapatero son de una joyería de Líbano",
+          "outlet": "El País",
+          "url": "https://elpais.com/espana/2026-12-09/la-policia-informa-al-juez-de-que-las-joyas-del-zapatero-son-de-una-joyeria-del-libano.html",
+          "letter": "B"
+        },
+        {
+          "title": "El Supremo rechaza una nueva petición de Vox para imputar a Sánchez y al Gobierno por la crisis de Ceuta",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/supremo-rechaza-nueva-peticion-vox-imputar-sanchez-gobierno-crisis-ceuta_1_13723401.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "La UDEF sitúa aparentemente el sello de las joyas de Zapatero en Líbano",
+        "bluf": "La UDEF informó al juez Calama de que el punzón de las joyas de Zapatero coincide aparentemente con una joyería de Beirut con minoristas en cuatro países. Declarará el 26 de febrero de 2027.",
+        "facts": [
+          {
+            "text": "La UDEF remitió al juez de la Audiencia Nacional José Luis Calama un informe en el que señala que el sello de las joyas incautadas a José Luis Rodríguez Zapatero, expresidente del Gobierno, coincide aparentemente con el punzón de Tufenkjian, radicada en Líbano. Se apoya en noticias periodísticas y fuentes abiertas.",
+            "quote": "La UDEF, que se apoya en noticias periodísticas y en \"fuentes abiertas\", señala que el sello […] coincide \"aparentemente\" con \"el punzón de identidad de la joyería Tufenkjian, radicada en el Líbano\".",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La UDEF situó el punzón en Tufenkjian Frères Sarl, con domicilio en Beirut y sede en Amán, y sostiene que la joyería tiene vendedores minoristas en Qatar, Emiratos Árabes Unidos, Arabia Saudí y Marruecos. La Vanguardia indica que esa conclusión avalaría la versión de Rodríguez Zapatero de que las joyas provenían de Arabia Saudí.",
+            "quote": "el punzón de las joyas pertenece a la sociedad Tufenkjian Frères Sarl […] con domicilio en Beirut, Líbano […] Esta conclusión avalaría la tesis del exlíder de los socialistas de que las joyas provenían de Arabia Saudí",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El juez José Luis Calama investiga a José Luis Rodríguez Zapatero por presuntos delitos fiscal y de contrabando y lo ha citado a declarar sobre las joyas el 26 de febrero de 2027. Se negó a responder sobre ellas en su primera declaración, en junio, y pidió una pericial propia. Yanes tasó las piezas en 1,02 millones de euros; Ansorena, en 1,3 millones.",
+            "quote": "Zapatero, que sostiene que son un regalo de la Casa Real de Arabia Saudí en 2007, ha sido citado a declarar por Calama sobre las joyas el próximo 26 de febrero",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El juez Calama investiga a Rodríguez Zapatero también en la pieza principal del caso Plus Ultra como presunto líder de una red de tráfico de influencias por su supuesta mediación en el rescate de 53 millones de euros que el Gobierno concedió a la aerolínea durante la pandemia.",
+            "quote": "El juez también investiga al exlíder socialista en la pieza principal del 'caso Plus Ultra' como presunto líder de una red de tráfico de influencias que habría obtenido beneficios económicos a cambio de su supuesta mediación en el rescate de 53 millones de euros",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La instrucción por las joyas sigue abierta: Rodríguez Zapatero declara ante el juez Calama el 26 de febrero de 2027 y la causa no se archiva antes de esa fecha; la pieza del caso Plus Ultra avanza en paralelo.",
+        "term": "probable",
+        "assumption": "El juez Calama mantiene la fecha de la citación y no archiva las diligencias sobre las joyas ni sobre Plus Ultra."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "En un informe, remitido al juez de la Audiencia Nacional que investiga al socialista, la UDEF explica que el punzón que dejaba una característica marca -18Tk- y del que alertó la joyería Yanes cuando analizó el ajuar tendría como origen la firma radicada en el Líbano."
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "La Policía reconoce que ha hecho un \"análisis básico\" de las imágenes que ha obtenido en Internet del citado fabricante libanés y que \"aparentemente el sello de identidad coincide con el sello identificado en las joyas intervenidas\"."
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "matiza",
+          "quote": "La UDEF ha localizado que el punzón, es decir la marca de las joyas, proviene de la joyería Tufenkjian del Líbano."
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "Un informe de la UDEF remitido a la Audiencia Nacional vincula el punzón «18Tk», localizado en nueve de las joyas analizadas por la joyería Yanes, con la firma Tufenkjian, radicada en Líbano"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "presentan, aparentemente , un sello de fabricante coincidente con el identificado por Yanes en las joyas intervenidas. Por otro lado, a tenor de la descripción de las joyas de la propia página web de la casa de subastas, tendrían como origen la joyería Tufenkjian"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "La joyería fue fundada en 1909, tiene sede en Jordania y cuenta con vendedores minoristas en Qatar, Emiratos, Arabia Saudí y Marruecos"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "consta que la sociedad Tufenkjian Frères Sarl fue fundada en 1909, que tiene domicilio en Beirut (Líbano) y que también consta una sede en Amán (Jordania)"
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "coincide \"aparentemente\" con \"el punzón de identidad de la joyería Tufenkjian, radicada en el Líbano\""
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "Esta joyería se fundó en 1909 y, además de su sede en Beirut, tiene otra en Amán, Jordania [...] cuenta con distribuidores minoristas en Líbano, Qatar, Emiratos Árabes Unidos, Arabia Saudí y Marruecos"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "Tufenkjian Frères Sarl, \"fundada en 1909, dedicada a la fabricación y comercialización de joyería\". Tiene domicilio en Beirut y una sede en Amán"
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC",
+          "stance": "matiza",
+          "quote": "el juez Calama investiga en una pieza separada del caso Plus Ultra al expresidente por presunto delito fiscal y de contrabando en relación con las joyas halladas en el registro de su despacho"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "matiza",
+          "quote": "Rodríguez Zapatero está investigado por un posible delito de contrabando y otro de fraude fiscal por guardar estas joyas en una caja fuerte de su despacho"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "Las piezas fueron valoradas por la joyería Yanes en 1,02 millones de euros."
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "El juez le ha vuelto a citar como investigado el 26 de febrero para que dé explicaciones sobre las joyas. En su primera comparecencia no quiso responder a preguntas sobre ese asunto."
+        },
+        {
+          "fact": 4,
+          "outlet": "La Nación (Costa Rica)",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "contradice",
+          "quote": "el juez Calama investiga en una pieza separada del caso Plus Ultra al expresidente por presunto delito fiscal y de contrabando en relación con las joyas halladas"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "contradice",
+          "quote": "Son el objeto de una pieza separada abierta por contrabando dentro de la causa que instruye Calama"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "La coincidencia del punzón podría ser casual o corresponder a la sede de Amán o a un fabricante distinto, y la instrucción podría archivarse o la cita aplazarse si la pericial propia solicitada por Zapatero respalda su versión del regalo saudí.",
+        "missing": "Falta el auto del Juzgado central de la Audiencia Nacional que fija la citación con su año y la reacción de la defensa de Rodríguez Zapatero."
+      },
+      "story": {
+        "title": "La UDEF ve coincidencia aparente entre el sello de Zapatero y una joyería libanesa",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Europa Press, la UDEF ha remitido al juez Calama un informe en el que el sello de las joyas de Zapatero coincide «aparentemente» con el punzón de una joyería libanesa.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "ha remitido al juez de la Audiencia Nacional José Luis Calama"
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "el sello que figura en las joyas de más valor que le fueron incautadas al expresidente del Gobierno José Luis Rodríguez Zapatero"
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "coincide \"aparentemente\" con \"el punzón de identidad de la joyería Tufenkjian, radicada en el Líbano\""
+                }
+              ]
+            },
+            {
+              "text": "La UDEF basa esa comparación en noticias periodísticas y en fuentes abiertas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "que se apoya en noticias periodísticas y en \"fuentes abiertas\""
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Calama cita a Zapatero a declarar sobre las joyas el 26 de febrero, tras negarse a responder en junio.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "ha sido citado a declarar por Calama sobre las joyas el próximo 26 de febrero"
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "se negara a responder sobre las mismas en su primera declaración el pasado junio"
+                }
+              ]
+            },
+            {
+              "text": "Zapatero ha pedido una pericial propia, según Europa Press.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "Zapatero ha pedido poder realizar una pericial propia"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El juez Calama investiga también a Zapatero en la pieza principal del caso Plus Ultra como presunto líder de una red de tráfico de influencias.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "El juez también investiga al exlíder socialista en la pieza principal del 'caso Plus Ultra' como presunto líder de una red de tráfico de influencias"
+                }
+              ]
+            },
+            {
+              "text": "Esa pieza investiga su supuesta mediación en el rescate de 53 millones de euros que el Gobierno concedió a la aerolínea.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-policia-situa-origen-sello-joyas-zapatero-joyeria-libano-20261209182949.html",
+                  "text": "su supuesta mediación en el rescate de 53 millones de euros que el Gobierno concedió a la aerolínea durante la pandemia"
+                }
+              ]
+            },
+            {
+              "text": "Es probable (55–80 %) que la instrucción por las joyas siga abierta y no se archive antes del 30 de abril de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el juez Calama mantiene la fecha de la citación y no archiva las diligencias sobre las joyas ni sobre Plus Ultra.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Afecta a un expresidente del Gobierno y al PSOE; la base es de cuatro fuentes originales, sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que la valoración de 1,02 millones corresponde a la joyería Yanes; la cita no nombra a Yanes. — La joyería Yanes valoró las piezas en 1,02 millones de euros y Ansorena en 1,3 millones."
+        ]
+      },
+      "durations": {
+        "analyse": 475.2,
+        "bodies": 0.5,
+        "contrast": 65.4,
+        "gather": 0.2,
+        "narrate": 44.2,
+        "redteam": 38.1,
+        "triage": 2.7
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 367,
+      "picked": [
+        {
+          "title": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "letter": "A"
+        },
+        {
+          "title": "EU-India: Council greenlights signature of historic free trade agreement",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+          "letter": "A"
+        },
+        {
+          "title": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+          "letter": "B"
+        },
+        {
+          "title": "Le Pen decidirá si Lecornu sobrevive para finiquitar la era Macron",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqd9IB2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "Council EU digital euro regulation final text December 2026",
+        "reason": "Acuerdo Consejo-Parlamento sobre euro digital publicado como nota de prensa; falta el texto oficial del reglamento para孰",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Consejo y Parlamento cierran el acuerdo del euro digital y el efectivo",
+        "bluf": "El Consejo y el Parlamento cierran el paquete de moneda única con euro digital; el Consejo autoriza la firma del tratado UE-India. En Francia, Lecornu enfrenta dos mociones de censura el 11 de diciembre.",
+        "facts": [
+          {
+            "text": "El Consejo de la UE y el Parlamento Europeo cierran un acuerdo sobre el paquete de moneda única, que abre la vía a la introducción del euro digital y a un papel reforzado del efectivo en la UE, informa el Consejo de la UE el 10 de diciembre de 2026. La fuente no informa de fecha de aplicación.",
+            "quote": "The Council and the European Parliament secured agreement on the single currency package, paving the way for the introduction of the digital euro and a strengthened role for cash in the EU.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Consejo de la UE ha autorizado la firma y la aplicación provisional del acuerdo de libre comercio entre la UE y la India, informa el Consejo el 9 de diciembre de 2026. La fuente no informa de fecha de entrada en vigor.",
+            "quote": "The Council has authorised the signature and provisional application of the EU-India free trade agreement (FTA), another important step in the EU diversification agenda.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Congreso de los Diputados suspendió el 9 de diciembre de 2026 la entrega de credenciales a los 350 diputados elegidos el 29 de noviembre tras los recursos de Vox contra el voto exterior (CERA), informa infoLibre. PP y Vox avanzan hacia un acuerdo de Gobierno antes de Navidad, según la fuente.",
+            "quote": "El bloqueo provocado por los de Abascal amenaza el calendario para constituir las Cortes el 23 de diciembre",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El primer ministro francés, Sébastien Lecornu, encara el viernes 11 de diciembre dos mociones de censura, tras aprobar por decreto la primera parte de los presupuestos de la Seguridad Social de 2027, informa La Razón. El déficit previsto de la Seguridad Social para 2027 sube a 14.000 millones de euros, según Le Monde.",
+            "quote": "El primer ministro francés, Sébastien Lecornu, se enfrenta el viernes a dos mociones de censura después de haber recurrido al decretazo para sacar adelante sin votación parlamentaria la primera parte de los presupuestos de la Seguridad Social para 2027",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Lecornu sobrevive a las dos mociones de censura del 11 de diciembre de 2026 porque el Reagrupamiento Nacional no las apoya, y vuelve a someterse a votaciones de censura para terminar la tramitación de los presupuestos de 2027.",
+        "term": "probable",
+        "assumption": "El Reagrupamiento Nacional mantiene su intención declarada de no censurar y no retira su apoyo por una concesión pendiente con Le Pen.",
+        "answer": {
+          "state": "respondida",
+          "text": "La UE cierra el paquete de moneda única con euro digital y refuerzo del efectivo; el Consejo autoriza la firma del tratado con la India. En Francia, Lecornu enfrenta dos mociones de censura el 11 de diciembre."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Parlamento Europeo",
+          "stance": "confirma",
+          "quote": "Parliament and Council have agreed on the legal framework of the digital euro, giving citizens and businesses a safe and innovative way to pay and reducing reliance on non-EU providers."
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "The Objective",
+          "stance": "confirma",
+          "quote": "tras recibir hoy el visto bueno del Consejo (gobiernos) para su rúbrica y su aplicación provisional mientras se completa el proceso de ratificación definitiva"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Confidencial",
+          "stance": "confirma",
+          "quote": "La ofensiva de Vox para impugnar el recuento de votos de los residentes en el extranjero ha bloqueado la entrega de credenciales de los 350 diputados electos en las elecciones generales del pasado 29 de noviembre"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "este proceso ha retrasado la expedición de credenciales este miércoles y, por ende, la llegada de los nuevos diputados para acreditarse en el Congreso"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "la decisión del partido de Abascal de recurrir el recuento del voto CERA en toda España ha paralizado el trámite de recogida de actas"
+        },
+        {
+          "fact": 3,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "El Congreso ha dejado en suspenso este miércoles la recepción de acreditaciones de los diputados electos en las elecciones generales del pasado 29 de noviembre ante la decisión de Vox de recurrir"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "El Congreso decidió este miércoles a mediodía cerrar la oficina de recepción de las credenciales de todos los diputados elegidos en las elecciones del pasado 29 de noviembre"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "The Objective",
+          "stance": "matiza",
+          "quote": "mociones de censura presentadas contra él por los grupos de izquierda […] activase este martes un mecanismo constitucional para aprobar el presupuesto de la seguridad social saltándose el voto del Parlamento"
+        }
+      ],
+      "redteam": {
+        "headline": "El déficit de 2027 de 14.000 millones atribuido a Le Monde no aparece en el texto citado (solo se aporta La Razón, truncado), y el hecho 3 convierte el \"presumen de avanzar\" de PP y Vox en avance confirmado.",
+        "verdict": "mantener",
+        "alternative": "Lecornu puede sobrevivir por pura aritmética parlamentaria (PS e izquierda radical no alcanzan mayoría absoluta) y la posición de RN ser accesoria; la segunda moción podría además no llegar a votarse si se cierra un acuerdo presupuestario antes de Navidad.",
+        "missing": "Falta el texto de Le Monde sobre el déficit de 2027 y una declaración formal de la dirección de RN (no fuentes \"no oficializadas\") sobre el sentido de su voto."
+      },
+      "story": {
+        "title": "La UE avanza con el euro digital y el acuerdo con la India",
+        "paragraphs": [
+          [
+            {
+              "text": "El Consejo y el Parlamento Europeo cierran un acuerdo sobre la moneda única que abre la vía al euro digital, informa el Consejo de la UE.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Consejo de la UE",
+                  "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+                  "text": "The Council and the European Parliament secured agreement on the single currency package, paving the way for the introduction of the digital euro and a strengthened role for cash in the EU."
+                }
+              ]
+            },
+            {
+              "text": "El Consejo de la UE autoriza la firma y la aplicación provisional del acuerdo de libre comercio con la India.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Consejo de la UE",
+                  "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+                  "text": "The Council has authorised the signature and provisional application of the EU-India free trade agreement (FTA)"
+                }
+              ]
+            },
+            {
+              "text": "Las normas tocan el euro y el comercio con la India, que España aplicará después.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "La Vanguardia informa de que el Congreso ha suspendido la entrega de credenciales a los 350 parlamentarios elegidos el 29 de noviembre, tras los recursos de Vox sobre el voto CERA.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+                  "text": "ha suspendido la entrega de credenciales a los 350 parlamentarios elegidos el 29 de noviembre"
+                },
+                {
+                  "outlet": "El País",
+                  "url": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
+                  "text": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva"
+                }
+              ]
+            },
+            {
+              "text": "Según La Vanguardia, el bloqueo amenaza el calendario para constituir las Cortes el 23 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+                  "text": "El bloqueo provocado por los de Abascal amenaza el calendario para constituir las Cortes el 23 de diciembre"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según La Razón, Le Pen decidirá si Lecornu sobrevive.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Razón",
+                  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqd9IB2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqdw?oc=5",
+                  "text": "Le Pen decidirá si Lecornu sobrevive para finiquitar la era Macron"
+                }
+              ]
+            },
+            {
+              "text": "El Reagrupamiento Nacional ha manifestado, según La Razón, su intención de no censurar al Ejecutivo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Razón",
+                  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqd9IB2gFBVV95cUxOOHYtUExNWk1JSzlpbHVTN19KRFdGaFViSEljNnlUaHVDeXdvdlF1RDU2dEdLdVlieC1FZlN2a1NwTzkwNzFNRUQ5cHhNeXF6WS0yd1pPd1pSZF9DSlhidDNPb3dqQVJWNjFMRjdsVmltaFFmSEIzUmthRHRuZUFwTmRPQkN4T0tlQVl2MzRNV2JaSUhVbTJJTmhBUmJiZUQwYjVwSXJlQkNPODlBRzRNdmNBeVBiRVFnWlczVXJQYXE5eW03SGNDci1BOGMwQjVOaTlaSHljdERqdw?oc=5",
+                  "text": "El Reagrupamiento Nacional ha manifestado su intención de no censurar al Ejecutivo"
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que el acuerdo es una afirmación de los propios partidos (presumen), no un hecho verificado. — Según La Vanguardia, PP y Vox avanzan a buen ritmo hacia un acuerdo de Gobierno antes de Navidad.",
+          "las citas no lo dicen: Que el decreto aprobó la primera parte de los presupuestos de la Seguridad Social por decreto. — Según La Razón, Lecornu afronta el viernes dos mociones de censura tras aprobar por decreto la primera parte de los presupuestos de la Seguridad Social para 2027."
+        ]
+      },
+      "durations": {
+        "analyse": 393.4,
+        "bodies": 9.1,
+        "contrast": 42,
+        "gather": 0.3,
+        "narrate": 65.1,
+        "redteam": 99,
+        "triage": 6.3
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 367,
+      "picked": [
+        {
+          "title": "Vox presenta 301 enmiendas a los Presupuestos de Almeida: devolver la tasa de basuras y retirar la inversión de las ZBE",
+          "outlet": "20minutos",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZOZ3laUThYem5BZmdyVlpDS0xPNXhMUmZ1OHRSbi15WE80dnpkYkZNeHRvV1VsQ1dFYVVONGQwOFhCTW5BU1ZBQmdVQ1N1MHhOWGZfc0U0SHhRNGxfblczeUxCQlJSSjdkRlZEUlNsQ2VmUWxnSkw4YXdycE1UYVBaTnVib2dobUpuUm1CUkVzLWVsNVZZdDBRWTFUbmhpUlJIcG53VGFBa0xuNG5ENjJibnJteG1GWHhHVFBraHNqOTU0STJ0M2ZWTGFxaExrWFBwTEFCV0xEeW9aZ2hR?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Vox presenta 301 enmiendas a las cuentas de Almeida y reclama un \"cambio de rumbo\" con la vivienda como prioridad",
+          "outlet": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTFJJdnExT3o5UUJ6NHhxQ3M4OUNMOE1YZl9qQjR5QktSZ3hFdHNtWHdqOHQ1VHdyWHJoWVctWGszUkttcHBUeEpvYXc1NjFRNUZiTVkzNTlBS3RyblVkeE4zQ1VaTTVDLVlBdkVHcmlxaVl3SXd1V0dTVlJNc09xVnc2MnFxSXVrMzZJUnNWS29pem5IaE14TkhJN2VVczB2WFUtLVlSOEJtcm5GR2Fud0FGeC1FOEJzWExDRWhyNDNjX29oUGtnZEZKRjlIZmJneEE2eUdta2ZFWlZZ?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "El Gobierno de Ayuso, señalado por la Intervención General de Madrid por su \"habitual\" infrafinanciación de la sanidad pública",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZ3JCbjh0b1UtUlFDVzVvSlQ3bFpOcTJoVWRGWUQ4czFONXVvUkc4Mmk3N2xGQjR6U3RPWFpwRnNOWHNGamQzUTJtWXVuel8tZTBpUWl4WDJ5NnFfbjJCc2VjeTRhcTFKU1J3V1JfTmRhYnRRcnE0eERtRHVwVmZtSDBnMUJEOEdhVDJiQ1JWNUktMEc2Zkd0Mk5tVkRzRnp6ZW5obFhFeUxmMlBBNmxBS0VCOEQtLXYxdkkybU1nTFFaNHZ2SFI1MHBmVk9ta25ESklTenhnbU9XWklrTFFGdjUwS05PMzBMMDgwU9IB8gFBVV95cUxNeF9vT0Q1ZFNZUVNyR0lZdDVQcWNzRFNNV3ZVUUEycGw2ay0zS29pQ3luVC1QVnpTb0p2bkVOaktRendpSDdobkp3WWJ3M3BRenljRkxvOGRSLXl5T0xTYURNQmVhX2Zfb3BXMnctN1Q4dW0yeENOUU0zamh5cVp6bHEwVmthNEgyNnZ3eHhSbXZnVzNPU1pfdHZvNGdkWU1PRVN0MV9PZWRaQUpBUHFiTWgzSkVjYVRNT1lOOXFYTDFMZDMzNzBuTXdWS1dEZGI2WktJeDVRaGt3U2hLZXdlblNTaXFBcWJMMmpNOXk1SVVYQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El nuevo túnel de la Castellana abrirá al tráfico el 17 de diciembre",
+          "outlet": "Telemadrid",
+          "url": "https://www.telemadrid.es/noticias/madrid/nuevo-tunel-castellana-abre-trafico-17-diciembre_1_2864520.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Vox presenta 301 enmiendas a los presupuestos de Almeida y reclama vivienda",
+        "bluf": "Vox presenta 301 enmiendas a los presupuestos de Almeida: tasa de basuras, ZBE y vivienda. Almeida anuncia que los túneles de Castellana y A-5 abren el 17 y el 23 de diciembre.",
+        "facts": [
+          {
+            "text": "El 9 de diciembre de 2026 Vox presenta 301 enmiendas a los presupuestos del Ayuntamiento de Madrid de José Luis Martínez-Almeida, según 20 Minutos: incluyen devolver la tasa de basuras y retirar la inversión de las zonas de bajas emisiones (ZBE). La fuente no detalla su coste.",
+            "quote": "Vox presenta 301 enmiendas a los Presupuestos de Almeida: devolver la tasa de basuras y retirar la inversión de las ZBE",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Europa Press informa de que Vox, con esas 301 enmiendas, reclama un \"cambio de rumbo\" en la política de vivienda del Ayuntamiento de Madrid y la coloca como prioridad. La fuente no da el reparto de enmiendas por área.",
+            "quote": "Vox presenta 301 enmiendas a las cuentas de Almeida y reclama un \"cambio de rumbo\" con la vivienda como prioridad",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Plural, según elDiario.es, informa de que la Intervención General de la Comunidad de Madrid advierte en tres informes (2022, 2023 y 2024) que la falta de dotación de la sanidad pública madrileña es \"práctica habitual\". En 2024 el presupuesto inicial fue de 6.298 millones de euros y los créditos definitivos, de 8.731 millones, un 38,64% más.",
+            "quote": "Así lo advierte la Intervención General de la Comunidad de Madrid en tres informes consecutivos, correspondientes a 2022, 2023 y 2024 , sobre las cuentas de distintos centros del Servicio Madrileño de Salud",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "José Luis Martínez-Almeida, alcalde de Madrid, anuncia el 9 de diciembre de 2026 que el túnel del paseo de la Castellana abre al tráfico el 17 de diciembre de 2026 y el túnel de la A-5, el 23 de diciembre, con la superficie terminada en el primer trimestre de 2027.",
+            "quote": "El nuevo túnel del paseo de la Castellana abrirá a la circulación el próximo 17 de diciembre, según ha anunciado el alcalde de Madrid, José Luis Martínez-Almeida.",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las 301 enmiendas de Vox no salen adelante en bloque y Almeida aprueba los presupuestos municipales de 2027 tras acuerdos puntuales con otros grupos.",
+        "term": "probable",
+        "assumption": "Vox presenta las enmiendas desde la oposición y no suma votos suficientes para imponerlas; Almeida conserva la alcaldía.",
+        "answer": {
+          "state": "respondida",
+          "text": "Almeida anuncia que el túnel de Castellana abre el 17 de diciembre y el de la A-5 el 23 de diciembre de 2026, con superficie terminada en el primer trimestre de 2027. Vox presenta 301 enmiendas a los presupuestos municipales. La Intervención General señala infrafinanciación \"habitual\" de la sanidad madrileña."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P4' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "Vox presenta 301 enmiendas a las cuentas de Almeida y reclama un \"cambio de rumbo\" con la vivienda como prioridad"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "infoLibre",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC Madrid",
+          "stance": "confirma",
+          "quote": "el túnel de Castellana Norte abrirá al tráfico el próximo 17 de diciembre. Así lo ha confirmado el alcalde de Madrid, José Luis Martínez-Almeida"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es Madrid",
+          "stance": "matiza",
+          "quote": "El nuevo túnel de Castellana Norte […] abre al tráfico el 17 de diciembre, la próxima semana, adelantándose a los plazos inicialmente marcados."
+        },
+        {
+          "fact": 4,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 aporta cifras de 2024 (6.298 y 8.731 millones, +38,64%) que no aparecen en el texto de la fuente, que solo da el 24,97% de 2022; además ese hecho versa sobre la sanidad de la Comunidad de Madrid y no encaja con el resto del informe.",
+        "verdict": "mantener",
+        "alternative": "El PP puede aprobar las cuentas con su propia mayoría o con el apoyo o abstención de Vox, y alguna enmienda aislada (p. ej. la de vivienda) podría prosperar, de modo que no habría un rechazo por bloques ni acuerdos puntuales necesarios.",
+        "missing": "Faltan el reparto de escaños del pleno municipal, las declaraciones del PP y de otros grupos sobre las cuentas de 2027 y el calendario previsto de aprobación presupuestaria."
+      },
+      "story": {
+        "title": "Almeida anuncia la apertura del túnel de la Castellana el 17 de diciembre",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Telemadrid, Almeida anuncia que el túnel de la Castellana abre al tráfico el 17 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/madrid/nuevo-tunel-castellana-abre-trafico-17-diciembre_1_2864520.html",
+                  "text": "abrirá a la circulación el próximo 17 de diciembre, según ha anunciado el alcalde de Madrid, José Luis Martínez-Almeida"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "20 Minutos informa de que Vox presenta 301 enmiendas a los presupuestos municipales de Almeida, con la tasa de basuras y las ZBE entre ellas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "20minutos",
+                  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFZOZ3laUThYem5BZmdyVlpDS0xPNXhMUmZ1OHRSbi15WE80dnpkYkZNeHRvV1VsQ1dFYVVONGQwOFhCTW5BU1ZBQmdVQ1N1MHhOWGZfc0U0SHhRNGxfblczeUxCQlJSSjdkRlZEUlNsQ2VmUWxnSkw4YXdycE1UYVBaTnVib2dobUpuUm1CUkVzLWVsNVZZdDBRWTFUbmhpUlJIcG53VGFBa0xuNG5ENjJibnJteG1GWHhHVFBraHNqOTU0STJ0M2ZWTGFxaExrWFBwTEFCV0xEeW9aZ2hR?oc=5",
+                  "text": "Vox presenta 301 enmiendas a los Presupuestos de Almeida: devolver la tasa de basuras y retirar la inversión de las ZBE."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que las 301 enmiendas no salgan adelante en bloque y que Almeida apruebe los presupuestos de 2027 tras acuerdos puntuales, antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Vox no suma votos suficientes para imponer sus enmiendas desde la oposición y que Almeida conserva la alcaldía.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Importa porque los plenos municipales deciden la tasa de basuras, las ZBE y la vivienda, y la sanidad madrileña depende de ampliaciones de crédito que señalaba la Intervención.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La cita no nombra el túnel de la A-5; el sujeto de «cuya puesta en servicio» no aparece en el texto citado. — El túnel de la A-5 tiene prevista su puesta en servicio el 23 de diciembre.",
+          "las citas no lo dicen: La cita dice «este espacio» sin nombrar la superficie de la Castellana; el antecedente no aparece en el texto citado. — Almeida explica que la superficie de la Castellana estará abierta en el primer trimestre de 2027.",
+          "no responde a la pregunta — Europa Press recoge que Vox reclama un \"cambio de rumbo\" con la vivienda como prioridad.",
+          "no responde a la pregunta — El Plural, según elDiario.es, informa de que la Intervención General de la Comunidad de Madrid advierte en tres informes, de 2022 a 2024, que la falta de dotación es una práctica habitual.",
+          "las citas no lo dicen: La cita dice «un año después» sin el año 2024; no consta que las cifras sean de ese ejercicio. — En 2024, el presupuesto inicial fue de 6.298 millones de euros y los créditos definitivos, de 8.731 millones, un 38,64 % más."
+        ]
+      },
+      "durations": {
+        "analyse": 73,
+        "bodies": 1,
+        "contrast": 142.6,
+        "gather": 0.1,
+        "narrate": 52.5,
+        "redteam": 150.4,
+        "triage": 5.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 367,
+      "picked": [
+        {
+          "title": "Los ocho polémicos años de Tezanos en el CIS: tildó de «fanfarronería trumpista» las encuestas que vaticinaban una mayoría de PP y Vox",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd19UajdpZ0N0MlpJY2JncVVRTXJFdGdab2d6YUVnazU3ZnVXbVMycU0zbTNkUGxzRWlQYTBDLVBPMmYxS0ZFc1diRk80OURoRzNNbHNHcE5USkNEUzdESHhndWExR0p5MWlmZ3BTWFI5MmdwUkxQTDYxYU50cFlfNjR0UVM0YlhLM3dteE5nQkdTV2R1V0xZN9IBngFBVV95cUxQOENINFZjcnNFNmFFSGNUa0JPRUZEREctUW1NNy13MTdiVHFnMWFyaExoWEVtbF9PbzR6RmpXX3hmX2NocG1ncTY5R1lYTFo2LXgtSDZQZHh2V0d2c244SkgzbmxpY1RtRXZ0TllqcVdRUFRkQ284TXVlaS1ITVJmaTJNUWdJMDZsWF9rbW9nZjlzZjVOQnpmaVIwV2UxQQ?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Huelga de médicos en Madrid este jueves 10 de diciembre: hasta cuándo durarán los paros y qué pasa con las citas",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS0NFbFJKQ0Znd3pFN082bmNpTU1CbFlLcFhWbm94RC1zZHhhQm9nQjlUSGVZTTNWMk9adzFKdEkybzR0MzFPU0k4NmxHdlFKTXZhQlFyV0c0YWk4ZTcyQzU5eWxpSWIxVU41VjBsSGtPbEdOWUttN3EtOVZDb3FNRTBYN0k3dFZiM3YtR2Nrd1JmRWlKeFHSAZsBQVVfeXFMT2JKbkxRUVhSNk9JVHFjcVhzR2piS1UxamMzWXhFWk5CZWQ3czVBRXB6bFktVU1BemR6WjZrdFJtUFh2VlhGemkySTRuNlgxdXhUdGRSTzFSS3pxNlQxTGZRRGxEZjE1X1Y4LW5nLWYyaFNVTjN6VUpMMW9VZktkdS1DYnd4OTNXNmF5UWxMZG5IZ1h3TjFfaG1xQzg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Protesta silenciosa de los docentes en huelga para denunciar la “censura” en las aulas madrileñas",
+          "outlet": "Madridiario",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZMNnFtOVRfUVNJeHd6VDNwZFdXb2ZGR1pNdWdETG1ZTmNQc1YwSHl4Vm84OUxraG9SYm5SRFdOWC0yWG1hU2Y3WjhUUWtQS0ZKMFhqTkJ6M254emdUaWNEb3lkUWthMDl1S3ppa3ZsaDB4dDl5RUxFZk03QnRZQ0xVSl93cjQ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Médicos y docentes salen a la huelga en Madrid",
+        "bluf": "Médicos hacen huelga en Madrid el 10 de diciembre de 2026 y docentes protestan en huelga contra la «censura» en las aulas. Ninguna fuente aporta encuestas nuevas sobre opinión pública.",
+        "facts": [
+          {
+            "text": "Demócrata informa de una huelga de médicos en Madrid el jueves 10 de diciembre de 2026, con paros y afectación de citas. El texto expone el cauce de negociación en la Mesa Sectorial de Sanidad con los sindicatos del SERMAS y las aprobaciones needed del Consejo de Gobierno o la Asamblea.",
+            "quote": "Huelga de médicos en Madrid este jueves 10 de diciembre: hasta cuándo durarán los paros y qué pasa con las citas",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Madridiario informa de una protesta silenciosa de docentes en huelga para denunciar la «censura» en las aulas madrileñas. La fuente no informa de cifra de participantes ni de fecha.",
+            "quote": "Protesta silenciosa de los docentes en huelga para denunciar la «censura» en las aulas madrileñas",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las movilizaciones se prolongarán en Madrid más allá del 10 de diciembre de 2026, con nuevas jornadas de paro en Sanidad y Educación antes de fin de año.",
+        "term": "probable",
+        "assumption": "Que la Comunidad de Madrid no cierre antes un acuerdo con los sindicatos que desconvoque las jornadas de paro."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Plural",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Que el 10 de diciembre sea una jornada puntual de paros ya convocados y que, al abrirse la Mesa Sectorial sin una plataforma reivindicativa concreta definida, la movilización se deshinche antes de fin de año.",
+        "missing": "Falta la convocatoria sindical con calendario de paros, la respuesta de la Comunidad de Madrid y al menos una segunda cabecera que confirme la huelga médica y la fecha de la protesta docente."
+      },
+      "story": {
+        "title": "Madridiario informa de protesta silenciosa de docentes en huelga por censura en aulas madrileñas",
+        "paragraphs": [
+          [
+            {
+              "text": "Madridiario informa de una protesta silenciosa de docentes en huelga por la «censura» en las aulas madrileñas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Madridiario",
+                  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZMNnFtOVRfUVNJeHd6VDNwZFdXb2ZGR1pNdWdETG1ZTmNQc1YwSHl4Vm84OUxraG9SYm5SRFdOWC0yWG1hU2Y3WjhUUWtQS0ZKMFhqTkJ6M254emdUaWNEb3lkUWthMDl1S3ppa3ZsaDB4dDl5RUxFZk03QnRZQ0xVSl93cjQ?oc=5",
+                  "text": "Protesta silenciosa de los docentes en huelga para denunciar la “censura” en las aulas madrileñas."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Con dos fuentes, sin encuestas ni cifras de participación, la base es baja; estas movilizaciones sirven para medir el pulso social en Sanidad y Educación.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que los paros afecten a las citas: la cita solo pregunta qué pasa con ellas. — Demócrata informa de una huelga de médicos en Madrid el jueves 10 de diciembre, con paros que afectan a las citas."
+        ]
+      },
+      "durations": {
+        "analyse": 176.2,
+        "bodies": 2.3,
+        "contrast": 4.4,
+        "gather": 0.1,
+        "narrate": 23.1,
+        "redteam": 68.9,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 60,
+      "picked": [
+        {
+          "title": "Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today",
+          "outlet": "AMD",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjB2aFpaWVF0UU1DQ0p1YW1PS2t1LTBLSHotb3dYbkNDdzZNQXhOS25wdzd2Zkh6WDFjMzJkSS15MUVKVnd2bDN5Q29yN2JyOTNUdWY3MTEyajh5U3V1NGJYMHItSFF6Y2hiMDlMYnhWNEh4dm5yWkE4aHlJZzBUYmRmVEtDaEpjNG9XendUYW0zOUMwdV9LSWdMN0xMSVozaEpIaEJPdVlIa3UyaEU3ag?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "b13122",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13122",
+          "letter": "A"
+        },
+        {
+          "title": "b13111",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13111",
+          "letter": "A"
+        },
+        {
+          "title": "b13120",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13120",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "AMD informa 109 TPS de Qwen4-35B-A3B el día de su salida en Ryzen AI Max",
+        "bluf": "AMD informa el 9 de diciembre de 2026 de Qwen4-35B-A3B a 109 TPS en Ryzen AI Max. llama.cpp corrige qwen4exp en Vulkan y en QKV fusionado. Sin benchmarks de calidad en las fuentes.",
+        "facts": [
+          {
+            "text": "AMD informa el 9 de diciembre de 2026 de soporte el mismo día del lanzamiento para Qwen4-35B-A3B en su procesador Ryzen AI Max, con 109 TPS y ejecución disponible desde ese día. La fuente no informa de otros benchmarks.",
+            "quote": "Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El build b13122 de llama.cpp, del 9 de diciembre de 2026, añade al backend Vulkan un patrón SIGMOID -\u003e SCALE -\u003e DSV4_HC_POST para la cadena hc_post de qwen4exp, mantiene las tres operaciones juntas en graph_optimize y agrega casos en test-backend-ops. La fuente no informa de cifras de rendimiento.",
+            "quote": "vulkan : fuse qwen4exp's SIGMOID -\u003e SCALE -\u003e hc_post chain again ( #33710 ) […] Add a SIGMOID -\u003e SCALE -\u003e DSV4_HC_POST pattern that reuses the hc_post gate path with an input scale of 1, keep it together in graph_optimize, and add test-backend-ops cases for the new chain.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El build b13111 de llama.cpp, del 9 de diciembre de 2026, corrige la proyección QKV fusionada en qwen4exp: usa build_qkv en capas de atención completas y conserva la disposición por cabeza de consulta y puerta con los strides del tensor de proyección, con una prueba de regresión que compara QKV fusionada y separada.",
+            "quote": "model : fix fused QKV support in qwen4exp ( #33853 ) […] Use build_qkv for full attention layers and preserve the per-head query and gate layout using the projection tensor strides.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El build b13120 de llama.cpp, del 9 de diciembre de 2026, acota en Vulkan los bucles de logits, gating y sesgo de topk_moe por experts_per_thread * WARP_SIZE para mantener probs[] y selection_probs[] en registros cuando n_experts viene de un push constant con 160, 288 y 384 expertos. La fuente no informa de cifras de ganancia.",
+            "quote": "vulkan: optimize expert selection in topk_moe ( #33170 ) […] so probs[] and selection_probs[] also stay in registers there when n_experts comes from the push constant (160, 288 and 384 experts).",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Antes del 31 de diciembre de 2026, un Strix Halo de 128 GB corre Qwen4-35B-A3B con las correcciones de Vulkan y de QKV fusionado de llama.cpp del 9 de diciembre de 2026, y las cifras que circulen serán de TPS hasta que aparezcan benchmarks de calidad del modelo.",
+        "term": "probable",
+        "assumption": "Los 109 TPS de AMD corresponden a una cuantización de Qwen4-35B-A3B que cabe en la memoria unificada del Ryzen AI Max.",
+        "answer": {
+          "state": "parcial",
+          "text": "AMD informa el 9 de diciembre de 2026 de Qwen4-35B-A3B a 109 TPS en Ryzen AI Max, listo ese día. llama.cpp corrige el mismo día qwen4exp en Vulkan y en QKV fusionado. Las fuentes no informan de estado de pesos abiertos ni de benchmarks de calidad."
+        }
+      },
+      "lint": [
+        "tecnologia: Respuesta 1: 'T1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El anuncio de AMD puede referirse a su propia pila (ROCm/LM Studio) y no a llama.cpp, y los 109 TPS declarados por el fabricante pueden no reproducirse en un Strix Halo de 128 GB con las correcciones Vulkan y de QKV fusionado.",
+        "missing": "Los textos citados no llevan fecha ni SKU; falta una medición independiente en Strix Halo de 128 GB y cualquier contraste externo al anuncio de AMD y al propio repositorio."
+      },
+      "story": {
+        "title": "AMD informa de 109 TPS con Qwen4-35B-A3B en Ryzen AI Max",
+        "paragraphs": [
+          [
+            {
+              "text": "AMD informa de soporte para Qwen4-35B-A3B en su Ryzen AI Max desde el día de su lanzamiento, con 109 TPS.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "AMD",
+                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjB2aFpaWVF0UU1DQ0p1YW1PS2t1LTBLSHotb3dYbkNDdzZNQXhOS25wdzd2Zkh6WDFjMzJkSS15MUVKVnd2bDN5Q29yN2JyOTNUdWY3MTEyajh5U3V1NGJYMHItSFF6Y2hiMDlMYnhWNEh4dm5yWkE4aHlJZzBUYmRmVEtDaEpjNG9XendUYW0zOUMwdV9LSWdMN0xMSVozaEpIaEJPdVlIa3UyaEU3ag?oc=5",
+                  "text": "Day-0 Qwen4-35B-A3B on AMD Ryzen™ AI Max Processor: 109 TPS, ready to run today."
+                }
+              ]
+            },
+            {
+              "text": "Ninguna fuente indica el tamaño ni la cuantización del modelo, ni trae benchmarks de calidad; la única cifra es la de AMD.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que un Strix Halo de 128 GB ejecute Qwen4-35B-A3B con estas correcciones antes del 31 de diciembre de 2026.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que los 109 TPS de AMD corresponden a una cuantización de Qwen4-35B-A3B que cabe en la memoria unificada del Ryzen AI Max.",
+              "kind": "asuncion"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — En llama.cpp, la build b13122 vuelve a fusionar en Vulkan la cadena hc_post de qwen4exp.",
+          "no responde a la pregunta — La build b13111 corrige el soporte de QKV fusionado en qwen4exp.",
+          "las citas no lo dicen: El número de build b13120 y que la cita diga que se acotan bucles; la cita solo habla de que probs[] y selection_probs[] quedan en registros para 160, 288 y 384 expertos. — Con b13120, Vulkan acota los bucles de topk_moe para 160, 288 y 384 expertos."
+        ]
+      },
+      "durations": {
+        "analyse": 231.1,
+        "bodies": 1.3,
+        "contrast": 0.8,
+        "gather": 0.1,
+        "narrate": 35.1,
+        "redteam": 167.3,
+        "triage": 4.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 60,
+      "picked": [
+        {
+          "title": "b13121",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+          "letter": "A"
+        },
+        {
+          "title": "v2026.51.0 (release candidate)",
+          "outlet": "Lemonade releases",
+          "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.51.0",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp gana hasta un 16% en prefill Vulkan en GCN con tile de 128x128",
+        "bluf": "llama.cpp b13121 da hasta 16% más en prefill a la matmul i-quant/K-quant en GCN con un tile 128x128, limitado a RADV. Lemonade v2026.51.0 excluye gfx950 del backend Vulkan.",
+        "facts": [
+          {
+            "text": "llama.cpp b13121 (9 de diciembre de 2026): en Vulkan, la matmul i-quant y K-quant en GCN pasa del tile de 64x64 a uno de 128x128; reduce a la mitad el tráfico de memoria compartida por MAC y llega a un 16% más rápido en prefill. El cambio se limita a RADV, medido en Vega 20; AMDVLK mantiene el 64x64.",
+            "quote": "The medium tile for the quant matmul is 64x64 on GCN. The 128x128 large tile halves the shared memory traffic per MAC and is up to 16% faster at prefill batch sizes.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Lemonade publica la versión candidata v2026.51.0 el 9 de diciembre de 2026 con el cambio «exclude gfx950 GPUs from the Vulkan backend» (#4413) y con los paquetes Vulkan UMD marcados como recommends en Debian (#4407). La fuente no informa de gfx1151 ni de cifras de velocidad en Vulkan.",
+            "quote": "fix(llamacpp): exclude gfx950 GPUs from the Vulkan backend by @superm1 in #4413 […] debian: Set Vulkan UMD packages as recommends by @superm1 in #4407",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El 16% de este commit no llega a un Strix Halo con gfx1151: el tile grande se midió solo en RADV/Vega 20 y queda limitado a esa familia y a los tipos medidos, mientras Lemonade ajusta la selección de backend por familia de GPU AMD (excluye gfx950 de Vulkan).",
+        "term": "muy probable",
+        "assumption": "gfx1151 no pertenece a la familia GCN que trata el commit y no cae en los tipos medidos en Vega 20, así que la ruta de tile grande no se aplica a ese chip.",
+        "answer": {
+          "state": "respondida",
+          "text": "En Vulkan, llama.cpp b13121 usa en GCN un tile 128x128 para i-quant/K-quant: mitad del tráfico de memoria compartida por MAC y hasta 16% más en prefill, solo en RADV (medido en Vega 20). Lemonade v2026.51.0 excluye gfx950 de Vulkan. Sin datos de gfx1151."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Que Lemonade excluya gfx950 de Vulkan responda a un fallo concreto de ese chip en RADV y no a una regla general de selección por familia, y que Strix Halo pueda ganar rendimiento por otras rutas de matmul no medidas en el commit.",
+        "missing": "Falta el changelog completo de Lemonade (PR #4413 y #4407) y una fuente que clasifique gfx1151/Strix Halo fuera de la familia GCN."
+      },
+      "story": {
+        "title": "llama.cpp b13121 pasa la matmul i-quant y K-quant de GCN a tile 128x128",
+        "paragraphs": [
+          [
+            {
+              "text": "Según las notas de llama.cpp b13121, la matmul i-quant y K-quant en Vulkan para GCN pasa a un tile de 128x128, hasta un 16 % más rápido en prefill.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+                  "text": "vulkan: use the large tile for the i-quant and K-quant matmul on GCN"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+                  "text": "The 128x128 large tile halves the shared memory traffic per MAC and is up to 16% faster at prefill batch sizes."
+                }
+              ]
+            },
+            {
+              "text": "Esas notas miden el tile grande solo en RADV sobre Vega 20; AMDVLK y los drivers propietarios se quedan en el tile medio.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+                  "text": "The GCN MMQ large tile was only measured on RADV/Vega 20, so keep AMDVLK and proprietary drivers on the medium tile."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que la mejora del 16 % no llegue a un Strix Halo con gfx1151, antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que gfx1151 no es GCN y no entra en los tipos medidos en Vega 20, así que la ruta de tile grande no se le aplica.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Una de las dos fuentes es un borrador de Lemonade generado por IA y pendiente de revisión humana, así que la base es media.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 253.7,
+        "bodies": 0.1,
+        "contrast": 0.6,
+        "gather": 0.2,
+        "narrate": 29.5,
+        "redteam": 239.4,
+        "triage": 3.5
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 60,
+      "picked": [
+        {
+          "title": "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+          "letter": "C"
+        },
+        {
+          "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "OpenAI informa de un salto de 0,26 a 0,52 en su modelo interno",
+        "bluf": "OpenAI: su modelo interno pasa de 0,26 a 0,52 en ingeniería simulada; Astra, entre 0,21 y 0,25. En EBR-bench, Gemini 4 Carbon suma 7,2 objetivos. Las fuentes no informan de pesos abiertos.",
+        "facts": [
+          {
+            "text": "Según Epoch AI, Gemini 4 Carbon completó 7,2 objetivos más tras ocho rondas de práctica del juego Earthborne Rangers; 13 jugadores humanos sumaron 9 de media. Gemini 4 Neon sumó 5,0, Claude Fable 5.2, 4,4, GPT-5.6 Sol, 2,4 y Claude Fable 5, 1,3 (The Decoder, 9 de diciembre de 2026).",
+            "quote": "After eight unscored practice rounds of the board game Earthborne Rangers, Gemini 4 Carbon completed 7.2 more objectives than without practice. The 13 human players averaged nine more, according to Epoch AI.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La fuente informa de las ganancias de práctica en EBR-bench de Gemini 4 Carbon, Gemini 4 Neon, Claude Fable 5.2, GPT-5.6 Sol y Claude Fable 5. La fuente no informa de modelos de pesos abiertos (9 de diciembre de 2026).",
+            "quote": "Gemini 4 Carbon showed the largest gain from practice on the EBR-bench board game benchmark, improving 80 percent as much as the average human player.",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ],
+        "judgment": "OpenAI, Google y Anthropic seguirán aportando las cifras de referencia de frontera antes del 31 de marzo de 2027; los modelos de pesos abiertos quedarán fuera de estos benchmarks públicos de simulación e ingeniería.",
+        "term": "probable",
+        "assumption": "Ningún laboratorio de pesos abiertos publica puntuaciones comparables en ingeniería simulada o en EBR-bench antes de esa fecha."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El título y el resumen atribuyen a OpenAI cifras (0,26 a 0,52 en su modelo interno; Astra entre 0,21 y 0,25) que no aparecen en la fuente, y convierten el silencio del artículo sobre pesos abiertos en un dato.",
+        "unsupported": "(b) la base (hechos 1 y 2) solo describe ganancias de práctica en EBR-bench y el silencio de una única fuente; no habla de modelos de pesos abiertos ni de benchmarks de simulación e ingeniería, exclusión que procede de la asunción declarada.",
+        "verdict": "retirar",
+        "alternative": "Que la ausencia de pesos abiertos refleje solo la selección de modelos del informe y el foco en un benchmark concreto de retención factual (EBR-bench), no una exclusión estructural de esos modelos.",
+        "missing": "Lista completa de EBR-bench/Epoch AI y puntuaciones de laboratorios de pesos abiertos; fuente que verifique las cifras de OpenAI y Astra."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "La única fuente (S1, The Decoder) solo informa de modelos de pesos cerrados y no da ningún dato de modelos de pesos abiertos, así que no responde a la pregunta de la sección sobre la frontera cerrada frente a la abierta."
+      },
+      "durations": {
+        "analyse": 336.3,
+        "bodies": 0.3,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 4.9,
+        "redteam": 94.7,
+        "triage": 2.8
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T6",
+      "pool": 60,
+      "picked": [
+        {
+          "title": "Speeding Quantum Computing Through Application of Reinforcement Learning-Enhanced AI",
+          "outlet": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFFwOVJ2TmdzTDdxRUYyZFg4bllrS2RnckR5M0JXUGdpekVJa2ZwZTY0SnBuTWdOTXNaMHdkTW1GeWFQZ05DeXl1eDU0ZmR4aVZvZVJ0aDlNT3pFX3dnRm94Y2tueUlsQ0V4ZzBfNzhFd05Kb1MzWXBnM3RtZHd2eUJ3V1lfeTIzQUlmbUVGZkJrLVRXZEItN0twMWRBRmZOc2k0?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Quantum Computing Study Cuts Bitcoin Key-Recovery Estimate to 21 Seconds",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Google Quantum AI estima recuperar una clave Bitcoin en 21 segundos con 37 máquinas",
+        "bluf": "Sin fidelidad medida ni ventaja demostrada. Un preprint de Google Quantum AI y KTH modela 21 segundos para recuperar una clave Bitcoin con 37 máquinas tolerantes a errores, frente a 292 en una sola.",
+        "facts": [
+          {
+            "text": "El 9 de diciembre de 2026, un preprint de arXiv de Google Quantum AI y del KTH Real Instituto de Tecnología estima que una flota de 37 computadores cuánticos superconductores con corrección de errores unidos por red convencional, o 13 con enlaces cuánticos, recorta la recuperación de una clave privada de Bitcoin de 292 segundos a 21 segundos.",
+            "quote": "The paper estimates that 37 quantum computers connected by a conventional network could reach the 21-second mark. A second approach would require 13 machines equipped with quantum links",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 9 de diciembre de 2026, el mismo estudio modela una probabilidad del 96,6% de terminar el cálculo antes del siguiente bloque de Bitcoin, frente al 61% de la estimación anterior; para Litecoin la sube al 87% desde el 14% y para Dogecoin al 71% desde menos del 1%.",
+            "quote": "The paper's 96.6% estimate measures the chance that the calculation finishes before the next block appears.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El 21 segundos y las 37 máquinas quedan como cifra de referencia para medir riesgo criptográfico, no como resultado de hardware.",
+        "term": "probable",
+        "assumption": "que ninguna empresa publique antes de esa fecha mediciones de fidelidad de qubits lógicos o una ventaja cuántica demostrada en hardware.",
+        "answer": {
+          "state": "parcial",
+          "text": "Las fuentes no informan de récords de fidelidad ni de ventaja demostrada. Un preprint modela 21 segundos y 37 máquinas para recuperar una clave Bitcoin, con 96,6% de éxito antes del siguiente bloque; no da tasa de error ni número de qubits."
+        }
+      },
+      "lint": [
+        "tecnologia: Hecho 1: 'clave' juicio de valor en el hecho, regla R17"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Yahoo",
+          "stance": "confirma",
+          "quote": "Google says 13 quantum computers could break a bitcoin key in 21 seconds"
+        },
+        {
+          "fact": 2,
+          "outlet": "Yahoo",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 2 añade cifras de Litecoin (87% desde 14%) y Dogecoin (71% desde \u003c1%) que no aparecen en el texto de la fuente, igual que el número exacto de 37/13 máquinas y la fecha 9 de diciembre de 2026.",
+        "verdict": "mantener",
+        "alternative": "Los mismos hechos permiten leer el 21 segundos como movimiento de posicionamiento de Google Quantum AI (y aviso para acelerar el migration post-cuántica), no como métrica neutral de riesgo criptográfico.",
+        "missing": "Falta el preprint de arXiv y el estudio previo para verificar 37/13 máquinas, la fecha y Litecoin/Dogecoin, más la reacción de criptógrafos y de Bitcoin Core."
+      },
+      "story": {
+        "title": "Estudio modela cálculo de Bitcoin sin recuperar clave real, con máquinas aún inexistentes",
+        "paragraphs": [
+          [
+            {
+              "text": "El preprint modela el cálculo y no recupera ninguna clave real de Bitcoin, según The Quantum Insider.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+                  "text": "The researchers modeled the computation and did not recover a live Bitcoin key."
+                }
+              ]
+            },
+            {
+              "text": "El estudio parte de máquinas rápidas y tolerantes a fallos que todavía no existen.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/09/quantum-computing-study-cuts-bitcoin-key-recovery-estimate-to-21-seconds/",
+                  "text": "assuming access to fast, fault-tolerant quantum computers that do not yet exist"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que 21 segundos y 37 máquinas sirvan como referencia de riesgo criptográfico, no como resultado de hardware, antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que ninguna empresa publique antes de esa fecha mediciones de fidelidad de qubits lógicos o una ventaja cuántica demostrada en hardware.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "La base es una sola fuente original, sin documento oficial; el estudio sirve para decidir si la migración a firmas post-cuánticas se vuelve urgente.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La autoría: Google Quantum AI y KTH no aparecen en las citas. — The Quantum Insider informa de que un preprint de Google Quantum AI y del KTH estima en 21 segundos el tiempo para recuperar una clave privada de Bitcoin con 37 computadores cuánticos conectados por red convencional."
+        ]
+      },
+      "durations": {
+        "analyse": 288.7,
+        "bodies": 1.7,
+        "contrast": 35.5,
+        "gather": 0.1,
+        "narrate": 30.8,
+        "redteam": 22.5,
+        "triage": 3.9
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 81,
+      "picked": [
+        {
+          "title": "Eoniq Fund lanza un nuevo fondo de hasta 50 millones para invertir en startups españolas en fases iniciales",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/venture-capital/eoniq-fund-lanza-un-nuevo-fondo-de-hasta-50-millones-para-invertir-en-startups-espanolas-en-fases-iniciales/",
+          "letter": "C"
+        },
+        {
+          "title": "Un análisis de sangre para anticiparse a la demencia: ELE Biotech cierra más de un millón de euros para llevarlo a los hospitales",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/inversiones/un-analisis-de-sangre-para-anticiparse-a-la-demencia-ele-biotech-cierra-mas-de-un-millon-de-euros-para-llevarlo-a-los-hospitales/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "ELE Biotech cierra una ronda de algo más de un millón de euros",
+        "bluf": "ELE Biotech cerró una ronda de algo más de 1 M€: 57% ayudas, 25% préstamo público, 18% capital privado. Eoniq Venture Capital lanza un fondo de 30 a 50 M€ para startups españolas seed.",
+        "facts": [
+          {
+            "text": "ELE Biotech cerró una ronda de algo más de un millón de euros para la validación clínica de ELEarly Dementia. Según El Referente, la ronda se reparte entre un 18% de capital privado, un 57% de ayudas y premios a fondo perdido y un 25% de préstamo público. La fuente no informa de la sede de la compañía.",
+            "quote": "La startup biotecnológica ELE Biotech ha cerrado una ronda de algo más de un millón de euros para avanzar en la validación clínica de ELEarly Dementia […]",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Eoniq Venture Capital puso en marcha Eoniq Mediterranean Seed Fund II y aspira a captar entre 30 y 50 millones de euros para invertir en startups españolas en fases pre-seed y seed, según El Referente. Prevee inversiones iniciales de alrededor de 100.000 euros por compañía y hasta 3 millones acumulados.",
+            "quote": "ha puesto en marcha Eoniq Mediterranean Seed Fund II, un nuevo vehículo con el que aspira a captar entre 30 y 50 millones de euros para invertir en startups españolas en fases pre-seed y seed",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Eoniq adquirió la gestora Mar Océana Venture Capital Investments, que gestionará el fondo. El vehículo figura en la Comisión Nacional del Mercado de Valores desde el 13 de noviembre de 2026 como fondo de capital riesgo europeo.",
+            "quote": "El lanzamiento se produce después de que Eoniq adquiriera la gestora Mar Océana Venture Capital Investments, que será la encargada de gestionar el fondo.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Eoniq Venture Capital señala que su estrategia se dirige a fundadores establecidos en España y no se limita a los polos de Madrid y Barcelona.",
+            "quote": "La propia firma señala que su estrategia se dirige a fundadores establecidos en España y no se limita a los principales polos de Madrid y Barcelona.",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Eoniq Mediterranean Seed Fund II cerrará su captación dentro del rango de 30 a 50 millones de euros e invertirá en startups españolas fuera de Madrid antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "Eoniq capta al menos la parte baja de su rango y ejecuta inversiones iniciales de alrededor de 100.000 euros por compañía.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sí: ELE Biotech cerró una ronda de algo más de un millón de euros, según El Referente el 9 de diciembre de 2026. La fuente no informa de su sede. Eoniq lanzó un fondo de 30 a 50 M€ para startups españolas seed."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Eoniq repite el esquema de su fondo I, que se quedó en unos 16 M€, y el fondo II puede cerrar muy por debajo del suelo de 30 M€ o concentrar sus inversiones en Madrid y Barcelona pese a su estrategia declarada de no limitarse a esos polos.",
+        "missing": "Falta una segunda fuente (además del único El Referente) y datos de Eoniq/CNMV sobre avances de captación del fondo II y su distribución geográfica real."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna de las tres fuentes sitúa en Madrid una ronda de 1 M€ o más, una adquisición o un cierre de startup: ELE Biotech y Eoniq no se ubican y la fuente de Expansión no trata de startups."
+      },
+      "durations": {
+        "analyse": 82.5,
+        "bodies": 0.5,
+        "contrast": 14.9,
+        "gather": 0.1,
+        "narrate": 5.1,
+        "redteam": 67.3,
+        "triage": 4.6
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 81,
+      "picked": [
+        {
+          "title": "Unicorn Factory Lisboa abre las candidaturas para From Start-to-Table con una nueva categoría Agritech y 21.000 euros en premios",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/portugal/actualidad/unicorn-factory-lisboa-abre-las-candidaturas-para-from-start-to-table-con-una-nueva-categoria-agritech-y-21-000-euros-en-premios/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Unicorn Factory Lisboa abre la 8.ª edición de From Start-to-Table",
+        "bluf": "Unicorn Factory Lisboa abre candidaturas hasta el 10 de enero de 2027 para From Start-to-Table, con nueva categoría Agritech y 21.000 euros en premios. Sin información de aperturas o cierres de hubs en España.",
+        "facts": [
+          {
+            "text": "Unicorn Factory Lisboa abre el plazo de candidaturas de la 8.ª edición de From Start-to-Table, su programa de aceleración en innovación alimentaria, abierto hasta el 10 de enero de 2027. Incorpora la categoría Agritech junto a Tecnología F\u0026B y Nuevos Productos Alimentarios, con 21.000 euros en premios y edición entre febrero y abril de 2027.",
+            "quote": "Ya está abierto el plazo de presentación de candidaturas para la 8.ª edición de From Start-to-Table […] Las candidaturas están abiertas hasta el 10 de enero de 2027.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Unicorn Factory Lisboa dice que las startups seleccionadas acceden a proyectos piloto, mentoría, inversores y a una red de socios internacionales en España, Polonia y Brasil. La fuente no informa de aperturas o cierres de hubs, aceleradoras o incubadoras en España.",
+            "quote": "con vistas al desarrollo de proyectos piloto, mentoría especializada y apoyo en el contacto con inversores, así como acceso a nuevos mercados a través de la red de socios internacionales en España, Polonia y Brasil",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ],
+        "judgment": "La edición de Lisboa no añade infraestructura en España: su aportación al ecosistema español es la vía de pilotos y socios de su red, y los participantes se sabrán antes del bootcamp presencial de febrero de 2027.",
+        "term": "probable",
+        "assumption": "La red de socios internacionales del programa en España admite startups de ese país en la convocatoria.",
+        "answer": {
+          "state": "parcial",
+          "text": "Única convocatoria nueva detectada: la 8.ª edición de From Start-to-Table de Unicorn Factory Lisboa, con candidaturas abiertas hasta el 10 de enero de 2027 y edición en febrero-abril de 2027. Sin información de aperturas o cierres de hubs, aceleradoras o incubadoras en España."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 2 dice que las startups seleccionadas \"acceden\" a pilotos, mentoría e inversores, cuando la fuente habla de oportunidades \"con vistas al desarrollo\" de pilotos; y la edición \"entre febrero y abril de 2027\" del hecho 1 no aparece en el texto fuente transcrito.",
+        "unsupported": "Fallan (a) y (b): \"no añade infraestructura en España\" se afirma como hecho a partir del silencio de la fuente (que solo omite hubs), y el juicio introduce un \"bootcamp presencial de febrero de 2027\" ausente de la base y de la fuente.",
+        "verdict": "retirar",
+        "alternative": "Que la ausencia de mención de hubs no implique que Lisboa no refuerce su presencia en España (ya tiene red de socios allí y Delta Cafés como socio principal), y que la comunicación de seleccionados coincida con el propio arranque del programa en febrero.",
+        "missing": "Una sola fuente; faltan la web/caller oficial de Unicorn Factory Lisboa (calendario de selección y formato del programa) y fuentes sobre hubs e incubadoras en España."
+      },
+      "story": {
+        "title": "Unicorn Factory Lisboa abre convocatoria hasta el 10 de enero de 2027",
+        "paragraphs": [
+          [
+            {
+              "text": "El Referente informa de que Unicorn Factory Lisboa ha abierto el plazo de candidaturas para la 8.ª edición de From Start-to-Table.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/portugal/actualidad/unicorn-factory-lisboa-abre-las-candidaturas-para-from-start-to-table-con-una-nueva-categoria-agritech-y-21-000-euros-en-premios/",
+                  "text": "Ya está abierto el plazo de presentación de candidaturas para la 8.ª edición de From Start-to-Table"
+                }
+              ]
+            },
+            {
+              "text": "Las candidaturas están abiertas hasta el 10 de enero de 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/portugal/actualidad/unicorn-factory-lisboa-abre-las-candidaturas-para-from-start-to-table-con-una-nueva-categoria-agritech-y-21-000-euros-en-premios/",
+                  "text": "Las candidaturas están abiertas hasta el 10 de enero de 2027."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La única fuente es El Referente, sin confirmación de otro medio, y no informa de aperturas ni cierres de hubs, aceleradoras o incubadoras en España.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El programa de aceleración en innovación alimentaria incorpora la categoría Agritech y suma 21.000 euros en premios.",
+          "no responde a la pregunta — Según El Referente, las startups seleccionadas podrán optar a proyectos piloto, mentoría y la red de socios internacionales en España, Polonia y Brasil."
+        ]
+      },
+      "durations": {
+        "analyse": 60.4,
+        "bodies": 0.4,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 31.8,
+        "redteam": 57.3,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 31,
+      "picked": [
+        {
+          "title": "Jota, de Los Planetas, recupera mañana en el Reina Sofía su proyecto 'Plena Pausa' sobre el cine inédito de Iván Zulueta",
+          "outlet": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNHQ3NWVHRU9fRTU3SkVwYzZweFJyMnBGbGpTcEpqQWNLVGg3TDVUQ3pPaUlfVEgzMkxOSFcxaEVqMVVTR2FqZ2xBdjhaOXpHOEw4UXpBaFQ4ekloZmwta1RiSHZTcEp3dVI4NERkTnJVYmJmRi1HU0JIaUdzeWZlWVRrelh6cF90X3FGNVZvcXNPUWQzcEhjeXdySUI3MC1LdklsTDRxbDVpaGFvN2UyY0pBQU1sdmFNRC02YlFfOC1rZjdKRVZubHB3TFRPdlRxZHdFbzljTUlMRGRnSWtDeno3SHpLeVNpMVVIcExpVXdDcnA1ZHVJTEo1NG83T1U?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "El Festival de Coros de Malasaña lleva al barrio esta Navidad 20 conciertos gratis y hasta una ronda de juglares",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTlFQVzR2WmNXX1lhXy12ZnFFODdyd2VzY3A2NVAwZWJZeVU1WW0yMER1cGJ2dVB5R3RzZWJIMFJYZTEzejZpeWE5cnZGTlNPWDZ5cTVqeEx6S0NsWXo0dFQydUctRXJjcVR5Wm4wd1VFdHgtTV9DR1BkdVUyLU9sbkdsb3huX2dYMmlQNmZubEM3cXhHLW1obGdWM1ExYXlTSFJhWnE5SjZxWldjclpaT2dPejU5QXQ3NHFaOXhkZ2ZXZjZ5ckIwUnprcmIyZkFFajBYTV9jOEVZZ9IB3wFBVV95cUxQUGZ1Y1lKbHlmbm8tMGtxaGdURkcwaHhrWmh3c2tSNk5VQlF6b2sxN1hKRmxHV0h1TWJTWk5DTk5MaEpNN0NzQnJrbXc3VDR3SUFRMkFQb1FaY01uSUFNRGYtUU8yb1RfTl9WTFQ4c3lrN2g4clBxaXZ2TnZsWGVwSjM2VzFTZ0NtVi1KYmZZVkRqMmpvcFR6YVE3YTVvUTlyTjBIV1FOQm5JNlNzS0NkV21McHQzeDZ3SzFuS2hoSERVVXRIc1dpQVBDZzhaLVh4R29kVkNGS04yM19Nemw0?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Descubre el ‘Museo Oculto’ del Reina Sofía",
+          "outlet": "El País",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWl9Db2FyRE5rQ2JPNlVXQkpBNGQyOGVfdGY2UlRFeVJWVVl5cnI4bTZOUEVWTGxhNWV0Q2YyMlNSd3JGZ3NoY0FhVDFFMUdoNENxdzZSX0xqcFpHNkxNQzlvVXpyODBRb3FfMEVwSGxKRGNFTEp6RU13X19EdEV6Tk1ZRHFJWkNxblFLN3RaYlVWUDFFcDBtMVpNTjV3bmFuX2F3NklpYnpmb2lRZDJwT2tR?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Qué hacer en Madrid del 9 al 13 de diciembre",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeXdsejdZTVNhb2VyaDJ6TDN5MGNaSTZJYm5fZVkwR3NIQy1tNUdlWkNiOGFXRmpjYjBLd2ZOdnZuVTNiZjZCZmQ3YzdRc2ZGeGRPOG1sWmVxcmY0TFpWRnpnQThlR3hRZjd1U2JEMXgxRUZ2QV9zemhiWVJ4cFd5SG1KUFljRFVjX3FWXzFseWR6RkN1bkp3SGtIZWxmMTd2MU85LU95Z3BwU3lZalA4TjFPamlrQ2xMaUNuQ3V2TDdHNDBIVTNoMUsxbU5pVEM2aW1Iam56V2lEY25EanFkU1NRNng3dEZZb19jdkV2VQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Concierto: Tuba Christmas. Conservatorio profesional de Música Amaniel",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQV2czanlqdWJoX0h1cUt5T191RTY4THpnVFlVUGdXQ1gxeDZyRzlEY25lNTBYTDFMWFpQTTZZS2lXMWVnYjAtamhHWjNRZTV5aEFwTlp3UWNMMDd3d0VLRGhsVmZobFJ5by1JdFBOMFRzZVpseGoxMUw1NHU3OG1BV1ljbFpvWE40QjN4RDhVc2htOXd6TUtvSEhvd3BKaXhHUDlEUlVndFZTVXo1RHFWeXJTYTBneU13c1FpbXdDQWp3Uk1KWXdUcHNCQTJOS0dIQ3VxVkQ1RXJaNzVJTWJNcUttc0h1S0pSeGFSODJ3TG5VS1ZIYndrWUE1RVItWTBmd1dJeXFMaWRQM01GbmZNcDFMbE8ySXl0VEo4dlhJU0d0X3ZDS3lSeVRXS3Zuc3JHdm9LQWlXRlJDTGhyVEJ3NDY3eUtHOGJhMmFULUFrNHc2RW1PUXhScUQwNXkzekFPdTZfWGozdjVTN0xicXc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "1 planes para elegir, hasta el 13 dic 2026",
+        "facts": [
+          {
+            "text": "«XIX O Dikhipen. Pluralidad Gitana: ciclo de cine en el Cine Doré» en Cine Doré (Filmoteca Española) (Usera), del 11 dic 2026 al 13 dic 2026, 3 €: Ciclo de cine de autor con tres películas (Ciudad sin sueño, Gipsy Queen y Naquerar), coloquios y elenco presente.",
+            "quote": "Fechas: del 11 al 13 de diciembre de 2026. Lugar: Cine Doré, Filmoteca Española (C. de Santa Isabel, 3, Madrid). Entradas: 3 €",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 151.1,
+        "triage": 2.4
+      }
+    }
+  ]
+}

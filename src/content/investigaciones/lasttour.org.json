@@ -1,0 +1,51 @@
+{
+  "domain": "lasttour.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio lasttour.org corresponde a Last Tour Concerts S.L., una promotora musical con más de 20 años de experiencia (E2, E3). La web es su sitio oficial donde anuncian sus propios conciertos y servicios (E6), lo que encaja como fuente primaria sobre sí misma. El resultado de Wikipedia (E4) no se refiere a este medio sino a un álbum de Marilyn Manson, por lo que no aporta verificación externa. No hay señales negativas en verificadores (E5) ni indicios de granja de contenido o SEO. Al ser la web oficial de una empresa/promotora sobre sus propias noticias, se aprueba como tipo 'organizador'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lasttour.org",
+      "own": false,
+      "text": "Dominio registrado el 2021-01-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lasttour.org/es/",
+      "own": true,
+      "text": "título: LAST TOUR - LAST TOUR; og:site_name: LAST TOUR; descripción: Web oficial de la promotora musical Last Tour. Más de 20 años de experiencia en la industria musical y cultural."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lasttour.org/es/aviso-legal/",
+      "own": true,
+      "text": "Agenda Festivales Artistas Consultoría y Proyectos en es eu pt Somos Festivales Artistas Espacios Consultoría y Proyectos Agenda Noticias LinkedIn LK Facebook FB X X Youtube YT Instagram IG Prensa Contacto en es eu pt LAST TOUR CONCERTS S.L. en el marco del Programa ICEX Next , ha contado con el apoyo de ICEX y con la cofinanciación del fondo europeo FEDER . La finalidad de este apoyo es contribuir al desarrollo internacional de la empresa y de su entorno. Bizkaiko Foru Aldundiak finantzatu du proiektu hau, 2021ko Nazioartekotzerako Programaren barruan. Este proyecto ha sido financiado por la Diputación Foral de Bizkaia dentro del Programa para la Internacionalización 2021. --\u003e Prensa Contacto Newsletter a su página. --\u003e Acepto la Política de Privacidad * Debes completar el reCAPTCHA para…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/The_Last_Tour_on_Earth",
+      "own": false,
+      "text": "The Last Tour on Earth. The Last Tour on Earth es el primer álbum en vivo de la banda estadounidense de metal industrial Marilyn Manson, lanzado en 1999. Vendió 2.000.000 de copias en todo el mundo. \"The Last Tour on Earth\", la traducción sería \"La última gira en la tierra\", marca el fin del \"Omega and The Mechanical Animals\". Las canciones fueron grabadas en los tours de Mechanical Animals /Rock is Dead Tour, God Is in the TV y Mechanical Animals World Tour. El único sencillo que se editó para este álbum fue \"Astonishing Panorama of the Endtimes\"."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lasttour.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Marc Scibilia regresará en 2027 con conciertos en Barcelona, Madrid, A Coruña y Bilbao"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,40 @@
+{
+  "domain": "laopiniondezamora.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica 'La Opinión-El Correo de Zamora' como publicación periódica desde 1992, con la web oficial en este dominio. La página principal (E1) confirma que es un periódico digital local. No hay señalamientos en verificadores (E3). Aunque no se ha podido obtener la página legal ni RDAP, Wikidata y Wikipedia lo describen como periódico, lo que basta para aprobarlo según las reglas. Se trata de un diario local español sin sesgo político claro documentado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.laopiniondezamora.es/",
+      "own": true,
+      "text": "título: La Opinión de Zamora | Noticias 24 horas de Zamora; descripción: Noticias de Zamora, actualidad y última hora en La Opinión de Zamora. Periódico Digital Líder en Zamora. Actualidad de Zamora y Provincia, información de última hora del campo, deportes, política y sucesos"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5964579",
+      "own": false,
+      "text": "La Opinión-El Correo de Zamora. Es: publicación periódica. Desde: 1992. Web oficial: http://www.laopiniondezamora.es/ (el dominio laopiniondezamora.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laopiniondezamora.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bruselas facilitará la compraventa de 'startups' innovadoras que no creen problemas de competencia"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

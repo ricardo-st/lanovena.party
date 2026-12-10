@@ -1,0 +1,17 @@
+domain: latribuna.hn
+name: 'Diario La Tribuna'
+status: revisar
+kind: diario
+country: HN
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como diario de Honduras con dominio registrado desde 2000, pero sin prueba externa (Wikipedia, Wikidata) que confirme su condición de medio.'
+  - 'Sin resultados en verificadores de hecho; no hay elementos para vetarlo, pero tampoco para aprobarlo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/latribuna.hn' }
+  - { label: 'Página principal', url: 'https://www.latribuna.hn/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22latribuna.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

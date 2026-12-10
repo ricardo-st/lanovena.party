@@ -1,0 +1,39 @@
+{
+  "domain": "elperiodico.digital",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 muestra que el medio se autodenomina 'diario digital de referencia en España', pero no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su identidad ni trayectoria. No se ha encontrado página legal (aviso legal), lo que impide identificar propietario ni redacción. La prueba E3 parece referirse a una verificación sobre contenido boliviano ajeno al medio y no aporta información relevante sobre este dominio. La prueba E1 (registro RDAP de 2018) por sí sola no avala la fiabilidad. Sin propietario identificado, sin página legal, sin respaldo externo y con características propias de un agregador o sitio SEO, las dudas son suficientes para no aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elperiodico.digital",
+      "own": false,
+      "text": "Dominio registrado el 2018-07-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elperiodico.digital/",
+      "own": true,
+      "text": "título: ElPeriodico.digital | Noticias De España Y El Mundo En Tiempo Real; og:site_name: ElPeriodico.digital; descripción: ElPeriodico.digital - Tu diario digital de referencia en España. Últimas noticias de política, economía, tecnología, deportes, sociedad e internacional actualizadas las 24 horas."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodico.digital%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Productos decomisados por el Senasag Tarija sí fueron donados - Bolivia Verifica (Bolivia Verifica)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Qué Cambia Con La Nueva Ley Andaluza De Ciencia E Innovación"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,21 @@
+domain: eldebate.com
+name: 'El Debate'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Ediciones Catolicos y Vida Pública'
+orientation: der
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico digital español con propietario y web oficial confirmada.'
+  - 'Wikipedia documenta el periódico histórico homónimo, aportando contexto editorial externo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldebate.com' }
+  - { label: 'Página principal', url: 'https://www.eldebate.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldebate.com/espana/20261209/gobierno-recurre-constitucional-ayudas-cine-castilla-leon-considerarlas-ilegales_489774.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Debate' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q114050859' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldebate.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

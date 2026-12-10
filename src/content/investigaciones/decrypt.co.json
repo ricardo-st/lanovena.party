@@ -1,0 +1,40 @@
+{
+  "domain": "decrypt.co",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se identifica como Decrypt, un medio digital sobre cripto y tecnología, pero no hay prueba externa que confirme su propiedad ni su redacción. E2 es irrelevante: la búsqueda en Wikipedia arrojó un artículo sobre criptografía ('harvest now, decrypt later'), no sobre el medio. No hay ficha en Wikipedia para Decrypt que permita verificar su perfil editorial. Los verificadores (E3) no tienen resultados, lo cual no aporta información positiva ni negativa. Sin aviso legal accesible y sin RDAP, no se puede confirmar propietario ni jurisdicción con certeza. La falta de pruebas externas suficientes impide aprobarlo; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://decrypt.co/",
+      "own": true,
+      "text": "título: Decrypt: AI, Bitcoin, Culture, Gaming, and Crypto News - Decrypt; og:site_name: Decrypt; descripción: The next-generation media outlet navigating the intersection of culture and technology."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Harvest_now%2C_decrypt_later",
+      "own": false,
+      "text": "Harvest now, decrypt later. Surveillance strategy. In cryptography, harvest now, decrypt later (HNDL) is a surveillance strategy that relies on the acquisition and long-term storage of currently unreadable encrypted data awaiting possible breakthroughs in decryption technology that would render it readable in the future. In November 2026, the United States–China Economic and Security Review Commission warned that Chinese hacking groups were harvesting vast numbers of encrypted Western files for possible later decryption."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22decrypt.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If | Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

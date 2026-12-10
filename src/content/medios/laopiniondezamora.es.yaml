@@ -1,0 +1,17 @@
+domain: laopiniondezamora.es
+name: 'La Opinión de Zamora'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como publicación periódica desde 1992 con web oficial en este dominio.'
+  - 'Se identifica a sí mismo como periódico digital de Zamora.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.laopiniondezamora.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5964579' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laopiniondezamora.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

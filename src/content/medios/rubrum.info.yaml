@@ -1,0 +1,19 @@
+domain: rubrum.info
+name: 'Rubrum'
+status: vetado
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Verificadores independientes (Bolivia Verifica, Grupo Animal) señalaron encuestas apócrifas atribuidas a Rubrum.'
+  - 'No se identifica propietario ni redacción en la web del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rubrum.info' }
+  - { label: 'Página principal', url: 'https://rubrum.info/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://rubrum.info/somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Ribes_rubrum' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rubrum.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

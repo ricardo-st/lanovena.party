@@ -1,0 +1,39 @@
+{
+  "domain": "onsevilla.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "OnSevilla se presenta como una agenda de ocio y cultura en Sevilla (E2). No hay página legal disponible, por lo que no se puede identificar propietario ni equipo editorial. No consta en Wikipedia, Wikidata ni verificadores externos (E3), y la ausencia de resultados en verificadores no prueba fiabilidad. El contenido analizado parece ser notas informativas sobre exposiciones (E4), sin criterio editorial claro. Sin pruebas externas que avalen su existencia como medio reconocido y sin información de propiedad, no es posible aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/onsevilla.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-12-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://onsevilla.com/",
+      "own": true,
+      "text": "título: OnSevilla Ocio y Cultura | OnSevilla; og:site_name: ONSEVILLA; descripción: Agenda de actividades culturales y de ocio en la ciudad de Sevilla"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22onsevilla.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exposición: Fátima Moreno en el CAAC de Sevilla 2026-2027"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

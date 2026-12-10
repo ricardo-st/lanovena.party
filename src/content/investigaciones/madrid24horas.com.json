@@ -1,0 +1,39 @@
+{
+  "domain": "madrid24horas.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro desde 2012 (E1), pero eso por sí solo no aporta credibilidad. La página principal (E2) se presenta como un sitio de planes, cultura y barrios de Madrid, sin identificar propietario ni equipo editorial, y no hay página legal accesible. No aparece en verificadores (E3), lo cual tampoco es positivo por sí mismo. Sin Wikipedia, Wikidata ni ninguna prueba externa que confirme su condición de medio con criterio editorial, no puedo aprobarlo. Podría ser una granja de contenido SEO sobre planes en Madrid o un blog sin estructura periodística real. Sin pruebas suficientes para decidir, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madrid24horas.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-01-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.madrid24horas.com/",
+      "own": true,
+      "text": "título: Madrid24Horas | Planes, cultura, barrios y actualidad de Madrid; og:site_name: Madrid 24 horas; descripción: Madrid24Horas te ofrece cada día ideas para disfrutar la ciudad: planes culturales, rutas por barrios, gastronomía, escapadas, actualidad local y lo mejor de Madrid contado desde dentro."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madrid24horas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Ballet del Gran Teatro de Ginebra estrenará en Madrid un espectáculo inspirado en los espejismos"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

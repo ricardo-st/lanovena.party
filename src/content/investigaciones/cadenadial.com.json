@@ -1,0 +1,58 @@
+{
+  "domain": "cadenadial.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que Cadena Dial es una emisora de radio española propiedad del Grupo Prisa, con web oficial en cadenadial.com. El aviso legal (E3) identifica como titular a Sociedad Española de Radiodifusión, S.L.U., filial de Prisa. No hay señalamientos en verificadores (E6). Se trata de una cadena de radio comercial consolidada y reconocida, sin contenido político partidista. Todo concuerda; se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cadenadial.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-03-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cadenadial.com/",
+      "own": true,
+      "text": "título: Escucha Cadena Dial - La mejor música en español; og:site_name: Cadena Dial; descripción: Escucha la mejor emisora de música en español. Todo sobre Atrévete o Dial Tal Cual y las noticias y videoclips de tus artistas favoritos."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cadenadial.com/aviso-legal",
+      "own": true,
+      "text": "Aviso legal - Cadena Dial Directo | | NEWSLETTER Podcast Programas Atrévete ¿Qué Falló En Lo Vuestro? Dial Tal Cual Hoy Salimos Ir a programas Programación Música Secciones Estilo de vida Televisión Salud Mascotas Corazón Educación Recetas Belleza Artistas Eventos Dial al Sol Vive Dial Premios Dial Tenerife Encuentros Dial Dial Únicas y Únicos Hoy en Dial Dial Tal Cual Chenoa Shakira Malú Viernes de Trivial Cuentas remuneradas Pelo con volumen SuperDial Síguenos Contacta - Emisoras Aviso Legal 1.Datos identificativos En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, a continuación se reflejan los siguientes datos: La empresa titular de este sitio web (en adelante, e…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Cadena_Dial",
+      "own": false,
+      "text": "Cadena Dial. emisora de radio pop en español. Cadena Dial es una emisora de radio española propiedad del Grupo Prisa, que emite exclusivamente música pop en español. Este consorcio fue la primera cadena de empresas en crear un espacio de comunicación, educación, entretenimiento y de cultura en España. A Prisa Radio pertenecen además las emisoras de la Cadena SER y las radiofórmulas Los 40, Los 40 Classic, Los 40 Dance, Los 40 Urban y Radiolé. Cadena Dial comenzó sus emisiones el 3 de septiembre de 1990. El 7 de abril de 2017, Cadena Dial, se estrenó en TDT, junto con Los 40 y la Cadena SER, de manera que se puede escuchar en el televisor. Sus estudios centrales están en Madrid, aunque posee 107 frecuencias repartidas por toda España. Su formato es AC por lo que está dirigido a una audienci…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1700228",
+      "own": false,
+      "text": "Cadena Dial: emisora de radio pop en español. Es: emisora de radio. Propietario: Grupo Prisa. País: España, Andorra. Desde: 1990. Web oficial: https://www.cadenadial.com/ (el dominio cadenadial.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cadenadial.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ricardo Arjona llega a Madrid el próximo 12 de mayo con su ‘Lo que el seco no dijo’: todos los detalles"
+    }
+  ],
+  "failures": []
+}

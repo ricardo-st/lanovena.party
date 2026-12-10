@@ -1,0 +1,46 @@
+{
+  "domain": "guiadelocio.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como una guía de ocio y planes en Madrid (E1, E2), con contenidos sobre teatro, conciertos, exposiciones y escapadas. No hay entrada en Wikipedia ni Wikidata que confirme su identidad como medio periodístico established (E3 es sobre la ciudad de Madrid, no sobre el medio). Los verificadores no tienen resultados al respecto (E4), lo cual no prueba fiabilidad. No se identifica propietario ni equipo editorial concreto. Se trata posiblemente de un portal comercial o agregador de planes de ocio más que un medio informativo propiamente dicho, pero tampoco hay pruebas claras de ser granja de contenido o SEO con IA. Sin pruebas externas suficientes para aprobarlo, se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://guiadelocio.es/madrid/",
+      "own": true,
+      "text": "título: La Guía del Ocio: Qué hacer en Madrid | Guía del ocio; og:site_name: Madrid; descripción: La Guía del Ocio: Descubre los mejores planes en Madrid: exposiciones, obras de teatro, restaurantes, escapadas, conciertos..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://guiadelocio.es/madrid/aviso-legal/",
+      "own": true,
+      "text": "Qué hacer Qué ver en el cine esta Navidad 2026: 10 películas para todos los gustos Qué hacer «Vengadores: Doomsday»: Robert Downey Jr. regresa a Marvel como Doctor Doom Qué hacer «Talento para matar»: Helen Mirren se convierte en Patricia Highsmith en un inquietante thriller Teatro, danza y espectáculos Obras de teatro Danza Musicales Salas de teatro Otros espectáculos Qué hacer El océano Índico llega a Madrid con «África Moment»: danza contemporánea desde las islas Comoras Teatro, danza y espectáculos La Noche del 24: el musical familiar que recupera la historia de la primera Navidad Qué hacer «Luz de invierno» llena Madrid de teatro, títeres y talleres para disfrutar en familia Conciertos y Festivales Salas de música Conciertos 20 conciertos de Navidad en Madrid: de Händel y los villanci…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Madrid",
+      "own": false,
+      "text": "Madrid. capital de España. Madrid es un municipio y una ciudad de España. La localidad, con categoría histórica de villa, es la capital del Estado y de la Comunidad de Madrid. En su término municipal, es el más poblado del país, siendo su población de 3 506 730 habitantes, constituyéndose como la segunda ciudad más poblada de la Unión Europea, así como su área metropolitana, con 6 779 888 habitantes empadronados."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22guiadelocio.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "África Moment en Cuarta Pared: danza de las Comoras"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

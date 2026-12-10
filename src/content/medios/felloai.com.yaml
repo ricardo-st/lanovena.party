@@ -1,0 +1,17 @@
+domain: felloai.com
+name: 'Fello AI'
+status: revisar
+kind: blog
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Es a la vez web de una empresa de software y un blog SEO de nicho sobre IA; no hay propietario ni redacción identificados.'
+  - 'Dominio muy reciente (2024) y sin verificaciones externas ni referencias en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/felloai.com' }
+  - { label: 'Página principal', url: 'https://felloai.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://felloai.com/all-about-ai/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22felloai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

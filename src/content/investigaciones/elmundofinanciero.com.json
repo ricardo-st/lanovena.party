@@ -1,0 +1,39 @@
+{
+  "domain": "elmundofinanciero.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E2 y E3 provienen del propio medio, lo que no basta para aprobarlo según las reglas. El dominio tiene una antigüedad considerable (E1, desde 2004) y el medio afirma fundación en 1946, pero no hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad. Los fact checks no se pudieron consultar (HTTP 429), por lo que tampoco se puede descartar. La titularidad legal aparece vagamente como 'elmundofinanciero.com' sin empresa editora clara (E3). Sin verificación externa, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elmundofinanciero.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-12-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elmundofinanciero.com/",
+      "own": true,
+      "text": "título: EL MUNDO FINANCIERO - Diario actualizado internacional de economía y finanzas; descripción: Diario internacional online actualizado de economía y finanzas. Información económica y financiera, PYMES, Bancos y tendencias de empresas. Fundado en 1946."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elmundofinanciero.com/condiciones_uso.asp",
+      "own": true,
+      "text": "Cinta de cotizaciones por TradingView Home Economía Empresas Exterior Laboral Mercados Emprendedores e ideas Formación Análisis y Opinión José Luis Barceló Bolsas y valores Sociedad Directivos Tendencias Iberonews EMF in English HOME ECONOMÍA EMPRESAS Actividad Empresarial Negocios Tu Asesor de Cabecera EXTERIOR Comercio Exterior Nasdaq LABORAL Formación Cursos MERCADOS Bolsas y valores EMPRENDEDORES E IDEAS NOTICIAS EMPRESARIALES INMOBILIARIA ANÁLISIS Y OPINIÓN SOCIEDAD DIRECTIVOS TENDENCIAS Vehículos y Motor Mundo del Vino - Gastro Coleccionismo e Inversión Viajes y hoteles Lifestyle y moda LIbros recomendados Iberonews La Franja y la Ruta Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regul…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "BerriUp amplía hasta el 14 de diciembre el plazo para participar en su XXII convocatoria de selección y aceleración de ‘startups’ | CIS University y Miami Dade College llevan a Madrid The Idea Center, el primer centro de emprendimiento e innovación del MDC fuera de Estados Unidos"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

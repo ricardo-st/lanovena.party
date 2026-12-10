@@ -1,0 +1,17 @@
+domain: itsitio.com
+name: 'ITSitio'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa que identifique propietario ni redacción; solo autodescripción.'
+  - 'Ausencia de resultados en verificadores no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/itsitio.com' }
+  - { label: 'Página principal', url: 'https://www.itsitio.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.itsitio.com/nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22itsitio.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-10
+vettedBy: modelo

@@ -1,0 +1,53 @@
+{
+  "domain": "democrata.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-10",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Demócrata como medio digital español, periódico en línea, con web oficial en democrata.es, lo que cumple el criterio de aprobación por prueba externa. La página principal (E1) y el aviso legal (E2) muestran una redacción extensa y especializada en política parlamentaria y políticas públicas. Los resultados de verificadores (E5) no mencionan a este medio; las apariciones son sobre el término genérico 'demócrata', no sobre la cabecera. Sin embargo, no se ha identificado propietario ni empresa editora en ninguna prueba, y la Wikipedia (E3) solo ofrece una desambiguación sin artículo propio. Aun así, la entrada en Wikidata es suficiente para aprobarlo bajo la regla de medios identificados como periódico/digital con dominio confirmado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.democrata.es/",
+      "own": true,
+      "text": "título: Demócrata | Medio político de referencia para los que deciden; og:site_name: Demócrata; descripción: Diario líder en políticas públicas e información parlamentaria en España. Noticias del Congreso, Senado, Gobierno, CCAA, Europa y sectores empresariales"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.democrata.es/equipo/",
+      "own": true,
+      "text": "Es Tendencia Voto CERA Elecciones generales 29N Cambio de Gobierno Gestora del PSOE Mercadona PSOE Precio de la luz Cuponazo ONCE Selección española Automovilismo Lotería Nacional El prat La Primitiva ES CAT EN EU IT FR PT Buscar 08 de Diciembre de 2026 Fren CAT ES EN EU IT FR PT Buscar Actualidad Agenda Elecciones Generales C. Ministros Europa Encuestas Tribunas Últimas noticias En WhatsApp Newsletters Poder digital Políticos Ranking Poder Digital 1. Pedro Sánchez 2. Irene Montero 3. Santiago Abascal 4. Alvise Pérez 5. Gabriel Rufián 6. Isabel Díaz Ayuso 7. Nuñez Feijóo Todos los rankings Estadísticas Políticos Internacional Europa Enlaces de interés Elige Demócrata como fuente preferida en Google Sigue a Demócrata en Google News Únete a Demócrata en WhatsApp Pregunta a FREN Quienes Somos…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Dem%C3%B3crata",
+      "own": false,
+      "text": "Demócrata. página de desambiguación de Wikimedia. Demócrata puede referirse a:Partidario de la Democracia Relativo a los distintos partidos denominados Partido Demócrata Relativo a otras instituciones que llevan esa denominación:Unión Demócrata Independiente Internacional Demócrata de Centro Unión Internacional Demócrata Demócrata (Brasil) Demócratas (Brasil) Demócratas (Chile) Demócratas Cristianos (Suecia) Demócrata.es"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q136374312",
+      "own": false,
+      "text": "Demócrata (medio digital): Medio digital español especializado en información parlamentaria y políticas públicas. Es: periódico en línea. País: España. Desde: 2023. Web oficial: https://www.democrata.es (el dominio democrata.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22democrata.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Miguel Platón: «Pedro Sánchez no es un demócrata, es un autócrata» - The Objective (The Objective) | John McCain: de falso héroe al criminal de guerras en serie - Diario Público (Diario Público) | Enviado de EE.UU. para Venezuela asegura que audio de Mike Pompeo es falso - CiberCuba (CiberCuba) | Si alguien de izquierdas dice que es demócrata, miente - votoenblanco.com (votoenblanco.com)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Funcas alerta de la escasa capacidad fiscal común de la UE ante los grandes retos | Andalucía remite tres informes al Ministerio para blindar las cuotas de pesca de 2027 ante la UE | Huelga de médicos en Madrid este jueves 10 de diciembre: hasta cuándo durarán los paros y qué pasa con las citas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}
