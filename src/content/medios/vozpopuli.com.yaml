@@ -1,0 +1,19 @@
+domain: vozpopuli.com
+name: 'Vozpópuli'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: B
+reasons:
+  - 'Wikidata confirma que Vozpópuli es un periódico digital español con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/vozpopuli.com' }
+  - { label: 'Página principal', url: 'https://www.vozpopuli.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.vozpopuli.com/aviso-legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q27862962' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vozpopuli.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: capital-riesgo.es
+name: 'Capital Riesgo'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que identifique el medio; la entrada de Wikipedia es sobre el concepto, no sobre el sitio.'
+  - 'No se ha podido identificar propietario ni redacción (sin RDAP, sin página legal).'
+evidence:
+  - { label: 'Página principal', url: 'https://capital-riesgo.es/es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Capital_riesgo' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22capital-riesgo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "allenai.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E2 y E3 describen Ai2 como un instituto de investigación en IA sin ánimo de lucro con sede en Seattle, fundado por Paul Allen en 2014. Es una organización de investigación académica reconocida internacionalmente, conocida por sus modelos abiertos (OLMo, Tülu) y Semantic Scholar. Aunque no hay prueba externa independiente en las evidencias aportadas (E4 no arroja resultados), la entidad es ampliamente conocida en el ámbito académico y tecnológico. No es un medio de comunicación sino un centro de investigación que publica papers y modelos open source. Se trata de una fuente primaria legítima sobre su propio trabajo de investigación. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/allenai.org",
+      "own": false,
+      "text": "Dominio registrado el 2010-12-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://allenai.org/",
+      "own": true,
+      "text": "título: Ai2: Truly open breakthrough AI; descripción: Ai2, founded by Paul Allen, conducts high-impact research and engineering to tackle key problems in artificial intelligence."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://allenai.org/about",
+      "own": true,
+      "text": "Our Privacy Notice is changing on January 1, 2027. Read the update We’re updating our Privacy Notice. Our updated Ai2 Privacy Notice takes effect on January 1, 2027. It explains how we use third-party AI model providers to power AI features, where your information may be processed, and how to exercise your privacy rights. From that date, it applies to your use of our Sites and Services. Read the updated Privacy Notice . Ai2 Open models Open models Olmo Tülu 3 Molmo Playground Language models Multimodal models Evaluation frameworks Open data Applications AI for science Asta AstaBench Research with Asta Asta leaderboards Semantic Scholar All projects AI for the planet OlmoEarth EarthRanger Skylight Climate Modeling All projects AI for robotics Robotics Research Research Latest Papers Researc…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22allenai.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Training the next Olmo with Google Cloud TPUs | Ai2"
+    }
+  ],
+  "failures": []
+}

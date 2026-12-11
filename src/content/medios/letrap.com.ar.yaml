@@ -1,0 +1,18 @@
+domain: letrap.com.ar
+name: 'Letra P'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'No hay prueba externa que confirme la identidad del medio; la entrada de Wikipedia no corresponde a Letra P.'
+  - 'Sin propietario ni redacción identificados y sin verificaciones externas disponibles.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/letrap.com.ar' }
+  - { label: 'Página principal', url: 'https://www.letrap.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Letra' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22letrap.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,33 @@
+{
+  "domain": "madridhappypeople.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se describe como un portal de ocio y planes en Madrid, sin vocación informativa ni editorial seria. No hay resultados en verificadores (E2), pero la ausencia no prueba fiabilidad. No se ha podido obtener información de RDAP ni página legal. Los titulares (E3) son del tipo 'planches' que confirma la naturaleza de blog de nicho sobre actividades en Madrid. Sin propietario identificable, sin redacción conocida, y con características típicas de un blog/agregador de contenido SEO local, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.madridhappypeople.com/",
+      "own": true,
+      "text": "título: Planes en Madrid: cosas qué hacer, descuentos, espectáculos y mucho más; og:site_name: Madrid Happy People; descripción: Descubre qué hacer en Madrid, los mejores planes en Madrid y los mejores descuentos. El mejor ocio de Madrid te espera."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridhappypeople.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Nueva exposición gratuita en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/madridhappypeople.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

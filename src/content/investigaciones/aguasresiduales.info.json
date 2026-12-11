@@ -1,0 +1,44 @@
+{
+  "domain": "aguasresiduales.info",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como una revista especializada en tratamiento de aguas residuales (E2) y su aviso legal aporta propietario con CIF y domicilio social (E3). Sin embargo, no existe ninguna prueba externa que respalde su condición de medio: no hay entrada en Wikipedia ni Wikidata, ni referencias en verificadores (E4). El dominio tiene antigüedad (E1), pero eso por sí solo no certifica fiabilidad editorial. Se trata de un portal de nicho con contenido especializado, pero sin verificación independiente alguna. Con las dudas planteadas por la ausencia total de corroboración externa, el veredicto es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/aguasresiduales.info",
+      "own": false,
+      "text": "Dominio registrado el 2010-01-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://aguasresiduales.info/",
+      "own": true,
+      "text": "título: AGUASRESIDUALES.INFO; descripción: Revista con contenidos exclusivos relacionados con el tratamiento de las aguas residuales: entrevistas, noticias, artículos, tesis doctorales"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://aguasresiduales.info/legal/aviso-legal",
+      "own": true,
+      "text": "Últimas noticias Entrevistas Audiovisual Guía Empresas Campus online Formación Agenda Empleo Publicidad Newsletter VER PATROCINADORES \" aria-label=\"Siguiente\"\u003e Aviso legal y Política de privacidad Última actualización el 01/10/2026 con nuestra empresa de protección de datos: Grupo Atico 34 Aviso Legal y Política de Privacidad 1. Aviso Legal AGUASRESIDUALES.INFO, S.L ., provisto con CIF B06654271, dirección C/ Dulce Chacón Nº 19, C.P. 06120 - Oliva de la Frontera (Badajoz), no puede asumir ninguna responsabilidad derivada del uso incorrecto, inapropiado o ilícito de la información aparecida en las páginas de Internet de www.aguasresiduales.info Con los límites establecidos en la ley, www.aguasresiduales.info no asume ninguna responsabilidad derivada de la falta de veracidad, integridad, act…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aguasresiduales.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid invierte más de 22 M€ en la digitalización y modernización de las infraestructuras de Canal de Isabel II"
+    }
+  ],
+  "failures": []
+}

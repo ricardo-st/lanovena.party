@@ -1,0 +1,18 @@
+domain: antenasanluis.mx
+name: 'Antena San Luis'
+status: revisar
+kind: digital
+country: MX
+language: es
+owner: 'Antena San Luis, S. de R.L. de C.V.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario, director y redacción identificados en aviso legal del propio medio.'
+  - 'Sin prueba externa (verificadores, Wikipedia o Wikidata) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://antenasanluis.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://antenasanluis.mx/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22antenasanluis.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

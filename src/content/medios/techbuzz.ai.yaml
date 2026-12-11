@@ -1,0 +1,16 @@
+domain: techbuzz.ai
+name: 'The Tech Buzz'
+status: vetado
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados; estructura tipo SEO/afiliación; sin prueba externa de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/techbuzz.ai' }
+  - { label: 'Página principal', url: 'https://techbuzz.ai/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://techbuzz.ai/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22techbuzz.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

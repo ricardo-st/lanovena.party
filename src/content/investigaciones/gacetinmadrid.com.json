@@ -1,0 +1,46 @@
+{
+  "domain": "gacetinmadrid.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikipedia que Gacetín Madrid es un periódico digital español centrado en la Comunidad de Madrid, lo que cumple el criterio de prueba externa (Wikipedia) para medios descritos como periódico. E2 muestra una web coherente con ese perfil editorial. No se ha encontrado página legal ni propietario identificado, lo cual resta transparencia pero no es excluyente dado que Wikipedia lo describe como periódico. E4 indica que los verificadores no lo señalan como fuente de bulos, aunque la ausencia de resultados no prueba fiabilidad plena. Pesa más la validación externa de Wikipedia; sin embargo, la falta de propietario y de página legal impiden otorgar máxima confianza. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gacetinmadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-03-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gacetinmadrid.com/",
+      "own": true,
+      "text": "título: Gacetín Madrid — Noticias Madrid, periódico digital de la ciudad de Madrid.; og:site_name: Gacetín Madrid; descripción: Medio de comunicación digital de actualidad de acceso gratuito e independiente de la ciudad de Madrid. Informamos de las últimas noticias que suceden en los 21 distritos y los diferentes barrios o zonas de Madrid, así como todas las noticias de interés para los madrileños."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Gacet%C3%ADn_Madrid",
+      "own": false,
+      "text": "Gacetín Madrid. Periódico digital de Madrid. Gacetín Madrid es un periódico digital español, cuyo ámbito se circunscribe a la Comunidad de Madrid."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gacetinmadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Qué hacer en Madrid del 11 al 13 de diciembre: zambombadas, belenes, danza, teatro y cine de animación"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

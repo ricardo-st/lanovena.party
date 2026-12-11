@@ -1,0 +1,40 @@
+{
+  "domain": "capital-riesgo.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio capital-riesgo.es parece ser un portal de nicho sobre empresas de capital riesgo y private equity en España (E1). No se ha podido obtener información RDAP ni página legal, lo que impide identificar propietario ni estructura editorial. Wikipedia solo describe el concepto genérico de 'capital riesgo', no este medio concreto (E2), por lo que no hay confirmación externa de que sea un medio establecido. Los resultados de verificadores (E3) no mencionan al medio como fuente vetada, pero tampoco lo avalan. Sin propietario identificable, sin redacción visible y sin prueba externa que confirme su condición de medio periodístico, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://capital-riesgo.es/es/",
+      "own": true,
+      "text": "título: Empresas de Capital Riesgo en España – Private Equity – Venture capital; descripción: Empresas de Capital Riesgo en España – Private Equity – Venture capital"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Capital_riesgo",
+      "own": false,
+      "text": "Capital riesgo. riqueza disponible para invertir en empresas nuevas o especulativas. El capital riesgo consiste en financiar empresas incipientes en fase de crecimiento con elevado potencial y riesgo.Si bien, el capital riesgo puede dividirse dependiendo de la etapa en la que se produzca la inversión, siendo común el uso del término venture capital para la inversión en fases tempranas y el término private equity para fases avanzadas. El elemento común, con independencia de la fase en la que se invierta mediante capital riesgo es la posibilidad de generar un retorno positivo mediante el incremento de valoración de la compañía invertida. Las entidades de capital riesgo tienen por objeto principal la toma de participaciones, con carácter temporal y generalmente minoritarias, en otras empresas…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22capital-riesgo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Por qué está aumentando el hype por la tecnología y qué tiene que ver el capital riesgo con ello - El Salto (El Salto) | Así influye la acción de los fondos de capital riesgo y de los ‘fondos buitre’ en el precio del aceite de oliva - Newtral (Newtral) | Àxel Serena: “Muchos servicios imprescindibles para viajar quedan desatendidos y ByteTravel los soluciona” - Diari ARA (Diari ARA) | Maribel Biezma, científica: “El tabaco calentado y los vapeadores no son inocuos, pero sí una alternativa de menor riesgo” - Vanitatis (Vanitatis) | Cosméticos falsos, qué pueden hacerle a tu piel y cómo puedes detectarlos - Vanitatis (Vanitatis)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BEI reúne a instituciones europeas y bancos españoles para impulsar nuevas vías de financiación del sector espacial | El BEI reúne a instituciones europeas y bancos españoles para impulsar nuevas vías de financiación del sector espacial"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,20 @@
+domain: businessinsider.es
+name: 'Business Insider España'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Henneo Magazines, S.A. (Insider Inc. / Axel Springer SE)'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que Business Insider es un medio digital legítimo propiedad de Axel Springer SE.'
+  - 'El aviso legal identifica a Henneo Magazines, S.A. como titular del sitio en España.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.businessinsider.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.businessinsider.es/estaticos/aviso-legal-condiciones.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Business_Insider' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q286707' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22businessinsider.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

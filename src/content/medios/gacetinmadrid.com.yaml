@@ -1,0 +1,18 @@
+domain: gacetinmadrid.com
+name: 'Gacetín Madrid'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como periódico digital de Madrid.'
+  - 'Sin señalamiento en verificadores de fact-checking.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gacetinmadrid.com' }
+  - { label: 'Página principal', url: 'https://gacetinmadrid.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Gacet%C3%ADn_Madrid' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gacetinmadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

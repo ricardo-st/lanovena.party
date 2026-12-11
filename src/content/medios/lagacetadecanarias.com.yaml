@@ -1,0 +1,18 @@
+domain: lagacetadecanarias.com
+name: 'La Gaceta de Canarias'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio registrado en enero de 2024; sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio.'
+  - 'Solo constan autodeclaraciones; la empresa mencionada en el aviso legal parece ser la agencia de diseño, no necesariamente la editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lagacetadecanarias.com' }
+  - { label: 'Página principal', url: 'https://lagacetadecanarias.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://lagacetadecanarias.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lagacetadecanarias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

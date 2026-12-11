@@ -1,0 +1,39 @@
+{
+  "domain": "crazyminds.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran un sitio web español dedicado a la música indie con secciones de noticias, entrevistas, conciertos y playlists. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio periodístico reconocido. El propietario no consta en ninguna prueba. E3 indica que no aparece en verificadores, lo cual no aporta fiabilidad positiva. Al ser un portal de nicho musical sin propietario identificado ni validación externa, no cumple los criterios para aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://crazyminds.es/",
+      "own": true,
+      "text": "título: CrazyMinds: Toda la actualidad sobre música indie; og:site_name: CrazyMinds; descripción: Entra en CrazyMinds y descubre noticias, lanzamientos, conciertos, giras, festivales, playlists, entrevistas y mucho más."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://crazyminds.es/aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram X WhatsApp Noticias Canciones Giras Videoclips Versiones Reedición Remezclas Streaming Festivales Novedades Festivales Agenda de Conciertos Discos Discos Clásicos Conciertos Entrevistas Playlists Nuevos Valores Reportajes Nuestros Top 5 Preguntas y Respuestas Canción a Canción Conociendo a 15 Canciones para 15 Momentos Podcast Artistas Directos Buscar CRAZYMINDS LA MEJOR INFORMACIÓN SOBRE MÚSICA INDIE CRAZYMINDS Noticias Festivales Agenda de Conciertos Discos Conciertos Entrevistas Playlists Nuevos Valores Reportajes Artistas ¿Quiénes somos? Colabora en CrazyMinds Política de cookies Política de Privacidad Aviso Legal ¡ÚNETE AL CANAL DE WHATSAPP! Facebook Twitter Instagram Whatsapp CRAZYMINDS LA MEJOR INFORMACIÓN SOBRE MÚSICA INDIE Jue 10 diciembre 2026 ¿Quiénes somos? C…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22crazyminds.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Supersubmarina se miran en The Last Waltz para su noche en el Movistar Arena"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

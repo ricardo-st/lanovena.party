@@ -1,0 +1,20 @@
+domain: lasexta.com
+name: 'laSexta'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Atresmedia'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican laSexta como canal de televisión privado español propiedad de Atresmedia.'
+  - 'Redacción extensa y secciones informativas visibles en la web oficial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lasexta.com' }
+  - { label: 'Página principal', url: 'https://www.lasexta.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lasexta.com/noticias/nacional/legal-instalar-donar-objetos-religiosos-dinero-publico-manto-ayuso-cruz-almeida-plena-castellana_202612106b1b0981d217125ea39ad74b.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Sexta' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1165360' }
+vettedAt: 2026-12-11
+vettedBy: modelo

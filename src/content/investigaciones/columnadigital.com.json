@@ -1,0 +1,44 @@
+{
+  "domain": "columnadigital.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (aviso legal del propio medio) identifica al propietario como Grupo Editorial Guíaaaa, fundado en 1988, lo cual es positivo. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio, y no se dispone de ninguna: E4 confirma que los verificadores no tienen resultados sobre Columna Digital, pero la ausencia de hallazgos no certifica fiabilidad. El nombre del grupo editorial \"Guíaaaa\" resulta inusual y no puede corroborarse con fuentes externas. Además, el contenido analizado (E5) parece centrado en política española, lo que contrasta con su descripción de medio mexicano. Al faltar pruebas externas que confirmen identidad y solvencia periodística, corresponde marcar \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/columnadigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-12-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://columnadigital.com/",
+      "own": true,
+      "text": "título: Columna Digital: noticias de México y el mundo; og:site_name: Columna Digital; descripción: Columna Digital: periodismo independiente en español. Noticias de México y el mundo, política, negocios, deportes, cultura y las columnas de opinión de…"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://columnadigital.com/sobre-nosotros/",
+      "own": true,
+      "text": "Ir al contenido Lo último Media Kit Compliance \u0026 Copyright Quiénes Somos Trabaja con Nosotros Contacto RSS México España Internacional Política Negocios Estados Deportes Columnas Cultura Gastronomía Lifestyle Tecnología Salud Viajes Login ☾ Edición impresa → S\u0026P/BMV IPC Dólar (USD/MXN) Euro (EUR/MXN) Walmex América Móvil Banorte FEMSA Grupo México Cemex Bimbo GAP ASUR Coca-Cola FEMSA Petróleo WTI Oro S\u0026P 500 Dow Jones Bitcoin Ether ETH/BTC S\u0026P/BMV IPC Dólar (USD/MXN) Euro (EUR/MXN) Walmex América Móvil Banorte FEMSA Grupo México Cemex Bimbo GAP ASUR Coca-Cola FEMSA Petróleo WTI Oro S\u0026P 500 Dow Jones Bitcoin Ether ETH/BTC Buscar Inicio México España Internacional Política Negocios Estados Deportes Columnas Cultura Gastronomía Lifestyle Tecnología Salud Viajes Radio Columna Digital Login Bus…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22columnadigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PP exige 93 condiciones para el traspaso; el Gobierno rechaza limitar sus funciones | El PP exige 93 condiciones para el traspaso; el Gobierno rechaza limitar sus funciones"
+    }
+  ],
+  "failures": []
+}

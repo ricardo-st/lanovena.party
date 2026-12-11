@@ -1,0 +1,18 @@
+domain: gadgetpilipinas.net
+name: 'Gadget Pilipinas'
+status: revisar
+kind: digital
+country: PH
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'Dominio con antigüedad y contenido propio de nicho tecnológico, pero sin redacción identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gadgetpilipinas.net' }
+  - { label: 'Página principal', url: 'https://gadgetpilipinas.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.gadgetpilipinas.net/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gadgetpilipinas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

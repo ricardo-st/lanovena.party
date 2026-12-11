@@ -1,0 +1,44 @@
+{
+  "domain": "adelanteespana.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario digital español con línea conservadora y católica (E2, E3), pero no consta propietario ni empresa editora identificada en ninguna prueba externa. No hay entrada en Wikipedia ni Wikidata que respalde su condición de medio establecido (E4 solo indica ausencia de resultados en verificadores). Los titulares analizados (E5) muestran un sesgo político marcado. Sin verificación externa que confirme identidad editorial ni fiabilidad, y sin propietario conocido, las pruebas no permiten aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/adelanteespana.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-04-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://adelanteespana.com/",
+      "own": true,
+      "text": "título: Medio digital España; og:site_name: Adelante España; descripción: Adelante España es un medio digital España con análisis crítico y sin censura. Defendemos la vida, la familia y la unidad nacional."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://adelanteespana.com/aviso-legal",
+      "own": true,
+      "text": "Saltar al contenido Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Editoriales Editorial Opinión Colaboradores Pío Moa Amadeo A. Valladares Álvarez Luis Losada Steven Mosher Eusebio Alonso José María Romero Otros colaboradores Alicia Beatriz Montes Carlos Polo Alfonso P. Sanz Mariano Martínez-Aedo Mariano Urdiales Viedma Jacinto Seara Javier Toledano Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Editoriales Editorial Opinión Colaboradores Pío Moa Amadeo A…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22adelanteespana.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El cerco al PSOE se sigue estrechando: 15 imputados a los que Pedraz investigará por formar las cloacas del PSOE"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "elobrero.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como un periódico digital español de información, política y opinión (E1, E2), con secciones variadas. Sin embargo, la entrada de Wikipedia (E3) describe un periódico argentino histórico completamente distinto, por lo que no hay confirmación externa de este medio concreto. No se encontró información en verificadores (E4), pero su ausencia tampoco avala la fiabilidad. El aviso legal (E2) menciona una entidad 'EL OBRERO PERIODISMO DE DATOS' pero no queda claro el propietario real ni los datos identificativos completos. Sin prueba externa que confirme la identidad editorial, la orientación ideológica o la trayectoria del medio, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elobrero.es/",
+      "own": true,
+      "text": "título: El Obrero | Noticias, política, economía y sociedad; og:site_name: El Obrero; descripción: El Obrero: periódico digital de información, análisis y opinión. Noticias de política, economía, trabajo, sociedad y actualidad nacional e internacional."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elobrero.es/aviso-legal.html",
+      "own": true,
+      "text": "EL OBRERO PERIODISMO DE DATOS 18 sept 2026 | Actualizado 11:49 CEST Versión anterior APÓYANOS EL OBRERO PERIODISMO DE DATOS Actualidad Editoriales Opinión Capital Global Babel H+ Prospectiva Cultura Planeta Sport Ciencia ☰ Sanitem Educación Gastroland Café Society ES NOTICIA: Ayuso, Planeta y las cuentas pendientes de transparencia: una universidad privada, contratos públicos y un negocio editorial... Elcano alerta de que la nueva extrema derecha digital concentra el mayor riesgo de radicalización y violencia en España... La hostelería de España, en cifras: un bar por cada 303 personas, el menú del día pierde terreno y crece la comida rápida... ¿Votamos para elegir o para echar? Pérez-Reverte pone palabras al desencanto electoral... Pedraz avala el informe de la UCO sobre Sánchez, pero las…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Obrero",
+      "own": false,
+      "text": "El Obrero. periódico argentino. El Obrero fue un periódico socialista argentino que apareció a fines del siglo XIX. Fue fundado por Germán Avé Lallemant y su primera editorial salió el 12 de diciembre de 1890, bajo el lema \"nuestro programa\"."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elobrero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Flor de greguerías llega a Teatro de La Abadía para celebrar estos días con imaginación y con la poesía de Ramón Gómez de la Serna"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

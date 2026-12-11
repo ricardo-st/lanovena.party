@@ -1,0 +1,17 @@
+domain: technobezz.com
+name: 'Technobezz'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio.'
+  - 'Propietario y redacción no identificados con claridad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/technobezz.com' }
+  - { label: 'Página principal', url: 'https://www.technobezz.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.technobezz.com/team' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22technobezz.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

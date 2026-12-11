@@ -1,0 +1,44 @@
+{
+  "domain": "utreraweb.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "UTRERAWeb se presenta como un diario digital local de Utrera (Sevilla) con NIF y domicilio social en E3, lo que indica una entidad identificable. Sin embargo, no existe prueba externa (Wikipedia, Wikidata ni verificadores) que corrobore su identidad ni fiabilidad; las búsquedas en verificadores no arrojaron resultados (E4), pero la ausencia de hallazgos no confirma nada. El contenido observado (E5) es noticia local menor, coherente con un medio comarcal. Al faltar validación externa, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/utreraweb.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-07-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.utreraweb.com/",
+      "own": true,
+      "text": "título: UTRERAWeb. Noticias de Utrera; og:site_name: www.utreraweb.com; descripción: Diario Digital de Utrera. Noticias de Utrera, actualidad e informaci�n de la Ciudad de Utrera y de los utreranos."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.utreraweb.com/legal/7445/",
+      "own": true,
+      "text": "Aviso Legal Aviso legal 1) PRESENTACI�N El Diario Digital de Utrera UTRERAWeb es una compa��a de medios de comunicaci�n y publicidad domiciliada en Calle Molares 7 1�B de Utrera (CP. 41.710), con NIF 30.516839-W. 2) ACEPTACI�N POR EL USUARIO El presente documento (en adelante denominado como Aviso Legal) tiene por objeto regular el uso del Web Site (en adelante denominado como Web) que UTRERAWeb pone a disposici�n del p�blico. La utilizaci�n del Web por un tercero le atribuye la condici�n de Usuario y, supone la aceptaci�n plena del Usuario de todas y cada una de las Condiciones que se incorporan en el presente Aviso Legal. UTRERAWeb puede ofrecer a trav�s del Web, servicios de contrataci�n electr�nica que podr�n someterse a unas condiciones particulares sobre las cuales se informar� al Us…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22utreraweb.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El artista utrerano Rubén Guerrero culmina su mural de PLAZES 2026 en Morón"
+    }
+  ],
+  "failures": []
+}

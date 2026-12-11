@@ -1,0 +1,58 @@
+{
+  "domain": "hola.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen ¡Hola! como una revista del corazón española con web oficial en hola.com, lo que cumple la regla de aprobación por prueba externa. El aviso legal (E3) identifica al propietario: HOLA, S.L., empresa registrada en Madrid con CIF y datos mercantiles. Maldita.es verificó contenido de la publicación (E6), lo que confirma que es un medio suficientemente relevante para ser verificado; no se hallaron señalamientos de desinformación repetida. La orientación editorial es de entretenimiento y sociedad, sin línea política definida, por lo que se asigna n/a. Se aprueba con fiabilidad B: revista consolidada desde 1944, pero centrada en farándula más que en periodismo informativo riguroso.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hola.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-08-31."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.hola.com/",
+      "own": true,
+      "text": "título: HOLA.com, últimas noticias de famosos, moda, belleza y actualidad; og:site_name: ¡HOLA!; descripción: Número 1 en actualidad y tendencias de moda, belleza y estilo de vida. Noticias diarias sobre las estrellas de cine, la música, tendencias de moda, consejos de belleza, recetas de cocina, estilo de vida y la actualidad de las principales casas reales del mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.hola.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido principal Ir al pie de página Aviso Legal España Americas USA México Iniciar sesión Suscríbete Actualidad Televisión Biografías Casas Reales España Reino Unido Holanda Mónaco Noruega Suecia Dinamarca Bélgica Luxemburgo Liechtenstein Jordania Japón Fashion Belleza Tendencias Cara y cuerpo Peinados Perder peso En forma ¡HOLA! Beauty Addict Cocina Recetas Noticias Técnicas de cocina Estar bien Dieta saludable Bienestar Medio ambiente Psicología Coaching Vida sana Enfermedades Mascotas Shopping Belleza Moda Casa Bienestar Tecnología Libros Deporte Niños Mascotas Regalos Ocio Living Tendencias Casas Plantas Viajes Internacionales España Inspiración ¡H! Madrid Tu ¡H! Madrid Novias Tendencias Invitadas Organización Tu Boda ¡HOLA! Padres Horóscopo Aviso legal y condiciones de uso d…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/%C2%A1Hola!",
+      "own": false,
+      "text": "¡Hola!. revista del corazón española. ¡Hola! es una revista semanal española especializada en noticias de celebridades, publicada en España, y en otros 15 países, con ediciones locales en Argentina, Brasil, Canadá, Chile, Colombia, Filipinas, Estados Unidos, Grecia, Indonesia, México, Pakistán, Perú, Puerto Rico, Reino Unido, Tailandia y Venezuela. Es la segunda revista española más vendida después de Pronto."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1624258",
+      "own": false,
+      "text": "¡Hola!: revista del corazón española. Es: revista. País: España. Desde: 1944. Web oficial: https://www.hola.com/ (el dominio hola.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hola.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Portada de Hola! muestra imágenes exclusivas de Marcos Llorente y Ferrán Torres juntos? - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los mejores planes para hacer en Madrid del 10 al 13 de diciembre: palacios, arte solidario, mercadillos, magia y propuestas de Navidad"
+    }
+  ],
+  "failures": []
+}

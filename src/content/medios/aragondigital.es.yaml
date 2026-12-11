@@ -1,0 +1,17 @@
+domain: aragondigital.es
+name: 'Aragón Digital'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico online aragonés con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores externos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.aragondigital.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q105426976' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aragondigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,53 @@
+{
+  "domain": "lasexta.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman externamente que laSexta es un canal de televisión privado español propiedad de Atresmedia, con web oficial en lasexta.com. La propia web (E2, E3) muestra una redacción extensa con secciones de noticias, programas y cobertura informativa variada. No se han podido consultar verificadores por un error técnico, pero no hay señales de vetación. Al ser un medio consolidado con propietario identificado y respaldo externo, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lasexta.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-03-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lasexta.com/",
+      "own": true,
+      "text": "título: laSexta - Noticias y programas de televisión en directo y online; og:site_name: LaSexta; descripción: Disfruta de toda la actualidad y de programas como Lo de Évole, Zapeando, El objetivo, Al rojo vivo, El Intermedio, Salvados, Pesadilla en la cocina y mucho más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lasexta.com/noticias/nacional/legal-instalar-donar-objetos-religiosos-dinero-publico-manto-ayuso-cruz-almeida-plena-castellana_202612106b1b0981d217125ea39ad74b.html",
+      "own": true,
+      "text": "Saltar al menú Saltar al contenido Saltar al pie Ahora Negociaciones PP-Vox Joyas Zapatero Investidura Eisenkot Guerra Rusia Ucrania Guerra Irán EEUU Ola ultra Laureano Oubiña Supersubmarina Nueva directora RAE Don McLean American Pie laSexta Directo Escucha Directo Atresplayer Menú Cerrar Buscar Noticias Última Hora España Economía Internacional Europa Sociedad Deportes Fórmula 1 Cultura Ciencia y Tecnología Bienestar Tiempo Loterías y Sorteos Directo Programas Todos los programas Al Rojo Vivo Más Vale Tarde El Intermedio Zapeando laSexta Clave Cara al Show laSexta Xplica Equipo de Investigación laSexta Columna Lo de Évole El Objetivo Aruseros La Roca Salvados Anatomía De Pesadilla en la Cocina Más en laSexta Ahora Qué Leo Series Autores Servicios Programación TV Libros Recomendados Lotóm…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Sexta",
+      "own": false,
+      "text": "La Sexta. canal de televisión privado español. La Sexta es un canal de televisión español en abierto, propiedad de Atresmedia. Su programación es generalista, aunque con especial presencia de programas de humor y entretenimiento, y programas de análisis de actualidad."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1165360",
+      "own": false,
+      "text": "La Sexta: canal de televisión privado español. Es: emisora de televisión. Propietario: Atresmedia. País: España. Desde: 2006. Web oficial: https://www.lasexta.com/ (el dominio lasexta.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Almeida quiere instalar una enorme cruz de 25 metros de alto junto al Bernabéu | \"Ester Muñoz\" se ofrece a Feijóo para ser ministra: \"Estaré ahí, pero en Exteriores no, que no me gusta viajar, y en Deportes tampoco, que me salen agujetas\""
+    }
+  ],
+  "failures": [
+    "fact checks: XML syntax error on line 1: unexpected EOF"
+  ]
+}

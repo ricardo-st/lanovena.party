@@ -1,0 +1,19 @@
+domain: elperiodicomediterraneo.com
+name: 'El Periódico Mediterráneo'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Zeta'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico español propiedad de Grupo Zeta desde 1938.'
+  - 'La web oficial coincide con el dominio evaluado y no hay alertas de verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodicomediterraneo.com' }
+  - { label: 'Página principal', url: 'https://www.elperiodicomediterraneo.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q8773290' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodicomediterraneo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

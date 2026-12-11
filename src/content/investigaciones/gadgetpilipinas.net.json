@@ -1,0 +1,44 @@
+{
+  "domain": "gadgetpilipinas.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene antigüedad (E1, 2010) y se presenta como un sitio de tecnología con reseñas y noticias (E2). Sin embargo, no hay ninguna prueba externa que lo respalde: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan (E4). El aviso legal no aporta información útil sobre propietario ni redacción (E3). Al no existir prueba externa alguna, no puedo aprobarlo según las reglas. La ausencia de resultados en verificadores no es indicativa por sí sola. Sin más datos, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gadgetpilipinas.net",
+      "own": false,
+      "text": "Dominio registrado el 2010-01-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gadgetpilipinas.net/",
+      "own": true,
+      "text": "título: Gadget Pilipinas | Tech News, Reviews, Benchmarks and Build Guides -; og:site_name: Gadget Pilipinas | Tech News, Reviews, Benchmarks and Build Guides; descripción: Gadget Pilipinas is one of Philippines' top sources for news, tutorials, reviews and tips about the latest trends in technology, gadgets, social and digital media and cyber culture."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.gadgetpilipinas.net/about-us/",
+      "own": true,
+      "text": "Skip to content"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gadgetpilipinas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "ASUS ProArt GR1X RTX Spark 64GB Review"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: eunewsletter.eu
+name: 'EU Newsletter'
+status: revisar
+kind: agregador
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Agregador de contenido sobre la UE sin propietario ni redacción identificados.'
+  - 'Sin pruebas externas (Wikipedia, verificadores) que avalen el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://eunewsletter.eu/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eunewsletter.eu/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eunewsletter.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

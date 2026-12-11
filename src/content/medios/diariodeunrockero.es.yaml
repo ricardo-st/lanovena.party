@@ -1,0 +1,15 @@
+domain: diariodeunrockero.es
+name: 'Diario de un Rockero'
+status: revisar
+kind: blog
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Blog personal de música rock sin propietario ni redacción identificables.'
+  - 'Sin presencia en verificadores ni referencias externas que respalden fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariodeunrockero.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodeunrockero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

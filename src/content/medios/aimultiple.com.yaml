@@ -1,0 +1,17 @@
+domain: aimultiple.com
+name: 'AIMultiple'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa que identifique al medio; el contenido sugiere granja SEO/agregador.'
+  - 'Sin verificaciones ni referencias independientes encontradas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/aimultiple.com' }
+  - { label: 'Página principal', url: 'https://aimultiple.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://aimultiple.com/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aimultiple.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

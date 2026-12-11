@@ -1,0 +1,40 @@
+{
+  "domain": "aragondigital.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que aragondigital.es es un periódico online aragonés, publicado desde 2000, con su web oficial en este dominio. La página principal (E1) lo presenta como periódico digital de Aragón. No se ha encontrado la página legal ni información RDAP, por lo que el propietario no consta. Los verificadores no tienen resultados sobre el medio (E3), lo cual no prueba fiabilidad pero tampoco señala problemas. Siguiendo la regla de que Wikidata/Wikipedia describen al medio como periódico con web oficial en este dominio y sin señalamiento de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.aragondigital.es/",
+      "own": true,
+      "text": "título: Aragón Digital - Noticias de Zaragoza, Huesca y Teruel en digital; og:site_name: Aragón Digital; descripción: Periódico Aragón Digital noticias de Zaragoza, Huesca y Teruel - La actualidad de Aragón en Internet. Una visión aragonesa en digital"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q105426976",
+      "own": false,
+      "text": "Aragondigital.es: Periodico online aragonés. Es: publicación periódica. País: España. Desde: 2000. Web oficial: https://www.aragondigital.es (el dominio aragondigital.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aragondigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ayuso presenta \"Íntimo\" bajo la atenta mirada de Zaragoza: \"No me considero un personaje porque siempre he sido la misma\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "vozpopuli.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Vozpópuli como un diario digital español con web oficial en el dominio vozpopuli.com, activo desde 2011. La propia cabecera (E2) lo identifica como 'diario digital independiente y liberal', lo que sitúa su orientación a la derecha. No hay resultados negativos en verificadores (E5), aunque su ausencia tampoco prueba fiabilidad. El propietario no consta en ninguna prueba externa; sin embargo, al trat de un periódico digital reconocido por Wikidata y sin señalamientos de verificadores, se cumple la regla de aprobación. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vozpopuli.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-05-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.vozpopuli.com/",
+      "own": true,
+      "text": "título: Vozpópuli - Noticias de última hora y actualidad; og:site_name: Vozpopuli; descripción: Diario digital independiente y liberal, con las últimas noticias de actualidad sobre empresas, economía, política, ciencia y cultura en España."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.vozpopuli.com/aviso-legal",
+      "own": true,
+      "text": "Se abre en una nueva ventana Recibe las últimas noticias en tiempo real Ok Después Recibe las noticias clave en tu iPhone Pulsa en Safari. Elige «Añadir a pantalla de inicio». Abre Vozpópuli desde el icono y activa las notificaciones. Destacado Cupón diario ONCE Pueblo Ferrero Rocher Karlos Arguiñano Euribor Frío extremo Precio de la gasolina Jon Indurain OCU Lotería Pérez Reverte Panadero Nico Williams Pueblo de Zamora Santiago Segura Vinagre limpieza Suciedad y vecinos Turrón nevera Gran basílica de Constantino I Joaquín Sabina Baja médica Electricista sobre la normativa Votación en la comunidad Seguridad Social Pueblo Gordo Lotería SEPE pago de ERTE Antonio Banderas Radiador Lidl Central en el apagón Alquilar vivienda Banco para cobrar lotería Política Defensa Tribunales Sucesos e Inter…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27862962",
+      "own": false,
+      "text": "Vozpópuli: diario digital español. Es: periódico digital, sitio web. Desde: 2011. Web oficial: http://www.vozpopuli.com (el dominio vozpopuli.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vozpopuli.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El juez estrecha el cerco sobre Sánchez: Cerdán ordenó a Leire “desestabilizar” los casos de corrupción del Gobierno | La huelga general auspiciada por Moncloa acaba en un fiasco histórico para los sindicatos"
+    }
+  ],
+  "failures": []
+}

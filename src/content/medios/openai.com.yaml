@@ -1,0 +1,20 @@
+domain: openai.com
+name: 'OpenAI'
+status: aprobado
+kind: empresa
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican a OpenAI como empresa estadounidense de I+D en IA con web oficial en este dominio.'
+  - 'La web es el sitio corporativo oficial donde publica sus propias investigaciones y noticias.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/openai.com' }
+  - { label: 'Página principal', url: 'https://openai.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://openai.com/about/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/OpenAI' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q21708200' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22openai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

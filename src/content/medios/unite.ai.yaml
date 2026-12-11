@@ -1,0 +1,17 @@
+domain: unite.ai
+name: 'Unite.AI'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que identifique al medio; el contenido sugiere agregación SEO.'
+  - 'No se identifica propietario ni redacción concreta en las páginas del propio medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/unite.ai' }
+  - { label: 'Página principal', url: 'https://www.unite.ai/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.unite.ai/best-ai-legal-assistants/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22unite.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

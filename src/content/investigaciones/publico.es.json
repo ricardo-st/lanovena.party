@@ -1,0 +1,46 @@
+{
+  "domain": "publico.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Público es un diario digital español con web oficial en publico.es, activo desde 2007. La propia cabecera (E1) identifica a Manuel Rico como director y se describe como medio progresista. Los verificadores consultados (E4) no señalan al medio por publicar bulos recurrentes; los resultados mostrados son de otros medios. Al tratarse de un periódico digital reconocido en Wikidata, sin alertas de verificadores y con redacción identificable, se aprueba. La orientación progresista queda clara por su autodescripción.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.publico.es/",
+      "own": true,
+      "text": "título: Diario Público | El medio progresista; og:site_name: Diario Público; descripción: Noticias de última hora, política, economía, cultura, mujer, opinión e investigación en Publico, diario progresista. Dirigido por Manuel Rico"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.publico.es/info/aviso-legal.html",
+      "own": true,
+      "text": "Hoy interesa Voto exterior Dirección PSOE PP y Vox Ssesgos de género medicina Ocasio-Cortez Derechos humanos Violencia sexual Jorge Fabra"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1835391",
+      "own": false,
+      "text": "Público: diario digital español. Es: periódico digital, periódico. País: España. Desde: 2007. Web oficial: http://www.publico.es (el dominio publico.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22publico.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Elecciones 29N: Sí, se puede asistir al recuento de votos y se puede expulsar a quien lo entorpezca - RTVE.es (RTVE.es) | No, Miguel Ángel Revilla no se ha peleado con José Luis Escrivá por promocionar una plataforma de inversión en Espejo Público: es un timo - Maldita.es (Maldita.es) | Bulos y certezas sobre el drama de los incendios forestales - EL ASOMBRARIO \u0026 Co. (EL ASOMBRARIO \u0026 Co.) | Pascual asegura que es “rotundamente falso” la instrucción sobre la derivación a Santa Clotilde para reconocer a continuación que hubo un correo “interpretativo” - eldiariocantabria.es (eldiariocantabria.es) | Comas: bus de transporte público es atacado a balazos por falso pasajero - tvperu.gob.pe (tvperu.gob.pe)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los profesores llevan su hartazgo a la Gran Vía tras casi dos meses sin respuesta de Educación: \"Zarzalejo vete ya\" | El PP ya empieza a poner como excusa la herencia recibida y aún no ha llegado a la Moncloa"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "ondacero.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que Onda Cero es una cadena de radio privada española, tercera en audiencia, perteneciente al grupo Atresmedia Radio y con razón social Uniprex, S.A.U., lo cual coincide con el aviso legal del propio medio (E2). La página principal (E1) muestra contenido periodístico y radiofónico coherente con la descripción. No hay señalamientos en verificadores (E4). Se trata de un medio consolidado, con propietario e identidad editorial claros, sin indicios de problemas de fiabilidad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ondacero.es/",
+      "own": true,
+      "text": "título: Onda Cero: Radio online, noticias última hora y podcast | Onda Cero Radio; og:site_name: OndaCero; descripción: Escucha Onda Cero, en directo o a la carta, desde tu emisora favorita. Accede a todos los programas de radio y a podcast exclusivos y consulta las noticias de última hora."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ondacero.es/sobre-nosotros/appcelerate.html",
+      "own": true,
+      "text": "ONDA CERO UNIPREX, S.A.U. Condiciones Generales de Contratación APPCELERATE 1. CONDICIONES DE CONTRATACIÓN 1.1. Las presentes Condiciones Generales regulan las relaciones comerciales entre UNIPREX, S.A.U. (en adelante, “UNIPREX”) y sus Clientes, para la contratación publicitaria en medios digitales propiedad de terceros. A tal fin UNIPREX, en asociación con GLOCALLY, S.L. (en adelante GLOCALLY) ha desarrollado una solución informática – que consiste de una aplicación y una plataforma web -denominada APPCELERATE que permite a los anunciantes de ámbito local realizar dicha contratación en medios digitales de una forma ágil y sencilla a través del uso de dichas plataformas, (en adelante el Servicio). 1.2. Con la firma o aceptación de la Orden de Pedido, el Cliente acepta plenamente y sin rese…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Onda_Cero",
+      "own": false,
+      "text": "Onda Cero. cadena de radio privada española. Onda Cero, cuya razón social es Uniprex, S. A. U., es una cadena de radio española, generalista y de ámbito nacional. Es la tercera emisora de radio generalista más escuchada del país con 2.231.000 oyentes, según la 2.ª oleada del EGM de 2025. Pertenece al grupo radiofónico Atresmedia Radio, propiedad de Atresmedia. Cuenta con 220 emisoras, está presidida por Ramón Osorio y dirigida por Virginia Vides."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ondacero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Vuelven los conciertos al Santiago Bernabéu? El Ayuntamiento de Madrid abre la puerta a autorizarlos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

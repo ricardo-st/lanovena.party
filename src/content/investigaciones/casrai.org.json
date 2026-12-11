@@ -1,0 +1,58 @@
+{
+  "domain": "casrai.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que CASRAI es una organización sin ánimo de lucro estadounidense, reconocida como originaria de la taxonomía CRediT (estándar ANSI/NISO Z39.104-2022). La web oficial en casrai.org coincide con lo descrito externamente (E2, E3, E5). Sin embargo, el contenido detectado en esta ejecución (E7) parece ser un titular sobre 'Speculative decoding' vinculado a otro contexto temático (AI for Math), lo cual genera dudas sobre si todo el contenido del dominio es relevante para un informe de inteligencia. CASRAI es fundamentalmente un consorcio de estandarización, no un medio de comunicación ni un organizador de eventos; su clasificación como 'organizador' es imperfecta pero es la más cercana entre las disponibles. Al no haber verificaciones negativas (E6) pero tampoco pruebas externas suficientes para confirmar la fiabilidad editorial completa, se decide revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/casrai.org",
+      "own": false,
+      "text": "Dominio registrado el 2022-09-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://casrai.org/",
+      "own": true,
+      "text": "título: Shared vocabularies for research administration — CASRAI; og:site_name: CASRAI; descripción: Open vocabularies for research administration. Explore the CASRAI Dictionary, CRediT contributor roles, and NIKOLAI frontier AI safety terminology."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://casrai.org/about/working-groups/apply",
+      "own": true,
+      "text": "Skip to main content Become a member Join a group Join a working group → Dictionary Dictionary · 11 pages The CASRAI Dictionary 1,986 shared terms across 29 research-administration domains, open under CC-BY 4.0. Dictionary overview → Browse the dictionary Objects Picklists Document templates Dictionary changelog About the dictionary Cite the dictionary Contribute a term Download the dictionary FAIR principles assessment Reproducibility domain CRediT CRediT · 11 pages Contributor Roles Taxonomy 14 contributor roles, standardised as ANSI/NISO Z39.104-2022 and adopted by thousands of journals. CRediT overview → The 14 CRediT roles For authors For publishers For institutions ANSI/NISO Z39.104-2022 History of CRediT Adoption tracker Translations JATS XML encoding JSON-LD encoding How to cite CR…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Consortia_Advancing_Standards_in_Research_Administration_Information",
+      "own": false,
+      "text": "Consortia Advancing Standards in Research Administration Information. The Consortia Advancing Standards in Research Administration Information (CASRAI) is an active non-profit organisation that focuses on reducing administrative burdens and improving reporting outcomes in research through standardization of information management. CASRAI is best known as the originator of the Contributor Roles Taxonomy (CRediT), a fourteen-role controlled vocabulary that has been adopted by major scholarly publishers worldwide and codified as the ANSI/NISO standard Z39.104-2022."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18538349",
+      "own": false,
+      "text": "Consortia Advancing Standards in Research Administration Information: non-profit organization. Es: organización sin fines de lucro. País: Estados Unidos. Web oficial: http://casrai.org/ (el dominio casrai.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22casrai.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Speculative decoding: acceptance rules and speedups | AI for Math: Proofs, Benchmarks, Research Results"
+    }
+  ],
+  "failures": []
+}

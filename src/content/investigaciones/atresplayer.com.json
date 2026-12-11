@@ -1,0 +1,53 @@
+{
+  "domain": "atresplayer.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Atresplayer es el servicio de vídeo bajo demanda de Atresmedia, grupo mediático español de referencia. La web oficial (E2) coincide con el dominio evaluado. El registro del dominio es antiguo (E1, 2012). No hay señales de vetos por verificadores ni de contenido falso repetido. Al ser la plataforma digital de un gran grupo audiovisual consolidado, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/atresplayer.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-11-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.atresplayer.com/",
+      "own": true,
+      "text": "título: atresplayer; og:site_name: ATRESPLAYER; descripción: Web oficial atresplayer. Encuentra todos los programas, series, noticias, deportes, telenovelas, televisión en directo, TV Movies, series infantiles, y mucho más online. Y ahora con todo el contenido original y exclusivo de atresplayer."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Atresplayer",
+      "own": false,
+      "text": "Atresplayer. servicio de vídeo online bajo demanda de Atresmedia. Atresplayer es un servicio streaming de vídeo bajo demanda de Atresmedia. Es posible ver los canales de televisión o marcas como Flooxer, Kidz, Novelas Nova y Vix; se pueden ver series, programas, noticias, telenovelas, deportes, series infantiles y los canales del grupo en directo."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q53710272",
+      "own": false,
+      "text": "Atresplayer: servicio de vídeo online bajo demanda de Atresmedia. Es: servicio streaming de video, sitio web. País: España. Web oficial: https://www.atresplayer.com/ (el dominio atresplayer.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22atresplayer.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Qué es verdad y qué es falso en 'La Ruta'? - atresplayer (atresplayer)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "laSexta Clave (10-12-26) De cabalgar a gobernar"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

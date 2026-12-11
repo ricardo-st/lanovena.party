@@ -1,0 +1,17 @@
+domain: meganoticias.mx
+name: 'Meganoticias'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se presenta como sistema nacional con 300+ comunicadores, pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores; la ausencia no confirma fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.meganoticias.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.meganoticias.mx/cdmx/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22meganoticias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

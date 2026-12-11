@@ -1,0 +1,19 @@
+domain: noticiasciudadrodrigo.com
+name: 'Noticias Ciudad Rodrigo'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Rebeca Jerez Hernández'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietaria identificada como persona física con domicilio local.'
+  - 'La página principal muestra contenido vacío y no hay verificadores ni referencias externas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noticiasciudadrodrigo.com' }
+  - { label: 'Página principal', url: 'https://noticiasciudadrodrigo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://noticiasciudadrodrigo.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticiasciudadrodrigo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

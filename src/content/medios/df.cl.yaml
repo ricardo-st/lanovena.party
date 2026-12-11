@@ -1,0 +1,20 @@
+domain: df.cl
+name: 'Diario Financiero'
+status: aprobado
+kind: diario
+country: CL
+language: es
+owner: 'Grupo Claro'
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico económico chileno con web oficial en df.cl.'
+  - 'Propietario identificado: Grupo Claro.'
+  - 'Sin hallazgos negativos en buscador de verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.df.cl/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_Financiero' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805291' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22df.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

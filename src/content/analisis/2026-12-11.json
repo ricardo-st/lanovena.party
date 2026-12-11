@@ -1,0 +1,1846 @@
+{
+  "day": "2026-12-11",
+  "vetted": [
+    {
+      "domain": "efe.com",
+      "status": "revisar",
+      "reason": "Wikidata y Wikipedia confirman que EFE es agencia de noticias española con dominio oficial efe.com."
+    },
+    {
+      "domain": "wisevoter.com",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; los titulares no guardan relación con la supuesta vocación local declarada."
+    },
+    {
+      "domain": "df.cl",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico económico chileno con web oficial en df.cl."
+    },
+    {
+      "domain": "bonart.cat",
+      "status": "aprobado",
+      "reason": "Wikidata confirma a Bonart como revista de arte con web oficial en este dominio desde 1999."
+    },
+    {
+      "domain": "lagacetadecanarias.com",
+      "status": "revisar",
+      "reason": "Dominio registrado en enero de 2024; sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "casrai.org",
+      "status": "revisar",
+      "reason": "Organización sin ánimo de lucro confirmada por Wikipedia y Wikidata."
+    },
+    {
+      "domain": "empresaexterior.com",
+      "status": "revisar",
+      "reason": "Se identifica como diario económico con estructura editorial extensa, pero solo según su propia web."
+    },
+    {
+      "domain": "crazyminds.es",
+      "status": "revisar",
+      "reason": "Portal de música indie sin propietario identificado ni prueba externa de legitimidad editorial."
+    },
+    {
+      "domain": "lasexta.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican laSexta como canal de televisión privado español propiedad de Atresmedia."
+    },
+    {
+      "domain": "aimultiple.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa que identifique al medio; el contenido sugiere granja SEO/agregador."
+    },
+    {
+      "domain": "eunewsletter.eu",
+      "status": "revisar",
+      "reason": "Agregador de contenido sobre la UE sin propietario ni redacción identificados."
+    },
+    {
+      "domain": "diariodeunrockero.es",
+      "status": "revisar",
+      "reason": "Blog personal de música rock sin propietario ni redacción identificables."
+    },
+    {
+      "domain": "letrap.com.ar",
+      "status": "revisar",
+      "reason": "No hay prueba externa que confirme la identidad del medio; la entrada de Wikipedia no corresponde a Letra P."
+    },
+    {
+      "domain": "coinpaper.com",
+      "status": "revisar",
+      "reason": "Sin propietario identificado ni prueba externa (Wikipedia, Wikidata) que valide al medio."
+    },
+    {
+      "domain": "impactotic.co",
+      "status": "aprobado",
+      "reason": "Wikipedia confirma que Impacto TIC es un medio digital colombiano con director periodista identificado."
+    },
+    {
+      "domain": "elobrero.es",
+      "status": "revisar",
+      "reason": "Se presenta como periódico digital español sin propietario claramente identificado."
+    },
+    {
+      "domain": "meganoticias.mx",
+      "status": "revisar",
+      "reason": "Se presenta como sistema nacional con 300+ comunicadores, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "gadgetpilipinas.net",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "valenciaplaza.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que identifique propietario ni redacción."
+    },
+    {
+      "domain": "elperiodicomediterraneo.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico español propiedad de Grupo Zeta desde 1938."
+    },
+    {
+      "domain": "nuevaradio.org",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; dirección en pueblo diminuto con móvil suggests operation personal."
+    },
+    {
+      "domain": "openai.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican a OpenAI como empresa estadounidense de I+D en IA con web oficial en este dominio."
+    },
+    {
+      "domain": "gacetinmadrid.com",
+      "status": "aprobado",
+      "reason": "Wikipedia lo identifica como periódico digital de Madrid."
+    },
+    {
+      "domain": "publico.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico digital español con web oficial en este dominio."
+    },
+    {
+      "domain": "opentools.ai",
+      "status": "revisar",
+      "reason": "Se describe como directorio de herramientas AI con servicios publicitarios, no como medio periodístico."
+    },
+    {
+      "domain": "hola.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican ¡Hola! como revista española con web oficial en este dominio."
+    },
+    {
+      "domain": "vozpopuli.com",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que Vozpópuli es un periódico digital español con web oficial en este dominio."
+    },
+    {
+      "domain": "superpowerdaily.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad y fiabilidad del medio."
+    },
+    {
+      "domain": "madridhappypeople.com",
+      "status": "revisar",
+      "reason": "Blog de nicho sobre ocio en Madrid, sin criterio editorial identificable."
+    },
+    {
+      "domain": "adelanteespana.com",
+      "status": "revisar",
+      "reason": "Sin propietario identificado ni prueba externa (Wikipedia, Wikidata, verificadores) que confirme la entidad."
+    },
+    {
+      "domain": "techbuzz.ai",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificados; estructura tipo SEO/afiliación; sin prueba externa de fiabilidad."
+    },
+    {
+      "domain": "noticiasciudadrodrigo.com",
+      "status": "revisar",
+      "reason": "Propietaria identificada como persona física con domicilio local."
+    },
+    {
+      "domain": "aguasresiduales.info",
+      "status": "revisar",
+      "reason": "Propietario identificado (AGUASRESIDUALES.INFO, S.L., con CIF) y redacción con criterio editorial especializado."
+    },
+    {
+      "domain": "technobezz.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "ondacero.es",
+      "status": "aprobado",
+      "reason": "Cadena de radio nacional identificada en Wikipedia y con propietario confirmado (Atresmedia/Uniprex)."
+    },
+    {
+      "domain": "antenasanluis.mx",
+      "status": "revisar",
+      "reason": "Propietario, director y redacción identificados en aviso legal del propio medio."
+    },
+    {
+      "domain": "utreraweb.com",
+      "status": "revisar",
+      "reason": "Medio local con NIF y domicilio identificados en aviso legal."
+    },
+    {
+      "domain": "aragondigital.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico online aragonés con web oficial en este dominio."
+    },
+    {
+      "domain": "atresplayer.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican Atresplayer como servicio streaming de Atresmedia, grupo mediativo español conocido."
+    },
+    {
+      "domain": "beritajejaring.co.id",
+      "status": "vetado",
+      "reason": "Portal indonesio que publica titulares en español sobre política europea; incoherencia grave."
+    },
+    {
+      "domain": "businessinsider.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que Business Insider es un medio digital legítimo propiedad de Axel Springer SE."
+    },
+    {
+      "domain": "unite.ai",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que identifique al medio; el contenido sugiere agregación SEO."
+    },
+    {
+      "domain": "capital-riesgo.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que identifique el medio; la entrada de Wikipedia es sobre el concepto, no sobre el sitio."
+    },
+    {
+      "domain": "allenai.org",
+      "status": "aprobado",
+      "reason": "Instituto de investigación en IA sin ánimo de lucro, fundador Paul Allen, reconocido internacionalmente en el sector."
+    },
+    {
+      "domain": "columnadigital.com",
+      "status": "revisar",
+      "reason": "El propio medio declara pertenecer a Grupo Editorial Guíaaaa (fundado en 1988), pero no hay prueba externa que lo confirme."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 369,
+      "picked": [
+        {
+          "title": "El traspaso de Sánchez a Feijóo obliga a aplazar las negociaciones de presupuesto de UE",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWGM1cERTOUxBREUxb2dEaHBtM0k2NkFFelZLTXctTzdSakZJaWpFOFpQMGJVTzhiTllWNC15V3kxa0RxT2RGcC1oZXNKalJSa2VIQjBRSHQ3clNKR2ZZTHg4eEswX19vWHNPZHlOQWhzSjVONzVoQ2FXWmVnWVhkSmxtSHhFQ0NZTnFxLUN3dWFKNUhFNEcydkNrdFVRWXcweXNaZE5haU5DNHMyQll2a3NjUWNQdExyNDY1NEx6T3RJVXJpM09FN3g0Z20tX0NRTG5fOUtZMNIB8gFBVV95cUxNVTVxYkFtaUVWSnlNTjFWNFppSmYwcVpuSldRclpadzJ2VUljYktsUFdVZFRHYlFKRnB0aEtvMXdCa2ZhUTdpSXZwZnYwT1ZsT21DWVNDQnhERG40TVR2RDVhT1lUajlUcGJ5LXF4em9oUlJ0ZnpuNnBkQW5KbTgweW1GRmJfQTNuZVdMYUxVeG9xLXozdEF0UWtEanJBYktMUmFySDNrd1R2dVNsWjM1eXJ0TEV6MHhUUEs2cXlvMXNab0tnRFhQeWZBYmN1d3VsbTctODZfSFJrRE03UlhsUF9HM05aZnRNZkRqalN1cHc4QQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El PSOE acusa al PP de “reabrir conflictos” al anunciar una derogación de la ley de Amnistía",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261210/11704987/psoe-acusa-pp-reabrir-conflictos-anunciar-derogacion-ley-amnistia.html",
+          "letter": "B"
+        },
+        {
+          "title": "Consejo Europeo de los días 17 y 18 de diciembre: declaración de la portavoz del presidente del Consejo Europeo",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/17-18-december-european-council-statement-by-the-spokesperson-for-the-president-of-the-european-council/",
+          "letter": "A"
+        },
+        {
+          "title": "The EU’s year of chaos arrives a month early",
+          "outlet": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-summit-delay-chaos-year-arrives-early-emmanuel-macron-budget-agreement-broker-hopes/?utm_source=RSS_Feed\u0026utm_medium=RSS\u0026utm_campaign=RSS_Syndication",
+          "letter": "B"
+        },
+        {
+          "title": "The EU’s big budget summit is delayed. What now?",
+          "outlet": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-big-budget-summit-delay-what-now-antonio-costa-pedro-sanchez-european-council/?utm_source=RSS_Feed\u0026utm_medium=RSS\u0026utm_campaign=RSS_Syndication",
+          "letter": "B"
+        }
+      ],
+      "gap": {
+        "query": "BOE 11 diciembre 2026 normas publicadas",
+        "reason": "P1 pregunta por normas de impacto general del BOE y no hay ningún titular sobre el Boletín de hoy.",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Sánchez propone aplazar el Consejo europeo a enero por el traspaso",
+        "bluf": "Sánchez pide aplazar el Consejo europeo a la segunda quincena de enero. Cuatro diplomáticos atribuyen el gesto a la presión de Feijóo. El PP anuncia derogar Amnistía y Memoria Democrática al formarse el Gobierno.",
+        "facts": [
+          {
+            "text": "Pedro Sánchez, presidente del Gobierno en funciones, propone el jueves 10 de diciembre a António Costa, presidente del Consejo Europeo, aplazar el Consejo europeo previsto en diciembre a la segunda quincena de enero; indica que por entonces España tiene previsto tener un nuevo gobierno con plenos poderes.",
+            "quote": "\"I find myself obliged to propose that you postpone the European Council scheduled for this December and hold it in the second half of January,\" Sánchez wrote in a letter to Costa on Thursday.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Cuatro diplomáticos de la UE dicen a Politico Europe que Pedro Sánchez retiró su petición de aplazamiento por la presión política de su sucesor, Alberto Núñez Feijóo; António Costa y Sánchez citaron razones constitucionales españolas del aplazamiento.",
+            "quote": "But while Costa and Sánchez cited Spanish constitutional reasons for the delay, four EU diplomats who spoke to POLITICO said that Sánchez had withdrawn due to political pressure from his successor, Alberto Núñez Feijóo.",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Ester Muñoz, portavoz del PP en el Congreso, anuncia el 10 de diciembre una próxima derogación de la ley de Amnistía y de la ley de Memoria Democrática cuando se forme el nuevo gobierno de Alberto Núñez Feijóo. Francina Armengol, presidenta de la gestora del PSOE, dice que desplegará una oposición «firme y contundente».",
+            "quote": "ante el anuncio de la portavoz del PP en el Congreso, Ester Muñoz, de una próxima derogación tanto de la ley de Amnistía como de la ley de Memoria Democrática, cuando se forme el nuevo gobierno de Alberto Núñez Feijóo.",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo inicia la derogación de la ley de Amnistía y de la ley de Memoria Democrática después de su investidura, en el primer semestre de 2027, con Sánchez en funciones hasta entonces.",
+        "term": "probable",
+        "assumption": "Que Vox respalda la investidura de Feijóo en enero y que el calendario del Congreso lo permite.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sánchez propuso el 10 de diciembre aplazar el Consejo europeo a la segunda quincena de enero; cuatro diplomáticos le atribuyen el gesto a la presión de Feijóo. El PP anuncia derogar Amnistía y Memoria Democrática al formarse el Gobierno. Sin datos de BOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Consejo de la UE",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "Costa toma la decisión tras hablar con el líder del PP y otros dirigentes europeos y después de que se lo pidiera por carta Pedro Sánchez"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "El jefe del Ejecutivo en funciones había planteado a Costa en una carta fechada este 10 de diciembre que se posponga el debate sobre el presupuesto europeo y que se celebre la segunda quincena de enero cuando, previsiblemente, entiende que España ya tendrá un nuevo gobierno con funciones plenas"
+        },
+        {
+          "fact": 1,
+          "outlet": "Euractiv",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "Pedro Sánchez haya enviado una carta al presidente del Consejo Europeo , António Costa, para pedirle que retirara el asunto de la agenda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Español",
+          "stance": "contradice",
+          "quote": "el presidente en funciones había tomado la iniciativa de pedir el aplazamiento de espaldas a quien lo sustituirá en Moncloa"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "la portavoz parlamentaria Ester Muñoz en una entrevista en Cope. Sobre la Ley de Amnistía, ha especificado que \"ya ha dicho Feijóo\" que la derogará […]. Y la de Memoria Democrática, también"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "La portavoz del Partido Popular Ester Muñoz ha asegurado que el 23 de diciembre, día en que se constituyen las Cortes, habrá un acuerdo con Vox […]. También ha confirmado que el Partido Popular derogará la ley de la amnistía"
+        },
+        {
+          "fact": 3,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "El PSOE ha cargado contra el PP después de que este partido anunciase que va a derogar la Ley de Amnistía y la de Memoria Democrática cuando lleguen a La Moncloa"
+        },
+        {
+          "fact": 3,
+          "outlet": "laSexta",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El PP podría aplazar las derogaciones más allá del primer semestre de 2027 para no romper el equilibrio con Vox, para priorizar otra agenda legislativa o por la resistencia del Senado y de una eventual mayoría cualificada, como insinúa el aviso del PSOE sobre 'moneda de cambio'.",
+        "missing": "Ninguna fuente de derecha concreta el calendario ni la fecha de investidura; falta la voz de Feijóo/PP y de Vox sobre Memoria Democrática."
+      },
+      "story": {
+        "title": "PP y Vox prevén pacto el 23 de diciembre; Moncloa acoge reunión el 14",
+        "paragraphs": [
+          [
+            {
+              "text": "La Vanguardia informa de que Ester Muñoz, portavoz del PP en el Congreso, anuncia la derogación de las leyes de Amnistía y de Memoria Democrática.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11704987/psoe-acusa-pp-reabrir-conflictos-anunciar-derogacion-ley-amnistia.html",
+                  "text": "anuncio de la portavoz del PP en el Congreso, Ester Muñoz, de una próxima derogación tanto de la ley de Amnistía como de la ley de Memoria Democrática"
+                }
+              ]
+            },
+            {
+              "text": "Probable (55–80 %) que Feijóo inicie tras su investidura la derogación de las leyes de Amnistía y de Memoria Democrática, antes del 30 de junio de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Vox respalda la investidura de Feijóo en enero y que el calendario del Congreso lo permite.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Según El Mundo, los equipos de PP y Vox negocian por áreas y prevén un pacto hacia el 23 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
+                  "text": "los equipos de PP y Vox negocian por áreas y prevén tener el pacto listo en torno al 23 de diciembre"
+                }
+              ]
+            },
+            {
+              "text": "Europa Press informa de que Sánchez y Feijóo fijan una reunión en La Moncloa el 14 de diciembre para el traspaso de poderes.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-sanchez-feijoo-reuniran-lunes-14-diciembre-moncloa-empezar-trabajar-traspaso-poderes-20261209133558.html",
+                  "text": "fijan el 14 de diciembre a las 10:00 una reunión en La Moncloa para empezar a trabajar en el traspaso de poderes"
+                }
+              ]
+            },
+            {
+              "text": "ABC recoge que Feijóo ganó las elecciones del 29 de noviembre con 134 diputados.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
+                  "text": "Feijóo ganó las elecciones del 29 de noviembre con 134 diputados"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente recoge normas publicadas en el BOE, y las informaciones son de tres fuentes originales sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que el Consejo Europeo sea el que decide el presupuesto de la UE. — elDiario.es informa de que Costa aplaza a enero el Consejo Europeo que decide el presupuesto de la UE.",
+          "no responde a la pregunta — Según El Mundo, Sánchez, en funciones, pidió a Costa por carta, fechada el 10 de diciembre, aplazar el debate del presupuesto.",
+          "no responde a la pregunta — Según Politico Europe, cuatro diplomáticos de la UE dicen que Sánchez retiró su petición por la presión política de Feijóo.",
+          "no responde a la pregunta — Según Politico Europe, Costa y Sánchez citaron razones constitucionales españolas para el aplazamiento.",
+          "las citas no lo dicen: Que la cita atribuya a Armengol la oposición firme y contundente. — La Vanguardia recoge que Francina Armengol, presidenta de la gestora del PSOE, desplegaría una oposición firme y contundente."
+        ]
+      },
+      "durations": {
+        "analyse": 374.5,
+        "bodies": 3.5,
+        "contrast": 15.8,
+        "gather": 0.3,
+        "narrate": 55.1,
+        "redteam": 56.5,
+        "triage": 7.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 369,
+      "picked": [
+        {
+          "title": "La fiscalía da por buena la sentencia contra los Pujol y no recurrirá ante el Tribunal Supremo",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+          "letter": "B"
+        },
+        {
+          "title": "Pedraz cita a Cerdán, Leire Díez y Dolset antes de decidir si pide investigar a Sánchez",
+          "outlet": "infoLibre",
+          "url": "https://www.infolibre.es/justicia/pedraz-cita-cerdan-leire-diez-dolset-decidir-si-pide-investigar-sanchez_1_2242279.html",
+          "letter": "C"
+        },
+        {
+          "title": "La Fiscalía descarta recurrir la sentencia que condena a solo dos de los hermanos Pujol",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUp4VWg1bFJ0RnBWTlFXLVFCaHYxM3plZlhLWFkxaGo4Y2x0c0tFYnVmMkVRMnBGZVFOTHJqeGRsR2R2TUFzYUhVWHZDRnZDSTRndnpRVXlQWVlhT2hqWExJYXYyX09nNFdaa3JCb3BhclhDZXBicGV2QWFjN1gxN1hTVUxGM29NUF9DR3VST3RsblRmN19hS2tyY3JONDdndHRBY1VTbDdJMkFESjgzZVk5MVQzMjNiakpQMnRGWG9zSUdubHl5ajJWQS1lQS15ZjJmYTJ30gHwAUFVX3lxTFBVUHF5R0JfTlM2Z0lhZjBaMlpIZ2FfT0drcHExd2Zzdk4tQkliUlBoZks4aHRVREFkWm51QzJSbkZRMUJpZ1ZQN01UZ1JDV2xtbUwzWS1TaUkyYUdWSzBVU2VUbGJ5ZGt0WjZEcEpsUEhwRVFqd0c1Rm1ZYzdLZXkzNnRRc3lmaXhnZVdLUkdsUThfc3VFSHNzMW51LXdBQ3dLdkpfb24yZGQzVExwMXlMSnM2STBkM1htekM2bzRLZThQT0RsRzh1N1NTcXUtTHVKRjM2Ml9LRGliVENtYXF3cmtoMHZkWFRveHFPUm1Dcg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El juez estrecha el cerco sobre Sánchez: Cerdán ordenó a Leire “desestabilizar” los casos de corrupción del Gobierno",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTXh4NFNpVTZOeGgtZDZYMWFqNThtY1lpalpXeldTSWRfOXhKRk51a2Fia2lkbHp4djIxSkNvS1ZuZTh2MW1JamVwYngxRkkyNjQtQVBxMzRkT1VoSE1GelFFdzZNQ00wRHMxRnlrbE9udlp5d3BDTmNHVTA1Wk9YR21sTzVMbk1CZnpMV19OdE11c2ZScU83MlEtX0E4c2NtUUhoQS1vN21zVTBuNlY3bTVoaFVXOEhVWjRuMzA1bEZZS1lrTy1YWFA2Mmtra2JsOHU1VDNKSk9YUmJ4WlkydHlHVVRISDdTdHM40gHwAUFVX3lxTE5sTzZBUk13dVp4MnJISlFFNTdWSExKN2ZfS0FqQWFLWVNUZGZlTE9RYU5RaW9LOUh0T3FuWmlrS1pON1lZYXJMdF94T3hQclVYQUNQb3NSTEJXcnktNUZOQjlFYmNXaXhkMUpFcWNlVll3M0ZrYlM3NUh5M2NDcUVpb0VJQ0o3bllCT2dDVGxpMkxJVzRoQU8xSEFoT19vZ3cyUk1pQWd4SjB3ZVNUMWdNT0VKaHFCdS1felpCb05sV1N4ZWpPdFBqRFdXTHpUQjd2Um5rSGJSdlh5aWp3RlQydE5FMlBHRk9wU0Q1T2U5Rg?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "auto juez Pedraz citación Cerdán Leire Díez Dolset caso corrupción Gobierno",
+        "reason": "Titulares 3 y 6 son de media con acceso; falta el auto o decreto del juzgado que ordena las citaciones y detalla los靚es.",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Pedraz cita a Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez",
+        "bluf": "Anticorrupción no recurrirá la condena a los Pujol; recurrirán sus defensas. En el caso Leire, Pedraz cita a Santos Cerdán, Leire Díez y Pérez Dolset en enero antes de decidir sobre Pedro Sánchez.",
+        "facts": [
+          {
+            "text": "La Fiscalía Anticorrupción no recurrirá la sentencia de la Audiencia Nacional, hecha pública el 30 de noviembre, que condena a 16 años a Jordi Pujol Ferrusola, 2 a Josep Pujol, 3 años y 6 meses a Mercè Gironés y 1 año y 9 meses a Luis Delso. Las defensas de Pujol Ferrusola y de Delso tienen voluntad de recurrir en casación, según fuentes cercanas.",
+            "quote": "La Fiscalía Anticorrupción no recurrirá la sentencia que condena a un total de 16 años de prisión al primogénito de la familia Pujol, Jordi Pujol Ferrusola, por seis delitos fiscales […]",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Santiago Pedraz, juez de la Audiencia Nacional, citó como investigados en el caso Leire al empresario Javier Pérez Dolset el 13 de enero, a la exmilitante socialista Leire Díez el 18 y al expresidente...",
+            "quote": "El juez de la Audiencia Nacional Santiago Pedraz ha citado entre el 13 y el 20 de enero al ex secretario de Organización del PSOE Santos Cerdán […] para tomarles declaración como investigados en el caso Leire",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Pedraz separó el procedimiento del caso Leire en dos causas: las presuntas mordidas en contratos con empresas de la SEPI y el presunto boicot a causas que afectaban al PSOE y al Gobierno. Vozpópuli informa de 15 imputados, entre ellos Gaspar Zarrías y Juan Manuel Serrano Quintana, exjefe de Gabinete de Pedro Sánchez.",
+            "quote": "Hasta ahora, ambas líneas de investigación se habían instruido de forma conjunta. Sin embargo, el juez Santiago Pedraz ha decidido finalmente separar las dos causas: por un lado, la relativa a las presuntas irregularidades en la SEPI y, por otro, la que investiga la trama de las 'cloacas del PSOE'",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El siguiente paso judicial sobre Pedro Sánchez será la declaración de Cerdán, Díez y Pérez Dolset en enero; la exposición razonada al Tribunal Supremo contra el presidente del Gobierno en funciones llega después de esas declaraciones.",
+        "term": "probable",
+        "assumption": "Pedraz mantiene las fechas de declaración que ha fijado y Anticorrupción no presenta antes un informe distinto sobre el presidente en funciones.",
+        "answer": {
+          "state": "respondida",
+          "text": "Avanzan los Pujol, con sentencia de la Audiencia Nacional del 30 de noviembre que Anticorrupción no recurrirá, y el caso Leire, con dos causas, declaraciones en enero de Cerdán, Díez y Pérez Dolset y posible exposición razonada contra Pedro Sánchez. Afecta al PSOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "La Fiscalía descarta recurrir la sentencia que condena a solo dos de los hermanos Pujol"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "reproduce",
+          "quote": "El 13 de enero interrogará a Pérez Dolset, el 18 a Leire Díez y el día 20 a Santos Cerdán."
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "ha citado como investigados el 20 de enero al exsecretario de Organización del PSOE Santos Cerdán, el 18 de ese mismo mes a la exmilitante socialista Leire Díez y el 13 al empresario Javier Pérez Dolset"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "ha citado a la conocida como fontanera del PSOE Leire Díez (18 de enero) y al empresario Javier Pérez Dolset (13 de enero)"
+        },
+        {
+          "fact": 2,
+          "outlet": "Vozpópuli",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Pedraz ha fijado la cita de Dolset el próximo 13 de enero; la de Leire Díez, el 18; y la de Cerdán, el 20."
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Europa Press",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Ayer mismo, Pedraz acordó desgajar esta parte de la investigación de la causa principal, en la que se investiga posibles amaños desde la Sociedad Española de Participaciones Industriales (SEPI)"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 atribuye a Vozpópuli 15 imputados y los nombres de Gaspar Zarrías y Juan Manuel Serrano, que no aparecen en el texto de la fuente facilitado; además el resumen convierte en hecho cumplido (\"recurrirán\") la simple intención de recurrir de las defensas.",
+        "verdict": "mantener",
+        "alternative": "Pedraz podría estimar parcial o totalmente la petición, aplazar las declaraciones ya señaladas o rechazar elevar exposición razonada (o remitirla a otro órgano), de modo que el \"siguiente paso\" no sea el previsto.",
+        "missing": "Falta el texto íntegro de Vozpópuli (imputados y nombres citados) y la reacción de la defensa de Sánchez o del abogado del Estado sobre el calendario judicial."
+      },
+      "story": {
+        "title": "Anticorrupción no recurrirá la condena de Pujol Ferrusola a 16 años",
+        "paragraphs": [
+          [
+            {
+              "text": "La Fiscalía Anticorrupción no recurrirá la sentencia que condena a Jordi Pujol Ferrusola a 16 años de prisión.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+                  "text": "La Fiscalía Anticorrupción no recurrirá la sentencia que condena a un total de 16 años de prisión al primogénito de la familia Pujol, Jordi Pujol Ferrusola"
+                }
+              ]
+            },
+            {
+              "text": "Mercè Gironés recibe 3 años y 6 meses de cárcel y Luis Delso 1 año y 9 meses.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+                  "text": "a 3 años y 6 meses de cárcel a su exmujer, Mercè Gironés Riera"
+                },
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+                  "text": "a 1 año y 9 meses de cárcel por delito continuado de falsedad documental al empresario Luis Delso"
+                }
+              ]
+            },
+            {
+              "text": "La defensa de Jordi Pujol Ferrusola quiere recurrir en casación ante el Tribunal Supremo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+                  "text": "La defensa de Jordi Pujol Ferrusola sí tiene voluntad de recurrir en casación ante el Tribunal Supremo este viernes, según fuentes cercanas al primogénito de la familia."
+                }
+              ]
+            },
+            {
+              "text": "La defensa de Luis Delso también tiene intención de recurrir en casación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+                  "text": "La defensa de Luis Delso también tiene intención de recurrir el fallo en casación"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Pedraz cita como investigados en el caso Leire a Pérez Dolset, Leire Díez y Santos Cerdán los días 13, 18 y 20 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "infoLibre",
+                  "url": "https://www.infolibre.es/justicia/pedraz-cita-cerdan-leire-diez-dolset-decidir-si-pide-investigar-sanchez_1_2242279.html",
+                  "text": "para tomarles declaración como investigados en el caso Leire"
+                },
+                {
+                  "outlet": "El País",
+                  "url": "https://elpais.com/espana/2026-12-10/el-juez-pedraz-cita-a-declarar-en-enero-a-santos-cerdan-leire-diez-y-perez-dolset.html",
+                  "text": "Pedraz ha fijado la cita de Dolset el próximo 13 de enero; la de Leire Díez, el 18; y la de Cerdán, el 20."
+                }
+              ]
+            },
+            {
+              "text": "Es probable (55–80 %) que la exposición razonada al Tribunal Supremo contra Pedro Sánchez llegue tras esas declaraciones, antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Pedraz mantiene las fechas de declaración fijadas y que Anticorrupción no presenta antes un informe distinto sobre el presidente en funciones.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "La decisión sobre Sánchez afecta a la dirección del PSOE y a la Guardia Civil, y fija qué condenas de los Pujol pasan a casación.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: el cargo de presidente del Gobierno en funciones atribuido a Sánchez — La UCO de la Guardia Civil ha pedido investigar al presidente del Gobierno en funciones, Pedro Sánchez."
+        ]
+      },
+      "durations": {
+        "analyse": 166.1,
+        "bodies": 2.8,
+        "contrast": 49.4,
+        "gather": 0.3,
+        "narrate": 46.7,
+        "redteam": 54.8,
+        "triage": 6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 369,
+      "picked": [
+        {
+          "title": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales",
+          "outlet": "Telemadrid",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1NzWWZBM01nTEFnR3JCUWp4Ym0yNW02ZHk0YmdZbWFLV1NmX0otVlFSVHNxRWZfSlo1T3B1RDliZkpFUDFmY21xNTExWUtnQkIxVkdBVjluTDBtRC11bmRmQ3NTeG11NW1uU1lPUVUyWmQ0MnpaSWtmSE1qTWdrWGN4TmZiMm9MM0FGTTBITURWUDJFcF81ZnF4ZE51blNETlBOSmpWWDR0YWYwa0JMWFRzWU5PUdIBuwFBVV95cUxOQUJKZkhSRWR6WE5qR1B2aWY3bWJFd1JETFRYU0R5MHpyS3hHRjN3eHpTYXNLdk80dzhkdVN1eWdaeGpRVnhWemhHZTRYUUEtM1ZXQWxkdGZYSHprNlNyOWNMOVl0UnlQTzVxWDVfbl9oeTlrQVNxWUhUMXNmZVNKN2dyLTNZUTdDQmhMTngtMzZ6M0xtMk1mRUlTSnVtVVFjVWxUem5WYTVLR0JYOHB3UldaQ2NLaUNwUHc0?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Eurogroup statement on the draft budgetary plans for 2027",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+          "letter": "A"
+        },
+        {
+          "title": "Press release - Deal to secure military mobility in the EU",
+          "outlet": "Parlamento Europeo",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "El Eurogrupo reclama a España presentar los Presupuestos de 2027",
+        "bluf": "El Eurogrupo reclama a España presentar los Presupuestos de 2027 y cumplir el Pacto de Estabilidad y Crecimiento (10 de diciembre de 2026). Parlamento y Consejo cierran un acuerdo de movilidad militar pendiente de adopción.",
+        "facts": [
+          {
+            "text": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales, informa Telemadrid el 10 de diciembre de 2026. La fuente no da cifra de déficit ni fecha de entrega.",
+            "quote": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Eurogrupo, en su declaración sobre los proyectos de presupuesto de 2027 difundida el 10 de diciembre de 2026, señala que las políticas fiscales prudentes son necesarias y que todos los Estados miembro deben asegurar el cumplimiento del Pacto de Estabilidad y Crecimiento. Indica que la actividad económica de 2026 superó las previsiones.",
+            "quote": "It also highlighted that prudent fiscal policies are necessary and that all member states need to ensure compliance with the Stability and Growth Pact.",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Los negociadores del Parlamento Europeo y del Consejo alcanzaron un acuerdo sobre transporte militar por la UE, informa el Parlamento el 10 de diciembre de 2026: permisos ad-hoc con cinco días de plazo, mecanismo de emergencia EMMERS de hasta seis meses y fondo de solidaridad doce meses después de la entrada en vigor. Falta su adopción formal.",
+            "quote": "MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU to strengthen defence readiness.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Gobierno de España presenta los Presupuestos de 2027 ajustados al Pacto de Estabilidad y Crecimiento antes del 31 de marzo de 2027 y el Eurogrupo no abre un procedimiento de déficit excesivo contra España.",
+        "term": "probable",
+        "assumption": "Que exista un Gobierno español capaz de presentar cuentas y que el Eurogrupo no fije antes una fecha de entrega.",
+        "answer": {
+          "state": "parcial",
+          "text": "El Eurogrupo reclama a España presentar los Presupuestos de 2027 y cumplir el Pacto de Estabilidad y Crecimiento (10 de diciembre de 2026); Parlamento y Consejo cierran acuerdo de movilidad militar. Ninguna fuente informa de crisis de gobierno o elecciones en un Estado grande."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales"
+        },
+        {
+          "fact": 3,
+          "outlet": "Consejo de la UE",
+          "stance": "confirma",
+          "quote": "El Consejo y el Parlamento Europeo alcanzan un acuerdo político provisional sobre el primer conjunto armonizado de normas y procedimientos a escala de la UE para facilitar el desplazamiento de tropas y equipos militares por toda Europa."
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Euractiv",
+          "stance": "confirma",
+          "quote": "EU negotiators agree on emergency mechanism for military mobility"
+        },
+        {
+          "fact": 3,
+          "outlet": "The Objective",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 añade un 'mecanismo de emergencia EMMERS de hasta seis meses' que no consta en el texto citado del Parlamento Europeo; título y resumen sí se sostienen.",
+        "verdict": "mantener",
+        "alternative": "La declaración del Eurogrupo es un texto anual rutinario dirigido a todos los Estados miembro y el eco de Telemadrid puede leerse como llamamiento genérico, no como presión específica sobre España ni como señal de un procedimiento de déficit excesivo.",
+        "missing": "Falta el texto íntegro de la declaración del Eurogrupo y datos del déficit español, además de la reacción del Gobierno de España."
+      },
+      "story": {
+        "title": "Eurogrupo reclama a España los Presupuestos de 2027 y acuerdo UE sobre movilidad militar",
+        "paragraphs": [
+          [
+            {
+              "text": "Telemadrid informa de que el Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM1NzWWZBM01nTEFnR3JCUWp4Ym0yNW02ZHk0YmdZbWFLV1NmX0otVlFSVHNxRWZfSlo1T3B1RDliZkpFUDFmY21xNTExWUtnQkIxVkdBVjluTDBtRC11bmRmQ3NTeG11NW1uU1lPUVUyWmQ0MnpaSWtmSE1qTWdrWGN4TmZiMm9MM0FGTTBITURWUDJFcF81ZnF4ZE51blNETlBOSmpWWDR0YWYwa0JMWFRzWU5PUdIBuwFBVV95cUxOQUJKZkhSRWR6WE5qR1B2aWY3bWJFd1JETFRYU0R5MHpyS3hHRjN3eHpTYXNLdk80dzhkdVN1eWdaeGpRVnhWemhHZTRYUUEtM1ZXQWxkdGZYSHprNlNyOWNMOVl0UnlQTzVxWDVfbl9oeTlrQVNxWUhUMXNmZVNKN2dyLTNZUTdDQmhMTngtMzZ6M0xtMk1mRUlTSnVtVVFjVWxUem5WYTVLR0JYOHB3UldaQ2NLaUNwUHc0?oc=5",
+                  "text": "El Eurogrupo reclama a España que presente los Presupuestos de 2027 y cumpla las reglas fiscales"
+                }
+              ]
+            },
+            {
+              "text": "El Consejo de la UE informa de que el Eurogrupo pide a todos los Estados cumplir el Pacto de Estabilidad y Crecimiento.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Consejo de la UE",
+                  "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+                  "text": "prudent fiscal policies are necessary and that all member states need to ensure compliance with the Stability and Growth Pact"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Parlamento Europeo informa de que negociadores del Parlamento y del Consejo alcanzan un acuerdo sobre movilidad militar en la UE.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Parlamento Europeo",
+                  "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
+                  "text": "MEPs and Council negotiators have agreed on plans to create a new system for the rapid transport of military troops, equipment, and assets across the EU"
+                }
+              ]
+            },
+            {
+              "text": "Según el Parlamento Europeo, el acuerdo fija cinco días para los permisos ad hoc y un mecanismo de emergencia de hasta seis meses.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Parlamento Europeo",
+                  "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
+                  "text": "with a five-calendar-day-deadline for ad-hoc permissions"
+                },
+                {
+                  "outlet": "Parlamento Europeo",
+                  "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49241/",
+                  "text": "Such an emergency mechanism would remain in place for up to 6 months"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que el Gobierno presente los Presupuestos de 2027 ajustados al Pacto de Estabilidad y Crecimiento antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que existe un Gobierno capaz de presentar cuentas y que el Eurogrupo no fije antes una fecha de entrega.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Para España importan la fecha de entrega y las normas de transporte militar; ninguna fuente informa de crisis de gobierno ni elecciones en un Estado grande.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según el Consejo de la UE, la actividad económica de 2026 superó las previsiones.",
+          "no responde a la pregunta — El Consejo describe el acuerdo como un acuerdo político provisional sobre el primer conjunto armonizado de normas."
+        ]
+      },
+      "durations": {
+        "analyse": 201,
+        "bodies": 3.7,
+        "contrast": 16.4,
+        "gather": 0.2,
+        "narrate": 42.1,
+        "redteam": 155.5,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 369,
+      "picked": [
+        {
+          "title": "La Asamblea aprueba una ley pionera sobre la Inteligencia Artificial en la administración",
+          "outlet": "ABC Madrid",
+          "url": "https://www.abc.es/espana/madrid/asamblea-aprueba-ley-pionera-sobre-inteligencia-artificial-20261210172535-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Almeida tropieza tres veces con los buses de hidrógeno y fía ahora la apuesta verde de EMT a los vehículos eléctricos",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-tropieza-tres-veces-buses-hidrogeno-fia-ahora-apuesta-verde-emt-vehiculos-electricos_1_13723312.html",
+          "letter": "B"
+        },
+        {
+          "title": "Zarzalejo defiende sus polémicas instrucciones y anuncia que “tienen intención de permanencia” más allá de la huelga de profesores de Madrid",
+          "outlet": "El País",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYk1qaDFxOEFWTDhGeGVtVjZxUVhxRnp0WTBkaFYtdDhVeGtWRkRuZVRBZU1POEk0dkVrUENOV1pmaTFwMlVwM0tUTTJ2QXFrTjhQX2xnQ3B4UnhqbTIyZ3VqZlRrdFpCX1Rfc0kybGZhZzFxcDBoUUdlVkJYY3J6ajJHNjBvN0otdnN4RXFsYS1qZWFMOXhCX1FxbXNxbVZNU25WcmY5bE5SUjNDNzNVdkJpa2RQN2hrOG44WUllei11bE9aUzNibE0zMGlZYjMzV1hsVV9ROHhnUTYxZnpVSDJqWU13bkVwcUlSZkJIYTZVb21Hb3ZGRVFrUnVsSExhVGxHMTVxcEhzRGI0b09Pd01FM1BLd9IBqgJBVV95cUxOSFR1bUhqQUczLU9XY1FqZjhfOEpQQWhSNGIyY2tpNldfTXR2OTc3Zmxxbk1lQTRkR3RNRm53WTU3djdSMGhPbTkzclRXLUhXaFBuZWJSamdjZk9HZjhMdTFyVEIwR011XzZoZTllNTVLa19WVHMycGNuYmpyOV9OcndhMUxCcldWbVR1SlRHM29QcjJRYjQyTnpqQmhpbFdPOHVucTlJajBiWjh0amJ0WHFQcmVpT0d2Nk9jOUhtRXV2amJFMFlNLUQwY3BlcDZ2cUZrZnZ0eVU0SzdzcFI1NzlfM1FnaXFFcjFUdUVScWZMUlFrbFNodTlwdUxNWkl5a1BJV1JIX09UZnZZQ25zOGU4SmhJQW5TOEVJbi1CLW0yd0NSX0ZmMWZn?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La Asamblea de Madrid aprueba la primera ley de inteligencia artificial de la región: comité de ética y apuesta por los trámites en cinco minutos",
+          "outlet": "El Periódico de España",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONk90LUstb00yMHdaVVN5eFNlWVhWVnc3WGJ5YmpzenprdHl6M0tqT3ltV05CNU9SYU5ja054VndGdDRSTEdsVGY1anNlZEhQRXVIN082ckZFLTBTa2c0MmgweS1JWUJIRjB1SU1Lak01YWFOVHBuemlPZFhvOVN0QzFEU2Y0bzlVWUIzN3c1b0dWUWNDcFBFR1lQaFh2RFNpYkJreWFmc0dibjjSAasBQVVfeXFMUDg0Si1wN1JXeVpCcURrU2R6c2QyUjNuZGRKTkMtSU0wNnBKUEI5c2JKNmJDM1RqX3REOUEzcExuUlJVczVfVWhKY2VvaUE0bHA2SlBJSm1PdW1zWHNRU1lqOUNsQkhTR2NvZHlkMHpCX3NFZmEwNm8xMS1SUjZKLUdmenZTVE8zOC12V2h4aWZnSTVlNFcyZDYxV3k2R3dmcWFTUTV4XzhMZVVJ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Asamblea de Madrid aprueba la ley de Administración Digital e Inteligencia Artificial",
+        "bluf": "La Asamblea aprobó el 10 de diciembre la ley de IA con PP y Vox. Diez buses de hidrógeno de la EMT salen de circulación; el presupuesto de EMT para 2027 será de 937 millones.",
+        "facts": [
+          {
+            "text": "La Asamblea de Madrid aprueba el 10 de diciembre de 2026 la ley de Administración Digital e Inteligencia Artificial, con los votos a favor de PP y Vox y en contra de Más Madrid y el PSOE; crea un Consejo de IA y un Comité de Ética en IA. ABC indica que el último Pleno de 2027 trata los presupuestos regionales de 2027.",
+            "quote": "La Ley de Administración Digital e Inteligencia Artificial de la Comunidad de Madrid regulará el uso de las nuevas tecnologías en los servicios públicos […] se ha aprobado en el Pleno con los votos a favor del PP y de Vox, mientras que Más Madrid y el PSOE han votado en contra.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "elDiario.es informa de que diez autobuses de hidrógeno de la EMT salen de circulación por un defecto de fabricación en un componente del electrolizador, la tercera incidencia en poco más de un año.",
+            "quote": "El proyecto […] ha vuelto a derivar en la retirada de circulación de diez vehículos. […] Su Consejo de Administración comunicó a finales de octubre un presupuesto para 2027 de 937 millones de euros",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Comunidad de Madrid aprueba los presupuestos regionales de 2027 en el último Pleno de 2026 y la Consejería de Educación sostiene sus instrucciones pese al conflicto con el profesorado.",
+        "term": "probable",
+        "assumption": "PP conserva en la Asamblea los apoyos suficientes para votar los presupuestos de 2027 en el último Pleno de 2026.",
+        "answer": {
+          "state": "respondida",
+          "text": "La Asamblea aprobó el 10 de diciembre la ley de IA con PP y Vox. Diez buses de hidrógeno de la EMT salen de circulación; el presupuesto de EMT para 2027 será de 937 millones."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Periódico de España",
+          "stance": "confirma",
+          "quote": "La Asamblea de Madrid aprueba la primera ley de inteligencia artificial de la región: comité de ética y apuesta por los trámites en cinco minutos"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Demócrata",
+          "stance": "reproduce",
+          "quote": "La Asamblea de Madrid aprueba la ley de administración digital e inteligencia artificial"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "reproduce",
+          "quote": "ha vuelto a derivar en la retirada de circulación de diez vehículos. Se trata de la tercera incidencia en poco más de un año. […] por un defecto de fabricación en un componente"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es Madrid",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen afirma que el presupuesto de EMT para 2027 será de 937 millones: ninguna fuente da esa cifra (elDiario.es solo dice que Cibeles 'aumenta el presupuesto'). La fecha exacta 10 de diciembre de 2026 tampoco consta; el texto dice 'este jueves'.",
+        "unsupported": "Fall (b): la base (hecho 1, ley de IA y convocatoria del Pleno para los presupuestos) no dice nada sobre la Consejería de Educación ni sobre un conflicto con el profesorado, que aparece en el juicio sin hecho que lo sostenga.",
+        "verdict": "retirar",
+        "alternative": "Que el PP priorice en el último Pleno la ley de IA antes del parate navideño y que los presupuestos de 2027 se debatan o aprueben ya en enero de 2027, o que su aprobación dependa de abstenciones ajenas a Vox.",
+        "missing": "Fuente sobre la Consejería de Educación y el conflicto con el profesorado; y fuente del Ayuntamiento con la cifra del presupuesto de EMT."
+      },
+      "story": {
+        "title": "La Asamblea de Madrid aprueba la ley de Administración Digital e Inteligencia Artificial",
+        "paragraphs": [
+          [
+            {
+              "text": "ABC informa de que la Asamblea de Madrid ha dado luz verde definitiva a la ley de Administración Digital e Inteligencia Artificial, con los votos del PP y Vox.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/asamblea-aprueba-ley-pionera-sobre-inteligencia-artificial-20261210172535-nt.html",
+                  "text": "ha dado luz verde definitiva a la ley de Administración Digital e Inteligencia Artificial"
+                },
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/asamblea-aprueba-ley-pionera-sobre-inteligencia-artificial-20261210172535-nt.html",
+                  "text": "con los votos a favor del PP y de Vox, mientras que Más Madrid y el PSOE han votado en contra"
+                }
+              ]
+            },
+            {
+              "text": "Según ABC, la norma crea un Consejo para la Inteligencia Artificial y un Comité de Ética en IA.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/asamblea-aprueba-ley-pionera-sobre-inteligencia-artificial-20261210172535-nt.html",
+                  "text": "la creación tanto de un Consejo para la Inteligencia Artificial como de un Comité de Ética en IA"
+                }
+              ]
+            },
+            {
+              "text": "Los Presupuestos regionales de 2027 se votarán en el último Pleno de 2026, la semana que viene, según ABC.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/asamblea-aprueba-ley-pionera-sobre-inteligencia-artificial-20261210172535-nt.html",
+                  "text": "la de los Presupuestos regionales de 2027. Pero eso ocurrirá la semana que viene, en el último Pleno de 2026."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Sobre los autobuses solo hay una fuente, elDiario.es, y no se cita ningún documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que la EMT retira autobuses de hidrógeno: la cita dice 'vehículos' y no nombra la EMT ni el hidrógeno. — elDiario.es informa de que la EMT retira de circulación diez autobuses de hidrógeno.",
+          "no responde a la pregunta — Es la tercera incidencia en poco más de un año.",
+          "medio no adecuado: Un defecto técnico de un electrolizador pide una fuente técnica u oficial, y el medio solo recoge la comunicación del fabricante privado sin documento oficial. — Según elDiario.es, el fabricante H2B2 comunicó un defecto de fabricación en un componente del electrolizador."
+        ]
+      },
+      "durations": {
+        "analyse": 257.7,
+        "bodies": 1.2,
+        "contrast": 62.3,
+        "gather": 0.1,
+        "narrate": 36.2,
+        "redteam": 43,
+        "triage": 5.7
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 369,
+      "picked": [
+        {
+          "title": "Cientos de profesores cortan la Gran Vía y la convierten en un aula al aire libre",
+          "outlet": "Telemadrid",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZW1XS0VZNGxqN0doTVRmQ1N5N0Nwakd0LUFqUUZJa0MxdkZuSHB3dXZjemRIdE1XN3AzUlZkR1ZZN2RkSkM1OG82RXNudl9CSzVmZ1JwdkxlT0IwMWRqQ0RMcTQwMlF4eUpTbTJ6QzhxbWdNdzBzaEd3NE5EbmVOWVJUWVcyeTZfSGhBcUNTVXVxS0IwalJlZdIBngFBVV95cUxQV3NDUGJ3RWl3ZDFrWmdMUVJRU0xicVpIV3NLY0NWajhPN3JhcTBHOXl6RUdzazZsT0NqVnQ0SFZxQjU0aDZRS0hYa1dpeXNUWnB4bFR6anlfOVBFaEI5WDcxRjFKNThnUDFSTHlxOVo0dXNpeTEweER6QWR3LW1INEZ5a2xwSmtLSUxFdlBMekhld2NHa003c1VyM0p6Zw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La huelga general auspiciada por Moncloa acaba en un fiasco histórico para los sindicatos",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcVY5MHBYeXEySk9EdXFKa0FfUWEwOGtQNHk2cHdJMmFmX3RyamhmUExOVVdpMFdidXl6Q19TWDFCY1VqSWRjZmhZbnl2QUsweFJfeFlJTk82ZG84S0tZSUEwcERacmpJaV9nOTNvTllnMjhRYmp6WWdXYmNUdFF6SnVKY2JKbFY2empTT1RJemlsU21xQWU4bmZleU0yanpmdzFLVGJjTFQycHExdzN3YnBCMkRoLUhIblIzd0NyYXZGQlF2aENSNU93d0ZDaUZGaXfSAdcBQVVfeXFMUE9tRmtTakU3NGlYRVVBT2I1WEwwNmdzNlplUG5NZmM3UmttSmpNNUNraHlEQk9tcm1xNjJNMFVBSk1wbWdKQVpRMnNDbXRzbHRROW5BYWsyV2RPVFJIbU9Temw5MnpnUThZXzBvaEY4UEFiSk5vVDlpOGd1QVVhTkVKZ1VOMjVoMWVXdzdGYnFXQUNxQlRXdExOc0ZGS1Q4NFliRjc5RzdYdmpZcF9JWEV1aEJJcjlPMEdoTmE1bTY0VU9md2ZuLWR6NW82ek10M2xRZnFab28?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los profesores cortan la Gran Vía madrileña y protagonizan una protesta con pupitres para exigir negociaciones al Gobierno de Ayuso",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWXo1T0dSRlVMRFVFOWhDcnp3ek1MN083QXRHRDc2OU9Rc3NXdFh3MTVwdmlwRFhGUU9XRks1QzJNRjdZVWluMUpRM3VUdGp0VnhQd2lkZHltQW5ZY2Q3R0c1dENrUjVUNS1iT045Y1BfbUVQb2lWb0N5RjZ4d0w4b3FKcWRIamRmSzVkdnBIVm9URW9BaElZTWRwbzJSdlUzWGhIZGhGT1RKelpEZVQwZEpXeUJHTkpoY0U0Ti1GS1hLSHR1eHBGTEtnbEZ5Q0d0d2ZjN1FXa3NucTRiRUV4dThzUjVfbTg5NW82VtIB8gFBVV95cUxQN0xDMXdfbFJRVEQtNjVUdlVJYlpOejJRQXZ3NzBxU2NySU01bHZlQk9jczVsQTVyS3FIVEFZdFhKVjJ2WFdZM1Nabl8xWEUxd2tPU3k4QU9ObGhXZzJubDJjanFjR1g5QzVMY0lsNGpyWDhDVjEzenYzOGtDQ2pOV1p4MU9CcjBIZ2Z2aldtTnpZdGdPdmMxVDNoMElyVTdSWEFta01ZZWJKRHNxcU5mQWNveUptaVJtU1U4czA5S19FMTQwUGFOWmxreWNkTk00bXFlQ1VwN0Y4cWlJdVJPUjhmSHF4RmNiWGdjNFJmbnhKQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los profesores llevan su hartazgo a la Gran Vía tras casi dos meses sin respuesta de Educación: \"Zarzalejo vete ya\"",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2FBX1VfVktabHBkbjExVHlFaUFhT016RENsU2JNTmJoaTFKRDBKUnpiYm12Ym1obkY4NWkySmpTcC1VYTRmQldYd1BmUW9ab3hzTDJwTlZUVElUTzJwVG0xMUhaNGp4bld1MjhuNXd3QmdTYi1tY0NiWjFFY1hDR0ZuaTB5YmJyZnJvZ0dvb3VJU2tzY3F2MjUtRkw1WHFPWnlN?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los profesores vuelven a colapsar el centro de Madrid montando pupitres y juegos en mitad de la Gran Vía",
+          "outlet": "Libertad Digital",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Centenares de profesores cortan la Gran Vía de Madrid en huelga indefinida",
+        "bluf": "Centenares de profesores cortaron la Gran Vía el 10 de diciembre en la huelga indefinida madrileña, que pide 600 euros mensuales. Diario Público señala casi dos meses sin respuesta de Educación.",
+        "facts": [
+          {
+            "text": "Libertad Digital informa de que varios centenares de profesores de la educación pública madrileña cortaron la Gran Vía el 10 de diciembre de 2026, en la huelga indefinida desde el 14 de octubre de STEM, CGT, UGT y CCOO. Reclaman 600 euros mensuales y su comité concentra el 71% de los apoyos en las elecciones sindicales.",
+            "quote": "Varios centenares de profesores de la educación pública madrileña han cortado este jueves por la tarde el tráfico en la Gran Vía",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Diario Público informa de la protesta en la Gran Vía del 10 de diciembre de 2026 y señala que el profesorado madrileño lleva casi dos meses sin respuesta de la Consejería de Educación.",
+            "quote": "Los profesores llevan su hartazgo a la Gran Vía tras casi dos meses sin respuesta de Educación: \"Zarzalejo vete ya\"",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Vozpópuli afirma que la huelga general auspiciada por Moncloa acaba en un fiasco para los sindicatos. La fuente no informa de la fecha de la jornada ni de cifra de participantes.",
+            "quote": "La huelga general auspiciada por Moncloa acaba en un fiasco histórico para los sindicatos",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El pulso docente en la Comunidad de Madrid se prolonga: el comité de huelga convoca nuevas movilizaciones en Madrid si la Consejería de Educación no abre negociación con el comité.",
+        "term": "probable",
+        "assumption": "La Consejería de Educación, dirigida por Mercedes Zarzalejo, no cierra un acuerdo con el comité de huelga antes de enero de 2027."
+      },
+      "lint": [
+        "politica: Hecho 1: 'varios' cantidad vaga, usa la cifra, regla R16"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Público",
+          "stance": "confirma",
+          "quote": "Los profesores llevan su hartazgo a la Gran Vía tras casi dos meses sin respuesta de Educación: \"Zarzalejo vete ya\""
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "Cientos de profesores cortan la Gran Vía y la convierten en un aula al aire libre"
+        },
+        {
+          "fact": 1,
+          "outlet": "Madridiario",
+          "stance": "matiza",
+          "quote": "Los docentes madrileños convierten la Gran Vía en un aula improvisada en su sexta semana de huelga"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Zarzalejo defiende sus polémicas instrucciones y anuncia que \"tienen intención de permanencia\" más allá de la huelga de profesores de Madrid"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "Cientos de profesores cortan la Gran Vía y la convierten en un aula al aire libre"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Plural",
+          "stance": "confirma",
+          "quote": "Los profesores cortan la Gran Vía madrileña y protagonizan una protesta con pupitres para exigir negociaciones al Gobierno de Ayuso"
+        },
+        {
+          "fact": 2,
+          "outlet": "Libertad Digital",
+          "stance": "matiza",
+          "quote": "Varios centenares de profesores de la educación pública madrileña han cortado este jueves por la tarde el tráfico en la Gran Vía […] Zarzalejo volverá a negociar con los sindicatos de Educación tras el cambio de representantes en la Mesa Sectorial"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "La propia Libertad Digital indica que Zarzalejo volverá a negociar tras el cambio de representantes en la Mesa Sectorial, de modo que la condición del juicio podría no darse y el pulso desescalar sin nuevas convocatorias.",
+        "missing": "Falta una declaración del comité de huelga sobre próximas convocatorias y la versión de la Consejería de Educación/Mesa Sectorial."
+      },
+      "story": {
+        "title": "Varios centenares de profesores cortan la Gran Vía en la huelga indefinida madrileña",
+        "paragraphs": [
+          [
+            {
+              "text": "Libertad Digital informa de que varios centenares de profesores cortaron la Gran Vía en una nueva protesta de la huelga indefinida.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Libertad Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+                  "text": "Varios centenares de profesores de la educación pública madrileña han cortado este jueves por la tarde el tráfico en la Gran Vía"
+                },
+                {
+                  "outlet": "Libertad Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+                  "text": "en una nueva protesta de la huelga indefinida que mantienen en la Comunidad de Madrid"
+                }
+              ]
+            },
+            {
+              "text": "Público informa de que el profesorado lleva casi dos meses sin respuesta de Educación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Público",
+                  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ2FBX1VfVktabHBkbjExVHlFaUFhT016RENsU2JNTmJoaTFKRDBKUnpiYm12Ym1obkY4NWkySmpTcC1VYTRmQldYd1BmUW9ab3hzTDJwTlZUVElUTzJwVG0xMUhaNGp4bld1MjhuNXd3QmdTYi1tY0NiWjFFY1hDR0ZuaTB5YmJyZnJvZ0dvb3VJU2tzY3F2MjUtRkw1WHFPWnlN?oc=5",
+                  "text": "tras casi dos meses sin respuesta de Educación"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Los sindicatos del comité de huelga, STEM, CGT, UGT y CCOO, reclaman una subida lineal de 600 euros mensuales.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Libertad Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+                  "text": "impulsado por los sindicatos integrantes del comité de huelga —STEM, CGT, UGT y CCOO—"
+                },
+                {
+                  "outlet": "Libertad Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+                  "text": "los convocantes reclaman una subida salarial lineal de 600 euros mensuales"
+                }
+              ]
+            },
+            {
+              "text": "Según Libertad Digital, esos sindicatos concentraron el 71 % de los apoyos en las elecciones sindicales.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Libertad Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQckFVNG9KZ0pmUnpleDlkeWdYSjRmcHVhYVJXV1hUdFM1WDZLaUlLdTFhQzhSZk01N0NwNFpfd2ZwaWsxSXgtWGZCYkpvcHRLMG8yR2lxX2o2WjBqaGRUY3R0eFB1Zi1VWlBEN29YRkdnLVlZX2FkUElNRFR0UFluVWkwNlBiTWpxdkVLVmpQTUYxSUhkY1AzOVFNTVl2QU9MVjJjNzc0QWJwTEhIZHVnN21yc2cyeDNod1RPamg5SGhzNDJPekV0OHdWNEk3Mm5NRmVYcVc4eEJaS1RHRzFqZ3RtUEJqSHlpWFdZdnVPT3czcVdY0gH_AUFVX3lxTFA3TUkxd3ZTRUFRU2FjMGVRdDFkOHNrVDY0X3JlUTFybmk1SGNVR29hTFZEMjVESjBhc3kxVHVENFJoV2VJY1RUZXY5NFpQVEZ4Wm0td1hQNjZhdFBnNTAxQVRYUUltU0swZ3lXQkcwRi1EOG5KT3pCaWIwTFdzaHkyLV9faXB6V0NjQ251eTczbVN0Q0VjbW5PT1lfVFNEMF84Mi1Md0xsdGg4Q3dyUVhwTkE3R1BOcUpDRWJuRHdBMnVPcVBBbFFFbGUtWUtic2tzZXE3NDZGUUFkQUFycXJ0X2dwa2lzdVNlWUkwUG1HR2Q5TlI4ZG1CV2dMQmZoYw?oc=5",
+                  "text": "haber concentrado el 71% de los apoyos en las elecciones sindicales celebradas la semana pasada"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La base es baja: tres fuentes sin documento oficial, ninguna con encuestas, y la de Vozpópuli sin fecha ni cifra de participantes.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Valoración sin datos (sin cifras de participación ni fecha) sobre otra huelga, la general, que no es la indefinida docente. — Vozpópuli afirma que la huelga general auspiciada por Moncloa acaba en un fiasco para los sindicatos."
+        ]
+      },
+      "durations": {
+        "analyse": 114.3,
+        "bodies": 1.5,
+        "contrast": 14.2,
+        "gather": 0.1,
+        "narrate": 36.8,
+        "redteam": 36.1,
+        "triage": 4.4
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 49,
+      "picked": [
+        {
+          "title": "b13146",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+          "letter": "A"
+        },
+        {
+          "title": "b13145",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp optimiza el prompt de deepseek41 y añade soporte del modelo DSpark",
+        "bluf": "Los builds b13145 y b13146 de llama.cpp, del 10 de diciembre de 2026, optimizan el procesamiento de prompt de deepseek41, corrigen SWA multi-ubatch y KV rancio, añaden soporte del modelo DSpark y llevan la caché MoE dentro del grafo. Ninguna fuente da tamaño de modelo ni benchmarks.",
+        "facts": [
+          {
+            "text": "El build b13145 de llama.cpp, del 10 de diciembre de 2026, optimiza el procesamiento de prompt de deepseek41, corrige el enmascarado SWA multi-ubatch y el margen de rollback, añade soporte del modelo DSpark y corrige un KV rancio en DSpark. La fuente no informa de cifras de rendimiento.",
+            "quote": "deepseek41: prompt processing optimization deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity deepseek41: added support for the DSpark model deepseek41: bug fix for the stale KV for DSpark model",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El build b13146 de llama.cpp, del 10 de diciembre de 2026, realiza la búsqueda y el llenado de la caché MoE dentro del grafo. La fuente no informa de cifras de ganancia.",
+            "quote": "moe-cache : look up and fill the cache within the graph ( #33963 )",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Estos dos builds no aportan pesos nuevos: el trabajo de llama.cpp sigue en el motor. Antes del 31 de enero de 2027 espera mediciones públicas de tokens/s para deepseek41 y DSpark en sus canales y un GGUF de DSpark con tamaño publicado.",
+        "term": "probable",
+        "assumption": "Los canales de llama.cpp difunden mediciones de rendimiento y DSpark se publica con pesos descargables en GGUF.",
+        "answer": {
+          "state": "parcial",
+          "text": "Ninguna fuente da tamaño, pesos abiertos ni benchmarks. El build b13145 de llama.cpp, del 10 de diciembre de 2026, añade soporte del modelo DSpark y optimización de prompt para deepseek41; b13146 mueve la caché MoE dentro del grafo, sin cifras."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "(b): los hechos 1 y 2 solo describen notas de cambios (optimizaciones, correcciones, soporte DSpark, caché MoE) y no dicen nada sobre que los canales publiquen mediciones de tokens/s ni sobre un GGUF de DSpark con tamaño publicado; la asunción que sostiene eso no integra la base.",
+        "verdict": "retirar",
+        "alternative": "De la base solo se sigue que siguen saliendo builds con cambios de motor y, como mucho, que el soporte DSpark acabe acompañándose de pesos en otro repositorio, sin compromiso de benchmarks ni de fecha.",
+        "missing": "Falta la fecha de los builds en las fuentes y cualquier fuente de los canales de llama.cpp o del equipo DSpark sobre publicación de benchmarks y de pesos GGUF."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Las fuentes son notas de versión de llama.cpp de diciembre de 2026 que no identifican ningún modelo con su tamaño ni dan benchmarks, así que no responden a la pregunta de la sección."
+      },
+      "durations": {
+        "analyse": 77.7,
+        "bodies": 0.1,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 5.2,
+        "redteam": 55.1,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 49,
+      "picked": [
+        {
+          "title": "The Open Data Behind Nemotron Models",
+          "outlet": "Hugging Face blog",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+          "letter": "B"
+        },
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "outlet": "Hugging Face blog",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Ai2 entrena un modelo abierto que iguala o supera a Olmo 3 32B",
+        "bluf": "Ai2 entrenó un Olmo de 72,6 mil millones y 4,1 mil millones activos que iguala o supera a Olmo 3 32B con 70% menos de cómputo. NVIDIA liberó 72 conjuntos de datos de Nemotron.",
+        "facts": [
+          {
+            "text": "En evaluaciones preliminares, el siguiente Olmo rindió a la par o mejor que Olmo 3 32B con alrededor de un 70% menos de cómputo de entrenamiento, según Ai2 (10 de diciembre de 2026).",
+            "quote": "In preliminary evaluations, it performed on par with or better than Olmo 3 32B while using roughly 70% less training compute.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Ai2, con Google Cloud, preentrenó el siguiente Olmo, un modelo de mezcla de expertos de 72,6 mil millones de parámetros totales y 4,1 mil millones activos por token, con 14 billones de tokens en 17,8 días sobre 3.072 chips Cloud TPU v4 de una sola partición.",
+            "quote": "the next version of Olmo, a mixture-of-experts model with 72.6 billion total parameters and 4.1 billion active per token. Using a single slice of 3,072 Cloud TPU v4 chips, we pretrained the model on 14 trillion tokens in 17.8 days.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Mozilla revisó 16 lanzamientos de modelos abiertos en su informe State of Open Source AI de septiembre de 2026 e identificó a Nemotron como la única familia que publica algún dato de entrenamiento, según NVIDIA. Nemotron 3 Nano, 3 Super, 3 Ultra y 3.5 Super VL suman 83 de 100 en el Artificial Analysis Openness Index.",
+            "quote": "In its September 2026 State of Open Source AI report, Mozilla reviewed 16 notable open model releases and identified Nemotron as the only model family making any training data available.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Ai2 apunta a publicar el siguiente Olmo a inicios de 2027 y anuncia que, al completar el postentrenamiento, compartirá cómo se compara con otros modelos abiertos. Informa de que el preentrenamiento terminó el 18 de noviembre de 2026 y el refuerzo está en curso.",
+            "quote": "We're targeting an early 2027 release for this next version of Olmo.[…]Once post-training is complete, we'll share a fuller picture of the model's capabilities, how it compares with other open models",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Ai2 libera los pesos del siguiente Olmo, con sus datos de entrenamiento y su código, antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "El postentrenamiento y el refuerzo en curso terminan sin retrasos que empujen el lanzamiento más allá de esa fecha."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 4 da por dicho a la fuente que Ai2 apunta a publicar 'a inicios de 2027' y que el preentrenamiento terminó el 18 de noviembre de 2026; el texto facilitado no contiene esas fechas ni ese plazo (está truncado antes de pasar al postentrenamiento).",
+        "verdict": "mantener",
+        "alternative": "El resultado de paridad es preliminar y el postentrenamiento sigue en curso: puede no sostenerse en las evaluaciones finales, o el lanzamiento puede ser parcial (pesos y solo una parte de los datos, como los 72 conjuntos de Nemotron, que son un subconjunto del entrenamiento).",
+        "missing": "Falta el texto íntegro del post de Ai2 y cualquier fuente de contraste: todo proviene de un mismo blog, con autoinforme de Ai2, NVIDIA y Google."
+      },
+      "story": {
+        "title": "Ai2 informa de pruebas preliminares: nuevo Olmo iguala o supera a Olmo 3 32B",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Ai2, el nuevo Olmo rinde igual o mejor que Olmo 3 32B en pruebas preliminares, con alrededor de un 70 % menos de cómputo de entrenamiento.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Hugging Face blog",
+                  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+                  "text": "In preliminary evaluations, it performed on par with or better than Olmo 3 32B while using roughly 70% less training compute."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según el análisis, no hay benchmarks públicos que comparen esta versión con la frontera cerrada, y estos datos vienen de una sola fuente original.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Ai2 libere los pesos del siguiente Olmo, con sus datos de entrenamiento y su código, antes del 30 de junio de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el postentrenamiento y el refuerzo en curso terminan sin retrasos que empujen el lanzamiento más allá de esa fecha.",
+              "kind": "asuncion"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Es un modelo de mezcla de expertos con 72,6 mil millones de parámetros totales y 4,1 mil millones activos por token.",
+          "no responde a la pregunta — Ai2 lo preentrenó con 3.072 chips Cloud TPU v4 en 17,8 días, sobre 14 billones de tokens.",
+          "no responde a la pregunta — Desde el primer Olmo, en febrero de 2024, cada versión ha incluido sus pesos, datos de entrenamiento y código."
+        ]
+      },
+      "durations": {
+        "analyse": 230.5,
+        "bodies": 0.4,
+        "contrast": 2.6,
+        "gather": 0.1,
+        "narrate": 32.6,
+        "redteam": 70,
+        "triage": 4.6
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T5",
+      "pool": 49,
+      "picked": [
+        {
+          "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+          "letter": "C"
+        },
+        {
+          "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Infleqtion sube un 69% los resultados válidos con 30 qubits lógicos",
+        "bluf": "Un test con los 30 qubits lógicos de Sqale, fechado el 10-12-2026, subió de 13 a 22 los resultados válidos en 9.105 ejecuciones: un 69% más con detección de errores y reconstrucción de medidas.",
+        "facts": [
+          {
+            "text": "El 10 de diciembre de 2026 se publicó el artículo «Logical IQP circuits with in-place entangling gates on a neutral atom quantum processor», de Infleqtion y JPMorganChase. Informan de un experimento con los 30 qubits lógicos del computador de átomos neutros Sqale: nueve créditos simulados y tres pools, con la mejor muestra válida en el 89,7% del valor total.",
+            "quote": "the researchers used all 30 of Sqale's logical qubits to assess different mixes of simulated home loans […] The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Infleqtion informa de que un método de detección de errores y reconstrucción de medidas, que recompone la lectura de un átomo ausente con las lecturas del resto del grupo, elevó de 13 a 22 los resultados que cumplen todas las reglas de agrupación en 9.105 ejecuciones, un 69% más.",
+            "quote": "Applying this method to the same 9,105 runs increased the number of results that met every pooling rule from 13 to 22, about 69% more.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Infleqtion informa de que, con NVIDIA y investigadores universitarios, usó qubits lógicos del mismo Sqale para calcular la energía mínima de un modelo de electrones interactuantes y bajó el error relativo del 13% al 2,3%.",
+            "quote": "With NVIDIA and university researchers, Infleqtion used logical qubits to calculate the lowest energy of a model of interacting electrons, reducing the relative error from 13% to 2.3% on the same quantum computer.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Físicos del MIT publican en PRX Quantum un protocolo de amplificación de pureza cuántica (QPA). Lo aplicaron a cinco copias de un estado de dos qubits en los procesadores superconductores Marrakesh y Boston de IBM, de 156 qubits cada uno, y la fidelidad subió hasta unos 10 puntos porcentuales. La fuente no informa de qubits lógicos ni de distancia de código.",
+            "quote": "The team applied QPA to up to five copies of a two-qubit state on the IBM system and found the approach boosted the state's fidelity by up to about 10 percentage points.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El avance con qubits lógicos viene de detección de errores y reconstrucción de medidas sobre átomos neutros; Infleqtion repetirá pruebas de esta clase con más qubits lógicos hasta la cifra de 100 que fija para 2028.",
+        "term": "probable",
+        "assumption": "Infleqtion mantiene la hoja de ruta declarada de átomos neutros y Sqale sigue disponible para experimentos con datos de error publicados."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Yahoo",
+          "stance": "reproduce",
+          "quote": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem"
+        },
+        {
+          "fact": 2,
+          "outlet": "Yahoo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Yahoo",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 (NVIDIA e investigadores universitarios, cálculo de la energía mínima de un modelo de electrones y bajada del error relativo del 13% al 2,3%) no aparece en el texto de la fuente citada, que solo describe el test de agrupación hipotecaria con JPMorganChase.",
+        "unsupported": "Falla (b): ni los hechos 1-3 ni ninguna fuente aportada mencionan la hoja de ruta ni la cifra de 100 qubits lógicos para 2028, de modo que un lector de esa base no ve por qué se afirma que Infleqtion repetirá pruebas hasta ese objetivo.",
+        "verdict": "retirar",
+        "alternative": "El 69% extra puede explicarse solo por el post-procesado (detección de errores y reconstrucción de la medida de un átomo ausente) sobre un problema simulado de nueve créditos y tres piscinas, sin ventaja cuántica ni valor de escalabilidad, como advierte la propia fuente.",
+        "missing": "Falta fuente o el propio paper para el hecho 3, la fecha 10-12-2026 y la meta de 100 qubits lógicos en 2028; todas las fuentes son de un único medio y sin contraste."
+      },
+      "story": {
+        "title": "Sqale: detección de errores eleva a 22 los resultados válidos con qubits lógicos",
+        "paragraphs": [
+          [
+            {
+              "text": "El experimento usó nueve préstamos y tres grupos, y la mejor muestra válida alcanzó el 89,7 % del valor máximo posible.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+                  "text": "The experiment used nine simulated loans and three pools, with the best valid result reaching 89.7% of the highest possible total value in the model."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según The Quantum Insider, aplicar un método de detección de errores elevó de 13 a 22 los resultados válidos, un 69 % más, en 9.105 ejecuciones.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+                  "text": "Applying an error-detection and measurement-reconstruction method increased the number of results meeting every pooling requirement from 13 to 22 across 9,105 runs, a reported increase of approximately 69%."
+                }
+              ]
+            },
+            {
+              "text": "Sqale agrupa átomos para codificar sus qubits lógicos y detectar errores.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+                  "text": "Sqale used groups of atoms to encode its logical qubits and detect errors."
+                }
+              ]
+            },
+            {
+              "text": "The Quantum Insider recoge que Infleqtion, con NVIDIA y universidades, usó qubits lógicos de Sqale para calcular una energía mínima y bajó el error relativo del 13 % al 2,3 %.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+                  "text": "With NVIDIA and university researchers, Infleqtion used logical qubits to calculate the lowest energy of a model of interacting electrons, reducing the relative error from 13% to 2.3% on the same quantum computer."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Los datos de Sqale vienen de una nota de prensa de Infleqtion, sin documento técnico ni confirmación independiente; el trabajo del MIT no informa de qubits lógicos.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Los actores de la frase (Infleqtion y JPMorganChase) no aparecen en la cita. — The Quantum Insider informa de que Infleqtion y JPMorganChase probaron si 30 qubits lógicos de Sqale podían agrupar préstamos hipotecarios simulados.",
+          "las citas no lo dicen: El MIT y IBM no aparecen en la cita, y el trabajo no usa qubits lógicos. — The Quantum Insider informa de que físicos del MIT probaron en IBM un protocolo de amplificación de pureza con cinco copias de un estado de dos qubits."
+        ]
+      },
+      "durations": {
+        "analyse": 297.8,
+        "bodies": 0.1,
+        "contrast": 29.5,
+        "gather": 0.1,
+        "narrate": 42.2,
+        "redteam": 49.6,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T6",
+      "pool": 49,
+      "picked": [
+        {
+          "title": "Practical Streaming Decoding of Surface Codes on a Single CPU",
+          "outlet": "arXiv quant-ph",
+          "url": "https://arxiv.org/abs/2612.16049v1",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Decodificadores de código de superficie logran menos de 1 μs por ronda en un CPU",
+        "bluf": "Dos decodificadores en flujo sobre un solo CPU tardan menos de 1 μs por ronda en códigos de superficie de distancia 13 a 17 al 0,1% de ruido. Sin récord de fidelidad ni ventaja demostrada.",
+        "facts": [
+          {
+            "text": "El 10 de diciembre de 2026 un preprint de arXiv informa que dos decodificadores en flujo sobre el motor de emparejamiento Beyond Blossom procesan en un solo CPU los síndromes de comprobaciones X y Z de circuitos de memoria X con códigos de superficie rotados en las distancias 13, 15 y 17, con menos de 1 μs por ronda en un núcleo al 0,1% de ruido.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          },
+          {
+            "text": "El 10 de diciembre de 2026 el mismo preprint informa que en 100 millones de trayectorias de 10.000 rondas al 0,1% de ruido, los dos decodificadores y una referencia de grafo completo coincidieron en todos los bits lógicos y en el peso de emparejamiento; con dos núcleos en la distancia 15, el retardo hasta entregar el resultado fue inferior a 8 μs.",
+            "quote": "Across 100 million 10,000-round trajectories at p = 0.1% circuit noise, both decoders and a full-graph reference using the same engine agreed on every logical bit and matching weight.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Un controlador clásico de dos núcleos puede seguir un flujo de síndromes de 1 MHz en códigos de superficie hasta distancia 17 sin esperar al resultado decodificado, y la latencia del decodificado deja de limitar el escalado de la corrección de errores clásica antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "Que el rendimiento medido en circuitos de memoria X al 0,1% de ruido se mantenga al aumentar la distancia y el número de qubits."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (c) y (b): la propia fuente dice que el controlador debe esperar el resultado decodificado cuando una puerta depende de una medición lógica y mide un retardo residual (\u003c8 μs), y los hechos (un preprint, un solo nivel de ruido, circuitos X de memoria) no sostienen que la latencia deje de limitar el escalado general de la更正…",
+        "verdict": "retirar",
+        "alternative": "Los datos solo muestran que un decodificador de emparejamiento rápido a 0,1% de ruido iguala a la referencia de grafo completo en circuitos X de memoria; que alcance 1 MHz no implica que la latencia deje de ser el cuello de botella a ruido bajo, con puertas o a mayor escala.",
+        "missing": "Contraste externo del único preprint (revisión por pares o réplica independiente), cifras de tasa de error lógica frente al umbral, y verificación de la fecha de publicación."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "El preprint de S1 describe el rendimiento de decodificadores clásicos sobre circuitos simulados con ruido del 0,1 %. No informa de ningún récord de fidelidad experimental ni de ventaja cuántica demostrada, así que no responde a la pregunta de la sección."
+      },
+      "durations": {
+        "analyse": 109.6,
+        "bodies": 3.2,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 5.2,
+        "redteam": 62.8,
+        "triage": 4.1
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 94,
+      "picked": [
+        {
+          "title": "Factorial adquiere Kenjo y Agyn para crecer en Alemania y reforzar su tecnología de inteligencia artificial",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/factorial-adquiere-kenjo-y-agyn-para-crecer-en-alemania-y-reforzar-su-tecnologia-de-inteligencia-artificial/",
+          "letter": "C"
+        },
+        {
+          "title": "Una startup que utiliza inteligencia artificial para crear cursos personalizados gana la aceleradora de empresas de Móstoles",
+          "outlet": "El Periódico de España",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeVFhWXB3ZEhBQmljUVJmSU1YYVJCaHpXcXlhdUQxV05naklkZUVhX0R3T2RkWnQ1UTJrRS1yUjRodkw0U2l0bTV6b3paaWs2SGJ2RXN6clFmcmhCODFfNHRIbjQ4RG1HbWhSd3dJazc2S1VXd25JejUwRlpqTGFGWlhqS19PNENrU2dfZXVJVWRiRGpxX2VGYTdjeHdVM1dYV2IzaXVmSEtoWUdiY0hwT2dBVDI5NkNxdVhmcjFDdDFzZUw4SlAwam5mYmhGd9IBzgFBVV95cUxPWktzQmRmNDlDOG1IUE4yZF92YnN4VkJsOWVGNGFoTnc2N25zc0tTTlMtMFRXUDE1Ync2Y2MzNzFaVUpFWU9qQV8wYUlFZklhS3BEWUVFYnNOdEV5VDhscGpSalhLaFRzeEgzdy0tODBMUjVkUUlFd3paUk5UOHJ2MFJkQXBCNW1Sdk5YamtqQkYxM20ydnpnaDl2S2F1bTVvcEt0NzlScUNJY1hGWTBveEZMVmxoWXh1ZWcyel9CcmRWbmdsdW5qTVdETm0xZw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Factorial anuncia la compra de Kenjo y Agyn sin hacer público el importe",
+        "bluf": "Factorial, compañía de Barcelona, anunció la compra de Kenjo (Berlín) y de Agyn, sin importe público; la fuente no da la sede de Agyn. Una startup de IA ganó la aceleradora de Móstoles.",
+        "facts": [
+          {
+            "text": "Factorial cerró en junio de 2026 una ronda serie D de 129 millones de euros liderada por General Catalyst, con una valoración de 2.500 millones de dólares, y anunció entonces quedestinaría parte de esos recursos a comprar compañías tecnológicas.",
+            "quote": "Las adquisiciones llegan después de que Factorial cerrara en junio una ronda serie D de 129 millones de euros, liderada por General Catalyst, que situó su valoración en 2.500 millones de dólares.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Factorial creará Factorial AI Lab en Barcelona con la compra de Agyn. Los cofundadores de Agyn, Nikita Benkovich y Vitalii Valkov dirigirán la unidad. La marca Agyn desaparecerá tras la integración, según ha informado la compañía.",
+            "quote": "La compra de Agyn irá acompañada de la creación de Factorial AI Lab en Barcelona. Sus cofundadores, Nikita Benkovich y Vitalii Valkov, estarán al frente de la nueva unidad",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Una startup que utiliza inteligencia artificial para crear cursos personalizados gana la aceleradora de empresas de Móstoles, según El Periódico de España. La fuente no informa del nombre de la compañía ni de importe alguno.",
+            "quote": "Una startup que utiliza inteligencia artificial para crear cursos personalizados gana la aceleradora de empresas de Móstoles",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las operaciones anunciadas el 10 de diciembre de 2026 se ubican fuera de Madrid: Barcelona, Berlín y un premio de aceleradora en Móstoles. Ninguna ronda de 1 M€ o más de una startup con sede en Madrid saldrá de estos anuncios antes del 31 de enero de 2027.",
+        "term": "probable",
+        "assumption": "Que Agyn no tiene sede en Madrid y que ambas fuentes recogen las operaciones del ecosistema español de esa jornada.",
+        "answer": {
+          "state": "parcial",
+          "text": "Las fuentes del 10 de diciembre de 2026 no informan de rondas de 1 M€ ni de adquisiciones o cierres de startups con sede en Madrid. Factorial, de Barcelona, anunció la compra de Kenjo (Berlín) y de Agyn sin importe público; una startup de IA ganó la aceleradora de Móstoles."
+        }
+      },
+      "lint": [
+        "startups: Respuesta 1: 'S1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Expansión",
+          "stance": "matiza",
+          "quote": "Respecto a Agyn, su tecnología reforzará la nueva división Factorial AI Lab, centrada en investigación en IA, y sus creadores, Nikita Benkovich y Vitalii Valkov, liderarán la unidad desde Barcelona."
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): los hechos 1 y 3 no hablan de rondas de inversión en Madrid, solo de dos compras de Factorial y de un premio en Móstoles; de ahí no se sigue que ninguna ronda de 1 M€ de Madrid salga antes del 31 de enero, y además Móstoles está en la Comunidad de Madrid, no 'fuera de Madrid'.",
+        "verdict": "retirar",
+        "alternative": "Que el silencio de estas dos fuentes sobre rondas madrileñas refleje solo su cobertura y no ausencia de operaciones, y que Agyn o el premio de Móstoles sí vinculen alguna operación con Madrid.",
+        "missing": "Cobertura del ecosistema madrileño de esa jornada (Expansión, ESEye, El País) y la sede real de Agyn."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Las operaciones citadas son de Factorial, con sede en Barcelona, y la única referencia madrileña, una aceleradora de Móstoles, no da nombre de la startup ni importe."
+      },
+      "durations": {
+        "analyse": 174.3,
+        "bodies": 0.7,
+        "contrast": 3.6,
+        "gather": 0.1,
+        "narrate": 5.9,
+        "redteam": 46,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 94,
+      "picked": [
+        {
+          "title": "La última base de la Marina de Valencia ya tiene fecha de apertura: The Terminal Hub abrirá en 2028 su dársena de emprendimiento",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNjE4SV9aSEZSbWZ5VUFCSGxhaEFFenc0STJCMWlZR1BEY05xYjlMOFJPVGxGd0FUM1FtT1JJVG9LRlpqODlCeVg5UUtKYUxUOExxTVM3Z1NVYmdHeEp5WWh2dE1jOEctY3hxV1VTaFVMNGFHWnJaUmZYemFLQWdjaFdDalpaVWFYVHJLd2xQV1Nya0FOalFMV2hZSl80X2tKRlZ0dWVBTjJlT2gyNzBleTY1MG9rSTlhUXo0UVVleUd3VVdzYTVONTZKOV90Q01WUGVTeUg0YWY0OUFXSTBHOGhhV2l0UHE3TmJ1Mmg5VjB0QmlRdjNnOF96NzVoNlRDQjRzRHlHdjZMQ0p3aWNfc194azdLU3dJSHFz0gGvAkFVX3lxTE5iNjJRS19qQXdEclJFRWVuMFRKdVRwTXFpUzdtUGQtejVrYUJOYnhvdFhSU3docm5KV1AxekVCZVNvLUZmazd3SEJ1dE9Qc01oMHJlMEJiSkg1UU1aaVgxVGx3UF96akJjTGFKSmpTVmE2dDFiTWdUMFhFUkYydzBpZDdnYjdhajNLb25MckNBUUdYcjVBaVo1T1ByZDBPN25nVWcxTGEzZVp5NEw2NFNaT1k5dlVEOTJsWGN3OVVKLTFnbjBHaEx3akVfXzNqdWkyS3dNdnN6aGQ5ckRIcVBWN1phSzl2dHEzLUFvRkhlbzdKMWhtWjlNT0ZrRFBsTE5BUUpZbkJlS3NTYjAteWR1NjluYnBDVGxqRWhRWldZS3dscmJtTzhDT2NHMVB1Zw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "The Terminal Hub abrirá su dársena de emprendimiento en la Marina de Valencia en 2028",
+        "bluf": "La Razón informa de que The Terminal Hub abrirá en 2028 su dársena de emprendimiento en la Marina de Valencia, con fecha de apertura fijada. No hay información de cierres de aceleradoras ni de convocatorias nuevas en España.",
+        "facts": [
+          {
+            "text": "La Razón informa de que The Terminal Hub abrirá en 2028 su dársena de emprendimiento en la Marina de Valencia, y que esa base ya tiene fecha de apertura. La fuente no da superficie, promotor, programa ni convocatorias.",
+            "quote": "La última base de la Marina de Valencia ya tiene fecha de apertura: The Terminal Hub abrirá en 2028 su dársena de emprendimiento",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "The Terminal Hub abrirá su dársena de emprendimiento en la Marina de Valencia en 2028 y no abrirá en 2026; durante 2026 no hay en la fuente ningún otro hub ni convocatoria en España.",
+        "term": "probable",
+        "assumption": "El proyecto mantiene el calendario de apertura anunciado por la Marina de Valencia."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "La fecha de 2028 procede de una nota promocional sobre la última base de la Marina y podría retrasarse (o referirse a una fase distinta); la ausencia de otros hubs en la fuente refleja solo su alcance informativo, no el estado del sector.",
+        "missing": "Confirmación oficial de The Terminal Hub o de la Marina de Valencia y una segunda fuente de línea distinta (centro/izquierda) que corrobore la fecha de 2028."
+      },
+      "story": {
+        "title": "The Terminal Hub abrirá en 2028 una dársena de emprendimiento en Valencia",
+        "paragraphs": [
+          [
+            {
+              "text": "La Razón informa de que The Terminal Hub abrirá en 2028 su dársena de emprendimiento en la Marina de Valencia.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Razón",
+                  "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNjE4SV9aSEZSbWZ5VUFCSGxhaEFFenc0STJCMWlZR1BEY05xYjlMOFJPVGxGd0FUM1FtT1JJVG9LRlpqODlCeVg5UUtKYUxUOExxTVM3Z1NVYmdHeEp5WWh2dE1jOEctY3hxV1VTaFVMNGFHWnJaUmZYemFLQWdjaFdDalpaVWFYVHJLd2xQV1Nya0FOalFMV2hZSl80X2tKRlZ0dWVBTjJlT2gyNzBleTY1MG9rSTlhUXo0UVVleUd3VVdzYTVONTZKOV90Q01WUGVTeUg0YWY0OUFXSTBHOGhhV2l0UHE3TmJ1Mmg5VjB0QmlRdjNnOF96NzVoNlRDQjRzRHlHdjZMQ0p3aWNfc194azdLU3dJSHFz0gGvAkFVX3lxTE5iNjJRS19qQXdEclJFRWVuMFRKdVRwTXFpUzdtUGQtejVrYUJOYnhvdFhSU3docm5KV1AxekVCZVNvLUZmazd3SEJ1dE9Qc01oMHJlMEJiSkg1UU1aaVgxVGx3UF96akJjTGFKSmpTVmE2dDFiTWdUMFhFUkYydzBpZDdnYjdhajNLb25MckNBUUdYcjVBaVo1T1ByZDBPN25nVWcxTGEzZVp5NEw2NFNaT1k5dlVEOTJsWGN3OVVKLTFnbjBHaEx3akVfXzNqdWkyS3dNdnN6aGQ5ckRIcVBWN1phSzl2dHEzLUFvRkhlbzdKMWhtWjlNT0ZrRFBsTE5BUUpZbkJlS3NTYjAteWR1NjluYnBDVGxqRWhRWldZS3dscmJtTzhDT2NHMVB1Zw?oc=5",
+                  "text": "La última base de la Marina de Valencia ya tiene fecha de apertura: The Terminal Hub abrirá en 2028 su dársena de emprendimiento."
+                }
+              ]
+            },
+            {
+              "text": "Es la única fuente sobre este proyecto, y no da superficie, promotor, programa ni convocatorias.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 73.3,
+        "bodies": 0.3,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 11.2,
+        "redteam": 47.2,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 27,
+      "picked": [
+        {
+          "title": "Qué hacer en Madrid del 11 al 13 de diciembre: zambombadas, belenes, danza, teatro y cine de animación",
+          "outlet": "Gacetín Madrid",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmJwR0xKWHFnR0E4SWxNU0FJdHNWZTJhbVpxNjhXYXM5QWlMTFRWMTBTdy1lMU9UTExLUjRBSkw2clVLVHJ2ampEb24wOEZ0YlRSeDJLMEZROW1uTjJOX1VHMEF2VXFzWDh5NFVDaExGelhhZDNramNxT3JGQ3JOdG5UTlZkTGtfZF9UYXBvbDlRTnVoc08tUFRCZno1RWxy?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los mejores planes para hacer en Madrid del 10 al 13 de diciembre: palacios, arte solidario, mercadillos, magia y propuestas de Navidad",
+          "outlet": "HOLA.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWotRzFUVXZ1V3g2VDg0SzBxaXZXX2U3a2M2aXZqOHJWMFRrWjNqUmZCX2FMVDBWQW9IV3RUZXdnaTN5dmxzc3NmUkRBaHdoT2tQNk9xNnJkYkJOckxRRUx1Y2VxRHBjaEllWFZQT0M3c0M4Q283QnVUcThQclZqN1V4dHpmY1F0QXZaTzBsY1dNeGhYU183Q3dkWUZyeEhlWXpIRUZTcUtnMUZFeTJ3ekRR?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "2 planes para elegir, hasta el 20 dic 2026",
+        "facts": [
+          {
+            "text": "«Mr Noel y la fábrica de juguetes — concierto de barrio» en Nave de Terneras (Matadero) (Arganzuela), el 12 dic 2026, precio no indicado: Concierto infantil/navideño en una de las naves de Matadero.",
+            "quote": "Arganzuela: Mr Noel y la fábrica de juguetes . Nave de Terneras (paseo de la Chopera, 10). Sábado 12, 12:00 h.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Lejos de los árboles — cine de autor en Cineteca» en Cineteca Madrid (Fundación Federico García Lorca) (fuera de tus barrios), del 18 dic 2026 al 20 dic 2026, precio no indicado: Cine de autor mexicano (121'), con sesiones additionally de Foco María Silvia Esteve ese mismo fin de semana.",
+            "quote": "Diciembre : Vie-18 (20:00), Sáb-19 (20:00), Dom-20 (20:00)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 98.6,
+        "triage": 2.9
+      }
+    }
+  ]
+}

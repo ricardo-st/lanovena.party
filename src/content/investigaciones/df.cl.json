@@ -1,0 +1,47 @@
+{
+  "domain": "df.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) confirman que Diario Financiero es un periódico económico chileno fundado en 1988, controlado por Grupo Claro, con web oficial en df.cl. La búsqueda de verificadores (E4) no arrojó señalamientos sobre el medio. Se trata de un diario consolidado con más de tres décadas de existencia, reconocido en el periodismo financiero chileno. Cumple los criterios de aprobación: descrito como periódico en fuentes externas verificables, sin alertas de verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.df.cl/",
+      "own": true,
+      "text": "título: Diario Financiero Noticias de negocios, financieras y económicas de Chile y el mundo | Diario Financiero; og:site_name: Diario Financiero; descripción: Manténgase al día con las últimas noticias en vivo en Diario Financiero. Obtenga información financiera relevante del mundo de la economía en el portal mas importante de Chile."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Financiero",
+      "own": false,
+      "text": "Diario Financiero. diario chileno. Diario Financiero es un periódico económico chileno fundado por un grupo de periodistas provenientes del cuerpo de Economía y Negocios de El Mercurio el 25 de octubre de 1988. Actualmente es controlado por el Grupo Claro. El tabloide utiliza desde su edición del 19 de junio de 1989 el papel rosado que distingue a los medios económicos en el mundo, como al diario británico Financial Times. Su principal competencia es el cuerpo \"Economía y Negocios\" de El Mercurio, Pulso del grupo Copesa y Estrategia."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805291",
+      "own": false,
+      "text": "Diario Financiero: diario chileno. Es: publicación periódica, periódico. Desde: 1988. Web oficial: http://www.df.cl/ (el dominio df.cl)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22df.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Corte Suprema anula sentencia civil fundada en testamento cerrado declarado falso por fallo penal posterior - Diario Constitucional (Diario Constitucional)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Expertos valoran libertad para innovar de indicación sustitutiva de IA, pero advierten que hay vacíos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no text"
+  ]
+}

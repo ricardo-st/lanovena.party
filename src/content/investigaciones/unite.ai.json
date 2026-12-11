@@ -1,0 +1,44 @@
+{
+  "domain": "unite.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Unite.AI se presenta como un sitio de noticias e información sobre inteligencia artificial (E2). El contenido visible en la página principal y el aviso legal (E3) muestra una estructura que parece orientada a agregación y SEO: listas extensas de categorías, herramientas de IA recomendadas con enlaces promocionales, y textos que parecen generados o curados automáticamente. No se ha encontrado ninguna prueba externa (Wikipedia, Wikidata) que confirme su condición de medio editorial con redacción identificable. Tampoco consta propietario ni equipo editorial concreto. Los verificadores no tienen resultados al respecto (E4), lo cual no es favorable ni desfavorable por sí solo. Sin pruebas externas suficientes para aprobarlo y con indicios de agregador/SEO, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/unite.ai",
+      "own": false,
+      "text": "Dominio registrado el 2017-12-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.unite.ai/",
+      "own": true,
+      "text": "título: Unite.AI - Artificial Intelligence News, Research \u0026 Analysis; og:site_name: Unite.AI; descripción: Artificial intelligence news, research, interviews, funding updates, AI tools, machine learning, robotics, cybersecurity, healthcare AI, and emerging technology analysis."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.unite.ai/best-ai-legal-assistants/",
+      "own": true,
+      "text": "Skip to content AI Tools Business Chatbots Code Generators Education Crypto Trading Headshot Generators Image Converters Image Enhancers Image Generators Marketing Tools Music Generators SEO Stock Trading Transcription Translations (FREE) Translations (PREMIUM) Video Enhancers Video Generators Voice Generators Writing Tools (FREE) Writing Tools (PREMIUM) Events Artificial Intelligence AR, VR \u0026 XR Cybersecurity Robotics SEO Quantum Computing News AI Models \u0026 Platforms AGI \u0026 Future AI AR, XR \u0026 Brain Interfaces Cybersecurity Ethics Healthcare Quantum Computing Regulation Robotics \u0026 Physical AI Surveillance Certifications Blockchain Cloud Cybersecurity Data Science Healthcare Machine Learning Natural Language Processing Prompt Engineering Python Robotic Process Automation TensorFlow Python Lib…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22unite.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ai2 Previews Next Olmo Model Trained on Google Cloud TPUs | NVIDIA Details 72 Public Datasets Behind Nemotron Model Training | Nvidia Plans to Retain Ownership of AI Systems at Smaller Clouds | AWS Adds Persistent Failure Tracking to Amazon Bedrock AgentCore"
+    }
+  ],
+  "failures": []
+}

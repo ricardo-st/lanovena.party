@@ -1,0 +1,40 @@
+{
+  "domain": "impactotic.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "E2 (Wikipedia) confirma que Impacto TIC es un medio digital colombiano dirigido por Mauricio Jaramillo Marín, periodista colombiano especializado en tecnología. E1 muestra una identidad editorial clara: periodismo especializado en transformación digital. Sin embargo, no hay página legal ni RDAP que permita identificar formalmente al propietario o empresa editora; solo se conoce el director. No hay resultados negativos en verificadores (E3), pero tampoco hay confirmación externa adicional más allá de Wikipedia. La ausencia de página legal y de información sobre el propietario impide aprobarlo con confianza. Se aprueba condicionalmente porque Wikipedia lo describe como medio legítimo con director identificado, aunque la ficha del propietario queda incompleta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://impactotic.co/",
+      "own": true,
+      "text": "título: Impacto TIC | Tecnología, IA y Transformación Digital en Colombia; og:site_name: Impacto TIC; descripción: Impacto TIC, la plataforma que integra periodismo especializado, iniciativas estratégicas, marketing y formación para la Transformación Digital en Colombia."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mauricio_Jaramillo_Mar%C3%ADn",
+      "own": false,
+      "text": "Mauricio Jaramillo Marín. periodista colombiano. Mauricio Jaramillo Marín es un periodista colombiano especializado en tecnología y periodismo digital. En la actualidad es director de los medios digitales Impacto TIC y Hangouts de Periodismo."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22impactotic.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ley de Competitividad y el costo de conectar a Colombia"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

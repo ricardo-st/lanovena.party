@@ -1,0 +1,44 @@
+{
+  "domain": "wisevoter.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wisevoter (wisevoter.com) es una plataforma registrada desde 2005 (E1), pero su descripción oficial (E2, E3) no revela propietario ni redacción identificable; habla de «voluntarios», «vecinos» y «estudiantes» sin nombres concretos. Los titulares analizados (E5) son sobre tecnología cuántica y finanzas globales, completamente desconectados de la supuesta vocación local que proclama el medio (E3), lo cual resulta muy sospechoso. No hay resultados en verificadores (E4) y no existe prueba externa (Wikipedia, Wikidata) que respalde la fiabilidad del medio. La combinación de identidad editorial confusa, titulares incoherentes con la línea declarada y ausencia de verificación externa apunta a una operación tipo granja de contenido o agregador automatizado. Se veta por falta de redacción identificable y señales de contenido generado sin criterio editorial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/wisevoter.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-04-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://wisevoter.com/",
+      "own": true,
+      "text": "título: Wisevoter; og:site_name: Wisevoter; descripción: Wisevoter is the local platform that elevates the collective voice of community. We break down what's happening and then ask the one question that matters most: Where do you stand?"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://wisevoter.com/about",
+      "own": true,
+      "text": "Wisevoter Current location World Today's news Friday, December 11, 2026 Categories Business Lifestyle Sports Politics Entertainment Tech Crime Finance Health Science Travel Automotive Weather and Disaster Economics WE Submit a new story World About us The closer to home, the more it matters Wisevoter covers the stories and events closest to our everyday lives and uses this local feed to elevate the opinions, perspectives, and insights from the collective wisdom of the community. Our values We believe in community engagement. Wisevoter creates local scaffolding to support community alignment and civic action, helping residents better influence the issues and decisions impacting their lives. We track community news in real time and summarize key facts and relevant context. Each story ends wi…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22wisevoter.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tether Unveils QVAC TranscribePsy2 Speech Model That Runs On-Device With Two Variants | JPMorganChase and Infleqtion Find Quantum Computer Can Optimize Mortgage Loan Pools | Horizon Quantum Unveils Carbon Algorithm Synthesis Level for Its Triple Alpha Quantum Software Environment"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+domain: coinpaper.com
+name: 'Coinpaper'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario identificado ni prueba externa (Wikipedia, Wikidata) que valide al medio.'
+  - 'Titulares sensacionalistas y perfil SEO sugieren posible agregador o granja de contenido cripto.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/coinpaper.com' }
+  - { label: 'Página principal', url: 'https://coinpaper.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://coinpaper.com/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22coinpaper.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

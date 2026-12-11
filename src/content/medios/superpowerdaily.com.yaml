@@ -1,0 +1,16 @@
+domain: superpowerdaily.com
+name: 'Superpower Daily'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad y fiabilidad del medio.'
+  - 'Propietario no identificado en las pruebas disponibles.'
+evidence:
+  - { label: 'Página principal', url: 'https://superpowerdaily.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://superpowerdaily.com/posts/perfect-demonstrates-an-ai-video-feed-that-changes-with-viewer-input' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22superpowerdaily.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

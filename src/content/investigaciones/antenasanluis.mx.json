@@ -1,0 +1,39 @@
+{
+  "domain": "antenasanluis.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "E2 (aviso legal del propio medio) identifica propietario (Antena San Luis, S. de R.L. de C.V.), director (José Mario Candia Gómez), redacción y domicilio en San Luis Potosí, además de una estructura editorial clara con secciones definidas. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y E3 no arroja resultados en verificadores ni hay entrada en Wikipedia o Wikidata. Al no contar con confirmación externa, no puedo aprobar pese a que los datos internos son completos y coherentes. Queda en revisar hasta encontrar una fuente externa que corrobore la identidad del medio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://antenasanluis.mx/",
+      "own": true,
+      "text": "título: Antena San Luis; og:site_name: Antena San Luis"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://antenasanluis.mx/quienes-somos/",
+      "own": true,
+      "text": "DIRECTORIO POLÍTICA DE PRIVACIDAD TERMINOS Y CONDICIONES POLÍTICA ELECTORAL CONTACTO SAN LUIS LOCALES MÉXICO GLOBALES OPINIÓN SCORE SHOW VIRALES SUSCRÍBETE SAN LUIS LOCALES MÉXICO GLOBALES OPINIÓN SCORE SHOW VIRALES SUSCRÍBETE Quiénes somos 25/11/2026 Antena San Luis es un medio de comunicación digital de San Luis Potosí, fundado en 2009. Informamos todos los días sobre lo que pasa en la capital potosina, en los municipios del estado, en México y en el mundo, con énfasis en lo que le importa a quien vive en San Luis Potosí. Publicamos en antenasanluis.mx y en nuestras redes sociales: Facebook , Instagram , X y YouTube . Qué cubrimos San Luis : gobierno del estado, seguridad, economía y vida pública. Locales : Ayuntamiento de la capital y zona metropolitana. Municipios : Soledad de Graciano…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22antenasanluis.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta Rubrum: Galindo 29.3% y Ruth González 26.2%, diferencia de 3.1 puntos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

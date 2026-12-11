@@ -1,0 +1,21 @@
+domain: hola.com
+name: 'HOLA.com'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'HOLA, S.L.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican ¡Hola! como revista española con web oficial en este dominio.'
+  - 'Propietario identificado: HOLA, S.L., con datos registrales completos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hola.com' }
+  - { label: 'Página principal', url: 'https://www.hola.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.hola.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/%C2%A1Hola!' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1624258' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hola.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: nuevaradio.org
+name: 'Nuevaradio'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; dirección en pueblo diminuto con móvil suggests operation personal.'
+  - 'No hay prueba externa (Wikipedia, verificadores) que respalde la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/nuevaradio.org' }
+  - { label: 'Página principal', url: 'https://www.nuevaradio.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.nuevaradio.org/sobre-nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nuevaradio.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

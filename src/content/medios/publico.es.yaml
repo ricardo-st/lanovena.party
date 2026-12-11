@@ -1,0 +1,17 @@
+domain: publico.es
+name: 'Público'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: izq
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como periódico digital español con web oficial en este dominio.'
+  - 'Los verificadores no lo señalan por desinformación repetida.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.publico.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1835391' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22publico.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

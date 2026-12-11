@@ -1,0 +1,44 @@
+{
+  "domain": "aimultiple.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como un laboratorio de benchmarking de IA y software empresarial (E2, E3), con contenido que parece generado a gran escala para SEO: listas de categorías extensas, comparativas de herramientas y titulares tipo 'Top 21 AI Decision Model Use Cases' (E3, E5). No hay prueba externa (Wikipedia, Wikidata) que lo respalde como medio periodístico. Los verificadores no tienen resultados sobre él (E4), pero la ausencia de resultados no es prueba de fiabilidad. El propietario no está identificado en ninguna prueba. La estructura del sitio recuerda más a una granja de contenido SEO/agregador que a un medio con redacción identificable. Se queda en revisar por falta de pruebas suficientes.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/aimultiple.com",
+      "own": false,
+      "text": "Dominio registrado el 2018-11-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://aimultiple.com/",
+      "own": true,
+      "text": "título: AIMultiple: Enterprise AI \u0026 Software Benchmarking Lab; og:site_name: AIMultiple; descripción: Data-driven, practical, transparent insights to help enterprises identify new AI \u0026 software tools in automation \u0026 cybersecurity to accelerate their businesses"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://aimultiple.com/about",
+      "own": true,
+      "text": "Model Context Protocol AI Coding GenAI Applications AI Hardware RAG AI Foundations Browse Categories AI Agent Performance Agentic Data Benchmark Open Source AI Agents Always-On Agents Agentic Web Agentic Search Accounting AI Agent See All Cybersecurity CATEGORIES Identity \u0026 Access Management Vulnerability Management Threat Detection and Response (TDR) Data Security Security Tools Network Security Browse Categories Active Directory Management Tools UEM Software Guide Tanium Alternatives Endpoint Central Alternatives MFA Solutions Endpoint Management Software MFA Pricing See All Data CATEGORIES Web Proxies Web Data Scraping Data Collection Data Science Synthetic Data Browse Categories Residential Proxy Providers Rotating Proxy Proxy Providers SOCKS5 Proxies Proxy Pricing Proxy Benchmark Dedi…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aimultiple.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Top 21 AI Decision Model Use Cases with Case Studies"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+domain: beritajejaring.co.id
+name: 'BeritaJejaring.co.id'
+status: vetado
+kind: digital
+country: ID
+language: id
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Portal indonesio que publica titulares en español sobre política europea; incoherencia grave.'
+  - 'Sin propietario, sin página legal, sin verificaciones externas, sin prueba de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/beritajejaring.co.id' }
+  - { label: 'Página principal', url: 'https://beritajejaring.co.id/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22beritajejaring.co.id%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

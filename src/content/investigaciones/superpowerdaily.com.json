@@ -1,0 +1,39 @@
+{
+  "domain": "superpowerdaily.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Superpower Daily se presenta como un medio digital centrado en la economía de la IA (E1, E2), con secciones bien definidas, boletines y equipo editorial. Sin embargo, no hay ninguna prueba externa: ni Wikipedia, ni Wikidata, ni verificadores lo respaldan (E3 no arroja resultados). La ausencia de resultados en verificadores no es prueba de fiabilidad. El propietario real no está identificado en las pruebas disponibles; solo se menciona 'BayBold · Web design' posiblemente como proveedor técnico. Sin al menos una prueba externa que confirme su identidad editorial, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://superpowerdaily.com/",
+      "own": true,
+      "text": "título: AI Market News and Daily Briefing; og:site_name: Superpower Daily; descripción: Superpower Daily covers the AI economy with concise daily stories on models, products, agents, startups, business, infrastructure, policy, and culture."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://superpowerdaily.com/posts/perfect-demonstrates-an-ai-video-feed-that-changes-with-viewer-input",
+      "own": true,
+      "text": "Swipe Superpower Daily Your reading space Sign in Notifications Explore Latest Briefing Videos Podcast Games Events Swipe stories Explore AI Time Audit Superpower Lab Top this week Signal trackers Original research More from us Subscribe Advertise Superpower ChatGPT Snipman WFH.team Superpower Daily New Tab Contact Swipe Swipe Loading page… SD Superpower Daily The daily AI market read for people tracking models, products, startups, policy, tools, business, and culture. Join 350k readers Newsletter frequency Daily The essential AI briefing every weekday morning. Weekly The Monday briefing, once a week. Subscribe Read Home Briefing Live coverage Event guides Interactive guides Explore Latest stories Podcast Videos Top this week Top this month Explore coverage Models Products Tools Startups B…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22superpowerdaily.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tether releases two speech-recognition models for phones, laptops and GPUs"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/superpowerdaily.com\": context deadline exceeded"
+  ]
+}

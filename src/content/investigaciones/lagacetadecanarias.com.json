@@ -1,0 +1,44 @@
+{
+  "domain": "lagacetadecanarias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es bastante reciente (enero de 2024, E1), lo que no permite afirmar antigüedad ni solidez editorial. La página principal (E2) y el aviso legal (E3) son autodeclaraciones; el aviso menciona a Beach Info Publi, S.L. como diseñadora del sitio, pero no queda claro si es la empresa editora o solo la agencia de diseño web, por lo que no se consigna como propietario. Los titulares recogidos (E5) parecen ser noticias reales y verificables, lo cual es positivo, pero no hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad y fiabilidad del medio (E4). Sin al menos una prueba externa que corrobore que es un medio legítimo con redacción identificable, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lagacetadecanarias.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-01-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lagacetadecanarias.com/",
+      "own": true,
+      "text": "título: La Gaceta de Canarias | Actualidad local y regional ✔; og:site_name: La Gaceta de Canarias; descripción: 📰 Últimas noticias de Canarias ➜ Actualidad, política, economía, deporte y cultura | Información al minuto para estar siempre al día en las Islas Canarias"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lagacetadecanarias.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido X-twitter Instagram Youtube Facebook Noticias de Canarias: actualidad local, regional e independiente Portada Canarias Tenerife Gran Canaria Nacional Internacional Política REF Cultura y Sociedad España en Democracia Carnaval de S/C de Tenerife Deportes San Cristóbal de La Laguna Economía Opinión Despierta Canarias X Buscar Portada Canarias Tenerife Gran Canaria Nacional Internacional Política REF Cultura y Sociedad España en Democracia Carnaval de S/C de Tenerife Deportes San Cristóbal de La Laguna Economía Opinión Despierta Canarias Portada Canarias Tenerife Gran Canaria Nacional Internacional Política REF Cultura y Sociedad España en Democracia Carnaval de S/C de Tenerife Deportes San Cristóbal de La Laguna Economía Opinión Despierta Canarias AVISO LEGAL El presente siti…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lagacetadecanarias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Audiencia Nacional fija para enero las declaraciones de Cerdán, Leire Díez y Dolset antes de decidir si pide investigar a Pedro Sánchez | Detenido el tinerfeño Antolín Goya, líder nacional de los estibadores, en una operación contra el narcotráfico y la corrupción | PP y Vox acercan posiciones para la investidura de Feijóo sin concretar la composición del Gobierno"
+    }
+  ],
+  "failures": []
+}

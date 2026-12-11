@@ -1,0 +1,21 @@
+domain: efe.com
+name: 'EFE'
+status: revisar
+kind: agencia
+country: ES
+language: es
+owner: 'Gobierno de España (Sociedad Mercantil Estatal)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que EFE es agencia de noticias española con dominio oficial efe.com.'
+  - 'Es una sociedad mercantil estatal propiedad del Gobierno de España, lo que activa el criterio de revisión para medios estatales.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/efe.com' }
+  - { label: 'Página principal', url: 'https://efe.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://efe.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/EFE' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1274521' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22efe.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

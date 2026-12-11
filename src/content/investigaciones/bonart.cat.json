@@ -1,0 +1,46 @@
+{
+  "domain": "bonart.cat",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Bonart como una revista de arte fundada en 1999, con web oficial en bonart.cat, lo que confirma su existencia y trayectoria. La propia web (E1, E2) la presenta como diario digital y revista d'art editada en catalán desde Girona, con secciones de noticias, exposiciones, opinión y podcast. No hay resultados negativos en verificadores (E4), aunque su ausencia tampoco prueba fiabilidad. Se trata de un medio cultural especializado sin orientación política, con una larga historia editorial. Al no constar propietario explícito pero sí tener validación externa en Wikidata como publicación establecida, se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.bonart.cat/ca",
+      "own": true,
+      "text": "título: Diari digital d'art - Bonart; og:site_name: bonart.cat; descripción: Bonart és una revista d'art fundada el 1999 a Girona. S'edita en català sota una llicència de Creative Commons i realitza un especial seguiment dels esdeveniments artístics d'arreu dels Països Catalans."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.bonart.cat/ca/g/7/avis-legal",
+      "own": true,
+      "text": "Català Espanyol Francès English Euskera Portuguès newsletter Subscripció i venta DIARI Portada Exposicions Notícies Opinió Convocatòries Pódcast REVISTA GESTORA ACCIONS Agenda newsletter Comercialització Subscripció i venta Publicitat Ed. internacional català Català Espanyol Francès English Euskera Portuguès DIARI Portada Exposicions Notícies Opinió Convocatòries Pódcast REVISTA GESTORA ACCIONS Agenda newsletter Comercialització Subscripció i venta Publicitat Avís legal Clàusula rgpd per al compliment del deure informatiu i obtenció del consentiment a través de la web D’acord amb allò establert al Reglament General de Protecció de Dades, li informem que tractarem les seves dades personals amb la finalitat de: Prestar-li o lliurar-li el servei i informar-li sobre els productes o serveis pub…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11909606",
+      "own": false,
+      "text": "Bonart: Revista de arte. Es: revista académica. Desde: 1999. Web oficial: https://www.bonart.cat (el dominio bonart.cat)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22bonart.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Antonio Gisbert inaugura el Museo de Arte de Alcoy"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cat/domain/bonart.cat\": remote error: tls: handshake failure"
+  ]
+}

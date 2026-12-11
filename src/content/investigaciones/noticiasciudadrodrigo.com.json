@@ -1,0 +1,44 @@
+{
+  "domain": "noticiasciudadrodrigo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a la propietaria como persona física (Rebeca Jerez Hernández), con domicilio en Ciudad Rodrigo, lo que confirma que se trata de un pequeño medio local. Sin embargo, la página principal (E2) muestra contenido vacío («Nothing Found»), lo que sugiere una web descuidada o sin actividad editorial real. No hay verificaciones externas (E4) ni referencias en Wikipedia o Wikidata que respalden su criterio editorial. El titular recogido (E5) parece legítimo y acorde a un medio comarcal, pero la ausencia de contenido visible y la falta de prueba externa impiden aprobarlo. Se clasifica como «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiasciudadrodrigo.com",
+      "own": false,
+      "text": "Dominio registrado el 2021-05-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://noticiasciudadrodrigo.com/",
+      "own": true,
+      "text": "título: Nuevo Home - Noticias Ciudad Rodrigo; og:site_name: Noticias Ciudad Rodrigo; descripción: Nothing Found Nothing Found Nothing Found -Publicidad- Nothing Found Nothing Found Nothing Found -Publicidad- Últimas Noticias Nothing Found -Publicidad-"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://noticiasciudadrodrigo.com/aviso-legal/",
+      "own": true,
+      "text": "Skip to content Toggle Navigation QUIENES SOMOS PUBLICIDAD CONTACTO AVISO LEGAL POLITICA DE COOKIES Toggle Navigation INICIO LOCAL COMARCA DEPORTES CARNAVAL PROVINCIA CASTILLA Y LEON AGENDA AVISO LEGAL Rebeca Jerez Hernández 2024-12-30T13:18:12+01:00 1. Datos de la empresa En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y Comercio Electrónico, a continuación se exponen los datos identificativos de la empresa. Razón Social de la Empresa: Rebeca Jerez Hernández Domicilio Social: C/ San Fernando 8 37500-Ciudad Rodrigo 2. Propiedad intelectual Los contenidos que se recogen en el presente sitio web están protegidos por la legislación española sobre los derechos de propiedad intelectual e industrial a favor de Rebeca Jerez Hernánde…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasciudadrodrigo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La mirobrigense Popy Vegas, premiada en Madrid por su obra ‘El pastor que hablaba con las estrellas’"
+    }
+  ],
+  "failures": []
+}

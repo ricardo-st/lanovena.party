@@ -1,0 +1,46 @@
+{
+  "domain": "elperiodicomediterraneo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe El Periódico Mediterráneo como un periódico español, propiedad de Grupo Zeta, con actividad desde 1938 y web oficial en este dominio. La página principal (E2) confirma que es un diario local de Castellón. El RDAP (E1) muestra un registro antiguo del dominio (2001), coherente con la antigüedad del medio. No hay señalamientos de verificadores ni de granjas de contenido. Al cumplirse la regla de Wikidata/Wikipedia describiéndolo como periódico con web oficial en este dominio y sin verificaciones negativas, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elperiodicomediterraneo.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-04-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elperiodicomediterraneo.com/",
+      "own": true,
+      "text": "título: El Periódico Mediterráneo. Noticias de Castellón. - El Periódico Mediterráneo; descripción: El Periódico Mediterráneo. Las noticias de última hora de Castellón: deportes, política, tráfico, ocio y toda la actualidad de Castellón y Comunidad Valenciana"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8773290",
+      "own": false,
+      "text": "El Periódico Mediterráneo: periódico español. Es: periódico. Propietario: Grupo Zeta. País: España. Desde: 1938. Web oficial: https://www.elperiodicomediterraneo.com/ (el dominio elperiodicomediterraneo.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodicomediterraneo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Asesinatos de inmigrantes, malos tratos, tanques en la calle… La guerra de la desinformación contra Ceuta - El Periódico de Aragón (El Periódico de Aragón)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cristina Babiloni: 'La creación artística ha formado parte de mi elenco imaginario toda mi vida'"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

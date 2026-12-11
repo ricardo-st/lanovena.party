@@ -1,0 +1,58 @@
+{
+  "domain": "openai.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que OpenAI es una empresa estadounidense de investigación en inteligencia artificial, con web oficial en openai.com. La propia página (E2, E3) describe su estructura corporativa y sus publicaciones de investigación. Los resultados de verificadores (E6) no señalan al medio como fuente de bulos; los artículos encontrados tratan sobre fraudes que suplantan a ChatGPT, no sobre desinformación de OpenAI. Al ser la web oficial de una empresa sobre sus propias noticias, encaja en la categoría 'empresa' como fuente primaria sobre sí misma. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/openai.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-01-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://openai.com/",
+      "own": true,
+      "text": "título: OpenAI | Research \u0026 Deployment; og:site_name: OpenAI; descripción: We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://openai.com/about/",
+      "own": true,
+      "text": "Research Products Business Developers Company Foundation (opens in a new window) Log in Try ChatGPT (opens in a new window) Research Products Business Developers Company Foundation (opens in a new window) Try ChatGPT (opens in a new window) Login OpenAI Company About OpenAI is an AI research and deployment company. Our mission is to ensure that artificial general intelligence benefits all of humanity. Our vision for the future of AGI Our mission is to ensure that artificial general intelligence—AI systems that are generally smarter than humans—benefits all of humanity. Our plan for AGI Our Charter Illustration: Justin Jay Wang × DALL·E We are building safe and beneficial AGI, but will also consider our mission fulfilled if our work aids others to achieve this outcome. Careers at OpenAI Dev…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/OpenAI",
+      "own": false,
+      "text": "OpenAI. organización estadounidense de investigación de inteligencia artificial. OpenAI, LLC es una empresa estadounidense de investigación y despliegue de inteligencia artificial fundada en 2015, sin ánimo de lucro. Su misión original era asegurar que la inteligencia artificial general fuese desarrollada como código libre y en beneficio de toda la humanidad. No obstante, en 2019 se convirtió en una empresa híbrida, con una entidad sin ánimo de lucro y otra con fines lucrativos. Desde entonces cuenta con varios inversores como Microsoft,que proporcionó a OpenAI una inversión de mil millones de dólares en 2019 y otra de diez mil millones de dólares en 2023. Además, los sistemas informáticos de OpenAI se ejecutan en una plataforma de supercomputación basada en Azure, producto de Microsoft."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21708200",
+      "own": false,
+      "text": "Open AI: organización estadounidense de investigación de inteligencia artificial. Es: empresa, organización sin fines de lucro. País: Estados Unidos. Desde: 2015. Web oficial: https://openai.com/ (el dominio openai.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22openai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Así es el correo falso de ChatGPT que te llega para robar tu contraseña de OpenAI - SoftZone (SoftZone) | Un modelo falso de ChatGPT «Plus 5.6» en chatgpt.com propaga un troyano - Notebookcheck.org (Notebookcheck.org) | Noticias de Israel y del mundo judío en español - Aurora Israel (Aurora Israel) | Detector de ChatGPT: 9 servicios y apps para saber si un texto ha sido generado por la IA de OpenAI - Xataka (Xataka) | ATENCIÓN: el falso CHAT-GPT puede saquear tu TARJETA DE CRÉDITO - TN (TN)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Reconstructing molecular structures with AI"
+    }
+  ],
+  "failures": []
+}

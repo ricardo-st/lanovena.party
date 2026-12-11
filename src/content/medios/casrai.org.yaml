@@ -1,0 +1,20 @@
+domain: casrai.org
+name: 'CASRAI'
+status: revisar
+kind: organizador
+country: US
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Organización sin ánimo de lucro confirmada por Wikipedia y Wikidata.'
+  - 'El contenido detectado en esta ejecución no parece corresponder claramente a la actividad principal de CASRAI.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/casrai.org' }
+  - { label: 'Página principal', url: 'https://casrai.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://casrai.org/about/working-groups/apply' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Consortia_Advancing_Standards_in_Research_Administration_Information' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q18538349' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22casrai.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

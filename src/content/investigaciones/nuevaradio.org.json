@@ -1,0 +1,44 @@
+{
+  "domain": "nuevaradio.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El registro RDAP (E1) es de 2000 pero no aporta información sobre el medio. La página principal (E2) describe un portal genérico de contenidos ('noticias, cultura, salud, cocina y más') sin identificar redacción ni propietario concreto. El aviso legal (E3) da una dirección en Villargordo del Cabriel (pueblo de 300 habitantes en Valencia) con un número de teléfono móvil, lo cual sugiere una operación muy pequeña o personal. Los titulares (E5) parecen análisis políticos originales, no simples agregaciones. No hay verificaciones externas (E4) y tampoco pruebas externas como Wikipedia o Wikidata que avalen la fiabilidad del medio. Sin propietario identificado, sin redacción verificable y con indicios de ser un blog/agregador de bajo coste editorial, las dudas son suficientes para no aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/nuevaradio.org",
+      "own": false,
+      "text": "Dominio registrado el 2000-05-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.nuevaradio.org/",
+      "own": true,
+      "text": "título: Nuevaradio - Últimas Noticias y Tendencias de Hoy; og:site_name: Nuevaradio; descripción: Noticias, cultura, salud, cocina y más: todo lo que necesitas saber hoy, en un solo portal actualizado al instante."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.nuevaradio.org/sobre-nosotros/",
+      "own": true,
+      "text": "Ir al contenido Economia Salud Información Recetas Tecnología Espana Europa Deportes Mundo Viajes Home - Sobre Nosotros Hubo un error al intentar enviar su formulario. Por favor, inténtelo de nuevo. Nombre * Por favor, introduzca su nombre completo. Este campo es obligatorio. Correo electrónico * Introduzca una dirección de correo electrónico válida. Este campo es obligatorio. Mensaje * Comparta los detalles de su consulta aquí. Este campo es obligatorio. Submit Hubo un error al intentar enviar su formulario. Por favor, inténtelo de nuevo. NuevaRadio © C. Madrid, S/N, 46317 Villargordo del Cabriel, Valencia +34629848478 Contactos Política de Privacidad Sobre Nosotros Términos de Uso Política de Cookies Copyright © 2026 Nuevaradio Manage Consent To provide the best experiences, we use techn…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22nuevaradio.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La mayoría de afiliados de Vox, un 92%, respaldan la incorporación de Abascal al Gobierno con Feijóo | Moncloa rechaza las demandas \"ilegales\" del PP y confirma que el traspaso de poderes será posterior a la investidura."
+    }
+  ],
+  "failures": []
+}

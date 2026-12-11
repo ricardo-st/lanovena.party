@@ -1,0 +1,39 @@
+{
+  "domain": "meganoticias.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El propio medio (E2) se identifica como sistema nacional de información con más de 300 comunicadores y cobertura en todo México, lo que sugiere una operación editorial seria. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata) que confirme su condición de medio establecido ni que identifique propietario concreto. Los verificadores no arrojan resultados (E3), pero la ausencia de hallazgos no es indicio de fiabilidad. Al faltar confirmación independiente, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.meganoticias.mx/",
+      "own": true,
+      "text": "título: Home | Meganoticias; descripción: Las últimas noticias locales, nacionales e internacionales. Entérate de lo más relevante del país y tu localidad con información veráz y al momento. Política, Deportes, Economía, Cultura y más."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.meganoticias.mx/cdmx/nosotros",
+      "own": true,
+      "text": "Último minuto: Más visto --\u003e Unidad de Investigación Local Nacional Internacional Más Noticiero Nacional Colima Culiacán Durango Guadalajara Guaymas Hermosillo Ixtapa Zihuatanejo Laguna La Paz León Los Cabos Los Mochis Morelia Nogales Obregón/Navojoa Puebla Querétaro S. Luis R. Colorado Salamanca Salina Cruz Tehuacán Tepic Toluca Tuxpan Tuxtla Gutiérrez Veracruz Xalapa Zacatecas Zamora/La Piedad Categorías Noticias Nacional Nacionales Internacionales Agraria Clima Cultura DD. HH. Denuncia Deportes Ecología Economía Educación Finanzas Personales Internacional Movilidad Obra Pública Política Progs. Sociales Salud Seguridad Servicios Públicos Sociales Tecnología Turismo Urbanización Especiales Bloqueos Bloqueos Carreteros CDMX Conflicto Ucrania El Tema Especial Digital Guerra Irán Huracán \"Po…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22meganoticias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exsubsecretario habría hecho mal uso de bodegas, adelanta Nahle | Investigan a cuatro policías por posibles actos de corrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

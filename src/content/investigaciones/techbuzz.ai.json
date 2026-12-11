@@ -1,0 +1,44 @@
+{
+  "domain": "techbuzz.ai",
+  "status": "vetado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en noviembre de 2023 (E1), lo que indica un medio muy reciente. La página principal y el aviso legal (E2, E3) describen una mezcla difusa entre medio de noticias tecnológicas y plataforma de networking para inversores y startups, con secciones como 'Reviews / Best Picks / Versus / Deals', típicas de sitios orientados a SEO y afiliación más que a periodismo. No se identifica propietario ni equipo editorial concreto; solo se menciona vagamente 'our team of experts'. No hay resultados en verificadores (E4), pero tampoco hay Wikipedia, Wikidata ni ninguna prueba externa que respalde su legitimidad como medio. La ausencia total de verificación externa, combined with the SEO-like structure and anonymous ownership, impide aprobarlo. Veredicto: vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/techbuzz.ai",
+      "own": false,
+      "text": "Dominio registrado el 2023-11-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://techbuzz.ai/",
+      "own": true,
+      "text": "título: The Tech Buzz | The Future of Tech News \u0026 Insights; og:site_name: The Tech Buzz; descripción: Leading tech news outlet delivering AI updates, startup insights, tech reviews, and investment opportunities. Your daily source for technology innovation."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://techbuzz.ai/about",
+      "own": true,
+      "text": "Reviews / Best Picks / Versus / Deals / Alternatives / Guides ABOUT THE TECH BUZZ The Tech Buzz is where technology and insight collide to form ideas that matter. We're the #1 fastest growing tech outlet in the industry, connecting innovators, investors, and decision-makers across the tech ecosystem. OUR MISSION Our mission is to connect the dots in the tech landscape. We've made over 1,000 warm introductions between VCs, startup founders, recruiters, engineers, and corporates. From scaling companies from $0 to millions in ARR, we understand what it takes to succeed in tech. Get a Weekly newsletter or read the latest content . How Does It Work? Our community is vast and has diverse needs. We cater to them mutually, such that our ecosystem's value is greater than the sum of its parts. Reade…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22techbuzz.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "IBM Projects $30B Quantum Computing Revenue Within Decade"
+    }
+  ],
+  "failures": []
+}

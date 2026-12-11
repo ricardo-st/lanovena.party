@@ -1,0 +1,44 @@
+{
+  "domain": "empresaexterior.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad razonable (E1) y la propia web se identifica como diario económico especializado en comercio exterior, con estructura editorial amplia: secciones, covers por comunidades autónomas y por países, rubros bien definidos (E2, E3). Sin embargo, no existe prueba externa que respalde su condición de medio: no hay entrada en Wikipedia ni Wikidata citada, y los verificadores no arrojan resultados positivos ni negativos (E4). La ausencia de hallazgos en verificadores no constituye aval de fiabilidad. El contenido visible parece legítimo y coherente con un diario de nicho con recorrido, pero sin al menos una fuente independiente que lo corrobore, la decisión prudente es remitir a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/empresaexterior.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-02-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://empresaexterior.com/",
+      "own": true,
+      "text": "título: Comercio Exterior y Negocio Internacional | Empresa Exterior; og:site_name: Empresa Exterior; descripción: Empresa Exterior es el diario económico líder en noticias de comercio exterior, negocio internacional, exportación y atracción de inversión extranjera."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://empresaexterior.com/claves-para-implantar-una-filial-en-mexico-del-mito-del-socio-local-al-impacto-del-ptu-y-el-sat/",
+      "own": true,
+      "text": "Saltar al contenido Facebook X LinkedIn Instagram YouTube Feed RSS Iniciar sesión Diario económico del negocio exterior de España Menú Inicio Local Política Económica Administración promueve Andalucía Aragón Asturias Baleares Canarias Cantabria Castilla la Mancha Castilla y León Cataluña Extremadura Galicia La Rioja Madrid Navarra País Vasco Región de Murcia Valencia Ceuta Melilla Global Empresas Empresas por el Mundo Índice de empresas Asociaciones Exportadoras Clusters Consultoras especializadas Otras secciones GUÍA PROVEEDORES DIRECTORIO DE EXPERTOS Ferias y Congresos Financiero Formación Informes Jornadas Licitaciones internacionales Logística Misiones Premios El Intercultural Sectores Logística y Transporte Agroalimentaria Energía y Sostenibilidad Finanzas e Inversión Industria Avanza…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22empresaexterior.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Valenciaport impulsa su hub de innovación y emprendimiento"
+    }
+  ],
+  "failures": []
+}

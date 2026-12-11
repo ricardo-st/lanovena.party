@@ -1,0 +1,53 @@
+{
+  "domain": "businessinsider.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Business Insider es un medio digital estadounidense de noticias financieras y empresariales, propiedad de Axel Springer SE, y lista businessinsider.es como su web oficial en España. Wikipedia (E3) corrobora que se trata de un medio digital con ediciones internacionales, incluida España. El aviso legal (E2) identifica a Henneo Magazines, S.A. como titular y gestora del sitio en España, lo que establece propietario y redacción. No hay señalamientos en verificadores (E5). Se cumplen los criterios de aprobación: medio reconocido externamente, propietario identificado, sin problemas de verificación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.businessinsider.es/",
+      "own": true,
+      "text": "título: Business Insider España: Actualidad económica, tendencias y mundo global; og:site_name: Business Insider España; descripción: Business Insider España es el sitio de actualidad económica, tecnología, emprendimiento y tendencias del mundo global que ha llegado a España tras su éxito mundial."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.businessinsider.es/estaticos/aviso-legal-condiciones.html",
+      "own": true,
+      "text": "Business Insider Iniciar sesión Mis datos Mis noticias Salir Iniciar sesión newsletters secciones Big Tech Tecnología Defensa y espacio Startups Economía Mercados Neobancos Liderazgo Riqueza Sostenibilidad otras ediciones España Alemania \u0026 Austria África Estados Unidos Taiwan Japón Países Bajos Polonia TEMAS DEL DÍA Nvidia resultados Superinteligencia EEUU Ucrania robots terrestres Jubilación a los 52 años Paga extra funcionarios Hacienda cuentas con deudas Nuevo Ingreso Mínimo Vital Síguenos en nuestras RRSS Misión y valores Aviso legal y condiciones de uso Política de privacidad Política de afiliación Diccionario Transparencia Política de cookies Configuración de cookies Big Tech Tecnología Defensa y espacio Startups Economía Mercados Neobancos Liderazgo Riqueza Sostenibilidad Newsletter…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Business_Insider",
+      "own": false,
+      "text": "Business Insider. medio digital estadounidense de noticias financieras y empresariales. Business Insider es un medio digital estadounidense de noticias financieras y empresariales, publicado por Insider Inc. Tiene ediciones internacionales en Reino Unido, Australia, China, Alemania, Francia, Sudáfrica, India, Italia, Indonesia, Japón, Malasia, Países Bajos, Polonia, México, España, Singapur y el norte de Europa."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q286707",
+      "own": false,
+      "text": "Business Insider: medio digital estadounidense de noticias financieras y empresariales. Es: sitio web, periódico en línea, organización, sitio web de noticias. Propietario: Axel Springer SE. País: Estados Unidos. Desde: 2007. Web oficial: https://www.businessinsider.es/ (el dominio businessinsider.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22businessinsider.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Oficial en el BOE: la deducción de casi 1.200 euros que podrán solicitar miles de españoles a Hacienda en la Renta 2027 | Oficial en el BOE: la deducción de casi 1.200 euros que podrán solicitar miles de españoles a Hacienda en la Renta 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: columnadigital.com
+name: 'Columna Digital'
+status: revisar
+kind: digital
+country: MX
+language: es
+owner: 'Grupo Editorial Guíaaaa'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'El propio medio declara pertenecer a Grupo Editorial Guíaaaa (fundado en 1988), pero no hay prueba externa que lo confirme.'
+  - 'Sin resultados en verificadores; la ausencia no equivale a aval de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/columnadigital.com' }
+  - { label: 'Página principal', url: 'https://columnadigital.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://columnadigital.com/sobre-nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22columnadigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

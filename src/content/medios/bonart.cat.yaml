@@ -1,0 +1,18 @@
+domain: bonart.cat
+name: 'Bonart'
+status: aprobado
+kind: digital
+country: ES
+language: ca
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata confirma a Bonart como revista de arte con web oficial en este dominio desde 1999.'
+  - 'El propio medio muestra estructura editorial completa: diari digital, revista, secciones de noticias y opinión.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.bonart.cat/ca' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.bonart.cat/ca/g/7/avis-legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q11909606' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22bonart.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

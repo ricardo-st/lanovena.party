@@ -1,0 +1,18 @@
+domain: empresaexterior.com
+name: 'Empresa Exterior'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se identifica como diario económico con estructura editorial extensa, pero solo según su propia web.'
+  - 'Sin verificaciones externas; la ausencia de resultados no avala la fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/empresaexterior.com' }
+  - { label: 'Página principal', url: 'https://empresaexterior.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://empresaexterior.com/claves-para-implantar-una-filial-en-mexico-del-mito-del-socio-local-al-impacto-del-ptu-y-el-sat/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22empresaexterior.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

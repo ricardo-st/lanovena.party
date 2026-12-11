@@ -1,0 +1,39 @@
+{
+  "domain": "beritajejaring.co.id",
+  "status": "vetado",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio beritajejaring.co.id es un portal de noticias indonesio registrado en 2021 (E1) que se presenta como agregador de información (E2). Sin embargo, los titulares publicados son en español y tratan sobre política europea (E4), lo cual es incoherente con su supuesta identidad como portal indonesio. No hay página legal disponible, no se identifica propietario ni redacción, no aparece en verificadores (E3) y no hay prueba externa alguna (Wikipedia, Wikidata). La combinación de contenido deslocalizado, falta total de transparencia y ausencia de credenciales editoriales apunta a una granja de contenido o SEO. Se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/beritajejaring.co.id",
+      "own": false,
+      "text": "Dominio registrado el 2021-10-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://beritajejaring.co.id/",
+      "own": true,
+      "text": "título: BeritaJejaring.co.id - Jaring Berita dari Sumber Terverifikasi dan Tepercaya; og:site_name: BeritaJejaring.co.id; descripción: **JejaringBerita.co.id** adalah portal berita online yang menyajikan informasi aktual, terpercaya, dan berimbang dari berbagai daerah di Indonesia. Menghadirkan beragam berita terkini seputar nasional, politik, ekonomi, bisnis, hukum, teknologi, pendidika"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22beritajejaring.co.id%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Costa aplaza la cumbre presupuestaria de la UE a petición de Sánchez"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

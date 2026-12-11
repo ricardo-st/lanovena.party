@@ -1,0 +1,16 @@
+domain: madridhappypeople.com
+name: 'Madrid Happy People'
+status: revisar
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Blog de nicho sobre ocio en Madrid, sin criterio editorial identificable.'
+  - 'Sin propietario ni redacción identificados; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.madridhappypeople.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridhappypeople.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

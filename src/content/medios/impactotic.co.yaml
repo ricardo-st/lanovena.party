@@ -1,0 +1,18 @@
+domain: impactotic.co
+name: 'Impacto TIC'
+status: aprobado
+kind: digital
+country: CO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikipedia confirma que Impacto TIC es un medio digital colombiano con director periodista identificado.'
+  - 'El contenido editorial es coherente con periodismo especializado en tecnología.'
+  - 'Sin hallazgos negativos en verificadores, pero tampoco búsqueda concluyente.'
+evidence:
+  - { label: 'Página principal', url: 'https://impactotic.co/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mauricio_Jaramillo_Mar%C3%ADn' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22impactotic.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "opentools.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "E3 identifica a Jacob Farrow como responsable de un equipo pequeño en Toronto, lo que descarta el anonimato. Sin embargo, E2 y E3 describen claramente un directorio de herramientas con newsletter y servicio de publicidad para que empresas se den a conocer ('Get Found', 'Advertise'), lo que encaja con agregador/SEO más que con un medio periodístico con criterio editorial. No hay pruebas externas (Wikipedia, Wikidata) que lo respalden como medio de comunicación (E4 sin resultados en verificadores). La combinación de directorio comercial + newsletter + modelo de negocio basado en visibilidad de terceros apunta a fuente no fiable para inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/opentools.ai",
+      "own": false,
+      "text": "Dominio registrado el 2023-02-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://opentools.ai/",
+      "own": true,
+      "text": "título: AI Tools Directory | OpenTools; og:site_name: OpenTools; descripción: Browse 2,500+ AI tools by task, category, and price. Compare tools, explore MCP servers, and research AI models on OpenTools."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://opentools.ai/about",
+      "own": true,
+      "text": "Tools Experts Newsletter Launch my Tool/MCP Knowledge Hub Industry Hub Advertise Get Found Get started About About OpenTools OpenTools is an independent AI tools directory and daily newsletter. We help people find the right AI tool for the job, and we help the people building those tools get found. 2,500+ AI tools listed 30%+ newsletter open rate, Nov 2026 240,000+ monthly visits, Nov 2026 2023 year founded In the MCP directory GitHub Upwork Cloudflare Who we write for Founders Developers Marketers Why we started Great tools were launching every day. They were hard to find. In 2023, builders were launching AI products faster than people could keep track of them. A small team could build exactly the tool someone needed and still struggle to reach that person. We started OpenTools so people…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22opentools.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tether's QVAC TranscribePsy2 is open speech recognition for 25 European languages. Accuracy claims, GGUF sizes and the research-only license wording"
+    }
+  ],
+  "failures": []
+}

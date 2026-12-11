@@ -1,0 +1,19 @@
+domain: elobrero.es
+name: 'El Obrero'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: izq
+admiralty: D
+reasons:
+  - 'Se presenta como periódico digital español sin propietario claramente identificado.'
+  - 'Wikipedia solo describe un periódico argentino histórico homónimo, sin relación con este dominio.'
+  - 'Sin resultados en verificadores; falta validación externa.'
+evidence:
+  - { label: 'Página principal', url: 'https://elobrero.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elobrero.es/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Obrero' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elobrero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

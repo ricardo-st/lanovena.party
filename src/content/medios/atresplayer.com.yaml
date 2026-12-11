@@ -1,0 +1,20 @@
+domain: atresplayer.com
+name: 'Atresplayer'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Atresmedia'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Atresplayer como servicio streaming de Atresmedia, grupo mediativo español conocido.'
+  - 'La web oficial corresponde al dominio evaluado y confirma su actividad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/atresplayer.com' }
+  - { label: 'Página principal', url: 'https://www.atresplayer.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Atresplayer' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q53710272' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22atresplayer.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

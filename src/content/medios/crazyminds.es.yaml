@@ -1,0 +1,17 @@
+domain: crazyminds.es
+name: 'CrazyMinds'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Portal de música indie sin propietario identificado ni prueba externa de legitimidad editorial.'
+  - 'Sin resultados en verificadores; falta validación independiente.'
+evidence:
+  - { label: 'Página principal', url: 'https://crazyminds.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://crazyminds.es/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22crazyminds.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-11
+vettedBy: modelo

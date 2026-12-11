@@ -1,0 +1,44 @@
+{
+  "domain": "technobezz.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-11",
+  "vettedBy": "modelo",
+  "reasoning": "Technobezz se presenta como una publicación independiente de tecnología fundada en 2012 (E3), con un dominio registrado desde 2013 (E1). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad. La búsqueda en verificadores no arrojó resultados (E4), lo cual no prueba que sea fiable. No se identifica propietario ni empresa editora concreta. Al carecer de al menos una prueba externa que lo avalé, no puede aprobarse y queda en revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/technobezz.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-07-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.technobezz.com/",
+      "own": true,
+      "text": "título: Technobezz - Tech News That Actually Matters; descripción: We test the gadgets, dig into the stories, and tell you what's actually worth your time. No fluff, just honest tech coverage you can trust."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.technobezz.com/team",
+      "own": true,
+      "text": "technobezz News How-To How-To by device or service All guides → iPhone and iPad Windows and PC Google apps Excel Gaming Samsung TV Mac Word Social apps Streaming services Outlook Microsoft Teams PowerPoint TV and streaming devices Microsoft 365 apps Netflix Apple Watch Reviews Best Deals Games Close technobezz Sections News How-To Reviews Best Deals Games How-To by device or service iPhone and iPad Windows and PC Google apps Excel Gaming Samsung TV Mac Word Social apps Streaming services Outlook Microsoft Teams PowerPoint TV and streaming devices Microsoft 365 apps Netflix Apple Watch All how-to guides → Topics Technology iPhone Android Apple Samsung AI Mac and PC Internet Need to Know Tools Free device test tools Image converters Symbols Company About Contact Advertise Esc or the icon clo…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22technobezz.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Black Forest Labs Acquires mimic robotics, Adding Over 60 People"
+    }
+  ],
+  "failures": []
+}
