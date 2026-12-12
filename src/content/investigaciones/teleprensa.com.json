@@ -1,0 +1,39 @@
+{
+  "domain": "teleprensa.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Teleprensa se presenta como periódico digital de Almería con actividad desde 2002 (E2), y el dominio está registrado desde esa fecha (E1). Sin embargo, no se ha podido acceder a la página legal del sitio, por lo que no se identifica propietario ni equipo editorial. No hay resultados en verificadores (E3), pero la ausencia de hallazgos no prueba fiabilidad. Tampoco se ha encontrado una entrada en Wikipedia o Wikidata que respalde su condición de medio establecido. Los titulares analizados (E4) parecen ser de contenido internacional general sin señales evidentes de desinformación. La falta de prueba externa verificable impide aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/teleprensa.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-04-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.teleprensa.com/",
+      "own": true,
+      "text": "título: Teleprensa: El Periódico Digital Decano de Almería - Noticias de Almería, Andalucía, España y el Mundo; og:site_name: Teleprensa; descripción: Teleprensa, el periódico digital decano de Almería, ofrece las últimas noticias de Almería, Andalucía, España y el mundo. Mantente al día con actualidad local, internacional, deportes y golf. Toda la información al alcance de un clic, desde 2002."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22teleprensa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Malestar en la UE por la petición de España de aplazar el debate sobre las sanciones a Delcy Rodríguez | Irán vuelve a cerrar el país este sábado para combatir la epidemia de gripe y racionar combustible | Caracas insta al futuro Gobierno de España a centrarse en el interés del país y rechaza \"condicionamientos\""
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

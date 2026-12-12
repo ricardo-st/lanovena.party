@@ -1,0 +1,20 @@
+domain: cope.es
+name: 'COPE'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Conferencia Episcopal Española (Ábside Media)'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman que COPE es cadena de radio española nacional con web oficial en cope.es.'
+  - 'Propietario identificado: Conferencia Episcopal Española vía Ábside Media.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.cope.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cope.es/programas/herrera-en-cope/audios/aumento-armas-calles-dificil-tarea-policia-espana-potencia-superior-llevamos-20250825_3203288.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/COPE' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2748488' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cope.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

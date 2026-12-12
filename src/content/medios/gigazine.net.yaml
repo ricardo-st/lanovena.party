@@ -1,0 +1,20 @@
+domain: gigazine.net
+name: 'GIGAZINE'
+status: aprobado
+kind: digital
+country: JP
+language: ja
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como sitio de noticias japonés con web oficial en gigazine.net.'
+  - 'Sin resultados en verificadores externos; no hay confirmación independiente de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gigazine.net' }
+  - { label: 'Página principal', url: 'https://gigazine.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gigazine.net/news/about/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Gigazine' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q11201065' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gigazine.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

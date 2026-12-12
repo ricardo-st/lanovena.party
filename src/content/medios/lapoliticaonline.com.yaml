@@ -1,0 +1,17 @@
+domain: lapoliticaonline.com
+name: 'La Política Online'
+status: aprobado
+kind: digital
+country: AR
+language: es
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico digital con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lapoliticaonline.com:443/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q47499633' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lapoliticaonline.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

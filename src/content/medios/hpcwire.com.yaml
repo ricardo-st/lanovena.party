@@ -1,0 +1,17 @@
+domain: hpcwire.com
+name: 'HPCwire'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Medio establecido desde 1992, reconocido en Wikidata como sitio de noticias de HPC.'
+  - 'Sin alertas en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hpcwire.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q120116805' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hpcwire.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

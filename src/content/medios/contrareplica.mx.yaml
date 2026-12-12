@@ -1,0 +1,17 @@
+domain: contrareplica.mx
+name: 'ContraRéplica'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa que valide el medio; el contenido parece agregado de notas de prensa oficiales.'
+  - 'Propietario no identificado y sin registro RDAP accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.contrareplica.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.contrareplica.mx/quienessomos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22contrareplica.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "urbanbeatcontenidos.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que se presenta como una revista digital de contenidos culturales (artes escénicas, música). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata) que respalde su existencia ni su identidad editorial. El aviso legal (E2) no revela propietario ni equipo redactor identificable. No aparece en verificadores (E3), pero la ausencia de resultados no avala fiabilidad. Sin propietario identificado, sin prueba externa y con un perfil que podría encajar en un blog o sitio de nicho sin criterio editorial sólido, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://urbanbeatcontenidos.es/",
+      "own": true,
+      "text": "título: Urban Beat | Urban Beat Contenidos; og:site_name: Urban Beat Contenidos; descripción: Urban Beat Contenidos La Revista de la Nueva Generación Beat Últimas Noticias Artes Escénicas Ainhoa Amestoy recupera el infierno existencialista de Sartre en ‘A puerta cerrada’ Posted on18 de noviembre de 202618 de noviembre de 2026 0 La condena más inquietante no siempre necesita castigos físicos. Jean-Paul Sartre imaginó un infierno donde la convivencia obliga […]"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://urbanbeatcontenidos.es/aviso-legal-y-politica-de-privacidad/?utm_source=chatgpt.com",
+      "own": true,
+      "text": "Ir al contenido Usamos cookies para brindarte la mejor experiencia en esta web. Al hacer clic en \"Aceptar todo\", acepta el uso de TODAS las cookies. Para más información visita nuestra Política de Cookies Aceptar todo Manage consent Cerrar Privacy Overview This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. We also use third-party cookies that help us analyze and understand how you use this website. These cookies will be stored in your browser only with your consent. You also have the option to opt-out of these cookies. But opting out of some of these cookies may affect your browsing ex…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22urbanbeatcontenidos.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Nadya Tolokónnikova, entre la coerción política y la libertad creadora"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

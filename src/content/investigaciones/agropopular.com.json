@@ -1,0 +1,44 @@
+{
+  "domain": "agropopular.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "E2 indica que Agropopular es un programa de radio emitido en COPE, una cadena conocida y verificable. E3 muestra una web con secciones editoriales organizadas y contenido propio (historia, crónicas, consultorías). Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata) que confirme la identidad del medio, y los verificadores (E4) no arrojaron resultados ni positivos ni negativos. El propietario exacto no consta en las pruebas; solo se menciona al presentador César Lumbreras. La asociación con COPE es un indicio sólido pero proviene del propio medio (E2), lo cual no basta para aprobar según las reglas. Al faltar prueba externa confirmatoria, el veredicto prudente es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/agropopular.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-07-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.agropopular.com/",
+      "own": true,
+      "text": "título: Agropopular con César Lumbreras - agropopular.com; og:site_name: agropopular.com; descripción: Programa de radio Agropopular, todos los sábados de 8:30 a 10 en COPE informamos a los agricultores y ganaderos, acercamos “las cosas del campo” a la ciudades y todo ello de forma amena."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.agropopular.com/aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram X Inicio Secciones A la Salud por la Alimentación Crónica de Bruselas Comentario de Mercados Consultorio PAC Consultorio Jurídico Despoblación Fotografías Oyentes Los Viajes de Agropopular Historia Previsión del Tiempo Noticias Agricultura Consumo/Alimentación Desarrollo rural Ganadería Política Agraria Común · PAC Insumos Internacional Maquinaria Medio Ambiente/Agua Normativa Opinión Resumen de Prensa Sanidad Animal/Vegetal Unión Europea Otros Agropopular La historia de AGROPOPULAR Videos Audios Audios Agropopular Entrevista Destacada Contacto Web Ligera Buscar 4.7 C Madrid sábado, 12 diciembre , 2026 Facebook Instagram X Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Aviso Legal Recuperar contra…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22agropopular.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La nueva planificación de las cuencas hidrográficas y el aplazamientode la Cumbre Europea guiarán la próxima emisión de AGROPOPULAR"
+    }
+  ],
+  "failures": []
+}

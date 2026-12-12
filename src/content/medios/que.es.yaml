@@ -1,0 +1,19 @@
+domain: que.es
+name: 'Qué!'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Vocento'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico diario digital español con propietario Vocento.'
+  - 'Los verificadores no señalan al medio por desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.que.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Qu%C3%A9!' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3312268' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22que.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

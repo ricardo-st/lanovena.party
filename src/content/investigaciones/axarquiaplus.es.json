@@ -1,0 +1,39 @@
+{
+  "domain": "axarquiaplus.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "AxarquíaPlus es un medio digital local de la comarca de la Axarquía (Málaga). El aviso legal (E2) muestra un correo genérico y un número de teléfono, pero no identifica propietario ni empresa editora. Los firmantes son genéricos («por redaccion»). No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad o identidad editorial (E3 sin resultados). Al faltar propietario identificado y prueba externa, y con indicios de posible contenido generado con IA (titulares genéricos, firma «redaccion»), el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.axarquiaplus.es/",
+      "own": true,
+      "text": "título: AxarquiaPlus – Noticias Vélez-Málaga y Comarca Axarquía en Málaga - AxarquíaPlus; og:site_name: AxarquíaPlus; descripción: Sigue la actualidad de la comarca Axarquía y sus eventos recientes con AxarquiaPlus – Noticias Vélez-Málaga y Comarca."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.axarquiaplus.es/",
+      "own": true,
+      "text": "AxarquíaPlus: Noticias de Vélez-Málaga, Axarquía y provincia de Málaga [email protected] 624 102 253 AxarquíaPlus TV Radio Moscatel Buscar [email protected] 624 102 253 AxarquíaPlus TV Radio Moscatel Inicio Lo + visto 24h Por territorios Axarquía Vélez-Málaga Torre del Mar Torrox Rincón de la Victoria Nerja Magazine Deportes Destino Costa del Sol Axarquía Curiosidades Buscar Buscar Buscar Inicio Lo + visto 24h Por territorios Axarquía Vélez-Málaga Torre del Mar Torrox Rincón de la Victoria Nerja Magazine Deportes Destino Costa del Sol Axarquía Curiosidades El Ayuntamiento de Rincón de la Victoria adjudica por 221.000 euros la renovación del césped artificial del campo de fútbol de La Cala del Moral por redaccion 11 de diciembre de 2026 El Ayuntamiento de Rincón de la Victoria renovará el c…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22axarquiaplus.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Europa pacta un fuerte 'hachazo' fiscal al tabaco y grava por primera vez los vapeadores y las bolsas de nicotina"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

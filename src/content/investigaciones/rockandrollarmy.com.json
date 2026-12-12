@@ -1,0 +1,44 @@
+{
+  "domain": "rockandrollarmy.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 y E3 muestran que se trata de una revista digital de rock con actividad editorial continuada desde 2004 (E1 confirma el registro del dominio en esa fecha), con secciones diferenciadas (magazine, crónicas, entrevistas, discos). Sin embargo, no se dispone de ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su identidad ni fiabilidad. La ausencia de resultados en verificadores (E4) no es concluyente. Al no cumplirse la regla de necesitar al menos una prueba externa para aprobar, y siendo un medio especializado sin señales negativas claras, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rockandrollarmy.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-05-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.rockandrollarmy.com/magazine/",
+      "own": true,
+      "text": "título: Inicio - Rock and Roll Army; og:site_name: Rock and Roll Army; descripción: Revista digital de rock en español publicada a diario desde 2004: noticias, entrevistas, reseñas de discos y conciertos de rock, punk, metal, hardcore y garage."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.rockandrollarmy.com/magazine/politica-de-cookies/",
+      "own": true,
+      "text": "Inicio Magazine Breves Entrevistas Cronicas Discos Libros Cine/TV Buscar viernes, diciembre 11, 2026 Editorial Contacto Sign in ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña Forgot your password? Get help Password recovery Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Rock and Roll Army --\u003e Inicio Magazine Magazine Slash apoya la salud mental y la prevención del suicidio con… Magazine La última interpretación de ‘Mama, I’m Coming Home’ de Ozzy Osbourne… Magazine Mastodon lanzan single con versión de ‘Supernaut’ de Black Sabbath Magazine Discos que no existen: ‘The Band Rolls On…’ de The Quireboys Cine y Televisión Nick Cave celebra el 40º aniversario de ‘Your Funeral… My Trial’… Breves Breves LYNYRD SKYNYRD añade…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rockandrollarmy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LYNYRD SKYNYRD añaden Madrid a su gira europea de verano 2027"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: binance.com
+name: 'Binance'
+status: aprobado
+kind: empresa
+language: en
+owner: 'Binance'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Web oficial de la empresa Binance, reconocida mundialmente como plataforma de criptomonedas.'
+  - 'Las verificaciones encontradas alertan sobre sitios falsos que suplantan a Binance, no sobre el propio medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/binance.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22binance.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

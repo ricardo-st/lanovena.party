@@ -1,0 +1,19 @@
+domain: elperiodicodearagon.com
+name: 'El Periódico de Aragón'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico español con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodicodearagon.com' }
+  - { label: 'Página principal', url: 'https://www.elperiodicodearagon.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elperiodicodearagon.com/zaragoza/2026/12/11/bar-copas-jorge-lorenzo-visitado-dv-137382578.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2735252' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodicodearagon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

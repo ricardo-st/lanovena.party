@@ -1,0 +1,46 @@
+{
+  "domain": "elperiodico.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe El Periódico como un periódico español fundado en 1978, propiedad de Prensa Ibérica, con web oficial en elperiodico.com, lo que confirma su identidad como medio establecido. La página principal (E2) muestra una cabecera coherente con un diario generalista de Catalunya y España. Los titulares captados (E5) son de actualidad convencional sin indicios de desinformación. No se han encontrado señalamientos de verificadores contra este medio; la mención en E4 a EFE Verifica corresponde a otro dominio (.com.do), no a elperiodico.com. Al cumplir los criterios de periódico documentado externamente sin problemas de fiabilidad, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elperiodico.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-05-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elperiodico.com/es/",
+      "own": true,
+      "text": "título: El Periódico - Noticias y última hora de Catalunya, España y el mundo; descripción: Noticias de última hora en torno a la actualidad de Catalunya y España, Barça, deportes, internacional, economía, cultura, sociedad y más"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q35638",
+      "own": false,
+      "text": "El Periódico: periódico español. Es: periódico. Propietario: Prensa Ibérica. País: España. Desde: 1978. Web oficial: https://www.elperiodico.com (el dominio elperiodico.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodico.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "EFE Verifica recibe premio por retratar la desinformación - ElPeriodico.com.do (ElPeriodico.com.do) | Menos bots, misma desinformación: qué ha pasado en el bombardeo de Ucrania contra centros de datos en Rusia | elperiodico.com - Tenemos Noticias (Tenemos Noticias)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La negociación con PP avanza pero Vox sostiene que el acuerdo programático “no está ni siquiera cerca de estar redactado” | Sorteo benévolo para España en la fase de grupos del Mundial: Australia, Argentina y Malaui | España recurre ante la justicia europea el recorte de días de pesca en el Mediterráneo | España, a la cola de la OCDE en el uso de la IA con fines profesionales pese a que el 72% de los adultos la utilizan | Precio de la gasolina y diésel hoy, 11 de diciembre en España: consulta el precio de los carburantes | La portada de EL PERIÓDICO del 12 de diciembre de 2026 | Más de la mitad de los empresarios prevé un deterioro de la economía española en 2027 | El poder económico del azulejo: 79.000 empleos en España"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

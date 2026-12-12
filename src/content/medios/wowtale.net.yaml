@@ -1,0 +1,16 @@
+domain: wowtale.net
+name: 'WOW Tale (와우테일)'
+status: vetado
+kind: blog
+language: ko
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados; sin verificaciones externas.'
+  - 'Titular en inglés sugiere contenido agregado o reproducido de otra fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/wowtale.net' }
+  - { label: 'Página principal', url: 'https://wowtale.net/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22wowtale.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

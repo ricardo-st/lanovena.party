@@ -1,0 +1,44 @@
+{
+  "domain": "lancelotdigital.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica propietario (Corporación Lanzaroteña de Medios, S.L., CIF B35900026) y domicilio en Arrecife, con datos de contacto verificables. La cabecera (E2) describe un medio informativo local de Lanzarote y Canarias. Sin embargo, no hay prueba externa que confirme su condición de medio: no consta entrada en Wikipedia ni Wikidata, y los verificadores (E4) no arrojaron resultados. El registro del dominio es de 2010 (E1), lo cual aporta antigüedad pero no valida por sí solo la fiabilidad editorial. Al faltar prueba externa independiente, no puedo aprobarlo sin más; se requiere revisión adicional.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lancelotdigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-06-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lancelotdigital.com/",
+      "own": true,
+      "text": "título: Inicio - Lancelot Digital | Noticias de Lanzarote y Canarias; og:site_name: Lancelot Digital | Noticias de Lanzarote y Canarias; descripción: Actualidad informativa de Lanzarote y Canarias. Política, sucesos, deportes, cultura y opinión. Todas las noticias de hoy en Lancelot Digital"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lancelotdigital.com/aviso-legal",
+      "own": true,
+      "text": "Sábado, 12 Diciembre 2026 Inicio Lanzarote Cultura Turismo Gastronomía Empleo Motor Municipios Noticias de Empresa Necrológicas Otras noticias de interés Blog Agenda Cultural Semanal Sucesos Fuerteventura Canarias Nacional Editorial Trasmallos Artículos Opinión Lancelot Lancelot Televisión Lancelot Radio Periódico Revista Inicio Lanzarote Cultura Turismo Gastronomía Empleo Motor Municipios Noticias de Empresa Necrológicas Otras noticias de interés Blog Agenda Cultural Semanal Sucesos Fuerteventura Canarias Nacional Editorial Trasmallos Artículos Opinión Lancelot Lancelot Televisión Lancelot Radio Periódico Revista PUBLICIDAD PUBLICIDAD Aviso legal Razón Social CORPORACIÓN LANZAROTEÑA DE MEDIOS, SL. CIF B35900026 Domicilio Avda. Mancomunidad, s/n, Arrecife Gran Hotel, Arrecife, CP 35500, La…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lancelotdigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Emprender en Canarias sin ceder capital: lo que deben saber las startups sobre ENISA"
+    }
+  ],
+  "failures": []
+}

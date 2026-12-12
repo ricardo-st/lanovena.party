@@ -1,0 +1,46 @@
+{
+  "domain": "elcatalan.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 identifican al medio como un blog digital propiedad de Ediciones Hildy S.L, con línea editorial claramente sesgada hacia la 'Cataluña real' (derecha soberanista española). No hay entrada en Wikipedia ni Wikidata sobre este medio (E3 solo describe la lengua catalana, no el diario). E5 muestra titulares conspirativos ('golpe de Estado') sin contexto verificable. La ausencia de resultados en verificadores (E4) no es concluyente por sí sola, pero combinada con la falta de presencia en enciclopedias y el tono del contenido, sugiere un medio de nicho sin criterio editorial sólido. Sin prueba externa que respalde su fiabilidad, se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elcatalan.es/",
+      "own": true,
+      "text": "título: El diario de la Cataluña real | El Catalán; og:site_name: El Catalán; descripción: El diario digital que pretende dar voz a la Cataluña real, la que es ignorada y despreciada por los medios de comunicación de la Generalitat."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elcatalan.es/aviso-legal",
+      "own": true,
+      "text": "El Catalán Política Sociedad TV3 Medios Opinión Deportes Cultura Vida Hablemos de futuro Donar Suscríbete No hay resultados Ver todos los resultados El Catalán Política Sociedad TV3 Medios Opinión Deportes Cultura Vida Hablemos de futuro Donar Suscríbete No hay resultados Ver todos los resultados DONAR No hay resultados Ver todos los resultados El Catalán Aviso legal Aviso legal El blog elCatalán.es (www.elcatalan.es) es propiedad de Ediciones Hildy S.L (CIF B66955949). Correo electrónico: elcatalandigital.es@gmail.com El usuario del blog (cualquier persona que acceda, navegue o participe en los servicios o actividades ofrecidos en Ediciones Hildy S.L) se compromete a utilizar la página web y sus contenidos de acuerdo a lo establecido en la legislación vigente y en este Aviso legal, así co…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Idioma_catal%C3%A1n",
+      "own": false,
+      "text": "Idioma catalán. lengua romance. El catalán es una lengua romance pluricéntrica hablada por unos diez millones de personas, incluyendo hablantes no nativos, en Cataluña, las Islas Baleares, Andorra, la Franja de Aragón, el Rosellón y la ciudad sarda de Alguer, así como en la Comunidad Valenciana y la comarca murciana de El Carche, donde recibe el nombre de valenciano. También es hablado por algunas pequeñas comunidades en otras partes del mundo."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcatalan.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Desactivar un sofisticado golpe de Estado, objetivo principal | Desactivar un sofisticado golpe de Estado, objetivo principal"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

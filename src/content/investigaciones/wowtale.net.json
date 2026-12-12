@@ -1,0 +1,39 @@
+{
+  "domain": "wowtale.net",
+  "status": "vetado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio wowtale.net se registró en 2019 (E1) y la página principal se presenta como un sitio coreano sobre startups e inversión (E2), pero no hay página legal ni información de propietario o redacción. No aparece en verificadores (E3), aunque la ausencia de resultados no avala fiabilidad. El titular citado (E4) parece ser contenido agregado o traducido de una fuente inglesa, lo que apunta a un blog o agregador sin criterio editorial identificable. Sin pruebas externas (Wikipedia, Wikidata) que confirmen su existencia como medio legítimo, y sin propietario conocido, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/wowtale.net",
+      "own": false,
+      "text": "Dominio registrado el 2019-04-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://wowtale.net/",
+      "own": true,
+      "text": "título: 와우테일 - 스타트업과 투자자를 이어주는 이야기; og:site_name: 와우테일; descripción: 스타트업과 투자자를 이어주는 이야기"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22wowtale.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Neutral-Atom Quantum Computer Maker Atom Computing Raises $355M Series D"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

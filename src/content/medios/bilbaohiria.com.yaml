@@ -1,0 +1,18 @@
+domain: bilbaohiria.com
+name: 'BilbaoHiria'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El propio medio declara que sus contenidos son asistidos por IA, indicio de granja de contenido automatizado.'
+  - 'Sin propietario, redacción ni verificación externa identificables.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/bilbaohiria.com' }
+  - { label: 'Página principal', url: 'https://bilbaohiria.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://bilbaohiria.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22bilbaohiria.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

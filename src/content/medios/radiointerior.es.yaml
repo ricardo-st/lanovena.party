@@ -1,0 +1,16 @@
+domain: radiointerior.es
+name: 'Radio Interior'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni trayectoria.'
+  - 'Sin página legal ni datos de registro; propietario y redacción desconocidos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.radiointerior.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiointerior.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

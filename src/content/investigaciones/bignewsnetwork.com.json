@@ -1,0 +1,46 @@
+{
+  "domain": "bignewsnetwork.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Big News Network como agencia de noticias internacional con sede en EAU y web oficial confirmada, lo que es una prueba externa. Sin embargo, el contenido visible (E2, E3, E5) revela un agregador masivo: más de 400 categorías, wires de terceros (Accesswire, PR Wire, Merxwire…), titulares generados automáticamente tipo SEO («Is Alphabet the Best Quantum Computing Stock to Buy Before 2027?»). No hay propietario identificado en ninguna prueba externa. Los fact-checkers no se pudieron consultar (HTTP 429), por lo que no se puede confirmar fiabilidad ni detectar problemas. La combinación de agregador automático, falta de redacción identificable y ausencia de verificación externa impide aprobarlo; se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/bignewsnetwork.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-07-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.bignewsnetwork.com/",
+      "own": true,
+      "text": "título: Big News Network.com - Breaking News Around the World, Latest News; descripción: Big News Network.com is a leading provider of news headlines with over 400 distinct categories of latest news"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.bignewsnetwork.com/about-us",
+      "own": true,
+      "text": "Big News Network.com Big News Network ASSOCIATES Big News Network News Agency Midwest Radio Network Mainstream Media BIG NEWS NETWORK.COM About us Contact \u0026 Support Terms \u0026 Conditions Sitemap PRODUCTS \u0026 SERVICES News Releases Newsletter Archive FOLLOW US Facebook Twitter Google+ RSS Feeds Copyright © 1998-2025 Big News Network All rights reserved. ISSN : 2616-6917 Finance Back Business Back Breaking Business News International Business News Personal Finance News Regions Back Asia Business News Europe Business News UK Business News US Business News Markets Back Asia Markets News Financial Markets News Stock Market News World Markets News Commodities News Dow Jones News Emerging Markets News Europe Markets News Fixed Interest News Foreign Exchange News Funds Management News IPOs' News M \u0026 As…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q65068562",
+      "own": false,
+      "text": "Big News Network: international news agency. Es: magacín de actualidad. País: Emiratos Árabes Unidos. Desde: 1998. Web oficial: https://www.bignewsnetwork.com/ (el dominio bignewsnetwork.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Is Alphabet (GOOGL) the Best Quantum Computing Stock to Buy Before 2027?"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

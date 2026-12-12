@@ -1,0 +1,19 @@
+domain: okdiario.com
+name: 'Okdiario'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: D
+reasons:
+  - 'Wikidata lo identifica como periódico digital español con web oficial en okdiario.com.'
+  - 'StopFake señaló una noticia de OkDiario como falsa, lo que genera dudas sobre fiabilidad editorial.'
+  - 'No se pudo acceder a la página legal; propietario y redacción no están claramente identificados.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/okdiario.com' }
+  - { label: 'Página principal', url: 'https://okdiario.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q30901816' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22okdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

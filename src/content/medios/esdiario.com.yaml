@@ -1,0 +1,17 @@
+domain: esdiario.com
+name: 'ESdiario'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: C
+reasons:
+  - 'Wikipedia lo describe como diario digital español, lo que respalda su condición de medio.'
+  - 'No se ha podido consultar verificadores externos ni identificar propietario.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/esdiario.com' }
+  - { label: 'Página principal', url: 'https://www.esdiario.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/ESdiario' }
+vettedAt: 2026-12-12
+vettedBy: modelo

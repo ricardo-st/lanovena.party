@@ -1,0 +1,19 @@
+domain: lancelotdigital.com
+name: 'Lancelot Digital'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Corporación Lanzaroteña de Medios, S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado en aviso legal con datos societarios completos.'
+  - 'Sin verificación externa (Wikipedia, Wikidata, verificadores) que respalde su condición de medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lancelotdigital.com' }
+  - { label: 'Página principal', url: 'https://www.lancelotdigital.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lancelotdigital.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lancelotdigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

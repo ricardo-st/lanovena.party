@@ -1,0 +1,46 @@
+{
+  "domain": "cadenaser.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Cadena SER como emisora de radio y agencia de noticias española, con propiedad de Grupo Prisa y web oficial en cadenaser.com. El aviso legal (E3) confirma que la titular es Sociedad Española de Radiodifusión, S.L.U., filial de PRISA. La prueba externa de Wikidata respalda la identificación del medio como cadena de radio consolidada desde 1924. Los verificadores no pudieron consultarse por un error técnico, pero dado el perfil histórico e institucional del medio y la corroboración externa, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cadenaser.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-07-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cadenaser.com/",
+      "own": true,
+      "text": "título: Cadena SER: noticias, radio online y podcast; descripción: Para saber qué está pasando ahora: escucha Cadena SER en directo, la radio líder en España. Actualidad, deportes, opinión, humor y cultura, no te pierdas la última hora, las emisoras locales cerca de ti y todos los podcasts de tus programas favoritos, cuando quieras."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cadenaser.com/aviso-legal/",
+      "own": true,
+      "text": "Cadena SER Selecciona tu emisora Elige tu emisora Cambiar emisora Ir a la emisora Inicio Deportes Humor Ocio y cultura Opinión Programas Podcasts Newsletter Usuario Cerrar Perfil Desconecta Buscar noticias o podcast Noticias Podcast Buscar Cancelar AVISO LEGAL. CONDICIONES GENERALES. 1. DATOS IDENTIFICATIVOS En cumplimiento con el deber de información recogido en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, a continuación se reflejan los siguientes datos: La empresa titular de este sitio web (en adelante, el “Site”) es la SOCIEDAD ESPAÑOLA DE RADIODIFUSIÓN, S.L.U., con domicilio en C/Gran Vía, 32 - 28013 Madrid, con número de C.I.F: B-28016970, inscrita en el Registro Mercantil de Madrid en el tomo 6592 general, fol…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1025113",
+      "own": false,
+      "text": "Cadena SER: emisora de radio española. Es: emisora de radio, agencia de noticias. Propietario: Grupo Prisa. País: España. Desde: 1924. Web oficial: http://www.cadenaser.com/ (el dominio cadenaser.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Roberto Enríquez, ‘Las amistades peligrosas’: “Si tienes la ocasión de interpretar a Valmont, hay que disfrutarlo” | Fernando Albizu, ‘Goteras’: “Hay que tomárselo todo con mucho humor, porque si no, estás perdido” | El actor Fernando Albizu habla sobre la obra que protagoniza, 'Goteras', que llega a Parla este domingo."
+    }
+  ],
+  "failures": [
+    "fact checks: XML syntax error on line 1: unexpected EOF"
+  ]
+}

@@ -1,0 +1,15 @@
+domain: rswebsols.com
+name: 'RS Web Solutions'
+status: vetado
+kind: blog
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Blog de nicho SEO sin propietario ni redacción identificables; sin verificaciones externas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rswebsols.com' }
+  - { label: 'Página principal', url: 'https://www.rswebsols.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rswebsols.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

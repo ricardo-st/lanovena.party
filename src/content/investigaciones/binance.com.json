@@ -1,0 +1,32 @@
+{
+  "domain": "binance.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Binance es una de las mayores plataformas de criptomonedas del mundo, reconocida globalmente. El dominio binance.com es su web oficial y se registró en 2017 (E1). Las verificaciones encontradas (E2) no señalan a Binance como fuente falsa; por el contrario, hablan de sitios falsos que suplantan su nombre, lo que confirma que la marca legítima es binance.com. Al tratarse de la web oficial de una empresa sobre sus propias noticias, encaja en la categoría 'empresa' como fuente primaria sobre sí misma. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/binance.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-04-01."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22binance.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Dieron de baja y alertan sobre un sitio falso sospechado de captar credenciales de cuentas de la plataforma Binance - Fiscales.gob.ar (Fiscales.gob.ar) | Estafa con el «bono» de Binance: la compensación de US$150 y la «bóveda» de Telegram son falsas - Criptoinforme (Criptoinforme)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "How Many Qubits Would It Take to Break Bitcoin?"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 202"
+  ]
+}

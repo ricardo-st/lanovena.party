@@ -1,0 +1,39 @@
+{
+  "domain": "contrareplica.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "No se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio. El aviso legal (E2) muestra contenido predominantemente de notas de prensa gubernamentales mexicanas (jefatura de gobierno CDMX, dependencias federales), lo cual es característico de un agregador o granja de contenido SEO. No hay propietario identificado y no existe registro RDAP. Sin ninguna validación externa y con indicios de agregación, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.contrareplica.mx/",
+      "own": true,
+      "text": "título: ContraRéplica - Periodismo de investigación; og:site_name: ContraRéplica; descripción: Periodismo de investigación - Las Noticias más importantes de México al minuto"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.contrareplica.mx/quienessomos",
+      "own": true,
+      "text": "viernes 11 de diciembre de 2026 Llama Clara Brugada a la población evitar quema de pirotecnia en las fiestas decembrinas Invita la Autoridad del Centro Histórico a celebrar la Navidad Invita Sedema a disfrutar del Festival Medieval “Navidad Encantada Yule” en el Bosque de San Juan de Aragón En la Ciudad de México la esperanza tiene domicilio, afirma Clara Brugada al entregar 58 viviendas de reconstrucción Cultura comunitaria de PILARES cierra sus actividades con presentación del Cascanueces Comunitario en Bellas Artes SEMOVI invita al Paseo nocturno Navideño “Muévete en Bici” este 19 de diciembre SEP elimina estereotipos de género en uniformes escolares de bachillerato Se activa Alerta Amarilla por pronóstico de temperaturas bajas en cuatro alcaldías Hijo de integrante de Los Tucanes de Ti…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22contrareplica.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Alertan por fraude del falso “Bono Mujer Bienestar” que usa el nombre de Claudia Sheinbaum - ContraRéplica (ContraRéplica) | Develan gran estafa judicial y notarial - ContraRéplica (ContraRéplica)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alejandro González Iñárritu lleva a Madrid Carne y arena, experiencia inmersiva sobre la migración"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

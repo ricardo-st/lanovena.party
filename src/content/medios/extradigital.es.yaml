@@ -1,0 +1,14 @@
+domain: extradigital.es
+name: 'Extradigital'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin acceso a la web ni datos registrales; no se puede identificar propietario ni redacción.'
+  - 'Sin presencia en verificadores, pero tampoco en Wikipedia o Wikidata.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22extradigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

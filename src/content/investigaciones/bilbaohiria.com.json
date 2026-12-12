@@ -1,0 +1,44 @@
+{
+  "domain": "bilbaohiria.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "E3 revela que BilbaoHiria admite explícitamente que sus artículos se redactan con asistencia de inteligencia artificial, lo que encaja directamente en el criterio de vetado por 'granja de contenido, SEO o agregador escrito con IA'. No hay propietario ni redacción identificados (solo E2 y E3 del propio medio). No existe evidencia externa como Wikipedia o Wikidata (E4 no arroja resultados en verificadores). La combinación de contenido generado por IA sin identidad editorial clara es suficiente para el veto.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/bilbaohiria.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-12-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://bilbaohiria.com/",
+      "own": true,
+      "text": "título: BilbaoHiria - Noticias de Bilbao y Bizkaia hoy; og:site_name: BilbaoHiria - Noticias de Bilbao y Bizkaia hoy; descripción: Toda la actualidad de Bilbao y Bizkaia: noticias locales, deporte, cultura y sociedad, actualizadas cada día desde 2012."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://bilbaohiria.com/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido Es noticia: BlackRock Athletic Club Audiencia Nacional Andoni Iraola Getxo Begoña Gómez Alberto Núñez Feijóo Alberto Núñez Feijóo deusto Alberto Núñez Feijóo Adif Abu Dabi Christian Imga Alberto Núñez Feijóo Felipe González Menú BILBAO BIZKAIA EUSKAL HERRIA DEPORTES ACTUALIDAD Menú BILBAO BIZKAIA EUSKAL HERRIA DEPORTES ACTUALIDAD BilbaoHiria, medio de actualidad de Bilbao y Bizkaia desde 2012 Contenidos asistidos por IA Los artículos de BilbaoHiria se redactan con la asistencia de motores de inteligencia artificial. El equipo editorial supervisa y valida todos los contenidos de forma exhaustiva. Supervisión editorial humana De acuerdo con las recomendaciones del Código Deontológico del Colegio de Periodistas del País Vasco, BilbaoHiria garantiza la supervisión periodíst…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22bilbaohiria.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Así puede Sánchez acabar ante Pedraz y la UCO de Balas si deja la Moncloa sin aforamiento"
+    }
+  ],
+  "failures": []
+}

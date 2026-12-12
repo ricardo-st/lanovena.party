@@ -1,0 +1,19 @@
+domain: infinita.cl
+name: 'Radio Infinita'
+status: aprobado
+kind: radio
+country: CL
+language: es
+owner: 'Mega Media (holding Bethia)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata la identifican como estación de radio chilena con web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.infinita.cl/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Radio_Infinita' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6096386' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22infinita.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

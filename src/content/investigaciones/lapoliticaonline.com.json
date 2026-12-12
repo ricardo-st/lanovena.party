@@ -1,0 +1,46 @@
+{
+  "domain": "lapoliticaonline.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe La Política Online como un periódico digital fundado en Buenos Aires desde 2005, con la web oficial en este dominio, lo que satisface el criterio de aprobación externa. El contenido visible (E1, E2, E5) es coherente con un medio político-económico argentino con sesgo centroderecha. No se hallaron señalamientos en verificadores (E4), aunque la ausencia de resultados no prueba fiabilidad por sí sola. Se desconoce el propietario exacto. Pesa más la identificación en Wikidata como periódico; veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lapoliticaonline.com:443/",
+      "own": true,
+      "text": "título: La Pol�tica Online; descripción: LPO el sitio de informaci�n pol�tica y econ�mica l�der de la Argentina. Primicias, an�lisis y la m�s completa cobertura de la regi�n."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lapoliticaonline.com:443/provincia/rebelion-de-churreros-en-pinamar-contra-el-intendente-pro-por-las-ventas-sin-nosotros-no-hay-churros/",
+      "own": true,
+      "text": "ass=\"noticia-ar ar\"\u003e WhatsApp Facebook 0 X 2 Telegram LinkedIn Agrandar/Reducir Letra Aumentar letra Reducir letra Print Compartir por mail Más LPO (La Plata) 04/12/2026 Los churreros de Pinamar están en pie de guerra contra el intendente de esa ciudad, Juan Ibarguren (PRO), que en los últimos días licitó por sectores la venta ambulante de esa tradicional delicia playera y abrió la puerta a la tercerización. La avanzada licitatoria ya había generado controversias con los empresarios del rubro pero el conflicto terminó por estallar con la creación de un listado de churrerías para abastecer a quienes ganen la venta en el frente marítimo. Ante eso, las únicas tres churrerías habilitadas de Pinamar (Churros El Topo, La Primera Churros y Punto Churro) salieron en bloque a cruzar al intendente.…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q47499633",
+      "own": false,
+      "text": "La Política Online: periódico digital fundado en Buenos Aires. Es: periódico, sitio web, periódico en línea. Desde: 2005. Web oficial: http://www.lapoliticaonline.com (el dominio lapoliticaonline.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lapoliticaonline.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Casación rechazó readmitir a las querellas y la causa Libra sigue cerrada | Máximo analiza ser candidato a gobernador, pero también empuja a Wado y Mayra"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.verisign.com/com/v1/domain/lapoliticaonline.com\": read tcp 192.168.8.11:43446-\u003e192.81.185.30:443: read: connection reset by peer"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "domain": "gigazine.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia en (E4) y Wikidata (E5) confirman que GIGAZINE es un sitio web de noticias tecnológicas japonés, activo desde 2000, con dominio oficial gigazine.net. La prueba E1 (registro RDAP del año 2000) corrobora la antigüedad. Sin embargo, no hay verificadores externos que lo avalen ni resultados en chequeadores (E6), y el propietario no está identificado con claridad en las pruebas disponibles: E3 muestra una página de donaciones pero no revela empresa editora ni responsable concreto. Al cumplirse la regla de que Wikipedia/Wikidata lo describen como sitio de noticias con web oficial en este dominio y no hay señalamiento de verificadores, se aprueba, aunque la falta de propietario identificado resta confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gigazine.net",
+      "own": false,
+      "text": "Dominio registrado el 2000-03-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gigazine.net/",
+      "own": true,
+      "text": "título: GIGAZINE（ギガジン）; og:site_name: GIGAZINE; descripción: 日々のあらゆるシーンで役立つ情報を提供するIT系ニュースサイト。毎日更新中。"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gigazine.net/news/about/",
+      "own": true,
+      "text": "GIGAZINE シークレットクラブ ログイン GIGAZINE シークレットクラブって何？ ▼サーバー運営を助ける支援をお願いします ▲サーバー運営を助ける支援をお願いします 毎月 825円(税込) 900円 (うち手数料33円) 300円 (うち手数料11円) `, url: \"https://donate.stripe.com/fZe4io1XSbOo0yk9AB\" }, { text: ` 600円 (うち手数料22円) `, url: \"https://donate.stripe.com/00g4io6e8bOo1CoeV9\" }, { text: ` 900円 (うち手数料33円) `, url: \"https://donate.stripe.com/5kA5msbys6u42Gs14k\" }, { text: ` 1500円 (うち手数料54円) `, url: \"https://donate.stripe.com/14k4io7ic6u46WI147\" }, { text: ` 3000円 (うち手数料108円) `, url: \"https://donate.stripe.com/28o6qweKE9GgftedQV\" }, { text: ` 5000円 (うち手数料180円) `, url: \"https://donate.stripe.com/bIY4ioauo7y8ch24gm\" }, { text: ` 1万円 (うち手数料360円) `, url: \"https://donate.stripe.com/cN25ms1XSf0AfteeV1\" }, { text: ` テスト (うち手数料XX円) `, url: \"https://donate.stripe.com/test_7sIaIy7n5arT90c7st\" } ]; const slid…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Gigazine",
+      "own": false,
+      "text": "Gigazine. Japanese news website. Gigazine is a Japanese tech news website published in blog format that launched on April 1, 2000. It covers technology, science, internet culture, anime, food, and product reviews, and also runs translations of articles from foreign websites. The name is a portmanteau of \"giga\" and \"magazine\", coined to suggest a gigabyte-class site as an online magazine."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11201065",
+      "own": false,
+      "text": "GIGAZINE: Japanese news website. Es: sitio web. País: Japón. Desde: 2000. Web oficial: https://gigazine.net/ (el dominio gigazine.net)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gigazine.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "A compact yet high-performance agent-enabled AI model, 'ZAYA1.5-8B-Diffusion,' has been released."
+    }
+  ],
+  "failures": []
+}

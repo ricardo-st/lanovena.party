@@ -1,0 +1,19 @@
+domain: radiobanda.com
+name: 'radiobanda.com'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Contenido temático coherente sobre música bandística y conciertos, sin señales de granja de contenido.'
+  - 'No se identifica propietario ni redacción con pruebas externas.'
+  - 'Sin resultados en verificadores, lo que no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/radiobanda.com' }
+  - { label: 'Página principal', url: 'https://www.radiobanda.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.radiobanda.com/secciones/contrapuntolegal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiobanda.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

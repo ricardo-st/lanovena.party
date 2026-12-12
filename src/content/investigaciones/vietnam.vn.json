@@ -1,0 +1,47 @@
+{
+  "domain": "vietnam.vn",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 en Wikidata lo describe como 'Vietnam promotion platform' (plataforma de promoción), no como periódico, agencia o revista. La propia descripción (E1) indica que es una plataforma de promoción de Vietnam con noticias oficiales sobre política exterior y turismo, lo que sugiere un portal institucional, pero no hay prueba externa independiente que confirme su carácter oficial ni que identifique a su propietario o entidad editora. No se encontró página legal ni RDAP. Los verificadores no tienen resultados sobre este medio (E4), lo cual no aporta fiabilidad. Sin al menos una prueba externa que lo acredite como medio periodístico reconocido o como fuente oficial gubernamental confirmada, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.vietnam.vn/",
+      "own": true,
+      "text": "título: Vietnam.vn - Nền tảng quảng bá Việt Nam; og:site_name: vietnam.vn; descripción: Vietnam.vn - Nền tảng quảng bá Việt Nam, tin tức chính thức về Việt Nam, chính sách đối ngoại của Đảng và Nhà nước với các nước trong khu vực và trên thế giới. Cung cấp các thông tin chính thức về các hoạt động sự kiện văn hóa, du lịch, thể thao, điểm đến hấp dẫn nhất của Việt Nam."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/.vn",
+      "own": false,
+      "text": ".vn. Top-level Internet domain for Vietnam. .vn is the country code top-level domain (ccTLD) for Vietnam."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q136802807",
+      "own": false,
+      "text": "Vietnam promotion platform: website. Desde: 2023. Web oficial: https://www.vietnam.vn/ (el dominio vietnam.vn)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vietnam.vn%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Inteligencia artificial en Vietnam: Elegir el nicho de mercado adecuado para mejorar la competitividad."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

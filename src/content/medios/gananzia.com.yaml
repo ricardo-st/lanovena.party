@@ -1,0 +1,19 @@
+domain: gananzia.com
+name: 'Gananzia'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Alianzo Networks, SL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario e identidad editorial declarados en el aviso legal, pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores; la ausencia no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gananzia.com' }
+  - { label: 'Página principal', url: 'https://gananzia.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gananzia.com/legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gananzia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

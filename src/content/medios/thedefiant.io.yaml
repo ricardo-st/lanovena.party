@@ -1,0 +1,14 @@
+domain: thedefiant.io
+name: 'The Defiant'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores con resultados) que confirme identidad ni propietario del medio.'
+  - 'Home page inaccesible (HTTP 403) y RDAP no disponible (404); no se puede verificar la existencia real del medio.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22thedefiant.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

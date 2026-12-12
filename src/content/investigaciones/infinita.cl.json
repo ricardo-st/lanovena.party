@@ -1,0 +1,47 @@
+{
+  "domain": "infinita.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen Radio Infinita como una estación de radio chilena con dominio oficial infinita.cl, perteneciente a Mega Media del holding Bethia, con una trayectoria desde 1977. La propia web (E1) confirma ser Radio Infinita. No hay señalamientos en verificadores (E4). Los titulares consultados (E5) son de contenido corporativo/institucional sin indicios de desinformación. Al tratarse de una emisora de radio descrita por Wikipedia y Wikidata como tal, y sin alertas de verificadores, procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.infinita.cl/",
+      "own": true,
+      "text": "título: Infinita; og:site_name: Radio Infinita"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Radio_Infinita",
+      "own": false,
+      "text": "Radio Infinita. estación de radio chilena. Radio Infinita es una estación radial chilena ubicada en el 100.1 MHz del dial FM en Santiago de Chile, que inició sus transmisiones el 7 de septiembre de 1977. Actualmente pertenece a Mega Media, parte del holding Bethia. Cuenta con una red de 13 emisoras a lo largo de Chile."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6096386",
+      "own": false,
+      "text": "Radio Infinita: estación de radio chilena. Es: emisora de radio. País: Chile. Desde: 1977. Web oficial: https://www.infinita.cl (el dominio infinita.cl)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infinita.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "“Va a atacar un dolor”: Vicepresidente ejecutivo de Corfo destaca Ley de Impulso a las Startups"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

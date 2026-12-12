@@ -1,0 +1,17 @@
+domain: labandera.es
+name: 'La Bandera'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: cen-der
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; el aviso legal no aporta datos verificables.'
+  - 'Maldita.es aparece vinculado a una verificación en el ecosistema del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://labandera.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://labandera.es/mc-reclama-el-hospital-naval-para-cartagena-en-2027-y-exige-cerrar-el-centro-de-acogida-de-ilegales-para-abrir-una-residencia-de-mayores/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22labandera.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

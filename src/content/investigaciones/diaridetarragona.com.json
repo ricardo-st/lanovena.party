@@ -1,0 +1,58 @@
+{
+  "domain": "diaridetarragona.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Diari de Tarragona como un periódico español con sede en Tarragona, fundado en 1939, y confirman diaridetarragona.com como su web oficial. El aviso legal (E3) identifica a la empresa titular: Promotora Mediterránea de Informaciones y Comunicaciones S.A., con NIF y domicilio social en Tarragona. Los verificadores no muestran señalamientos negativos (E6). La combinación de prueba externa (Wikipedia/Wikidata) describiéndolo como periódico, propietario identificado y ausencia de problemas con verificadores cumple los criterios para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diaridetarragona.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-05-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diaridetarragona.com/",
+      "own": true,
+      "text": "título: Diari de Tarragona | Líder en noticias de Tarragona, Reus, Costa Daurada y Terres de l'Ebre; og:site_name: Diari de Tarragona; descripción: Última hora de Tarragona, Reus, Costa Daurada, Camp de Tarragona y Terres de l'Ebre. Noticias locales, sucesos, política, deportes, economía, cultura y toda la actualidad - Diaridetarragona.com"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diaridetarragona.com/aviso-legal.html",
+      "own": true,
+      "text": "Newsletter Suscribir TARRAGONA REUS COSTA nàstic SUCESOS GASTRONOMÍA economía Buscar Secciones Abrir Tarragona Catalunya Opinión Reus España Editorial Costa Internacional Ítaca Camp Cultura La Tribuna Ebre Sociedad La Plumilla Sucesos Hacienda La Mirada Gastronomía Economía Deportes Fotogalerías Napi Pódcast Al Minuto Encuentros* Any Gaudí Canales Abrir Economía y Empresas Especiales/extras Directorio de Empresas Literatura Bona Gent Ocio Turismo Contenidos empresariales Salud Motor Patrocinado Servicios Abrir Venta de Entradas El Tiempo Estat de la Pluja Estat de les platges Estat de la sequera El tráfico Whatsapp Horóscopo Precio Carburantes Suscripciones E-Paper KIOSKO y MÁS Venta de Entradas última hora España lleva a la Justicia europea el recorte de casi 3.000 días de pesca a la flot…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diari_de_Tarragona",
+      "own": false,
+      "text": "Diari de Tarragona. periódico español. El Diari de Tarragona es un periódico español editado en Tarragona. Fue fundado en 1939 como Diario Español, pocas semanas antes del final de la Guerra civil española. Actualmente es editado en castellano, si bien cuenta con algunos artículos en catalán. Se distribuye en la provincia de Tarragona, con una cobertura informativa de ámbito local y comarcal."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q12162686",
+      "own": false,
+      "text": "Diari de Tarragona: periódico español. Es: periódico. Desde: 1808. Web oficial: http://www.diaridetarragona.com/ (el dominio diaridetarragona.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diaridetarragona.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PSOE (134-143) ganaría el 29-N por delante del PP (98-106) y Vox (57-65), que no sumarían mayoría absoluta | El CIS le da al PSC en Tarragona el triunfo en las elecciones con hasta cuatro de los seis diputados"
+    }
+  ],
+  "failures": []
+}

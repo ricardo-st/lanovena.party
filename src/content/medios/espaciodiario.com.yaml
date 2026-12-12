@@ -1,0 +1,15 @@
+domain: espaciodiario.com
+name: 'Espacio Diario'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio muy reciente cuyo contenido replica comunicados institucionales, indicio de agregador o granja de contenido.'
+  - 'Sin verificaciones externas ni prueba de identidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/espaciodiario.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22espaciodiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

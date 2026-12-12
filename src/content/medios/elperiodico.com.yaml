@@ -1,0 +1,19 @@
+domain: elperiodico.com
+name: 'El Periódico'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Prensa Ibérica'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico español con propietario conocido (Prensa Ibérica) y web oficial coincidente.'
+  - 'Contenido editorial coherente con un diario generalista de referencia en Catalunya.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodico.com' }
+  - { label: 'Página principal', url: 'https://www.elperiodico.com/es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q35638' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodico.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

@@ -1,0 +1,51 @@
+{
+  "domain": "elperiodicodearagon.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Periódico de Aragón como un periódico español con sede en España desde 1990 y señala el dominio elperiodicodearagon.com como su web oficial, lo cual cumple la regla de aprobación por descripción externa. La página principal (E2) y el aviso legal (E3) muestran una estructura editorial completa con secciones, periodistas firmados y cobertura regional detallada. No hay resultados negativos en verificadores (E5). El registro del dominio es antiguo (E1, año 2000), coherente con la fundación en 1990 según Wikidata. No consta propietario explícito en las pruebas disponibles.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elperiodicodearagon.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-01-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elperiodicodearagon.com/",
+      "own": true,
+      "text": "título: El Periódico de Aragón. Noticias de Aragón, Zaragoza, Huesca y Teruel; descripción: Todas las noticias de Aragón, Zaragoza, Huesca y Teruel. La mejor información local, nacional e internacional con El Periódico de Aragón"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elperiodicodearagon.com/zaragoza/2026/12/11/bar-copas-jorge-lorenzo-visitado-dv-137382578.html",
+      "own": true,
+      "text": "Saltar al contenido principal Saltar al pie de página Secciones Aragón Aragón Zaragoza Huesca Teruel Comarcas Municipios Integración Real Zaragoza Real Zaragoza Calendario Plantilla Resultados Deportes Deportes Real Zaragoza SD Huesca Fútbol Casademont Zaragoza Baloncesto MotoGP Resultados Más noticias Más noticias España Internacional Sociedad Tendencias 21 Medio Ambiente Educar es todo Estudiante Espacio 3 Especiales Economía Economía Activos Finanzas personales Comunicación empresarial Opinión Opinión Juan Bolea Daniel Gascón Ricardo Barceló Javier Fernández Sucesos Cultura Cultura abril Cine Televisión Crónicas Ocio Ocio Cine Televisión Agenda Planes Gastronomía Vida y estilo Vida y estilo Salud Tecnología Moda Gente Decoración Buzzeando Mascotas Neomotor Compramejor Buscando respuesta…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2735252",
+      "own": false,
+      "text": "El Periódico de Aragón: periódico español. Es: periódico. País: España. Desde: 1990. Web oficial: http://www.elperiodicodearagon.com/ (el dominio elperiodicodearagon.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodicodearagon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Llegan las peleas clandestinas de peces exóticos a España: 12 investigados en un local de Barcelona | Vídeo | Doblete del exzaragocista Samed Bazdar ante el Ajax | Las obras del Huerva ya tienen nueva fecha de finalización | Llegan las peleas clandestinas de peces exóticos a España: 12 investigados en un local de Barcelona | Vídeo | Doblete del exzaragocista Samed Bazdar ante el Ajax | Las obras del Huerva ya tienen nueva fecha de finalización"
+    }
+  ],
+  "failures": []
+}

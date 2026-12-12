@@ -1,0 +1,18 @@
+domain: ancashnoticias.com
+name: 'Ancash Noticias'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El aviso legal no identifica propietario ni redacción.'
+  - 'Sin resultados en verificadores ni fuentes externas de corroboración.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ancashnoticias.com' }
+  - { label: 'Página principal', url: 'https://ancashnoticias.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://ancashnoticias.com/2026/12/10/ancash-sentencian-a-11-anos-de-prision-a-hombre-por-tenencia-ilegal-de-municiones-y-trafico-de-drogas/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ancashnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

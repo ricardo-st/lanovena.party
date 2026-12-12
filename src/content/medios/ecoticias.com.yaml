@@ -1,0 +1,19 @@
+domain: ecoticias.com
+name: 'ECOticias.com'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'AZOR PARTNERS SL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado en aviso legal (AZOR PARTNERS SL) y dominio registrado desde 2004.'
+  - 'Sin prueba externa (Wikipedia, Wikidata) que confirme la trayectoria del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ecoticias.com' }
+  - { label: 'Página principal', url: 'https://www.ecoticias.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ecoticias.com/p/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ecoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

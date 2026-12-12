@@ -1,0 +1,18 @@
+domain: gov.kz
+name: 'GOV.KZ'
+status: revisar
+kind: oficial
+country: KZ
+language: kk
+owner: 'Gobierno de Kazajistán'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Portal oficial del gobierno de Kazajistán según su propia descripción.'
+  - 'Sin resultados en verificadores externos ni en Wikidata/RDAP para confirmar identidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.gov.kz/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.gov.kz/article/19305?lang=kk' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gov.kz%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

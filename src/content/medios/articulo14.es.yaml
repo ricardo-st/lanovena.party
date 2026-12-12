@@ -1,0 +1,17 @@
+domain: articulo14.es
+name: 'Artículo 14'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Wikidata identifica el dominio como medio digital español (periódico en línea) con web oficial en articulo14.es.'
+  - 'No se ha identificado propietario ni redacción; no hay página legal ni RDAP disponible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.articulo14.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q136410993' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22articulo14.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

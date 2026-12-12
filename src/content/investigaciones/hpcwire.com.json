@@ -1,0 +1,39 @@
+{
+  "domain": "hpcwire.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma en Wikidata que HPCwire es un sitio web de noticias sobre computación de alto rendimiento con dominio oficial hpcwire.com. E1 muestra un registro antiguo (1992), lo que indica trayectoria. No se ha podido acceder a la home page (HTTP 403), por lo que no se puede verificar propietario ni redacción actual. E3 no aporta resultados en verificadores, pero tampoco los señala negativamente. Al ser un medio especializado con más de 30 años de existencia registrado en Wikidata y sin alertas de verificadores, se aprueba con fiabilidad razonable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hpcwire.com",
+      "own": false,
+      "text": "Dominio registrado el 1992-10-19."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q120116805",
+      "own": false,
+      "text": "HPCwire: website focused on high-performance computing news. Es: sitio web. Web oficial: https://www.hpcwire.com (el dominio hpcwire.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hpcwire.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ai2 Introduces Molmo 3 Vision-Language Models for 3D Spatial Reasoning"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

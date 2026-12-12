@@ -1,0 +1,53 @@
+{
+  "domain": "cadena3.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen Cadena 3 como una estación de radio argentina fundada en 1930, con web oficial en cadena3.com. La propia página confirma que es una emisora con radio en vivo (E2). Los verificadores no arrojan resultados negativos (E5), aunque su ausencia no prueba fiabilidad. Según las reglas, un medio descrito por Wikipedia/Wikidata como emisora de radio con web oficial en este dominio se aprueba aunque no conste propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cadena3.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-06-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cadena3.com/",
+      "own": true,
+      "text": "título: Cadena 3 Argentina - Últimas Noticias de Argentina y del Mundo - Radio en Vivo; og:site_name: Cadena 3 Argentina; descripción: Cadena3.com el Portal de Cadena 3 Argentina, Audio en vivo, Ultimas 24 horas de Transmisión, Noticias de Argentina y el mundo. Información actualizada las 24 horas. En Español. ¡Informate ya!"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Cadena_3_Argentina",
+      "own": false,
+      "text": "Cadena 3 Argentina. estación de radio argentina. Cadena 3 es una estación de radio argentina fundada en 1930. Transmite en la Ciudad de Córdoba en AM 700 kHz y FM 100.5 MHz."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5738884",
+      "own": false,
+      "text": "Cadena 3 Argentina: estación de radio argentina. Es: emisora de radio. País: Argentina. Desde: 1930. Web oficial: https://www.cadena3.com/ (el dominio cadena3.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cadena3.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El primer ministro francés Lecornu sortea mociones de censura y mantiene su gobierno en pie"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

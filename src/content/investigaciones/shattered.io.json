@@ -1,0 +1,46 @@
+{
+  "domain": "shattered.io",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "La página de 'About' (E2) vincula el dominio con la investigación SHAttered sobre colisiones SHA-1 de Google Research y CWI Amsterdam, lo que sugiere un origen académico o de seguridad. Sin embargo, el contenido actual (E1, E5) es una mezcla amplia de gaming, cripto, IA, hardware… sin propietario ni redacción claramente identificados. Wikipedia (E3) no tiene entrada sobre este medio; solo desambiguación. No hay resultados en verificadores (E4), pero su ausencia tampoco avala fiabilidad. RDAP falló, así que no se puede confirmar antigüedad del registro. Sin prueba externa que confirme propiedad, equipo editorial o estatus como medio reconocible, y con dudas razonables sobre si se trata de un sitio legítimo o generado con IA para SEO, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://shattered.io/",
+      "own": true,
+      "text": "título: Shattered: Gaming, AI, Security \u0026 PC Hardware News; og:site_name: Shattered; descripción: Shattered covers gaming, esports, AI models, security, privacy, crypto and PC hardware with tested how-to guides, head-to-head comparisons and daily news."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://shattered.io/about/",
+      "own": true,
+      "text": "TERED ☰ Search shattered.io Search Latest news Munich Re Slowly Recovers From Cyberattack, 3 Units Named 9 min ago Samsung Automation Reaches Android 8.0+ Phones, Free 11 min ago iPhone Ultra Leak: 7.8-Inch Fold, $2,399, 0 Confirmed 15 min ago Home Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Contact Language English Deutsch Deutsch (AT) Français Italiano Dansk Svenska Suomi Norsk Português Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Home About shattered.io About shattered.io shattered.io is the home of SHAttered, the r…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Shattered",
+      "own": false,
+      "text": "Shattered. página de desambiguación de Wikimedia. El término inglés shattered puede referirse a:PelículasLa noche de los cristales rotos (1991), una película dirigida por el director alemán Wolfgang Petersen; Butterfly on a Wheel (2007), película canadiense llamada Shattered en Estados Unidos; Shattered Glass (película), una película estadounidense de 2003; Sexting in Suburbia (2012), telefilme estadounidense.CancionesShattered (canción), una canción del grupo británico de música rock The Rolling Stones, compuesta en 1978; Shattered Dreams, una canción del grupo británico Johnny Hates Jazz, escrita por su vocalista Clark Datchler en 1987; Shattered Glass (canción), una canción que la cantante estadounidense Britney Spears comercializó a partir de 2008; oSeriesShattered , una serie de la te…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22shattered.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LLM vs SLM: 5x Cheaper Tokens and When Small Wins"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

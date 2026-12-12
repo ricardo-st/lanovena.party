@@ -1,0 +1,39 @@
+{
+  "domain": "rswebsols.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio rswebsols.com se registró en 2008 (E1), pero eso por sí solo no aporta credibilidad. La página principal se presenta como una biblioteca de recursos con tutoriales, reseñas y contenido sobre tecnología, SEO y marketing (E2), lo que encaja con un blog de nicho o granja de contenido SEO. No hay resultados en verificadores (E3) ni información sobre propietario, redacción ni sede. Los titulares analizados son de carácter divulgativo/SEO (E4). Sin prueba externa que confirme identidad editorial, propietario o cualquier tipo de criterio editorial riguroso, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rswebsols.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-07-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.rswebsols.com/",
+      "own": true,
+      "text": "título: RS Web Solutions (RSWEBSOLS) | Web Resource Library; og:site_name: RS Web Solutions (RSWEBSOLS); descripción: Top tutorials, reviews \u0026 resources on tech, seo, marketing, web design \u0026 open-source tools. Learn the latest web trends with our expert-curated content."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rswebsols.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exploring Amazon Ergo: The Open-Weights AI Model Designed for Programming"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

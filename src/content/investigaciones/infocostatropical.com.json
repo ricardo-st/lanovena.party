@@ -1,0 +1,44 @@
+{
+  "domain": "infocostatropical.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como diario digital local de la Costa Tropical de Granada (E2, E3), con contenido periodístico sobre sucesos, cultura y política provincial. Sin embargo, no consta propietario ni redacción identificada en ninguna prueba externa. No hay entrada en Wikipedia ni Wikidata que lo respalde como medio verificable. Los verificadores no tienen resultados al respecto (E4), pero la ausencia de hallazgos no acredita fiabilidad. El registro del dominio es antiguo (2005, E1), pero eso por sí solo no basta para aprobar. Al faltar pruebas externas que confirmen identidad editorial y falta información sobre el propietario, corresponde marcar 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/infocostatropical.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-07-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://infocostatropical.com/",
+      "own": true,
+      "text": "título: InfoCostaTropical.com - El diario digital de la Costa Tropical de Granada; descripción: Granada. Todo lo que necesitas saber esta aquí. Cada suceso, cada discurso, cada propuesta, todo lo encontrarás en el primer periódico digital de la Costa Tropical Cada mañana te ofrecemos los titulares actualizados. La información, segundo a segundo en Infocostatropical.com, tu periódico digital."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://infocostatropical.com/",
+      "own": true,
+      "text": "PORTADA ALMUÑÉCAR MOTRIL SALOBREÑA COSTA TROPICAL PROVINCIA Puedes concretar tu búsqueda seleccionando un intervalo de fechas. FECHA DESDE FECHA HASTA BUSCAR NOTICIAS Pulsa \"Enter\" o \"ESC\" para cerrar SECCIONES ACTUALIDAD ALMUÑÉCAR MOTRIL SALOBREÑA COSTA TROPICAL PROVINCIA DEPORTES CULTURA Y OCIO TURISMO AGRICULTURA SUCESOS INFOCOSTA TV CARTAS AL DIRECTOR HEMEROTECA PUBLICIDAD Operativas las mejoras realizadas en la estación marítima del puerto de Motril para optimizar el tránsito de pasajeros A C T U A L I D A D Diputación invertirá más de 105.000 euros en el pavimento y el vallado de la pista polideportiva de Vélez de Benaudalla C O S T A T R O P I C A L El Belén de La Herradura estrena reproducciones del Castillo y la Flor de Hierro A L M U Ñ É C A R Mercedes Martín y Olga Pérez protago…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infocostatropical.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las startups de la Incubadora El Carmen reciben el impulso de Diputación, con el fin de lograr más de 3 millones de inversión en la segunda edición de su jornada de financiación"
+    }
+  ],
+  "failures": []
+}

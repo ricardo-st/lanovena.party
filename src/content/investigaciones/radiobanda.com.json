@@ -1,0 +1,44 @@
+{
+  "domain": "radiobanda.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene un registro antiguo (E1) y su contenido es claramente especializado en música bandística, conciertos, certámenes musicales y educación musical (E3, E5), lo que indica una publicación temática real y no una granja de contenido. Sin embargo, no se ha identificado propietario ni empresa editora a través de ninguna prueba externa. Tampoco existe entrada en Wikipedia o Wikidata que describa este medio como periódico, revista o agencia (no hay prueba al respecto). Los verificadores no tienen resultados sobre el medio (E4), lo cual no aporta fiabilidad positiva. La ausencia de prueba externa verificable impide aprobarlo; la coherencia editorial sugiere legitimidad pero no basta. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/radiobanda.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-04-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.radiobanda.com/",
+      "own": true,
+      "text": "título: Noticias - www.radiobanda.com; og:site_name: www.radiobanda.com"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.radiobanda.com/secciones/contrapuntolegal/",
+      "own": true,
+      "text": "Facebook X Youtube Inicio Nacional Andalucía Aragón Asturias Canarias Cantabria Castilla La Mancha Castilla León Catalunya Ceuta y Melilla Extremadura Galicia Illes Balears Madrid Murcia Navarra Euskadi Comunitat Valenciana Internacional Certámenes musicales Educación Becas Conferencias Congresos Conservatorios Escuelas de Música Jornadas Musicología Subvenciones Universidades Concursos Buscar 11.2 C Valencia sábado, diciembre 12, 2026 Grabaciones Publicidad Contacto Facebook X Youtube Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. www.radiobanda.com Inicio Nacional Andalucía Aragón Asturia…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22radiobanda.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Josu De Solaun ofrecerá tres conciertos en Madrid con la Orquesta Nacional de España dirigida por Anna Rakitina"
+    }
+  ],
+  "failures": []
+}

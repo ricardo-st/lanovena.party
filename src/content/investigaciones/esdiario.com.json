@@ -1,0 +1,40 @@
+{
+  "domain": "esdiario.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que ESdiario es un diario digital español fundado en 2015, lo que satisface la regla de aprobación por Wikipedia. Sin embargo, no se ha podido consultar verificadores (HTTP 429), por lo que no puedo confirmar que no tengan señalamientos. El propietario no consta en ninguna prueba externa. Los titulares analizados (E4) sugieren una orientación derechista pero no comprometen fiabilidad. Pesa a favor la existencia en Wikipedia como medio reconocido; pesa en contra la imposibilidad de verificar con servicios externos y la falta de propietario identificado. Con estas dudas, el veredicto es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/esdiario.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-02-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.esdiario.com/",
+      "own": true,
+      "text": "título: ESdiario | Información para decidir; og:site_name: ESdiario; descripción: Toda la actualidad y el análisis de España y el mundo. Última hora en política nacional, investigación, tribunales, economía, corazón, moda, televisión..."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/ESdiario",
+      "own": false,
+      "text": "ESdiario. diario digital español. ESdiario (ESD) es un diario digital español de información de noticias de actualidad política, económicas fundado en 2015 tras una renovación de El Semanal Digital, creado en 1999. El lema del diario es «Información para que tú decidas»."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ábalos suma otro revés: el juez desmonta sus argumentos contra el registro de su vivienda y la detención de su expareja | Pedraz matiza su ultimátum al PSOE pero deja a Ferraz ante una delicada decisión y una pregunta difícil de contestar"
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

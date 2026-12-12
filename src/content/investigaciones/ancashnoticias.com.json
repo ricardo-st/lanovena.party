@@ -1,0 +1,44 @@
+{
+  "domain": "ancashnoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1, desde 2006), lo cual es un indicio positivo pero insuficiente por sí solo. El medio se presenta como un periódico digital regional de Huaraz y Áncash (E2), con secciones variadas (política, deportes, economía, salud, turismo). Sin embargo, el aviso legal / quiénes somos (E3) no identifica propietario ni equipo redactor de forma clara; parece una página mal montada o en construcción. No hay resultados en verificadores (E4), lo que no aporta información positiva ni negativa. Tampoco hay pruebas externas (Wikipedia, Wikidata) que corroboren la identidad del medio. Sin propietario identificado, sin redacción identificable y sin verificación externa, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ancashnoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-05-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ancashnoticias.com/",
+      "own": true,
+      "text": "título: Noticias de Huaraz y todas las provincias de Áncash - Ancash Noticias; og:site_name: Ancash Noticias; descripción: Ancash Noticias - Últimas noticias de Huaraz y Áncash sobre política, deportes, economía, salud, turismo y más en ancashnoticias.com"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://ancashnoticias.com/2026/12/10/ancash-sentencian-a-11-anos-de-prision-a-hombre-por-tenencia-ilegal-de-municiones-y-trafico-de-drogas/",
+      "own": true,
+      "text": "Actualidad Huaraz Áncash Tú Eliges 2026 Policiales Deportes Denuncias WhatsApp Connect with us You cannot copy content of this page"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ancashnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Marco De la Cruz Espejo presidirá Junta de Fiscales de Áncash y priorizará lucha anticorrupción"
+    }
+  ],
+  "failures": []
+}

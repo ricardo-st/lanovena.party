@@ -1,0 +1,17 @@
+domain: infocostatropical.com
+name: 'InfoCostaTropical.com'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se presenta como diario digital local sin propietario identificado externamente.'
+  - 'Sin verificaciones externas ni entradas en Wikipedia/Wikidata que avalen su legitimidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/infocostatropical.com' }
+  - { label: 'Página principal', url: 'https://infocostatropical.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22infocostatropical.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

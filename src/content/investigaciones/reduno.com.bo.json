@@ -1,0 +1,53 @@
+{
+  "domain": "reduno.com.bo",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican Red Uno como cadena de televisión boliviana con web oficial en reduno.com.bo, fundada en 1984. El propio medio (E1, E2) confirma ser una cadena de TV privada con sede en Santa Cruz de la Sierra. Wikipedia señala que es propiedad del empresario conservador Ivo Kuljis, lo que sitúa su orientación en cen-der. No hay señalamientos de verificadores (E5). Al ser un medio de televisión reconocido por fuentes externas con propietario identificado, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.reduno.com.bo/",
+      "own": true,
+      "text": "título: Últimas noticias de Bolivia y todo el mundo | Red Uno de Bolivia; og:site_name: Red Uno; descripción: Sitio web de la Red Uno de Bolivia. Somos líderes en producción nacional y entretenimiento. Apostamos por nuevos y reconocidos formatos para ser Cada vez mejor."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.reduno.com.bo/quienes-somos",
+      "own": true,
+      "text": "26ºC Santa Cruz de la Sierra 14ºC La Paz 22ºC Cochabamba PLAY EN VIVO PORTADA PORTADA Noticias Nacional Política Economía Deportes Internacional Policial Comunidad Que no me pierda Tendencias Tecnología Farándula Espacio Empresarial Educación e innovación Ojo ciudadano Red uno play Inicio Red Uno Play Noticias La Gran Batalla Dueños de la tarde Novelas y series Las hijas de la sra. García Dulce Ambición Ver más Clima Horóscopo Mediakit Programacion Contacto Noticias Noticias Nacional Política Economía Deportes Internacional Policial Comunidad Ojo ciudadano Ojo ciudadano Red Uno Play Red Uno Play Inicio Red Uno Play Noticias La Gran Batalla Dueños de la tarde Novelas y Series Novelas y Series Las hijas de la sra. García Dulce Ambición Ver Más Ver Más Clima Horóscopo Mediakit Programacion Co…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Red_Uno_de_Bolivia",
+      "own": false,
+      "text": "Red Uno de Bolivia. Television channel. Red UNO de Bolivia is a national Bolivian television network owned by conservative businessman Ivo Kuljis, a businessman of Croatian origin, who also owns other interests outside of media. It started operations in April 1984 in Santa Cruz and in 1985 in La Paz. Its most notable programming is Notivisión (news) and \"El Mañanero \". It also maintains affiliation deals with three channels in Potosí, Sucre and Tarija."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3422796",
+      "own": false,
+      "text": "Red Uno de Bolivia: Cadena de televisión boliviano. Es: canal de televisión. País: Bolivia. Desde: 1984. Web oficial: http://www.reduno.com.bo/ (el dominio reduno.com.bo)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22reduno.com.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Alto emprendedor: cómo el rediseño curricular fortalece la formación en innovación y startups"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

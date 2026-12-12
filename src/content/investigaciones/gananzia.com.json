@@ -1,0 +1,44 @@
+{
+  "domain": "gananzia.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica propietario (Alianzo Networks, SL), dirección y teléfono, y describe una trayectoria editorial desde cyberEuskadi (1997). El dominio tiene antigüedad razonable (E1, desde 2007). Sin embargo, no hay prueba externa (Wikipedia, Wikidata ni verificadores) que corrobore la identidad del medio. E4 muestra ausencia de resultados en verificadores, lo cual no aporta fiabilidad positiva. La naturaleza del sitio es más de revista digital de nicho sobre emprendimiento que de periódico con redacción extensa. Al faltar confirmación externa, corresponde marcar \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gananzia.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-07-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gananzia.com/",
+      "own": true,
+      "text": "título: Gananzia – Revista online para el emprendedor vasco; og:site_name: Gananzia; descripción: Revista online para el emprendedor vasco"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gananzia.com/legal/",
+      "own": true,
+      "text": "Gananzia es un medio online sobre negocios creado en 2011 por la empresa Alianzo Networks, SL (email: zuzendaria (a) gananzia.com, Santa Ana, 7-3, en Getxo y teléfono 610 453 701), a partir de la experiencia de cyberEuskadi, una publicación gestada en 1997 por Jose del Moral. Incluye actualidad y opinión sobre economía y tecnología y entrevistas a personas que pretenden cambiar el mundo desde sus empresas. ¿Cómo funciona Gananzia? Gananzia se actualiza todos los días. Para seguir esta actualidad, puedes conectarte a la web o bien suscribirte por RSS o por email al hilo de noticias. Para ello, introduce tu dirección de correo electrónico a continuación: ¿Cómo funciona la sindicación RSS? La sindicación es una fórmula para que no tengas que visitar constantemente las webs que te interesan. A…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gananzia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fulsion: más de 600.000 euros de ayudas para una startup ilocalizable"
+    }
+  ],
+  "failures": []
+}

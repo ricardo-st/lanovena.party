@@ -1,0 +1,53 @@
+{
+  "domain": "cope.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican COPE como cadena de radio española nacional, propiedad de la Conferencia Episcopal Española a través de Ábside Media. La web oficial cope.es coincide con el dominio registrado en Wikidata (E4). Los verificadores no muestran señalamientos (E5), aunque la ausencia de resultados no prueba fiabilidad por sí sola. Se trata de un medio consolidado, con propietario identificado externamente y trayectoria desde 1960. Su orientación editorial es centro-derecha según conocimiento general del medio. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cope.es/",
+      "own": true,
+      "text": "título: COPE | Noticias y radio online; og:site_name: COPE; descripción: Emisora de radio española. La Radio en directo y a la carta con Herrera en COPE, Tiempo de Juego, El Partidazo de COPE y el resto de programas con el mejor entretenimiento."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cope.es/programas/herrera-en-cope/audios/aumento-armas-calles-dificil-tarea-policia-espana-potencia-superior-llevamos-20250825_3203288.html",
+      "own": true,
+      "text": "Programas Deportes Emisoras Religión aNALIZAMOS QUÉ VENDRÁ TRAS EL 29N COPE Podcasts Podcasts Abrir Radio a la CARTA Podcast Originales Programas Abrir Herrera en COPE Con Carlos Herrera, Jorge Bustos y Alberto Herrera Tiempo de Juego Con Heri Frade, Paco González, Manolo Lama y Andrea Peláez El Partidazo de COPE Con Juanma Castaño La Linterna Con Ángel Expósito Mediodía COPE Con Pilar García de la Granja La Tarde Con Pilar García Muñiz Fin de Semana Con Cristina López Schlichting Deportes COPE Con Manolo Lama y José Luis Corrochano Poniendo las Calles Con \"El Pulpo\" Agropopular Con César Lumbreras La Mañana Fin de Semana Con Fernando De Haro La Linterna de la Iglesia Con Irene Pozo Iglesia Noticia Con Faustino Catalina Grupo Risa Con David Miner, Óscar Blanco y Fernando Echeverría La Noch…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/COPE",
+      "own": false,
+      "text": "COPE. cadena de radio española. COPE, anteriormente Radio Popular, es una cadena de radio española, generalista y de ámbito nacional, propiedad de la Conferencia Episcopal Española. Es la segunda radio generalista más escuchada del país, con alrededor de tres millones de oyentes. Pertenece a Ábside Media, junto a las emisoras musicales Cadena 100, Rock FM y MegaStar FM. Está asociada a su vez al grupo multimedia Vocento, editor del diario ABC. Se puede sintonizar a través de diales AM y FM, emisora TDT y DAB, por streaming y aplicaciones. Sus estudios centrales se encuentran en el Edificio Alfonso XI 4, de Madrid."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2748488",
+      "own": false,
+      "text": "COPE: cadena de radio española. Es: cadena de radio. País: España. Desde: 1960. Web oficial: https://www.cope.es/ (el dominio cope.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cope.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Leopoldo Torralba, de Arcano Research, propone soluciones rápidas a la crisis de vivienda: \"Construir en altura, impulsar el alquiler concertado y dividir pisos grandes\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

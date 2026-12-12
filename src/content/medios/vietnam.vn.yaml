@@ -1,0 +1,18 @@
+domain: vietnam.vn
+name: 'Vietnam.vn'
+status: revisar
+kind: digital
+country: VN
+language: vi
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikidata lo cataloga como ''plataforma de promoción'', no como medio periodístico establecido.'
+  - 'Sin propietario ni entidad editora identificada externamente; solo autodescripción.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.vietnam.vn/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/.vn' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q136802807' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vietnam.vn%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

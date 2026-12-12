@@ -1,0 +1,17 @@
+domain: shattered.io
+name: 'Shattered'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, verificadores) que confirme identidad, propietario ni redacción del medio.'
+  - 'El contenido abarca temas demasiado amplios (gaming, cripto, IA, hardware) sin especialización clara, lo que recuerda a sitios SEO o agregados.'
+evidence:
+  - { label: 'Página principal', url: 'https://shattered.io/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://shattered.io/about/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Shattered' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22shattered.io%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

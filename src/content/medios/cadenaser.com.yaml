@@ -1,0 +1,19 @@
+domain: cadenaser.com
+name: 'Cadena SER'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Grupo Prisa (Sociedad Española de Radiodifusión, S.L.U.)'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata confirma que Cadena SER es emisora de radio y agencia de noticias española propiedad de Grupo Prisa.'
+  - 'El aviso legal identifica a la sociedad titular y su estructura corporativa dentro de PRISA.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cadenaser.com' }
+  - { label: 'Página principal', url: 'https://cadenaser.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cadenaser.com/aviso-legal/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1025113' }
+vettedAt: 2026-12-12
+vettedBy: modelo

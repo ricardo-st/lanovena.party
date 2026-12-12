@@ -1,0 +1,47 @@
+{
+  "domain": "que.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen Qué! como un periódico diario digital español, fundado en 2005, propiedad de Vocento, con web oficial en que.es. La búsqueda en verificadores (E4) no señala al medio por desinformación ni bulos repetidos. El propietario está identificado externamente (Vocento). Los titulares observados (E5) son de contenido informativo general sin señales de alerta. Cumple los criterios para aprobación: prueba externa de Wikipedia y Wikidata como periódico, propietario conocido, sin señalamiento en verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.que.es/",
+      "own": true,
+      "text": "título: Diario Que! La información puede ser entretenida; og:site_name: Qué!; descripción: Diario Que! Noticias e información, tiempo libre, deporte, salir, redes sociales, tecnología y estilo de vida. Cada día las noticias más sorprendentes de internet con una manera amena y diferente de informarte desde Que.es"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Qu%C3%A9!",
+      "own": false,
+      "text": "Qué!. periódico diario digital. Qué! es un periódico diario digital español. Fue fundado en el año 2005 como periódico gratuito de distribución nacional, convirtiéndose en 2012 en periódico digital. Aunque en los últimos años ha ido cayendo su audiencia paulatinamente y no llega a los 4 millones de lectores únicos anuales."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3312268",
+      "own": false,
+      "text": "Qué!: periódico diario digital. Es: diario. Propietario: Vocento. País: España. Desde: 2005. Web oficial: https://www.que.es/ (el dominio que.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22que.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Compartir también es difundir: la responsabilidad legal de quien reenvía un bulo o un vídeo hecho con IA - Law \u0026 Trends (Law \u0026 Trends) | MALDITA.ES: Si la desinformación consigue lo que busca, nuestra vida será peor - Cruz Roja (Cruz Roja) | El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\" - El Mundo (El Mundo) | El bulo homófobo de la viruela del mono: de las redes sociales al Supremo - RTVE.es (RTVE.es) | ¿De qué hablamos cuando hablamos de desinformación? - La Moncloa. Gobierno de España (La Moncloa. Gobierno de España)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La huelga educativa en Madrid cumple dos meses sin negociación y con las familias respaldando a los docentes | Madrid destina 104,5 millones a urbanizar Valdecarros: 51.600 viviendas previstas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

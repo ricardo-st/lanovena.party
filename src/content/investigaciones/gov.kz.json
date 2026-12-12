@@ -1,0 +1,40 @@
+{
+  "domain": "gov.kz",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 confirman que gov.kz es la plataforma unificada de recursos digitales de los órganos estatales de Kazajistán, lo que lo identifica como un portal oficial del gobierno. Sin embargo, no se ha podido verificar mediante Wikidata ni RDAP (ambas consultas fallaron), y no hay resultados en verificadores externos (E3). Al tratarse de un portal gubernamental oficial, la fiabilidad intrínseca es alta para información institucional, pero falta una prueba externa que respalde su identidad editorial más allá de lo que el propio medio declara. La ausencia de verificación externa impide otorgar un 'aprobado' con total confianza; se marca como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.gov.kz/",
+      "own": true,
+      "text": "título: GOV.KZ – Мемлекеттік органдардың цифрлық ресурстарының бірыңғай платформасы; og:site_name: GOV.KZ; descripción: Мемлекеттік органдардың цифрлық ресурстарының бірыңғай платформасы, өмірлік жағдайлар, пайдалы ақпарат"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.gov.kz/article/19305?lang=kk",
+      "own": true,
+      "text": "Жүктелуде… Негізгі мазмұнға өту Мемлекеттік органдар Арнайы мүмкіндіктер KK Авторизация Жүктелуде… Қазақстан туралы Қазақстан туралы 182467 Жарияланған күні : 24.08.2020 Жаңарту күні : 12.07.2026 Жалпы мәліметтер ҚР Конституциясы ҚР Мемлекетті рәміздер Билік түрлері Әкімшілік-аумақтық құрылым Географиялық ерекшеліктері Қазақстан экономикасы Ауыл шаруашылығы Өнеркәсіп және сауда Этносаралық және дінаралық келісім/a\u003e Қазақстанның саясаты Халықаралық ынтымақтастық Орнықты даму және болашақ Қазақстандағы ғылым Қазақстанның көлік жүйесі Қазақстандағы кедендік шектеулер Қазақстанның халқы Қазақстандағы халық санағы Қазақстанның валютасы Қазақстандағы желі және коммуникациялар Цифрлық технологияларды дамыту Жалпы мәліметтер Ресми атауы: Қазақстан Республикасы Қазақстан Республикасының астанасы: А…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gov.kz%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Kazajstán y España: diálogo entre culturas a través del arte | Kazajstán y España: diálogo entre culturas a través del arte"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "Wikidata Q232: unexpected end of JSON input"
+  ]
+}

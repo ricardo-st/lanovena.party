@@ -1,0 +1,19 @@
+domain: bignewsnetwork.com
+name: 'Big News Network'
+status: revisar
+kind: agregador
+country: AE
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata confirma existencia como agencia de noticias con web oficial.'
+  - 'El contenido sugiere agregador/SEO masivo sin redacción propia identificable.'
+  - 'Fact-checkers no consultables; no se puede verificar fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/bignewsnetwork.com' }
+  - { label: 'Página principal', url: 'https://www.bignewsnetwork.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.bignewsnetwork.com/about-us' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q65068562' }
+vettedAt: 2026-12-12
+vettedBy: modelo

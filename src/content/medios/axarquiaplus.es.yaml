@@ -1,0 +1,15 @@
+domain: axarquiaplus.es
+name: 'AxarquíaPlus'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario identificado ni prueba externa que valide la fuente.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.axarquiaplus.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22axarquiaplus.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

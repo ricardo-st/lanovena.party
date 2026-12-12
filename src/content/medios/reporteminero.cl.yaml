@@ -1,0 +1,18 @@
+domain: reporteminero.cl
+name: 'Reporte Minero'
+status: revisar
+kind: digital
+country: CL
+language: es
+owner: 'Visual Producciones'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario (Visual Producciones) y redacción identificados por el propio medio.'
+  - 'No hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.reporteminero.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.reporteminero.cl/seccion/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22reporteminero.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

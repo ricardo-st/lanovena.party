@@ -1,0 +1,20 @@
+domain: reduno.com.bo
+name: 'Red Uno de Bolivia'
+status: aprobado
+kind: television
+country: BO
+language: es
+owner: 'Ivo Kuljis'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman que es cadena de televisión boliviana con web oficial en este dominio.'
+  - 'Propietario identificado: Ivo Kuljis, empresario conservador de origen croata.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.reduno.com.bo/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.reduno.com.bo/quienes-somos' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Red_Uno_de_Bolivia' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3422796' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22reduno.com.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

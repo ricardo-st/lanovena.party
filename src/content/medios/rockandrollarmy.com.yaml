@@ -1,0 +1,18 @@
+domain: rockandrollarmy.com
+name: 'Rock and Roll Army'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Revista digital de rock activa desde 2004 con contenido editorial propio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rockandrollarmy.com' }
+  - { label: 'Página principal', url: 'https://www.rockandrollarmy.com/magazine/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.rockandrollarmy.com/magazine/politica-de-cookies/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rockandrollarmy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

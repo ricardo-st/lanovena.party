@@ -1,0 +1,47 @@
+{
+  "domain": "articulo14.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Artículo 14 como un medio de comunicación digital español, sitio web de noticias y periódico en línea, con la web oficial en el dominio articulo14.es, lo que cumple el criterio de aprobación por prueba externa. La página principal (E1) confirma que se presenta como periódico de actualidad. Sin embargo, no se ha identificado propietario ni redacción: no hay página legal accesible ni RDAP. Los verificadores (E4) no arrojaron resultados, pero una ausencia de resultados no prueba fiabilidad. El medio es muy reciente (desde 2024), sin historial editorial consolidado. Pesa a favor la identificación en Wikidata como medio legítimo; pesa en contra la falta total de información sobre propietario y equipo editorial. Se aprueba por la evidencia de Wikidata, aunque con fiabilidad moderada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.articulo14.es/",
+      "own": true,
+      "text": "título: Artículo 14 - Periódico de actualidad y noticias de última hora de España y el mundo - Artículo 14; og:site_name: Artículo 14; descripción: Noticias de actualidad y última hora informativa de España y el mundo: política, economía, cultura, deportes, violencia contra la mujer, salud, sociedad y la opinión más completa en Artículo 14. Reportajes, entrevistas, vídeos y toda la actualidad periodística en Artículo 14"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Art%C3%ADculo_14_bis",
+      "own": false,
+      "text": "Artículo 14 bis. El artículo 14 bis fue uno de los dos únicos que se hizo al texto de la Constitución argentina de 1853 como resultado de la reforma constitucional de 1957. La norma incluyó en la Constitución derechos correspondientes al constitucionalismo social, luego de que la reforma constitucional de 1949 fuera derogada por una proclama militar en 1955. Debido a que el texto fue aprobado por una convención constituyente convocada por una dictadura y en elecciones no libres, la reforma fue cuestionada en su validez por diversos juristas y sectores políticos. La reforma constitucional argentina de 1994 convalidó la norma."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q136410993",
+      "own": false,
+      "text": "Artículo 14: medio de comunicación digital español. Es: sitio web de noticias, periódico en línea. País: España. Desde: 2024. Web oficial: https://www.articulo14.es/ (el dominio articulo14.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22articulo14.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno pide a la UE retrasar la votación sobre las sanciones a Delcy Rodríguez que Feijóo quiere mantener"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

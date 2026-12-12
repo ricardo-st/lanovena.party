@@ -1,0 +1,39 @@
+{
+  "domain": "asere.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Se trata de un medio digital centrado en noticias de Cuba (E2), con titulares claramente orientados (E4). El dominio tiene antigüedad (E1), pero esa sola circunstancia no avala la fiabilidad. No se ha encontrado página legal ni información sobre propietario o redacción. Los verificadores no tienen resultados al respecto (E3), lo cual no prueba que sea fiable. Al no poder identificar propietario ni equipo editorial, y tratándose de un medio sobre Cuba sin criterio editorial verificable, procede marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/asere.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-08-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.asere.com/",
+      "own": true,
+      "text": "título: Asere: Noticias de Cuba - Asere Noticias; og:site_name: Asere Noticias; descripción: Noticias de Cuba de última hora: La actualidad de la Isla en temas de parole humanitario, visas, vuelos a La Habana, medidas del gobierno."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22asere.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Marco Rubio aventaja por 25 puntos a Vance y DeSantis en una encuesta republicana para 2028"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "reporteminero.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 identifica claramente al propietario (Visual Producciones, productora audiovisual con más de 25 años de experiencia) y describe una redacción encabezada por el periodista Nicolás Vial. El medio tiene presencia televisiva en Canal 24 Horas de TVN y TV Chile, lo que le confiere cierto peso institucional. Sin embargo, no se cuenta con ninguna prueba externa independiente: no hay entrada en Wikipedia ni Wikidata (E3 solo refleja ausencia de resultados en verificadores, lo cual no es confirmación positiva). La regla exige al menos una prueba externa para aprobar. Los titulares (E4) son notas sectoriales sobre minería, sin señales de desinformación. Al faltar la validación externa obligatoria, corresponde marcar como \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.reporteminero.cl/",
+      "own": true,
+      "text": "título: Reporte Minero | El portal de minería en Chile; og:site_name: Reporte Minero | El portal de minería en Chile; descripción: Portal de minería y energía en Chile y América Latina"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.reporteminero.cl/seccion/quienes-somos",
+      "own": true,
+      "text": "Reporte Minero | El portal de minería en Chile Quienes somos Visual Producciones es la empresa propietaria de ReporteMinero.cl, medio digital de la industria minera y energética, con cobertura nacional (Chile) e internacional. Somos una productora audiovisual con más de 25 años de experiencia en la generación de contenidos televisivos. â–º Reporte Minero Programa de televisión y portal informativo sobre la industria minera y energética de Chile y América Latina. 10 temporadas y más de 200 capítulos posicionan a Reporte Minero y Energético como el programa líder de la minería y energía de Chile. Su emisión semanal, a través de Canal 24 Horas de TVN, mantiene un público telespectador promedio de más de 230 mil personas mensuales (Fuente: Time IBOPE). Además, cuenta con presencia en más de 25…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22reporteminero.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Escondida | BHP y Aster proyectan impulsar 100 nuevas startups por hasta US$10 millones"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

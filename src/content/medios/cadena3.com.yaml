@@ -1,0 +1,18 @@
+domain: cadena3.com
+name: 'Cadena 3 Argentina'
+status: aprobado
+kind: radio
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican Cadena 3 como estación de radio argentina con web oficial en cadena3.com.'
+  - 'La propia web confirma ser una emisora de radio con contenido periodístico.'
+evidence:
+  - { label: 'Página principal', url: 'https://cadena3.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Cadena_3_Argentina' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5738884' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cadena3.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo

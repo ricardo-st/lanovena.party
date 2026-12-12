@@ -1,0 +1,39 @@
+{
+  "domain": "diarioenpositivo.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha encontrado ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde la existencia o fiabilidad de este medio. La página principal (E2) se autodefine como diario digital de noticias positivas, pero no hay propietario identificable ni página legal accesible. El título del titular analizado (E4) mezcla política con un tono inusual para un 'diario positivo', lo que sugiere posible agregación o contenido SEO. Sin ninguna validación externa y sin información editorial verificable, el veredicto es vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarioenpositivo.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-10-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diarioenpositivo.com/",
+      "own": true,
+      "text": "título: Diario en Positivo; og:site_name: Diario en Positivo; descripción: Diario digital dedicado a las noticias positivas y actualidad con un enfoque constructivo. Información veraz sobre cultura, sociedad y bienestar. Soluciones a los problemas de las personas"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioenpositivo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Comité Organizador designa a Ayuso como única candidata en el 18º Congreso del PP Madrid"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "okdiario.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-12",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Okdiario es un periódico digital español con web oficial en este dominio, lo que satisface la regla de aprobación por prueba externa. Sin embargo, E4 muestra que StopFake señaló una publicación de OkDiario como falsa (caso 'Azov' y secesión de Cataluña), y el propio medio es conocido por desinformación repetida según esos resultados. La página legal no se pudo obtener, por lo que no hay transparencia sobre propietario ni redacción. Pesa más la señal negativa de verificadores externos que la condición formal de Wikidata; sin pruebas suficientes para vetar completamente pero tampoco para aprobar, el veredicto es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/okdiario.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-10-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://okdiario.com/",
+      "own": true,
+      "text": "título: Okdiario, el digital de Eduardo Inda; og:site_name: okdiario.com; descripción: Últimas noticias de España, Economía, Deportes, Real Madrid, Corazón y toda la última hora. Sigue los eventos de hoy en directo."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30901816",
+      "own": false,
+      "text": "Okdiario: Periódico digital español. Es: periódico digital. País: España. Desde: 2015. Web oficial: https://okdiario.com (el dominio okdiario.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22okdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "“Azov” prepara en secreto el apoyo a la secesión de Cataluña, según OkDiario - StopFake (StopFake) | El tesoro tartésico de El Carambolo perteneció a una mujer: ¿verdadero o falso? - Muy Interesante (Muy Interesante) | Del caso Asunta a Wanninkhof y el falso shaolín: policías analizarán en Pamplona los crímenes más mediáticos - Navarra.com (Navarra.com) | Así se forjó hace 500 años el falso mito de El Dorado, el paraíso de oro de la América conquistada - Muy Interesante (Muy Interesante) | María Chivite lanza un bulo y asegura que ha construido un centro de salud en Tudela que no existe - Navarra.com (Navarra.com)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El CIS de Tezanos agita la campaña: el PSOE ganará con hasta 143 escaños y el PP y Vox no tendrán mayoría a... | El Gobierno de Chivite adjudicó las obras de Velate pese a las advertencias sobre el expediente seis días antes de la decisión"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

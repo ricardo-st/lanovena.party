@@ -1,0 +1,17 @@
+domain: teleprensa.com
+name: 'Teleprensa'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital activo desde 2002 con identidad clara como periódico local de Almería.'
+  - 'Sin prueba externa (Wikipedia, verificadores) que confirme su fiabilidad ni su existencia como medio reconocido.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/teleprensa.com' }
+  - { label: 'Página principal', url: 'https://www.teleprensa.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22teleprensa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-12
+vettedBy: modelo
