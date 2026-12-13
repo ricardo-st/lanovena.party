@@ -1,0 +1,17 @@
+domain: huffingtonpost.es
+name: 'HuffPost España'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican el medio como edición española del diario digital HuffPost, con web oficial en este dominio.'
+  - 'Los verificadores no señalan al medio por desinformación repetida.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_HuffPost' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q18049522' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22huffingtonpost.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

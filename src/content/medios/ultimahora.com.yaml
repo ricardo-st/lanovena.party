@@ -1,0 +1,19 @@
+domain: ultimahora.com
+name: 'Última Hora'
+status: aprobado
+kind: digital
+country: PY
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico paraguayo con web oficial en este dominio.'
+  - 'Wikipedia confirma la existencia del periódico paraguayo Última Hora (1973).'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.ultimahora.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/%C3%9Altima_Hora' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6175024' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ultimahora.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

@@ -1,0 +1,47 @@
+{
+  "domain": "ultimahora.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) identifica ultimahora.com como el sitio web oficial de Última Hora, un periódico paraguayo fundado en 1973. Wikipedia (E2) confirma la existencia del periódico paraguayo 'Última Hora (1973)'. La página principal (E1) muestra que es un medio activo con cobertura nacional e internacional. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. No se ha podido verificar el propietario ni obtener la página legal. Al tratarse de un periódico identificado en Wikidata y Wikipedia con dominio coincidente, y sin señalamientos de verificadores, se aprueba conforme a la regla de medios descritos como periódico.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ultimahora.com/",
+      "own": true,
+      "text": "título: Última Hora | Noticias de Paraguay y el mundo, las 24 horas. Noticias nacionales e internacionales, deportes, política. Noticias de último momento.; og:site_name: Última Hora"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/%C3%9Altima_Hora",
+      "own": false,
+      "text": "Última Hora. página de desambiguación de Wikimedia. Última Hora puede referirse a:Última Hora (1893), periódico español. Última Hora (1935-1938), periódico español. Las Noticias de Última Hora (1943-1973), periódico chileno. Última Hora (1950-1984), periódico peruano. Última Hora (1950), periódico boliviano. Última Hora (1951-1991), periódico brasileño. Última Hora (1973), periódico paraguayo. Última Hora (1974), periódico venezolano. Última Hora, programa de televisión de Univisión."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6175024",
+      "own": false,
+      "text": "Última Hora: periódico paraguayo. Es: periódico. País: Paraguay. Desde: 1973. Web oficial: http://www.ultimahora.com/ (el dominio ultimahora.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ultimahora.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Países de UE exigen que empresas de inteligencia artificial paguen a los creadores"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/ultimahora.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

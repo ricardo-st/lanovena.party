@@ -1,0 +1,39 @@
+{
+  "domain": "jetss.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La página de aviso legal (E2) muestra una plantilla genérica con textos de relleno («Welcome! Log into your account…»), menciones a iCHAIT.COM como plataforma de IA y contenido claramente fabricado (Papa León XIV bendiciendo un bebé en 2026). No se identifica propietario ni redacción. E3 muestra que verificadores españoles han desmentido contenidos publicados en es.jetss.com, señal de granja de contenido o agregador con IA. La combinación de plantilla fraudulenta, contenido inventado y desmentidos verificados lleva al veredicto de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://jetss.com/",
+      "own": true,
+      "text": "título: Homepage - JETSS; og:site_name: JETSS"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://jetss.com/about-us/",
+      "own": true,
+      "text": "Sign in News Entertainment Breaking Stories Sign in Welcome! Log into your account your username your password Forgot your password? Password recovery Recover your password your email Search NewsWeek PRO NewsWeek PRO Menu News Week Magazine PRO Subscribe Now Company Advertising and Guest Posts Contact Us About Us Privacy Policy Search Search Launch your online business with artificial intelligence and start making money today with iCHAIT.COM News Entertainment Breaking Stories News Entertainment Breaking Stories Home About Us About Us JETSS.COM is an online media group . Email: [email protected] JETSS USA News Entertainment Breaking Stories About us ENTERTAINMENT, LIFESTYLE AND NEWS. Contact: [email protected] Facebook Instagram Twitter Youtube Company Advertising and Guest Posts Contact U…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22jetss.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que PP y Vox hayan prohibido el aborto en Extremadura - Amazon.com (Amazon.com) | Es falso que el PP haya retirado su promesa de construir un millón de viviendas - es.jetss.com (es.jetss.com) | Fernando Valladares analiza cómo el odio alimenta la manipulación y la polarización - es.jetss.com (es.jetss.com) | Armengol descarta liderar el PSOE tras la dimisión de Pedro Sánchez - Amazon.com (Amazon.com) | Pedraz divide el caso Leire en dos investigaciones distintas - Jetss Latam (Jetss Latam)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "PP y Vox negocian contrarreloj con el 23D en el horizonte"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/jetss.com\": context deadline exceeded"
+  ]
+}

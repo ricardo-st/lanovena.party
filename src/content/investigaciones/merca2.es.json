@@ -1,0 +1,40 @@
+{
+  "domain": "merca2.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (Wikipedia en inglés) describe Merca2 Group como propietario de varios medios digitales españoles, incluyendo Merca2.es, Qué! y Motor16.com, lo que constituye una prueba externa. El propio medio (E1) se presenta como fuente de noticias económicas y empresariales, coherente con la descripción de Wikipedia. Los verificadores (E3) no muestran resultados negativos, aunque su ausencia tampoco es concluyente por sí sola. Se identifica propietario a través de Mercados y Estilos de Vida SL (empresa editora de Moncloa.com dentro del grupo). Al cumplirse los criterios de prueba externa más redacción identificable, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.merca2.es/",
+      "own": true,
+      "text": "título: ✅ Últimas Noticias de Empresas, Economía y Negocios ➠ Merca2; og:site_name: Merca2.es; descripción: ➠ Últimas Noticias de Negocios, empresas y economía ✔ Información diaria del mundo empresarial español y mundial ➤ Lo que no son cuentas; son cuentos"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Moncloa.com",
+      "own": false,
+      "text": "Moncloa.com. Spanish newspaper. Moncloa.com is a free weekly newspaper, published by Mercados y Estilos de Vida SL in Spain. Launched in 2016, the newspaper specializes in political news and is located in Madrid. It belongs to the Merca2 Group, which also includes other online media outlets such as Merca2.es, Qué! and Motor16.com."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22merca2.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lecornu saca el presupuesto de Francia 2027 por decreto tras esquivar dos mociones de censura | Lecornu saca el presupuesto de Francia 2027 por decreto tras esquivar dos mociones de censura"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/merca2.es\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

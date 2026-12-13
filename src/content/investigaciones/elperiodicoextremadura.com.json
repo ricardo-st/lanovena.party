@@ -1,0 +1,33 @@
+{
+  "domain": "elperiodicoextremadura.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que elperiodicoextremadura.com se presenta como un diario regional de Extremadura, pero esa información proviene del propio medio. No se ha podido acceder a la página legal ni al RDAP (E1 no incluye datos de propietario). No hay resultados en verificadores (E2), lo cual no confirma fiabilidad. Tampoco se dispone de pruebas externas como Wikipedia o Wikidata que confirmen la identidad del medio y su propietario. Sin al menos una prueba externa que respalde la existencia y propiedad del diario, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elperiodicoextremadura.com/",
+      "own": true,
+      "text": "título: El Periódico Extremadura. Noticias de Hoy Extremadura, Cáceres, Badajoz. - El Periódico Extremadura; descripción: Últimas noticias y última hora en Extremadura hoy - Diario de Extremadura con noticias de actualidad en Cáceres, Badajoz, Plasencia, Almendralejo, Villanueva de la Serena, Don Benito, Vegas Altas y Mérida."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodicoextremadura.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Antonio Solís Ávila, el pintor de Cáceres que conquistó a la crítica internacional y era capaz de hacer un retrato en quince minutos"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/elperiodicoextremadura.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

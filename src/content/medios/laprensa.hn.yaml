@@ -1,0 +1,18 @@
+domain: laprensa.hn
+name: 'La Prensa (Honduras)'
+status: revisar
+kind: diario
+country: HN
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Se identifica como diario fundador en 1964 con redacción extensa, pero solo según su propia web.'
+  - 'Sin resultados en verificadores ni prueba externa (Wikipedia/Wikidata) que confirme su estatus.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/laprensa.hn' }
+  - { label: 'Página principal', url: 'https://www.laprensa.hn/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.laprensa.hn/institucionales/acerca-de-la-prensa' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laprensa.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

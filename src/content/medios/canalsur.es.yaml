@@ -1,0 +1,18 @@
+domain: canalsur.es
+name: 'Canal Sur'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Radio y Televisión de Andalucía (RTVA)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Canal Sur como cadena de televisión autonómica pública de Andalucía con web oficial en canalsur.es.'
+  - 'Propietario identificado: Radio y Televisión de Andalucía (RTVA).'
+evidence:
+  - { label: 'Página principal', url: 'https://www.canalsur.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Canal_Sur_Televisi%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2743194' }
+vettedAt: 2026-12-13
+vettedBy: modelo

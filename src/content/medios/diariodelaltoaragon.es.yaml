@@ -1,0 +1,19 @@
+domain: diariodelaltoaragon.es
+name: 'Diario del Alto Aragón'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Publicaciones y Ediciones del Altoaragón, S.A.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico de Huesca con web oficial en este dominio.'
+  - 'Propietario identificado: Publicaciones y Ediciones del Altoaragón, S.A.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariodelaltoaragon.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariodelaltoaragon.es/estaticos/aviso-legal-condiciones-generales.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3573768' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodelaltoaragon.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

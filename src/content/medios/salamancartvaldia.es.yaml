@@ -1,0 +1,18 @@
+domain: salamancartvaldia.es
+name: 'SALAMANCArtv AL DÍA'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo describe como publicación periódica con web oficial en el dominio.'
+  - 'No se ha podido verificar propietario ni redacción (aviso legal ilegible).'
+evidence:
+  - { label: 'Página principal', url: 'https://salamancartvaldia.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://salamancartvaldia.es/aviso_legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805392' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22salamancartvaldia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

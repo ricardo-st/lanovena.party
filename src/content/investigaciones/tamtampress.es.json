@@ -1,0 +1,39 @@
+{
+  "domain": "tamtampress.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se presenta como «Trafico de cultura» con un eslogan informal, lo que sugiere un blog cultural más que un medio profesional. El aviso legal (E2) no contiene información sobre propietario ni equipo editorial; solo muestra comentarios de usuarios de 2012. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad (E3 sin resultados). Sin RDAP y sin datos de propiedad identificables, el medio carece de criterio editorial verificable. Se trata de un blog de nicho sin estructura periodística clara.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://tamtampress.es/",
+      "own": true,
+      "text": "título: TAM-TAM PRESS – TRAFICO DE CULTURA / Piensa, crea, actúa, retumba…; og:site_name: TAM-TAM PRESS; descripción: TRAFICO DE CULTURA / Piensa, crea, actúa, retumba..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://tamtampress.es/nueva-pagina/",
+      "own": true,
+      "text": "Saltar al contenido Cargando... 32 Comentarios Alfredo dice: 20 de septiembre de 2012 a las 15:03 Vaya equipazo guapo que sois!! Me alegra un montón oir las señales del tambor tan cercanas! Cargando... Eloísa Otero dice: 20 de septiembre de 2012 a las 22:21 tam tam, alf… Cargando... Ana Robles dice: 21 de septiembre de 2012 a las 14:06 ¡¡¡Mucha suerte!! Cargando... carlos cuenllas dice: 23 de septiembre de 2012 a las 20:12 Os deseo lo mejor. Cargando... Marta dice: 24 de septiembre de 2012 a las 5:25 Mucha suerte. Cargando... toño morala dice: 24 de septiembre de 2012 a las 10:48 La enhorabuena queridos compañeros/as. La libertad de expresión os debe un fuerte abrazo. Aire renovado limpio para la cultura de este País de sueños inacabados… recibid un fuerte abrazo y adelante,besos. Cargando…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tamtampress.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "‘Carbón, tinta, color’. El 8 de Serranos rinde homenaje al dibujante Manuel Alcorlo"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/tamtampress.es\": context deadline exceeded"
+  ]
+}

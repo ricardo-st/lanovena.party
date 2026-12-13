@@ -1,0 +1,19 @@
+domain: diariosur.es
+name: 'Diario Sur'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Prensa Malagueña, S.A. (Grupo Vocento)'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican Diario Sur como periódico español legítimo, con propietario conocido (Prensa Malagueña / Grupo Vocento).'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariosur.es/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Diario_Sur' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1209144' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariosur.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

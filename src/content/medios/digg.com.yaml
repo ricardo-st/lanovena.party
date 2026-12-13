@@ -1,0 +1,20 @@
+domain: digg.com
+name: 'Digg'
+status: revisar
+kind: agregador
+country: US
+language: en
+owner: 'Betaworks'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikipedia y Wikidata lo describen como agregador/social news website, no como medio periodístico.'
+  - 'El contenido visible es agregado de fuentes externas sin redacción propia identificable.'
+evidence:
+  - { label: 'Página principal', url: 'https://digg.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://digg.com/ai/otqbmwjb' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Digg' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q270478' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22digg.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

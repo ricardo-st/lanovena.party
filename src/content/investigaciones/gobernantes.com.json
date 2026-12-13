@@ -1,0 +1,39 @@
+{
+  "domain": "gobernantes.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La evidencia E1 y E2 provienen del propio medio, lo cual no es suficiente para aprobarlo. La página muestra ser un portal de noticias regional de Veracruz con secciones variadas, pero no se identifica claramente al propietario ni a la redacción (E2 menciona vagamente 'propiedad de la empresa…' sin completar). No hay pruebas externas como Wikipedia o Wikidata que respalden su fiabilidad (E3: sin resultados en verificadores). El contenido del aviso legal parece una plantilla mal montada con código JavaScript visible, lo que sugiere un sitio de bajo nivel editorial. Sin prueba externa alguna, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://gobernantes.com/",
+      "own": true,
+      "text": "título: Gobernantes.com - De Veracruz al mundo; descripción: Portal de noticias y acontecimientos del Estado de Veracruz"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gobernantes.com/nosotros.php",
+      "own": true,
+      "text": "Saturday 12 de December de 2026 Visitas: Hacer gobernantes como página de inicio --\u003e --\u003e --\u003e Inicio ') function expandcontent(cid, aobject){ if (disabletablinks==1) aobject.onclick=new Function(\"return false\") if (document.getElementById \u0026\u0026 turntosingle==0){ highlighttab(aobject) if (previoustab!=\"\") document.getElementById(previoustab).style.display=\"none\" if (cid!=\"\"){ document.getElementById(cid).style.display=\"block\" previoustab=cid } } } function highlighttab(aobject){ if (typeof tabobjlinks==\"undefined\") collectddtabs() for (i=0; i Secciones Memorandum ELECCIONES 2017 Estatal Nacional Policiaca Mundo Perote Tecnolog�a Xalapa Coatzacoalcos Cosoleacaque �lamo Temapache Acayucan Deportes Ciencia Finanzas Sociedad Cultura Espect�culos Medios Medios Nacionales Medios Locales Revistas Vide…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gobernantes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "INE absuelve a Sheinbaum; rechaza eliminar fragmento de la mañanera, donde dijo que Somos tiene 0% de intención de voto... “Solo ejerce su libertad de expresión”"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/gobernantes.com\": context deadline exceeded"
+  ]
+}

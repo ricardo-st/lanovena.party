@@ -1,0 +1,15 @@
+domain: lainoticias.com
+name: 'La i Noticias'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, verificadores, RDAP); solo se dispone de la autopresentación del medio.'
+  - 'Propietario y redacción desconocidos; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://lainoticias.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lainoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

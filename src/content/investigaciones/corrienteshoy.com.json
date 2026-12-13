@@ -1,0 +1,44 @@
+{
+  "domain": "corrienteshoy.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Corrientes Hoy es un diario digital local de la provincia de Corrientes (Argentina), registrado desde 2007 y activo desde 2008 según su propio aviso legal (E1, E3). La página principal lo describe como portal de noticias con secciones variadas (E2). Sin embargo, no se dispone de prueba externa que confirme su identidad ni fiabilidad: no hay entrada en Wikipedia ni Wikidata citada, los verificadores no arrojan resultados (E4) —lo cual no prueba nada— y el propietario no está identificado. Al faltar pruebas externas, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/corrienteshoy.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-02-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.corrienteshoy.com/",
+      "own": true,
+      "text": "título: Corrientes Hoy; og:site_name: Corrientes Hoy; descripción: Portal de noticias de la ciudad de Corrientes, actualidad, galerías de fotos, sociales, eventos, carnavales. Información general y radio en vivo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.corrienteshoy.com/institucional/el-nuevo-diario-digital-de-corrientes",
+      "own": true,
+      "text": "Saltar menú de navegación Teclas de acceso rápido ¿Te gustaría recibir notificaciones de nuestro sitio web? No, gracias Si Recibí las notificaciones Ingrese palabra o frase a buscar: Hablar Facebook Instagram X Youtube {{dayName}} {{day}}/{{month}}/{{year}} {{hour}}:{{minute}} Secciones Economía Política Policiales Judiciales Deportes Nacionales e Internacionales Info General Educación Opinión del Director Opinión del Lector Mujeres de hoy Turismo Encuestas Institucionales Contacto Quiénes somos Mediakit El diario digital de Corrientes Corrientes hoy se renueva y brinda más herramientas para estar mejor informados. A la altura de los principales medios del país, Corrientes Hoy presenta su nuevo diseño. Una página moderna, ágil, accesible y adaptada a las necesidades comunicacionales de sus…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22corrienteshoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Javier Milei lidera la intención de voto y supera por 16 puntos a Axel Kicillof, según una encuesta"
+    }
+  ],
+  "failures": []
+}

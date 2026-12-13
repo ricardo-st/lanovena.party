@@ -1,0 +1,17 @@
+domain: diocesisvitoria.org
+name: 'Diócesis de Vitoria'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Web oficial de la Diócesis de Vitoria con información institucional transparente.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://diocesisvitoria.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diocesisvitoria.org/transparencia/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diocesisvitoria.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

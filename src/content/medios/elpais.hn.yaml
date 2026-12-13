@@ -1,0 +1,16 @@
+domain: elpais.hn
+name: 'Diario El País (Honduras)'
+status: revisar
+kind: digital
+country: HN
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (ni Wikipedia, ni verificadores, ni RDAP); solo la autopresentación del medio.'
+  - 'Propietario y redacción desconocidos; no se halló página legal ni datos de registro.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elpais.hn/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elpais.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

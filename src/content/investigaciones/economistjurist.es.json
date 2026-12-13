@@ -1,0 +1,46 @@
+{
+  "domain": "economistjurist.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica como titular a DIFUSIÓN JURÍDICA Y TEMAS DE ACTUALIDAD S.L., con domicilio en Madrid y CIF B-59888172, lo que satisface el criterio de propietario identificado. La página principal (E1) se presenta como revista jurídica online líder en España, con secciones editoriales variadas (reportajes, opinión, entrevistas, jurisprudencia). No hay entrada en Wikipedia ni Wikidata para este medio; la búsqueda en Wikipedia (E3) arrojó un resultado irrelevante sobre Leopold Kohr. Los verificadores no tienen resultados negativos (E4), pero tampoco positivos. Al faltar una prueba externa independiente (Wikipedia, Wikidata o verificadores que confirmen su existencia como medio), no puedo aprobarlo según las reglas, aunque los datos internos son coherentes. Se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.economistjurist.es/",
+      "own": true,
+      "text": "título: Economist \u0026 Jurist | Diario líder en información jurídica; og:site_name: Economist \u0026 Jurist; descripción: Una de las revistas jurídicas online más destacadas y que es líder en España. Noticias de actualidad jurídicas, casos jurídicos reales, demandas civiles, etc..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.economistjurist.es/aviso-legal/",
+      "own": true,
+      "text": "--\u003e Noticias jurídicas Premios E\u0026J Group Reportajes Opinión Entrevistas Legislación Jurisprudencia Casos de éxito Despachos Estilo de Vida Hemeroteca Formación Webinars Próximos Webinars Hemeroteca Webinar ITTI Sports Institute E\u0026J School Podcast Ultima Ratio LegalTech Zone Flash Legal Lo peor de nosotros Premium Connect with us 1)history.back(); else location.href='/app';\" href=\"javascript:void()\"\u003e INICIAR SESIÓN INICIAR SESIÓN CREAR UNA CUENTA Noticias jurídicas Premios E\u0026J Group Reportajes Opinión Entrevistas Legislación Jurisprudencia Casos de éxito Despachos Estilo de Vida Hemeroteca Formación Webinars Próximos Webinars Hemeroteca Webinar ITTI Sports Institute E\u0026J School Podcast Ultima Ratio LegalTech Zone Flash Legal Lo peor de nosotros Premium SUBSCRÍBETE INICIAR SESIÓN SUBSCRÍBETE…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Leopold_Kohr",
+      "own": false,
+      "text": "Leopold Kohr. Austrian economist, jurist and political scientist (1909–1994). Leopold Kohr was an economist, jurist and political scientist known both for his opposition to the \"cult of bigness\" in social organization and as one of those who inspired the Small Is Beautiful movement. For almost twenty years, he was Professor of Economics and Public Administration at the University of Puerto Rico. He described himself as a \"philosophical anarchist.\" His most influential work was The Breakdown of Nations. In 1983, he was awarded the Right Livelihood Award for \"his early inspiration of the movement for a human scale.\" Kohr is considered to represent anti-imperialist, anti-capitalist, and anti-utilitarist concepts and ideology. He was also considered a green anarchist. Kohr was a mentor of E. F…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22economistjurist.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El nuevo pulso desde Bruselas contra la regulación penal de la malversación de fondos públicos europeos"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/economistjurist.es\": context deadline exceeded"
+  ]
+}

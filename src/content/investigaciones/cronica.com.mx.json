@@ -1,0 +1,47 @@
+{
+  "domain": "cronica.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) identifican La Crónica de Hoy como un periódico mexicano con web oficial en cronica.com.mx, propietario Jorge Kahwagi Macari, activo desde 1996. Cumple la regla de aprobación por descripción externa como diario con dominio coincidente. E4 muestra una verificación de Verificado sobre contenido falso relacionado con México, pero no implica que el medio difunda bulos; al contrario, es un fact-checker externo señalando un tema. El titular de E5 sobre Netanyahu y la CPI sugiere una línea editorial centrada-derecha, coherente con la orientación conocida del medio. Los verificadores no lo señalan como fuente problemática. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cronica.com.mx:443/",
+      "own": true,
+      "text": "título: La Crónica de Hoy; og:site_name: La Crónica de Hoy; descripción: Últimas noticias de política, cultura, deportes y opinión desde México"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Cr%C3%B3nica_de_Hoy",
+      "own": false,
+      "text": "La Crónica de Hoy. periódico mexicano. La Crónica de Hoy es un periódico mexicano publicado en la Ciudad de México."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6462111",
+      "own": false,
+      "text": "La Crónica de Hoy: periódico mexicano. Es: diario, sitio web de noticias, periódico. Propietario: Jorge Kahwagi Macari. País: México. Desde: 1996. Web oficial: http://www.cronica.com.mx/noticias.php (el dominio cronica.com.mx)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronica.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falsa demolición de iglesias “promovidas” por gobierno de CDMX, es un video del 2016 - Verificado (Verificado)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Netanyahu, en la antesala de enfrentar a la justicia de Israel y de la CPI"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/cronica.com.mx\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: laopcion.com.mx
+name: 'La Opción de Chihuahua'
+status: revisar
+kind: digital
+country: MX
+language: es
+owner: 'La Opción de Chihuahua S. de R.L. de C.V.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local mexicano con propietario identificado por el propio sitio, pero sin verificación externa.'
+  - 'Sin resultados en verificadores ni en fuentes externas como Wikipedia o Wikidata.'
+evidence:
+  - { label: 'Página principal', url: 'https://laopcion.com.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://laopcion.com.mx/pagina/contacto.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laopcion.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: elfinanciero.com.mx
+name: 'El Financiero'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Grupo Multimedia Lauman'
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico mexicano con propietario (Grupo Multimedia Lauman) y web oficial confirmada.'
+  - 'Sin señalamientos de verificadores por contenido falso repetido del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elfinanciero.com.mx:443/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elfinanciero.com.mx:443/quienes-somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Financiero' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q42911288' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elfinanciero.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

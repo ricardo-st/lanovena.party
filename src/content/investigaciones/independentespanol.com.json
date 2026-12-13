@@ -1,0 +1,39 @@
+{
+  "domain": "independentespanol.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "No se dispone de pruebas externas (Wikipedia, Wikidata) que identifiquen este medio. El aviso legal (E2) no muestra propietario ni redacción claros; el contenido parece ser copiado o agregado de Associated Press sin atribución adecuada como fuente propia. Sin RDAP y sin verificadores con resultados (E3), no hay forma de confirmar su legitimidad ni trayectoria editorial. La ausencia de información sobre propietario y la naturaleza aparentemente agregadora del contenido impiden aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.independentespanol.com/",
+      "own": true,
+      "text": "título: Independent en Español; og:site_name: Independent Español; descripción: Noticias en Español de alta calidad: las últimas noticias del momento en su idioma."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.independentespanol.com/tecnologia/presidente-de-microsoft-se-suma-a-exhortos-por-limites-de-seguridad-de-ia-y-pide-limites-legales-b3099097.html",
+      "own": true,
+      "text": "Thank you for registering Please refresh the page or navigate to another page on the site to be automatically logged in Please refresh your browser to be logged in Skip to content Edición en Español UK Edition US Edition Noticias Estilo Entretenimiento Espacio Deportes Desliza al siguiente artículo Bookmark popover Removed from bookmarks Close popover MICROSOFT-IA ( AP ) La inteligencia artificial está avanzando tan rápido que ha llegado el momento de establecer “límites legales” a las capacidades más peligrosas de la tecnología, señaló el martes el presidente de Microsoft , Brad Smith. Smith fijó la postura del gigante tecnológico sobre la seguridad de la IA en un extenso ensayo publicado en internet, sumándose al creciente número de voces que abogan por regulaciones más estrictas para pr…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22independentespanol.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Renuncia primer ministro de Bélgica al no superar bloqueo presupuestario"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/independentespanol.com\": context deadline exceeded"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: cronica.com.mx
+name: 'La Crónica de Hoy'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Jorge Kahwagi Macari'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo describen como periódico mexicano con web oficial en este dominio.'
+  - 'Propietario identificado: Jorge Kahwagi Macari.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.cronica.com.mx:443/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Cr%C3%B3nica_de_Hoy' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6462111' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cronica.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

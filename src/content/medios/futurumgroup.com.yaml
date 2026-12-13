@@ -1,0 +1,16 @@
+domain: futurumgroup.com
+name: 'Futurum Group'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'Daniel Newman (CEO)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Empresa privada de investigación tecnológica con CEO identificado (Daniel Newman), pero sin prueba externa que respalde su fiabilidad como medio informativo.'
+evidence:
+  - { label: 'Página principal', url: 'https://futurumgroup.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://futurumgroup.com/about-us/leadership-team/' }
+vettedAt: 2026-12-13
+vettedBy: modelo

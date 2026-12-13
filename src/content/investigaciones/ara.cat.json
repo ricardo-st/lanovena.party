@@ -1,0 +1,40 @@
+{
+  "domain": "ara.cat",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que ara.cat es un periódico en línea con web oficial en ese dominio. La propia página (E1) se identifica como diario en catalán. Los resultados de verificadores (E3) muestran artículos de verificación publicados por el propio medio, no señalamientos contra él. Sin embargo, no consta propietario ni empresa editora por ninguna prueba externa independiente, y no se pudo acceder a la página legal ni al RDAP. Aun así, la regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, procede aprobar aunque no conste el propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ara.cat/",
+      "own": true,
+      "text": "título: Diari ARA | Notícies i actualitat al diari líder en català; descripción: Diari líder en català: troba les últimes notícies, reportatges i articles per informar-te de tota l'actualitat de Catalunya, Espanya i el món."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q139827061",
+      "own": false,
+      "text": ". Es: periódico en línea. Web oficial: http://www.ara.cat/ (el dominio ara.cat)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ara.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "En qué mintieron y en qué dijeron la verdad? La verificación del debate a cuatro - Diari ARA (Diari ARA) | Plebiscito y desinformación - Diari ARA (Diari ARA) | México cierra en falso el choque con España por el pasado colonial - Diari ARA (Diari ARA) | Golpe a los SMS que nos quieren estafar - Diari ARA (Diari ARA) | Odio y desinformación en Ceuta - Diari ARA (Diari ARA)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Junta Electoral Central rechaza los recursos de Vox por los resultados del voto exterior"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/ara.cat\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

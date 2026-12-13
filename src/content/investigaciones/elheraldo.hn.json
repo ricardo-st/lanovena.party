@@ -1,0 +1,39 @@
+{
+  "domain": "elheraldo.hn",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El Heraldo es un diario hondureño con estructura editorial extensa y bien definida (E2), incluyendo secciones de verificación propia (EH Verifica). Sin embargo, no se dispone de prueba externa que lo respalde: RDAP falló (sin datos) y no hay resultados en Google News de verificadores externos (E3), lo cual no confirma fiabilidad. No consta propietario ni empresa editora en ninguna prueba. Al faltar pruebas externas y propietario identificado, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elheraldo.hn/",
+      "own": true,
+      "text": "título: Noticias de Honduras: Última hora, sucesos y más; og:site_name: www.elheraldo.hn; descripción: Mantente al día con las noticias más recientes de Honduras y el mundo en El Heraldo. Explora reportajes en profundidad y actualizaciones constantes."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elheraldo.hn/institucionales/anuncieseconnosotros",
+      "own": true,
+      "text": "Noticias Internacionales EH Plus Investigaciones Data EH Explica Interactivos Inicio Honduras EH Verifica Economía Dinero \u0026 negocios Sendas del café EH Ambiente Brand Studio De interés Acontecer empresarial Ediciones comerciales Tegucigalpa Fotogalerías Honduras Sucesos Entretenimiento Deportes Tegucigalpa en fotos Mundo Entretenimiento Sociales Deportes Mundo EH Trámites Videos Hondureños en el mundo Opinión Editorial Columnistas Héroe y Villano Cartas al editor Foto del día Apuntes Trending Utilidad Tecnología Salud y belleza Sexo y pareja Empleos Motores Revistas Tictac Siempre Crímenes Buen provecho Especiales Documentos Edición diaria Edición PDF El Heraldo La Prensa Diez Revista Estilo Buen Provecho Revista E\u0026N Suscripción Suscríbete Ingresar Lo último Honduras Sucesos Entretenimient…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elheraldo.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso IHSS: padre de Gerardo Torres y otros dos acusados reciben arresto domiciliario"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/elheraldo.hn\": context deadline exceeded"
+  ]
+}

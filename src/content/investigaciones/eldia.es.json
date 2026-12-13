@@ -1,0 +1,39 @@
+{
+  "domain": "eldia.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran un medio digital con secciones amplias, columnistas nombrados y presencia en redes sociales, lo que sugiere una redacción real. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de medio establecido ni la identidad de su propietario editorial. E3 indica que los verificadores no tienen resultados sobre el medio, lo cual no aporta información positiva ni negativa. La ausencia de RDAP impide verificar antigüedad del dominio. Sin prueba externa que respalde la fiabilidad del medio, no puede aprobarse; la falta de pruebas es suficiente para remitir a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.eldia.es/",
+      "own": true,
+      "text": "título: Eldía.es Tenerife - Noticias de Tenerife, Canarias, España y el mundo en Eldía.es Tenerife; descripción: Últimas noticias de Tenerife, Canarias y toda la actualidad de noticias de España y el mundo. Última hora, opinión, vídeos, fotos... La mejor información de Tenerife y Canarias."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldia.es/canarias/2026/12/12/tiburones-rayas-canarias-peligro-empresas-137421369.html",
+      "own": true,
+      "text": "Saltar al contenido principal Saltar al pie de página Secciones Tenerife Santa Cruz de Tenerife Canarias Canarias La Palma La Gomera El Hierro Gran Canaria Lanzarote Fuerteventura Parlamento Deportes Deportes CD Tenerife CD Tenerife femenino CB Canarias Deporte canario Fútbol Baloncesto Fórmula 1 MotoGP Resultados Economía Economía Activos Turismo Comunicación empresarial Finanzas personales Subvenciones Energía Sociedad Sociedad Salud Ciencia Tecnología Medio Ambiente Sucesos Sucesos Tribunales Investigación Violencia machista Desaparecidos Delitos informáticos Opinión Opinión Alfonso González Jerez Myriam Albéniz Gerardo Pérez Jorge Bethencourt Francisco Pomares Humor Reina el Sabor Reina el Sabor Recetas La barra Restaurantes Podcast: La penúltima El enófilo Cultura Cultura Abril Cine M…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vox ve en el regreso de Puigdemont la 'exaltación' de la 'impunidad a cambio de investiduras'"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/eldia.es\": context deadline exceeded"
+  ]
+}

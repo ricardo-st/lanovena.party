@@ -1,0 +1,46 @@
+{
+  "domain": "diariodelaltoaragon.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Diario del Alto Aragón es un periódico de Huesca fundado en 1985 con web oficial en este dominio. El aviso legal (E2) identifica al propietario: Publicaciones y Ediciones del Altoaragón, S.A., sociedad mercantil española con NIF y domicilio en Huesca. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. Cumple los criterios de aprobación: medio identificado como periódico con prueba externa (Wikidata), propietario conocido y sin señalamientos de desinformación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodelaltoaragon.es/",
+      "own": true,
+      "text": "título: Diario del Alto Aragón; og:site_name: www.diariodelaltoaragon.es - Últimas Noticias; descripción: Noticias de Huesca y las comarcas altoaragonesas. Toda la información de actualidad sobre la Jacetania, Sobrarbe, Alto Gállego, Cinca Medio, Bajo Cinca, La Hoya, La Litera y Ribagorza en la web de Diario del AltoAragón"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariodelaltoaragon.es/estaticos/aviso-legal-condiciones-generales.html",
+      "own": true,
+      "text": "Diario del Alto Aragón Iniciar sesión Mi perfil Salir Inicia sesión / Regístrate Secciones Huesca Comarcas Aragón SD Huesca Deportes Cultura Actualidad Opinión Esquelas Síguenos en nuestras RRSS OBJETO Y ALCANCE El presente documento contiene la información legalmente exigible con arreglo a la normativa sobre servicios de la sociedad de la información y de comercio electrónico, consumidores y usuarios, publicidad, protección de datos y demás aplicable con carácter general a los servicios disponibles en el sitio web www.diariodelaltoaragon.es . Estas condiciones se aplicarán a todos los servicios prestados por Publicaciones y Ediciones del Altoaragón, S.A., en especial para usuarios registrados, a excepción de los servicios de suscripción a la edición impresa de Diario del AltoAragón que se…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3573768",
+      "own": false,
+      "text": "Diario del AltoAragón: Periódico de Huesca fundado en 1985. Es: periódico. Desde: 1985. Web oficial: http://www.diariodelaltoaragon.es/ (el dominio diariodelaltoaragon.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodelaltoaragon.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cumbre de líderes en un país sin timón"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/diariodelaltoaragon.es\": context deadline exceeded"
+  ]
+}

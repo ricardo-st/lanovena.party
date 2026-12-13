@@ -1,0 +1,53 @@
+{
+  "domain": "europafm.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen Europa FM como una emisora de radio española, propiedad de Atresmedia, con web oficial en europafm.com. La propia web (E1, E2) confirma que es una cadena musical nacional con programación, locutores y noticias. No hay señalamientos en verificadores (E5). Al ser descrita por fuentes externas como emisora de radio con propietario identificado y sin problemas de fiabilidad, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.europafm.com/",
+      "own": true,
+      "text": "título: Europa FM: la radio con la mejor música y las noticias de tus artistas favoritos | Europa FM; og:site_name: EuropaFM; descripción: Escucha Europa FM, la radio con tus éxitos de hoy y tus favoritas de siempre. Cuerpos Especiales, Me pones y mucho más"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.europafm.com/",
+      "own": true,
+      "text": "Europa FM - La mejor música, virales, celebrities y estilo de vida | Europa FM DIRECTO DIRECTO Ver programación DIRECTO 30 AÑOS MÚSICA Local de Ensayo Europa FM ESTRENOS Conciertos Novedades musicales ENTREVISTAS REMEMBER EUROPA FM MÚSICA PROGRAMAS CUERPOS ESPECIALES ME PONES LOCUTORES EUROPA FM PROGRAMAS NOTICIAS FAMOSOS CINE Y TELEVISIÓN VIRALES ESTILO DE VIDA NOTICIAS EVENTOS Y CONCURSOS Ir a la noticia LUNES, 21 DE DICIEMBRE Edurne celebra la Navidad como artista invitada de Local de Ensayo Europa FM Christmas Edition Ir a la noticia CRÓNICA Siloé firma una noche \"histórica\" en Starlite Madrid con un emotivo homenaje a Supersubmarina Ir a la noticia PRESENTA 'DE LAS CANCIONES INFINITAS' Supersubmarina: \"Algunas canciones estaban muy claras y el resto las fuimos consensuando\" Ir a la no…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Europa_FM",
+      "own": false,
+      "text": "Europa FM. emisora de radio española. Europa FM es una emisora radiofónica musical española, propiedad de Atresmedia. Sus estudios centrales están en Barcelona y cuenta con cobertura nacional a través de una cadena de emisoras en frecuencia modulada, DAB, TDT, satélite FTA, internet y aplicaciones móviles."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q575995",
+      "own": false,
+      "text": "Europa FM: emisora de radio española. Es: emisora de radio. Propietario: Atresmedia. País: España, Andorra. Desde: 1996. Web oficial: http://www.europafm.com/ (el dominio europafm.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22europafm.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Concierto de Hombres G en Madrid hoy sábado: horario, setlist, cómo llegar al Movistar Arena y puertas de acceso | Siloé firma una noche \"histórica\" en Starlite Madrid con un emotivo homenaje a Supersubmarina"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/europafm.com\": context deadline exceeded"
+  ]
+}

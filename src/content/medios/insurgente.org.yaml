@@ -1,0 +1,15 @@
+domain: insurgente.org
+name: 'Insurgente'
+status: revisar
+kind: digital
+language: es
+orientation: izq
+admiralty: D
+reasons:
+  - 'Se autodefine como ''diario de contrainformación'', sin respaldo externo.'
+  - 'Sin propietario, redacción ni verificación externa identificables.'
+evidence:
+  - { label: 'Página principal', url: 'https://insurgente.org/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22insurgente.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

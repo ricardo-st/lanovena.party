@@ -1,0 +1,18 @@
+domain: corrienteshoy.com
+name: 'Corrientes Hoy'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital local argentino con antigüedad (desde 2008) pero sin prueba externa de identidad.'
+  - 'Sin verificaciones disponibles; ausencia de resultados no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/corrienteshoy.com' }
+  - { label: 'Página principal', url: 'https://www.corrienteshoy.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.corrienteshoy.com/institucional/el-nuevo-diario-digital-de-corrientes' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22corrienteshoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

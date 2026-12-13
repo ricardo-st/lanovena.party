@@ -1,0 +1,17 @@
+domain: eldia.es
+name: 'El Día (eldia.es)'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Medio digital canario con estructura editorial visible pero sin prueba externa de identidad ni propietario.'
+  - 'Sin resultados en verificadores, lo que no confirma fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.eldia.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldia.es/canarias/2026/12/12/tiburones-rayas-canarias-peligro-empresas-137421369.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

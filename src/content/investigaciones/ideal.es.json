@@ -1,0 +1,53 @@
+{
+  "domain": "ideal.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Ideal como un periódico español fundado en 1932 con web oficial en ideal.es, lo que confirma su condición de medio establecido. El aviso legal (E2) identifica al propietario: Corporación de Medios de Andalucía, S.A., sociedad inscrita en el Registro Mercantil de Granada. La búsqueda en verificadores (E5) no arrojó señalamientos contra este medio; los resultados son sobre otros temas y medios distintos. La prueba de Wikipedia (E3) es una página de desambiguación sin información relevante. Al cumplirse la regla de Wikidata/Wikipedia + dominio oficial + ausencia de verificaciones negativas, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ideal.es/",
+      "own": true,
+      "text": "título: IDEAL | Periódico de las noticias de Granada; og:site_name: Ideal; descripción: Noticias de Granada y su provincia. Actualidad de última hora en IDEAL, periódico líder en Andalucía."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ideal.es/aviso-legal.html",
+      "own": true,
+      "text": "Elige una edición: Granada Almería Jaén Borrar Buscar Cancelar Es noticia Granada 2031 Sucesos Granada Granada CF Portada Granada Costa Provincia Área Metropolitana Granada CF Factoría de Empresas Baza Guadix Loja Andalucía Opinión Culturas Aula de Cultura Covirán Granada Deportes Economía España Mundo Sociedad Vivir Copiloto Podcast Planes Gourmet MiUGR Semana Santa Granada XLSemanal Pantallas Historias visuales Podcast Newsletters Esquelas Hemeroteca Servicios Hemeroteca Digital Promociones El Tiempo Programación TV RSS Noticias IDEAL Pasatiempos Oferplan De tiendas Guia de Ocio Coches Formación Síguenos Facebook X LinkedIn Instagram Edición: Granada Almería Jaén SUSCRÍBETE Iniciar sesión Aviso legal Portada Aviso legal La presente página web, con dirección URL www.ideal.es (“Sitio Web”)…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Ideal",
+      "own": false,
+      "text": "Ideal. página de desambiguación de Wikimedia. El término ideal puede referirse a:"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5908242",
+      "own": false,
+      "text": "Ideal: periódico español (1932-). Es: periódico. País: España. Desde: 1932. Web oficial: http://www.ideal.es/ (el dominio ideal.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ideal.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que haya rangos permisibles de coliformes en el agua para consumo humano, su presencia debe ser nula - Grupo Animal (Grupo Animal) | “Lo ideal es que el dolor te transforme y te enseñe”: Manuela González - ELHERALDO.CO (ELHERALDO.CO) | Actualidad - Boletos falsos: Cómo identificarlos y evitar ser estafados - DineroenImagen (DineroenImagen)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Diputación impulsa a las startups de la Incubadora El Carmen, que buscan más de 3 millones de euros de inversión"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/ideal.es\": context deadline exceeded"
+  ]
+}

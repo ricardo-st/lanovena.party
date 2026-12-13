@@ -1,0 +1,39 @@
+{
+  "domain": "laopcion.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como un periódico digital de Chihuahua, México (E1), con propietario declarado: La Opción de Chihuahua S. de R.L. de C.V. (E2). Sin embargo, no hay pruebas externas que corroboren su fiabilidad: no aparece en Wikipedia ni Wikidata, y la búsqueda en verificadores no arrojó resultados (E3), lo cual no prueba que sea fiable. El RDAP tampoco pudo consultarse. Se trata de un medio local mexicano con estructura editorial visible pero sin validación externa alguna. Con estas dudas, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://laopcion.com.mx/",
+      "own": true,
+      "text": "título: La Opción de Chihuahua; og:site_name: La Opción de Chihuahua; descripción: Periódico Digital líder en Chihuahua, lee las noticias al momento que están sucediendo, la única opción para estar bien enterado."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://laopcion.com.mx/pagina/contacto.html",
+      "own": true,
+      "text": "Inicio Local Juárez NCG Delicias Parral Ojinaga Nacional Espectáculos Cancha Opinión Cerrar Buscar... Versión PC Secciones Inicio Local Juárez NCG Delicias Parral Ojinaga Nacional Espectáculos Cancha Opinión Hemeroteca Columnas La Fuente Móvil Cambio y Fuera El Rocker Más Clasificado Última hora Viral Información Contáctenos Anúnciate con nosotros Términos y Condiciones Aviso de Privacidad © La Opción de Chihuahua S. de R.L. de C.V. 2026. Todos los derechos reservados. Contacto ¿Tienes alguna pregunta, comentario o sugerencia sobre nuestras noticias y contenido? ¡Estamos aquí para escucharte! valoramos tu opinión y estamos comprometidos en brindarte información precisa y relevante. Si deseas ponerte en contacto con nosotros, no dudes en llenar el formulario que se encuentra a continuación.…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laopcion.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Promueve alcaldesa de Guadalupe y Calvo amparo"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/laopcion.com.mx\": context deadline exceeded"
+  ]
+}

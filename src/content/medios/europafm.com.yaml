@@ -1,0 +1,19 @@
+domain: europafm.com
+name: 'Europa FM'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Atresmedia'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata la identifican como emisora de radio española propiedad de Atresmedia.'
+  - 'Wikidata confirma el dominio europafm.com como web oficial.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.europafm.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Europa_FM' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q575995' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22europafm.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

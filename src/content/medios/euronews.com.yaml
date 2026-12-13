@@ -1,0 +1,21 @@
+domain: euronews.com
+name: 'Euronews'
+status: aprobado
+kind: television
+country: FR
+language: en
+owner: 'Alpac Capital'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que Euronews es una cadena de televisión de noticias europea con web oficial en euronews.com.'
+  - 'Los verificadores no señalan a Euronews como fuente de desinformación; aparece reportando sobre falsos contenidos atribuidos a otros.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/euronews.com' }
+  - { label: 'Página principal', url: 'https://www.euronews.com:443/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.euronews.com:443/2026/12/10/billionaire-controversy-why-is-everyone-talking-about-nicky-hilton-and-this-lobster-salad' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Euronews' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q8478' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22euronews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

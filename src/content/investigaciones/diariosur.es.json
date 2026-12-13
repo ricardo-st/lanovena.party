@@ -1,0 +1,53 @@
+{
+  "domain": "diariosur.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia en inglés (E3) describe Diario Sur como un periódico diario español en Málaga y lo atribuye a Prensa Malagueña, S.A., propiedad de Grupo Vocento. Wikidata (E4) confirma que es un periódico español fundado en 1937 con web oficial en diariosur.es. No hay señalamientos en verificadores (E5). Cumple la regla de aprobación por Wikipedia/Wikidata como periódico con dominio confirmado. Se trata de un medio regional consolidado dentro del grupo Vocento, sin indicios de problemas editoriales.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariosur.es/",
+      "own": true,
+      "text": "título: SUR, diario de Málaga. Noticias de Malaga; og:site_name: Diario Sur; descripción: Sur.es, las noticias de última hora y la actualidad de Málaga. Actualidad, deportes, ocio, planes, clasificados"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariosur.es/malaga-capital/asociaciones-empresarios-ven-ilegalidades-moratoria-turistica-malaga-20261130220501-nt.html",
+      "own": true,
+      "text": "Saltar al contenido Borrar Buscar Cancelar Es noticia Portada Málaga Málaga capital SUR Marbella SUR Vélez-Málaga Costa del Sol Axarquia Interior Gran Málaga SUR Rincón SUR Ronda SUR Torremolinos Turismo Universidades Crónica UMA Semana Santa de Málaga Carnaval Feria de Málaga Sucesos Andalucía Elecciones Andaluzas 17M Málaga CF Unicaja baloncesto Deportes Málaga C.F. Unicaja Baloncesto Fútbol Baloncesto Balonmano Tenis Motor Ciclismo Golf Dorsal SUR Más deportes Elecciones Generales 2026 29N Opinión Crónica UMA España Málaga en Futuro Mi bolsillo Economía Empresas Empresas del SUR Empresas malagueñas Agro Málaga Agroalimentación Vivienda Pensiones Trabajo Fiscalidad Mercados Tecnología Empresas Emprendedores Explora Gastronomía Restaurantes Gastrohistorias Gastropistas Vinos Aceites Recet…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Diario_Sur",
+      "own": false,
+      "text": "Diario Sur. Spanish daily newspaper in Málaga, Spain. Diario Sur is a regional newspaper of Málaga, Spain. It is owned by the Prensa Malagueña, S.A., owned by Grupo Vocento."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1209144",
+      "own": false,
+      "text": "Sur: periódico español. Es: periódico. País: España. Desde: 1937. Web oficial: https://www.diariosur.es/ (el dominio diariosur.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariosur.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los días del Gobierno en funciones"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/diariosur.es\": context deadline exceeded"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: hackernoon.com
+name: 'HackerNoon'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'David Smooke (CEO)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikidata lo cataloga como revista/blog software; es una plataforma abierta con 50K+ escritores contribuidores y solo ~20 personas en el equipo central.'
+  - 'Sin resultados en verificadores externos, ni positivos ni negativos.'
+evidence:
+  - { label: 'Página principal', url: 'https://hackernoon.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://hackernoon.com/p/about' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q124690493' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hackernoon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

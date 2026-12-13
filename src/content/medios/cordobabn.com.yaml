@@ -1,0 +1,15 @@
+domain: cordobabn.com
+name: 'Córdoba Buenas Noticias'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin pruebas externas: solo se conoce el contenido autopromocional del medio.'
+  - 'Propietario y redacción no identificados; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.cordobabn.com/' }
+vettedAt: 2026-12-13
+vettedBy: modelo

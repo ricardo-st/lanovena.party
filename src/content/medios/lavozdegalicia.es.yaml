@@ -1,0 +1,20 @@
+domain: lavozdegalicia.es
+name: 'La Voz de Galicia'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Fundación Santiago Rey Fernández-Latorre'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Periódico español identificado por Wikipedia y Wikidata como diario con web oficial en este dominio.'
+  - 'Propietario (Fundación Santiago Rey Fernández-Latorre) y redacción identificados en aviso legal.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lavozdegalicia.es:443/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lavozdegalicia.es:443/docs/aviso_legal.htm' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Voz_de_Galicia' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3312427' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavozdegalicia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

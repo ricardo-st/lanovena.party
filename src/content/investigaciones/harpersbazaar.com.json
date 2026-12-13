@@ -1,0 +1,47 @@
+{
+  "domain": "harpersbazaar.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) identifican Harper's Bazaar como una revista de moda estadounidense fundada en 1867, propiedad de Hearst Communications, con web oficial en harpersbazaar.com. La página principal (E1) confirma que se trata de la misma publicación. No hay señalamientos en verificadores (E4). Se trata de una marca consolidada y reconocida con propietario externo confirmado por fuentes independientes.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.harpersbazaar.com/",
+      "own": true,
+      "text": "título: Harper's BAZAAR - Your Source for Fashion Trends, Beauty Tips, Pop Culture News, and Celebrity Style; og:site_name: Harper's BAZAAR; descripción: Sophisticated, elegant and provocative, Harper's Bazaar is your source for fashion trends straight from the runway, makeup and hair inspiration, chic wedding and travel ideas, plus all of your movie, TV, and pop culture news."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Harper's_Bazaar",
+      "own": false,
+      "text": "Harper's Bazaar. revista de moda estadounidense. Harper’s Bazaar es una revista de moda fundada en 1867 en Estados Unidos como Harper's Bazar, por Mary Louise Booth. Las páginas de la revista han contado con importantes colaboraciones como son Carmel Snow, Carrie Donovan, Liz Tilberis y fotógrafos como Man Ray, Irving Penn, Richard Avedon, Milton H. Greene, Hiro, Inez Van Lamsweerde y Patrick Demarchelier. Inicialmente, fue publicada semanalmente hasta 1901, momento en el que se convirtió en mensual. Hearst Corporation, el propietario actual, adquirió la revista en 1912."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q654606",
+      "own": false,
+      "text": "Harper's Bazaar: revista de moda estadounidense. Es: revista, sitio web. Propietario: Hearst Communications. Desde: 1867. Web oficial: https://harpersbazaar.com (el dominio harpersbazaar.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22harpersbazaar.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lorca, Dalí, Camarón y Almodóvar: la exposición gratuita que conecta el flamenco con el arte español"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/harpersbazaar.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "domain": "lecturas.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene un registro antiguo (E1), pero eso por sí solo no aporta fiabilidad. No se ha podido acceder a la home page (HTTP 403), por lo que no se puede identificar propietario, redacción ni línea editorial. El contenido visible (E3) parece ser entrevistas o declaraciones de terceros con titulares tipo SEO, lo que sugiere un agregador o portal de contenidos más que un medio periodístico propiamente dicho. No hay verificaciones externas en verificadores (E2), pero tampoco pruebas externas como Wikipedia o Wikidata que confirmen su condición de medio. Sin información suficiente para aprobarlo ni elementos concretos para vetarlo, corresponde marcarlo como revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lecturas.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-06-23."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lecturas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "María Francés, politóloga: “Alberto Núñez Feijóo ha ganado las elecciones y llega a esta etapa con parte del trabajo de imagen hecho. El cambio más importante ahora está en cómo comparece” | María Francés, politóloga: “Alberto Núñez Feijóo ha ganado las elecciones y llega a esta etapa con parte del trabajo de imagen hecho. El cambio más importante ahora está en cómo comparece”"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

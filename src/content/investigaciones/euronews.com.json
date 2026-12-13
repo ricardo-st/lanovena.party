@@ -1,0 +1,58 @@
+{
+  "domain": "euronews.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Euronews como una emisora de televisión de noticias europea, con web oficial en euronews.com. El RDAP (E1) confirma un dominio registrado desde 1997, coherente con la fundación en 1993 según Wikidata. Los resultados de verificadores (E6) muestran que Euronews aparece como medio que denuncia campañas de desinformación, no como fuente de las mismas. Wikipedia indica que desde diciembre de 2021 es propiedad mayoritaria de Alpac Capital. La regla establece que si Wikipedia o Wikidata describen el medio como cadena de televisión con la web oficial en este dominio y los verificadores no lo señalan, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/euronews.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-04-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.euronews.com:443/",
+      "own": true,
+      "text": "título: Latest breaking news available as free video on demand | Euronews; og:site_name: euronews; descripción: Latest breaking news available as free video on demand. Stay informed on European and world news about economy, politics, diplomacy… with Euronews."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.euronews.com:443/2026/12/10/billionaire-controversy-why-is-everyone-talking-about-nicky-hilton-and-this-lobster-salad",
+      "own": true,
+      "text": "Go to navigation Go to main content Go to search Go to footer English English Français Deutsch Italiano Español Português Polski Pусский Türkçe Ελληνικά Magyar فارسی العربية Shqip Română ქართული български Srpski BHS Latest Trending US-Israel attack on Iran 2026 War in Ukraine Spain Carles Puigdemont Artificial intelligence Marine Le Pen Latest news Europe News Lisbon and Rome see mass protests over housing crisis and soaring living costs Top News Stories Today Latest news bulletin | December 12th, 2026 – Evening Europe News Protests across Germany call for constitutional review of AfD No Comment Mass protests in Rome and Berlin over Italy's government and Germany's far right EU News Categories EU News European Parliament European Commission Ursula von der Leyen Featured The Ring The Ring i…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Euronews",
+      "own": false,
+      "text": "Euronews. emisora de televisión de noticias europea. Euronews es un canal de televisión dedicado a las noticias y la información. Originalmente fue propiedad conjunta de varias organizaciones de radiodifusión estatales europeas y del norte de África. Desde diciembre de 2021 es propiedad mayoritaria (88 %) de Alpac Capital, una empresa portuguesa."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8478",
+      "own": false,
+      "text": "Euronews: emisora de televisión de noticias europea. Es: emisora de televisión, canal de televisión temático. País: Francia, Bélgica. Desde: 1993. Web oficial: http://www.euronews.com/ (el dominio euronews.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22euronews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Matryoshka, la campaña de desinformación que apunta al 29N - Euronews.com (Euronews.com) | Crean un vídeo falso de 'Euronews' para inventar un tiroteo en la OTAN - Euronews (Euronews) | Un vídeo falso atribuido a 'Euronews' implica a los padres de Zelenski - Euronews.com (Euronews.com) | Hackean una radio polaca para sembrar una falsa crisis fronteriza - Euronews.com (Euronews.com) | Las redes sociales y los vacíos legales alimentan la desinformación en la crisis migratoria de Ceuta - Euronews (Euronews)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bart De Wever, primer ministro belga, dimite"
+    }
+  ],
+  "failures": []
+}

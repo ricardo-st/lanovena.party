@@ -1,0 +1,19 @@
+domain: substack.com
+name: 'Substack'
+status: vetado
+kind: agregador
+country: US
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Substack es una plataforma/agregador de newsletters, no un medio con redacción ni proceso editorial propio.'
+  - 'Cualquier usuario puede publicar sin verificación; el dominio no garantiza fiabilidad del contenido individual.'
+evidence:
+  - { label: 'Página principal', url: 'https://substack.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://substack.com/profile/41011297-dan-koe/note/c-410069241' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Substack' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q63435709' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22substack.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

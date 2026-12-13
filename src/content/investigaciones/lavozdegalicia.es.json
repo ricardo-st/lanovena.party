@@ -1,0 +1,53 @@
+{
+  "domain": "lavozdegalicia.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican La Voz de Galicia como un periódico español, diario con web oficial en este dominio, fundado en 1882. El aviso legal (E2) detalla la sociedad titular (LA VOZ DE GALICIA, S.A.) y su propietario indirecto (Fundación Santiago Rey Fernández-Latorre), con redacción identificada en Arteixo (A Coruña). No hay señalamientos en verificadores (E5). Cumple todos los criterios para aprobación: medio consolidado, propietario y redacción identificados, verificado externamente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lavozdegalicia.es:443/",
+      "own": true,
+      "text": "título: La Voz de Galicia. Toda la informaci�n y �ltima hora sobre Galicia.; og:site_name: La Voz de Galicia; descripción: Toda la informaci�n y �ltima hora sobre Galicia. La actualidad e informaci�n local sobre Galicia y sus principales ciudades: A Coru�a A Mari�a Arousa, Barbanza, Carballo, Deza, Ferrol, Lemos, Lugo, Ourense, Pontevedra, Santiago, Vigo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lavozdegalicia.es:443/docs/aviso_legal.htm",
+      "own": true,
+      "text": "AVISO LEGAL | LA VOZ DE GALICIA 1. Información general de la titular de la Página Web Conforme a lo establecido en el artículo 6 del Reglamento Europeo 2024/1083 sobre la Libertad de los Medios de Comunicación (EMFA) y lo dispuesto en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, se detalla la información relativa a LA VOZ DE GALICIA. LA VOZ DE GALICIA, S.A. es una sociedad con domicilio social en Avda. de la Prensa, 84-85, Polígono Industrial de Sabón, 15143 Arteixo (A Coruña), inscrita en el Registro Mercantil de A Coruña, folio electrónico, IRUS 1000059563473, hoja C-2141, y provista de N.I.F. número A-15.000.649. LA VOZ DE GALICIA, S.A. es la titular del nombre de dominio y la página web www.lavozdegalicia.es…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Voz_de_Galicia",
+      "own": false,
+      "text": "La Voz de Galicia. periódico español. La Voz de Galicia es el tercer periódico generalista de España con una audiencia de 395.000 lectores en todo el país, según datos de la segunda oleada del Estudio General de Medios de 2024. En el territorio gallego es la cabecera hegemónica con el 63% de la cuota de mercado. Su edición digital es la primera web informativa de la comunidad."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3312427",
+      "own": false,
+      "text": "La Voz de Galicia: periódico español. Es: diario, editorial. País: España. Desde: 1882. Web oficial: http://www.lavozdegalicia.es/ (el dominio lavozdegalicia.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavozdegalicia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España recurre ante el Tribunal de la UE el recorte de días de pesca en el Mediterráneo | España recurre ante el Tribunal de la UE el recorte de días de pesca en el Mediterráneo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

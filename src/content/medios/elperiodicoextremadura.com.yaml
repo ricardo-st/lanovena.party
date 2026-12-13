@@ -1,0 +1,15 @@
+domain: elperiodicoextremadura.com
+name: 'El Periódico Extremadura'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme propietario ni redacción; solo autodescripción.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elperiodicoextremadura.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodicoextremadura.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

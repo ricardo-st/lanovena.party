@@ -1,0 +1,39 @@
+{
+  "domain": "pressdigital.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica propietario (ORNA COMUNICACIÓN, SL), CIF y domicilio en Barcelona, lo cual es positivo. Sin embargo, la propia página presenta varias señales de alerta: el menú incluye 'THE ECONOMY JOURNAL', 'GALICIAPRESS', 'CATALUNYAPRESS' y 'VILAPRESS', marcas que sugieren una red de sitios multi-dominio posiblemente generados o con fines SEO. La fecha visible en E2 ('domingo, 13 de diciembre de 2026') es futura, lo que apunta a un sitio mal configurado o automatizado. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que corroboren la existencia ni fiabilidad del medio (E3 sin resultados). Los titulares (E4) son de política española plausible pero no permiten valorar calidad editorial. Sin verificación externa y con indicios de posible granja de contenido o agregador, no procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.pressdigital.es/",
+      "own": true,
+      "text": "título: PressDigital; og:site_name: PressDigital; descripción: Noticias de España y del mundo sobre actualidad, política, economía, sociedad, sanidad, deportes, cultura, RSC, opiniones, entrevistas y editoriales."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.pressdigital.es/estatica/aviso-legal",
+      "own": true,
+      "text": "PRESSDIGITAL · THE ECONOMY JOURNAL · GALICIAPRESS CATALUNYAPRESS · VILAPRESS Secciones PRESSDIGITAL · THE ECONOMY JOURNAL · GALICIAPRESS · CATALUNYAPRESS · VILAPRESS Publicidad English domingo , 13 de diciembre de 2026 04:14 Portada Política Economía Cultura Videos Opinión Salud AVISO LEGAL De acuerdo con la exigencia del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), ORNA COMUNICACIÓN, SL informa de los siguientes datos: 01 TITULAR DEL SITIO WEB Razón Social: ORNA COMUNICACIÓN, SL CIF : B64508955 Denominación comercial : PRESSDIGITAL Domicilio fiscal : RONDA UNIVERSIDAD 12, 7º, 08007 BARCELONA, BARCELONA. Contacto : REDACCION@PRESSDIGITAL.ES Registro Mercantil : BARCELONA, Tomo: 39480, Hoja: B347324, Fol…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pressdigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ibarrola acusa a Chivite de minimizar la investigación sobre Belate | Ibarrola acusa a Chivite de minimizar la investigación sobre Belate | La JEC rechaza los recursos de Vox sobre el voto CERA | La JEC desestima los recursos de Vox sobre el voto exterior"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

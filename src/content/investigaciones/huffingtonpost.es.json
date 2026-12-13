@@ -1,0 +1,40 @@
+{
+  "domain": "huffingtonpost.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E1) confirma que huffingtonpost.es es la edición española del diario en línea HuffPost, con lanzamiento en 2012 y redacción identificada. Wikidata (E2) lo describe como periódico en línea y sitúa la web oficial en este dominio. Los resultados de verificadores (E3) no señalan al medio por publicar bulos; los titulares citados pertenecen a otros medios. Aunque Wikidata menciona propietarios históricos (AOL, Verizon, BuzzFeed), no se ha podido confirmar el propietario actual por falta de RDAP y home page inaccesible. Al cumplirse la regla de Wikipedia/Wikidata como periódico en línea con verificadores sin objeciones, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_HuffPost",
+      "own": false,
+      "text": "El HuffPost. El HuffPost es la edición española del diario en línea estadounidense The Huffington Post. Está dirigido por Lucía González desde julio de 2026. El lanzamiento oficial se produjo el martes 7 de junio de 2012 a las 00:40 horas."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18049522",
+      "own": false,
+      "text": "HuffPost: agregador de noticias en línea y blog estadounidense. Es: periódico en línea, news aggregation website. Propietario: AOL, Verizon Communications, BuzzFeed. País: Estados Unidos. Desde: 2005. Web oficial: https://www.huffingtonpost.es/ (el dominio huffingtonpost.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22huffingtonpost.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Indignación ante lo ocurrido en mitad de la entrevista de Susanna Griso a Feijóo en 'Espejo Público': \"¿Os la han colado?\" - El Televisero (El Televisero) | Javier Ruiz y su equipo de La Séptima desmontan todos los bulos que ha colado Feijóo en el cara a cara: no queda nada en el tintero - El Televisero (El Televisero) | Antón Losada se planta en 'Mañaneros 360' y desmonta el bulo que Feijóo ha colado a Jordi Wild en su entrevista: \"Era de dominio público\" - El Televisero (El Televisero) | Sarah Santaolalla exige una rectificación a 'El Hormiguero' de Pablo Motos por un bulo difundido sobre La Séptima: \"Espero sus disculpas\" - El Televisero (El Televisero) | 'Malas Lenguas Noche' con Cintora se retracta por lo emitido sobre Vox en RTVE, que toma medidas rápidas y elimina el contenido - El…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cae el Gobierno de Bélgica: el rey Felipe acepta la dimisión del primer ministro tras fracasar la negociación de los presupuestos"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/huffingtonpost.es\": context deadline exceeded",
+    "home page: HTTP 403"
+  ]
+}

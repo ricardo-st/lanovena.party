@@ -1,0 +1,18 @@
+domain: heraldodemexico.com.mx
+name: 'El Heraldo de México'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican El Heraldo de México como periódico diario mexicano con web oficial en heraldodemexico.com.mx.'
+  - 'Los verificadores no lo señalan como fuente de desinformación; aparece citando notas sobre detección de bulos.'
+evidence:
+  - { label: 'Página principal', url: 'https://heraldodemexico.com.mx/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Heraldo_de_M%C3%A9xico' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q65047709' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22heraldodemexico.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

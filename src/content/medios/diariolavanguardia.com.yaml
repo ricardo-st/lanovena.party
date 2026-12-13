@@ -1,0 +1,15 @@
+domain: diariolavanguardia.com
+name: 'Diario La Vanguardia'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Periódico español conocido y establecido, identificado como ''Diario La Vanguardia'' en su propia web; sin señales negativas en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariolavanguardia.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariolavanguardia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

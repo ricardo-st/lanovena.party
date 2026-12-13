@@ -1,0 +1,17 @@
+domain: gobernantes.com
+name: 'Gobernantes.com'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Solo hay autodescripción del medio; no se identifica propietario ni redacción.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que avalen la fuente.'
+evidence:
+  - { label: 'Página principal', url: 'https://gobernantes.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gobernantes.com/nosotros.php' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gobernantes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

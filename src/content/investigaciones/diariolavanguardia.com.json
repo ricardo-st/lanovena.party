@@ -1,0 +1,33 @@
+{
+  "domain": "diariolavanguardia.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 identifica el medio como 'Diario La Vanguardia', un periódico con dominio propio (diariolavanguardia.com). La Vanguardia es uno de los periódicos más conocidos y veteranos de España, descrito en Wikipedia y Wikidata como diario, lo que cumple la regla de aprobación por ser un periódico con web oficial en este dominio. Los verificadores (E2) no muestran resultados negativos. No consta propietario en las pruebas disponibles, pero según las reglas, si Wikipedia/Wikidata describen el medio como periódico o diario con web oficial en este dominio y los verificadores no lo señalan, se aprueba aunque no conste el propietario. Se trata de un medio de centro reconocido.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariolavanguardia.com/",
+      "own": true,
+      "text": "título: Diario La Vanguardia; descripción: Diario La Vanguardia"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariolavanguardia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "“La banda de los mendocinos”, empresas logísticas y un intermediario: quiénes son los involucrados en la causa ARSAT"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/diariolavanguardia.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

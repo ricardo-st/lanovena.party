@@ -1,0 +1,41 @@
+{
+  "domain": "canalsur.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) describe Canal Sur como el canal de televisión autonómica de Andalucía, perteneciente a la Agencia Pública Empresarial RTVA. Wikidata (E3) confirma que es una emisora de televisión española con web oficial en canalsur.es desde 1989. La regla establece que si Wikipedia o Wikidata describen el medio como cadena de televisión con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. Los fact checks no pudieron consultarse (HTTP 429), pero al ser un medio público autonómico español con amplia trayectoria documentada externamente, la ausencia de verificaciones negativas no altera el resultado. El propietario está identificado (RTVA). Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.canalsur.es/",
+      "own": true,
+      "text": "título: Portada principal; og:site_name: Canal Sur"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Canal_Sur_Televisi%C3%B3n",
+      "own": false,
+      "text": "Canal Sur Televisión. canal de televisión autonómica de Andalucía. Canal Sur es un canal de televisión en abierto autonómico español, el canal principal de la Agencia Pública Empresarial de la Radio y Televisión de Andalucía (RTVA), la radiotelevisión autonómica de Andalucía. El canal se distribuye a través de dos señales con idéntica programación y diferenciadas por los servicios de accesibilidad disponibles en ellas: una con subtítulos a demanda del espectador y la otra con subtítulos permanentes, lengua de signos y programación audiodescrita."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2743194",
+      "own": false,
+      "text": "Canal Sur Televisión: canal de televisión autonómica de Andalucía. Es: emisora de televisión, sitio web de noticias. País: España. Desde: 1989. Web oficial: http://www.canalsur.es/ (el dominio canalsur.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "'La mirada inevitable', un recorrido por el arte contemporáneo andaluz en el Museo de Jaén | Tesis: El arte de tejer la pintura"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/canalsur.es\": context deadline exceeded",
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

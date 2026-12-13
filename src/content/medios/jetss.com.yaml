@@ -1,0 +1,17 @@
+domain: jetss.com
+name: 'JETSS'
+status: vetado
+kind: agregador
+language: en
+orientation: n/a
+admiralty: E
+reasons:
+  - 'Aviso legal con plantilla genérica de relleno, referencia a iCHAIT.COM y contenido fabricado (Papa León XIV en 2026).'
+  - 'Verificadores españoles han desmentido artículos publicados en es.jetss.com.'
+  - 'Sin propietario ni redacción identificables; no hay prueba externa fiable.'
+evidence:
+  - { label: 'Página principal', url: 'https://jetss.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://jetss.com/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22jetss.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

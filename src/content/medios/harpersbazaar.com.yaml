@@ -1,0 +1,19 @@
+domain: harpersbazaar.com
+name: 'Harper''s Bazaar'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Hearst Communications'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Revista de moda histórica (desde 1867) descrita en Wikipedia y Wikidata como propiedad de Hearst Communications.'
+  - 'Wikidata confirma la web oficial en el dominio evaluado.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.harpersbazaar.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Harper''s_Bazaar' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q654606' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22harpersbazaar.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

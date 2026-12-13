@@ -1,0 +1,33 @@
+{
+  "domain": "futurumgroup.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E1 y E2 identifican a Futurum Group como una empresa de investigación y consultoría tecnológica fundada por Daniel Newman, con un CEO visible. Es una empresa privada con propietario conocido, pero no es un medio informativo tradicional sino una firma de análisis e inteligencia de mercado. No se ha podido consultar RDAP ni verificadores externos. Sin prueba externa independiente que confirme su fiabilidad periodística ni su estructura editorial, la evidencia es insuficiente para aprobarlo como fuente citable en un informe de inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://futurumgroup.com/",
+      "own": true,
+      "text": "título: Futurum - Where Insights Meet AI; og:site_name: Futurum; descripción: Futurum is where insight meets AI. The world's most recognized technology companies rely on Futurum and our portfolio of companies to provide expert analysis, research, and advisory services, in addition to market and decision maker data, testing and evaluation services, and media activation."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://futurumgroup.com/about-us/leadership-team/",
+      "own": true,
+      "text": "Skip to content Login Search ... Results See all results Close Search Futurum Signal What We Do Data \u0026 Intelligence Testing, Labs \u0026 Validation Research \u0026 Advisory Content \u0026 Campaigns Practice Areas Software \u0026 Applications Enterprise Software \u0026 Digital Workflows Software Lifecycle Engineering Data \u0026 AI Platforms Data Intelligence, Analytics, \u0026 Infrastructure AI Platforms Infrastructure Networking Hybrid Cloud \u0026 Infrastructure Silicon \u0026 Devices Semiconductors, Supply Chain, \u0026 Emerging Tech Intelligent Devices Cross-Cutting Cybersecurity \u0026 Resilience Ecosystems, Channels, \u0026 Marketplaces CIO \u0026 Technology Buyers Practice Areas Taxonomy Overview Methodology Futurum Research 2026: Key Issues and Predictions 2026 Research Agenda: Key Topics and Coverage Areas Insights Analyst Insights Custom Resea…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "H2O.ai Hits 60M Downloads: Open Source Meets Sovereign AI"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/futurumgroup.com\": context deadline exceeded",
+    "fact checks: HTTP 429"
+  ]
+}

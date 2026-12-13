@@ -1,0 +1,33 @@
+{
+  "domain": "diariobasta.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como 'El periódico digital de la Ciudad de México' (E1), pero no hay ninguna prueba externa que lo respalde: sin RDAP, sin página legal, sin Wikipedia, sin Wikidata. Los verificadores no arrojan resultados (E2), lo cual no confirma fiabilidad. No se identifica propietario ni equipo editorial. Sin al menos una prueba externa (Wikipedia, Wikidata o verificadores) no puede aprobarse según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diariobasta.com/",
+      "own": true,
+      "text": "título: El periódico digital de la Ciudad de México – Diario Basta!; descripción: El periódico digital de la Ciudad de México"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariobasta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Peligra la demarcación de Toluca con Moreno"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/diariobasta.com\": context deadline exceeded",
+    "legal page: no link found"
+  ]
+}

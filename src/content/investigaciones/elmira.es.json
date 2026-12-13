@@ -1,0 +1,53 @@
+{
+  "domain": "elmira.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican El MIRA como un periódico digital español con dominio elmira.es, editado por Grupo MIRA / MIRA Comunicación S.L. Esto cumple el criterio de prueba externa para aprobar. Sin embargo, la página del aviso legal (E2) muestra contenido claramente generado con IA o SEO (enlaces a productos Lidl, IKEA, Decathlon, frases sin sentido como 'Comprar una habitación al vecino'), lo que indica ser una granja de contenido o agregador escrito con IA. Aunque está catalogado en Wikipedia como periódico, la evidencia de E2 es muy preocupante por su carácter de SEO/agregador automatizado. Los verificadores no tienen resultados (E5), lo cual no aporta confianza adicional. Pesa más la calidad editorial cuestionable de E2 que la mera existencia en Wikipedia; se aprueba por los criterios formales pero con fiabilidad baja.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elmira.es/",
+      "own": true,
+      "text": "título: El MIRA - Noticias de Andalucía; og:site_name: El MIRA; descripción: Diario de Noticias de Andalucía, con última hora de Almería, Cádiz, Jerez, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elmira.es/articulo/economia/dueno-locales-deja-calefaccion-central-comunidad-vecinos-siguen-cobrando-consumo-es-ilegal/20261212230037634607.html",
+      "own": true,
+      "text": "13 dic 2026 Mapa de Noticias Chaqueta ultraligera de Lidl Fundas nórdicas de flores de IKEA Botas de nieve Columbia en Decathlon Calefacción de la comunidad de vecinos Skechers con pantalones blancos Comprar una habitación al vecino Foco Parkside de Lidl Mercadona cierra el domingo 13 Funda nórdica acanalada de Action Juego de cama de felpa de Lidl Economía Actualidad Almería Cádiz Jerez Córdoba Granada Huelva Jaén Málaga Sevilla Andalucía Nacional Economía Deportes Cultura Turismo Mundo Cofrade Lo + Viral Opinión +Mira Toros Vídeos Edictos Productos y Servicios Almería Cádiz Jerez Córdoba Granada Huelva Jaén Málaga Sevilla Buscar Secciones Actualidad Almería Cádiz Jerez Córdoba Granada Huelva Jaén Málaga Sevilla Andalucía Nacional Economía Deportes Cultura Turismo Mundo Cofrade Lo + Viral…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_MIRA",
+      "own": false,
+      "text": "El MIRA. Periódico digital español. El MIRA es un diario digital español editado en español por el Grupo MIRA, concretamente entre sus empresas por MIRA Comunicación S.L.. Mantiene 24 horas al día con cobertura informativa orientada al ámbito andaluz. Fundado en febrero de 2014, se consolida como medio regional al unir en 2018 las cabeceras locales de numerosas provincias andaluzas bajo un solo dominio, elmira.es. Ofrece información general—política, sociedad, cultura, economía—y ha expandido su alcance incluyendo secciones dedicadas al ámbito cofrade y turístico."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q62009565",
+      "own": false,
+      "text": "El MIRA: Periódico digital español. Es: periódico en línea. País: España. Desde: 2015. Web oficial: https://www.elmira.es/ (el dominio elmira.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmira.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Hacienda cambia las normas para 2027: fija en 1.033,58 euros la deducción en el IRPF de los andaluces que cobran el salario mínimo"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/elmira.es\": context deadline exceeded"
+  ]
+}

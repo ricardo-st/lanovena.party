@@ -1,0 +1,18 @@
+domain: merca2.es
+name: 'Merca2.es'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Mercados y Estilos de Vida SL'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia confirma que Merca2 Group es propietario de Merca2.es y otros medios digitales.'
+  - 'El medio muestra actividad editorial consistente con un diario digital económico.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.merca2.es/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Moncloa.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22merca2.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

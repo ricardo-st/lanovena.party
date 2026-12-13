@@ -1,0 +1,39 @@
+{
+  "domain": "diocesisvitoria.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio diocesisvitoria.org es la web oficial de la Diócesis de Vitoria, una institución religiosa (E1, E2). La página muestra información institucional clara: cuentas anuales, estructura organizativa, y contenido pastoral. No es un medio de comunicación periodístico sino el sitio web de una organización eclesiástica que publica sus propias noticias institucionales (E4). Al ser la web oficial de una entidad sobre sus propias actividades, encaja en la categoría 'oficial'. No hay pruebas de problemas de fiabilidad (E3), aunque tampoco verificaciones externas. La falta de prueba externa impide aprobarlo con total confianza, pero su naturaleza institucional y transparencia (cuentas públicas) son indicativas. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diocesisvitoria.org/",
+      "own": true,
+      "text": "título: Diócesis de Vitoria / Gasteizko Elizbarrutia; og:site_name: Diócesis de Vitoria / Gasteizko Elizbarrutia; descripción: Salimos al encuentro para transmitir el mensaje de Jesús. La Diócesis se hace familia cuando comparte el mismo proyecto. ¡Iglesia sinodal!"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diocesisvitoria.org/transparencia/",
+      "own": true,
+      "text": "Lectura del santo evangelio según san Mateo 17, 10-13 Canal del Informante --\u003e Lectura del santo evangelio según san Mateo 17, 10-13 Canal del Informante Información económica CUENTAS ANUALES Conferencia Episcopal Española (CEE): Formato unificado para todas las diócesis Reglamento de Rendición de cuentas para las entidades inscritas en el Registro de Entidades Religiosas de ámbito nacional (pdf) Perímetro de consolidación de las cuentas anuales: · Obispado de Vitoria · Parroquias de la Diócesis · Cabildo Catedralicio · Seminario Diocesano · Seminario Redemptoris Mater · Casa Sacerdotal Joaquín Goikoetxeaundia · Casa Sacerdotal San Antonio · Museo Diocesano de Arte Sacro Cuentas 2025-2024 (pdf) Años anteriores Cuentas 2024-2023 (pdf) Cuenta de resultados 2025, Diócesis de Vitoria Ingresos…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diocesisvitoria.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El nuevo Consejo Pastoral aprueba por unanimidad la orientación sinodal de la Iglesia de Vitoria"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/diocesisvitoria.org\": context deadline exceeded"
+  ]
+}

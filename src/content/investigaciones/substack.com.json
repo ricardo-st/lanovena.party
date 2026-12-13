@@ -1,0 +1,53 @@
+{
+  "domain": "substack.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Substack es una plataforma de publicación y hosting de newsletters, no un medio con redacción propia (E3, E4). Cada newsletter en Substack tiene su propio autor y criterio editorial; la plataforma funciona como agregador sin control de calidad sobre los contenidos publicados. Los titulares encontrados en Google News (E5) muestran contenido de opinión sin verificación externa, atribuido a autores individuales pero publicado bajo el dominio substack.com. Al ser un agregador donde cualquiera puede publicar sin filtro editorial, no puede aprobarse como fuente fiable para un informe de inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://substack.com/",
+      "own": true,
+      "text": "título: Substack; descripción: Substack is the app for independent voices: a free newsletter, video, and podcast hosting platform with paid subscriptions built in."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://substack.com/profile/41011297-dan-koe/note/c-410069241",
+      "own": true,
+      "text": "Página de inicio Suscripciones Podcasts Chat Actividad Explorar Perfil Crear Gana dinero haciendo el trabajo en el que crees Crea tu Substack Más información Para ti Note DAN KOE 1d future/proof Suscribirse Writing, as a skill, will never go out of style because processed thinking (AI) made the default outcome of your mind stupid, just like processed food made the default outcome of your body fat. Smart people are intentional about the food they eat, and the words they write. 707 83 60 707 Me gusta ∙ 83 respuestas ∙ 60 Restacks Dec 11 at 4:12 PM Personas relevantes Iniciar sesión o registrarse Únete a las conversaciones más interesantes y enriquecedoras. Crea tu Substack Iniciar sesión Consigue la App This site requires JavaScript to run correctly. Please turn on JavaScript or unblock scri…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Substack",
+      "own": false,
+      "text": "Substack. plataforma estadounidense de boletines informativos en línea. Substack es una plataforma en línea que proporciona infraestructura de publicación, pago, análisis y diseño para respaldar boletines de suscripción."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q63435709",
+      "own": false,
+      "text": "Substack: plataforma estadounidense de boletines informativos en línea. Es: negocio, servicio, empresa, sitio web, podcast hosting service, publishing platform. País: Estados Unidos. Desde: 2017. Web oficial: https://substack.com/ (el dominio substack.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22substack.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Si los 'supervisores' anulan las medidas impuestas a Begoña ¿qué pasa? Nada: el juez llegó a su meta. - Substack (Substack) | 🫠 El manual perfecto (y exitoso) para desaparecer el ascenso en México - El Míster (El Míster) | Kitchen (2) Del allanamiento extrajudicial del taller de la mujer de Bárcenas al asalto a la desesperada del falso cura al domicilio familiar - Substack (Substack) | El talento de Mr. Aldama - Substack (Substack) | La Audiencia de Madrid intenta `salvar´el caso Begoña Gómez a través del falso vínculo Cristina Álvarez-Bolaños - Substack (Substack)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "AI Week in Review 26.12.12"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/substack.com\": context deadline exceeded"
+  ]
+}

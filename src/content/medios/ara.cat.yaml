@@ -1,0 +1,17 @@
+domain: ara.cat
+name: 'ARA'
+status: aprobado
+kind: digital
+country: ES
+language: ca
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico en línea con web oficial en ara.cat.'
+  - 'Los verificadores no lo señalan; sus apariciones son artículos de verificación publicados por el propio medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.ara.cat/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q139827061' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ara.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

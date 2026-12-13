@@ -1,0 +1,16 @@
+domain: diariobasta.com
+name: 'Diario Basta!'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa de identidad; solo se conoce por su propia web.'
+  - 'Propietario y redacción no identificados.'
+evidence:
+  - { label: 'Página principal', url: 'https://diariobasta.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariobasta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

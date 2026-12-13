@@ -1,0 +1,27 @@
+{
+  "domain": "cordobabn.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "La única información disponible proviene del propio medio (E1, E2): se presenta como 'Diario Digital de Córdoba'. No se ha podido consultar RDAP ni página legal, y los verificadores devolvieron error HTTP 429, por lo que no hay prueba externa alguna. Sin propietario identificable, sin redacción visible, sin Wikipedia, sin Wikidata y sin verificación independiente, no se puede aprobar. La ausencia de criterios editoriales verificables y la imposibilidad de contrastar su fiabilidad llevan a vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cordobabn.com/",
+      "own": true,
+      "text": "título: Córdoba Buenas Noticias | Tu Diario Digital de Córdoba; og:site_name: Córdoba Buenas Noticias; descripción: Diario Digital Córdoba Buenas Noticias. Noticias de última hora sobre la actualidad en Córdoba contadas siempre desde el lado positivo. Periódico Digital"
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Sánchez y Feijóo exhiben en Bruselas sus grandes diferencias ante socios europeos"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/cordobabn.com\": context deadline exceeded",
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

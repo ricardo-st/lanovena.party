@@ -1,0 +1,53 @@
+{
+  "domain": "europasur.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican Europa Sur como un periódico español fundado en 1989, editado en Algeciras con web oficial en europasur.es. Las pruebas externas confirman que es un medio periodístico legítimo. Los verificadores no muestran señalamientos negativos (E5). La propia web muestra una estructura editorial completa con secciones de noticias, opinión y suscripciones (E2). Aunque no consta el propietario con certeza, las reglas indican que si Wikipedia o Wikidata describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.europasur.es/",
+      "own": true,
+      "text": "título: Europa Sur | Noticias del Campo de Gibraltar, Andalucía y España, actualidad y última hora; og:site_name: Europa Sur; descripción: Noticias, actualidad y sucesos del Campo de Gibraltar: Algeciras, La Línea, Gibraltar, San Roque y toda la comarca. Información en directo sobre el Puerto, el Estrecho, industria y Brexit."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.europasur.es/espana/puigdemont-reivindica-parlament-legalidad-1_0_2008722901.html",
+      "own": true,
+      "text": "Ir al contenido Campo de Gibraltar Algeciras La Línea San Roque Los Barrios Tarifa Jimena Castellar Tesorillo Gibraltar Vivir el sur Marítimas Provincia Andalucía Almería Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Economía Sociedad Salud Tecnología y Ciencia Medio ambiente Motor De compras Deportes Algeciras CF Balona Cultura Opinión Editorial Artículos Tribuna Análisis Suscríbete Campo de Gibraltar Algeciras La Línea San Roque Los Barrios Tarifa Jimena Castellar Tesorillo Gibraltar Turismo Vivir el Sur Marítimas Puerto de Algeciras Provincia Provincia de Cádiz Panorama Andalucía España Economía Mundo Entrevistas Sociedad Noticias Sociedad Salud Medio ambiente Motor Gastronomía De compras Wappíssima BC Noticias Deportes Algeciras CF Balona Noticias deportes Cultura y Ocio Cultura Pas…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Europa_Sur",
+      "own": false,
+      "text": "Europa Sur. Europa Sur es un periódico español fundado en 1989 que se edita en Algeciras y se distribuye por la comarca del Campo de Gibraltar. También se distribuye en algunos puntos de venta de Cádiz, Sevilla y Ceuta."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2919147",
+      "own": false,
+      "text": "Europa Sur: newspaper. Es: periódico. Desde: 1989. Web oficial: http://europasur.es (el dominio europasur.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22europasur.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PP andaluz pide que se revisen los efectos fiscales, laborales y aduaneros del tratado de Gibraltar | Ceuta como prioridad"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/europasur.es\": context deadline exceeded"
+  ]
+}

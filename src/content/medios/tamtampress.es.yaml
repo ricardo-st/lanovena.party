@@ -1,0 +1,17 @@
+domain: tamtampress.es
+name: 'TAM-TAM PRESS'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Blog cultural sin propietario ni redacción identificados.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'Página principal', url: 'https://tamtampress.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://tamtampress.es/nueva-pagina/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tamtampress.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-13
+vettedBy: modelo

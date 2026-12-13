@@ -1,0 +1,53 @@
+{
+  "domain": "elfinanciero.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-13",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen El Financiero como un periódico mexicano de circulación nacional especializado en economía y finanzas, con web oficial en elfinanciero.com.mx. Wikipedia identifica al propietario como Grupo Multimedia Lauman y nombra a su director general (Manuel Arroyo Rodríguez). Las pruebas del propio medio (E1, E2) corroboran una redacción extensa y estructura editorial completa, fundado en 1981. La única referencia en verificadores (E5) no señala falsedades repetidas del medio sino que verifica una afirmación de otro actor. Cumple los criterios de aprobación: diario identificado por fuentes externas con propietario y redacción claros.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elfinanciero.com.mx:443/",
+      "own": true,
+      "text": "título: El Financiero | Las noticias de finanzas, economía y política más importantes del país.; og:site_name: El Financiero; descripción: EL FINANCIERO es el principal diario especializado en finanzas, economía, negocios y política de México con las noticias más importantes en tiempo real."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elfinanciero.com.mx:443/quienes-somos/",
+      "own": true,
+      "text": "Menu Síguenos Buscar Menu Televisión Mostrar Televisión subsecciones Al Cierre Con Ortega A Las 10 La Silla Roja A las 17hrs Ganadores \u0026 Perdedores A las 18hrs A las 19hrs A las 20hrs EF MeetPoint Tiempo de Toros Factor Fintec Economía Empresas Opinión Mostrar Opinión subsecciones Coordenadas Nueva Era Estrictamente Personal La Cuarta Transformación Sobremesa La Feria Parteaguas Contrapesos Fuera de la Caja Moneda en el Aire Eduardo Guerrero Gutiérrez De Jefes Edna Jaime Las Encuestas Nacional Mercados Deportes Mundo empresa Bloomberg Businessweek Salud Suplementos Mostrar Suplementos subsecciones Autos Inmobiliario Mis Finanzas Viajes Transporte y Movilidad Monterrey Estados Mostrar Estados subsecciones CDMX Península Edomex Jalisco Querétaro Sonora Sinaloa Mundo Border Tech Estilo de vid…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Financiero",
+      "own": false,
+      "text": "El Financiero. periódico mexicano especializado en economía y finanzas. El Financiero es un diario mexicano de circulación nacional especializado en economía, finanzas, negocios y política que se imprime en Ciudad de México, propiedad de Grupo Multimedia Lauman. Su presidente y director general es Manuel Arroyo Rodríguez y el director editorial es Enrique Quintana. También cuenta con una versión en línea."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q42911288",
+      "own": false,
+      "text": "El Financiero: periódico mexicano especializado en economía y finanzas. Es: diario, sitio web de noticias, periódico. País: México. Desde: 1981. Web oficial: http://www.elfinanciero.com.mx/ (el dominio elfinanciero.com.mx)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elfinanciero.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falso que se prohiba el fracking: Verificando La Mañanera - verificado.com.mx (verificado.com.mx)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía de Jalisco investiga a alcaldesa de El Salto por presunto nepotismo"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.org/domain/elfinanciero.com.mx\": context deadline exceeded"
+  ]
+}
