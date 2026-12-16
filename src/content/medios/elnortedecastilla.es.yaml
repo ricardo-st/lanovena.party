@@ -1,0 +1,19 @@
+domain: elnortedecastilla.es
+name: 'El Norte de Castilla'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Vocento'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Periódico español identificado en Wikipedia y Wikidata, propiedad de Vocento, fundado en 1854.'
+  - 'Web oficial confirmada en Wikidata coincide con el dominio evaluado.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elnortedecastilla.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Norte_de_Castilla' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q326519' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elnortedecastilla.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

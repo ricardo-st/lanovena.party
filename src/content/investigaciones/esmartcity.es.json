@@ -1,0 +1,33 @@
+{
+  "domain": "esmartcity.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido obtener la página legal ni datos RDAP del dominio (E1), por lo que no se conoce propietario ni equipo editorial. No hay entrada en Wikipedia, Wikidata ni verificadores externos (E2), y sin prueba externa alguna no puede aprobarse. La ausencia de resultados en verificadores no confirma fiabilidad. Sin propietario identificable, sin redacción visible y sin validación externa, el medio no supera los criterios mínimos.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.esmartcity.es/",
+      "own": true,
+      "text": "título: ESMARTCITY • Todo sobre Ciudades Inteligentes; og:site_name: ESMARTCITY; descripción: ESMARTCITY: Medio de Comunicación líder sobre Ciudades Inteligentes con toda la actualidad diaria del sector: noticias, artículos, entrevistas, etc"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22esmartcity.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid aprueba la ley que regula el uso de la inteligencia artificial en los servicios públicos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

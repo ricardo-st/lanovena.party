@@ -1,0 +1,33 @@
+{
+  "domain": "lavozmadrid.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se presenta como un diario digital independiente de Madrid, pero no hay ninguna prueba externa que lo respalde. No existe entrada en Wikipedia ni Wikidata para este medio, y los verificadores no tienen resultados al respecto (E2), lo cual no aporta información fiable. La ausencia de página legal, la falta de RDAP y la imposibilidad de identificar propietario o equipo editorial son señales graves. Sin al menos una prueba externa (Wikipedia, verificadores, registro mercantil), no es posible aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://lavozmadrid.es/",
+      "own": true,
+      "text": "título: Noticias de Madrid | La Voz de Madrid; og:site_name: La Voz de Madrid; descripción: Noticias de Madrid: última hora de la capital y la Comunidad, política, economía, sociedad y deportes. Diario independiente sin publicidad ni cookies."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavozmadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "CentroCentro inaugura una exposición monográfica del pintor Carlos Franco"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

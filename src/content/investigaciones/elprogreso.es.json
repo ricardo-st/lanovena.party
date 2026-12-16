@@ -1,0 +1,47 @@
+{
+  "domain": "elprogreso.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen El Progreso como un periódico español de la provincia de Lugo, con web oficial en el dominio elprogreso.es. La página principal (E1) confirma la identidad editorial y el ámbito geográfico. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. No se ha podido identificar propietario ni página legal. Según las reglas, un medio descrito como periódico por Wikipedia y Wikidata con web oficial en este dominio y sin señalamiento de verificadores es aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elprogreso.es/",
+      "own": true,
+      "text": "título: Noticias de Lugo, última hora de la provincia de Lugo hoy; og:site_name: El Progreso de Lugo; descripción: El Progreso es periódico líder en noticias y actualidad de Lugo: Monforte, Viveiro, Vilalba, Sarria, Foz, A Chaira, A Mariña, A Ulloa, Melide, Ribeira Sacra"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Progreso_(peri%C3%B3dico)",
+      "own": false,
+      "text": "El Progreso (periódico). periódico español. El Progreso es un periódico de España cuyo ámbito principal es la provincia de Lugo."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3312350",
+      "own": false,
+      "text": "El Progreso: periódico español. Es: periódico. País: España. Web oficial: https://www.elprogreso.es/ (el dominio elprogreso.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elprogreso.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Courel pone en marcha una red para captar inversión y apoyar nuevos negocios en el territorio"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

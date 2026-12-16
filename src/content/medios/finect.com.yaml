@@ -1,0 +1,17 @@
+domain: finect.com
+name: 'Finect'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio con antigüedad pero sin página legal accesible ni prueba externa que identifique propietario o redacción.'
+  - 'Sin resultados en verificadores ni en Wikipedia/Wikidata que respalden su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/finect.com' }
+  - { label: 'Página principal', url: 'https://www.finect.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22finect.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

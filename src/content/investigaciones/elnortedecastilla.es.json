@@ -1,0 +1,53 @@
+{
+  "domain": "elnortedecastilla.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican El Norte de Castilla como un periódico español decano de la prensa española, fundado en 1854, con sede en Valladolid y propiedad de Vocento. La web oficial confirmada por Wikidata coincide con el dominio evaluado. No hay señalamientos en verificadores (E5). Se trata de un medio consolidado, con más de 170 años de historia, cuya fiabilidad es máxima.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elnortedecastilla.es/",
+      "own": true,
+      "text": "título: El Norte de Castilla - Noticias de Castilla y León desde 1854; og:site_name: El Norte de Castilla; descripción: Actualidad general y de Castilla y León. Valladolid, Palencia, Segovia, Zamora, León, Salamanca, Burgos, Ávila, y Soria."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elnortedecastilla.es/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Temperaturas mínimas Indemnización Sacyl tumor Rehabilitación edificio Valladolid Accidente laboral Valladolid La AECC despide a Javier Arroyo Programa Pingüinos 2027 Valladolid Provincia Fiestas de Valladolid Tráfico Esquelas de Valladolid Pueblos de Valladolid Soy de Arroyo Palencia Fiestas de Palencia Sucesos Deportes de Palencia Pueblos de Palencia Hemeroteca Fotos Esquelas de Palencia Segovia Sucesos Deportes de Segovia Pueblos de Segovia Hemeroteca Fotos Esquelas de Segovia Castilla y León Ávila Burgos León Salamanca Soria Zamora Fiestas en los pueblos El cronista Valladolid, piedra sobre piedra Personajes históricos Calles históricas Comercios históricos El álbum de El Norte 125 años de la estatua de Zorrilla Vivienda Alquilar Comprar y vender Consu…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Norte_de_Castilla",
+      "own": false,
+      "text": "El Norte de Castilla. periódico español. El Norte de Castilla es un periódico español cuya sede está en Valladolid. Con una media de 177 000 lectores diarios es el primer periódico de Castilla y León. Al fundarse en 1854, es considerado el periódico diario decano de la prensa española, ya que aunque el Faro de Vigo se funda un año antes, este es semanal hasta 1879. Además de Valladolid, el periódico cuenta con ediciones en las provincias de Palencia y Segovia, en cuyas capitales se encuentran las sedes de las delegaciones."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q326519",
+      "own": false,
+      "text": "El Norte de Castilla: periódico español. Es: diario. Propietario: Vocento. País: España. Desde: 1854. Web oficial: http://www.elnortedecastilla.es/ (el dominio elnortedecastilla.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnortedecastilla.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Fiscalía Anticorrupción pide prisión provisional para Rafael Delgado por riesgo de fuga"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

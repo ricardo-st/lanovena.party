@@ -1,0 +1,46 @@
+{
+  "domain": "eha.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (Wikipedia) confirma que El Heraldo Austral es un periódico chileno fundado en 1951, con circulación en Puerto Varas, Llanquihue y Frutillar. E1 y E2 corroboran que la web corresponde a ese diario local con secciones editoriales definidas. E4 muestra que los verificadores no tienen señalamientos sobre este medio. La regla establece que si Wikipedia describe el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba aunque no conste el propietario. Se trata de un diario regional chileno con trayectoria documentada, por lo que se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eha.cl/",
+      "own": true,
+      "text": "título: El Heraldo Austral; og:site_name: El Heraldo Austral; descripción: El Heraldo Austral es un diario local con información de las comunas de Puerto Varas, Llanquihue y alrededores."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://eha.cl/quienes-somos",
+      "own": true,
+      "text": "MENÚ INICIO Local Regional Educación Opinión Deportes Cultura Panoramas Actualidad Salud"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Heraldo_Austral",
+      "own": false,
+      "text": "El Heraldo Austral. El Heraldo Austral es un periódico chileno fundado el 9 de septiembre de 1951 que actualmente circula en las comunas de Puerto Varas, Llanquihue y Frutillar."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eha.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "De la ciencia al mercado: Startup Lab Patagonia abre convocatoria para su programa de aceleración de startups biotech"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

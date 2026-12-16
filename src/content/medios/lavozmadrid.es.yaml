@@ -1,0 +1,16 @@
+domain: lavozmadrid.es
+name: 'La Voz de Madrid'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (ni Wikipedia, ni Wikidata, ni verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'No se ha identificado propietario, empresa editora ni página legal; solo se conoce por su autopresentación.'
+evidence:
+  - { label: 'Página principal', url: 'https://lavozmadrid.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavozmadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

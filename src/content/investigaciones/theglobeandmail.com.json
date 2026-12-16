@@ -1,0 +1,53 @@
+{
+  "domain": "theglobeandmail.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen The Globe and Mail como un periódico canadiense de referencia, fundado en 1936, con sede en Toronto y circulación nacional. Wikidata confirma la web oficial en el dominio theglobeandmail.com. No hay resultados negativos en verificadores (E5). El medio se identifica como diario de noticias nacionales e internacionales (E2). Cumple los criterios para aprobación: Wikipedia y Wikidata lo clasifican como periódico/diario de prensa de referencia sin señalamientos de verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/theglobeandmail.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-09-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.theglobeandmail.com/",
+      "own": true,
+      "text": "título: The Globe and Mail: Canadian, World, Politics and Business News \u0026 Analysis; og:site_name: The Globe and Mail; descripción: The Globe and Mail offers the most authoritative news in Canada, featuring national and international news"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/The_Globe_and_Mail",
+      "own": false,
+      "text": "The Globe and Mail. periódico del idioma inglés de Canadá. The Globe and Mail es un periódico canadiense publicado en inglés con sede en Toronto, impreso en seis ciudades diferentes de ese país y distribuido a nivel nacional. Cuenta con aproximadamente un millón de lectores semanales y es el periódico de circulación nacional más grande de Canadá, y el segundo periódico diario del país, detrás del Toronto Star."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q604525",
+      "own": false,
+      "text": "The Globe and Mail: periódico del idioma inglés de Canadá. Es: diario, prensa de referencia. País: Canadá. Desde: 1936. Web oficial: https://www.theglobeandmail.com/ (el dominio theglobeandmail.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22theglobeandmail.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "1 Reason IonQ Could Be the Best Quantum Computing Stock to Buy Before 2027"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

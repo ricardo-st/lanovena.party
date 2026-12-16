@@ -1,0 +1,58 @@
+{
+  "domain": "elciudadano.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que elciudadano.com es la web oficial de un periódico chileno, publicación periódica desde 2005. Wikipedia (E4) incluye una entrada específica para 'El Ciudadano (Chile), periódico de Chile', lo que corrobora su condición de medio establecido. El medio se autodefine como parte del Tercer Sector con circulación impresa y digital (E2, E3), con propietario no identificado bajo estructura corporativa convencional pero con identidad editorial clara. No hay resultados negativos en verificadores (E6). Sin embargo, falta confirmación externa adicional sobre propiedad y gobernanza editorial más allá de lo que el propio medio declara, y la ausencia de resultados en verificadores no prueba fiabilidad por sí sola. Se aprueba con admiralty B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elciudadano.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-12-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elciudadano.com/",
+      "own": true,
+      "text": "título: El Ciudadano - Noticias de Chile, Latinoamérica y el Mundo; og:site_name: El Ciudadano; descripción: Últimas noticias de Chile, Latinoamérica y el Mundo. Política, economía, derechos humanos, medio ambiente, ciencia y cultura en El Ciudadano, el medio independiente chileno."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elciudadano.com/quienes-somos/",
+      "own": true,
+      "text": "--\u003e Hazte Socio El Ciudadano Mundo Chile México Venezuela Latinoamérica BRICS | En De | Editorial Opinión Entrevistas Investigación | Política Medio Ambiente Economía Pueblos Justicia Género Sociedad Arte Cultura Hazte Socio Política Medio Ambiente Economía Pueblos Justicia Género Sociedad Arte Cultura Hazte Socio desde $1.990 al mes TV Edición Impresa Podcast Newsletter --\u003e Quiénes Somos El Ciudadano El Ciudadano es un medio de comunicación nativo digital pero a la vez con de circulación mensual en papel. Se declara como un medio del Tercer Sector para romper el cerco informativo. El Ciudadano es una publicación que busca elevar, desde lo local a lo global, las demandas de la organización social chilena como también promover la acción directa de la ciudadanía por su derecho a autodetermin…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Ciudadano",
+      "own": false,
+      "text": "El Ciudadano. página de desambiguación de Wikimedia. El Ciudadano puede referirse a:Citizen Kane o El ciudadano en español, película de Orson Welles (1941). El Ciudadano (Chile), periódico de Chile. El Ciudadano (Ecuador), diario estatal de Ecuador. El Ciudadano (Buenos Aires), diario de Buenos Aires, Argentina. El Ciudadano (Rosario), diario de Rosario, Argentina. El Ciudadano (Mendoza), diario digital de Mendoza, Argentina."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20014072",
+      "own": false,
+      "text": "El Ciudadano: periódico chileno. Es: publicación periódica. Desde: 2005. Web oficial: https://www.elciudadano.com (el dominio elciudadano.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elciudadano.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Peras y manzanas: movimientos sociales y elecciones"
+    }
+  ],
+  "failures": []
+}

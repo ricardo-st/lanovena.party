@@ -1,0 +1,46 @@
+{
+  "domain": "catalunyapress.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe CatalunyaPress como periódico español con sede en Barcelona y web oficial en este dominio, lo que cumple el criterio de aprobación por prueba externa. El aviso legal (E2) identifica al propietario: ORNA COMUNICACIÓN, SL, con CIF y datos registrales. Sin embargo, no se ha encontrado información sobre verificadores externos ni sobre la fiabilidad editorial del medio (E4 solo indica ausencia de resultados). La empresa editora parece una pequeña sociedad privada sin trazabilidad adicional. Al cumplirse la regla de Wikidata/Wikipedia como prueba externa suficiente, se aprueba, aunque con Admiralty C por falta de contexto editorial más amplio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.catalunyapress.es/",
+      "own": true,
+      "text": "título: CatalunyaPress; og:site_name: CatalunyaPress; descripción: Noticias de Cataluña, actualidad política, economía, salud, sociedad, deportes, cultura, Barcelona, ciudades y municipios de Catalunya."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.catalunyapress.es/estatica/aviso-legal",
+      "own": true,
+      "text": "AVISO LEGAL De acuerdo con la exigencia del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), ORNA COMUNICACIÓN, SL informa de los siguientes datos: 01 TITULAR DEL SITIO WEB Razón Social: ORNA COMUNICACIÓN, SL CIF : B64508955 Denominación comercial : CATALUNYAPRESS Domicilio fiscal : RONDA UNIVERSIDAD 12, 7º, 08007 BARCELONA, BARCELONA. Contacto : REDACCION@CATALUNYAPRESS.ES Registro Mercantil : BARCELONA, Tomo: 39480, Hoja: B347324, Folio: 20, Número de inscripción: 4a La presente información regula las condiciones de uso, las limitaciones de responsabilidad y las obligaciones que los usuarios de la página Web que se publica bajo el nombre del dominio WWW.CATALUNYAPRESS.ES las cuales los usuarios asumen y s…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138749210",
+      "own": false,
+      "text": "CatalunyaPress: Periódico español localizado en Barcelona. Es: periódico. País: España. Desde: 2008. Web oficial: https://www.catalunyapress.es (el dominio catalunyapress.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22catalunyapress.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dos despedidas en un día: Sánchez visita el Palau y pone rumbo a su última cumbre europea"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

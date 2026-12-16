@@ -1,0 +1,18 @@
+domain: dw.com
+name: 'Deutsche Welle (DW)'
+status: aprobado
+kind: digital
+country: DE
+language: de
+owner: 'ARD'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata identifica a DW como servicio público alemán propiedad de ARD, con web oficial en dw.com.'
+  - 'Sin resultados negativos en verificadores externos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dw.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q153770' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dw.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

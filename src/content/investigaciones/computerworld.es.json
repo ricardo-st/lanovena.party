@@ -1,0 +1,46 @@
+{
+  "domain": "computerworld.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que Computerworld es una revista de tecnología de la información publicada por International Data Group, con presencia en múltiples países. La propia cabecera (E1, E2) describe su actividad editorial con más de 40 años en España y una redacción identificable con secciones temáticas. Los verificadores no muestran señales negativas (E4). Se trata de un medio consolidado, con propietario externo identificado y prueba externa que respalda su condición de publicación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.computerworld.es",
+      "own": true,
+      "text": "título: COMPUTERWORLD ESPAÑA; og:site_name: Computerworld.es; descripción: La mejor información sobre innovación, negocio y tecnología para el ámbito corporativo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.computerworld.es/sobre-nosotros/",
+      "own": true,
+      "text": "Temas A fondo CSO DealerWorld Newsletters Eventos Recursos ediciones Buscar Menu Temas Cerrar Analítica Inteligencia artificial Directivos y talento Canal de TI Cloud computing Software de colaboración Ordenadores y periféricos Centro de datos Gestión de datos Transformación digital Diversidad e inclusión Tecnologías emergentes Aplicaciones empresariales IA generativa Sector Público Empresas Legislación y regulación Redes Sistemas operativos Seguridad Desarrollo de software Startups Volver Cerrar Buscar ES - ES Temas A fondo CSO DealerWorld Newsletters Eventos Recursos Más Entrevistas Especiales Eventos Podcasts Recursos Reportajes Vídeos Topics Temas Analítica Inteligencia artificial Directivos y talento Canal de TI Cloud computing Software de colaboración Ordenadores y periféricos Centro…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Computerworld",
+      "own": false,
+      "text": "Computerworld. revista estadounidense de tecnología de la información. Computerworld es una revista sobre tecnologías de información y comunicación que proporciona información a los administradores de tecnología. Se publica en muchos países de todo el mundo con el mismo nombre o uno similar. Su editor es International Data Group. Computerworld satisface las necesidades de información de su público tanto mediante edición impresa como en línea, además de organizar varias conferencias donde pueden obtener esa información de primera mano: Storage Network World, Mobile and Wireless World, Premier 100 IT Leaders Conference y Business Intelligence Perspectives. Computerworld.com, su serie de conferencias y las investigaciones especializadas se unen a la publicación impresa semanal para formar el…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22computerworld.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "AMETIC alerta del riesgo de una 'Internet de dos niveles' con la nueva Ley de Redes Digitales"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

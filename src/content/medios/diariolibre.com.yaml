@@ -1,0 +1,21 @@
+domain: diariolibre.com
+name: 'Diario Libre'
+status: aprobado
+kind: diario
+country: DO
+language: es
+owner: 'Grupo Puntacana'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Periódico dominicano confirmado por Wikipedia y Wikidata con propietario (Grupo Puntacana) y web oficial coincidente.'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariolibre.com' }
+  - { label: 'Página principal', url: 'https://diariolibre.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diariolibre.com/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_Libre' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805313' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariolibre.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

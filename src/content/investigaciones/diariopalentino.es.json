@@ -1,0 +1,53 @@
+{
+  "domain": "diariopalentino.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Diario Palentino es un periódico español con más de un siglo de historia, fundado en 1883, y que pertenece al grupo Promecal. La web oficial coincide con el dominio evaluado. No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. El medio se identifica como diario local de referencia en Palencia. Cumple los criterios de aprobación: periódico externo verificado en Wikipedia/Wikidata, propietario identificado, sin señalamientos de desinformación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariopalentino.es/",
+      "own": true,
+      "text": "título: Diario Palentino | Palencia. Noticias de Palencia y provincia | diariopalentino.es; og:site_name: Diario Palentino; descripción: Noticias de Palencia y provincia. Actualidad, información local y última hora sobre Palencia"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariopalentino.es/politica/avisolegal",
+      "own": true,
+      "text": "Has decidido rechazar las cookies Cuando acepta las cookies no solo acepta publicidad personalizada, también respalda un servicio gratuito de información veraz y contribuye a que Diario Palentino siga ofreciéndole con rigor la actualidad de su ciudad y su provincia sin necesidad de pagos ni suscripciones. Si quiere, puede aceptarlas en el botón inferior. Siempre tendrá la opción de volver a rechazarlas a través del apartado ‘Privacidad’ que encontrará en la esquina inferior derecha. Volver para aceptar AVISO LEGAL PARA EL SITIO WEB 1. ASPECTOS GENERALES Lea atentamente el siguiente aviso legal relativo al sitio web http://www.diariopalentino.es 1. Datos identificativos del 'Prestador de servicios de la sociedad de la información' Nota. - El artículo 10 de la Ley 34/2002, de Servicios de la…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Palentino",
+      "own": false,
+      "text": "Diario Palentino. El Diario Palentino es un periódico de información general editado en la ciudad española de Palencia. Con más de un siglo de andadura periodística, en la actualidad pertenece al grupo Promecal."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805332",
+      "own": false,
+      "text": "Diario Palentino: newspaper in Spain. Es: periódico. País: España. Desde: 1883. Web oficial: https://www.diariopalentino.es/ (el dominio diariopalentino.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariopalentino.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE pacta cuotas pesqueras con 140 días en el Mediterráneo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

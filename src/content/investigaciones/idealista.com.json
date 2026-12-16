@@ -1,0 +1,39 @@
+{
+  "domain": "idealista.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 confirma que Idealista es una empresa española de portal inmobiliario fundada por Jesús Encinar en 2000, con presencia en varios países europeos. La prueba E3 muestra referencias periodísticas externas (Cadena SER, Maldita.es, Canal Sur) que tratan sobre fraudes en la plataforma o usan su nombre como referencia, lo que corrobora su existencia y relevancia como empresa. Sin embargo, los titulares de E4 sugieren que el sitio publica contenido editorial sobre mercado inmobiliario más allá de ser un mero portal de anuncios. Al tratarse de la web oficial de una empresa sobre sus propios servicios y noticias del sector, encaja en la categoría 'empresa' como fuente primaria. No hay señales de vetos ni de granja de contenido.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/idealista.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-08-21."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Idealista.com",
+      "own": false,
+      "text": "Idealista.com. Empresa española con servicios de portal inmobiliario. Idealista es una compañía española fundada por Jesús Encinar, el 4 de octubre de 2000. Esta empresa ofrece a través de Internet entre otros los servicios de portal inmobiliario en España, Andorra, Italia, Portugal y Francia."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22idealista.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Un falso alquiler de piso en una conocida web, estafa a una familia de Puerto Real - Canal Sur (Canal Sur) | La Casita de Bad Bunny se vende en Guanarteme: una sátira sobre la crisis de vivienda que golpea Canarias - Cadena SER (Cadena SER) | Cómo los timadores suplantan a TripAdvisor para engañar a quienes buscan un piso de alquiler - Maldita.es (Maldita.es) | La Casita de Bad Bunny, a la venta por un millón de euros: el falso anuncio que denuncia la crisis de la vivienda en España - Telecinco (Telecinco) | Cómo identificar fraudes en Idealista a la hora de buscar un piso y cuáles son los más comunes - Cadena SER (Cadena SER)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Ayuntamiento de Madrid saca a concurso 12 parcelas municipales para construir 240 viviendas | A la venta las primeras viviendas de Madrid Nuevo Norte"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

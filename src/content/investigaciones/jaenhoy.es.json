@@ -1,0 +1,33 @@
+{
+  "domain": "jaenhoy.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que jaenhoy.es se presenta como un periódico digital de Jaén con cobertura local. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad. No se encontró página legal ni datos RDAP, lo que impide identificar propietario ni equipo redactor. E2 indica que los verificadores no tienen resultados sobre el medio, pero la ausencia de verificaciones no es prueba de fiabilidad. Sin propietario identificado y sin confirmación externa, no puede aprobarse; las dudas obligan a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.jaenhoy.es/",
+      "own": true,
+      "text": "título: Jaén hoy | Noticias de Jaén, Andalucía y España, actualidad y última hora; og:site_name: Jaén Hoy; descripción: Jaén Hoy: el periódico digital de Jaén con las últimas noticias y sucesos de la ciudad, provincia y comarca. Información actualizada sobre olivar, aceite de oliva, Universidad de Jaén, Real Jaén, Jaén Paraíso Interior, cultura, turismo y Semana Santa. La actualidad y última hora jiennense."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22jaenhoy.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La incubadora Matriz de Geolit suma 35 empresas y defiende en Bruselas la continuidad de los fondos europeos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

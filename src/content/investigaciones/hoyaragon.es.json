@@ -1,0 +1,40 @@
+{
+  "domain": "hoyaragon.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que Hoy Aragón es un periódico en línea español fundado en 2017, con web oficial en este dominio. La página principal (E1) se autodescribe como diario digital aragonés. Sin embargo, no hay prueba externa adicional más allá de Wikidata: no se ha podido acceder a RDAP ni a página legal, y el propietario o empresa editora no consta en ninguna prueba. Los verificadores (E3) no arrojan resultados, lo cual no aporta información positiva ni negativa. El titular analizado (E4) no presenta señales de alerta evidentes. Al cumplirse la regla de que Wikidata describe al medio como periódico con web oficial en el dominio y los verificadores no lo señalan, corresponde aprobarlo, aunque sin conocer propietario se asigna fiabilidad C.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.hoyaragon.es/",
+      "own": true,
+      "text": "título: HOY ARAGÓN - El periódico aragonés nativo más leído; og:site_name: HOY ARAGÓN; descripción: Aragonés, independiente, libre, inconformista, global, directo. Última hora, reportajes, entrevistas. Todas las noticias de Zaragoza, Huesca y Teruel."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137711806",
+      "own": false,
+      "text": "Hoy Aragón: Diario digital de Aragón. Es: periódico en línea. País: España. Desde: 2017. Web oficial: https://www.hoyaragon.es/ (el dominio hoyaragon.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hoyaragon.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La conducción autónoma de Tesla ya es una realidad en Europa, aunque España tendrá que esperar hasta 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

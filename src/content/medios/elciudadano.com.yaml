@@ -1,0 +1,20 @@
+domain: elciudadano.com
+name: 'El Ciudadano'
+status: aprobado
+kind: digital
+country: CL
+language: es
+orientation: izq
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia identifican el dominio como periódico chileno con web oficial.'
+  - 'Sin señalamientos en verificadores de fact-checking.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elciudadano.com' }
+  - { label: 'Página principal', url: 'https://www.elciudadano.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elciudadano.com/quienes-somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Ciudadano' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q20014072' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elciudadano.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

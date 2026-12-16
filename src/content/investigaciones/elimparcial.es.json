@@ -1,0 +1,39 @@
+{
+  "domain": "elimparcial.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "El propio medio se identifica como «diario liberal e independiente» (E1), con presidente Luis María Anson y editor José Varela Ortega (E2), lo que indica una cabecera consolidada con redacción visible. Los titulares analizados (E4) corresponden a contenido periodístico convencional sobre instituciones españolas. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de diario ni descarte problemas graves de fiabilidad. La ausencia de resultados en verificadores (E3) no es concluyente. Dado que la regla exige al menos una prueba externa para aprobar, el veredicto es «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elimparcial.es/",
+      "own": true,
+      "text": "título: El Imparcial - Diario liberal e independiente; descripción: El Imparcial, diario liberal e independiente presidido por Luis María Anson."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elimparcial.es/condiciones_uso.asp",
+      "own": true,
+      "text": "PORTADA NACIONAL INTERNACIONAL CULTURA ECONOMÍA SOCIEDAD DEPORTES COMUNICACIÓN GENTE MOTOR × Editor: José Varela Ortega Presidente: Luis María Anson Director: Joaquín Vila OPINIÓN NACIONAL INTERNACIONAL CULTURA ECONOMÍA SOCIEDAD DEPORTES COMUNICACIÓN GENTE MOTOR BUSCAR Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.elimparcial.es, en adelante la Web, cuya titularidad corresponde a El acceso y utilización de la Web le atribuyen la condición de Usuario, lo cual implica la adhesión al presente en adelante Aviso Legal, en la versión publicada en el momento en que se acceda al mismo. Si no estuviera de acuerdo con el mismo, deberá abstenerse de acc…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elimparcial.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "En su despedida a Sánchez, el TC admite todos los recursos a las leyes aprobadas por las CCAA del PP - El Imparcial | La Fiscalía Europea contra el Fraude pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé - El Imparcial"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "holanews.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Hola News como un periódico en español con propietario identificado (Norsan Media) y confirma que holanews.com es su web oficial. La regla establece que si Wikidata o Wikipedia describen el medio como periódico, diario, agencia, revista, etc., con la web oficial en este dominio y los verificadores no lo señalan, se aprueba aunque no conste el propietario; aquí sí consta. Los verificadores (E4) no muestran resultados adversos. El registro del dominio es antiguo (E1, 2004), lo que refuerza la trayectoria. Se trata de un periódico étnico estadounidense de contenido cultural y de farándula, sin orientación política marcada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/holanews.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-04-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://holanews.com/",
+      "own": true,
+      "text": "título: Home - HolaNews; og:site_name: HolaNews"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q118411926",
+      "own": false,
+      "text": "Hola News: Spanish-language newspaper serving Jacksonville, Florida, Austin, Texas, and the Carolinas. Es: periódico. Propietario: Norsan Media. Web oficial: https://holanews.com (el dominio holanews.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22holanews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Javier Bardem, nominado al Premio Goya a Mejor actor protagonista por ‘El ser querido’"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

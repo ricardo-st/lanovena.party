@@ -1,0 +1,18 @@
+domain: legalitas.com
+name: 'Legálitas'
+status: revisar
+kind: empresa
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Empresa de servicios legales española; posible fuente primaria sobre sí misma, pero sin prueba externa que lo respalde.'
+  - 'Sin verificación externa (Wikipedia, Wikidata, verificadores).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/legalitas.com' }
+  - { label: 'Página principal', url: 'https://www.legalitas.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.legalitas.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22legalitas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

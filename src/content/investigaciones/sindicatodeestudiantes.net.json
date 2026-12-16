@@ -1,0 +1,58 @@
+{
+  "domain": "sindicatodeestudiantes.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que Sindicato de Estudiantes es una confederación real de asociaciones de estudiantes española, fundada en 1986, vinculada a Izquierda Revolucionaria, y que la web sindicatodeestudiantes.net es su sitio oficial. No es un medio de comunicación sino el sitio web de una organización estudiantil, por lo que encaja como tipo 'organizador'. Sin embargo, E4 indica una vinculación ideológica explícita con una organización comunista, lo que sitúa su orientación claramente a la izquierda. No se encontraron verificaciones negativas (E6), pero tampoco hay pruebas externas adicionales sobre su fiabilidad editorial. Al ser una organización y no un medio de prensa propiamente dicho, y dado que las pruebas externas (Wikipedia/Wikidata) respaldan su existencia como entidad legítima, se aprueba con admiralty C.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/sindicatodeestudiantes.net",
+      "own": false,
+      "text": "Dominio registrado el 2009-07-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://sindicatodeestudiantes.net/",
+      "own": true,
+      "text": "título: Inicio; og:site_name: Sindicato de Estudiantes"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://sindicatodeestudiantes.net/index.php/afiliate-y-legaliza-el-sindicato/contacta-con-nosotros",
+      "own": true,
+      "text": "Skip to main content Preferencias de cookies del usuario Utilizamos cookies para garantizarte la mejor experiencia en nuestro sitio web. Si rechazas el uso de cookies, este sitio web podría no funcionar como se espera. Aceptar todas Rechazar todas Leer más Analíticas Herramientas utilizadas para analizar los datos, medir la eficacia de un sitio web y entender cómo funciona. Google Analytics Aceptar Rechazar Guardar"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Sindicato_de_Estudiantes",
+      "own": false,
+      "text": "Sindicato de Estudiantes. sindicato estudiantil español. El Sindicato de Estudiantes es una confederación estatal de asociaciones de estudiantes española. Agrupa a estudiantes de los niveles de Educación Secundaria Obligatoria, Bachillerato, Formación Profesional y estudios universitarios. Tiene una representación en el Consejo Escolar del Estado de 4 de 8 representantes de los alumnos. Fue fundada en 1986 por miembros de la organización comunista en la actualidad denominada Izquierda Revolucionaria."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3484893",
+      "own": false,
+      "text": "Sindicato de Estudiantes: sindicato estudiantil español. Es: asociación de estudiantes, organización estudiantil. País: España. Desde: 1986. Web oficial: https://www.sindicatodeestudiantes.net (el dominio sindicatodeestudiantes.net)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22sindicatodeestudiantes.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Censura franquista del PP en Zaragoza. ¡No nos harán callar!"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "diariosustentable.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2014 (E1) y se presenta como un medio chileno sobre sostenibilidad (E2). Sin embargo, no hay ninguna prueba externa: no aparece en Wikipedia, Wikidata ni en verificadores de hechos (E3). No se ha podido acceder a la página legal, por lo que no se conoce propietario ni equipo editorial. La ausencia de resultados en verificadores no avala fiabilidad. Sin pruebas externas suficientes para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariosustentable.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-05-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diariosustentable.com/",
+      "own": true,
+      "text": "título: Inicio - Diario Sustentable; og:site_name: Diario Sustentable; descripción: Todo sobre sostenibilidad en Chile: noticias, innovación, emprendimientos y líderes que están generando impacto positivo. Únete a la comunidad."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariosustentable.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Startup Lab Patagonia abre convocatoria para acelerar startups biotech en Puerto Varas"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

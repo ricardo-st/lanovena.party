@@ -1,0 +1,18 @@
+domain: eleconomista.es
+name: 'El Economista'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Editorial Ecoprensa'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como diario español con web oficial en este dominio.'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Economista_(Espa%C3%B1a)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2839040' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eleconomista.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

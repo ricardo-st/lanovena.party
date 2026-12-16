@@ -1,0 +1,16 @@
+domain: aragonplay.es
+name: 'Aragón Play'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se presenta como plataforma de streaming de Aragón TV y Aragón Radio (medios públicos), pero sin prueba externa.'
+  - 'Sin resultados en verificadores; no se confirma fiabilidad externa.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.aragonplay.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aragonplay.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

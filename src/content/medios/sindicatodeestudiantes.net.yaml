@@ -1,0 +1,19 @@
+domain: sindicatodeestudiantes.net
+name: 'Sindicato de Estudiantes'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+orientation: izq
+admiralty: C
+reasons:
+  - 'Wikipedia y Wikidata identifican al Sindicato de Estudiantes como organización estudiantil real y reconocida en España, con esta web como sitio oficial.'
+  - 'Vinculado ideológicamente a Izquierda Revolucionaria; orientación política clara.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/sindicatodeestudiantes.net' }
+  - { label: 'Página principal', url: 'https://sindicatodeestudiantes.net/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Sindicato_de_Estudiantes' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3484893' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22sindicatodeestudiantes.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

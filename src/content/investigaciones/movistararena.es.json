@@ -1,0 +1,47 @@
+{
+  "domain": "movistararena.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikidata que el dominio movistararena.es es la web oficial del Palacio de Deportes de la Comunidad de Madrid, un recinto multiusos (estadio cubierto). E1 muestra que se trata de una página de agenda de conciertos y eventos, no de un medio informativo. E2 (Wikipedia) describe Movistar Arena como un estadio cubierto en España. Al ser la web oficial de un recinto o sala de eventos, encaja en la categoría 'organizador', que es fuente primaria sobre sus propias actividades y aprobable. No hay señales negativas en verificadores ni en ninguna otra prueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.movistararena.es/",
+      "own": true,
+      "text": "título: Movistar Arena · Conciertos, eventos y entradas; og:site_name: Movistar Arena; descripción: Agenda de conciertos, eventos deportivos y espectáculos en Movistar Arena. Consulta fechas, información y venta oficial de entradas."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Movistar_Arena",
+      "own": false,
+      "text": "Movistar Arena. página de desambiguación de Wikimedia. Movistar Arena puede referirse a:Movistar Arena (España), estadio cubierto en Madrid. Movistar Arena (Chile), estadio cubierto en Santiago (hoy llamado Santander Arena). Movistar Arena (Colombia), estadio cubierto en Bogotá (hoy llamado El Corazón de Bogotá Arena). Movistar Arena (estación), estación de bus en las inmediaciones del estadio anterior (hoy llamada Tigo). Movistar Arena (Buenos Aires), estadio cubierto en Argentina."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q539019",
+      "own": false,
+      "text": "Palacio de Deportes de la Comunidad de Madrid: recinto multiusos en Madrid, España. Es: estadio cubierto. Propietario: Comunidad de Madrid. País: España. Desde: 1960. Web oficial: https://www.movistararena.es/ (el dominio movistararena.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22movistararena.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Dónde ver la final del Mundial 2026 en Madrid: el Movistar Arena abrirá gratis para 15.000 aficionados - El Periódico de España (El Periódico de España)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vanesa Martín anuncia un concierto en el…"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: HTTP 503"
+  ]
+}

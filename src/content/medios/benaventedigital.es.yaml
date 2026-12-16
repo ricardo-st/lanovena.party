@@ -1,0 +1,17 @@
+domain: benaventedigital.es
+name: 'Benavente Digital'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico en línea español con web oficial en este dominio.'
+  - 'Medio digital local de Benavente (Zamora) con contenido periodístico propio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.benaventedigital.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q141914052' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22benaventedigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

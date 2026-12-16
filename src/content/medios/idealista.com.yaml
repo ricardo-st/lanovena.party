@@ -1,0 +1,18 @@
+domain: idealista.com
+name: 'Idealista.com'
+status: aprobado
+kind: empresa
+country: ES
+language: es
+owner: 'Jesús Encinar'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia identifica a Idealista como empresa española de portal inmobiliario fundada por Jesús Encinar.'
+  - 'Medios externos (Cadena SER, Maldita.es) citan la plataforma, confirmando su actividad real.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/idealista.com' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Idealista.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22idealista.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

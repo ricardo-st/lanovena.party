@@ -1,0 +1,53 @@
+{
+  "domain": "heraldo.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) identifica claramente 'Heraldo de Aragón' como periódico aragonés, en España, desde 1895, con web oficial en heraldo.es. La página principal (E1) y el aviso legal (E2) confirman que es un diario con secciones de actualidad de Aragón. E5 muestra verificaciones pero corresponden a un medio homónimo hondureño (ElHeraldo.hn), no al Heraldo de Aragón español, por lo que no afecta a este medio. No consta propietario explícito en las pruebas, pero la regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, procede aprobar. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.heraldo.es/",
+      "own": true,
+      "text": "título: Heraldo de Aragón | Noticias de Zaragoza, Huesca y Teruel; og:site_name: heraldo.es; descripción: Toda la actualidad sobre educación, salud, política, sucesos, accidentes, deportes en Zaragoza, Huesca y Teruel."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.heraldo.es/noticias/nacional/2026/12/16/claves-sentencia-kitchen-espionaje-barcenas-interior-fernandez-diaz-2077598.html",
+      "own": true,
+      "text": "Heraldo Suscríbete Inicia sesión Mi perfil Salir Inicia sesión / Regístrate heraldo en papel Descarga y lee el periódico secciones Aragón Zaragoza Huesca Teruel Deportes Real Zaragoza SD Huesca Baloncesto Motor Nacional Internacional Sociedad Opinión Gastronomía Salud Economía Comunicación Ocio y Cultura Tercer Milenio Artes y Letras Heraldo del campo Suscríbete newsletters De aragón al mundo ESPACIO HERALDO HClub Tienda Heraldo Heraldo Entradas Eventos en Espacio H servicios Farmacias de guardia Pasatiempos Horóscopo Lotería Esquelas ES NOTICIA Calendario laboral Zaragoza2027 Calendario laboral Aragón Tiempo en Aragón Vuelos directos desde Zaragoza Lotería de Navidad 2026 Festivos de apertura comercial Restaurantes estrella Michelin en Aragón MULTIMEDIA Vídeos Galerías de imágenes Sígueno…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Heraldo",
+      "own": false,
+      "text": "Heraldo. oficial de armas, rango intermedio entre rey de armas y persevante. Un heraldo de armas o, simplemente, un heraldo es un oficial de armas, el rango intermedio entre el rey de armas y el persevante. El título se aplica en ocasiones, erróneamente, a todos los oficiales de armas."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3572134",
+      "own": false,
+      "text": "Heraldo de Aragón: periódico aragonés conservador. Es: periódico, organización. País: España. Desde: 1895. Web oficial: https://www.heraldo.es/ (el dominio heraldo.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22heraldo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El HERALDO no publicó que Supremo fue nombrado ministro de Educación - www.laprensa.hn (www.laprensa.hn) | TikTok, por donde circula más desinformación en Honduras - ElHeraldo.hn (ElHeraldo.hn) | EL HERALDO ya es miembro de la principal red de verificadores de Latinoamérica - ElHeraldo.hn (ElHeraldo.hn) | Es falso que Cristiano Ronaldo murió en un accidente de tránsito - ElHeraldo.hn (ElHeraldo.hn) | Es falso que hay ventas benéficas para contratar abogados para JOH - ElHeraldo.hn (ElHeraldo.hn)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Guardia Civil amplía el caso Forestalia: ya son diez los investigados por el amaño de permisos para las renovables | La falta de profesionales, otro obstáculo en el sector de la vivienda | Así subirán las pensiones a partir del 1 de enero de 2027: calcula cuánto sube la tuya según el tipo de prestación y de los familiares a cargo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

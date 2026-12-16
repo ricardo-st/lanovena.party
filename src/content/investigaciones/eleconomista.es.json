@@ -1,0 +1,40 @@
+{
+  "domain": "eleconomista.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E1) y Wikidata (E2) identifican eleconomista.es como El Economista, un diario económico español fundado en 2006, con web oficial en este dominio y propietario Editorial Ecoprensa. La regla establece que si Wikipedia o Wikidata describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. E3 confirma que no hay resultados negativos en verificadores. Cumple todos los criterios para 'aprobado'. Su línea editorial económica suele situarse en el centro-derecha.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Economista_(Espa%C3%B1a)",
+      "own": false,
+      "text": "El Economista (España). diario español. El Economista es un diario económico español, aparecido en febrero de 2006. Pertenece a la empresa Editorial Ecoprensa y desde noviembre de 2006 su director es Amador G. Ayora."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2839040",
+      "own": false,
+      "text": "El Economista: diario español. Es: periódico. Desde: 2006. Web oficial: https://www.eleconomista.es/ (el dominio eleconomista.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eleconomista.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España rebasa la regla de gasto fijada por la UE pese a la recaudación récord"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

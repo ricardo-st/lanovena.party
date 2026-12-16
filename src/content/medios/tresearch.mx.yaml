@@ -1,0 +1,18 @@
+domain: tresearch.mx
+name: 'TResearch'
+status: aprobado
+kind: empresa
+country: MX
+language: es
+owner: 'TResearch International'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Firma de encuestas con propietario y redacción identificados; fuente primaria sobre sus propios estudios.'
+  - 'Un medio externo (ElHeraldo.hn) calificó de falsa una encuesta suya, lo que resta fiabilidad pero no la vetado del medio completo.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.tresearch.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tresearch.mx/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tresearch.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

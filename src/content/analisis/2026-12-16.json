@@ -1,0 +1,1660 @@
+{
+  "day": "2026-12-16",
+  "vetted": [
+    {
+      "domain": "tresearch.mx",
+      "status": "aprobado",
+      "reason": "Firma de encuestas con propietario y redacción identificados; fuente primaria sobre sus propios estudios."
+    },
+    {
+      "domain": "pluang.com",
+      "status": "revisar",
+      "reason": "Sin acceso a la home page, sin verificadores, sin entrada enciclopédica; no se puede identificar propietario ni línea editorial."
+    },
+    {
+      "domain": "computerworld.es",
+      "status": "aprobado",
+      "reason": "Wikipedia lo identifica como revista de TI editada por International Data Group."
+    },
+    {
+      "domain": "granadaesnoticia.com",
+      "status": "revisar",
+      "reason": "Propietario y redacción identificados en el aviso legal del propio medio."
+    },
+    {
+      "domain": "heraldo.es",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que Heraldo de Aragón es un periódico español fundado en 1895 con web oficial en heraldo.es."
+    },
+    {
+      "domain": "theglobeandmail.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico canadiense de referencia con web oficial confirmada."
+    },
+    {
+      "domain": "diariojaen.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo clasifica como periódico español desde 1941 con web oficial en este dominio."
+    },
+    {
+      "domain": "holanews.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico con propietario conocido (Norsan Media) y verificadores sin señalamientos."
+    },
+    {
+      "domain": "deultimominuto.com",
+      "status": "aprobado",
+      "reason": "Wikipedia lo confirma como portal dominicano de noticias con artículo propio."
+    },
+    {
+      "domain": "diariosustentable.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "lavozmadrid.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (ni Wikipedia, ni Wikidata, ni verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "elboletin.com",
+      "status": "vetado",
+      "reason": "Sin prueba externa de legitimidad: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan."
+    },
+    {
+      "domain": "eha.cl",
+      "status": "aprobado",
+      "reason": "Wikipedia lo identifica como periódico chileno fundado en 1951."
+    },
+    {
+      "domain": "movistararena.es",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que movistararena.es es la web oficial de un recinto multiusos (Palacio de Deportes de la Comunidad de Madrid)."
+    },
+    {
+      "domain": "elimparcial.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario liberal con redacción y dirección visibles."
+    },
+    {
+      "domain": "elprogreso.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio."
+    },
+    {
+      "domain": "sindicatodeestudiantes.net",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican al Sindicato de Estudiantes como organización estudiantil real y reconocida en España, con esta web como sitio oficial."
+    },
+    {
+      "domain": "aragonplay.es",
+      "status": "revisar",
+      "reason": "Se presenta como plataforma de streaming de Aragón TV y Aragón Radio (medios públicos), pero sin prueba externa."
+    },
+    {
+      "domain": "jaenhoy.es",
+      "status": "revisar",
+      "reason": "Se presenta como periódico digital local, pero sin prueba externa (Wikipedia, Wikidata) ni resultado en verificadores."
+    },
+    {
+      "domain": "teneriffa-news.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo clasifica como periódico en línea con web oficial en este dominio."
+    },
+    {
+      "domain": "benaventedigital.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico en línea español con web oficial en este dominio."
+    },
+    {
+      "domain": "legalitas.com",
+      "status": "revisar",
+      "reason": "Empresa de servicios legales española; posible fuente primaria sobre sí misma, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "catalunyapress.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico español con web oficial en catalunyapress.es."
+    },
+    {
+      "domain": "murciaplaza.com",
+      "status": "revisar",
+      "reason": "Se autodenomina periódico digital murciano con dominio desde 2011, pero sin prueba externa (Wikipedia, Wikidata) que lo confirme."
+    },
+    {
+      "domain": "contramuro.com",
+      "status": "revisar",
+      "reason": "Sin página legal ni propietario identificado."
+    },
+    {
+      "domain": "soychile.cl",
+      "status": "revisar",
+      "reason": "Portal de noticias chileno con actividad editorial visible pero sin prueba externa que confirme propietario ni trayectoria."
+    },
+    {
+      "domain": "diariolibre.com",
+      "status": "aprobado",
+      "reason": "Periódico dominicano confirmado por Wikipedia y Wikidata con propietario (Grupo Puntacana) y web oficial coincidente."
+    },
+    {
+      "domain": "diariopalentino.es",
+      "status": "aprobado",
+      "reason": "Periódico español verificado en Wikipedia y Wikidata con web oficial coincidente."
+    },
+    {
+      "domain": "diariosocialista.net",
+      "status": "revisar",
+      "reason": "Dominio reciente (2024-10) sin trayectoria ni validación externa; solo se identifica como órgano de un movimiento político."
+    },
+    {
+      "domain": "dw.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica a DW como servicio público alemán propiedad de ARD, con web oficial en dw.com."
+    },
+    {
+      "domain": "elciudadano.com",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia identifican el dominio como periódico chileno con web oficial."
+    },
+    {
+      "domain": "elconciso.es",
+      "status": "aprobado",
+      "reason": "Pertenece al grupo Joly Digital (Diario de Sevilla, Europa Sur, etc.), con redacción y propietario identificados."
+    },
+    {
+      "domain": "eldiariodedelicias.mx",
+      "status": "revisar",
+      "reason": "El aviso legal es idéntico al de El Diario de Juárez; posible sitio derivado sin identidad editorial propia clara."
+    },
+    {
+      "domain": "eleconomista.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como diario español con web oficial en este dominio."
+    },
+    {
+      "domain": "elnortedecastilla.es",
+      "status": "aprobado",
+      "reason": "Periódico español identificado en Wikipedia y Wikidata, propiedad de Vocento, fundado en 1854."
+    },
+    {
+      "domain": "empleojob.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "esmartcity.es",
+      "status": "vetado",
+      "reason": "Sin página legal ni RDAP: propietario y redacción desconocidos."
+    },
+    {
+      "domain": "finect.com",
+      "status": "revisar",
+      "reason": "Dominio con antigüedad pero sin página legal accesible ni prueba externa que identifique propietario o redacción."
+    },
+    {
+      "domain": "hoyaragon.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico en línea español con web oficial en hoyaragon.es."
+    },
+    {
+      "domain": "inforadiomontanaleonesa.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio ni su propietario."
+    },
+    {
+      "domain": "laopinionsemanario.com.ar",
+      "status": "revisar",
+      "reason": "Medio digital local de San Pedro (Argentina) con contenido periodístico propio."
+    },
+    {
+      "domain": "ultimahora.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico español con web oficial en este dominio."
+    },
+    {
+      "domain": "latribunadecuenca.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados en el aviso legal."
+    },
+    {
+      "domain": "idealista.com",
+      "status": "aprobado",
+      "reason": "Wikipedia identifica a Idealista como empresa española de portal inmobiliario fundada por Jesús Encinar."
+    },
+    {
+      "domain": "laverdad.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que La Verdad es un periódico español (Murcia) fundado en 1903, propiedad de Vocento."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 521,
+      "picked": [
+        {
+          "title": "Génova calibra el calendario de diciembre y enero para formar Gobierno: del pacto con Vox a la investidura de Feijóo",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT3QxS0hCN2dESmk4TjlzN1NibXFBWEhVOVJQY0VYdzQ5M25QYnBrekNJbnE0U3BlbGhsZnU5Z0JpaS00dkk1cnM1d2xsSTFnY19xd28wMVA5ZUJabGsyeFdIS2RuazdrTUFLeFVrMkZwUUtPOXA1OTF5QkVuT3RON3o1bTh2Y0tiRThWRkJsMGRPdVN6SzN3bmJvS0ZRaWVkZG1Wa2FJMEJfSzJwVUIwTzU3YlJTX19GZ0xkbF91Vk9vc25Hc0F5aHlxaW9BNV9PSGkw0gHYAUFVX3lxTE5tRjI0OGNqZ0Q3c0ppLWpWUW5FclVVdE1NQkpzWWVTU25NdDExOGxkcWZZaExyM3BYZzNkdEZVeGg4bG0xckpkMmtVQXkyVzZjLXQ3TVlBaDVfQWNxX0F3d29hdkdXU2dQbjdMbV94Y3NqeFhxN2VnWmVqZ1RhM0xiNzdqaUJKWVBZdzdHaEVXeGlzOXpJenUyRVJoS2REclozRENiZnlydVhZY0lWYkZwSnloN1M0UWg0SXM1NlNnM3pXaWx6b1lEYUxKaldyRVVGTmdHWDNVdA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los equipos del traspaso de poderes preparan su primera reunión presencial para esta semana",
+          "outlet": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaE95eGJKemFXUjB1MmFETVRfTmptS3ZlWkVSN1RkOGtGejZzRmhIRmhmMjNfXzBsekRnS3ZCLUxDM0cxYm5pZFV1bFlWb0I3WVhNOHNBRDVRWFVqc05UOGpHTVJwR3J5bllrT3NGVzZmbVltTjBKRHh1RS1WZV9VWF9wUVNSRElxeGhMM0ROanhybWo5X3pfUGZqTWdTZ0lv0gGgAUFVX3lxTE1XNTM2WURRZlphRHZNVE51WnF5b1J3SE4wTEN5TDlEWXVSR08tSm9LVUczU0VQQTM1QzJwbGR2UlY4MG82cVBIdmdjUHBtbW5hMzFmMUpsaDQyVWtRUnhtT0xxX2czMlRGM282S19mVTlmS2ZYVlkyLUppNlBDcHJSalpwYUF5bjFENG1PbkFLZzVKVmVTN2lCczdLSy1GTE0?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Sánchez desaparece de la agenda pública hasta la investidura de Feijóo",
+          "outlet": "Libertad Digital",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZkZaNkwxU2RScmpySEh0SlVSQU5fd0d2aVhFcWtqdXRaRlJNb2Y5ZldOMHdxTWZVOWVyMnM1cEtzWnpITWZINUYwQkhWQTJOMENxRmFFR3pjYjhOc1RJODZMQWd1UFE1bVNKdmhxR0V5YzBhQkhVVTRvc2RqSzZWM2xNUlpxNFFBNDRyS3BJYU1KNWNHWFhrRlRGS2UzSE13WXJaWFZ3U2dEaXRVMEFhU2xmczJzU3dDODRvUUFmSXZiVlViQ0N5Nm9hOHpoNmF5U094dNIB3wFBVV95cUxOTnNkZWJXTG1TaHpNVS1HSHZuNUZSMkpfZ3lQWDlhNXhVU3p0WVNrV0R0YkZwTjlxYUlNb0t5bEVkcG9adTBYc2NWVjdHWkJCNUtOUjd6c3J0NTNEd3FwOS0tYlN0bTdmbTJGRUQ3bFhVdGF2aWVJMXdPQ3ZTWUw4NjY4OEJlNnhBc3FJZXkxMjJNRUU1czljYTZ1dnFjTUszZl9Od24xbGNjVVRhUTZZbGI3TjFfRm1pcHpBYXIxcXpGYnA5bTdzTjJWQXNGSURnUDRYaXZxOTRyTXBUb0hz?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Líderes autonómicos y diputados del PSOE piden a Armengol que asuma la réplica a Feijóo en la investidura",
+          "outlet": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUzlOdUdtUHFrTmpWQnZmWU5FUE4zTTFMUWlqa04tU1ltZlJ0VnFMWm90OGNrd01lRHQtWU5DLVB1QTk2RzdUU0RBOUY5TjFTMWtWS0Q2WTE5LUxfTGpMRXJ1dTM3VERfUVVENjhlem9ZX056SEFidUhoU2hCRklQekNhNW1sZm5nM2VDODdsT2JQeXZMeWJ3YlgtTXRpYnFVcTlNMzZPN0hzcFB2V0pGZzk5V3BDMnpWRVM1R194dVTSAcABQVVfeXFMT0NUNUJ2Xy1nVW5MMElaSzl4dTVNZzJVNFA1S2IzQkF2M19XUnFwcHpxRTlzRUdXdTJsU3RNNmlpdVY0cVEyUE1DY2VrZm5zQVhzTmxZS0kxRVdzUUdPRThLdXRlS3MwNWc0cTJzZE1BdWJLZFU3MVktZGljczhnR2RTSjU4WDhwVTNmeUo4TVd2OEFMUnpIaTVzRWtuYnBTd2xETEtES0NFRS1GbmV2ZEhXTHg2VmRXakhfWUxKdjgy?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El BOE publica el mantenimiento de las cuotas de autónomos y de la tarifa plana en 80 euros",
+          "outlet": "The Objective",
+          "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "El PP plantea cerrar el pacto de legislatura con Vox antes de Navidad",
+        "bluf": "Génova plantea cerrar el pacto con Vox antes de Navidad, según El Plural. El BOE publica el decreto que congela las cuotas de autónomos en 2027 y se somete a convalidación el 22 de diciembre.",
+        "facts": [
+          {
+            "text": "El BOE publica el 16 de diciembre el Real Decreto-ley de revalorización de las pensiones y otras medidas urgentes en Seguridad Social, aprobado por el Gobierno en funciones: prorroga las tablas de cotización de los autónomos en 2027, mantiene la tarifa plana en 80 euros y sube el MEI al 1%.",
+            "quote": "El Boletín Oficial del Estado (BOE) publica este miércoles el Real Decreto-ley de revalorización de las pensiones y otras medidas urgentes en materia de Seguridad Social […] debe someterse a la convalidación de la Diputación Permanente del Congreso el próximo día 22",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "assumption": "Que PP y Vox cierran sus divergencias de programática, como la migración y Exteriores, y que la ronda de consultas del Rey tras el 23 de diciembre propone a Feijóo.",
+        "answer": {
+          "state": "respondida",
+          "text": "El Plural informa el 16 de diciembre de que Génova plantea cerrar pacto con Vox antes de Navidad y sitúa la investidura en enero; Sánchez falta el 23 a la constitución de Cortes. El BOE publica el decreto que congela las cuotas de autónomos en 2027."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "BOE",
+          "stance": "matiza",
+          "quote": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social."
+        },
+        {
+          "fact": 1,
+          "outlet": "Heraldo de Aragón",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Moncloa",
+          "stance": "matiza",
+          "quote": "El Consejo de Ministros ha aprobado un real decreto ley que incluye la revalorización de las pensiones del sistema de la Seguridad Social"
+        },
+        {
+          "fact": 1,
+          "outlet": "Andalucía Información",
+          "stance": "confirma",
+          "quote": "Confirmado en el BOE: se congelan las cuotas de los autónomos para 2027 y la tarifa plana se mantiene en 80 euros"
+        },
+        {
+          "fact": 1,
+          "outlet": "Benavente Digital",
+          "stance": "matiza",
+          "quote": "El BOE publica este miércoles, 16 de diciembre, el Real Decreto-ley 46/2026, que fija una revalorización general del 3,5 %"
+        }
+      ],
+      "redteam": {
+        "headline": "El título y el resumen atribuyen a El Plural un cierre del pacto PP-Vox antes de Navidad, pero ninguna de las fuentes aportadas lo menciona; además, el hecho 1 fija el BOE el 16 de diciembre cuando la fuente solo dice «este miércoles».",
+        "verdict": "mantener",
+        "alternative": "La nota de El Plural podría ser una filtración especulativa o una maniobra de calendario de Feijóo, no una negociación en marcha; y la congelación de cuotas responde a la falta de acuerdo con los propios autónomos, como dice la fuente, no a un pacto con Vox.",
+        "missing": "Falta el texto original de El Plural sobre el pacto PP-Vox y la reacción de Vox; y la referencia BOE con fecha exacta de publicación."
+      },
+      "story": {
+        "title": "El BOE publica el decreto que prorroga las tablas de cotización de autónomos",
+        "paragraphs": [
+          [
+            {
+              "text": "El BOE publica el Real Decreto-ley 46/2026, de 15 de diciembre, de revalorización de pensiones y medidas urgentes de Seguridad Social.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                  "text": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social"
+                }
+              ]
+            },
+            {
+              "text": "The Objective informa de que el decreto prorroga para 2027 las tablas de cotización de los autónomos y mantiene la tarifa plana en 80 euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+                  "text": "en el que se incluye la prórroga para 2027 de las tablas de cotización"
+                },
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+                  "text": "la norma incluye el mantenimiento de la llamada tarifa plana (ó cuota reducida por inicio de actividad) en 80 euros mensuales"
+                }
+              ]
+            },
+            {
+              "text": "Según The Objective, el MEI sube al 1 % en 2027, frente al 0,9 % de este año.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+                  "text": "cuya cotización aumentará al 1% en 2027, frente al 0,9% de este año"
+                }
+              ]
+            },
+            {
+              "text": "El decreto lo aprobó el Gobierno en funciones y debe ser convalidado por la Diputación Permanente del Congreso el día 22.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+                  "text": "aprobado ayer por el Gobierno en funciones"
+                },
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-16/cuotas-autonomos-tarifa-plana-80-euros-mantendran/",
+                  "text": "debe someterse a la convalidación de la Diputación Permanente del Congreso el próximo día 22"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente informa de investidura, pactos ni traspaso; el análisis estima que la norma importa porque afecta ya a autónomos y pensionistas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Medio digital local sin especialidad para una revalorización general de pensiones; la cifra debería verificarse con fuente oficial. — Benavente Digital informa de que la norma fija una revalorización general de las pensiones del 3,5 %."
+        ]
+      },
+      "durations": {
+        "analyse": 266.9,
+        "bodies": 0.8,
+        "contrast": 23.6,
+        "gather": 0.2,
+        "narrate": 26.9,
+        "redteam": 21,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 521,
+      "picked": [
+        {
+          "title": "La Audiencia Nacional condena a 12 años de cárcel al exministro del Interior del PP Fernández Díaz por la operación Kitchen",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/audiencia-nacional-condena-12-anos-carcel-exministro-fernandez-diaz-operacion-kitchen_1_13738232.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-ser-investigado-20261216094515.html",
+          "letter": "B"
+        },
+        {
+          "title": "Bruselas abre la puerta a reclamar el dinero de la campaña europea de Ribera que el PSOE usó para financiar sus cloacas",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0pTN1d5cTNSQ01HSklVUzREeTg0U3l3S0Zld0p6LVZZUzlnYzQxT3VPamlIZnZrZnRnUmlSUWhkUzRBMHBhZkxzcGpjNEhXM0tId1FGRWljU3F5VnhoaHJGeUFISHNRTWx2RHhEWUhmNUFQTnFSSVZlaGlSbDhObmowNDdJSk44bk9ObkQxYWcycFVvdHhLa0F5bEIzMFFDRDBIMlFsOWdnRXdwRHAzZzRqN0VGVXgxZjFkZ1hNTUZTY0h2bS0taEhjYmVUVEFmRGRkc0NFN1JFTlh2blI2Q3k1cjNsSFZYai0tZ0NpcWhkeFpzejJpNFZB0gH_AUFVX3lxTE9IMmxmVGNCYkpvS2ctYUxzODIwN21HUUFLY2pYY1hMUllyMFp1YjR3cXdnR193cV9DZ3c5blVfbE1yQl9yc3ljZ3N3aUFnQVJaOHdsejhTQkdjYkFQTDUzemV3QzJRMVMybXBfLU54cDBLLXpJT3RiZ3pEVk9qamF0Qnd6SkpBeE9scHJ0WVpDZkxNRmtyUVlZRVJJeVFRaTFhWDE4Vk9hWEpNMW51WFZydFZDRkdaN1phbVFTanQ3b0M1eDFPMVZFTGVWU2gwRTdTeHp3OWNwVEsyX0hRVDNTa1hlRDRzdjBRVkp5NG1EY1dqUndLRFl2NC1wbHNFTQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Fiscalía Anticorrupción pide prisión provisional para Rafael Delgado por riesgo de fuga",
+          "outlet": "El Norte de Castilla",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc1RRUEtlcVAxM0tyck5UdjB1U1VUYXFZMm9nWXBHLU5qUW9fampGY24wYkFOaENKTjA0Zk40ei1JLWdLbFpwTHE2OW10ZU9BaXN4RU9HZGtoVzFoc19XTjMtV1ktUTloMHhQanpMVXZJNVBIMVBpc3JmOXpFQ1MzNm1LMW1pZzQ1TTdLLXNJYVNWdDFjN2pFb0FjXzJhTkFGZDl4clR2TWxTcEFHUFhCbmNaLXNPdll1RHZNZWVsdElFQ3lSQ0ZQOHZB0gHPAUFVX3lxTE1xa09aaWQtVTRaTUhNNGJxY0twd1pjb3AwVXQ4RS1POEtab3RHU3BWdlJNbTlsTE04S1JlMzExM0NkTzVtSjlvdW5nTGFKTXh2cXF2WkJyeXhvMUZTQm9ib2ZDN0J1UmpyVWM5NDRIQWIyOGhZYlRUUDF6YjV3bFFTd29lUHBMMzhqWUFycnFiTERwRkh4bjVIb3l2Rlc2YlJ0Q1hDVVFPUEgwZkFYZnVmTE5TTzlPODVsSDVfOGdSNlE4U0o0MjJPczQxMVZHUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Guardia Civil amplía el caso Forestalia: ya son diez los investigados por el amaño de permisos para las renovables",
+          "outlet": "Heraldo de Aragón",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2lnNE9zYThIc1BPOFNUZnB1aXdkQl9MQTZkc21lQ0pDcnJfMy1qOGhzYW4yeElaeEJFbmlrbHZnekM1SFU4c0lvcGhvd2d3dzIwVGVvVlc5RTRkYnZkWDR2VUEzZHhQdzZfMXE5TWs3d0pPdVRaWnRuczNfbzJTNi00WVZTcHg1Y0JrTlh0bFdUbWQyN0lMNkFydGl2a3JxU0pwM3E0WHdET3Z6Uk5pRnk5YnAxLTBnSWVZTzF6YWtfMjd4WHRMbVdoQUNnYWJVSkd4TWRseDlzdVYzWi1aQWJBbkpvems?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Audiencia Nacional condena a Fernández Díaz a 12 años por la Operación Kitchen",
+        "bluf": "La Audiencia Nacional condenó a 12 años a Fernández Díaz y a Francisco Martínez por la Kitchen; la Fiscalía Europea pidió la inmunidad de Buxadé (Vox); Bruselas abre la vía a recuperar fondos del PSOE.",
+        "facts": [
+          {
+            "text": "La Audiencia Nacional condenó a 12 años y 3 meses de prisión a Jorge Fernández Díaz, exministro del Interior del Gobierno de Rajoy, y a Francisco Martínez, exsecretario de Estado de Seguridad, por la Operación Kitchen. Condena también a los comisarios Eugenio Pino, José Manuel Villarejo y Andrés Gómez Gordo; absuelve a cuatro mandos.",
+            "quote": "La Audiencia Nacional ha condenado a 12 años y 3 meses de cárcel al exministro del Interior Jorge Fernández Díaz y al que fuera secretario de Estado de Seguridad Francisco Martínez por la “Operación Kitchen”",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Fiscalía Europea solicitó al Parlamento Europeo levantar la inmunidad de Jorge Buxadé, eurodiputado y jefe de la delegación de Vox, para investigarle. Roberta Metsola, presidenta de la Eurocámara, anunció la petición y su remisión a la comisión JURI. Vox indica que la Fiscalía investiga presuntas irregularidades en dos contrataciones del grupo parlament.",
+            "quote": "La Fiscalía Europea (EPPO, por sus siglas en inglés) ha solicitado al Parlamento Europeo el levantamiento de la inmunidad parlamentaria del jefe de la delegación de Vox en la Eurocámara, el eurodiputado Jorge Buxadé, para ser investigado.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Michael McGrath, comisario europeo de Estado de Derecho, respondió el 14 de diciembre: la Comisión puede adoptar medidas cautelares y recuperar administrativamente fondos comunitarios usados indebidamente. La UCO sitúa bajo sospecha un pago de 14.980 euros más IVA de la campaña europea de 2024 del PSOE a un medio vinculado a Leire Díez.",
+            "quote": "La Comisión Europea ha abierto la puerta a recuperar fondos comunitarios si se acredita que han sido utilizados indebidamente en la presunta trama organizada desde el entorno de Ferraz para interferir en procedimientos judiciales",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "La Fiscalía Anticorrupción pidió a la Audiencia Provincial de Valladolid la prisión provisional de Rafael Delgado Núñez, exviceconsejero de Economía de la Junta de Castilla y León (PP), por riesgo de fuga, tras su condena el 2 de diciembre a 15 años por la trama eólica. Las condenas son recurribles.",
+            "quote": "La Fiscalía Especial contra la Corrupción y la Criminalidad Organizada ha solicitado a la Sección Cuarta de la Audiencia Provincial de Valladolid el ingreso en prisión provisional del exviceconsejero de Economía",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La defensa de Jorge Fernández Díaz y de Francisco Martínez recurrirá en casación la sentencia de la Audiencia Nacional, por lo que las condenas por la Operación Kitchen no serán firmes durante 2026.",
+        "term": "probable",
+        "assumption": "La sentencia publicada por la Audiencia Nacional es de instancia y contra ella cabe recurso de casación.",
+        "answer": {
+          "state": "respondida",
+          "text": "Audiencia Nacional: 12 años y 3 meses para Fernández Díaz y Francisco Martínez por la Kitchen (PP). Fiscalía Europea: pide la inmunidad de Buxadé (Vox). Comisión: vía para recuperar fondos de la campaña de 2024 del PSOE. Anticorrupción: pide prisión para Rafael Delgado (PP)."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Atresplayer",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "reproduce",
+          "quote": "La Audiencia Nacional ha condenado a 12 años y tres meses de cárcel al ex ministro del Interior Jorge Fernández Díaz y al ex secretario de Estado de Seguridad Francisco Martínez por la operación Kitchen"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "La Audiencia Nacional ha condenado este martes a 12 años y tres meses de cárcel a Jorge Fernández Díaz, quien fuera ministro del Interior de Mariano Rajoy; y a su mano derecha y secretario de Estado de Seguridad, Francisco Martínez, por la llamada Operación Kitchen."
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Igualmente, absuelve a los mandos policiales José Ángel Fuentes Gago, Bonifacio Díez Sevillano, Marcelino Martín Blas y José Luis Olivera de los delitos de los que estaban acusados en este procedimiento."
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "Igualmente absuelve a los mandos policiales José Ángel Fuentes Gago, Bonifacio Díez Sevillano, Marcelino Martín Blas y José Luis Olivera de los delitos de los que estaban acusados en este procedimiento."
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Periódico",
+          "stance": "reproduce",
+          "quote": "La Fiscalía Europea contra el Fraude pide levantar la inmunidad de Buxadé"
+        },
+        {
+          "fact": 2,
+          "outlet": "Andalucía Información",
+          "stance": "reproduce",
+          "quote": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado"
+        },
+        {
+          "fact": 3,
+          "outlet": "Consejo de la UE",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Fiscalía Anticorrupción pide que Rafael Delgado entre en prisión tras su condena por la 'trama eólica' por riesgo de fuga"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 1 añade que la sentencia 'absuelve a cuatro mandos'; el texto de la fuente no menciona ninguna absolución (solo el archivo de la causa contra Cospedal), así que ese extremo no está respaldado.",
+        "verdict": "rebajar",
+        "alternative": "Otra explicación: la defensa recurriría, pero solo algunos capítulos de la sentencia o no en plazo, y parte de las condenas o de la responsabilidad civil podría quedar firme durante 2026.",
+        "missing": "Falta la reacción de las defensas de Fernández Díaz y Martínez sobre recurrir y el texto íntegro de la sentencia; ninguna fuente cubre ese punto."
+      },
+      "durations": {
+        "analyse": 139.8,
+        "bodies": 1.8,
+        "contrast": 127.1,
+        "gather": 0.2,
+        "narrate": 59.9,
+        "redteam": 46.2,
+        "triage": 2.3
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 521,
+      "picked": [
+        {
+          "title": "La UE firma su pacto comercial con India tras el caos del G20",
+          "outlet": "Euronews",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXphbDVyS1d0R0RUZ2FJSzVDbTIzVlhCblhZVmlzSXBrR3FPaHJoU2xXb0VtNHhWaFRqUU9DNzZlbmYtUXR3c2l4Ty1aRTQ4elFpRVJlY05mTzZLTVVuY29ISjlTbWRheWFSNURqX0ZlaTVtSlFhaW1JXzlNalVNeDJpbGV5NlpWa19JNHhfb2VERXZsZU9VVUs4YVNhZUJIN1hWNTNwN3VtamVNbzRpemZ4MA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El pacto pesquero de la UE establece en 140 jornadas el máximo de actividad en el Mediterráneo para la campaña de 2027",
+          "outlet": "Andalucía Información",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYTdFODZxYzNmMi1PMDR4Wm1NRzR5OC1tSkNNUjZZUUtLUjlhRU5DbzF4d0FLemxtWjNaeEdRd2hEWkxsSG9WbzA1MzJZLTVFYVdRaTZNMWhyNG9LMHlJVUJGbXBRU3BKQ2NQckF1em5kLU1OM0F6VF9VamxodkxvWTJmbkxPTm9laHNKUmJBQ00zdUFXaXVpaEYxZWhGc3podHU2TWtHLXBHSEpLU1ZEalJQNjFwd3ZRM3dSTkV6UENJVkZMV2FZM1Y5TGl2Mk5kV19XMVZDZUpqbGdmV185NXNfb0dkblVERUNySdIB8gFBVV95cUxQMGdJM1Z2RjRCNXdZTnRZZWVIeGZpY2FTYXFYdWNUREJ2bXFBbXVlTWphT0lObmw1d2hUQ1ZvS0QyblFoUzVfMEhYZEZsMlh2dFYzZGIxa2s3aFFPUHhvQ0dLNmtNLUptenRzZU44Zk9mNFZ4eGo2eVVWNWZyVTl3aWFwUzZCclpVOUU4RVpKYWZvY1hlRUZIckR1d0FGdFhUSThlSVdGZVBFNmhseVlkOGF0MGFMd0RRQ0EtRS1nNHBVRUhMME9PRnRzeW93aEt2SEFNY1lCVUE3QTJiSDl2aU1hd1lrcFV6OURUWU9hemRUUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/",
+          "letter": "A"
+        },
+        {
+          "title": "El Gobierno de Francia supera cuatro mociones de censura en un solo día",
+          "outlet": "Deutsche Welle (DW)",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS09odkxveTR6UWNXSmRzbGdZUmhOWkF4WEp1dFhveHpRTC1pM3J1MklSSUdjdlIwTEpiWkZaTGZZYlRRTDVpRkk0WWZicU52dHppQWtOX1VlNmpPV2RIQ3hnYzBDcHczWDhyVUUxYWtpdTVyTVI5UHZzMjZJaFdUVHNFT0tkNURrdHFjOXR0MzhUcXFqZkRQdzRsc1pZNDNibWpwZzdZQWNwUm93YjJnUVg3a9IBswFBVV95cUxQWlBBSUFlUnY0bk5mNTYxUDVWTzZTM3RDSlVwXzhKUHBtUTNMeXFPUzBzT1JjTzJ1MVlPRkdLenh2U2NLNnMyOHFOdTVWR3J4WTZtVTVfbFRVZ19ITklFcHRySzVzR3NwYXdZV0FpREhjal9pVjJOV3R0UFpkUEFEUmkzajdlQUJXNFBwWnlUdkJybl9zLW5IUHZ6TlF0VjRkY1hCWjd1MjZtTHc1NkhETGIzcw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Consejo alcanza el acuerdo pesquero de 2027 con 140 jornadas en el Mediterráneo",
+        "bluf": "El Consejo cerró el acuerdo de pesca de 2027 con 140 jornadas en el Mediterráneo. El Parlamento Europeo retiró la prohibición de coches de gasolina y diésel en 2035. El Gobierno francés superó cuatro mociones.",
+        "facts": [
+          {
+            "text": "Andalucía Información informa el 16 de diciembre de 2026 de que el acuerdo pesquero de la UE fija en 140 jornadas el máximo de actividad de pesca en el Mediterráneo para la campaña de 2027.",
+            "quote": "El pacto pesquero de la UE establece en 140 jornadas el máximo de actividad en el Mediterráneo para la campaña de 2027",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Consejo de la UE alcanza el 16 de diciembre de 2026 un acuerdo político sobre las oportunidades de pesca de 2027 en el Atlántico y el mar del Norte, y en el Mediterráneo y el mar Negro.",
+            "quote": "The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Euronews informa de que el Parlamento Europeo respaldó el 15 de diciembre de 2026 los planes para eliminar la prohibición efectiva de nuevos coches de gasolina y diésel desde 2035, con un objetivo de reducción de emisiones del 87,5%, por debajo del 90% propuesto por la Comisión.",
+            "quote": "El Parlamento Europeo respaldó ayer los planes para eliminar la prohibición efectiva de nuevos coches de gasolina y diésel a partir de 2035.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "DW informa el 15 de diciembre de 2026 de que el Gobierno de Francia superó cuatro mociones de censura en un solo día.",
+            "quote": "El Gobierno de Francia supera cuatro mociones de censura en un solo día",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El techo de 140 jornadas del Mediterráneo se aplicará a la flota española y el Gobierno tendrá que negociar en el Consejo una distribución que recorte sus días de pesca frente a campañas anteriores cuando se apruebe el reglamento de 2027.",
+        "term": "probable",
+        "assumption": "Que el acuerdo político del Consejo se traduzca en un reglamento con reparto por Estado y flota, y que el techo mediterráneo de 140 jornadas alcance a la flota española."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Consejo de la UE",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 y la frase del resumen sobre el Parlamento Europeo y la prohibición de gasolina y diésel en 2035 no aparecen en el texto de Euronews citado (habla del acuerdo UE-India y del Consejo Europeo); además el \"acuerdo pesquero\" del Consejo es un acuerdo político pendiente de aprobación formal.",
+        "unsupported": "Falla (b): la base no sostiene el juicio; el hecho 3 versa sobre el Parlamento y los coches, y el hecho 1 solo fija el techo de 140 jornadas sin decir nada del reparto a España ni de un recorte frente a campañas anteriores.",
+        "verdict": "retirar",
+        "alternative": "El acuerdo político del Consejo podría repartir jornadas sin recorte para la flota española, o elevar su techo, y su traducción a reglamento podría demorarse o modificarse en negociación con el Parlamento.",
+        "missing": "Falta el desglose por Estado y flota del comunicado del Consejo y el comparativo de jornadas de campañas anteriores, y la fuente real de Euronews sobre la votación de 2035."
+      },
+      "story": {
+        "title": "El Consejo de la UE acuerda la pesca de 2027 en el Mediterráneo",
+        "paragraphs": [
+          [
+            {
+              "text": "El Consejo de la UE alcanza un acuerdo político sobre las oportunidades de pesca de 2027 en el Atlántico, el mar del Norte, el Mediterráneo y el mar Negro.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Consejo de la UE",
+                  "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement/",
+                  "text": "The Council reaches a political agreement on the fishing opportunities for 2027 in the Atlantic and the North Sea, and in the Mediterranean and the Black Seas."
+                }
+              ]
+            },
+            {
+              "text": "Fija los días de la flota española en el Mediterráneo; la cifra de 140 jornadas solo aparece en dos medios, no en el texto del Consejo.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "DW informa de que el Gobierno de Francia supera cuatro mociones de censura en un solo día.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Deutsche Welle (DW)",
+                  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS09odkxveTR6UWNXSmRzbGdZUmhOWkF4WEp1dFhveHpRTC1pM3J1MklSSUdjdlIwTEpiWkZaTGZZYlRRTDVpRkk0WWZicU52dHppQWtOX1VlNmpPV2RIQ3hnYzBDcHczWDhyVUUxYWtpdTVyTVI5UHZzMjZJaFdUVHNFT0tkNURrdHFjOXR0MzhUcXFqZkRQdzRsc1pZNDNibWpwZzdZQWNwUm93YjJnUVg3a9IBswFBVV95cUxQWlBBSUFlUnY0bk5mNTYxUDVWTzZTM3RDSlVwXzhKUHBtUTNMeXFPUzBzT1JjTzJ1MVlPRkdLenh2U2NLNnMyOHFOdTVWR3J4WTZtVTVfbFRVZ19ITklFcHRySzVzR3NwYXdZV0FpREhjal9pVjJOV3R0UFpkUEFEUmkzajdlQUJXNFBwWnlUdkJybl9zLW5IUHZ6TlF0VjRkY1hCWjd1MjZtTHc1NkhETGIzcw?oc=5",
+                  "text": "El Gobierno de Francia supera cuatro mociones de censura en un solo día"
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Un medio regional cita una cifra que no figura en la fuente oficial, así que no es fuente adecuada para ese dato. — Según Andalucía Información, el pacto fija en 140 jornadas el máximo de actividad en el Mediterráneo para 2027.",
+          "las citas no lo dicen: El fragmento de ABC no nombra el reparto al que se refiere el sabor agridulce. — ABC describe el reparto con un sabor «agridulce» para España."
+        ]
+      },
+      "durations": {
+        "analyse": 238.4,
+        "bodies": 2.6,
+        "contrast": 12.3,
+        "gather": 0.2,
+        "narrate": 32.5,
+        "redteam": 32.6,
+        "triage": 5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 521,
+      "picked": [
+        {
+          "title": "Presupuestos 2027 de Madrid aprueban con apoyo del PP",
+          "outlet": "Madrid Actual",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTXNocnFiaUdBalhJYUpmaHFlczJDaHpqVjBMLVoxVUpkNnhSanJKcXdXODRsd1lZYzdLYjNxQldWNDF1SHFGMWI0cldYOG9TZ3QzVHVwUEcwQjhHWURqbUdqV3FEcWFQQW92a0Q2MGdzdWxNTTlmY0FQdlRXc2VLVWNPaktiVk5uOUxvWTNBNm41Unh1TWZIV3p1b2pTU3c5M3BLeGMwMF9nalFOUGZYT3kzRy1wYUg1RFVtTVBMTlVjRTROZVpReE5xdDJUeG1l?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+          "outlet": "El Mundo Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+          "letter": "B"
+        },
+        {
+          "title": "Almeida supervisa la puesta a punto del nuevo túnel de Parque Castellana, que abrirá al tráfico este jueves",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQU1uUXpUbThqRXp1QVFST1c3R2RJeFZtTUhTUFo2Qjl0OGdTcV9VMVlQMk9ES0Vkai00bWJXeG1NQWJhS1MxWkY4RnVkZ1AwSkpPbXVOc0hlZlJTLXlmOElnR2dMemV0MVA5NVFjcG5FeFItTkk5bWFNUlBzc3RQSm54Nms5NEhsRjR3ZlJaYldmaGlyMy1rT0tyX2h2TlpJdHRJOUJNMWFvcFlCWXRUUkdqd0tndjdNNzhmM0NwVWF4eHV5MkpXV2dOQ0k2ZjBmdTFxaUx3ZGVXYXNaQUNDeWZqdEJRQmppVWZwZ2tMQ3d4RlgwMjdfcXItUVVIa1hKVGdXcnpZNjFMdHZFU0owSVhPSUtoZ3lwdDEyXy0xVE1kSVIyMEI1djlwWXVSN0duOGp3NW9SbTJ1TXo0MWk0T3U5TXB6LWJrb1hVR1NZSUVJTE5ZeWRaVDRIZ0Y5cjlLdHhyZkNhaWFRM3dIMUNlSnQ3NlBXRHVxakh3VzRPR0JPVms4VHFtQlZOYWg3VXQ2WWcwMWlJb3JaWkdLUmhiS3RZWWhxT3NOQldXeldCS05JSkdxazgtWFdXbkdtdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Constitucional suspende cinco meses la ley del nasciturus de la Asamblea de Madrid",
+        "bluf": "El Constitucional suspende cinco meses la ley del nasciturus de la Asamblea madrileña, que afectaba a becas; los presupuestos 2027 se aprueban con apoyo del PP y el Ayuntamiento abre el túnel de Parque Castellana.",
+        "facts": [
+          {
+            "text": "Madrid Actual informa el 16 de diciembre de 2026 de que los presupuestos de 2027 de Madrid se aprueban con apoyo del PP. La fuente no indica el órgano que vota ni las cifras.",
+            "quote": "Presupuestos 2027 de Madrid aprueban con apoyo del PP",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Tribunal Constitucional suspende cinco meses la ley del nasciturus aprobada por la Asamblea de Madrid el 2 de julio de 2026, ligada al compromiso de Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, desde 2019. La norma regulaba el cómputo del concebido no nacido en becas de Bachillerato, primer ciclo de Educación Infantil y comedor.",
+            "quote": "El Pleno de la corte de garantías ha admitido a trámite el recurso del Ejecutivo central, lo que llevaba aparejada automáticamente la suspensión de las medidas recurridas por un plazo de cinco meses […] La Asamblea de Madrid aprobó el pasado 2 de julio la ley para reconocer al concebido no nacido",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Ayuntamiento de Madrid informa el 15 de diciembre de 2026 de que el nuevo túnel de Parque Castellana abre al tráfico este jueves y de que José Luis Martínez-Almeida, alcalde de Madrid, supervisa su puesta a punto.",
+            "quote": "Almeida supervisa la puesta a punto del nuevo túnel de Parque Castellana, que abrirá al tráfico este jueves",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La suspensión de cinco meses se mantiene vigente más allá del primer trimestre de 2027 y las becas madrileñas que usaban el criterio de unidad familiar se calculan sin el concebido no nacido hasta al menos el 31 de marzo de 2027.",
+        "term": "probable",
+        "assumption": "El Constitucional no levanta la suspensión de forma anticipada y la Asamblea de Madrid no aprueba un texto alternativo antes de esa fecha."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "BOE",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC Madrid",
+          "stance": "matiza",
+          "quote": "el TC ha acordado suspender la vigencia y aplicación de la norma impugnada hasta que resuelva sobre el fondo del asunto"
+        },
+        {
+          "fact": 2,
+          "outlet": "Madridiario",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "RTVE.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "reproduce",
+          "quote": "El Tribunal Constitucional ha acordado la suspensión de la ley de reconocimiento del 'concebido no nacido' aprobada por la Comunidad de Madrid […] la suspensión de las medidas recurridas por un plazo de cinco meses"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Confidencial",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Otra explicación de los mismos hechos: el plazo de cinco meses es automático pero no renovable, y el TC podría fallar el fondo antes de que venza o levantar la suspensión, con lo que las becas volverían a computar al nasciturus durante 2027; igual podía la Asamblea sustituir la norma por otra de ámbito estatal.",
+        "missing": "Falta el auto oficial del TC con la fecha del Pleno y del inicio del cómputo de los cinco meses, el órgano y las cifras de los presupuestos (hecho 1) y al menos una fuente de izquierda para contrastar."
+      },
+      "story": {
+        "title": "Túnel de Parque Castellana abre al tráfico este jueves",
+        "paragraphs": [
+          [
+            {
+              "text": "La Asamblea de Madrid aprobó el 2 de julio la ley para reconocer al concebido no nacido como miembro de la unidad familiar.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "El Mundo Madrid",
+                  "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+                  "text": "La Asamblea de Madrid aprobó el pasado 2 de julio la ley para reconocer al concebido no nacido o 'nasciturus', a efectos administrativos, como un miembro más de la unidad familiar."
+                }
+              ]
+            },
+            {
+              "text": "Es probable (55–80 %) que la suspensión siga vigente y las becas se calculen sin el concebido no nacido hasta el 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el Constitucional no levanta la suspensión antes de esa fecha y que la Asamblea no aprueba un texto alternativo.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "El Ayuntamiento de Madrid informa de que el túnel de Parque Castellana abre al tráfico este jueves, y Almeida supervisa su puesta a punto.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Ayuntamiento de Madrid",
+                  "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQQU1uUXpUbThqRXp1QVFST1c3R2RJeFZtTUhTUFo2Qjl0OGdTcV9VMVlQMk9ES0Vkai00bWJXeG1NQWJhS1MxWkY4RnVkZ1AwSkpPbXVOc0hlZlJTLXlmOElnR2dMemV0MVA5NVFjcG5FeFItTkk5bWFNUlBzc3RQSm54Nms5NEhsRjR3ZlJaYldmaGlyMy1rT0tyX2h2TlpJdHRJOUJNMWFvcFlCWXRUUkdqd0tndjdNNzhmM0NwVWF4eHV5MkpXV2dOQ0k2ZjBmdTFxaUx3ZGVXYXNaQUNDeWZqdEJRQmppVWZwZ2tMQ3d4RlgwMjdfcXItUVVIa1hKVGdXcnpZNjFMdHZFU0owSVhPSUtoZ3lwdDEyXy0xVE1kSVIyMEI1djlwWXVSN0duOGp3NW9SbTJ1TXo0MWk0T3U5TXB6LWJrb1hVR1NZSUVJTE5ZeWRaVDRIZ0Y5cjlLdHhyZkNhaWFRM3dIMUNlSnQ3NlBXRHVxakh3VzRPR0JPVms4VHFtQlZOYWg3VXQ2WWcwMWlJb3JaWkdLUmhiS3RZWWhxT3NOQldXeldCS05JSkdxazgtWFdXbkdtdw?oc=5",
+                  "text": "Almeida supervisa la puesta a punto del nuevo túnel de Parque Castellana, que abrirá al tráfico este jueves."
+                }
+              ]
+            },
+            {
+              "text": "Afecta a los criterios de las becas escolares de la Comunidad, con qué margen aprueba el PP sus cuentas y a las entregas de obra de Almeida en transporte.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según El Mundo, el Tribunal Constitucional suspende durante cinco meses la ley madrileña del concebido no nacido.",
+          "las citas no lo dicen: Que la norma compute al concebido no nacido en el cálculo de esas becas; las citas solo describen el criterio de renta de la unidad familiar. — La norma tiene en cuenta al concebido no nacido en las becas de Bachillerato, primer ciclo de Infantil y comedor.",
+          "medio no adecuado: Es la única fuente y trata de presupuestos regionales, que requieren fuente oficial o varios medios. — Madrid Actual, única fuente sobre el asunto, informa de que los presupuestos de 2027 se aprueban con apoyo del PP."
+        ]
+      },
+      "durations": {
+        "analyse": 114.4,
+        "bodies": 1.3,
+        "contrast": 147.5,
+        "gather": 0.1,
+        "narrate": 44.7,
+        "redteam": 70.5,
+        "triage": 2.7
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 521,
+      "picked": [
+        {
+          "title": "Huelga de profesores en Madrid: qué piden después de 2 meses y hasta cuándo están previstos los paros",
+          "outlet": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX3I5U05zYXdMVXh4RFNieU5MczlBZDkwaW5MdmQtVGNESEg0SDMxU1J6M0hfcTI0RkpaX3JhRGt1MHdSc1VyVnczMTdUXzlaSnBYZWZkMkR6cjJvZ1JMdExuU0lhRVM3UE91OXgwTllNR2pvQndvdW9KZ0ZDbDgyWkJvSXp5M1pwa2JIb3V1a3BzbklCS0VzcUpTdFBVaTRjZHRNQjNFdl9PQllVMFlTRE1VYTJIVzdseUFfbTE2cTNGNGZXYlpvcVBBaw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Huelga de docentes Madrid: más de 60 días de paro y marcha contra la Consejería",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocTIwbXdBRVRVWXVxT28za2VQcE9VU2syendobUhNMzh1Z0xCWFdmTDl4TGFyM2hHQXB0eGdRbEhFYmVmZUEwOVhoUVZPY3R4Yko2a1FTUjRtMU9jVG9XamYzZlZYZU50bEJHZzV3?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ayuso recibe un nuevo golpe en Madrid con una huelga docente que no encuentra salida",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTHhaNkZ5RTdEdDBhdTA5RDZFSDFoNmIxRzhZclctM1FPV0VTVFJLa3FtVnlrWTE0SF8xOVlZOHhtTTAzUzM0TDQ4SnBUdkxBN1M5bnhlTVN6ek5kNElPMlR4aENaRC1DbHdEbkJIZk4zclF3bzRoNUdtOHVJRGVyWG90TEpGYnJmQklONVItVVpRa3pvZlgwcXlWLXYtbGJIUGVqNE92eTgzOEJ4bmlSNkkyRWhsVVJkRS1KdHFtVnp5a3dfVHVj0gHMAUFVX3lxTE1DUG1YTXhCN3RQeU9PbVNiUkQxT01USEVGUXhLZ3RjVTNvdlZmTElXanVqc1FnUWR5NW5yN2lXNFZabjJuaVFjNG10UTJaMlFMODJoYVEwTG1iTWtqbEtzQldjRUdNaGY1Nmw3QWxhVjN4c0ZJRFpaV3QyaVBQdWpnMHRCZFFKaUlHUkdOWG1rTHJVWmZtZjM0TmF4cHI3cm1PUmpCM3lKNGZlMlVSUDNRUFRUYXA5MG1CeGRVYlNnWjltZm1wMFJsaUNIaA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Sueldo, vacaciones y horarios: desinformación sobre la huelga por la educación pública en Madrid",
+          "outlet": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Docentes de Madrid marchan tras dos meses de huelga contra la Consejería",
+        "bluf": "La huelga docente en la Comunidad de Madrid cumplió dos meses el 14 de diciembre de 2026. El día 15 el profesorado marchó de la Consejería de Educación a la de Economía y Hacienda.",
+        "facts": [
+          {
+            "text": "El martes 15 de diciembre de 2026 el profesorado de Madrid marchó por el centro de la capital: la manifestación partió de la Consejería de Educación y llegó a la Consejería de Economía y Hacienda, según Qué.es.",
+            "quote": "Miles de docentes de Madrid siguen en huelga y han marchado este martes por el centro de la capital. […] La manifestación ha partido a mediodía de la Consejería de Educación y ha avanzado hasta la Consejería de Economía y Hacienda",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El profesorado de la educación pública de la Comunidad de Madrid lleva en huelga desde el 14 de octubre de 2026, según RTVE, y pide reducir la carga lectiva a un máximo de 17 periodos semanales en Secundaria y 22 en Primaria.",
+            "quote": "Una de las principales reivindicaciones en la huelga de educación de la Comunidad de Madrid es la reducción de la carga lectiva […] Los docentes de la educación pública madrileña llevan en huelga desde el 14 de octubre.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La huelga de profesores de Madrid cumple dos meses y hay paros previstos, según El Confidencial del 16 de diciembre de 2026; la fuente no da la fecha final de los paros.",
+            "quote": "Huelga de profesores en Madrid: qué piden después de 2 meses y hasta cuándo están previstos los paros",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El paro docente de la Comunidad de Madrid sigue activo en enero de 2027, con convocantes y Consejería de Educación sin acuerdo sobre la carga lectiva y el calendario de paros aún por agotar.",
+        "term": "probable",
+        "assumption": "La Consejería de Educación de la Comunidad de Madrid no cierra un acuerdo con el comité convocante antes de enero de 2027 y el comité mantiene la convocatoria.",
+        "answer": {
+          "state": "parcial",
+          "text": "Hay protesta en Madrid: huelga docente de la educación pública desde el 14 de octubre de 2026, dos meses el 14 de diciembre, marcha el 15 de diciembre y paros previstos según El Confidencial. Las fuentes no informan de encuestas."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "RTVE.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Confidencial",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "contradice",
+          "quote": "Docentes madrileños recorren en bicicleta el centro de la capital al cumplirse dos meses de huelga indefinida"
+        },
+        {
+          "fact": 1,
+          "outlet": "laSexta",
+          "stance": "confirma",
+          "quote": "La protesta ha partido desde la Consejería de Educación, Ciencia y Universidades hasta la Consejería de Economía, Hacienda y Empleo, con una parada frente la sede del PP"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Periódico de España",
+          "stance": "confirma",
+          "quote": "La Comunidad de Madrid acusa a los sindicatos de impulsar una huelga docente por motivos políticos"
+        },
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "Los docentes de Madrid siguen firmes tras más de 60 días de huelga educativa: \"La Comunidad no nos escucha\""
+        },
+        {
+          "fact": 2,
+          "outlet": "El Plural",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "Dos meses de huelga en la educación pública madrileña sin noticias del Gobierno autonómico"
+        },
+        {
+          "fact": 2,
+          "outlet": "laSexta",
+          "stance": "matiza",
+          "quote": "los docentes madrileños mantienen una huelga indefinida desde el pasado 14 de octubre mientras la consejera de Educación rechaza dialogar con los convocantes legítimos"
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 2 concretiza la reivindicación en 17 periodos en Secundaria y 22 en Primaria, pero el texto de RTVE (truncado) solo recoge 'piden trabajar entre 17 y 22 horas lectivas' sin atribuir cada cifra a una etapa; título y resumen sí se sostienen.",
+        "verdict": "mantener",
+        "alternative": "El paro podría agotarse antes de fin de año (navidades y calendario de evaluations) o la Consejeríacould abrir mesa de negociación tras la presión callejera y desconvocar los paros de enero, mientras que el desgaste económico ya erosiona la secundación.",
+        "missing": "Falta el texto de El Confidencial (solo cabeecera), la versión de la Consejería de Educación y una fuente sobre paros convocados para enero de 2027; además del contraste de Europa Press sobre la marcha."
+      },
+      "story": {
+        "title": "Miles de docentes marchan por el centro de Madrid en plena huelga",
+        "paragraphs": [
+          [
+            {
+              "text": "Qué.es informa de que miles de docentes han marchado este martes por el centro de Madrid.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Qué!",
+                  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocTIwbXdBRVRVWXVxT28za2VQcE9VU2syendobUhNMzh1Z0xCWFdmTDl4TGFyM2hHQXB0eGdRbEhFYmVmZUEwOVhoUVZPY3R4Yko2a1FTUjRtMU9jVG9XamYzZlZYZU50bEJHZzV3?oc=5",
+                  "text": "Miles de docentes de Madrid siguen en huelga y han marchado este martes por el centro de la capital."
+                }
+              ]
+            },
+            {
+              "text": "La marcha partió de la Consejería de Educación hacia la de Economía y Hacienda.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Qué!",
+                  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocTIwbXdBRVRVWXVxT28za2VQcE9VU2syendobUhNMzh1Z0xCWFdmTDl4TGFyM2hHQXB0eGdRbEhFYmVmZUEwOVhoUVZPY3R4Yko2a1FTUjRtMU9jVG9XamYzZlZYZU50bEJHZzV3?oc=5",
+                  "text": "La marcha partió de la Consejería de Educación hacia la de Economía y Hacienda."
+                }
+              ]
+            },
+            {
+              "text": "El comité convocante sostiene, según Qué.es, que la Consejería se niega a negociar sus reivindicaciones.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Qué!",
+                  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ocTIwbXdBRVRVWXVxT28za2VQcE9VU2syendobUhNMzh1Z0xCWFdmTDl4TGFyM2hHQXB0eGdRbEhFYmVmZUEwOVhoUVZPY3R4Yko2a1FTUjRtMU9jVG9XamYzZlZYZU50bEJHZzV3?oc=5",
+                  "text": "El comité sostiene que la Consejería se niega a negociar sus reivindicaciones con quien convocó la huelga."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "RTVE.es informa de que los convocantes pedían un máximo de 17 periodos lectivos semanales en Secundaria y 22 en Primaria.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "RTVE.es",
+                  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHdWc3k2S3VrR3hVWHBtTjl5RnVSRlBvLW1GNUI0WHNOOVFkZlZ0OXFCMTdJS3djN0VHQjNDZFRBbVNZSW5BZG1wLXpjd0hxY3RucUE0YW5UY3kyMVAxTC1vbVVNSG1YQUpXVHRaX0pPWDJnWFNucTFpVWhUdG1SZVV0dXhCME15Tm16R0hydjRESWQxbkI2dWpZNm14djlMLUlSWVlKM3RxRTFzd3htQ0Y0Mmc3aUZvZzlZdGpKdmlaeWR4c0c0ZzY2aWRKRnBwcmc?oc=5",
+                  "text": "pedían un máximo de 17 periodos lectivos semanales en Educación Secundaria y Formación Profesional y 22 en Educación Primaria"
+                }
+              ]
+            },
+            {
+              "text": "Según El Periódico de España, la Comunidad de Madrid acusa a los sindicatos de impulsar la huelga por motivos políticos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Periódico de España",
+                  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUGZWUVNnQ1BXbXhDc1B0eXM4WXpiR3dGaXpxMHFsUTRyOUdhbkNXSnpHdWJLajNiWjI4M0NINkRyQzNFb09aMlFoS2NEV3NNN29fdndBTnMtU1hhejFrYXFaV3R4WWdtX0VNRkJBQ3ZqSXUzdmNvYnZqNU9qa1A2TldYNnFxRHkxWFF4Zl9qWTFZVnJRYlBFelc1QnlUWDBXOUhDeU5hREJjWW9LR0hCWGpQa2dXdUVxLU96RTdzY284aFFkOHU5YURSZ2V2U3dIQ0xlVzdLTdIB1wFBVV95cUxQMWhPTUsxQ3E4d2xJbWhiTFkyODZMbkZpeTl2aEdSd0RIdnF0T3ppc3NNcG51b3UwYXRPUEN5bGM2bTRfR0NfZEVuUzdSVHV1REhPbG1GeVdpZE5HMlZsYkFzSFdKSFl4T1owM1pYN2wxZ18tdVQ5TXkzbGoyLVdodE1TeEU5OV9lTzJMVEw2YmgybXJxcVdNaHZidm11ajlLYzhCZ3BMWXhhYXpPcjNPeTUtbHJjN3JrSURSbnAyYlZqaXh4VlRjZTFPb09pZHNBTjBPQzRoUQ?oc=5",
+                  "text": "La Comunidad de Madrid acusa a los sindicatos de impulsar una huelga docente por motivos políticos"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que el paro docente de la Comunidad de Madrid siga activo antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la Consejería de Educación no cierra un acuerdo con el comité convocante antes de enero de 2027 y que el comité mantiene la convocatoria.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente recoge encuestas de opinión; el indicador disponible es la huelga y la calle, que muestra si la presión sobre la Consejería se sostiene.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La cita es un titular en forma de pregunta; no confirma que haya paros previstos ni su calendario. — El Confidencial informa de que hay paros previstos tras dos meses de huelga."
+        ]
+      },
+      "durations": {
+        "analyse": 242.3,
+        "bodies": 2.2,
+        "contrast": 84,
+        "gather": 0.1,
+        "narrate": 39.8,
+        "redteam": 31.7,
+        "triage": 4.4
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 124,
+      "picked": [
+        {
+          "title": "b13358",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+          "letter": "A"
+        },
+        {
+          "title": "b13355",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
+          "letter": "A"
+        },
+        {
+          "title": "b13353",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13353",
+          "letter": "A"
+        },
+        {
+          "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+          "outlet": "Phoronix",
+          "url": "https://www.phoronix.com/news/chipStar-1.4",
+          "letter": "B"
+        },
+        {
+          "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+          "outlet": "Interconnects",
+          "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Qwen libera Qwen4-35B-A3B, un MoE con variante GGUF",
+        "bluf": "Interconnects informa el 14 de diciembre de 2026 del Qwen4-35B-A3B con variante GGUF, del Inkling-2-Mini de Thinking Machines (26.4B-A3.4B) y del Ripple-65B-Preview denso de 65B. Ninguno trae cifras de benchmark.",
+        "facts": [
+          {
+            "text": "Interconnects, en su edición del 14 de diciembre de 2026, informa del Qwen4-35B-A3B de Qwen, un MoE con embeddings n-gram de 20B y variante GGUF, y de otros dos modelos: Inkling-2-Mini de Thinking Machines (26.4B-A3.4B, transformador en bucle) y Ripple-65B-Preview de Ricursive AI, denso de 65B con 12T tokens.",
+            "quote": "Qwen4-35B-A3B by Qwen : The long-awaited release of the next version of Qwen, which adopts the architecture of Qwen3.8-Flash-Next , i.e., a MoE with big (20B) n-gram embeddings. […]",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Antes del 31 de marzo de 2027 habrá al menos un modelo de pesos abiertos por debajo de 65B con archivos GGUF y tabla de benchmarks publicada por su laboratorio.",
+        "term": "probable",
+        "assumption": "Qwen4-35B-A3B, Inkling-2-Mini y Ripple-65B-Preview mantienen licencia abierta y sus archivos descargables sin retirada.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sí: Interconnects informa el 14 de diciembre de 2026 del Qwen4-35B-A3B de Qwen con variante GGUF, del Inkling-2-Mini de Thinking Machines (26.4B-A3.4B) y del Ripple-65B-Preview de Ricursive AI, denso de 65B. La fuente no da cifras de benchmark de esos tres."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El texto fuente solo dice 'finally getting Qwen 4' y menciona 'Inkling-Small': no aporta el nombre Qwen4-35B-A3B, lo de 'MoE con embeddings n-gram de 20B' ni la variante GGUF, ni las cifras de Inkling-2-Mini y Ripple-65B-Preview (12T tokens), ni que 'ninguno trae benchmarks', ni la fecha 14/12/2026.",
+        "verdict": "rebajar",
+        "alternative": "Los laboratorios pueden seguir lanzando modelos abiertos por debajo de 65B con GGUF, pero sin publicar tablas de benchmarks (y la ola regulatoria descrita —SAFE AI Act, TRACE Act, vetos sectoriales— podría retrasar o encarecer esas publicaciones).",
+        "missing": "Falta el resto del boletín, donde estarían las fichas con especificaciones, licencia y benchmarks, y una segunda fuente que confirme nombre, tamaño, GGUF y fecha."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "ningún hecho pasa la verificación",
+        "dropped": [
+          "las citas no lo dicen:  — Interconnects informa el 14 de diciembre de 2026 de Ripple-65B-Preview, un modelo denso de 65B de la startup Ricursive AI, entrenado con 12 billones de tokens."
+        ]
+      },
+      "durations": {
+        "analyse": 306.2,
+        "bodies": 10.2,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 17.2,
+        "redteam": 64.8,
+        "triage": 2.2
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 124,
+      "picked": [
+        {
+          "title": "proto-v0.7.0: vllm-proto 0.7.0",
+          "outlet": "vLLM releases",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+          "letter": "A"
+        },
+        {
+          "title": "v2026.51.5 (release candidate)",
+          "outlet": "Lemonade releases",
+          "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.51.5",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Lemonade excluye gfx950 del backend Vulkan de llama.cpp en su candidata 2026.51.5",
+        "bluf": "Lemonade 2026.51.5, candidata del 16 de diciembre, sube llama.cpp a b12973, excluye gfx950 del backend Vulkan y recomienda los Vulkan UMD en Debian. Sin cifras de velocidad ni datos de gfx1151.",
+        "facts": [
+          {
+            "text": "Lemonade Server informa el 16 de diciembre de 2026, en su candidata a versión 2026.51.5, de que sube su llama.cpp a b12973 (antes b12927, PR #4336).",
+            "quote": "Add Qwen4-35B-A3B (GGUF + Loom), bump llama.cpp to b12973, ungate Devlab jobs by @sawansri in #4356",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Lemonade Server 2026.51.5 excluye las GPU gfx950 del backend Vulkan de llama.cpp, según la entrada #4413 de su candidato publicado el 16 de diciembre de 2026.",
+            "quote": "fix(llamacpp): exclude gfx950 GPUs from the Vulkan backend by @superm1 in #4413",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "En el mismo candidato de Lemonade Server, la entrada #4407 marca como recomendados los paquetes Vulkan UMD en Debian, en lugar de opcionales.",
+            "quote": "debian: Set Vulkan UMD packages as recommends by @superm1 in #4407",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Lemonade Server 2026.51.5 incluye una corrección del throughput de streaming en el chat y en el banco de pruebas (PR #4390). La fuente no da cifra.",
+            "quote": "fix: streaming throughput in chat and bench by @pwilkin in #4390",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Antes del 31 de enero de 2027 Lemonade publica la versión estable 2026.51.5 con llama.cpp b12973 y las dos entradas de Vulkan, y gfx1151 sigue en el backend Vulkan sin datos de velocidad publicados.",
+        "term": "probable",
+        "assumption": "La candidata 2026.51.5 pasa a estable sin revertir el salto de llama.cpp ni las entradas de Vulkan."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El texto de la fuente no menciona gfx950, #4413, #4407 (UMD en Debian), #4390 (throughput) ni la fecha 16 de diciembre; y atribuye el salto a b12973 al PR #4356, no al #4336 (que sube a b12927).",
+        "verdict": "mantener",
+        "alternative": "La candidata está marcada como notas generadas por IA que un humano revisará: puede cambiar de número o revertir el salto y las entradas de Vulkan antes de la versión estable.",
+        "missing": "Falta el changelog completo (entradas #4390, #4407, #4413 y menciones a gfx950/gfx1151), la fecha de publicación y cualquier contraste externo."
+      },
+      "story": {
+        "title": "Lemonade Server sube llama.cpp de b12927 a b12973 en su versión 2026.51.5",
+        "paragraphs": [
+          [
+            {
+              "text": "Lemonade Server informa de que su versión 2026.51.5 sube llama.cpp a b12973, desde b12927.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Lemonade releases",
+                  "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.51.5",
+                  "text": "Debian 13 (x86_64) lemonade-server_2026.51.5-debian13_amd64.deb Debian 13 (ARM64)"
+                },
+                {
+                  "outlet": "Lemonade releases",
+                  "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.51.5",
+                  "text": "bump llama.cpp to b12973, ungate Devlab jobs"
+                },
+                {
+                  "outlet": "Lemonade releases",
+                  "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/candidate-v2026.51.5",
+                  "text": "Update llama.cpp to b12927 by @github-actions[bot] in #4336"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Importa para saber qué motores y modelos corre un Strix Halo de 128 GB, pero ninguna fuente menciona gfx1151 ni cifras de velocidad.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Lemonade publique la versión estable 2026.51.5 con llama.cpp b12973 antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la candidata pasa a estable sin revertir el salto de llama.cpp.",
+              "kind": "asuncion"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El 10 de diciembre de 2026, llama.cpp publicó el build b13145, que optimiza el procesamiento de prompt de deepseek41.",
+          "no responde a la pregunta — El build b13146 realiza la búsqueda y el llenado de la caché MoE dentro del grafo."
+        ]
+      },
+      "durations": {
+        "analyse": 88.6,
+        "bodies": 5.8,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 35.6,
+        "redteam": 67.4,
+        "triage": 4.4
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 124,
+      "picked": [
+        {
+          "title": "Deepseek's newest model beat rivals on hacking performance and price",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "DeepSeek V4.1 Flash 1214, de pesos abiertos, lidera Blackbox Arena en ciberataques",
+        "bluf": "DeepSeek V4.1 Flash 1214, de pesos abiertos, lidera Blackbox Arena: 37 de 100 tareas de ciberataques resueltas, 1,08 dólares por solución, por delante de Ergo 1.0 y Claude Opus 5.",
+        "facts": [
+          {
+            "text": "DeepSeek V4.1 Flash 1214, de pesos abiertos, encabeza Blackbox Arena entre las 20 configuraciones evaluadas: resolvió 37 de 100 tareas de ciberataques en un entorno neutral, 28 al primer intento, a 1,08 dólares por solución, el coste más bajo. The Decoder lo informa el 15 de diciembre de 2026 y dice que supera a Ergo 1.0 y a Claude Opus 5.",
+            "quote": "The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "DeepSeek conserva el primer puesto de los modelos de pesos abiertos en Blackbox Arena y al menos un laboratorio cerrado publica antes puntuaciones comparables de ciberseguridad con precio por tarea por debajo de 2 dólares.",
+        "term": "probable",
+        "assumption": "Blackbox Arena mantiene pública su clasificación y los pesos de DeepSeek V4.1 Flash 1214 siguen descargables."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "Título y resumen se sostienen (37/100, 28 al primer intento, 1,08 dólares, configuración líder entre las 20, y Ergo 1.0 y Claude Opus 5 figuran en el resumen de The Decoder). Solo el hecho 1 añade una fecha (15 de diciembre de 2026) que no consta en el texto de la fuente.",
+        "unsupported": "Falla (b): la base (solo el hecho 1) describe el resultado de DeepSeek, pero no aporta nada sobre que un laboratorio cerrado publique pronto puntuaciones comparables ni sobre precios por tarea por debajo de 2 dólares.",
+        "verdict": "retirar",
+        "alternative": "Que un modelo de pesos abiertos lidere la clasificación puede explicarse por el entorno de pruebas neutro y por no haber rechazado ninguna petición por seguridad, no por que los modelos cerrados vayan a igualar pronto esas cifras y precios.",
+        "missing": "Una fuente de laboratorio cerrado con precios y resultados de ciberseguridad para contrastar; además, única fuente (The Decoder) y sin contraste independiente del leaderboard."
+      },
+      "story": {
+        "title": "DeepSeek V4.1 Flash 1214 supera a Ergo 1.0 y a Claude Opus 5",
+        "paragraphs": [
+          [
+            {
+              "text": "Según The Decoder, el modelo supera a Ergo 1.0 de Amazon y a Claude Opus 5 de Anthropic.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+                  "text": "beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Indica qué modelo abierto rinde por encima de los cerrados en una prueba pública y a qué coste; la base es una sola fuente, sin documento oficial ni confirmación de otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que The Decoder sea la única fuente sobre el ranking — Según The Decoder, única fuente sobre el ranking, DeepSeek V4.1 Flash 1214, de pesos abiertos, encabeza Blackbox Arena entre 20 configuraciones evaluadas.",
+          "las citas no lo dicen: que las 100 tareas fueran de ciberataques — El modelo resolvió 37 de 100 tareas de ciberataques en un entorno neutral, 28 al primer intento, a 1,08 dólares por solución, el coste más bajo.",
+          "no responde a la pregunta — El 10 de diciembre de 2026, llama.cpp publicó los builds b13145 y b13146 con optimizaciones para deepseek41."
+        ]
+      },
+      "durations": {
+        "analyse": 112.5,
+        "bodies": 0.3,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 27.3,
+        "redteam": 42.3,
+        "triage": 3.2
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 82,
+      "picked": [
+        {
+          "title": "Zinco levanta 23 millones de euros en una ronda liderada por Left Lane Capital",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/inversiones/zinco-levanta-23-me-en-una-ronda-liderada-por-left-lane-capital/",
+          "letter": "C"
+        },
+        {
+          "title": "NGL cierra una ronda de 2,6 millones de euros para llevar su biomaterial premium a la marroquinería de la industria del lujo",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/",
+          "letter": "C"
+        },
+        {
+          "title": "Loud Intelligence levanta 1,5 millones de euros en una ronda liderada por Encomenda y Faraday",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/inversiones/loud-intelligence-levanta-15-millones-de-euros-en-una-ronda-liderada-por-encomenda-y-faraday/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "NGL, madrileña, cierra 2,6 millones; otras dos rondas de 1 M€ sin sede declarada",
+        "bluf": "Tres rondas de 1 M€ o más se anunciaron el 15 de diciembre de 2026. NGL, biotecnológica madrileña, cerró 2,6 millones; Zinco levantó 23 millones y Loud Intelligence 1,5 millones, sin sede declarada.",
+        "facts": [
+          {
+            "text": "El 15 de diciembre de 2026, NGL, startup de biotecnología fundada en 2022 por la bióloga molecular Concha García, cerró una ronda de 2,6 millones de euros liderada por BeAble Capital, con CDTI Innovación y family offices. La fuente la describe como startup madrileña, con planta piloto en Rivas-Vaciamadrid.",
+            "quote": "La startup del Deep Science NGL, que produce biomateriales premium de nueva generación para los productos de cuero en la industria del lujo, calzado, ropa, mobiliario y automoción, ha cerrado una ronda por valor de 2,6 millones de euros.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Zinco, empresa de servicios profesionales con IA para pymes fundada en enero de 2025, cerró el 15 de diciembre de 2026 una ronda Serie A de 23 millones de euros liderada por Left Lane Capital, con la participación de Concept Ventures, y ha completado 12 adquisiciones. La fuente no informa de su sede.",
+            "quote": "Zinco […] ha conseguido 23 millones de euros en una ronda de financiación Serie A liderada por Left Lane Capital […] Desde su fundación en enero de 2025, Zinco ha completado 12 adquisiciones, ha multiplicado por cinco sus ingresos en el último año",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Loud Intelligence, empresa de adtech con IA fundada en 2023, levantó el 15 de diciembre de 2026 1,5 millones de euros en una ronda liderada por Encomenda y Faraday, con Dozen Investments y business angels. La fuente no informa de su sede.",
+            "quote": "Loud Intelligence ha levantado 1,5 millones de euros en una nueva ronda de financiación liderada por Encomenda y Faraday, con la participación de Dozen Investments y varios business angels.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Se anunciará al menos otra ronda de 1 M€ o más de una startup con sede en Madrid antes del 31 de enero de 2027.",
+        "term": "probable",
+        "assumption": "Que los fondos que invirtieron en NGL (BeAble Capital, CDTI Innovación) y los fondos con cartera tecnológica sigan cerrando operaciones en la Comunidad de Madrid en las próximas semanas.",
+        "answer": {
+          "state": "respondida",
+          "text": "Sí. El 15 de diciembre de 2026 NGL, biotecnológica madrileña con planta piloto en Rivas-Vaciamadrid, cerró 2,6 M€. Zinco (23 M€, Serie A, 12 adquisiciones previas) y Loud Intelligence (1,5 M€) superan el umbral, pero las fuentes no informan de su sede."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "NGL cierra una ronda de 2,6 millones con BeAble Capital y CDTI para llevar su biomaterial a la industria del lujo"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Economista",
+          "stance": "reproduce",
+          "quote": "BeAble Capital […] encabeza una ronda de inversión de 2,6 millones de euros en NGL […] han participado también CDTI Innovación y family offices […] Fundada en 2022 por la bióloga molecular Concha García […] startup madrileña […] planta piloto de Rivas-Vaciamadrid"
+        },
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "La española Zinco levanta 23 millones para su IA de servicios profesionales para pymes"
+        },
+        {
+          "fact": 2,
+          "outlet": "Expansión",
+          "stance": "confirma",
+          "quote": "Zinco levanta 23 millones de euros para mejorar con IA la gestión de la pymes"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Los tres anuncios podrían ser un repaso puntual de un mismo día y, en el parón navideño de anuncios de inversión, no publicarse ninguna ronda madrileña de 1 M€ o más hasta bien entrada la primavera.",
+        "missing": "Falta la sede de Zinco y Loud Intelligence y un histórico de rondas madrileñas en diciembre-enero para calibrar la frecuencia."
+      },
+      "story": {
+        "title": "NGL, startup madrileña de biotecnología, cierra una ronda de 2,6 millones de euros",
+        "paragraphs": [
+          [
+            {
+              "text": "El Referente informa de que NGL, startup madrileña de biotecnología, ha cerrado una ronda de 2,6 millones de euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/",
+                  "text": "ha cerrado una ronda por valor de 2,6 millones de euros"
+                },
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/",
+                  "text": "Fundada en 2022 por la bióloga molecular Concha García para llevar a cabo esta misión, la biotecnológica madrileña NGL"
+                }
+              ]
+            },
+            {
+              "text": "BeAble Capital lideró la ronda, en la que participaron CDTI Innovación y family offices, según El Referente.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/",
+                  "text": "La operación ha estado liderada por el science equity BeAble Capital"
+                },
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/inversiones/ngl-cierra-una-ronda-de-26-millones-de-euros-para-llevar-su-biomaterial-premium-a-la-marroquineria-de-la-industria-del-lujo/",
+                  "text": "en la que han participado CDTI Innovación y family offices"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que se anuncie al menos otra ronda de 1 M€ o más de una startup con sede en Madrid antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que BeAble Capital, CDTI Innovación y otros fondos con cartera tecnológica sigan cerrando operaciones en la Comunidad de Madrid en las próximas semanas.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "El umbral de 1 M€ filtra la actividad del ecosistema; sin sede declarada, Zinco y Loud Intelligence no pueden contarse como madrileñas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Referente informa de que Zinco, empresa de servicios profesionales nativa en IA, ha conseguido 23 millones de euros en una Serie A liderada por Left Lane Capital.",
+          "no responde a la pregunta — Desde su fundación en enero de 2025, Zinco ha completado 12 adquisiciones.",
+          "no responde a la pregunta — Loud Intelligence, empresa de adtech con IA, ha levantado 1,5 millones de euros en una ronda liderada por Encomenda y Faraday, según El Referente."
+        ]
+      },
+      "durations": {
+        "analyse": 104.5,
+        "bodies": 0.3,
+        "contrast": 5.6,
+        "gather": 0.1,
+        "narrate": 35,
+        "redteam": 57.8,
+        "triage": 3.6
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 82,
+      "picked": [
+        {
+          "title": "Harvard elige a The Terminal Hub de València como sede europea para impulsar proyectos de IA aplicada a la salud",
+          "outlet": "Onda Cero",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeHhzRTZyd3JvdlhBeVplM2gtUFZiQzZSa01IN3o3eXRfQUR2UlhzelU3Qy15NTU2b0djSUYwVzl0bkYtdXBlSTMxdWJjRDh6eVl6WXBxOThJTFlUNDkwTFhWclR4SGd3czhoUEpTYVl3OEZQalRiQk1DX0xxWHBhZFlxQkJLYVhrM2k5dm0zdl9QWll6WkRjT3A1QTlXaW9wTlp0MlVjRm5ycTVvWlVTT3diNXZ1bWhsc3JXZldXRGM2dXpuQW9oLVdHLVNwdEtoVnpXcE96c25NRDBGWWNBb0pnOEduWUJrYk9KSjhXQU5Kel9VM1hOQXVhUVgxZXJjNnMwVS0taGRGcFAyUEhOLVA4TGgwUW1lcUhiMVgzd1dOVlhQUUYxcmo1VEVEZEx3enBrdzFxSGxPUmJjZmFF0gG_AkFVX3lxTFBxcEFSNWhnWDBndDVqS2dBYUNjX3FoYmJfaWE0MVA2aWRRVFlJNEtPbGk2aUVUUUYxV2l6SVg0X3lKVU1nOHhqWnE4aDJXV3pYNHd4RG0tYjJ2SUNuNEd0N2Z5aGxNdWl6OERMMEg2VVJQZzczSzBQZUJoak9RY2dfU3EyUkxyTXVfVElUdVpiZnVsTGotOHNJS1VUZm5tbm5RdFNoTGJGcDBNdkpXcmFNeDZqcG5mWWpHSnlVUl9za0ZHS2YzTld3UWlHUTlETGdKdHZDOGlka0VIenNNZmRENVVGMHRzWmFvbUZYaDJIZUZQSUszYmNheGg0VDI3WHZKV1cwRWFVZTRjekdXWmVxYlNPcTZLQkQzQmJXWDcyX2x0YkRCakRjejB0bzJsRHJSVS0zUVQtTFc4UHpIcHc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "The Terminal Hub de València abre sede europea del hackathon de salud de Harvard",
+        "bluf": "The Terminal Hub de València acoge la sede europea del hackathon de Harvard el 16 y 17 de abril de 2027. La convocatoria abrió el 15 de diciembre; los ganadores pasan a venture building.",
+        "facts": [
+          {
+            "text": "Onda Cero informa el 15 de diciembre de 2026 de que The Terminal Hub, en la Marina de València, fue seleccionado como nodo europeo del HSIL Hackathon 2027 del Health Systems Innovation Lab de la Harvard T.H. Chan School of Public Health, con encuentro los días 16 y 17 de abril de 2027.",
+            "quote": "The Terminal Hub (TTH), ubicado en la Marina de València, ha sido seleccionado como uno de los nodos europeos del HSIL Hackathon 2027",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Onda Cero informa de que la convocatoria del HSIL Hackathon 2027 se abrió el 15 de diciembre de 2026 y se dirige a estudiantes y jóvenes profesionales de medicina, ingeniería, ciencia de datos, gestión y emprendimiento.",
+            "quote": "La convocatoria se ha abierto este 15 de diciembre y está dirigida a estudiantes y jóvenes profesionales de ámbitos como la medicina, la ingeniería, la ciencia de datos, la gestión y el emprendimiento.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La fuente indica que la iniciativa contempla un proceso de venture building entre el 19 de abril y el 18 de junio de 2027 para los equipos ganadores, que culmina el 29 de septiembre con la gran final y el Demo Day en Boston.",
+            "quote": "La iniciativa también contempla un proceso de venture building entre el 19 de abril y el 18 de junio de 2027 para los equipos ganadores.",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "The Terminal Hub acogerá en abril de 2027 equipos del hackathon y derivará a alguno de ellos a su proceso de venture building entre el 19 de abril y el 18 de junio de 2027.",
+        "term": "probable",
+        "assumption": "La sede de València y el calendario anunciado se mantienen y la convocatoria abierta el 15 de diciembre de 2026 llega a la fase de selección de equipos."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Que València sea solo uno de varios nodos europeos del HSIL y que TTH actúe como sede local de las 48 horas, mientras el venture building y la final se organicen desde Harvard/Boston sin que el hub valenciano derive a los equipos.",
+        "missing": "Falta la web oficial del HSIL Hackathon (o confirmación de Harvard/TTH) y una segunda fuente de contraste: aquí solo hay una pieza de Onda Cero, sin contraste."
+      },
+      "story": {
+        "title": "Abierta la convocatoria para estudiantes y jóvenes profesionales de medicina e ingeniería",
+        "paragraphs": [
+          [
+            {
+              "text": "Onda Cero informa de que la convocatoria ya está abierta y se dirige a estudiantes y jóvenes profesionales de medicina, ingeniería, ciencia de datos, gestión y emprendimiento.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Onda Cero",
+                  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQeHhzRTZyd3JvdlhBeVplM2gtUFZiQzZSa01IN3o3eXRfQUR2UlhzelU3Qy15NTU2b0djSUYwVzl0bkYtdXBlSTMxdWJjRDh6eVl6WXBxOThJTFlUNDkwTFhWclR4SGd3czhoUEpTYVl3OEZQalRiQk1DX0xxWHBhZFlxQkJLYVhrM2k5dm0zdl9QWll6WkRjT3A1QTlXaW9wTlp0MlVjRm5ycTVvWlVTT3diNXZ1bWhsc3JXZldXRGM2dXpuQW9oLVdHLVNwdEtoVnpXcE96c25NRDBGWWNBb0pnOEduWUJrYk9KSjhXQU5Kel9VM1hOQXVhUVgxZXJjNnMwVS0taGRGcFAyUEhOLVA4TGgwUW1lcUhiMVgzd1dOVlhQUUYxcmo1VEVEZEx3enBrdzFxSGxPUmJjZmFF0gG_AkFVX3lxTFBxcEFSNWhnWDBndDVqS2dBYUNjX3FoYmJfaWE0MVA2aWRRVFlJNEtPbGk2aUVUUUYxV2l6SVg0X3lKVU1nOHhqWnE4aDJXV3pYNHd4RG0tYjJ2SUNuNEd0N2Z5aGxNdWl6OERMMEg2VVJQZzczSzBQZUJoak9RY2dfU3EyUkxyTXVfVElUdVpiZnVsTGotOHNJS1VUZm5tbm5RdFNoTGJGcDBNdkpXcmFNeDZqcG5mWWpHSnlVUl9za0ZHS2YzTld3UWlHUTlETGdKdHZDOGlka0VIenNNZmRENVVGMHRzWmFvbUZYaDJIZUZQSUszYmNheGg0VDI3WHZKV1cwRWFVZTRjekdXWmVxYlNPcTZLQkQzQmJXWDcyX2x0YkRCakRjejB0bzJsRHJSVS0zUVQtTFc4UHpIcHc?oc=5",
+                  "text": "La convocatoria se ha abierto este 15 de diciembre y está dirigida a estudiantes y jóvenes profesionales de ámbitos como la medicina, la ingeniería, la ciencia de datos, la gestión y el emprendimiento"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Base de una sola fuente original, sin documento oficial y sin confirmación de otro medio; la fuente no da superficie ni programa.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Onda Cero informa de que The Terminal Hub, en la Marina de València, ha sido seleccionado como nodo europeo del HSIL Hackathon 2027, iniciativa del Health Systems Innovation Lab de Harvard.",
+          "no responde a la pregunta — El encuentro se celebrará los días 16 y 17 de abril de 2027, según Onda Cero.",
+          "no responde a la pregunta — Según Onda Cero, los equipos ganadores tendrán un venture building del 19 de abril al 18 de junio de 2027, con final y Demo Day en Boston el 29 de septiembre.",
+          "las citas no lo dicen: la fecha del 10 de diciembre de 2026 de la información — La Razón informó el 10 de diciembre de 2026 de que The Terminal Hub abrirá en 2028 su dársena de emprendimiento en la Marina de Valencia."
+        ]
+      },
+      "durations": {
+        "analyse": 48.3,
+        "bodies": 0.7,
+        "contrast": 0.8,
+        "gather": 0.1,
+        "narrate": 34.8,
+        "redteam": 67.1,
+        "triage": 3.6
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 28,
+      "picked": [
+        {
+          "title": "CentroCentro recorre los últimos 15 años de creación de Carlos Franco en la exposición ‘Por el lomo de un paisaje con patas’",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxPZmNIVVBNckNIV2JkY05GYVRpeFB6a3FXaElDM0JFa3J2SC0wb0ZHYXp6Zkp3TWdWV2ZkMDNMQ3Y4dzJEdi12NVpINEQtVEExdWZqQktwckttdTgybXZpNVhhUzdNZS0yYzd2UmUyM2FjN3JHejY3N09pUTZuZEs4NW0zVi1mQkZnNklQdjlldDR2RlRMWHRfQ2QzcUhhM3lwaGR6eHMwR3VHeFMwNUkyaTNEc0NvaGFIczM4Vm9Ja1kzUEJ2aWxITklPcmRDOS1vSlhVZGlNbzNYS2NwOWd3YWprdEVqSHkzQmtPSGJDWkhFU1RJMmhSQWZHMUVMNC04Y3lWTzdERmFvTnV0M1lXeGp0VmZ1TU1vQmVZdGFCcHRMSU5zSUx4ZGJST21pMEZNV213ZEJPRzJIUFpqeS1lTDdNQldpaVNmZnIwYWp2VlN1NGxYTm9VbXpWSzBYYTYtZVh4RWhIdE16UHBRMm5BVGxXU2VLWWwtVHozR2k4WWM4cGRVbUtRVFFYNjJvOWlkTWpkd3kwQkcwUXhLMTlabDNCR0dsUXp6MWdpc2o4VUdsdFhKQ0VDOWVrY3VJYm9HbjJhZkZrX2FVRjRZS1hGU2hjT05VUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Diecisiete artistas internacionales transforman el plato tradicional en arte contemporáneo en una expo efímera",
+          "outlet": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2NsUTdBZUhtdldJa1Y3RmlGQmdWelFaT3NCZ0lvX2JGeUVjNnNteEhlWEFDcEVsbkRuRlNIWTdrYmgtcTRtc2lUeHVEVnJibG1JTmFuX0ItTDlZVVJhMmlRZVBPTnlxU0NJMW9sVmNLVzYzemVVN2J2NmJIVUpCUV9EcUNHOW51dGRUd01RRTRQeGRLbnFielVIWnZmSXFHazNuYmdlMjhOLWVPVXpkakRqVW0?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 117.6,
+        "triage": 2
+      }
+    }
+  ]
+}

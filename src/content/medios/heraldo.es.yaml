@@ -1,0 +1,19 @@
+domain: heraldo.es
+name: 'Heraldo de Aragón'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata confirma que Heraldo de Aragón es un periódico español fundado en 1895 con web oficial en heraldo.es.'
+  - 'La propia web muestra estructura editorial completa con secciones de noticias, opinión y servicios propios de un diario consolidado.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.heraldo.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.heraldo.es/noticias/nacional/2026/12/16/claves-sentencia-kitchen-espionaje-barcenas-interior-fernandez-diaz-2077598.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Heraldo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3572134' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22heraldo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

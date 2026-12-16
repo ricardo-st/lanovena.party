@@ -1,0 +1,46 @@
+{
+  "domain": "diariojaen.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Diario Jaén como periódico español, en activo desde 1941, con web oficial en este dominio. El aviso legal (E2) identifica la entidad editora: DIARIO JAÉN S.A., con NIF y domicilio en Jaén. Los verificadores no arrojan resultados negativos (E4). La combinación de prueba externa (Wikidata) que lo cataloga como periódico, propietario identificado y ausencia de señalamientos de verificadores cumple los criterios para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariojaen.es/",
+      "own": true,
+      "text": "título: Inicio - Diario JAEN; og:site_name: www.diariojaen.es; descripción: Diario JAÉN, toda la actualidad de Jaén y provincia."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariojaen.es/aviso-legal",
+      "own": true,
+      "text": "Powered by HACEMOS GLOBAL LO LOCAL HACEMOS GLOBAL LO LOCAL Tienda Online Entrar Jaén Provincia Andalucía España Opinión Deportes Edición Digital Edición Digital Jaén Provincia Andalucía Opinión España Xtra Internacional Cultura Deportes Tienda on line Especiales Mis Personajes Favoritos Naturaleza Jaén como nunca la vemos Suscripciones AVISO LEGAL Identificación del prestador de servicios de la sociedad de la información Con la finalidad de dar cumplimiento al artículo 10 de la Ley 34/2002 de Servicios de la Sociedad de la Información y Comercio Electrónico, informamos al Usuario de nuestros datos: Sitio/s Web: https://www.diariojaen.es/ Entidad: DIARIO JAÉN S.A. Nombre Comercial: DIARIO JAÉN Domicilio: C/ TORREDONJIMENO, 1 - 23009 - JAÉN - JAÉN NIF: A14100531 Teléfono: 663187215 e-Mail: j…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805298",
+      "own": false,
+      "text": "Diario Jaén: periódico español. Es: periódico, diario. País: España. Desde: 1941. Web oficial: http://www.diariojaen.es/ (el dominio diariojaen.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariojaen.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Diputación de Jaén expone en Bruselas el éxito de la incubadora tecnológica de Geolit"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

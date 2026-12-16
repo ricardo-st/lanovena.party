@@ -1,0 +1,39 @@
+{
+  "domain": "eldiariodedelicias.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que el aviso legal de este dominio es en realidad contenido copiado de El Diario de Juárez, otro medio distinto con propietario propio (Publicaciones del Chuvíscar S.A. de C.V.). Esto indica que eldiariodedelicias.mx podría ser una edición regional o un sitio derivado que reutiliza contenido y textos legales de otra cabecera, lo cual genera dudas sobre su identidad editorial real. No hay pruebas externas (Wikipedia, Wikidata) que confirmen la existencia independiente de este medio ni su relación exacta con El Diario de Juárez. E3 no aporta verificaciones negativas pero tampoco positivas. La falta de RDAP agrava la incertidumbre. Sin pruebas externas suficientes para confirmar que es un medio legítimo e independiente, se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eldiariodedelicias.mx/",
+      "own": true,
+      "text": "título: El Diario de Delicias: Edición digital internacional de noticias en español desde México; og:site_name: El Diario de Delicias; descripción: El Diario de Delicias: Edición digital internacional de noticias en español desde México. Con información sobre Política, Entretenimiento, Economía, Salud, Noticias, Noticias Nacionales e Internacionales y los sucesos más importantes del mundo minuto a minuto."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://eldiariodedelicias.mx/pagina/quienes-somos.html",
+      "own": true,
+      "text": "Menú Buscar Inicio Local Nacional Estado Estados Unidos Mundo Economía Deportes Espectáculos Opinión El Paso Secciones Local Nacional Estado Estados Unidos Mundo Economía Deportes Espectáculos Opinión El Paso Viral Salud Tecnología Escaparate Cartones Ediciones Juárez Chihuahua El Paso Delicias --\u003e Parral Nuevo Casas Grandes Servicios Directorio Version Impresa ¿Quiénes somos? Política de privacidad Contacto © Publicaciones del Chuvíscar S.A. de C.V. Todos los derechos reservados 2026 Publicidad Publicidad ¿Quiénes somos? El Diario de Juárez es un periódico independiente fundado el 17 de febrero de 1976 por Osvaldo Rodríguez Borunda , quien desde entonces ha sido su director general. El rotativo arrancó con una modesta circulación, pero a la vuelta de dos años se consolidó como el líder pe…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldiariodedelicias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Acusan a tesorero de Morelos por desfalco"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

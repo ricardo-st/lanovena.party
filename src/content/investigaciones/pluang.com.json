@@ -1,0 +1,32 @@
+{
+  "domain": "pluang.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "No se pudo acceder a la página principal (HTTP 403), por lo que no hay información sobre propietario, redacción ni propósito editorial. No existe entrada en Wikipedia, Wikidata ni verificadores de hecho (E2). El único titular disponible (E3) es sobre tecnología cuántica, sin relación clara con un perfil editorial identificable. La antigüedad del dominio (E1) no aporta valor probatorio por sí sola. Sin ninguna prueba externa que respalde su fiabilidad ni identidad, el veredicto es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pluang.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-08-09."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pluang.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "IonQ's planned 256-qubit computer has several p..."
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: elconciso.es
+name: 'El Conciso'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Joly Digital, S.L.'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Pertenece al grupo Joly Digital (Diario de Sevilla, Europa Sur, etc.), con redacción y propietario identificados.'
+  - 'Medio económico regional con secciones editoriales definidas y control OJD.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elconciso.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elconciso.es/avisolegal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Conciso' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elconciso.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

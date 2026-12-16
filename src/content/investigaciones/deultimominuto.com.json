@@ -1,0 +1,51 @@
+{
+  "domain": "deultimominuto.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe De Último Minuto Media como un portal dominicano de noticias, lo que confirma su condición de medio informativo con artículo externo. El aviso legal (E3) identifica propietario (Santiago Matías / Alofoke), fecha de fundación y estructura editorial, cumpliendo los requisitos de redacción identificada. No hay señalamientos en verificadores (E5). Sin embargo, la regla exige al menos una prueba externa para aprobar, y Wikipedia sirve como esa prueba externa. Es un medio legítimo con identidad editorial clara, aunque su orientación política no está determinada por las pruebas disponibles. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/deultimominuto.com",
+      "own": false,
+      "text": "Dominio registrado el 2021-06-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://deultimominuto.com/",
+      "own": true,
+      "text": "título: De Último Minuto | Noticias de República Dominicana; og:site_name: De Último Minuto; descripción: Las noticias más recientes de República Dominicana y el mundo. Política, economía, deportes y más, actualizadas al instante."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://deultimominuto.com/sobre-nosotros/",
+      "own": true,
+      "text": "Skip to content Ver más resultados ES | EN Inicio Nacionales Política Justicia Ciudad Agenda del día Salud Internacionales Nueva York Entretenimiento Economía Estilo Deportes Béisbol Baloncesto Atletismo Fútbol Tenis Automovilismo Tecnología Opinión Loterías Ver más resultados ES | EN En vivo Transmisión en vivo Ver en vivo Transmisión en vivo Abrir en YouTube Cerrar Sobre nosotros Somos la plataforma informativa de mayor alcance en República Dominicana y el Caribe. De Último Minuto es un multimedia donde, más que informarse, se vive toda una experiencia. 2021 Nacimos el 23 de junio +800 mil Seguidores en redes +8 M Interacciones al mes 2022 Nace De Último Minuto TV Nuestra historia De Último Minuto Media es una multiplataforma que ofrece contenidos informativos digitales y televisivos. Es…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/De_%C3%9Altimo_Minuto_Media",
+      "own": false,
+      "text": "De Último Minuto Media. portal dominicano de noticias. De Último Minuto Media es una multiplataforma que ofrece contenidos informativos digitales y televisivos, con base en Santo Domingo, República Dominicana. Forma parte del Alofoke Media Group."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22deultimominuto.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Matan a tiros a dominicano de 65 años en su vivienda en Madrid | Juez intima al Ministerio Público a presentar acusación contra Santiago Hazim y demás imputados del caso SeNaSa"
+    }
+  ],
+  "failures": []
+}

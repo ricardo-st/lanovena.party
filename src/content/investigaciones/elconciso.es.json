@@ -1,0 +1,46 @@
+{
+  "domain": "elconciso.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que el medio pertenece al grupo Joly (Joly Digital, S.L., Sevilla), propietario de Diario de Sevilla, Europa Sur, Málaga Hoy e Información, entre otros medios consolidados del sur de España. E1 confirma la identidad como periódico económico andaluz. E3 corresponde a un histórico diario homónimo de Cádiz (1810-1814) y no al actual, por lo que no aporta verificación externa directa sobre este dominio. No hay resultados en verificadores (E4), pero tampoco señales negativas. La estructura editorial es clara: redacción identificada, grupos temáticos definidos, control OJD. Pesa más la pertenencia a un grupo periodístico reconocido que la falta de una entrada de Wikipedia específica para este portal digital. Se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elconciso.es/",
+      "own": true,
+      "text": "título: El Conciso | Información y noticias de Economía de Andalucía y España; og:site_name: El Conciso; descripción: En el aire la reelección de once de los trece presidentes de cámaras de comercio de Andalucía"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elconciso.es/avisolegal/",
+      "own": true,
+      "text": "Ir al contenido Temas IPC Andalucía noviembre Grupo Acerca facturación Redsys ciberataque Insur residencial Sevilla Leisure \u0026 Culture compra Marbella Arena Deuda pública Empresas Energía Coyuntura Finanzas Construcción e inmobiliario Agricultura Opinión Regístrate Empresas Energía Coyuntura Finanzas Construcción e inmobiliario Agricultura Opinión Newsletters Buscar contenidos Suscripción Iniciar sesión Regístrate Newsletters Notificaciones Publicaciones Diario de Sevilla Diario de Cádiz Diario de Jerez Europa Sur Huelva Información El Día de Córdoba Málaga Hoy Granada Hoy Diario de Almería Jaén Hoy Redes sociales X / Twitter LinkedIn Instagram Facebook Canales Wappíssima Salud y bienestar Tecnología Medio Ambiente De compras Motor Gastronomía Website Aviso legal Política de privacidad Polí…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Conciso",
+      "own": false,
+      "text": "El Conciso. periódico liberal español (1810-1814). El Conciso fue un diario español publicado en la Cádiz asediada por los franceses desde el 24 de agosto de 1810 hasta el 11 de mayo de 1814."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elconciso.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El sector español de centros de datos pide reglas europeas comunes, pero adaptadas al clima y al agua"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

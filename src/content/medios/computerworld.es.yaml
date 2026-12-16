@@ -1,0 +1,19 @@
+domain: computerworld.es
+name: 'Computerworld España'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'International Data Group'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia lo identifica como revista de TI editada por International Data Group.'
+  - 'Redacción y propietario externos confirmados; más de 40 años de actividad en España.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.computerworld.es' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.computerworld.es/sobre-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Computerworld' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22computerworld.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

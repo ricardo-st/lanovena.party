@@ -1,0 +1,46 @@
+{
+  "domain": "dw.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que DW es un servicio público de comunicación de Alemania, propiedad de ARD, con actividad como difusora, televisión pública, radio pública y agencia de noticias, y que su web oficial es dw.com. Se trata de un medio público alemán, no de un Estado sin prensa libre; el criterio de 'revisar' para medios estatales se aplica a regímenes sin libertad de prensa, lo cual no es el caso de Alemania. Los verificadores (E4) no muestran señalamientos. El dominio tiene antigüedad desde 1994 (E1), coherente con la entidad. La prueba externa de Wikidata es suficiente para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dw.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-12-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.dw.com/",
+      "own": true,
+      "text": "sin título ni descripción"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q153770",
+      "own": false,
+      "text": "Deutsche Welle: servicio público de comunicación de Alemania. Es: difusora, medio de comunicación de masas, cadena de televisión pública, estación de radio pública, medios estatales, radiodifusión internacional, agencia de noticias, canal de televisión temático, organización de verificación de datos, sitio web, Ley sobre agentes externos de Rusia, undesirable foreign organization in Russia. Propietario: ARD. País: Alemania. Desde: 1953. Web oficial: http://dw.com (el dominio dw.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dw.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno de Francia supera cuatro mociones de censura en un solo día"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

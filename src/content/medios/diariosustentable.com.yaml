@@ -1,0 +1,17 @@
+domain: diariosustentable.com
+name: 'Diario Sustentable'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad del medio.'
+  - 'No se identificó propietario ni redacción; sin página legal accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariosustentable.com' }
+  - { label: 'Página principal', url: 'https://www.diariosustentable.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariosustentable.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

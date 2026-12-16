@@ -1,0 +1,40 @@
+{
+  "domain": "benaventedigital.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe Benavente Digital como un periódico en línea español con la web oficial en este dominio, lo cual cumple el criterio de aprobación por prueba externa. El propio medio se presenta como periódico digital local de Benavente y comarca de Zamora (E1). No hay resultados en verificadores (E3), pero tampoco señales negativas. Falta propietario identificado, pero la regla de Wikidata/Wikipedia como periódico es suficiente para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.benaventedigital.es/",
+      "own": true,
+      "text": "título: Benavente Digital - Las noticias de Benavente y Comarca (Zamora); og:site_name: Benavente Digital; descripción: Benavente Digital. Noticias, Información, Periódico, Opinión, Vídeos, Actualidad, Fotos, Empresas, Deportes, Multimedia..."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q141914052",
+      "own": false,
+      "text": "Benavente Digital: Spanish news site. Es: periódico en línea. País: España. Web oficial: https://www.benaventedigital.es/ (el dominio benaventedigital.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22benaventedigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE confirma la subida de las pensiones en 2027: cuánto se cobrará desde enero"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

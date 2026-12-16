@@ -1,0 +1,21 @@
+domain: deultimominuto.com
+name: 'De Último Minuto'
+status: aprobado
+kind: digital
+country: DO
+language: es
+owner: 'Alofoke Media Group'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo confirma como portal dominicano de noticias con artículo propio.'
+  - 'Propietario y redacción identificados; forma parte del Alofoke Media Group.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/deultimominuto.com' }
+  - { label: 'Página principal', url: 'https://deultimominuto.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://deultimominuto.com/sobre-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/De_%C3%9Altimo_Minuto_Media' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22deultimominuto.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

@@ -1,0 +1,51 @@
+{
+  "domain": "diariosocialista.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es muy reciente (octubre 2024, E1) y se presenta como «órgano de expresión» del Movimiento Socialista (E2). Wikidata (E4) confirma que diariosocialista.net es la web oficial de ese movimiento político, lo cual encaja con la categoría de organizador. Sin embargo, no hay prueba externa independiente que valide su fiabilidad periodística: no aparece en Wikipedia como medio, los verificadores no tienen resultados (E5) —lo cual no prueba nada positivo— y el titular analizado (E6) contiene una afirmación extraordinaria difícil de verificar. La falta de propietario individual identificable y la ausencia de redacción acreditada generan dudas razonables sobre su rigor editorial. Con estas incertidumbres, la decisión prudente es «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariosocialista.net",
+      "own": false,
+      "text": "Dominio registrado el 2024-10-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diariosocialista.net/",
+      "own": true,
+      "text": "título: Diario Socialista; og:site_name: Diario Socialista; descripción: Órgano de expresión e información del Movimiento Socialista"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diariosocialista.net/legal/",
+      "own": true,
+      "text": "Síguenos Política Economía Mundo Sociedad Historia del socialismo Opinión Línea Política Dominical Instala esta web para acceder a ella de forma rápida y directa. Instalar Contacto Aviso Legal Política de privacidad Política de cookies Sobre nosotros Síguenos en: Contacto Aviso Legal Política de privacidad Política de cookies Sobre nosotros × Síguenos No te pierdas nada siguiéndonos en nuestros canales y perfiles de redes sociales. WhatsApp Telegram"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q109658282",
+      "own": false,
+      "text": "Movimiento Socialista: movimiento político y social de ideología comunista. Es: movimiento político, organización política. País: España, Francia. Web oficial: https://diariosocialista.net/ (el dominio diariosocialista.net)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariosocialista.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Condena al exministro Jorge Fernández Díaz: 12 años de cárcel por tapar los papeles de Bárcenas"
+    }
+  ],
+  "failures": []
+}

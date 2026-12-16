@@ -1,0 +1,18 @@
+domain: murciaplaza.com
+name: 'Murcia Plaza'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se autodenomina periódico digital murciano con dominio desde 2011, pero sin prueba externa (Wikipedia, Wikidata) que lo confirme.'
+  - 'Sin resultados en verificadores; la ausencia no equivale a aval de fiabilidad.'
+  - 'No se pudo acceder a página legal para identificar propietario ni redacción.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/murciaplaza.com' }
+  - { label: 'Página principal', url: 'https://murciaplaza.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22murciaplaza.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

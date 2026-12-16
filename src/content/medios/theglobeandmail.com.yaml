@@ -1,0 +1,19 @@
+domain: theglobeandmail.com
+name: 'The Globe and Mail'
+status: aprobado
+kind: diario
+country: CA
+language: en
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico canadiense de referencia con web oficial confirmada.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/theglobeandmail.com' }
+  - { label: 'Página principal', url: 'https://www.theglobeandmail.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/The_Globe_and_Mail' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q604525' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22theglobeandmail.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

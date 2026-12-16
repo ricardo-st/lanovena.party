@@ -1,0 +1,46 @@
+{
+  "domain": "ultimahora.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Último Hora como periódico español con web oficial en ultimahora.es, lo cual coincide con el dominio evaluado. La página principal (E1) se identifica como 'el medio líder en Baleares' y la sección de aviso legal (E2) muestra una estructura editorial amplia y profesional con secciones de noticias, opinión, deportes, etc. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. Según las reglas, un medio descrito en Wikidata como periódico con web oficial en este dominio y sin señalamiento de verificadores es aprobado. El propietario no consta explícitamente en las pruebas, pero la condición de Wikipedia/Wikidata como periódico es suficiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ultimahora.es/",
+      "own": true,
+      "text": "título: Ultima Hora; og:site_name: Ultima Hora; descripción: El medio líder en Baleares. Noticias de Mallorca, España y el mundo con toda la actualidad."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ultimahora.es/aviso_legal.html",
+      "own": true,
+      "text": "Hoy es noticia Es noticia : Últimas noticias Desaparecido en Palma Vivienda Juguetería Can Pila Navidad en Mallorca Mallorca Menorca Ibiza y Formentera Buscar Portada Noticias Todo NOTICIAS Local Part Forana Palma Cultura Elecciones 29N Nacional Internacional El Económico Sociedad Ruedas Comunidades Tecnología y Videojuegos Virales Sorteos y Loterías Podcasts Fotos Sucesos Todo SUCESOS Fotos Vídeos Deportes Todo DEPORTES Real Mallorca Atlético Baleares Fútbol Tenis Motor Baloncesto Palma Futsal Otros deportes Clasificaciones y resultados Fotos Opinión Todo OPINIÓN Editorial Tribuna Autores Tira cómica Xaloc Todo XALOC Tendencias Fora Vila Gastronomía Dudas y respuestas Historia Salud y Belleza Vips Todo VIPS Quiosco Rosa Televisión Zona VIP Fotos Promociones y Sorteos Participa Todo PARTIC…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q9099031",
+      "own": false,
+      "text": "Última Hora: periódico español. Es: periódico. País: España. Web oficial: http://ultimahora.es/ (el dominio ultimahora.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ultimahora.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "RFEF y Ayuntamiento firman un protocolo para que el Museo del Fútbol Español pueda trasladarse a la Cúpula de Moncloa | Profesores marchan a la Consejería de Economía para reclamar financiación que garantice una educación \"con recursos\" | La Comunidad pide \"respeto\" a manifestantes por la educación e insiste en que es \"difícil negociar con quien no quiere\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

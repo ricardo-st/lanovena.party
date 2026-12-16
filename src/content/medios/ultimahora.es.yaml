@@ -1,0 +1,18 @@
+domain: ultimahora.es
+name: 'Última Hora'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como periódico español con web oficial en este dominio.'
+  - 'El propio medio muestra identidad editorial consolidada como diario de Baleares.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.ultimahora.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ultimahora.es/aviso_legal.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q9099031' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ultimahora.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

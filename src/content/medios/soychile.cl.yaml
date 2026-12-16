@@ -1,0 +1,17 @@
+domain: soychile.cl
+name: 'SoyChile.cl'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Portal de noticias chileno con actividad editorial visible pero sin prueba externa que confirme propietario ni trayectoria.'
+  - 'Sin resultados en verificadores; la ausencia no avala fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://soychile.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://soychile.cl/valparaiso/sociedad/2026/12/15/976189/tuberia-playa-maitencillo-esval.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22soychile.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

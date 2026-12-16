@@ -1,0 +1,58 @@
+{
+  "domain": "diariolibre.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Diario Libre como un periódico dominicano de circulación nacional, con web oficial en diariolibre.com y propietario identificado como Grupo Puntacana. La página principal (E2) y el aviso legal (E3) confirman una redacción extensa con secciones variadas. No hay señalamientos en verificadores (E6). Cumple los criterios de aprobación: medio conocido por fuentes externas, propietario identificado y sin problemas de fiabilidad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariolibre.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-05-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diariolibre.com/",
+      "own": true,
+      "text": "título: Diario Libre: Ultimas Noticias de República Dominicana; og:site_name: Diario Libre; descripción: Diario Libre: el periódico líder en noticias de República Dominicana y la comunidad dominicana global."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diariolibre.com/aviso-legal",
+      "own": true,
+      "text": "Última Hora Actualidad Política Mundo Economía Cambiar a edición USA Revista Deportes Opinión Planeta Videos MiDL Versión Impresa Secciones Última Hora Actualidad Nacional Ciudad Educación Salud Justicia Política Sucesos A Fondo Diálogo Libre José Boquete Reportajes Política Partidos JCE TSE Congreso Nacional Gobierno Nacional Internacional Mundo Estados Unidos América Latina Haití España Europa Canadá Medio Oriente Asia África Oceanía Caribe Resto del mundo Economía Finanzas Turismo Agro Empleo Negocios Energía Consumo Vivienda Telecomunicaciones Global y variable Macroeconomía Revista Música Cine Cultura Farándula Moda Belleza Buena Vida Sociales Novedades Podcast Arte Libre Mi mascota Hablando con el pediatra Diario de nutrición Vida y familia Eñe Celebrando la vida Sin complejos En poc…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Libre",
+      "own": false,
+      "text": "Diario Libre. publicación impresa de República Dominicana. Diario Libre es un periódico dominicano de circulación nacional y de distribución gratuita en la República Dominicana. Originalmente pertenecía al Grupo Diario Libre; sin embargo, a partir del 24 de julio de 2023, pasó a formar parte del Grupo Puntacana tras la adquisición total de sus acciones. Diario Libre es reconocido como el primer periódico en el país en implementarse bajo la modalidad de distribución gratuita."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805313",
+      "own": false,
+      "text": "Diario Libre: publicación impresa de República Dominicana. Es: publicación periódica. Propietario: Grupo Puntacana. País: República Dominicana. Desde: 2001. Web oficial: http://diariolibre.com/ (el dominio diariolibre.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariolibre.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Juez intima a Yeni Berenice para que presente en 15 días la acusación del caso Senasa"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: jaenhoy.es
+name: 'Jaén Hoy'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se presenta como periódico digital local, pero sin prueba externa (Wikipedia, Wikidata) ni resultado en verificadores.'
+  - 'No se ha identificado propietario ni redacción; falta página legal y RDAP.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.jaenhoy.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22jaenhoy.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

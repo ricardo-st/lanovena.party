@@ -1,0 +1,18 @@
+domain: elprogreso.es
+name: 'El Progreso'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elprogreso.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Progreso_(peri%C3%B3dico)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3312350' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elprogreso.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

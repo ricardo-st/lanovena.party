@@ -1,0 +1,44 @@
+{
+  "domain": "granadaesnoticia.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica propietario (GRN Media, S.L.), director (Javier Palma) y equipo de redacción (David Contreras, Javier Milena), lo cual es positivo. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y no existe tal prueba: los verificadores no tienen resultados (E4) y eso no prueba fiabilidad. Los titulares (E5) son de contenido local ordinario (eventos, conciertos), sin señales de alarma evidentes. La ausencia de prueba externa impide aprobar con seguridad; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/granadaesnoticia.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-07-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.granadaesnoticia.com/",
+      "own": true,
+      "text": "título: Granada es noticia - Otra forma de hacer información en la provincia; og:site_name: Granada es Noticia; descripción: Todas las noticias de la provincia de Granada. Desde la costa a la zona norte, pasando por el poniente y la Alpujarra. Sin olvidar la capital y el área metropolitana."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.granadaesnoticia.com/-quienes-somos-",
+      "own": true,
+      "text": "¿Quiénes somos? GranadaEsNoticia es una web de información con carácter provincial desde julio de 2014, editada en Granada por Granada es Noticia Media, SL. Organigrama Dirección : Javier Palma ( jpalma@granadaenjuego.com ) Edición y redacción : David Contreras ( dcontreras@granadaenjuego.com ) Javier Milena ( milena@granadaenjuego.com ) GranadaEsNoticia es un producto de GRN Media, S. L., empresa de comunicación y marketing. Editamos varias publicaciones, tanto en Internet como impresas. Además, realizamos las campañas publicitarias de distintas empresas en radio, prensa, televisión y web. Para más información pueden contactar con nosotros en publicidad@granadaenjuego.com //---- FIN publicidad TAPPX--\u003e Mercado Navidad 'Sabor Granada' + 33 ° C H: + 35° L: + 18° Granada Miércoles, 26 Julio…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22granadaesnoticia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Maquiné lleva su espectáculo familiar ¡Soy salvaje! al Teatro Isabel la Católica esta Navidad | Dellafuente anuncia sus únicos conciertos de 2027 en Madrid bajo el concepto ‘Música folklórica atemporal’"
+    }
+  ],
+  "failures": []
+}

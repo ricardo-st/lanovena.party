@@ -1,0 +1,32 @@
+{
+  "domain": "inforadiomontanaleonesa.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2022 (E1) y no hay información externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores (E2). La home page devuelve 403, lo que impide verificar identidad ni redacción. El nombre sugiere una emisora de radio local ('Inforadio Montana Leonesa'), pero no se puede confirmar propietario ni estructura editorial. No hay prueba externa alguna que permita aprobarlo; la falta de resultados en verificadores no es indicio de fiabilidad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/inforadiomontanaleonesa.com",
+      "own": false,
+      "text": "Dominio registrado el 2022-05-24."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22inforadiomontanaleonesa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La condena por Kitchen acredita el uso de fondos reservados del Estado para proteger al PP de la corrupción - Inforadiomontanaleonesa"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

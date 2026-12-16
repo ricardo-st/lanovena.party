@@ -1,0 +1,39 @@
+{
+  "domain": "finect.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Finect es un portal financiero español con dominio registrado desde 2005 (E1), lo que indica cierta trayectoria. Sin embargo, no se ha podido acceder a la página legal (no hay enlace), por lo que no se identifica propietario ni equipo editorial. No hay resultados en verificadores (E3), pero tampoco hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio establecido. La ausencia de página legal y de validación externa impide aprobarlo; las dudas son suficientes para remitir a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/finect.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-12-31."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.finect.com/",
+      "own": true,
+      "text": "título: Finect, tu web de información, análisis y herramientas para invertir mejor; og:site_name: Finect; descripción: En Finect tenemos un propósito, darte la mejor información y análisis del mercado financiero, además de las mejores herramientas para invertir mejor."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22finect.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE publica la subida de las pensiones: la mínima de jubilación llegará a 14.266 euros al año"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

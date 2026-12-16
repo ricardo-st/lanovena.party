@@ -1,0 +1,19 @@
+domain: diariojaen.es
+name: 'Diario Jaén'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Diario Jaén S.A.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo clasifica como periódico español desde 1941 con web oficial en este dominio.'
+  - 'Propietario identificado: Diario Jaén S.A., con datos legales completos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariojaen.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariojaen.es/aviso-legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805298' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariojaen.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

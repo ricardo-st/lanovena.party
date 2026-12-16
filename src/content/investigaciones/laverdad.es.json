@@ -1,0 +1,53 @@
+{
+  "domain": "laverdad.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe La Verdad como un periódico español fundado en 1903, propiedad de Vocento, con web oficial en laverdad.es. Wikipedia (E3) confirma que es un periódico regional de Murcia, Albacete y Alicante. La propia web (E1, E2) muestra una estructura editorial completa con secciones de noticias, opinión, deportes, economía, etc., coherente con un diario establecido. Los verificadores no señalan nada negativo (E5). Cumple los criterios de aprobación: medio con propietario e identidad editorial confirmados por fuentes externas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.laverdad.es/",
+      "own": true,
+      "text": "título: La Verdad - Noticias, actualidad y últimas noticias de Murcia; og:site_name: La Verdad; descripción: Las noticias de Murcia, toda la actualidad de la Región de Murcia. Las ultimas noticias de Murcia y comarcas.Sigue la ultima hora de la actualidad."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.laverdad.es/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Desconfianza hacia posibles efectos secundarios de algunas vacunas Profesionales de Los Arcos denuncian presiones a la jefa de Medicina Interna La empresa Francisco Aragón invertirá 33 millones Nueva apertura en Murcia de un taller de zagalejos Lotería de Navidad Portada Región de Murcia Águilas Alcantarilla Alhama de Murcia Caravaca Cieza Jumilla Las Torres de Cotillas Lorca Los Alcázares Mazarrón Molina San Javier San Pedro Torre Pacheco Totana Yecla Municipios Otros municipios Murcia La Murcia que no vemos Cartagena Fotohistorias Lorca Lotería de Navidad Orihuela | Torrevieja Real Murcia FC Cartagena Carlos Alcaraz Biografía Calendario Fotos Deportes UCAM CB Fútbol Baloncesto Deporte Femenino Carreras ElPozo Jimbee Cartagena FS Fórmula 1 Motociclismo Ci…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_verdad",
+      "own": false,
+      "text": "La verdad. página de desambiguación de Wikimedia. La verdad o La Verdad pueden referirse a:LiteraturaLa Vérité, poema del marqués de Sade, conocido en español como «La verdad». La verdad (2000), novela escrita por Terry Pratchett, perteneciente a la saga Mundodisco.Cine y televisiónLa verdad, película de 2015. La verdad (2015), miniserie dramática argentina emitida en la TV Pública. La verdad (2018), serie española emitida en Telecinco.MúsicaLa verdad (2005), álbum de DJ Blaster.PrensaLa Verdad, revista de Ecuador de publicación mensual. La Verdad, periódico editado en Madrid entre 1860 y 1866. La Verdad, periódico editado en Vigo en 1881. La Verdad, periódico regional de Murcia, Albacete y Alicante, fundado en 1903. La Verdad, periódico regional de Maracaibo."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11687789",
+      "own": false,
+      "text": "La Verdad: periódico español. Es: periódico. Propietario: Vocento. País: España. Desde: 1903. Web oficial: http://www.laverdad.es/ (el dominio laverdad.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laverdad.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La huelga de la educación pública | La huelga de la educación pública"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,17 @@
+domain: laopinionsemanario.com.ar
+name: 'La Opinión Semanario'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital local de San Pedro (Argentina) con contenido periodístico propio.'
+  - 'Sin página legal accesible, sin propietario identificado y sin verificaciones externas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/laopinionsemanario.com.ar' }
+  - { label: 'Página principal', url: 'https://www.laopinionsemanario.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laopinionsemanario.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

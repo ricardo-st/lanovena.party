@@ -1,0 +1,33 @@
+{
+  "domain": "aragonplay.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que Aragón Play es la plataforma de streaming de Aragón TV y Aragón Radio, medios públicos de la comunidad autónoma de Aragón. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme esta condición en el dominio aragonplay.es; solo la autodescripción del medio. E2 indica que no hay resultados en verificadores, lo cual no aporta información positiva ni negativa. No se pudo obtener RDAP ni página legal, por lo que no se puede confirmar propietario ni redacción de forma independiente. Al faltar prueba externa, no puedo aprobarlo, pero tampoco hay indicios de vetación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.aragonplay.es/",
+      "own": true,
+      "text": "título: Aragon Play; descripción: Sigue en directo y a la carta los mejores programas de Aragón TV y Aragón Radio en un solo lugar. En Aragón Play encontrarás Informativos, Deportes, Programas, Podcast y Cine Aragonés de la televisión y la radio aragonesa."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aragonplay.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Guardia Civil acude a las sedes del Inaga y el Gobierno de Aragón en busca de pruebas sobre la trama de renovables"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

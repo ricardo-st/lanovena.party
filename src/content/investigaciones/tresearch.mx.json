@@ -1,0 +1,39 @@
+{
+  "domain": "tresearch.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 identifican a TResearch como firma de encuestas con propietario (Carlos Penna) y equipo directivo, lo que cumple el criterio de 'empresa' como fuente primaria sobre sus propios estudios. Sin embargo, E3 muestra una nota de ElHeraldo.hn que califica de 'falsa' una encuesta de TResearch sobre las elecciones en Honduras, lo que genera dudas sobre la fiabilidad de sus resultados, aunque no implica que sea una granja de contenido ni un agregador. No hay verificación externa tipo Wikipedia o Wikidata que confirme la trayectoria de la firma, y la dirección reconoce experiencia previa en Mitofsky pero sin detalles verificables independientes. Al ser una empresa de encuestas (fuente primaria sobre sí misma), el perfil editorial es aceptable, pero la controversia en E3 resta confianza; se aprueba con admiralty C por la falta de validación externa y la cuestionada exactitud de sus mediciones.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.tresearch.mx/",
+      "own": true,
+      "text": "título: TResearch | Encuestas y opinión pública en México y América Latina; og:site_name: TResearch; descripción: Encuestadora e inteligencia electoral con más de 3,000 estudios desde 2017 en 13 países de América. Datos de México y América Latina, explicados."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tresearch.mx/quienes-somos",
+      "own": true,
+      "text": "Opinión pública e inteligencia electoral · 13 países de América Newsletter Metodología ESOMAR 28 Contacto Solicita un estudio QUIÉNES SOMOS Medimos lo que piensa América Latina, con entrevistas reales y método abierto. TResearch International es una firma de opinión pública e inteligencia electoral. Desde 2017 hemos levantado más de 3,000 estudios en 13 países de América para gobiernos, partidos, campañas, medios, universidades y empresas. +3,000 estudios desde 2017 13 países de América 30 años de experiencia de su dirección 7 de 7 presidenciales dentro del margen de error, en 6 países Lo que hacemos Encuestas en línea con cuotas, calibradas con la Lista Nominal del INE y el INEGI, para medir intención de voto, aprobación de gobiernos, imagen de figuras públicas, marcas, audiencias y los t…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tresearch.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Por millón de habitantes, muertes en México por Covid-19 debajo de Italia, EU, España y Francia - Forbes México (Forbes México) | Es falsa la encuesta de TResearch que da ventaja a Nasralla en percepción de triunfo en elecciones generales - ElHeraldo.hn (ElHeraldo.hn)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tecámac rumbo a 2027: Morena va primero con 40 % y el PAN le sigue con 32 %, pero 53 % nunca votaría por Morena | Tultitlán rumbo a 2027: Morena va primero con 45 % y el PAN le sigue con 17 %, pero 49 % nunca votaría por Morena | Coacalco rumbo a 2027: Morena va primero con 36 % y el PAN le sigue con 22 %, pero 54 % nunca votaría por Morena | CityScan Coacalco de Berriozábal"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

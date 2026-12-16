@@ -1,0 +1,19 @@
+domain: eha.cl
+name: 'El Heraldo Austral'
+status: aprobado
+kind: diario
+country: CL
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como periódico chileno fundado en 1951.'
+  - 'La web oficial corresponde al diario con secciones editoriales propias.'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://eha.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eha.cl/quienes-somos' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Heraldo_Austral' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eha.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "elboletin.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "ElBoletin.com es un sitio registrado desde 1999 (E1) que se autodenomina 'diario' (E2), pero no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que lo respalde como medio legítimo. No aparece en ningún servicio de verificación (E3). No se ha podido acceder a la página legal, por lo que se desconoce propietario, equipo editorial y datos de contacto. Los titulares son de actualidad general (E4), pero sin transparencia institucional no puede confirmarse su fiabilidad. Sin propietario identificado, sin redacción identificable y sin validación externa, el medio entra en la categoría de vetado por falta de criterios editoriales verificables.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elboletin.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-04-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elboletin.com/",
+      "own": true,
+      "text": "título: EL BOLETIN - Diario de actualidad y noticias de última hora de política, economía, mercados y tecnología en España. Información internacional, análisis y opinión.; og:site_name: EL BOLETIN; descripción: Diario de actualidad y noticias de última hora de política, economía, mercados y tecnología en España. Información internacional, análisis y opinión."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elboletin.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE acuerda las cuotas de pesca para 2027 con el rechazo de España al reparto del Atlántico | El BOE publica la subida de pensiones, pendiente de convalidación"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

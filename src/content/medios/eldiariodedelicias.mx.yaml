@@ -1,0 +1,18 @@
+domain: eldiariodedelicias.mx
+name: 'El Diario de Delicias'
+status: revisar
+kind: diario
+country: MX
+language: es
+owner: 'Publicaciones del Chuvíscar S.A. de C.V.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El aviso legal es idéntico al de El Diario de Juárez; posible sitio derivado sin identidad editorial propia clara.'
+  - 'No hay pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen la legitimidad e independencia del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://eldiariodedelicias.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eldiariodedelicias.mx/pagina/quienes-somos.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldiariodedelicias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

@@ -1,0 +1,19 @@
+domain: teneriffa-news.com
+name: 'Teneriffa News'
+status: aprobado
+kind: digital
+country: ES
+language: de
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo clasifica como periódico en línea con web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/teneriffa-news.com' }
+  - { label: 'Página principal', url: 'https://www.teneriffa-news.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.teneriffa-news.com/impressum' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q135685014' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22teneriffa-news.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

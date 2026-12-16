@@ -1,0 +1,18 @@
+domain: movistararena.es
+name: 'Movistar Arena'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que movistararena.es es la web oficial de un recinto multiusos (Palacio de Deportes de la Comunidad de Madrid).'
+  - 'La web funciona como portal de agenda y entradas de un espacio físico, no como medio de comunicación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.movistararena.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Movistar_Arena' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q539019' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22movistararena.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-16
+vettedBy: modelo

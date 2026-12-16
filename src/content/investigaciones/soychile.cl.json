@@ -1,0 +1,39 @@
+{
+  "domain": "soychile.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-16",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 y E2 muestran un portal de noticias chileno con secciones variadas (política, economía, deportes, espectáculos) y titulares coherentes con cobertura periodística local. Sin embargo, no se dispone de ninguna prueba externa: no hay Wikipedia, Wikidata ni verificadores que confirmen la identidad del medio o su propietario (E3 solo indica ausencia de resultados en verificadores, lo cual no avala fiabilidad). El RDAP tampoco aportó datos. Al faltar pruebas externas que respalden la legitimidad editorial y el propietario, no puedo aprobarlo; queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://soychile.cl/",
+      "own": true,
+      "text": "título: soychile.cl - Noticias de todo nuestro país | Soychile.cl; og:site_name: SoyChile.cl - Noticias de todo nuestro país; descripción: soychile.cl. Noticias locales de todas las regiones de Chile. Lo último en sociedad, política, economía, negocios, deportes, tecnología, espectáculos, policial, internacional y cultura."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://soychile.cl/valparaiso/sociedad/2026/12/15/976189/tuberia-playa-maitencillo-esval.html",
+      "own": true,
+      "text": "Suscríbete al newsletter SOYTV Podcast Actualidad Entretención Economía Deportes Tecnología Sostenibilidad 4 Tras dejar comité de senadores PS-PPD-PL por caso firmas: Juan Luis Castro dijo “estoy con la conciencia tranquila” 4 Quillota: rebaja al peaje más caro de Chile no satisface las expectativas locales 2 Gutiérrez en su recalada a Valparaíso: \"Es un desafío muy importante\" 2 Alcalde de Coronel queda con arresto domiciliario total por caso embotelladora Llacolén 2 Quiroz dijo que el gobierno usará \"todas las herramientas\" para revertir el IFE para cesantes 1 Felipe Gutiérrez es el nuevo entrenador de Santiago Wanderers 1 Esval anuncia acciones legales tras derribo de tubería instalada en playa de Maitencillo 1 Escuela de Derecho de la PUCV dice adiós a su temido examen de grado 1 Esteb…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22soychile.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Escondida | BHP y Aster proyectan impulsar 100 nuevas startups por hasta US$10 millones"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}
