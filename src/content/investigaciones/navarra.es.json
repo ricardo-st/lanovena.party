@@ -1,0 +1,53 @@
+{
+  "domain": "navarra.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que navarra.es es la web oficial del Gobierno de Navarra, comunidad foral de España. La propia página (E1, E2) se identifica como portal de información y servicios del Gobierno de Navarra, con secciones institucionales claras. Se trata de una fuente primaria oficial (gob-like), no de un medio periodístico independiente. No hay señales de desinformación en los verificadores (E5). Cumple el criterio de fuente oficial para ser aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.navarra.es/es/inicio",
+      "own": true,
+      "text": "título: navarra.es; og:site_name: Navarra.es; descripción: La información, servicios y trámites del Gobierno de Navarra"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.navarra.es/es/aviso-legal",
+      "own": true,
+      "text": "Navegación Saltar al contenido close Descárgate la app Abrir Menú Mi carpeta Atención ciudadana ES keyboard_arrow_down EU search --\u003e Mi carpeta Atención ciudadana ES keyboard_arrow_down EU Servicios por temas Hacienda Empleo Vivienda Salud Actividad económica keyboard_arrow_right Agricultura y Ganadería keyboard_arrow_right Asuntos sociales keyboard_arrow_right Consumo keyboard_arrow_right Cultura keyboard_arrow_right Deporte keyboard_arrow_right Educación keyboard_arrow_right Actividad económica keyboard_arrow_right Agricultura y Ganadería keyboard_arrow_right Asuntos sociales keyboard_arrow_right Consumo keyboard_arrow_right Cultura keyboard_arrow_right Deporte keyboard_arrow_right Ver todos los temas keyboard_arrow_down Ver menos keyboard_arrow_up Educación keyboard_arrow_right Empleo k…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Navarra",
+      "own": false,
+      "text": "Navarra. comunidad foral de España. Navarra, denominada oficialmente Comunidad Foral de Navarra, es una comunidad foral española de carácter uniprovincial situada en el norte de la península ibérica. Limita al nordeste con la región francesa de Nueva Aquitania, al noroeste con el País Vasco, al este y sureste con Aragón y por el sur con La Rioja. El municipio de Petilla de Aragón constituye un enclave rodeado totalmente por territorio zaragozano."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4018",
+      "own": false,
+      "text": "Navarra: comunidad foral de España. Es: comunidad foral. País: España. Desde: 1841. Web oficial: http://www.navarra.es/ (el dominio navarra.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22navarra.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Casi el 80 % del contenido nutricional que ves en las redes es falso: el nutricionista Javier Fernández te ayuda a detectarlo - Diario de Navarra (Diario de Navarra) | Es posible que una familia reciba en Navarra más de 3.000 euros al mes en ayudas, pero no por ser migrante - RTVE.es (RTVE.es) | Detenido en Navarra por un falso aviso de bomba que hizo desalojar un AVE en Zaragoza porque \"llegaba tarde para coger su tren\" - Diario de Navarra (Diario de Navarra) | Dos 'influencers' navarras se suman a la campaña del Gobierno foral para combatir la desinformación - Diario de Navarra (Diario de Navarra) | Expertos dan ideas en la Universidad de Navarra para defender la democracia ante la industrialización del bulo - Diario de Navarra (Diario de Navarra)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Aceleradora Digitech, impulsada por Industria, cierra su sexta convocatoria, que ha contado con 23 proyectos digitales"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

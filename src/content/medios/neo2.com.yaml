@@ -1,0 +1,20 @@
+domain: neo2.com
+name: 'Neo2 Magazine'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'IPSUM PLANET, S.L.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como revista española con web oficial en este dominio.'
+  - 'Propietario identificado: IPSUM PLANET, S.L. (CIF B-80929334, Madrid).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/neo2.com' }
+  - { label: 'Página principal', url: 'https://www.neo2.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.neo2.com/aviso-legal/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q137399354' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22neo2.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

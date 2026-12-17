@@ -1,0 +1,17 @@
+domain: cronicaviva.com.pe
+name: 'Crónica Viva'
+status: aprobado
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico en línea peruano con web oficial en este dominio.'
+  - 'Sin señalamientos negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://cronicaviva.com.pe/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q111476283' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cronicaviva.com.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

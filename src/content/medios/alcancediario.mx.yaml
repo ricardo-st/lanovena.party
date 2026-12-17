@@ -1,0 +1,16 @@
+domain: alcancediario.mx
+name: 'Alcance Diario'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; sin página legal ni RDAP.'
+  - 'Sin resultados en verificadores ni prueba externa de fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.alcancediario.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22alcancediario.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

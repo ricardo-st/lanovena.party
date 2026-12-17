@@ -1,0 +1,18 @@
+domain: perfil.com
+name: 'Perfil'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata identifica a Perfil como periódico argentino desde 1998 con web oficial en este dominio.'
+  - 'No se hallaron señalamientos de verificadores contra el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/perfil.com' }
+  - { label: 'Página principal', url: 'https://perfil.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2070637' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22perfil.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

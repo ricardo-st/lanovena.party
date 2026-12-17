@@ -1,0 +1,19 @@
+domain: andina.pe
+name: 'Agencia Andina'
+status: aprobado
+kind: agencia
+country: PE
+language: es
+owner: 'Estado peruano'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikipedia confirma que Andina es agencia de noticias oficial del Estado peruano.'
+  - 'El propio medio se identifica como Agencia Peruana de Noticias Andina con actividad editorial continua.'
+evidence:
+  - { label: 'Página principal', url: 'https://andina.pe/agencia/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://andina.pe/agencia/nosotros' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Andina_(Per%C3%BA)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22andina.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

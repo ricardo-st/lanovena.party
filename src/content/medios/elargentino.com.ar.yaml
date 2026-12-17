@@ -1,0 +1,19 @@
+domain: elargentino.com.ar
+name: 'El Argentino'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio registrado recientemente (2026-05-28) y sin propietario ni redacción identificados.'
+  - 'Sin prueba externa (Wikipedia no lo cubre, verificadores sin resultados).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elargentino.com.ar' }
+  - { label: 'Página principal', url: 'https://elargentino.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elargentino.com.ar/acerca-de-el-argentino/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_argentino' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elargentino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,51 @@
+{
+  "domain": "buttondown.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Buttondown es una plataforma de software para newsletters (E2, E4), no un medio de comunicación. Sin embargo, en este caso concreto se ha detectado contenido editorial en su dominio: un titular sobre desvíos de EMT en Madrid (E6), lo cual es incoherente con la naturaleza del servicio. No hay prueba externa (Wikipedia, Wikidata) que lo describa como medio informativo; Wikidata lo cataloga exclusivamente como plataforma de email (E4). El contenido hallado parece aprovechamiento indebido de la plataforma o spam SEO. Al no ser un medio identificable y contener contenido ajeno a su función sin criterio editorial claro, se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/buttondown.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-07-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://buttondown.com/",
+      "own": true,
+      "text": "título: Buttondown — Newsletter software for people like you; og:site_name: Buttondown; descripción: Buttondown is the last email platform you'll migrate to. We're focused on your success, not on bleeding you dry."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://buttondown.com/about",
+      "own": true,
+      "text": "Buttondown Features Resources Search Pricing Log in Build your newsletter Sign up What we're about The principles and values that guide our decision-making Anita Asharee Ben Justin Mary Matias Matthew Matt nickd Ryan Sawyer Shelley Steph Tanvir Company values are weird. For one: companies don't have values, the people who run companies do. But also, company values can change – for better and for worse. So we view this as a living document, provided with no shortage of humility, alongside the hope that as we grow together, we keep your interests in mind and don’t slowly corrode our souls in the long term. We also hope that these values are interesting . Principles are only useful insofar as they can guide our decisions; these aren't meant to be prescriptive for every single company, but for…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q131583934",
+      "own": false,
+      "text": "Buttondown: email newsletter platform. Es: software, software como servicio, Email service provider (marketing). Web oficial: https://buttondown.com/ (el dominio buttondown.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22buttondown.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mié 16 dic · Desvíos de EMT por manifestaciones en el centro y el sur"
+    }
+  ],
+  "failures": []
+}

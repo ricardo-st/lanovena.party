@@ -1,0 +1,46 @@
+{
+  "domain": "andina.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (Wikipedia) confirma que Andina es una agencia de noticias oficial del Estado peruano, creada en 1981. La prueba E1 y E2 corroboran que se trata de la Agencia Peruana de Noticias Andina con web activa. Al ser un medio estatal de un país con prensa libre (Perú), no aplica el criterio de 'revisar' por falta de libertad de prensa. No hay señalamientos de verificadores contra el medio (E4 no lo menciona como fuente falsa). Sin embargo, al tratarse de una agencia estatal cuya misión podría incluir líneas editoriales del gobierno, la fiabilidad no es máxima. Se aprueba como fuente primaria sobre sí misma y como agencia oficial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://andina.pe/agencia/",
+      "own": true,
+      "text": "título: Agencia Andina; og:site_name: Agencia Andina; descripción: Últimas noticias de Perú y el mundo sobre política, locales, deportes, culturales, espectáculos, economía, y tecnología en la Agencia Peruana de Noticias Andina"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://andina.pe/agencia/nosotros",
+      "own": true,
+      "text": "Saltar al contenido principal home Inicio art_track Lo último Perfiles Actualidad account_balance Política equalizer Economía filter_hdr Regionales Locales public Internacional local_play Cultural Deporte stars Clic stars Ciencia y Tecnología stars Cambio Climático collections Galería live_tv Canal Online Andina al Día Martes Educativo Saludable Mente Salud y Bienestar Rock en Rojo Blanco Magnificamente Peruanos Transmisiones Especiales Orgullo Peruano videocam Videos touch_app Interactivos mic Podcast web Especiales web Newsletter account_circle Nosotros English version menu Política Economía Regionales Locales Internacional Cultural Deporte Clic Ciencia y Tecnología Cambio Climático menu Inicio Lo último Política Economía Regionales Locales Internacional Cultural Deporte Clic Ciencia y T…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Andina_(Per%C3%BA)",
+      "own": false,
+      "text": "Andina (Perú). agencia de noticias peruana. Andina, cuyo nombre oficial es Agencia Peruana de Noticias Andina, es una agencia de noticias presente en América Latina y otras regiones del mundo, perteneciente al Estado peruano. Fue creada en el año 1981, su director actual es Félix Paz Quiroz."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22andina.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Advierten campaña de desinformación sobre actuar de fiscales - Instituto de Defensa Legal (IDL) (Instituto de Defensa Legal (IDL))"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Detienen a policías investigados por presunto cobro de dinero a influencer coreano"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

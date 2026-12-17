@@ -1,0 +1,33 @@
+{
+  "domain": "alcabodelacalle.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como periódico digital (E1), pero no hay prueba externa que lo respalde: RDAP no disponible, sin página legal accesible y sin propietario identificable. No aparece en verificadores (E2), aunque la ausencia de resultados no es confirmación de fiabilidad. Los titulares disponibles (E3) no permiten valorar sesgo ni calidad editorial. Sin Wikipedia, Wikidata ni ninguna fuente externa que confirme identidad, propiedad o trayectoria, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://alcabodelacalle.es/",
+      "own": true,
+      "text": "título: Inicio - Periodico Al Cabo de la Calle; og:site_name: Periodico Al Cabo de la Calle"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22alcabodelacalle.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Un juzgado de Madrid abre una investigación a Tezanos tras la denuncia de Manos Limpias por la presunta manipulación de las encuestas del CIS"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

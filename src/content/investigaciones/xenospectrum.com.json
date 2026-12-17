@@ -1,0 +1,44 @@
+{
+  "domain": "xenospectrum.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es muy reciente (marzo 2024, E1). La descripción del propio medio (E2) menciona explícitamente que cubre temas de IA y tecnología avanzada, lo que junto con la mención de '生成AIの活用方針' en el aviso legal (E3) sugiere fuertemente contenido generado o asistido por IA. El sitio es un proyecto personal operado por una sola persona ('Y. Kobayashi', E3), sin redacción identificable ni estructura editorial formal. No hay verificaciones externas (E4) ni presencia en Wikipedia/Wikidata. Los titulares están en inglés (E5) mientras que el sitio se presenta como medio en japonés, lo cual añade confusión sobre su naturaleza real. Sin prueba externa que respalde su fiabilidad y con señales claras de ser un agregador/SEO con IA, se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/xenospectrum.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-03-31."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://xenospectrum.com/",
+      "own": true,
+      "text": "título: XenoSpectrum | 科学とテクノロジーの今を、深く届ける; og:site_name: XenoSpectrum; descripción: AI・半導体・宇宙・科学など先端テクノロジーの最新ニュースを、背景まで深掘りして毎日お届けする日本語メディア。"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://xenospectrum.com/about/",
+      "own": true,
+      "text": "コンテンツにスキップ SEARCH ESC AI 宇宙 半導体 量子コンピュータ Enter で検索 · Esc で閉じる · ↑↓ で移動 News テックと科学の拾い読み Tech Science AI 宇宙 半導体 Dashboard Deep セール・購入ガイド サポート お問い合わせ アカウント ライト ダーク X Th Ig RSS 当サイトについて XenoSpectrum とは XenoSpectrum （ゼノスペクトラム）は、先端テクノロジーとサイエンスの最新ニュースを日本語でお届けするメディアサイトです。 サイト名はギリシャ語の「 Xeno 」（未知の、異質な）と「 Spectrum 」（範囲、スペクトル）を組み合わせた造語です。未知の領域に広がる知識のスペクトルを探求するという想いを込めています。 量子コンピュータ、人工知能、半導体、スマートデバイス、宇宙開発など、日々進化するテクノロジーとサイエンスの最前線から、重要なニュースをわかりやすくお届けすることを目指しています。 取り扱いトピック 量子コンピューティング 人工知能（AI）・機械学習 半導体・チップ技術 スマートデバイス・ガジェット 宇宙開発・天文学 物理学・材料科学 バイオテクノロジー・医療技術 エネルギー・環境技術 運営者情報 XenoSpectrum は Y. Kobayashi が個人で運営しています。 物理学のバックグラウンドを持ち、テクノロジーとサイエンスへの深い関心から本サイトを立ち上げました。神奈川県を拠点に活動しています。 編集体制と生成AIの活用方針については、 編集ポリシー をご覧ください。記事の 制作・検証プロセス も公開しています。 免責事項 本サイトは個人が運営する非公式のニュースサイトです。掲載する情報の正確性には細心の注意を払っておりますが、その完全性・正確性・…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22xenospectrum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Germany's Peak Quantum Builds Error Suppression Into Superconducting Qubit Circuits to Cut Qubit Counts"
+    }
+  ],
+  "failures": []
+}

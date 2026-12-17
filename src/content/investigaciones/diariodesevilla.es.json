@@ -1,0 +1,47 @@
+{
+  "domain": "diariodesevilla.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen Diario de Sevilla como un periódico español, fundado en 1999, perteneciente al Grupo Joly, con web oficial en diariodesevilla.es. La propia cabecera (E1) lo presenta como periódico local desde 1999, coincidiendo con las fuentes externas. Los resultados de verificadores (E4) no señalan al medio por difundir bulos; los enlaces citan verificaciones de Maldita.es sobre otros temas, no contra este diario. Al cumplir la regla de que Wikipedia/Wikidata lo identifican como periódico con web oficial en el dominio y sin señalamiento de verificadores, se aprueba. Se le asigna fiabilidad B por ser un periódico establecido con propietario conocido y trayectoria.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodesevilla.es/",
+      "own": true,
+      "text": "título: Diario de Sevilla | Noticias de Sevilla, Andalucía y España, actualidad y última hora; og:site_name: Diario de Sevilla; descripción: Diario de Sevilla: Noticias actualizadas de Sevilla, su provincia y Andalucía. Información local, nacional e internacional, deportes, cultura, economía, Semana Santa y Feria de Abril. Toda la actualidad sevillana con análisis, opinión, fotos y vídeos. El periódico líder en información local desde 1999."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_Sevilla",
+      "own": false,
+      "text": "Diario de Sevilla. periódico español. El Diario de Sevilla es un periódico español creado en 1999 en la ciudad de Sevilla. Pertenece al Grupo Joly de comunicación."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3026338",
+      "own": false,
+      "text": "Diario de Sevilla: periódico español. Es: diario. País: España. Desde: 1999. Web oficial: http://www.diariodesevilla.es (el dominio diariodesevilla.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodesevilla.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "No, Mercadona no está regalando \"un cupón gratuito de 75 euros a todos para celebrar su aniversario\": es phishing - Maldita.es (Maldita.es) | No, la organización vegana The Vegan Society no ha pedido la prohibición de galletas en forma de animales - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE publica la subida del 3,5% para las pensiones en 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

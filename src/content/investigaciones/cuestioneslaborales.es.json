@@ -1,0 +1,39 @@
+{
+  "domain": "cuestioneslaborales.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 identifican al medio como un sitio personal de Alejandro Aradas, abogado laboralista, que ofrece guías, calculadoras y noticias sobre derecho laboral. No hay prueba externa (Wikipedia, Wikidata) que lo respalde como medio de referencia; E3 no arroja resultados en verificadores, lo cual no es concluyente. El contenido se asemeja más a un blog o recurso de nicho que a un diario con redacción y criterio editorial colectivo. Sin embargo, el autor está identificado y su perfil profesional es verificable, por lo que no llega a vetado. Al faltar prueba externa y tratarse de un blog de nicho sin estructura de redacción clara, la calificación prudente es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cuestioneslaborales.es/",
+      "own": true,
+      "text": "título: Cuestiones Laborales: actualidad del derecho laboral en España; og:site_name: Cuestiones Laborales; descripción: Guías, sentencias y noticias del derecho laboral y la Seguridad Social, explicadas para personas trabajadoras por Alejandro Aradas, abogado laboralista."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cuestioneslaborales.es/aviso-legal/",
+      "own": true,
+      "text": "Guía laboral Todas las guías, ordenadas por materias. Índice por materias Índice por artículos de ley Índice alfabético Buscar en las guías Normativa Las leyes laborales, artículo por artículo y al día. Estatuto de los Trabajadores Ley General de la Seguridad Social Ley de la Jurisdicción Social Ley de Infracciones y Sanciones Ley de Prevención de Riesgos Ley de Libertad Sindical Modelos de escritos Cartas y escritos para reclamar a la empresa y a la Administración. Todos los modelos, por materias Nómina de la empleada de hogar Herramientas Calculadoras Haz la cuenta con las reglas de la ley. Indemnización por despido Finiquito Paro Sueldo neto Baja médica Embargo de nómina FOGASA Días hábiles para un plazo Calendarios laborales Festivos nacionales, autonómicos y locales de cada municipio.…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cuestioneslaborales.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las pensiones suben un 3,5 % en 2027: la pensión máxima, 3.481 euros al mes"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

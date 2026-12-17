@@ -1,0 +1,47 @@
+{
+  "domain": "eldia.com.do",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe El Día como un periódico diario dominicano con web oficial en el dominio eldia.com.do, lo que satisface la regla de aprobación por prueba externa. La página principal (E1) confirma propietario (Rafael Molina Morillo) y redacción dirigida por José P. Monegro. No hay resultados negativos en verificadores (E4). Wikipedia solo ofrece una desambiguación (E2), pero Wikidata es concluyente. Los titulares (E5) son de contenido periodístico local normal. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eldia.com.do/",
+      "own": true,
+      "text": "título: El Día - Noticias | Periódico Digital; og:site_name: El Día; descripción: Fundado en 2002 por Rafael Molina Morillo y dirigido por José P. Monegro, EL DÍA ofrece periodismo veraz y ético en República Dominicana en versión impresa y digital."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_D%C3%ADa",
+      "own": false,
+      "text": "El Día. página de desambiguación de Wikimedia. Los términos día o El Día pueden referirse, en esta enciclopedia:al día, una unidad de medida del tiempo;"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138244907",
+      "own": false,
+      "text": "El Día: Dominican daily newspaper. Es: periódico. País: República Dominicana. Web oficial: https://eldia.com.do/ (el dominio eldia.com.do)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldia.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pepca contra el reloj: 15 días para acusar a Santiago Hazim o se extingue el caso Cobra | Pepca contra el reloj: 15 días para acusar a Santiago Hazim o se extingue el caso Cobra"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

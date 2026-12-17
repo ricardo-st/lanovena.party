@@ -1,0 +1,19 @@
+domain: azcostadelsol.com
+name: 'AZ Costa del Sol'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Comunica Sierra Bermeja SL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado en aviso legal: Comunica Sierra Bermeja SL.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata; falta prueba independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/azcostadelsol.com' }
+  - { label: 'Página principal', url: 'https://www.azcostadelsol.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.azcostadelsol.com/politica-de-privacidad/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22azcostadelsol.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,51 @@
+{
+  "domain": "neo2.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que NEO2 es una revista española de tendencias creativas y urbanas desde 1997, con web oficial en neo2.com. El aviso legal (E3) identifica al propietario: IPSUM PLANET, S.L., con CIF y domicilio en Madrid. Los verificadores no señalan nada negativo (E5). Se trata de una revista digital de nicho (creatividad, diseño, cultura) sin sesgo político declarado. Cumple los criterios de aprobación por tener propietario identificado, redacción reconocible y confirmación externa en Wikidata como revista.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/neo2.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-12-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.neo2.com/",
+      "own": true,
+      "text": "título: Neo2 Magazine | Concept Magazine about Creativity • Revista sobre Creatividad; og:site_name: Neo2 Magazine; descripción: Concept Magazine about Creativity • Revista sobre Creatividad"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.neo2.com/aviso-legal/",
+      "own": true,
+      "text": "Secciones Streetwear x Zalando Moda Diseño Arte Música Gastronomía Cine Tecnología Arquitectura Belleza Mix Apartados Magazine Papel Tipografías gratuitas Tienda Contacto Sobre nosotros Suscripción Navegamos con + - Vanidad DiarioDesign Luxiders Redes Sociales + - Facebook Instagram Twitter Pinterest Youtube Issuu Legales + - Aviso Legal Política de Privacidad Política de Cookies Condiciones Generales Secciones - Streetwear x Zalando Moda Diseño Arte Música Gastronomía Cine Tecnología Arquitectura Belleza Mix Apartados - Magazine Papel Tipografías gratuitas Tienda Contacto Sobre nosotros Suscripción Navegamos con + - Vanidad DiarioDesign Luxiders Redes Sociales + - Facebook Instagram Twitter Pinterest Youtube Issuu Legales + - Aviso Legal Política de Privacidad Política de Cookies Condicio…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137399354",
+      "own": false,
+      "text": "NEO2: revista española de tendencias creativas y urbanas. Es: revista. Desde: 1997. Web oficial: https://www.neo2.com/ (el dominio neo2.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22neo2.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Wall Pates 26: exposición de platos artísticos en Madrid"
+    }
+  ],
+  "failures": []
+}

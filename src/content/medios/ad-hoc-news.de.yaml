@@ -1,0 +1,17 @@
+domain: ad-hoc-news.de
+name: 'Ad Hoc News'
+status: revisar
+kind: digital
+country: DE
+language: de
+owner: 'AD HOC NEWS Portal Aktiengesellschaft'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario y redacción identificados en el aviso legal: AD HOC NEWS Portal AG, Berlín.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores); posible agregador de contenido variado y automatizado.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.ad-hoc-news.de/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ad-hoc-news.de/impressum' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,46 @@
+{
+  "domain": "perfil.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Perfil como un periódico argentino en activo desde 1998, con web oficial en perfil.com, lo que cumple la regla de aprobación por descripción externa como diario. El RDAP (E1) confirma un dominio registrado en 1997, coherente con esa antigüedad. La búsqueda en verificadores (E4) no señala al medio por desinformación; los resultados mencionan a otros medios (Revista Noticias, examedia.com.ar), no acusaciones contra Perfil. No se ha podido acceder a la página legal, por lo que el propietario queda sin confirmar, pero la condición de periódico establecido documentado externamente es suficiente. Se aprueba con fiabilidad B: diario reconocido, sin alertas de verificadores, aunque sin propietario confirmado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/perfil.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-09-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://perfil.com/",
+      "own": true,
+      "text": "título: Perfil | Noticias de Argentina y el mundo; descripción: Leé las últimas noticias de Argentina y el mundo en Perfil.com. Política, economía, deportes, sociedad y más."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2070637",
+      "own": false,
+      "text": "Diario Perfil: periódico argentino. Es: periódico. País: Argentina. Desde: 1998. Web oficial: http://www.perfil.com/ (el dominio perfil.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22perfil.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desinformación, racismo y ciberacoso en el Mundial 2026: la FIFA eliminó más de 7 millones de publicaciones y... - Perfil (Perfil) | A 24 años del crimen de María Marta García Belsunce: del falso accidente a la prisión perpetua de Nicolás Pachelo - examedia.com.ar (examedia.com.ar) | El peso de la Inteligencia Artificial en la campaña - Revista Noticias (Revista Noticias) | El comunicado fake sobre \"recuperar las Malvinas\" que Feinmann leyó al aire - Revista Noticias (Revista Noticias) | Enrique Iglesias: pacto contra las mentiras - Revista Noticias (Revista Noticias)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "RDC: la condena por el caso Kitchen reavivó las acusaciones de corrupción contra el Partido Popular | Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

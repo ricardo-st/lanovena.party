@@ -1,0 +1,46 @@
+{
+  "domain": "diariocastellanos.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 confirma mediante Wikipedia que Diario Castellanos es un periódico argentino de la ciudad de Rafaela, provincia de Santa Fe, fundado en 1938. Se trata de una prueba externa que describe al medio como periódico con una web oficial coincidente (E2). Los verificadores no arrojaron resultados negativos (E4), aunque la ausencia de hallazgos tampoco aporta confirmación positiva. La página legal no se pudo obtener, por lo que no se conoce información detallada sobre el propietario actual, pero Wikipedia sí menciona los fundadores históricos. Dado que Wikipedia lo identifica como periódico y no hay señales de desconfianza, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariocastellanos.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2014-11-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diariocastellanos.com.ar/",
+      "own": true,
+      "text": "título: Home - Diario Castellanos; og:site_name: Diario Castellanos"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Castellanos",
+      "own": false,
+      "text": "Diario Castellanos. Diario Castellanos es un periódico de la ciudad argentina de Rafaela, departamento Castellanos, provincia de Santa Fe, República Argentina. Fue fundado por leonel Pérez Torrez y Juan B. fanixnino el 7 de septiembre de 1938 en la ciudad de Rafaela"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariocastellanos.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dictaron la prisión preventiva de un hombre investigado por abusar sexualmente de una niña en María Luisa"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

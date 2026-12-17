@@ -1,0 +1,44 @@
+{
+  "domain": "diariocritico.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a OCIOCRITICO, S.L. como titular con domicilio en Madrid, lo que satisface el criterio de propietario identificado. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y no se ha aportado ninguna: E4 indica que los verificadores no arrojaron resultados, pero la ausencia de hallazgos en verificadores no prueba fiabilidad. El dominio tiene registro desde 2003 (E1), lo cual es indicativo de antigüedad pero no suficiente por sí solo. Diariocrítico opera bajo un modelo gratuito financiado por publicidad y su contenido puede incluir opinion y contenidos agregados, sin un cuerpo redactor claramente acreditado como prensa profesional. Al faltar prueba externa corroborante, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariocritico.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-11-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diariocritico.com/",
+      "own": true,
+      "text": "título: Diariocrítico.com - La otra cara de las noticias y la actualidad; descripción: Últimas noticias y actualidad de España e internacional lo más importante del día."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariocritico.com/condiciones_uso.asp",
+      "own": true,
+      "text": "Portada Últimas noticias Kitchen Quintos de Mora Delcy Óscar Puente La Séptima Ávila-Real Madrid Horóscopo hoy Nacional Internacional Economía Opinión Madrid Deportes Ocio Sociedad Música Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.diariocritico.com, en adelante la Web, cuya titularidad corresponde a OCIOCRITICO, S.L , con domicilio social en Plaza de Santa Catalina de los Donados 2, 1 Izquierda 28013 Madrid. Si desea contactar con OCIOCRITICO, S.L puede hacerlo por escrito en la dirección facilitada anteriormente, o si lo prefiere, a través nuestro apartado de contacto o a través de la dirección de correo electrónico [email protected] . El…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariocritico.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Un juzgado de Madrid abre diligencias sobre la gestión de Tezanos al frente del CIS"
+    }
+  ],
+  "failures": []
+}

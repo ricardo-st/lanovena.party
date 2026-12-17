@@ -1,0 +1,53 @@
+{
+  "domain": "comunidad.madrid",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio comunidad.madrid es la web oficial del Gobierno de la Comunidad de Madrid, como confirma Wikidata (E4), que lo señala como sitio web del gobierno autonómico español. La propia página (E1, E2) muestra que es un portal informativo institucional con servicios para el ciudadano, notas de prensa y agenda de gobierno. Los titulares publicados (E6) son comunicados oficiales de la administración. Wikipedia (E3) describe la Comunidad de Madrid como comunidad autónoma española. Las verificaciones encontradas (E5) no descalifican al medio como fuente; se trata de fact-checkings sobre noticias relacionadas con la región, no sobre fiabilidad de su portal institucional. Al ser la web oficial de una administración pública, cumple los criterios de fuente oficial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.comunidad.madrid/",
+      "own": true,
+      "text": "título: Comunidad de Madrid |; og:site_name: Comunidad de Madrid; descripción: Portal informativo de la Comunidad de Madrid. En este portal podrá encontrar información segmentada temática de interés para el ciudadano tales como servicios, convocatorias y trámites"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.comunidad.madrid/atencion-ciudadano/aviso-legal-privacidad",
+      "own": true,
+      "text": "Pasar al contenido principal Cuenta Digital Temas Abrir/Cerrar submenú Cita sanitaria Ayudas alquiler vivienda Calendario escolar Agenda de actividades Temas Salud Educación Empleo Vivienda, urbanismo y construcción Asuntos Sociales Digitalización Inversión y Empresa Transporte Cultura, Deporte y Turismo Investigación y Tecnología Economía y Hacienda Justicia y Administración local Seguridad y Emergencias Medio Ambiente Agricultura y Medio Rural Juventud Administración Digital Abrir/Cerrar submenú Accede al portal donde podrás gestionar tus servicios y trámites con la Comunidad de Madrid Ir a Administración Digital Administración Digital Lo más buscado Ayudas al transporte público Ayudas económicas a la natalidad Bono Alquiler Joven Carné Joven Atención al Ciudadano Abrir/Cerrar submenú 01…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Comunidad_de_Madrid",
+      "own": false,
+      "text": "Comunidad de Madrid. comunidad autónoma de España. La Comunidad de Madrid es una comunidad autónoma española situada en el interior de la península ibérica, en la Submeseta Sur de la Meseta Central. Limita con las provincias de Ávila y Segovia en Castilla y León, así como con las de Toledo, Guadalajara y una pequeña parte de Cuenca en Castilla-La Mancha. La Comunidad de Madrid es uniprovincial, por lo que no existe diputación. Su capital, Madrid, es también la capital de España."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q578788",
+      "own": false,
+      "text": "Gobierno de la Comunidad de Madrid: institución que encabeza el poder ejecutivo de la Comunidad de Madrid, España. Es: gobierno autonómico. País: España. Desde: 1983. Web oficial: https://www.comunidad.madrid (el dominio comunidad.madrid)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22comunidad.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La Comunidad de Madrid lanza un bulo sobre la huelga educativa que desencadena una ola de amenazas contra un colegio público - elDiario.es (elDiario.es) | La Comunidad de Madrid tacha de «falso» el informe favorable sobre Vallecas del Rayo - The Objective (The Objective) | Qué sabemos de las ayudas por ELA y la confrontación entre el Gobierno central y la Comunidad de Madrid - Newtral (Newtral) | La industria del bulo se paga con tus impuestos - CTXT (CTXT) | La Comunidad de Madrid admite un error en el cribado de cáncer de colon - RTVE.es (RTVE.es)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid incrementa un 5,6% la inversión en Policías Locales, hasta alcanzar los 69,5 millones de euros en 2027 | Comunidad de Madrid | La Comunidad de Madrid incrementa un 5,6% la inversión en Policías Locales, hasta alcanzar los 69,5 millones de euros en 2027 | La Comunidad de Madrid aprueba 132 millones de euros en 2027 para la contratación de personas con discapacidad y otros colectivos vulnerables | La Comunidad de Madrid aprueba una inversión de más de 245 millones de euros para el desarrollo de programas sociales con 56 entidades locales | La Comunidad de Madrid aprueba una inversión de más de 245 millones de euros para el desarrollo de programas sociales con 56 entidades locales | La Comunidad de Madrid aprueba 132 millones de euros en 2027 para la contratación de per…"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.madrid/domain/comunidad.madrid\": context deadline exceeded"
+  ]
+}

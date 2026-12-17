@@ -1,0 +1,18 @@
+domain: stocktitan.net
+name: 'StockTitan'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se autodescribe como plataforma de herramientas con IA y resúmenes automáticos, más que como medio editorial.'
+  - 'Sin resultados en verificadores ni referencias externas que avalen su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/stocktitan.net' }
+  - { label: 'Página principal', url: 'https://www.stocktitan.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.stocktitan.net/articles/apple-micron-8-5-billion-memory-deal-starts-2028' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22stocktitan.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

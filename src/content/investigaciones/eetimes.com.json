@@ -1,0 +1,39 @@
+{
+  "domain": "eetimes.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe EE Times como una revista de la industria electrónica en línea, con web oficial en este dominio y actividad desde 1972. El RDAP (E1) confirma un registro antiguo del dominio. No hay señalamientos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. Al ser una publicación especializada con décadas de trayectoria, catalogada como revista en Wikidata, y sin problemas detectados, se aprueba bajo la regla de medios descritos como revista en Wikidata con web oficial coincidente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eetimes.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-03-03."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5322946",
+      "own": false,
+      "text": "EE Times: online electronics industry magazine. Es: revista. Desde: 1972. Web oficial: https://www.eetimes.com/ (el dominio eetimes.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eetimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "IBM Explains How Quantum Will Make Billions by 2030"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://www.eetimes.com/\": stream error: stream ID 1; INTERNAL_ERROR; received from peer"
+  ]
+}

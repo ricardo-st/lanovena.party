@@ -1,0 +1,19 @@
+domain: xenospectrum.com
+name: 'XenoSpectrum'
+status: vetado
+kind: digital
+country: JP
+language: ja
+owner: 'Y. Kobayashi'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio personal que menciona uso de IA generativa en su producción, indicio de granja de contenido.'
+  - 'Dominio muy reciente sin verificaciones externas ni presencia en fuentes independientes.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/xenospectrum.com' }
+  - { label: 'Página principal', url: 'https://xenospectrum.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://xenospectrum.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22xenospectrum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

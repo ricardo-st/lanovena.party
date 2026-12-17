@@ -1,0 +1,17 @@
+domain: eetimes.com
+name: 'EE Times'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo cataloga como revista con web oficial en este dominio desde 1972.'
+  - 'Dominio registrado en 1995, coherente con medio de larga trayectoria.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eetimes.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5322946' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eetimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

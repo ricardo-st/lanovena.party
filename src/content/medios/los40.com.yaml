@@ -1,0 +1,20 @@
+domain: los40.com
+name: 'LOS40'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Grupo Prisa'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que LOS40 es una emisora de radio española con web oficial en este dominio.'
+  - 'Propietario identificado: Grupo Prisa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/los40.com' }
+  - { label: 'Página principal', url: 'https://los40.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Los_40' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q686964' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22los40.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

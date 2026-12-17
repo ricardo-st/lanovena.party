@@ -1,0 +1,17 @@
+domain: kohenavocats.com
+name: 'kohenavocats.com'
+status: revisar
+kind: blog
+country: FR
+language: fr
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Es el sitio profesional de un abogado, no un medio de comunicación; funciona como blog de nicho con fines comerciales.'
+  - 'Dominio muy reciente y sin verificaciones externas; no hay prueba suficiente para aprobarlo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/kohenavocats.com' }
+  - { label: 'Página principal', url: 'https://kohenavocats.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22kohenavocats.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

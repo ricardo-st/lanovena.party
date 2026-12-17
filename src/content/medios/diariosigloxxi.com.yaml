@@ -1,0 +1,21 @@
+domain: diariosigloxxi.com
+name: 'Diario Siglo XXI'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Comunicación y Tecnología Multimedia SL'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo describen como periódico digital español con web oficial en este dominio.'
+  - 'Propietario identificado: Comunicación y Tecnología Multimedia SL, con datos registrales completos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariosigloxxi.com' }
+  - { label: 'Página principal', url: 'https://www.diariosigloxxi.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariosigloxxi.com/estatica/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_Siglo_XXI' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805347' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariosigloxxi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

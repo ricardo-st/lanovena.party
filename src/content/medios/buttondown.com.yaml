@@ -1,0 +1,18 @@
+domain: buttondown.com
+name: 'Buttondown'
+status: vetado
+kind: blog
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Buttondown es una plataforma SaaS de newsletters, no un medio de comunicación.'
+  - 'Se ha hallado contenido editorial incoherente (titular sobre EMT Madrid) en el dominio, posiblemente spam o uso indebido de la plataforma.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/buttondown.com' }
+  - { label: 'Página principal', url: 'https://buttondown.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://buttondown.com/about' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q131583934' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22buttondown.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: eju.tv
+name: 'eju.tv'
+status: revisar
+kind: digital
+country: BO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Dominio con antigüedad (2010) y se identifica como medio de noticias boliviano.'
+  - 'Sin resultados en verificadores ni prueba externa (Wikipedia/Wikidata) que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eju.tv' }
+  - { label: 'Página principal', url: 'https://eju.tv/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eju.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

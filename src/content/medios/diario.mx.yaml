@@ -1,0 +1,20 @@
+domain: diario.mx
+name: 'El Diario de Juárez'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Publicaciones e Impresos Paso del Norte, S. de R.L. de C.V.'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico mexicano con dominio oficial diario.mx; el propio medio aporta propietario y fundador verificados.'
+  - 'Los verificadores consultados no lo señalan como fuente de desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://diario.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diario.mx/pagina/quienes-somos.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Diario' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q87401928' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diario.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

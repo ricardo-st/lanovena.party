@@ -1,0 +1,32 @@
+{
+  "domain": "hoyesarte.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El único dato externo disponible es una fecha de registro del dominio en 2008 (E1), que por sí sola no prueba nada. No hay verificaciones ni resultados positivos en verificadores (E2). La home page devuelve HTTP 403, lo que impide confirmar propietario, redacción ni línea editorial. El contenido visible se limita a titulares propios sobre arte y cultura (E3), sin información institucional. Sin al menos una prueba externa como Wikipedia o Wikidata que identifique el medio, no se puede aprobar; la imposibilidad de acceder a la web agrava la indefensión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hoyesarte.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-03-15."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hoyesarte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Juan Barjola, la soledad y la multitud"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

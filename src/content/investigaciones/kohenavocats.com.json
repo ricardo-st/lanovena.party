@@ -1,0 +1,39 @@
+{
+  "domain": "kohenavocats.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es kohenavocats.com y la página principal (E2) indica que se trata del despacho profesional de un abogado penalista parisino, Hassan Kohen. No es un medio de comunicación ni una empresa en el sentido habitual, sino un sitio web personal/profesional con contenido informativo orientado a atraer clientes. El registro es muy reciente (junio 2024, E1), no hay resultados en verificadores (E3) y los titulares (E4) son preguntas sobre derecho francés dirigidas a potenciales clientes. Sin prueba externa que confirme su fiabilidad como fuente informativa, y al tratante de un blog de nicho profesional sin criterio editorial identificable como medio, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/kohenavocats.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-06-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://kohenavocats.com/",
+      "own": true,
+      "text": "título: Avocat pénaliste à Paris | Droit pénal | Hassan KOHEN; og:site_name: Hassan KOHEN; descripción: Avocat pénaliste à Paris. Garde à vue, comparution immédiate, mise en examen, correctionnelle : consultation rapide au 06 89 11 34 45."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22kohenavocats.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ley de memoria democrática: ¿qué pasa con mi expediente de nacionalidad si se deroga la ley | Decreto de vivienda: ¿puedo pedir la prórroga extraordinaria si mi contrato de alquiler ya va mes a mes por tácita reconducción"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

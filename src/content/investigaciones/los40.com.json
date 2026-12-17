@@ -1,0 +1,53 @@
+{
+  "domain": "los40.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que LOS40 es una emisora de radio española propiedad de Grupo Prisa, con el dominio los40.com como web oficial. Wikipedia (E3) la describe como emisora musical con presencia en varios países hispanoamericanos. La propia página (E2) la identifica como emisora de radio y noticias musicales. Los resultados de Google News (E5) son titulares que contienen la palabra 'falso' en contextos informativos, no verificaciones en su contra. Al ser una cadena de radio identificada en Wikidata y Wikipedia, con propietario conocido (Grupo Prisa) y sin señalamiento de verificadores, procede aprobarla.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/los40.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-03-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://los40.com/",
+      "own": true,
+      "text": "título: LOS40: noticias musicales y radio online con todos los éxitos; og:site_name: LOS40; descripción: Escucha LOS40 y entérate de todas las últimas noticias musicales y todo sobre los programas Anda Ya, Del 40 al 1 y LOS40 Global Show. LOS40 - Todos los éxitos"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Los_40",
+      "own": false,
+      "text": "Los 40. página de desambiguación de Wikimedia. Los 40 puede referirse a cualquiera de las siguientes emisoras de radio:Los 40 (España), antes conocida como «Los 40 Principales», emisora musical de radio española con presencia en varios países de Hispanoamérica: Los 40 (Argentina). Los 40 (Chile). Los 40 (Costa Rica). Los 40 (Colombia). Los 40 (Ecuador). Los 40 (Estados Unidos). Los 40 (Guatemala). Los 40 (México). Los 40 (Nicaragua). Los 40 (Panamá). Los 40 (Paraguay). Los 40 (República Dominicana). Los 40 (Venezuela). Los 40 Classic, otra emisora de radio española. Los 40 Dance, otra emisora de radio española. Los 40 Urban, otra emisora de radio española. Oxígeno by Los 40, emisora de radio colombiana."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q686964",
+      "own": false,
+      "text": "LOS40: emisora de radio española. Es: emisora de radio, grupo de obras. Propietario: Grupo Prisa. País: España. Desde: 1966. Web oficial: https://los40.com/ (el dominio los40.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22los40.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El Buen Fin 2025: cómo detectar si un descuento es falso antes de caer en la trampa - LOS40 México (LOS40 México) | Regina Blandón reacciona a tweet falso sobre niños con cáncer - LOS40 México (LOS40 México) | El falso récord del mundo de grapas en un brazo - LOS40 México (LOS40 México) | #Top Ten: Eres Más Falso Que… - LOS40 México (LOS40 México) | ¿Verdadero o falso? Videos paranormales que te pondrán la piel de ‘gallina’ - LOS40 (LOS40)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Carolina Durante anuncia dos festivales en Madrid y Barcelona: a qué hora y cómo conseguir las entradas"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

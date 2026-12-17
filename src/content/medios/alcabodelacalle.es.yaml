@@ -1,0 +1,15 @@
+domain: alcabodelacalle.es
+name: 'Periódico Al Cabo de la Calle'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio.'
+  - 'Propietario y redacción no identificados; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://alcabodelacalle.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22alcabodelacalle.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

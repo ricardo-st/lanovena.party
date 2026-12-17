@@ -1,0 +1,16 @@
+domain: entrees.es
+name: 'entrées.es'
+status: vetado
+kind: empresa
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Es una plataforma comercial de venta de entradas, no un medio de comunicación ni fuente informativa.'
+  - 'No se identifica propietario ni datos corporativos en el aviso legal.'
+evidence:
+  - { label: 'Página principal', url: 'https://entrees.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://entrees.es/como_funciona' }
+vettedAt: 2026-12-17
+vettedBy: modelo

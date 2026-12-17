@@ -1,0 +1,19 @@
+domain: thestandard.com.hk
+name: 'The Standard (Hong Kong)'
+status: aprobado
+kind: diario
+country: HK
+language: en
+owner: 'Sing Tao News Corporation Limited'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico gratuito en inglés de HK con propietario identificado (Sing Tao News Corporation).'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.thestandard.com.hk/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/The_Standard' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q908244' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22thestandard.com.hk%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

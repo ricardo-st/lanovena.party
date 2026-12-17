@@ -1,0 +1,40 @@
+{
+  "domain": "alice-bob.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) confirman que Alice \u0026 Bob es una empresa francesa de computación cuántica con sede en París, fundada en 2020, y su web oficial corresponde al dominio alice-bob.com. El contenido publicado (E4) es una entrada técnica sobre cálculos de cat qubits, coherente con la actividad de la empresa. Al ser la web oficial de una empresa sobre sus propias noticias, entra en la categoría 'empresa' como fuente primaria. No hay señales de vetado ni problemas de fiabilidad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/alice-bob.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-02-25."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Alice_%26_Bob_(company)",
+      "own": false,
+      "text": "Alice \u0026 Bob (company). Quantum computing company. Alice \u0026 Bob is a quantum computing company based in Paris and Boston. The company is known for its cat qubit quantum architecture and its work in quantum error correction."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111452775",
+      "own": false,
+      "text": "Alice \u0026 Bob: French quantum computing company based in Paris. Es: negocio. País: Francia. Desde: 2020. Web oficial: https://alice-bob.com/ (el dominio alice-bob.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Anatomy of a Resource Estimate: A FeMoco Calculation on Cat Qubits"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://alice-bob.com/\": context deadline exceeded",
+    "fact checks: HTTP 429"
+  ]
+}

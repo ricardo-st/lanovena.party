@@ -1,0 +1,39 @@
+{
+  "domain": "quantisnow.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) describe Quantisnow como un servicio de noticias bursátiles en tiempo real, alertas SEC e informes de investigación. Sin embargo, no se ha podido acceder a la página legal (HTTP 403), por lo que no se conoce el propietario ni la redacción. No existe ninguna prueba externa: Wikipedia, Wikidata ni verificadores no lo mencionan (E3). El registro del dominio es de 2020 (E1), pero una fecha antigua sola no avala la fiabilidad. Los titulares (E4) son de contenido financiero específico, sin indicios de ser agregador automático, pero tampoco hay criterio editorial verificable. Al faltar pruebas externas y datos de propiedad, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/quantisnow.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-06-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.quantisnow.com/",
+      "own": true,
+      "text": "título: Quantisnow - Real-Time Stock News, SEC Filings \u0026 Alerts; og:site_name: Quantisnow; descripción: Our research desk's daily market reports, plus every SEC filing, analyst call, insider buy and trading halt on US stocks as it crosses the wire, with alerts in seconds."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22quantisnow.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "IonQ and Indian Institute of Science Sign Memorandum of..."
+    }
+  ],
+  "failures": [
+    "legal page: HTTP 403"
+  ]
+}

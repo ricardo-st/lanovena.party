@@ -1,0 +1,51 @@
+{
+  "domain": "edatv.news",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica propietario concreto (EDA TV Consulting SL, NIF B88605266), domicilio y datos de contacto, lo cual es un punto positivo. Wikidata (E4) confirma que edatv.news es un medio de comunicación español fundado en 2020, aunque lo denomina «Estado de Alarma TV» como nombre alternativo. Sin embargo, no hay verificadores externos que avalen su fiabilidad (E5), y el titular analizado (E6) apunta a contenido sesgado o de opinión dura. La denominación divergente entre Wikidata («Estado de Alarma TV») y la marca comercial («EDA TV News») genera incertidumbre sobre la identidad real del medio. Sin pruebas externas suficientes para aprobarlo ni señales claras de vetarlo, se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/edatv.news",
+      "own": false,
+      "text": "Dominio registrado el 2021-01-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://edatv.news/",
+      "own": true,
+      "text": "título: EDATV News; og:site_name: EDATV News; descripción: Noticias de España y del mundo en EDATV News: política, sucesos, actualidad, realeza, economía y opinión, con última hora e investigaciones propias."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://edatv.news/aviso-legal",
+      "own": true,
+      "text": "Aviso Legal De conformidad con la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE) 1. DATOS IDENTIFICATIVOS Usted está visitando la página web https://www.edatv.news/ , titularidad de EDA TV CONSULTING SL., con domicilio social en Lagasca 79, 1.º izquierda, 28006 Madrid, con NIF B88605266, inscrita en el Registro Mercantil de Madrid, Tomo 40312, Folio 70, Sección 8, Hoja M 716145, Inscripción 1.ª (año 2020). En adelante, el TITULAR. Puede contactar con el Titular por cualquiera de los siguientes medios: Teléfono: 686 366 715 Correo electrónico de contacto: mdb@edatv.com 2. USUARIOS Mediante el presente documento se ponen en su conocimiento los términos y condiciones que regulan el uso del sitio web y/o app del Titular, así como…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q136950057",
+      "own": false,
+      "text": "Estado de Alarma TV: medio de comunicación fundado en 2020. Es: medio de comunicación de masas. País: España. Desde: 2020. Web oficial: https://edatv.news (el dominio edatv.news)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22edatv.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tezanos podría afrontar hasta 15 años de cárcel si prosperan las acusaciones por su gestión al frente del CIS"
+    }
+  ],
+  "failures": []
+}

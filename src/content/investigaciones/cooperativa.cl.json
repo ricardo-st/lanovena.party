@@ -1,0 +1,46 @@
+{
+  "domain": "cooperativa.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) identifica claramente a Radio Cooperativa como emisora de radio chilena con propietario en Compañía Chilena de Comunicaciones, desde 1935, y confirma el dominio cooperativa.cl como su web oficial. La propia cabecera (E1) describe un medio con más de 80 años de trayectoria, coherente con la fecha de fundación. Los resultados de verificadores (E4) no señalan al medio por desinformación; los términos «falso» que aparecen son titulares de columnas de opinión sobre otros temas, no verificaciones contra el medio. Se trata de una cadena de radio establecida y reconocida de Chile, país con prensa libre. Procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://cooperativa.cl/",
+      "own": true,
+      "text": "título: Noticias de Chile, actualidad, deportes y streaming | Cooperativa; og:site_name: Cooperativa.cl; descripción: Somos un medio de comunicación con más de 80 años de trayectoria y un serio compromiso informativo. Actualidad nacional, política, futbolística, cultural, y más"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "http://legales.cooperativa.cl/",
+      "own": true,
+      "text": "Volver a Cooperativa.cl Acreditaciones Legales | Preguntas Frecuentes | Red de Agencias | --\u003e Ayuda y Contacto Envía la información que necesitas publicar a fabianpizarro@cooperativa.cl o avisoslegales@cooperativa.cl , o bien llámanos al +56979777052 y te ayudaremos en todas las etapas de tu publicación. Este servicio es privado y confidencial. --\u003e Envíanos la información que necesitas publicar a avisoslegales@cooperativa.cl , o bien llámanos al Fono Fijo 223648202 o celular +56962065136 y te ayudaremos en todas las etapas de tu publicación. Este servicio es privado y confidencial. Búsqueda Busque su aviso por palabra clave o categoría. jQuery(document).ready(function($){ var Element = \"#s\"; var InputText = \"Ej: RUT, NºCheque, Texto Aviso, etc.\"; $(Element).val(InputText); $(Element).bind(…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3416625",
+      "own": false,
+      "text": "Radio Cooperativa: estación de radio chilena. Es: emisora de radio, sitio web. Propietario: Compañía Chilena de Comunicaciones. País: Chile. Desde: 1935. Web oficial: https://www.cooperativa.cl/ (el dominio cooperativa.cl)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cooperativa.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Columna de Camilo Morán Bahamondes : Medio ambiente y desarrollo: el falso dilema - Opinión - Cooperativa (Opinión - Cooperativa) | Columna de Verónica Rabb : Influencers de la desinformación - Opinión - Cooperativa (Opinión - Cooperativa) | Columna de Carolina Palma Correa : El falso dilema del progreso - Opinión - Cooperativa (Opinión - Cooperativa) | Columna de Daniel Montalva Armanet : Elecciones en la era de la desinformación - Opinión - Cooperativa (Opinión - Cooperativa) | PDI lanzó campaña sobre utilizar contrato de trabajo falso para ingresar al país - Cooperativa (Cooperativa)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Corfo proyecta 700 millones de dólares para escalar negocios chilenos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

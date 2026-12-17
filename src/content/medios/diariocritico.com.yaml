@@ -1,0 +1,19 @@
+domain: diariocritico.com
+name: 'Diariocrítico'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'OCIOCRITICO, S.L.'
+orientation: cen
+admiralty: C
+reasons:
+  - 'Propietario identificado (OCIOCRITICO, S.L.) según aviso legal del propio medio.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que corrobore la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariocritico.com' }
+  - { label: 'Página principal', url: 'https://www.diariocritico.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariocritico.com/condiciones_uso.asp' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariocritico.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

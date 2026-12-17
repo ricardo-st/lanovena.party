@@ -1,0 +1,47 @@
+{
+  "domain": "malagahoy.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen Málaga Hoy como un periódico español editado en Málaga desde 2004, perteneciente al Grupo Joly, con web oficial en malagahoy.es. La propia cabecera (E1) confirma la identidad editorial. No hay señalamientos en verificadores (E4). Según las reglas, un medio descrito por Wikipedia/Wikidata como periódico, con web oficial en el dominio y sin verificaciones negativas, se aprueba. Pertenece a un grupo editorial conocido (Grupo Joly), lo que refuerza su trazabilidad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.malagahoy.es/",
+      "own": true,
+      "text": "título: Málaga Hoy | Noticias de Málaga, Andalucía y España, actualidad y última hora; og:site_name: Málaga Hoy; descripción: Noticias de Málaga capital y provincia. Toda la información y sucesos de la Costa del Sol y ciudad de málaga, Málaga Cf, Unicaja, cultura, turismo y planes."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/M%C3%A1laga_Hoy",
+      "own": false,
+      "text": "Málaga Hoy. periódico de Málaga (España). Málaga Hoy es un periódico español editado en la ciudad de Málaga desde 2004. Pertenece al Grupo Joly."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6035365",
+      "own": false,
+      "text": "Málaga Hoy: periódico de Málaga (España). Es: periódico. País: España. Desde: 2004. Web oficial: https://www.malagahoy.es/ (el dominio malagahoy.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22malagahoy.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La incubadora que ha ayudado a crecer a más de 550 empresas malagueñas cumple 35 años"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

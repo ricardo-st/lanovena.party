@@ -1,0 +1,33 @@
+{
+  "domain": "ad-hoc-news.de",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica a la empresa editora (AD HOC NEWS Portal AG, Berlín, HRB 110418), su consejo de administración y su director, lo que descarta el anonimato. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio. El contenido declarado en E1 mezcla economía con boulevard y policiales, y E3 muestra un titular técnico ajeno al perfil habitual, lo que apunta a agregación automatizada. Al no existir verificación externa alguna, la regla exige no aprobar solo con lo que el medio dice de sí mismo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ad-hoc-news.de/",
+      "own": true,
+      "text": "título: NEWS \u0026 AKTIENKURSE | AD HOC NEWS; descripción: ad-hoc-news :: Aktuelle News, Realtime Aktienkurse und -Charts, Chartanalyse, News aus Wirtschaft, Börse, Politik, Sport, Wissenschaft und Boulevard"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ad-hoc-news.de/impressum",
+      "own": true,
+      "text": "BLOGS BÖRSENLEXIKON RSS WATCHLIST News Suche Menü ein-/ausblenden Blogs Bilder News NEWS AKTIENKURSE BÖRSE WIRTSCHAFT POLITIK SPORT UNTERHALTUNG WISSENSCHAFT AUSLAND POLIZEI INTERNATIONAL SONSTIGE NEWS AKTIENKURSE BÖRSE WIRTSCHAFT POLITIK SPORT UNTERHALTUNG WISSENSCHAFT AUSLAND POLIZEI INTERNATIONAL SONSTIGE BLOGS KALENDERBLATT NEWSLETTER BÖRSENLEXIKON RSS WATCHLIST News Suche Menü ein-/ausblenden Blogs Bilder News Sie befinden sich hier: Startseite \u003e Impressum IMPRESSUM AD HOC NEWS Portal Aktiengesellschaft Lietzenburger Str. 107 D - 10707 Berlin E-Mail: redaktion@ad-hoc-news.de Internet: www.ad-hoc-news.de Wenn Sie mit einem Artikel inhaltlich oder sonstigerweise nicht einverstanden sind oder in diesem fälschlicherweise über Sie berichtet wird, dann schreiben Sie uns bitte ein Mail. Kopi…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Canton price: Post-quantum MPC signing demonstrated on Canton test network"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

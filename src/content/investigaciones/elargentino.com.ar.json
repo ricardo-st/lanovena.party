@@ -1,0 +1,51 @@
+{
+  "domain": "elargentino.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 28 de mayo de 2026 (E1), lo cual es extremadamente reciente. La página principal y el aviso legal (E2, E3) muestran una estructura editorial con secciones variadas, pero no identifican propietario ni equipo redactor concreto. Wikipedia solo ofrece una página de desambiguación sin relación con este medio (E4). No hay resultados en verificadores (E5), lo que tampoco aporta confianza. Sin prueba externa que confirme la identidad del medio como periódico establecido, y tratándose de un dominio recién creado sin propietario identificable, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elargentino.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2026-05-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elargentino.com.ar/",
+      "own": true,
+      "text": "título: El Argentino - Noticias de Argentina y el mundo, con periodismo para todos y todas; og:site_name: El Argentino; descripción: Noticias de Argentina y el mundo, con periodismo para todos y todas"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elargentino.com.ar/acerca-de-el-argentino/",
+      "own": true,
+      "text": "Saltar al contenido Jueves 17 de diciembre Buscar en El Argentino Buscar Secciones 🏠 Inicio 📰 Argentina 🌐 Mundo Geopolítica Pontifex Franja de Gaza América Latina ⚽ Goles! 🗞 Edición impresa 🎭 Espectáculos Personajes Cultura Cine \u0026 Series Música Televisión Celebridades ✍️ Análisis \u0026 Opinión Opinión Columna 🇦🇷 Soberanía ➕ Más noticias Seguinos Quiénes somos Contacto 🏠 Inicio 📰 Argentina 🌐 Mundo ⚽ Goles! 🗞 Edición impresa 🎭 Espectáculos ✍️ Análisis \u0026 Opinión 🇦🇷 Soberanía ➕ Más noticias Lo último 22:27 Banksy firmó en Gales una fiesta de oficina que termina en desastre 22:27 Perpetua para Adriana Suárez: mató a su inquilino mientras cumplía domiciliaria 22:27 Presupuesto: el acuerdo universitario le acerca los votos al Gobierno 22:27 Cuti Romero abrió la goleada del Atlético sin Julián Álvarez…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_argentino",
+      "own": false,
+      "text": "El argentino. página de desambiguación de Wikimedia. El argentino puede referirse a idioma muchas veces no considerado pero el argentino si es un idioma"
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elargentino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Francia: Lecornu sobrevive a la censura y avanza el presupuesto social | Francia: Lecornu sobrevive a la censura y avanza el presupuesto social"
+    }
+  ],
+  "failures": []
+}

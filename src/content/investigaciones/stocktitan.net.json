@@ -1,0 +1,44 @@
+{
+  "domain": "stocktitan.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 describe una plataforma de herramientas con IA para trading e inversión que publica comunicados y filings de la SEC con resúmenes generados automáticamente. Eso encaja con un agregador o herramienta SEO más que con un medio editorial tradicional. No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad; E4 no arroja resultados. La ausencia de propietario identificado agrava la duda. Sin criterio editorial claro y sin validación externa, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/stocktitan.net",
+      "own": false,
+      "text": "Dominio registrado el 2019-10-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.stocktitan.net/",
+      "own": true,
+      "text": "título: StockTitan: AI-Powered Tools for Smarter Trading \u0026 Investing; og:site_name: Stock Titan; descripción: StockTitan publishes US press releases and SEC filings in real time with AI summaries and scores, beside a momentum scanner, a halt tracker and 22 calculators."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.stocktitan.net/articles/apple-micron-8-5-billion-memory-deal-starts-2028",
+      "own": true,
+      "text": "Skip to content 0% Share Published December 16, 2026 , 10:16 AM EST Updated December 16, 2026 , 09:26 PM EST MU AAPL Apple has committed about $8.5 billion to buy memory from Micron’s Virginia plant, which makes other memory today. Apple says supplies are already tight, but production of the memory for its 5G modems is expected to start there in 2028. 01 Micron’s phone and PC unit sold fewer bits at higher prices 02 Memory for the modems Apple designs 03 The commitment against Micron’s revenue 04 Terms the release leaves out 05 Micron and Apple shares on Wednesday Share Sec.01 Micron’s phone and PC unit sold fewer bits at higher prices Apple’s annual report for fiscal 2026 says it is experiencing supply constraints and rising costs for key components, including memory, and that it expects…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22stocktitan.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "A Connecticut quantum hub agrees to pay D-Wave $15 million for a gate-model quantum computer"
+    }
+  ],
+  "failures": []
+}

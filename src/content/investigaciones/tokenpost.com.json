@@ -1,0 +1,44 @@
+{
+  "domain": "tokenpost.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como TOKENPOST Inc. con domicilio en Nueva York (E3), lo que satisface el requisito de propietario y redacción identificables. Sin embargo, no hay ninguna prueba externa: no aparece en Wikipedia ni Wikidata (E4 solo refleja ausencia de resultados en verificadores). El contenido es exclusivamente sobre criptomonedas y blockchain (E2, E5), un sector donde abundan las granjas de contenido SEO y medios sin criterio editorial sólido. La falta de verificación externa y la naturaleza del sector generan dudas razonables sobre su fiabilidad editorial. Con estas dudas, corresponde marcar \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tokenpost.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-06-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tokenpost.com/",
+      "own": true,
+      "text": "título: Crypto \u0026 Blockchain News | TokenPost; og:site_name: TokenPost; descripción: Bitcoin, Ethereum and crypto news from TokenPost. Follow digital asset markets, ETF flows, regulation, DeFi and blockchain technology."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tokenpost.com/about",
+      "own": true,
+      "text": "Skip to content Back to news Information Privacy Policy Terms of Use About TokenPost Contact TokenPost Editorial Standards Advertise with TokenPost TokenPost About TokenPost Last updated September 23, 2026 TokenPost is an English-language publication covering cryptocurrency, blockchain, digital assets and the businesses, technologies and policies shaping them. Our coverage Read reporting and analysis across Business , Investing , Regulation , Technology , People and Insights \u0026 Views . Article pages identify the credited author and publication date, with links to sources where available. Publication times are displayed in New York time, including the applicable daylight-saving offset. Historical article dates remain distinct from subsequent updates. Corrections and editorial inquiries Send…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tokenpost.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "TokenSpeed Claims 68,699 Tokens Per Second on AMD MI355X GPUs"
+    }
+  ],
+  "failures": []
+}

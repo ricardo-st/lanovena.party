@@ -1,0 +1,44 @@
+{
+  "domain": "tecnonews.info",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El registro del dominio es antiguo (2007, E1), pero una fecha de registro sola no avala la fiabilidad. El aviso legal (E3) describe una «revista digital» con sede en Barcelona, aunque no identifica propietario ni equipo redactor con nombres propios. No hay pruebas externas que confirmen su condición de medio: sin Wikipedia, Wikidata ni verificadores (E4 solo indica ausencia de resultados). El contenido parece ser de nicho sobre tecnología (E2, E5), pero no se puede descartar que sea un sitio SEO o agregador. Sin prueba externa alguna, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tecnonews.info",
+      "own": false,
+      "text": "Dominio registrado el 2007-02-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tecnonews.info/",
+      "own": true,
+      "text": "título: TECNONEWS; og:site_name: Tecnonews; descripción: Noticias y contenidos sobre las nuevas tecnologías. Informática, telemática y telecomunicaciones."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tecnonews.info/aviso-legal/",
+      "own": true,
+      "text": "Actualizado el 15/12/2026 --\u003e Suscríbete a nuestra revista ➨ \"/\u003e @pp{$k} \"/\u003e --\u003e Portada \u003e Aviso Legal Aviso legal La revista digital TECNONEWS tiene su sede en el núm. 311 bis de la Diagonal de Barcelona. La web de TECNONEWS consta de una parte pública o extranet —en la que se informa sobre temas relacionados con las tecnologías de la información— y de una parte privada o intranet, para uso exclusivo de los miembros de la redacción de TECNONEWS, en la que pueden entrar introduciendo su login y password. La reproducción, copia, ya sea parcial o total, distribución, comercialización, comunicación pública o cualquier otra actividad que se pueda hacer con los contenidos e información de esta página web sin haber obtenido la expresa autorización de TECNONEWS es una infracción castigada por la…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tecnonews.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Indra e Inveready invertirán en tecnologías de defensa y seguridad"
+    }
+  ],
+  "failures": []
+}

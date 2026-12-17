@@ -1,0 +1,18 @@
+domain: eldia.com.do
+name: 'El Día'
+status: aprobado
+kind: diario
+country: DO
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico diario dominicano con web oficial en este dominio.'
+  - 'Propietario y redacción identificados en la propia cabecera del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://eldia.com.do/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_D%C3%ADa' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q138244907' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldia.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

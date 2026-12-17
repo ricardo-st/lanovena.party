@@ -1,0 +1,19 @@
+domain: diariodesevilla.es
+name: 'Diario de Sevilla'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Joly'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio.'
+  - 'Propietario identificado: Grupo Joly de Comunicación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariodesevilla.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_de_Sevilla' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3026338' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodesevilla.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: cooperativa.cl
+name: 'Cooperativa.cl (Radio Cooperativa)'
+status: aprobado
+kind: radio
+country: CL
+language: es
+owner: 'Compañía Chilena de Comunicaciones'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata confirma que es una emisora de radio chilena legítima, con propietario identificado yweb oficial en este dominio.'
+  - 'Más de 80 años de trayectoria informativa, consistente con la fundación en 1935 registrada en Wikidata.'
+  - 'No se hallan señalamientos de verificadores por desinformación del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://cooperativa.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'http://legales.cooperativa.cl/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3416625' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cooperativa.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

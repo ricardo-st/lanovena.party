@@ -1,0 +1,53 @@
+{
+  "domain": "as.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen AS como un periódico deportivo español fundado en 1967, propiedad de Grupo Prisa, con web oficial en as.com. La prueba E1 confirma un dominio registrado desde 1997. Los verificadores no señalan nada negativo (E5). El medio se identifica como diario deportivo en su propia página (E2), lo cual es coherente con las fuentes externas. Al cumplirse la regla de que Wikipedia/Wikidata describen el medio como periódico con web oficial en este dominio y sin señalamiento de verificadores, procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/as.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-12-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://as.com/",
+      "own": true,
+      "text": "título: AS.com - Diario online deportivo. Fútbol, motor y mucho más; og:site_name: Diario AS; descripción: Últimas noticias de deportes en el principal diario deportivo en español. Noticias y vídeos de fútbol, baloncesto, fórmula 1, retransmisiones en directo, crónicas y estadísticas con AS.com"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/As_(peri%C3%B3dico)",
+      "own": false,
+      "text": "As (periódico). periódico deportivo español. El diario As es una publicación deportiva española de tirada diaria, de pago y con distribución matinal editado por Prisa. Fue fundado en 1967 por Luis Montiel Balanzat y es el segundo diario deportivo de España, tanto en tirada como en ventas y distribución. Asimismo, su web as.com ocupa en 2010 la tercera posición por número de visitas en el ranking de diarios nacionales."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q719880",
+      "own": false,
+      "text": "As: periódico deportivo español. Es: periódico deportivo. Propietario: Grupo Prisa. País: España. Desde: 1967. Web oficial: http://as.com (el dominio as.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22as.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE publica las nuevas pensiones de 2027: los jubilados que recibirán hasta 2.496 euros más al año"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: diariosabemos.com
+name: 'Diario Sabemos'
+status: vetado
+kind: digital
+country: ES
+language: es
+owner: 'Multimedia Ediciones Globales, S.L.'
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio registrado en mayo de 2025, sin pruebas externas de fiabilidad ni presencia en verificadores.'
+  - 'Sin redacción identificable ni respaldo independiente; solo información autopromocional.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariosabemos.com' }
+  - { label: 'Página principal', url: 'https://diariosabemos.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diariosabemos.com/aviso-legal.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariosabemos.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

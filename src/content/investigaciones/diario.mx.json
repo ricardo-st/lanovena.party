@@ -1,0 +1,53 @@
+{
+  "domain": "diario.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que El Diario de Juárez es un periódico mexicano fundado en 1976 con web oficial en diario.mx, lo cual cumple la regla de aprobación por prueba externa. La página 'quiénes somos' (E2) detalla propietario, fundador y trayectoria editorial, coherente con la entrada de Wikidata. Los resultados de verificadores (E5) no señalan al medio como fuente de desinformación. No hay indicios de granja de contenido ni sanciones de la UE. Se trata de un diario regional con más de 45 años de historia, lo que respalda su fiabilidad general.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diario.mx/",
+      "own": true,
+      "text": "título: El Diario | Noticias de Ciudad Juárez, Chihuahua, México y el Mundo; og:site_name: El Diario; descripción: Últimas noticias en tiempo real de Ciudad Juárez, Chihuahua, Mexico y el Mundo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diario.mx/pagina/quienes-somos.html",
+      "own": true,
+      "text": "Menú Buscar Inicio Juárez El Paso Nacional Estado Estados Unidos Salud Economía Deportes Gente Opinión Impreso Clasificado Secciones Inicio Juárez El Paso Nacional Estados Unidos Mundo Economía Estado Gente Opinión Deportes Viral Vamos Salud Tecnología Cartones Clasificado Clasificado PM Reportajes Ediciones El Paso Chihuahua Delicias Parral Nuevo Casas Grandes Servicios Directorio Version Impresa ¿Quiénes somos? Política de privacidad Contacto © Publicaciones e Impresos Paso del Norte, S. de R.L. de C.V. Todos los derechos reservados 2026 Publicidad Publicidad ¿Quiénes somos? El Diario de Juárez es un periódico independiente fundado el 17 de febrero de 1976 por Osvaldo Rodríguez Borunda , quien desde entonces ha sido su director general. El rotativo arrancó con una modesta circulación, pe…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Diario",
+      "own": false,
+      "text": "El Diario. página de desambiguación de Wikimedia. El Diario puede hacer referencia a:El Diario (Venezuela), medio de comunicación digital de Venezuela y Latinoamérica. El Diario (Bolivia), periódico boliviano. El Diario (Paraná), principal diario de la ciudad argentina de Paraná. El Diario (Uruguay), diario vespertino uruguayo. ElDiario.es, medio de comunicación digital español. El Diario (Pereira), antiguo periódico que circuló en Pereira (Colombia) entre 1929 y 1987. El Diario (Colombia), periódico contemporáneo de Colombia. El Diario (Perú), periódico peruano. El Diario (Ecuador), periódico de Ecuador, antiguamente conocido como El Diario Manabita. El Diario (República Dominicana), periódico digital de la República Dominicana. El diario (programa de televisión), talk show de testimonios…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q87401928",
+      "own": false,
+      "text": "El Diario de Juárez: Periódico mexicano.. Es: periódico. País: México. Desde: 1976. Web oficial: https://diario.mx/ (el dominio diario.mx)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diario.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Ante las campañas de desinformación, los datos oficiales son la mejor respuesta: José Luis García Parra - Alcance Diario (Alcance Diario) | Desmienten falso comunicado de Morena que circula en redes sociales - ADN | A Diario Network (ADN | A Diario Network) | Red de manipulación electoral en Latinoamérica tiene nexos en México, dicen analistas - Sin Embargo (Sin Embargo) | Falsa supuesta ley de residencia por siete años para inmigrantes en Estados Unidos - ADN | A Diario Network (ADN | A Diario Network) | FALSA supuesta investigación de FIFA contra México tras partido ante Ecuador - ADN | A Diario Network (ADN | A Diario Network)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Imputan a Carlos Emmanuel por feminicidio en motel"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

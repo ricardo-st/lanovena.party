@@ -1,0 +1,33 @@
+{
+  "domain": "entrees.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio entrées.es es una plataforma de venta de entradas para eventos (conciertos, teatro, festivales), no un medio de comunicación ni una fuente de noticias. Las pruebas (E1, E2) confirman que se trata de un sitio comercial de taquilla electrónica. No hay prueba externa (Wikipedia, Wikidata, verificadores) que identifique propietario ni redacción. La página de aviso legal (E2) no muestra información corporativa clara. Al ser una tienda online y no un medio informativo ni una empresa hablando de sí misma en contexto corporativo, no procede aprobarla como fuente citable en un informe de inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://entrees.es/",
+      "own": true,
+      "text": "título: Entradas de festivales, teatro, musicales, excursiones - entrées.es; descripción: Disfruta de los mejores eventos y experiencias con entrées.es. Entradas para festivales, conciertos, excursiones por España ¡y mucho más!"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://entrees.es/como_funciona",
+      "own": true,
+      "text": "Toggle navigation Mis entradas Editar cuenta Salir --\u003e EVENTOS LUGAR Infantil Ver todo sobre Infantil Conciertos Ver todo sobre Conciertos Conciertos Candlelight Gospel Reggaeton Música Clásica Jazz y Blues Indie y Alternativo Latino Soul, Funk y Rhythm \u0026 Blues Hard rock y Metal Rap y Hip-hop Rock Bandas sonoras Pop Reggae Conciertos Infantiles Humor Ver todo sobre Humor Monólogos Comedia Teatro Ver todo sobre Teatro Zarzuela Musicales Infantiles Teatro familiar Teatro Infantil Musicales Ópera y Zarzuela Drama Clásico Festivales Ver todo sobre Festivales Pop-Rock Cultura Ver todo sobre Cultura Conferencias Cine Exposiciones Chirigota Carnaval Magia Circo y Cabaret Motor Danza Ver todo sobre Danza Danza Familiar Flamenco Danza Flamenca Tango Ballet y Danza Copla Dance y Electrónica Todos lo…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Entradas Un teatro lleno de historias: Concierto Musicales en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

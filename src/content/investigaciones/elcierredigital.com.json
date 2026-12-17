@@ -1,0 +1,47 @@
+{
+  "domain": "elcierredigital.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen El Cierre Digital como un periódico de investigación español, con web oficial en el dominio elcierredigital.com, lo que cumple la regla de aprobación por prueba externa. Los titulares analizados (E5) tratan sobre investigaciones periodísticas serias (caso Tezanos/CIS, caso Bárcenas). Sin embargo, no se pudo consultar verificadores (HTTP 429), por lo que no puedo confirmar que no tengan señalamientos de desinformación. La orientación parece centro-izquierda por la línea editorial de investigación sobre poder económico y político. Pese a la falta de verificación en fact-checkers, las pruebas externas son suficientes para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elcierredigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-07-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elcierredigital.com/",
+      "own": true,
+      "text": "título: El Cierre Digital — Periódico de investigación y noticias de actualidad; og:site_name: El Cierre Digital; descripción: Periódico Digital de Investigación Español que Analiza las grandes Noticias. La Calidad de la Información y su Actualidad, es nuestra Prioridad."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Cierre_Digital",
+      "own": false,
+      "text": "El Cierre Digital. Periódico de investigación español. El Cierre Digital es un periódico digital español, fundado en Madrid en 2018. El lema del diario es «Investigación dirigida a la verdad». Es uno de los diarios digitales que han aparecido en España ante el auge de la prensa digital. Su director es el profesor y periodista Juan Luis Galiacho."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q96250372",
+      "own": false,
+      "text": "El Cierre Digital: Periódico de investigación español. Es: periódico. País: España. Desde: 2017. Web oficial: https://elcierredigital.com (el dominio elcierredigital.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El auge y caída de Tezanos al frente del CIS: El sociólogo en la lupa judicial por presunta manipulación de los sondeos | Las sombras de Sergio Ríos, el exchófer de Bárcenas condenado por el caso Kitchen: Qué hay tras su ingreso en la Policía"
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

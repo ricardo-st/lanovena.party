@@ -1,0 +1,19 @@
+domain: tokenpost.com
+name: 'TokenPost'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'TOKENPOST Inc.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (TOKENPOST Inc., NY) pero sin prueba externa que corrobore su actividad editorial.'
+  - 'Sin presencia en verificadores ni en Wikipedia/Wikidata; no hay aval externo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tokenpost.com' }
+  - { label: 'Página principal', url: 'https://www.tokenpost.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tokenpost.com/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tokenpost.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

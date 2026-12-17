@@ -1,0 +1,20 @@
+domain: edatv.news
+name: 'EDA TV News'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'EDA TV Consulting SL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado con datos registrales completos; Wikidata confirma actividad como medio español desde 2020.'
+  - 'Sin verificaciones externas; titular analizado sugiere sesgo editorial marcado. Identidad dual (EDA TV / Estado de Alarma TV) genera dudas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/edatv.news' }
+  - { label: 'Página principal', url: 'https://edatv.news/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://edatv.news/aviso-legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q136950057' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22edatv.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

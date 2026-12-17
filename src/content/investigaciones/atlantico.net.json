@@ -1,0 +1,58 @@
+{
+  "domain": "atlantico.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que Atlántico es un periódico con sede en la provincia de Pontevedra, España, activo desde 1987, y señala atlantico.net como su web oficial. El propio medio se identifica como 'Diario de Vigo y su área metropolitana, parte del Grupo La Región' (E2, E3). No hay hallazgos negativos en verificadores (E6), aunque su ausencia no prueba fiabilidad por sí sola. La combinación de Wikidata como prueba externa independiente y la coherencia con el contenido visible del sitio满足 los criterios para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/atlantico.net",
+      "own": false,
+      "text": "Dominio registrado el 1997-06-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.atlantico.net/",
+      "own": true,
+      "text": "título: Atlántico | Diario de Vigo y su área metropolitana; og:site_name: Atlántico; descripción: Mantente informado con Atlántico, el Diario de Vigo y su área metropolitana, parte del Grupo La Región. Información de calidad al alcance de todos."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.atlantico.net/galicia/seis-detenidos-ourense-lugo-venta_1_20261217-4534735.html",
+      "own": true,
+      "text": "Saltar al contenido Temas Regístrate Últimas noticias Elecciones 29-N Especial La Prensa Newsletters Vigo Concellos Baiona Fornelos de Montes Gondomar Mos Nigrán Pazos de Borbén Porriño Redondela Salceda de Caselas Soutomaior Comarcas Caldas Condado – Paradanta Deza – Tabeirós O Baixo Miño O Morrazo O Salnés Pontevedra Deportes Deporte Local Celtismo Más Motor Economía Educación Galicia España Mundo Sociedad Salud Gente Tendencias Cultura Eventos Opinión Cartas al director Encuestas Participa Atlántico TV La Portada Noticias de Vigo en 2 minutos Vigo Opina Tertulia Celtismo El Tiempo Cousas de Comer Entrevista a... Suplementos Más Deporte Xornal Escolar Vida La Revista Galerías Pasatiempos La memoria viva de Alexandre Bóveda, en las aulas de Vigo Facua denuncia a un centro comercial coruñé…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_Atl%C3%A1ntico",
+      "own": false,
+      "text": "Océano Atlántico. océano que separa a América de Europa y África. El océano Atlántico es la segunda más grande de las cinco divisiones oceánicas del globo terráqueo."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3394943",
+      "own": false,
+      "text": "Atlántico Diario: newspaper in Pontevedra Province, Spain. Es: periódico. País: España. Desde: 1987. Web oficial: https://www.atlantico.net/ (el dominio atlantico.net)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22atlantico.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La electrificación reduce la producción de coches un 3,3% | Vigo y provincia disparan las startups certificadas por Enisa"
+    }
+  ],
+  "failures": []
+}

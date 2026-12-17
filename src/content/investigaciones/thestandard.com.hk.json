@@ -1,0 +1,47 @@
+{
+  "domain": "thestandard.com.hk",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que The Standard es un periódico gratuito en inglés de Hong Kong, propiedad de Sing Tao News Corporation Limited, con el dominio thestandard.com.hk como web oficial. La entrada de Wikipedia en español (E2) corresponde a un periódico keniano homónimo y no es relevante para este medio. No hay resultados negativos en verificadores (E4), aunque su ausencia tampoco prueba fiabilidad. Al ser un periódico documentado en Wikidata con propietario corporativo identificable (Sing Tao, gran conglomerado mediático chino), se cumple el criterio de aprobación por descripción externa como periódico. El veredicto es aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.thestandard.com.hk/",
+      "own": true,
+      "text": "título: The Standard; descripción: The Standard, Hong Kong's premier free English news outlet, covers a lively mix of local and international news, all at no cost."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/The_Standard",
+      "own": false,
+      "text": "The Standard. The Standard es un periódico de Kenia, y el periódico más antiguo del país. Es propiedad de The Standard Group, el cual también posee la televisora KTN. The Standard Group tiene su sede central en el I\u0026M Bank Tower en Nairobi."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q908244",
+      "own": false,
+      "text": "The Standard: English free newspaper in Hong Kong. Es: prensa gratuita. Propietario: Sing Tao News Corporation Limited. Desde: 1949. Web oficial: https://www.thestandard.com.hk (el dominio thestandard.com.hk)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22thestandard.com.hk%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Can quantum computers, AI crack your Bitcoin wallet?| Zero Shot Inference | Allen Au"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: boletinbien.com
+name: 'Boletín Bien'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio muy reciente sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme su legitimidad.'
+  - 'Sin propietario ni redacción identificados; contenido posiblemente generado automáticamente a partir de BOE/BOJA etc.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/boletinbien.com' }
+  - { label: 'Página principal', url: 'https://boletinbien.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://boletinbien.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22boletinbien.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

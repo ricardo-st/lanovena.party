@@ -1,0 +1,18 @@
+domain: tecnonews.info
+name: 'Tecnonews'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'El aviso legal no identifica propietario ni redacción con nombres concretos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tecnonews.info' }
+  - { label: 'Página principal', url: 'https://www.tecnonews.info/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tecnonews.info/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tecnonews.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

@@ -1,0 +1,40 @@
+{
+  "domain": "cronicaviva.com.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe Crónica Viva como un periódico en línea peruano y confirma que la web oficial es precisamente cronicaviva.com.pe, lo cual encaja con la regla de aprobar medios descritos como periódico/diario/revista/agencia en Wikidata o Wikipedia con su dominio oficial. La página principal (E1) muestra una identidad editorial coherente con un medio de noticias. No hay resultados negativos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. Al cumplirse los criterios de Wikidata, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://cronicaviva.com.pe/",
+      "own": true,
+      "text": "título: Crónica Viva; descripción: La razón y la pasión por la noticia"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111476283",
+      "own": false,
+      "text": "Crónica viva: noticiero peruano. Es: periódico en línea. País: Perú. Web oficial: https://www.cronicaviva.com.pe/ (el dominio cronicaviva.com.pe)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronicaviva.com.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía de Cañete detiene a policías investigados por cobro a un youtuber surcoreano"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

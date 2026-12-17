@@ -1,0 +1,19 @@
+domain: malagahoy.es
+name: 'Málaga Hoy'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Joly'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican el medio como periódico español con web oficial en malagahoy.es.'
+  - 'Propietario identificado: Grupo Joly.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.malagahoy.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/M%C3%A1laga_Hoy' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6035365' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22malagahoy.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

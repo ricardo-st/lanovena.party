@@ -1,0 +1,16 @@
+domain: globalspec.com
+name: 'GlobalSpec'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'GlobalSpec es una empresa de servicios tecnológicos según Wikidata, no un medio de comunicación.'
+  - 'No hay pruebas externas que confirmen actividad editorial ni verificaciones disponibles.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/globalspec.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q17054417' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22globalspec.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

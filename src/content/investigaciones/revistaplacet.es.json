@@ -1,0 +1,39 @@
+{
+  "domain": "revistaplacet.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "E2 revela que el sitio es propiedad de una persona física (Javier Estrada Gutiérrez), lo cual indica un proyecto individual más que una redacción con equipo periodístico. E1 muestra que se trata de una web de ocio y planes en Madrid, sin vocación informativa seria ni cobertura editorial rigurosa. No hay prueba externa (Wikipedia, Wikidata) que respalde su condición de medio (regla: nunca aprobar solo por lo que el medio dice de sí mismo). E3 confirma ausencia de resultados en verificadores, lo que no aporta fiabilidad positiva. Sin criterio editorial identificable más allá de un particular con una web de ocio, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://revistaplacet.es/",
+      "own": true,
+      "text": "título: Planes Madrid · Revista Plácet; og:site_name: MADRID PLÁCET; descripción: Planes en Madrid hoy, Qué hacer hoy en Madrid, cosas que hacer en Madrid, ocio Madrid, Mejores Restaurantes en Madrid."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://revistaplacet.es/aviso-legal/",
+      "own": true,
+      "text": "Registrarse MADRID RESTAURANTES Y BARES ESPECTÁCTULOS EXPOSICIONES ESTILO DE VIDA ESCAPADAS COMUNICA NOSOTROS CONTACTO ANÚNCIATE Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Aviso legal Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar Instagram type here... Buscar type here... Buscar Aviso legal Javier Estrada Gutiérrez , en adelante Placet, ofrece, en el Sitio Web www.revistaplacet.es, información relacionada con el tipo de actividad, productos y servicios que realiza. Los logotipos y marcas comerciales que aparecen en este sitio son propiedad de sus respectivos fabricantes o marcas. El acceso al Sitio Web de Placet, y a la información relativa a cualesquiera de los productos y servicios contenidos…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22revistaplacet.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exposición “GARCÍA-RAMOS. Entrando en Polémica [1976-2026]”: medio siglo de constructivismo y memoria cultural en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

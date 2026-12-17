@@ -1,0 +1,15 @@
+domain: hoyesarte.com
+name: 'Hoy es Arte'
+status: revisar
+kind: blog
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio ni su propietario.'
+  - 'Home page inaccesible (HTTP 403); solo se aprecian titulares propios de contenido cultural.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hoyesarte.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hoyesarte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-17
+vettedBy: modelo

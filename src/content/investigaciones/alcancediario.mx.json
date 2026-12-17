@@ -1,0 +1,33 @@
+{
+  "domain": "alcancediario.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-17",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que el medio se autodenomina portal digital de noticias y entretenimiento, pero no identifica propietario ni equipo redactor. No hay página legal accesible ni registro RDAP disponible (404). E2 confirma que no aparece en verificadores, lo cual no aporta fiabilidad positiva. Sin prueba externa alguna (Wikipedia, Wikidata, verificadores) que confirme su existencia como medio consolidado, no se puede aprobar. La falta total de datos de propiedad y la ausencia de rastro externo obligan a mantenerlo en revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.alcancediario.mx/",
+      "own": true,
+      "text": "título: Alcance Diario @AlcanceDiario; og:site_name: Alcance Diario @AlcanceDiario; descripción: Somos un portal digital de noticias, entretenimiento, música, cultura pop, política, cultura y gobierno. www.alcancediario.mx"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22alcancediario.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta coloca a Tonantzin Fernández con 95.6% de conocimiento en San Pedro Cholula"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

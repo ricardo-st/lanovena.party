@@ -1,0 +1,18 @@
+domain: alice-bob.com
+name: 'Alice & Bob'
+status: aprobado
+kind: empresa
+country: FR
+language: en
+owner: 'Alice & Bob'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Empresa verificada en Wikipedia y Wikidata como compañía francesa de computación cuántica.'
+  - 'Web oficial de la empresa publicando contenido técnico propio; fuente primaria sobre sí misma.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/alice-bob.com' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Alice_%26_Bob_(company)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q111452775' }
+vettedAt: 2026-12-17
+vettedBy: modelo
