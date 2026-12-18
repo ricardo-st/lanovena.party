@@ -1,0 +1,47 @@
+{
+  "domain": "eldeber.com.bo",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen El Deber como un periódico publicado en Santa Cruz de la Sierra, Bolivia, fundado en 1953, con web oficial en eldeber.com.bo. La página principal (E1) confirma que se trata de un diario de noticias generalistas. Los verificadores (E4) no señalan al medio como fuente de desinformación; Bolivia Verifica aparece pero desmintiendo bulos ajenos, no atribuyendo falsedades a El Deber. No hay pruebas de sanciones UE ni de granja de contenido. Según las reglas, un medio descrito por Wikipedia y Wikidata como periódico, con web oficial en el dominio y sin señalamiento de verificadores, es aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eldeber.com.bo/",
+      "own": true,
+      "text": "título: EL DEBER | Noticias de Bolivia y el mundo; og:site_name: EL DEBER; descripción: Explorá la actualidad de Bolivia en EL DEBER. Noticias de última hora, análisis y reportajes sobre política, economía, deportes y cultura. Mantente informado de las últimas novedades en Santa Cruz, Cochabamba y todo el país en EL DEBER."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Deber",
+      "own": false,
+      "text": "El Deber. periódico publicado en Santa Cruz de la Sierra, Bolivia. Diario Mayor El Deber es un diario publicado en la ciudad de Santa Cruz de la Sierra. Fue fundado el 10 de junio de 1953, por Lucas Saucedo Sevilla."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5351111",
+      "own": false,
+      "text": "El Deber: periódico publicado en Santa Cruz de la Sierra, Bolivia. Es: publicación periódica. País: Bolivia. Web oficial: http://www.eldeber.com.bo/ (el dominio eldeber.com.bo)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldeber.com.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Universitario y San Antonio se citan en un duelo de clasificados - eju.tv (eju.tv) | Enrique Flores deja Oriente y ficha por San Antonio de Bulo Bulo - Noticias El Periódico Tarija (Noticias El Periódico Tarija) | Falso: usan el nombre de YPFB para promocionar inversiones - Bolivia Verifica (Bolivia Verifica) | Santa Cruz: El falso médico atendía pacientes pese a tener denuncias hace 5 años - eju.tv (eju.tv)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tras presentarse a la Fiscalía, la jueza Carla Lorena queda aprehendida"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

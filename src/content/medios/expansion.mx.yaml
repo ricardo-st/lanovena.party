@@ -1,0 +1,20 @@
+domain: expansion.mx
+name: 'Expansión (México)'
+status: aprobado
+kind: digital
+country: MX
+language: es
+owner: '5M2 Holding, S.A.P.I. de C.V.'
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que expansion.mx es la web oficial de la reconocida revista económica mexicana Expansión (desde 1969).'
+  - 'Propietario identificado: 5M2 Holding, S.A.P.I. de C.V.'
+evidence:
+  - { label: 'Página principal', url: 'https://expansion.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://expansion.mx/aviso-legal-y-privacidad' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Expansi%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3916413' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22expansion.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

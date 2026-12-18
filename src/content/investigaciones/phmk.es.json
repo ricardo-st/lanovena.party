@@ -1,0 +1,39 @@
+{
+  "domain": "phmk.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que phmk.es se presenta como 'Revista Pharma Market', una revista digital del sector farmacéutico. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su identidad ni fiabilidad. La prueba E2 del aviso legal solo contiene información sobre cookies, sin identificar propietario ni redacción. No aparece en verificadores (E3), pero la ausencia de resultados no es indicativo de fiabilidad. El RDAP devolvió 404, lo cual impide verificar datos registrales. Sin propietario identificado, sin prueba externa y con el aviso legal vacío de información editorial, las pruebas no permiten aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.phmk.es/",
+      "own": true,
+      "text": "título: Revista Pharma Market - Noticias de la Industria Farmacéutica; og:site_name: Revista Pharma Market; descripción: Noticas del sector farmacéutico salud. Información de empresas, sector público, nombramientos, opiniones, innovación, tecnología."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.phmk.es/aviso-legal",
+      "own": true,
+      "text": "--\u003e Aviso de Cookies El sitio web www.phmk.es utiliza cookies propias y de terceros para recopilar información que ayuda a optimizar su visita a sus páginas web. No se utilizarán las cookies para recoger información de carácter personal. Usted puede permitir su uso o rechazarlo, también puede cambiar su configuración siempre que lo desee. Encontrará más información en nuestra Política de Cookies. Aceptar Saber más Suscríbete GRATIS a las newsletters de Pharma Market Suscríbete X"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22phmk.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Startup OLÉ Miami 2027 conectará los ecosistemas de innovación e inversión de EE.UU., Europa y Latinoamérica"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,21 @@
+domain: augc.org
+name: 'AUGC – Asociación Unificada de Guardias Civiles'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Asociación Unificada de Guardias Civiles'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia confirman que augc.org es la web oficial de una asociación profesional, no de un medio de comunicación.'
+  - 'El aviso legal identifica propietario y domicilio, pero se trata de una asociación gremial, no de un diario ni agencia.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/augc.org' }
+  - { label: 'Página principal', url: 'https://augc.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://augc.org/legal-notice' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Unificada_de_Guardias_Civiles' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5708975' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22augc.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

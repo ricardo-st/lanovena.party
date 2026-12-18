@@ -1,0 +1,19 @@
+domain: elmostrador.cl
+name: 'El Mostrador'
+status: aprobado
+kind: diario
+country: CL
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo describen como periódico en línea chileno con web oficial en este dominio.'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elmostrador.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elmostrador.cl/page/quienes-somos.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Mostrador' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5822569' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elmostrador.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

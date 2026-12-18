@@ -1,0 +1,18 @@
+domain: vidaeconomica.com
+name: 'Vida Económica'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como revista económica digital de Málaga con propietario ''Vida Económica'', pero solo según su propia web.'
+  - 'Dominio registrado en 2009, lo que indica cierta antigüedad, pero no basta para aprobar sin prueba externa.'
+  - 'No hay verificación externa (Wikipedia, Wikidata, verificadores) que respalde la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/vidaeconomica.com' }
+  - { label: 'Página principal', url: 'https://www.vidaeconomica.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.vidaeconomica.com/2026/10/sando-medalla-plata-ecovadis-2026/' }
+vettedAt: 2026-12-18
+vettedBy: modelo

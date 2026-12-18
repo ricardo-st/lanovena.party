@@ -1,0 +1,58 @@
+{
+  "domain": "memeburn.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe Memeburn como un sitio web de noticias digitales fundado por el sudafricano Matthew Buckland, con sede en Ciudad del Cabo. Wikidata (E5) confirma que es un sitio web desde 2010 con el dominio memeburn.com. Sin embargo, Wikipedia lo clasifica como 'sitio web' y no específicamente como periódico, diario o revista, por lo que la regla de aprobación automática no se aplica plenamente. El aviso legal (E3) muestra una estructura editorial con secciones definidas (crypto, AI, tech), pero también abundan referidos de criptomonedas (Coinbase, BingX, Bybit, etc.) y contenido tipo SEO ('Best AI Tools for Finance', 'Best Free VPNs'), lo que recuerda a una granja de contenidos o agregador con estrategia de monetización agresiva. El titular analizado (E7) es un glossary genérico, típico de contenido SEO. No hay verificaciones negativas (E6), pero tampoco confirmación externa sólida como medio periodístico established. Las dudas sobre su carácter editorial real frente a producción masiva de contenido llevan a 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/memeburn.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-11-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://memeburn.com/",
+      "own": true,
+      "text": "título: Memeburn — Tech, AI, Crypto \u0026 Internet Culture News; og:site_name: Memeburn"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://memeburn.com/about/",
+      "own": true,
+      "text": "News Crypto News AI News Tech News Partnered Press Release Crypto Referral Code Coinbase Referral Code BingX Referral Code Bybit Referral Code Binance Referral Code OKX Referral Code Bitget Referral Code KuCoin Referral Code MEXC Referral Code AI AI Roundup Best AI Website Builders Best AI Presentation Makers Best AI Summarizer Best AI Tools for Finance Best AI Trading Journals Best AI Web Hosting Tools Tech Tech Roundup 10 Best Budget Phones 8 Best Free VPN Alternatives 5 Best Honor Phones Best Free VPNs Best Hosting for Developers About Open search form Partner with us About Burn Media Memeburn has been covering the internet since 2010 — back when “going viral” still felt novel and “crypto” meant cryptography. A lot has changed. We have too. The name still fits though Memeburn is where t…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Memeburn",
+      "own": false,
+      "text": "Memeburn. Memeburn is a website that focuses on digital news and events in the emerging markets sphere. Founded by South African entrepreneur Matthew Buckland, the Cape Town-based website focuses on current events in the world of social media, mobile and general technology, and has featured interviews with the likes of WordPress co-founder and Automattic CEO Matt Mullenweg, Foursquare founder Dennis Crowley, Evernote CEO Phil Libin, the co-creator of Google Now and entrepreneur Richard Branson as well Naspers CEO Koos Bekker, Wired founder Chris Anderson and Stumbleupon CEO Mark Bartels. It is particularly interested in the BRICS, as well as digital innovation, viral online marketing campaigns and general tech trends."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17068851",
+      "own": false,
+      "text": "Memeburn. Es: sitio web. Desde: 2010. Web oficial: http://www.memeburn.com (el dominio memeburn.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22memeburn.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "AI Glossary: 40 AI Terms Explained in Plain Language"
+    }
+  ],
+  "failures": []
+}

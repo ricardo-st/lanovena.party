@@ -1,0 +1,16 @@
+domain: diariobitcoin.com
+name: 'DiarioBitcoin'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa de fiabilidad; aviso legal vacío y titulares con patrón repetitivo sugieren contenido automatizado.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariobitcoin.com' }
+  - { label: 'Página principal', url: 'https://www.diariobitcoin.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariobitcoin.com/educacion-verticales/como-descargar-videos-de-youtube-para-verlos-sin-conexion-de-forma-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariobitcoin.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

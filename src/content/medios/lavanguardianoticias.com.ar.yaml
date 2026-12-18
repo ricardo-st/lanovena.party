@@ -1,0 +1,17 @@
+domain: lavanguardianoticias.com.ar
+name: 'La Vanguardia Noticias'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide la fuente; solo autopresentación.'
+  - 'Propietario (SRL) mencionado por el propio medio pero no verificado independientemente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lavanguardianoticias.com.ar' }
+  - { label: 'Página principal', url: 'https://www.lavanguardianoticias.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavanguardianoticias.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

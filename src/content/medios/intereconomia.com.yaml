@@ -1,0 +1,21 @@
+domain: intereconomia.com
+name: 'Radio Intereconomía'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Silicon Radio S.L.'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como emisora de radio española con web oficial en este dominio.'
+  - 'Propietario identificado: Silicon Radio S.L., con datos societarios completos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/intereconomia.com' }
+  - { label: 'Página principal', url: 'https://intereconomia.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://intereconomia.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Radio_Intereconom%C3%ADa' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6096393' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22intereconomia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

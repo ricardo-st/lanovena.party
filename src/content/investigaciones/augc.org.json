@@ -1,0 +1,58 @@
+{
+  "domain": "augc.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E5 (Wikidata) confirma que augc.org es la web oficial de la Asociación Unificada de Guardias Civiles, organización española fundada en 1994. E4 (Wikipedia) corrobora que se trata de la asociación profesional de Guardias Civiles decana de España, con secretario general identificado. E3 detalla titularidad y CIF en el aviso legal del propio sitio. No obstante, no existe prueba externa independiente que la catalogue como medio de comunicación (periódico, agencia, revista…), sino como asociación profesional; su contenido es comunicacional gremial. Sin verificadores que la señalan (E6), pero tampoco sin verificaciones positivas externas. Al faltar pruebas externas que la clasifiquen como medio informativo, se deriva a «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/augc.org",
+      "own": false,
+      "text": "Dominio registrado el 2002-09-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://augc.org/",
+      "own": true,
+      "text": "título: Asociación Unificada de Guardias Civiles :: AUGC; og:site_name: Asociación Unificada de Guardias Civiles"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://augc.org/legal-notice",
+      "own": true,
+      "text": "Aviso Legal Condiciones Generales de Utilización del Sitio Web del Cliente 1. Información general y aceptación. Esta dirección Web, es un dominio de Internet que contiene un Portal de Internet o Página web (en adelante el \"Portal\"), cuya titularidad es de la Asociación Unificada de Guardias Civiles (en adelante AUGC), con domicilio en C/ Puerto Rico, 29 local 2 (28016) Madrid C.I.F.: G-12380838 y registrada en el Registro especial de Asociaciones de la Guardia Civil con el número 5. La utilización de este Portal atribuye la condición de usuario del Portal (en adelante, el \"Usuario\") y está sujeta a las siguientes condiciones generales de uso (en adelante las \"Condiciones Generales\"), incluyendo el mero acceso. Le rogamos que las lea atentamente. El acceso al Portal y/o la utilización de su…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Unificada_de_Guardias_Civiles",
+      "own": false,
+      "text": "Asociación Unificada de Guardias Civiles. La Asociación Unificada de Guardias Civiles es la asociación profesional de Guardias Civiles decana de España. Su actual secretario general es Juan Fernández Hernández, que sucedió en el cargo en mayo de 2020 a Alberto Moya Acedo."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5708975",
+      "own": false,
+      "text": "Asociación Unificada de Guardias Civiles: organization. Es: organización. País: España. Desde: 1994. Web oficial: http://www.augc.org (el dominio augc.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22augc.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Hace cincuenta años se jugaron la libertad por todos nosotros: AUGC rinde homenaje a los protagonistas de la manifestación de la Seguridad Social"
+    }
+  ],
+  "failures": []
+}

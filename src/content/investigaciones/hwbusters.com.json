@@ -1,0 +1,44 @@
+{
+  "domain": "hwbusters.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "HWBusters es un sitio de reseñas de hardware (fuentes de alimentación, coolers, CPUs) con mediciones de laboratorio. Las pruebas E2 y E3 muestran contenido propio del medio: secciones de 'About Us', equipo ('The Hardware Busters Team'), presencia en Patreon y Discord, pero no se identifica un propietario concreto ni una empresa editora registrada. No hay prueba externa (Wikipedia, Wikidata) que respalde su fiabilidad periodística. Los verificadores (E4) no arrojaron resultados, lo cual no confirma ni desmiente nada. El titular de E5 sobre DeepSeek parece ser contenido generado o especulativo más que una noticia verificable. Sin propiedad identificada y sin prueba externa, no puede aprobarse; tampoco hay señales claras de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hwbusters.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-09-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://hwbusters.com/",
+      "own": true,
+      "text": "título: Home Page - Hardware Busters; og:site_name: Hardware Busters; descripción: Independent PSU, cooler, fan and CPU reviews built on lab measurements rather than marketing claims, plus hardware news and buying picks."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://hwbusters.com/about-us/",
+      "own": true,
+      "text": "Skip to content Search for: Facebook · Twitter · Youtube Our Sponsors Links About Us Aerobatics Atlas – Figures in 3D Support us on Patreon Join Our Discord Privacy Policy TerraMaster F4-213 NAS Review Mold Author’s Research Makes Linux Programs Load Up to 11x Faster, With FFmpeg Starting in 20 ms LG UltraGear evo 45GX950C Reaches 1,700 Nits and Adds an On-Screen AI Assistant Microsoft Rewrote the Xbox PC App in Rust, and It Skipped WinUI to Do It The Stupidity Around the “AI Slop” Label YouTube Patreon Facebook Twitter All Rights Reserved 2022. The Hardware Busters Team Ask Buster › Buster × Buster can explain published HWBusters content and public Cybenetics test data, or chat about timeless general topics. Ask Buster about a review, a test result, or anything timeless Ask Buster is an A…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hwbusters.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "DeepSeek-V4.1-Flash-1214 vs 1017 \u0026 Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch"
+    }
+  ],
+  "failures": []
+}

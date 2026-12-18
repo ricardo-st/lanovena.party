@@ -1,0 +1,15 @@
+domain: elchorrillero.com
+name: 'El Chorrillero'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin acceso a la web ni pruebas externas (Wikipedia, Wikidata) que identifiquen al medio.'
+  - 'Los titulares propios no son prueba suficiente de fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elchorrillero.com' }
+vettedAt: 2026-12-18
+vettedBy: modelo

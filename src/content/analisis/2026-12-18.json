@@ -1,0 +1,1609 @@
+{
+  "day": "2026-12-18",
+  "vetted": [
+    {
+      "domain": "cienradios.com",
+      "status": "revisar",
+      "reason": "Plataforma digital del Grupo Clarín (Radio Mitre), identificada por su propio aviso legal."
+    },
+    {
+      "domain": "foreignpolicyjournal.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico en línea de EE. UU. desde 2008, con web oficial en este dominio."
+    },
+    {
+      "domain": "digitaldemadrid.com",
+      "status": "revisar",
+      "reason": "Dominio registrado en septiembre de 2025; sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "madridcitytourism.com",
+      "status": "aprobado",
+      "reason": "Propietario identificado: empresa municipal del Ayuntamiento de Madrid (Madrid Destino)."
+    },
+    {
+      "domain": "quadratin.com.mx",
+      "status": "revisar",
+      "reason": "Medio con historia desde 2002 y alianzas con medios conocidos, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "hwbusters.com",
+      "status": "revisar",
+      "reason": "No se identifica propietario ni empresa editora; solo se conoce el nombre genérico del equipo."
+    },
+    {
+      "domain": "economy.com.bo",
+      "status": "revisar",
+      "reason": "Solo información autopromocional; sin propietario ni redacción identificados."
+    },
+    {
+      "domain": "afundacion.org",
+      "status": "aprobado",
+      "reason": "Fundación identificada en Wikidata y con propietario claro (Fundación Galicia Obra Social / ABANCA)."
+    },
+    {
+      "domain": "101tvsevilla.es",
+      "status": "revisar",
+      "reason": "Solo hay autopresentación del medio; falta prueba externa (Wikipedia, Wikidata) que confirme su condición de medio."
+    },
+    {
+      "domain": "memeburn.com",
+      "status": "revisar",
+      "reason": "Wikipedia y Wikidata lo identifican como sitio web digital desde 2010, fundador Matthew Buckland, pero no lo clasifican explícitamente como periódico ni agencia."
+    },
+    {
+      "domain": "elbuscolu.com",
+      "status": "revisar",
+      "reason": "Medio local sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme su condición de medio periodístico."
+    },
+    {
+      "domain": "dimensionturistica.com",
+      "status": "revisar",
+      "reason": "Medio se describe a sí mismo como publicación fundada en 1987 en México, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "augc.org",
+      "status": "revisar",
+      "reason": "Wikidata y Wikipedia confirman que augc.org es la web oficial de una asociación profesional, no de un medio de comunicación."
+    },
+    {
+      "domain": "officechai.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; la sección 'about' carece de información editorial."
+    },
+    {
+      "domain": "elmostrador.cl",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como periódico en línea chileno con web oficial en este dominio."
+    },
+    {
+      "domain": "granadahoy.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que es un periódico español con web oficial en este dominio."
+    },
+    {
+      "domain": "canal4diario.com",
+      "status": "revisar",
+      "reason": "Sin web accesible, sin verificación externa, sin propietario ni redacción identificables."
+    },
+    {
+      "domain": "scanx.trade",
+      "status": "revisar",
+      "reason": "Plataforma financiera reciente sin identificación de propietario ni redacción."
+    },
+    {
+      "domain": "g5noticias.cl",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificados; solo autodescripción del medio."
+    },
+    {
+      "domain": "hellpress.com",
+      "status": "revisar",
+      "reason": "Webzine de nicho sobre heavy metal con contenido original pero sin prueba externa que respalde su fiabilidad."
+    },
+    {
+      "domain": "copemelilla.com",
+      "status": "revisar",
+      "reason": "Se identifica como emisora de la Cadena SER en Melilla, pero sin prueba externa que lo confirme."
+    },
+    {
+      "domain": "phmk.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; el aviso legal solo contiene política de cookies."
+    },
+    {
+      "domain": "madridesteatro.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (I.S.M.) pero sin redacción ni equipo periodístico conocido."
+    },
+    {
+      "domain": "elchorrillero.com",
+      "status": "revisar",
+      "reason": "Sin acceso a la web ni pruebas externas (Wikipedia, Wikidata) que identifiquen al medio."
+    },
+    {
+      "domain": "salmonexpert.cl",
+      "status": "revisar",
+      "reason": "Medio especializado con 13 años de trayectoria, pero toda la información proviene del propio medio."
+    },
+    {
+      "domain": "myfamilytime.es",
+      "status": "vetado",
+      "reason": "Blog de nicho sobre planes familiares sin identidad editorial ni propietario identificable."
+    },
+    {
+      "domain": "eldeber.com.bo",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico boliviano con web oficial en este dominio."
+    },
+    {
+      "domain": "vidaeconomica.com",
+      "status": "revisar",
+      "reason": "Se identifica como revista económica digital de Málaga con propietario 'Vida Económica', pero solo según su propia web."
+    },
+    {
+      "domain": "rockforeveryone.es",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (Wikipedia, verificadores) que identifiquen propietario ni redacción; el aviso legal no aporta datos."
+    },
+    {
+      "domain": "elnacional.com.do",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia lo identifican como periódico dominicano con web oficial en este dominio."
+    },
+    {
+      "domain": "subterfuge.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican subterfuge.com como web oficial de Subterfuge Records, sello discográfico español."
+    },
+    {
+      "domain": "elresurgirdemadrid.com",
+      "status": "revisar",
+      "reason": "Sin acceso a la web, sin propietario identificable, sin verificación externa y sin presencia en Wikipedia/Wikidata."
+    },
+    {
+      "domain": "vidademadrid.com",
+      "status": "vetado",
+      "reason": "Sin página legal accesible; propietario y redacción desconocidos."
+    },
+    {
+      "domain": "enfoquedigital.cl",
+      "status": "vetado",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique ni valide el medio."
+    },
+    {
+      "domain": "estenerife.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "fuentesinformadas.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico en línea español con web oficial en este dominio."
+    },
+    {
+      "domain": "hoy.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo clasifica como periódico español desde 1933 con web oficial en hoy.es."
+    },
+    {
+      "domain": "informacion.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario líder de Alicante pero sin prueba externa de su propiedad."
+    },
+    {
+      "domain": "intereconomia.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como emisora de radio española con web oficial en este dominio."
+    },
+    {
+      "domain": "internautas.org",
+      "status": "revisar",
+      "reason": "Sin prueba externa de identidad, propietario ni redacción; web inaccesible."
+    },
+    {
+      "domain": "izquierdarevolucionaria.net",
+      "status": "revisar",
+      "reason": "Es la web oficial de un partido político (Izquierda Revolucionaria), no un medio de comunicación con redacción identificable."
+    },
+    {
+      "domain": "expansion.mx",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia confirman que expansion.mx es la web oficial de la reconocida revista económica mexicana Expansión (desde 1969)."
+    },
+    {
+      "domain": "lanuevacronica.com",
+      "status": "aprobado",
+      "reason": "Wikipedia confirma que es un periódico publicado en León, España."
+    },
+    {
+      "domain": "diariobitcoin.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa de fiabilidad; aviso legal vacío y titulares con patrón repetitivo sugieren contenido automatizado."
+    },
+    {
+      "domain": "lavanguardianoticias.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide la fuente; solo autopresentación."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 393,
+      "picked": [
+        {
+          "title": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
+          "outlet": "Expansión",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd0FzMWwwMTFyYkhjRlNacmdJU296V01wX1pZRzI1REw3cUxNZTFiRmptNnlhcTlicmRNMDNCeVRJT0t4aTZuMXlyc2tOQXRMaDdSNWo1LURMRHNsTklHbFV0b1hQc1Q4OVl6RnpYM0hqRmM1TmYyMzZKMm5QMHQ3czhkaHgwVHlEMVF4YUNuX2d4Vzk3RHNnc29qbmY1SHREcVRtXzJaa3c1blA4UmNHNDVWRm5pYVBaNDBtY0VDdXZFX050Z2fSAcYBQVVfeXFMT3dBczFsMDExcmJIY0ZTWnJnSVNveldNcF9aWUcyNURMN3FMTWUxYkZqbTZ5YXE5YnJkTTAzQnlUSU9LeGk2bjF5cnNrTkF0TGg3UjVqNS1ETERzbE5JR2xVdG9YUHNUODlZekZ6WDNIakZjNU5mMjM2SjJuUDB0N3M4ZGh4MFR5RDFReGFDbl9neFc5N0RzZ3Nvam5mNUh0RHFUbV8yWmt3NW5QOFJjRzQ1VkZuaWFQWjQwbWNFQ3V2RV9OdGdn?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo calla ante la investigación por corrupción de Vox en plenas negociaciones de su investidura",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFIVDZXOGEwNU9Oak9QT3NCNmsxSWV5cEtaZE1zdlJ0S2VCRURiWV9PUURWdkdELXpscXRQWW5OemdDd3dLVnV4Ny1sSkk5X1Z5dXl4MWJYckhMRlBvTVVUMzJrT3J5QVYwVmg5bF9RTmFCNTNLT1FPVkRYdmppcFMwMEprRGZFQ2x0MndINXVxUFdwbWk3clNJc1FmSkxtU0VTOTFMUDFETWtha3lnQg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Vox se sienta con el Gobierno y el PP para el traspaso de poderes en Moncloa",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcFBIVUlmTEZmVEQ1ZmNPa0tPbFItWDVJX0hnZ3ZpbHNMRXk1eTRfYWZqOTNhZnE5czI5VGZjLWY5d2t4NElZajRPcUh3UklSdWVUMHRleVVMZWF4bW9Jd1ZCTldoOFNtaC1lc3dkZGlDSXprclVLOF9IUVZfVjhKQU9jSVVOZlpLZXVUcXJtRWQxWFVHOUlXOGpNMWRMTUU1RW8wbUpLN3BhcDlBXzl6U9IBtgFBVV95cUxPV3dTZnF2OTBHQkZzb3RwUS1tdE9aUzk1NE5iSnhrRnM1Yk1DUEpSQ181WGhxU3NxQ04xQUVnenQyS3VkclN1V0k2R1lLMFkzNkFWdEV0Y3Jib1lnS3RjN3RSZDlPdkxuLUxtdDRNRGpPbl9UVGQ3dHlPcWR4Z0VNSDhvU2c1WFM4OGRrU2o1RV9malYzdlVHcUNQWHhFWWRhU1ZKQXFtRlFib3RxLXN1TVd2RU0xdw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El BOE lo confirma: estos son los cambios más importantes en las cotizaciones en 2027",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWFVJQ0pSemNPbFBKbkxKTWw3ekdHYjhMbUVqTDk2SW1HQ2xfWm9lbFFxaVduY1B6SGJmRGItdG1PNHpCTGhIdS1BT2t3cWdtZktCRWpUSFVjUmJ6MkNSbEptOEtDQkRyZ2pZTENiRVRQc3NYZXJ0R0Y5aWY5cnF4MHphdWZHZmhBaU1IUmZ3UFVmYk1sVlh5dGxOUHBUYU94a2hKOTdJTXJrY0szYXNVOFRqZ1A1WVBUZ256WjJQMUQ4S0ZJT3NORDVmYkNJUjVUUkVlenlGRVhyVDQzVFpIdkZFRDRaSFE5V2fSAf4BQVVfeXFMT0VtSDFGTkl6VEhhcnFBZF94aDlrdDVlR2ZKd0EtWHNLQU5iT0NwVl9qWVlneVA1alU4UVlmbkJobGd5YXpoYXZMMFFnMEF6SzlOUDR5VzdkdUVmMVdrUEV1RHBuRGF6NnJtejJuY1FpSEVXUVZ6eFBoVXlOVFgxbkMtOGhhZFV6aEtfOUphOU9WYmllaF9mYUNLSzBpcm5CcXg5VlQ1XzRZODU4NnBXVnRzVjdXdDMwT0hyVHhkc1BkTDRDTHZYYkdxUGVqcW9nTFAyTXFLS2UyaVgyMS1UcnZ3Sy1RV3NQSW1VbjlzRVJFaTR2eV9qdFRDNVNfVHc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html",
+          "letter": "B"
+        },
+        {
+          "title": "BOE-A-2026-26373 Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+          "letter": "A"
+        }
+      ],
+      "gap": {
+        "query": "BOE 18 diciembre 2026 pensiones cotizaciones normas publicadas",
+        "reason": "Ayer solo se sabía que el BOE publicaba pensiones; hoy hay titulares indirectos pero falta el texto oficial para saber哪些",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "El traspaso de poderes arranca sin que el Gobierno entregue documentos a PP y Vox",
+        "bluf": "La primera reunión del traspaso concluyó sin entrega de documentos a PP y Vox. El BOE publica el Real Decreto-ley 46/2026 con pensiones revalorizadas un 3,5 % en 2027.",
+        "facts": [
+          {
+            "text": "Diario Público informa de que Alberto Núñez Feijóo, presidente del PP, calla ante la investigación por corrupción de Vox, en plenas negociaciones de su investidura. La fuente no informa de más datos.",
+            "quote": "Feijóo calla ante la investigación por corrupción de Vox en plenas negociaciones de su investidura",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "elDiario.es informa de que la Fiscalía Europea y la UDEF se personaron el 17 de diciembre en la sede de Vox para pedir documentación sobre contratos de asistentes locales en la Eurocámara. La causa investiga fraude contra el presupuesto de la UE, malversación y falsedad documental. La Fiscalía pide levantar la inmunidad de Jorge Buxadé, eurodiputado.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          },
+          {
+            "text": "El BOE publica el Real Decreto-ley 46/2026, de 15 de diciembre: revalora las pensiones un 3,5 % para 2027, actualiza la base máxima de cotización y fija la cotización de los autónomos. El texto indica que lo aprueba un Gobierno en funciones por urgencia e interés general antes del 1 de enero de 2027.",
+            "quote": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La primera reunión de traspaso sin entrega de documentos anticipa que PP y Vox necesitan más encuentros antes de cerrar un acuerdo y que el Gobierno en funciones sigue publicando normas en el BOE mientras dura el proceso.",
+        "term": "probable",
+        "assumption": "La negociación PP-Vox y el traspaso de poderes continúan después del 17 de diciembre de 2026 y el BOE sigue publicando normas desde el Gobierno en funciones.",
+        "answer": {
+          "state": "respondida",
+          "text": "La primera reunión de traspaso concluyó sin que el Gobierno entregara documentos a PP y Vox (Expansión). El BOE publicó el Real Decreto-ley 46/2026: pensiones revalorizadas un 3,5 % en 2027, nueva base máxima de cotización y cotización de autónomos. Sin fecha de investidura en las fuentes."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "Ante la corrupción, Feijóo, calladito […] Ferraz critica que el presidente del PP «siga regodeándose en su silencio»"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "matiza",
+          "quote": "La Fiscalía Europea investiga a Vox en plenas negociaciones con el PP"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "Agentes de la Unidad de Delincuencia Económica y Fiscal de la Policía Nacional (Udef) se han personado esta mañana en la sede central de Vox por mandato de la Fiscalía Europea para recabar pruebas por un supuesto fraude de ayudas de la UE, supuestamente llevado a cabo por el eurodiputado de la formación Jorge Buxadé"
+        },
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "La Fiscalía Europea ha enviado este jueves a agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional a la sede principal de Vox en Madrid para requerir documentación al partido de Santiago Abascal"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "La unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha acudido este jueves a la sede de Vox por orden judicial y en el marco de una investigación de la Fiscalía Europea sobre una serie de contratos de asistentes locales"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea ha iniciado este jueves actuaciones de investigación en la sede de Vox […] las diligencias cuentan con el apoyo de la Unidad de Delincuencia Económica y Fiscal (UDEF)"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "La Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional ha registrado este jueves la sede de Vox en Madrid por orden de la Fiscalía Europea, que investiga un posible fraude contra fondos de la Unión"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Moncloa",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Confidencial Digital",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "Título y resumen dan por celebrada una primera reunión de traspaso de poderes y una no entrega de documentos a PP y Vox que ninguna fuente menciona; las fuentes solo cubren la investigación a Vox, el silencio de Feijóo y el real decreto-ley de pensiones publicado por el BOE.",
+        "unsupported": "Falla (b): la base citada es el hecho 3 (BOE, pensiones), que no dice nada de la reunión de traspaso ni de la negociación PP-Vox, y encima el juicio da por celebrada esa reunión y esa falta de entrega.",
+        "verdict": "retirar",
+        "alternative": "La publicación en el BOE obedece a la imposición legal de revalorizar las pensiones antes del 1 de enero de 2027 por Gobierno en funciones, sin que implique nada sobre el estado de la negociación PP-Vox ni sobre una reunión de traspaso.",
+        "missing": "Falta la fuente que informe de la reunión de traspaso y de la entrega (o no) de documentos, y una fuente de centro o derecha sobre el encuentro PP-Vox."
+      },
+      "story": {
+        "title": "El BOE publica la revalorización del 3,5 % de las pensiones para 2027",
+        "paragraphs": [
+          [
+            {
+              "text": "El BOE publica el Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                  "text": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social"
+                }
+              ]
+            },
+            {
+              "text": "El BOE recoge una revalorización del 3,5 % de las pensiones para 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                  "text": "la revalorización de las pensiones y de otras prestaciones públicas para el año 2027 en el porcentaje […] resultando un 3,5 por ciento"
+                }
+              ]
+            },
+            {
+              "text": "Según el BOE, el decreto lo aprueba un Gobierno en funciones por urgencia, porque debe aprobarse antes del 1 de enero de 2027.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                  "text": "Esa misma regulación determina la urgencia, ya que hace necesaria la aprobación de este real decreto-ley antes del 1 de enero de 2027"
+                },
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
+                  "text": "no excede de la capacidad de este Gobierno en funciones"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Cronista informa de que el 17 de diciembre se celebra la primera reunión presencial del traspaso de poderes en la Moncloa.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Cronista",
+                  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPb1JlVFJSUVNfRDBzQUlWUzBNY3diVzFHWFZKVUhTLUI0VEV2U1VPdHpudUs2NHNBVVlpTW5tVDhTemFKV09Jcm5fbnNaOEcxLU90VTVEZk44UHBTczU5MHR6RzdXQXRMSkh1ZnY5THM0Qk5leG0xTjdjVzRNZmFnU0ZvQmNneDFuZmR1LUszZXUzMVlUQUlYUktQOFlPM09pNE9LWkFvYkZYZnJCbjJSTG9RcFB2cjRxOVpfSmRZcXdjVzZRVHN0dnFLRnRGa2FQS093bWlQSlNPbGl4R042VkROajl6a1Rwdk9HQVZrS3J0SjlPaTEyczg1OHJYQWVUY1RNZWxn0gGgAkFVX3lxTE9QNkFEdjhrMnpOX2EwUmF4elZqMkRtUXBkNHZmR1BudU55Sl9ySFV4Ym5KOXg2NmswaWZ6M2oyMi1DSEQ4aTIxRDNyUzhJMWctdEJKRmNsLWt5NFhCcnpwYXpxREJLME15aTQ2ZjRzNHUwZjd1d0xIVHp1ZlRvTHJzMXdSYnJ4Tml1QndNbGJnTV9kRGc1b1hqeVhsVUFZOS1LV3NiWVdiX1VldjVOVmdnUVdPaDdSb2dkbzVEdFJCSWdHQ0w5clNGMkNCM19kbDVPLWlZOC1Xc1VPdVdLOTM2SEJsSXUxQjcxTFJfTko1a0JqdWNHOV92SXk0ZFF0Z3ZYN29nbXA3YTRONm80UVl0anB0LXE3NmZPdFU0V0UzLQ?oc=5",
+                  "text": "el 17 de diciembre se celebra la primera reunión presencial del traspaso de poderes en la Moncloa entre el Gobierno en funciones de Pedro Sánchez y el PP"
+                }
+              ]
+            },
+            {
+              "text": "Montserrat Lluis, de Vox, participa por primera vez en calidad institucional, a petición de Feijóo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Cronista",
+                  "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPb1JlVFJSUVNfRDBzQUlWUzBNY3diVzFHWFZKVUhTLUI0VEV2U1VPdHpudUs2NHNBVVlpTW5tVDhTemFKV09Jcm5fbnNaOEcxLU90VTVEZk44UHBTczU5MHR6RzdXQXRMSkh1ZnY5THM0Qk5leG0xTjdjVzRNZmFnU0ZvQmNneDFuZmR1LUszZXUzMVlUQUlYUktQOFlPM09pNE9LWkFvYkZYZnJCbjJSTG9RcFB2cjRxOVpfSmRZcXdjVzZRVHN0dnFLRnRGa2FQS093bWlQSlNPbGl4R042VkROajl6a1Rwdk9HQVZrS3J0SjlPaTEyczg1OHJYQWVUY1RNZWxn0gGgAkFVX3lxTE9QNkFEdjhrMnpOX2EwUmF4elZqMkRtUXBkNHZmR1BudU55Sl9ySFV4Ym5KOXg2NmswaWZ6M2oyMi1DSEQ4aTIxRDNyUzhJMWctdEJKRmNsLWt5NFhCcnpwYXpxREJLME15aTQ2ZjRzNHUwZjd1d0xIVHp1ZlRvTHJzMXdSYnJ4Tml1QndNbGJnTV9kRGc1b1hqeVhsVUFZOS1LV3NiWVdiX1VldjVOVmdnUVdPaDdSb2dkbzVEdFJCSWdHQ0w5clNGMkNCM19kbDVPLWlZOC1Xc1VPdVdLOTM2SEJsSXUxQjcxTFJfTko1a0JqdWNHOV92SXk0ZFF0Z3ZYN29nbXA3YTRONm80UVl0anB0LXE3NmZPdFU0V0UzLQ?oc=5",
+                  "text": "Montserrat Lluis, secretaria general adjunta de Vox, participa por primera vez en calidad institucional, a petición de Alberto Núñez Feijóo"
+                }
+              ]
+            },
+            {
+              "text": "ABC informa de que PP y Vox discrepan sobre el encaje legal de la remigración, condición de Vox para un futuro pacto.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/pp-vox-chocan-definir-remigracion-pacto-gobierno-20261217015321-nt.html",
+                  "text": "PP y Vox discrepan sobre el encaje legal de la remigración, condición planteada por Vox para el futuro pacto de gobierno"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Público informa de que Alberto Núñez Feijóo calla ante la investigación por corrupción de Vox, en plenas negociaciones de su investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Público",
+                  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXFIVDZXOGEwNU9Oak9QT3NCNmsxSWV5cEtaZE1zdlJ0S2VCRURiWV9PUURWdkdELXpscXRQWW5OemdDd3dLVnV4Ny1sSkk5X1Z5dXl4MWJYckhMRlBvTVVUMzJrT3J5QVYwVmg5bF9RTmFCNTNLT1FPVkRYdmppcFMwMEprRGZFQ2x0MndINXVxUFdwbWk3clNJc1FmSkxtU0VTOTFMUDFETWtha3lnQg?oc=5",
+                  "text": "Feijóo calla ante la investigación por corrupción de Vox en plenas negociaciones de su investidura."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La fecha de la primera reunión de traspaso figura solo en El Cronista, que la sitúa el 17 de diciembre y no el 16.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — elDiario.es informa de que la Fiscalía Europea y la UDEF se personaron el jueves en la sede de Vox en Madrid.",
+          "no responde a la pregunta — Según elDiario.es, la Fiscalía Europea investiga fraude contra el presupuesto de la UE, malversación y falsedad documental.",
+          "no responde a la pregunta — La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé para investigarlo."
+        ]
+      },
+      "durations": {
+        "analyse": 474.1,
+        "bodies": 2.5,
+        "contrast": 33.3,
+        "gather": 2,
+        "narrate": 54.2,
+        "redteam": 65.8,
+        "triage": 6.2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 393,
+      "picked": [
+        {
+          "title": "La Fiscalía Europea investiga a Vox en plenas negociaciones con el PP",
+          "outlet": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTGFmNFBqeDZVYmRaSkRlc2x1bG9FYWFpSC1rOWFjaTFrb01lTzdUQlUxUE8tUHF4YVhoV0YwQnJjZm9aVWt0M29tQkU3SjIweDBvNE5kNnR1SEQtWFk2eTNxZ0FjeldlSG5tU3A1YmY2a0JzOGE3X1A2V1pRa1BTZElEZ2lhSVRheTNDaldEZFllR0lPd3l4NG5FeW5YUdIBowFBVV95cUxNSXRJY2ZRTlB1d3ZMQWpwNlp6T3NhdTI2NFZrX1Q3V292R0JJUFZHc2d3c3Nha1JKM3ZNOWhNck5IQlJ2aVF5aV94ZjZDOHhVeUdvSTNkdTdSM2s2VllZRHQtN0hrWklmZ2llbHFScm8wbUZmRThpcWdXVXdfaWpPSEtKb1Q3alpob0F0R1poRWVyRkdRZTU4WXMzN1dySnRYa3pn?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "La UDEF abandona la sede nacional de Vox tras más de diez horas de registro por orden de la Fiscalía Europea",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1A0X05tTGljQzVUZHFBXzVuYTV2REQwcEVfc3RGY2phNUhRaXhrUnA3eUdlOTBIWjB3ZzlLdzZkazBEYTU4bW1oUEdLUEZwUmhYel9NTEUwNG52Mlh5c3k1djZTU3k4SWYxRFF3TWktN2p6RzUwbC1Jc29sbkxhUl9jdHRIc1N2eF80ZmVLYjdHLXRTaENjNlNNMXh0UGlRWGZEbVJpQVVwdGF5U1dMMHgwY2FzWnp5amZpek1qUW8tMVI5Y0dDWlN3LWJpMWplLVlOYUtZQjR2Wk1Ec0QtVldyNEZwUdIBgAJBVV95cUxPTGpHeXhnQi1GUVkyck1KLVE5OURTMFE5ZnFzc0RmMy1yMzZ5UkNyZmFnSk0wTF95S0ViQU9Id0lkengzajlQWGJyYl90MHZkZmFjbE0zVGpCeGlXMGxsVU1Lb0hQeVR6QXFNeXVWbllFSTNfd2Y3WU1qY3hUU2dvcEpmUGdIbDhpb0NVdWxEaWN0aXdHMllrdjRxa0J3aGtmRHpFcGJUdEhQQ19GT1Rza1B3NTd4a0ZwQlUxT0tKVDZBLURTTlo5YVk2UGVTZnB1eGZpbHZobTJSUXA1UTVhcENJc3pLS0tLd1JVa2tpVjNxZUpaUjBoNTJyVEVuZG9O?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Anticorrupción ordena auditar los contratos de mascarillas del Gobierno de Ayuso en busca de irregularidades",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/anticorrupcion-ordena-auditar-contratos-mascarillas-gobierno-ayuso-busca-irregularidades_1_13741455.html",
+          "letter": "B"
+        },
+        {
+          "title": "Anticorrupción sospecha que Ábalos ocultaba papeles sobre el blanqueo de la trama koldo",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWlFneGVfYVUzNEd6ZDlmXzQtczRGNkxCMjQtQ2FET3FUUVZPaGUzSUdOWHB4TGZDcEpVTTNwLTE0T1g0MGJtdUxUWWN5Vko4TUJ3R2Rwb25fQ3k4NElfbDhCRFZuM2hEbzhENFNCS09IX1dtOUJLVlNQTFdBSWNQT1ptb0NqNERqQ3hzcTNjdE1jSWZnWUVlUGFleDlDdGRtNU52VmlYZnR3MktNRkRORFF5c2FDYklKcXF6M2JReTRyVVpCbS1pdGk1RU1mdnh6T01nc0xCVdIB6wFBVV95cUxQdDJMSWI1alZhNl81YTMzZzlWNzRaWG0xUnhKNnd6X1dUWUdoUG0tWXpZWEwwS1dLdXZaTzIzSlc1SGE4bXVaaVU0SFRXTXZNa0s4amRPYmdXM1VEaUhYaTRxajlpeHhSeE84R1J2d0MyX2tDQmJlbjZCYmVKWVFaMDdqaXhNaDBmbWpsZFlDN3ZxQW9idzlGVnpzQ1ZuQU9uSnQyZEdIaURHVVJmNmpsenpLT0FXTUphaDBWVEcwUjhodHg3WmhUYWFmSzk0dnYwRHhSNmNtMlZhajF2M01fbDRsa0ZIWUQwUGNn?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Policía irrumpe en la sede de Vox por el caso de los asistentes de Jorge Buxadé",
+          "outlet": "The Objective",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0c0cTE1Tk5Rb2V6RXB2TTIwZVE2MXFscTdhQWxUOXJMUVNFSU95Z0Y0bjgxVHNCY0ZMUDBpMXMxVktCWVdEQWdvdEttWi1QR1BHVWFEQUwza05qLUR6NnJjLUV1Um1NX19ZRmVNbUU2X3JjUVB0UjlfWk4xRnVranBKS1dwVUY5MWtj0gGQAUFVX3lxTE9Xb0c5Ujc5VXdGbERsWER2SU1xOGRCd05MRjI0cV9HYXBpYnhzcjV4cXJnTUpBQnFId0dNUjMtSjRHaDlLMEZDX2xJU0FPdHdGRng3V095ZENKSFg3aV9hOGcwblNXUDJScF9jNHg0NGM2VC1EQkdjT3Y5Y1lfck1ZRzhZMGJKYW1yak9lXzdtQw?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "La Fiscalía Europea envía a la UDEF a la sede de Vox por presunto fraude al presupuesto de la UE",
+          "outlet": "La Vanguardia",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVE5mMnBsaW1KNzh5QWk1UkNuVWpNQXBwWDFlczZUTlIxUi1MdnRGTjFrTXZVblJtdGNNUlo5MGpucWFkUkFMVXBRVWVIczdvMjFoNUVEM1YweVoyVWlCSXN3YU4yY1hUUGtaMWZCai1XdGxWMS01RkdvZzVzOGlXclctVTQ5eG54dF9tSzRKWmJGdFhMYUhZWE1DUXcyQlVPQ1NaWHRXRXRHZVR3c09VdmY1dmtkVDRHMnMwbGhqVUfSAcYBQVVfeXFMT0M1dkRWdVVka2VqMlUzRnRUdjJBaFZkNG1oTG1xMFdKTHU4Y2xULVFER3FqaGxOM2FJSHp3Mkt3TWpyWndoSXBES3c3bUFWZXM4N2FaOFA4QlZTeDh4cnUyWEE2dlVmRDEwMlpNWmlpazhvbFZrRG0wNGs3M25XUFRoOTh4R2VMT3U3aFo1MmhpV2J3SXdkNVV0MDRsbm5Hb2tqbkFfd3ZhZTR6bFZJSWszUHhOREpjem9FbEMwNW1leXZmNlRn?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé",
+          "outlet": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1ZHM1hrSkZVNzgyTWNaSk1qeTI4TU4zZjd6MGZNMnI5LVNFQ0U4dmxiblFENGlDYkkxTUJoOHNPaE1WNGN3Q3hMLWc5NnFoT3BJTmsyYS1sMEt3ZkowcWxFS2Nra0szZjJDQ2NJSHhUaGkzYzNka1JsSnJCc3llTFllRENTbkVfVERndllTQkNCMmNMQzlfTEZHS2J3dWZLaTJBa1ROT0RrTl82N0E?oc=5",
+          "letter": "A"
+        },
+        {
+          "title": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+          "outlet": "El País",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGF0VE43VUE4RnVJdFdUcmJCYTJMWDJ0d010RjhraXlrM1I2OEtJb2RVc0tUUWFEellXVjU0ejZYdVpsQjRITkt5Q0RHakNaVjR5V3BXamQ2WXd3bldDTW5zSkZPUnhLTkQ0aW5UWXduTXVWd0Y5a3lvVWo4Nm03NGRpWUhEbF9SQTJnQTlha0FRYWhXZEtsSkVEU0FHTHFiMl9wR1Y3VFU3WWxUSm1yVTQ3UmhTLVc5MnkyU2dwT2R0cVIzZFBwLVJqZHRPQ29acEp4cnZFVkFDeTlfZm5RLTZHR1BsX01WM3c1bEVNMHE0eXVQRl80M0RicnpRakZG0gGUAkFVX3lxTE1yQjloYmRYd0hBaUZvdVd2VVYzeHkyN3BXbGFXSTBWTnB5NE1zS25nMDU0RGtJWkxmM0t3N3VVbERqck9YVjFLbXhtSjFTZy1GTm8zU0ZmalRKNmtBbXBiVXVKRDFncThBdDFTVkhMSUVnY1JKTHlWYXZ3RXFJRDBjNjJlOVZxeFZ6aU1GeEtMVkVsUDZrLW5veUJHclhLcmwwN3NBcGN4TDRQNnphV1NhVnJBNE9ma3BxdUs5amNHeFYtQVVKWlVmMGNOM0dWa01reFVWdWNybTdMX0tSX2VYREpXalZtWklrb1loa3NHNXBUOGRDVm96SnVkZUNiakNLUVlyV25XVjdrd2ZITVBfN2RNdg?oc=5",
+          "letter": "B"
+        }
+      ],
+      "gap": {
+        "query": "Fiscalía Europea registro sede nacional Vox caso asistentes Buxadé",
+        "reason": "El registro de la UDEF en la sede de Vox por orden de la Fiscalía Europea es el hecho central del día pero no se conoce泉",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "La UDEF registra la sede de Vox por orden de la Fiscalía Europea",
+        "bluf": "La Fiscalía Europea ordenó a la UDEF registrar la sede nacional de Vox más de diez horas y pidió investigar a Jorge Buxadé por un supuesto fraude en el Parlamento Europeo.",
+        "facts": [
+          {
+            "text": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo, informa El País el 17 de diciembre de 2026.",
+            "quote": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La UDEF abandona la sede nacional de Vox tras más de diez horas de registro por orden de la Fiscalía Europea, informa Infobae el 17 de diciembre de 2026.",
+            "quote": "La UDEF abandona la sede nacional de Vox tras más de diez horas de registro por orden de la Fiscalía Europea",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La UDEF acude a la sede de Vox en Madrid después de que la Fiscalía Europea pidiera investigar a Jorge Buxadé, informa RTVE el 17 de diciembre de 2026.",
+            "quote": "La UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Fiscalía Anticorrupción remitió a la Unidad de Apoyo de la IGAE la documentación aportada por el exministro José Luis Ábalos contra el Gobierno de Isabel Díaz Ayuso por contratos de mascarillas de la pandemia, once empresas y 133 millones de euros, antes de decidir si abre diligencias preprocesales, informa elDiario.es el 17 de diciembre de 2026.",
+            "quote": "Anticorrupción ordena auditar los contratos de mascarillas del Gobierno de Ayuso en busca de irregularidades […] ha enviado a la Unidad de Apoyo de la Intervención General de la Administración del Estado (IGAE)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Fiscalía Europea mantendrá abierto el caso de los asistentes del Parlamento Europeo y dirigirá requerimientos de documentación al Parlamento Europeo y a Vox antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "La documentación recogido por la UDEF se refiere a contratos de asistentes del Parlamento Europeo y la Cámara responde a los requerimientos de la Fiscalía Europea.",
+        "answer": {
+          "state": "respondida",
+          "text": "Fiscalía Europea: registro de la UDEF, más de diez horas, en la sede de Vox por supuesto fraude en el Parlamento Europeo; pidió investigar a Jorge Buxadé. Anticorrupción: auditoría IGAE de los contratos de mascarillas de Ayuso, 133 millones, antes de abrir diligencias."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea en Madrid y agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional se han personado este jueves en la sede de Vox en la calle Bambú de Madrid para solicitar documentación relativa a los contratos de asistentes locales de su delegación en el Parlamento Europeo"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "La Udef se persona en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "La unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha acudido este jueves a la sede de Vox por orden judicial y en el marco de una investigación de la Fiscalía Europea sobre una serie de contratos de asistentes locales de la formación en Europa"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea ha iniciado este jueves actuaciones de investigación en la sede de Vox en el marco de las pesquisas abiertas por las presuntas irregularidades en la contratación de asistentes parlamentarios vinculados a Jorge Buxadé"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "La unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha acudido este jueves a la sede de Vox por orden judicial y en el marco de una investigación de la Fiscalía Europea sobre una serie de contratos de asistentes locales de la formación en Europa"
+        },
+        {
+          "fact": 2,
+          "outlet": "RTVE.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "matiza",
+          "quote": "Según ha podido saber ABC, no se trata de un registro de la sede, pero las actuaciones en la sede del partido han durado más de diez horas."
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Tras más de diez horas de registro, sobre las 19.30 horas seis agentes salieron del edificio al que accedieron sobre las 9.00 horas y abandonaron el lugar en dos coches."
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "matiza",
+          "quote": "Los agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional que han acudido este jueves a la sede nacional de Vox han abandonado las instalaciones del partido en torno a las 19.30 horas"
+        },
+        {
+          "fact": 2,
+          "outlet": "laSexta",
+          "stance": "confirma",
+          "quote": "Cerca de las 19:30 horas, tras más de diez horas en el interior, han salido de la sede seis agentes de la UDEF y una mujer de la Fiscalía Europea cargando mochilas y bolsos."
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea (EPPO) anunció este jueves que ha llevado a cabo medidas de investigación en Bambú, la sede de Vox en Madrid, con el apoyo de la Unidad de Delincuencia Económica y Fiscal (UDEF)"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional se han personado este jueves en la sede de Vox en la calle Bambú de Madrid"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "La unidad de delincuencia económica y fiscal (UDEF) de la Policía Nacional ha acudido este jueves a la sede de Vox por orden judicial y en el marco de una investigación de la Fiscalía Europea"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "Las diligencias cuentan con el apoyo de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional. […] Estas actuaciones se producen después de que la Fiscalía Europea solicitara el levantamiento de la inmunidad parlamentaria de Buxadé"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "La entrada de agentes de la Udef en la sede nacional de Vox, en la madrileña calle Bambú, llega un día después de conocerse que el fiscal general europeo había solicitado el levantamiento de la inmunidad de Jorge Buxadé"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El requerimiento pudo ser solo un paso previo al archivo del expediente o a su remisión a la justicia española o al TJUE, sin nuevos requerimientos formales a la Cámara en el plazo previsto.",
+        "missing": "Falta el auto o comunicado de la Fiscalía Europea y la posición de Vox y del Parlamento Europeo para confirmar si hay requerimientos dirigidos formalmente a la Cámara."
+      },
+      "story": {
+        "title": "La UDEF registra la sede de Vox por orden de la Fiscalía Europea",
+        "paragraphs": [
+          [
+            {
+              "text": "RTVE informa de que la UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "RTVE.es",
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ1ZHM1hrSkZVNzgyTWNaSk1qeTI4TU4zZjd6MGZNMnI5LVNFQ0U4dmxiblFENGlDYkkxTUJoOHNPaE1WNGN3Q3hMLWc5NnFoT3BJTmsyYS1sMEt3ZkowcWxFS2Nra0szZjJDQ2NJSHhUaGkzYzNka1JsSnJCc3llTFllRENTbkVfVERndllTQkNCMmNMQzlfTEZHS2J3dWZLaTJBa1ROT0RrTl82N0E?oc=5",
+                  "text": "La UDEF acude a la sede de Vox en Madrid tras pedir la Fiscalía Europea investigar a Buxadé."
+                }
+              ]
+            },
+            {
+              "text": "Antes, la Fiscalía Europea había pedido levantar la inmunidad parlamentaria de Buxadé, según Telemadrid.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/fiscalia-europea-sede-investigacion-buxade-vox_1_2880174.html",
+                  "text": "después de que la Fiscalía Europea solicitara el levantamiento de la inmunidad parlamentaria de Buxadé"
+                }
+              ]
+            },
+            {
+              "text": "Infobae informa de que la UDEF abandonó la sede nacional tras más de diez horas de registro por orden de la Fiscalía Europea.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa1A0X05tTGljQzVUZHFBXzVuYTV2REQwcEVfc3RGY2phNUhRaXhrUnA3eUdlOTBIWjB3ZzlLdzZkazBEYTU4bW1oUEdLUEZwUmhYel9NTEUwNG52Mlh5c3k1djZTU3k4SWYxRFF3TWktN2p6RzUwbC1Jc29sbkxhUl9jdHRIc1N2eF80ZmVLYjdHLXRTaENjNlNNMXh0UGlRWGZEbVJpQVVwdGF5U1dMMHgwY2FzWnp5amZpek1qUW8tMVI5Y0dDWlN3LWJpMWplLVlOYUtZQjR2Wk1Ec0QtVldyNEZwUdIBgAJBVV95cUxPTGpHeXhnQi1GUVkyck1KLVE5OURTMFE5ZnFzc0RmMy1yMzZ5UkNyZmFnSk0wTF95S0ViQU9Id0lkengzajlQWGJyYl90MHZkZmFjbE0zVGpCeGlXMGxsVU1Lb0hQeVR6QXFNeXVWbllFSTNfd2Y3WU1qY3hUU2dvcEpmUGdIbDhpb0NVdWxEaWN0aXdHMllrdjRxa0J3aGtmRHpFcGJUdEhQQ19GT1Rza1B3NTd4a0ZwQlUxT0tKVDZBLURTTlo5YVk2UGVTZnB1eGZpbHZobTJSUXA1UTVhcENJc3pLS0tLd1JVa2tpVjNxZUpaUjBoNTJyVEVuZG9O?oc=5",
+                  "text": "La UDEF abandona la sede nacional de Vox tras más de diez horas de registro por orden de la Fiscalía Europea"
+                }
+              ]
+            },
+            {
+              "text": "El País informa de que la investigación busca documentación sobre el supuesto fraude del Parlamento Europeo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El País",
+                  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSGF0VE43VUE4RnVJdFdUcmJCYTJMWDJ0d010RjhraXlrM1I2OEtJb2RVc0tUUWFEellXVjU0ejZYdVpsQjRITkt5Q0RHakNaVjR5V3BXamQ2WXd3bldDTW5zSkZPUnhLTkQ0aW5UWXduTXVWd0Y5a3lvVWo4Nm03NGRpWUhEbF9SQTJnQTlha0FRYWhXZEtsSkVEU0FHTHFiMl9wR1Y3VFU3WWxUSm1yVTQ3UmhTLVc5MnkyU2dwT2R0cVIzZFBwLVJqZHRPQ29acEp4cnZFVkFDeTlfZm5RLTZHR1BsX01WM3c1bEVNMHE0eXVQRl80M0RicnpRakZG0gGUAkFVX3lxTE1yQjloYmRYd0hBaUZvdVd2VVYzeHkyN3BXbGFXSTBWTnB5NE1zS25nMDU0RGtJWkxmM0t3N3VVbERqck9YVjFLbXhtSjFTZy1GTm8zU0ZmalRKNmtBbXBiVXVKRDFncThBdDFTVkhMSUVnY1JKTHlWYXZ3RXFJRDBjNjJlOVZxeFZ6aU1GeEtMVkVsUDZrLW5veUJHclhLcmwwN3NBcGN4TDRQNnphV1NhVnJBNE9ma3BxdUs5amNHeFYtQVVKWlVmMGNOM0dWa01reFVWdWNybTdMX0tSX2VYREpXalZtWklrb1loa3NHNXBUOGRDVm96SnVkZUNiakNLUVlyV25XVjdrd2ZITVBfN2RNdg?oc=5",
+                  "text": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Anticorrupción todavía no decide si abre diligencias preprocesales de investigación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/anticorrupcion-ordena-auditar-contratos-mascarillas-gobierno-ayuso-busca-irregularidades_1_13741455.html",
+                  "text": "Antes de decidir si abre diligencias preprocesales de investigación"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que la Fiscalía Europea dirija requerimientos de documentación al Parlamento Europeo y a Vox antes del 30 de junio de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la documentación recogida por la UDEF se refiere a contratos de asistentes del Parlamento Europeo y que la Cámara responde a esos requerimientos.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Interesa saber si un caso con instrucción europea alcanza a un partido y a un eurodiputado, y si Anticorrupción abre diligencias por los contratos de mascarillas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que quien envía la documentación a la IGAE es Anticorrupción, porque la cita no nombra al remitente — elDiario.es informa de que Anticorrupción ha enviado a la IGAE la documentación que aportó Ábalos.",
+          "las citas no lo dicen: que los expedientes adjudicados sean de mascarillas, porque la cita no lo menciona — La denuncia de Ábalos es contra el Gobierno de Isabel Díaz Ayuso por contratos de mascarillas con once empresas, por 133 millones de euros."
+        ]
+      },
+      "durations": {
+        "analyse": 302,
+        "bodies": 1.2,
+        "contrast": 204.8,
+        "gather": 1.5,
+        "narrate": 47.4,
+        "redteam": 46.4,
+        "triage": 4.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 393,
+      "picked": [
+        {
+          "title": "Bruselas bloquea 1.555 millones a España por los ‘lobbies’ y las pulseras antimaltrato",
+          "outlet": "Fuentes Informadas",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYndTdmRYZER4S2k5aGdYSVBQN3ByODVWcHdpZHVnTkhxNkdrRmttcTc5VGU0M0VfYnZzYjFOTEcyd0JoWHZXSUdldVJZcDl4bThJX2JraExRS1NyREJ5TC1CcTYtNGJxQXhtaGFMYnZYSzZfcDRJdFFBNnFpZzdYSmEyVDUtdjY4a3p3R0FXZ2hMLXFwMGdpNzhXT3ZZMUlYcVR0SEtyVW03dG53bHU0bEJGTjk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Bruselas retiene 1.555 millones del último pago de fondos europeos a España por siete objetivos incumplidos",
+          "outlet": "Hoy",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2hnUWdEYVRZTzBscWlVckxrNDk0UTFwSlZFZUdtNFVfZVJULXlCQVNuN2tET2RnVGZBWFBEVDhualJjaWJTakdjaU5OVHJGUlNWU2tRanVZZG5wcmtLdFRRQUFqM2dfalJjVmZweGVWZjBqOWtLNXV0eU9kQ3pxWW1RRzd3VWFKS1JIYXRFM01xaTJGVE1LR1dZMkhhUE9UMWZKaQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Cumbre extraordinaria por España: Costa fija el 21 de enero para desbloquear el presupuesto de la UE tras el aplazamiento",
+          "outlet": "Andalucía Información",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWVNVR0RRUjNCUnVOUUpsVi1TTXFvTXd4WFpLTmFRQkp1QW1WaXRWZU41VFlJSHJKQXhSU191Y3ZwcDVWN1NaRE9LMkN4aDNuUjRWOUZwbDlzdERCMW1hR2k2akZIR2w0NXQxV1ZiNmhkbDQ1YTNaUG1PSWdqTUtzbnEwaGxjR2dQbjlKckZMRVBEV29sVUdQSWl2OWgwZTV0cGJsVFBIM1EtTnEyQzN1S01hMnhvNXl0VkNXXy1ZdVN4UFBQbjdiQTVWZGtBLVk1d09qUl9wUFRXRTNaUE1uSkVxOGJfNnlxQ3FxclRR0gHzAUFVX3lxTE0xaGE0RDFmNmNxSVhVSndlS3BpcUZVSVFuaTBWVUFSYVg4YlRpd1g1TU0xWGF0b09EbzJTWjJibklxTXdyWlhFbnQxZWhmTnNQa19ubXhWVWVGd1RNTFhuZENOT1BnWEx3TFY3d1dPTGF1ZzhCbzE5TW11NU5PaHFxUG5jcmxkOUtLX1QtRzg5cjJKNXd4d0lLcWJyeExYdVI5aTNmNi0zTjZQR0tKb2lHN1p0dFhkaFhzdVFtQlBMWkx4X0h2eU5xZlV6SFQtVTJ0UjVqc0VPSXk1Y0l2UHpiN1pSWlpLMWx6TTJySEJYbWEzaw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+          "letter": "A"
+        },
+        {
+          "title": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "La Comisión Europea retiene 1.555 millones del último pago español por siete objetivos incumplidos",
+        "bluf": "La Comisión Europea suspende 1.555 millones del último pago Next Generation a España por siete objetivos incumplidos, como la ley de 'lobbies'. El Consejo aprobó la simplificación de envases y el 22º paquete de sanciones.",
+        "facts": [
+          {
+            "text": "La Comisión Europea suspende 1.554,8 millones del último pago de fondos de recuperación a España por incumplir siete de 148 objetivos.",
+            "quote": "La Comisión Europea ha decidido suspender el desembolso de 1.554,8 millones de euros del último pago, tras detectar el incumplimiento de siete de los 148 objetivos acordados.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Consejo de la Unión Europea adopta el 17 de diciembre de 2026 un reglamento que suspende hasta el 1 de enero de 2032 la obligación de designar representante para la responsabilidad ampliada del productor a productores de envases que introducen menos de 1 tonelada anual. Se publica en el Diario Oficial y entra en vigor tres días después.",
+            "quote": "The Council gave its final green light today to suspend rules requiring packaging producers established in the EU to appoint a representative in each EU country where they sell packaging or packaged products.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Consejo de la Unión Europea adopta el 17 de diciembre de 2026 el 22º paquete de medidas restrictivas económicas e individuales. El titular indica que las sanciones contra Rusia se prolongan tres años más y que se cortan sus redes financieras, sus fuentes de ingresos y su acceso a la UE.",
+            "quote": "The Council adopted the 22nd package of economic and individual restrictive measures, tightening the pressure on Russia by targeting key sectors of its economy and further undermining its ability to wage its war of aggression against Ukraine",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "España pierde de forma definitiva los 260 millones asociados a la ley de 'lobbies' y el último pago Next Generation se cierra por debajo de los 17.192 millones de subvenciones solicitados.",
+        "term": "probable",
+        "assumption": "El Gobierno no aporta pruebas de que el registro de 'lobbies' y las pulseras antimaltrato se ejecutaran antes del 31 de agosto de 2026.",
+        "answer": {
+          "state": "parcial",
+          "text": "La Comisión retiene 1.555 millones del último pago español; el Consejo aprueba la simplificación de envases y el 22º paquete de sanciones. Las fuentes citan elecciones generales previas al 30 de noviembre de 2026 y no informan de crisis de gobierno."
+        }
+      },
+      "lint": [
+        "politica: Hecho 2: 'se publica' dice el medio, no el contenido, regla R14"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Hoy",
+          "stance": "matiza",
+          "quote": "La Comisión Europea deja en suspenso 1.555 millones de euros del último desembolso de los fondos de recuperación Next Generation EU destinados a España. […] el Gobierno de Pedro Sánchez no cumplió satisfactoriamente siete de los compromisos adquiridos"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "matiza",
+          "quote": "ha suspendido el desembolso de 1.555 millones de euros del último pago de fondos Next Generation a España por los incumplimientos del Gobierno de Pedro Sánchez"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "La Comisión Europea ha suspendido el pago de 1.554,8 millones de euros de ese tramo, al considerar que el país no ha cumplido siete de los 148 objetivos pactados."
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la base (hecho 1) y las fuentes no contienen la cifra de 17.192 millones de subvenciones solicitadas; la fuente solo da 21.322 M entre subvenciones y préstamos y 825 M perdidos antes, de modo que ese total no se deduce de los hechos declarados.",
+        "verdict": "retirar",
+        "alternative": "España aún dispone de dos meses desde el 11 de diciembre para documentar el cumplimiento y la Comisión podría limitar el cierre a retenciones parciales, sin considerar perdida de forma definitiva la partida de 260 millones.",
+        "missing": "La resolución definitiva de la Comisión (principios de 2027) y el desglose oficial de subvenciones solicitadas del último pago; texto íntegro del reglamento de envases para el umbral de 1 tonelada."
+      },
+      "story": {
+        "title": "Gobierno tiene dos meses para acreditar compromisos pendientes, entre ellos registro de lobbies",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Fuentes Informadas, el programa Next Generation finalizó el 31 de agosto, y España ya no puede aprobar nuevas medidas para recuperar esos recursos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Fuentes Informadas",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYndTdmRYZER4S2k5aGdYSVBQN3ByODVWcHdpZHVnTkhxNkdrRmttcTc5VGU0M0VfYnZzYjFOTEcyd0JoWHZXSUdldVJZcDl4bThJX2JraExRS1NyREJ5TC1CcTYtNGJxQXhtaGFMYnZYSzZfcDRJdFFBNnFpZzdYSmEyVDUtdjY4a3p3R0FXZ2hMLXFwMGdpNzhXT3ZZMUlYcVR0SEtyVW03dG53bHU0bEJGTjk?oc=5",
+                  "text": "el programa Next Generation finalizó el 31 de agosto, por lo que España ya no puede aprobar nuevas medidas para recuperar esos recursos."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Fuentes Informadas, el Gobierno dispone de dos meses para presentar documentación que demuestre el cumplimiento de los compromisos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Fuentes Informadas",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYndTdmRYZER4S2k5aGdYSVBQN3ByODVWcHdpZHVnTkhxNkdrRmttcTc5VGU0M0VfYnZzYjFOTEcyd0JoWHZXSUdldVJZcDl4bThJX2JraExRS1NyREJ5TC1CcTYtNGJxQXhtaGFMYnZYSzZfcDRJdFFBNnFpZzdYSmEyVDUtdjY4a3p3R0FXZ2hMLXFwMGdpNzhXT3ZZMUlYcVR0SEtyVW03dG53bHU0bEJGTjk?oc=5",
+                  "text": "El Gobierno dispone de dos meses, desde el pasado 11 de diciembre, para presentar documentación que demuestre el cumplimiento de los compromisos."
+                }
+              ]
+            },
+            {
+              "text": "Entre los compromisos pendientes figura un registro público de ‘lobbies’, y Bruselas cuestiona también el objetivo de las pulseras antimaltrato.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Fuentes Informadas",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYndTdmRYZER4S2k5aGdYSVBQN3ByODVWcHdpZHVnTkhxNkdrRmttcTc5VGU0M0VfYnZzYjFOTEcyd0JoWHZXSUdldVJZcDl4bThJX2JraExRS1NyREJ5TC1CcTYtNGJxQXhtaGFMYnZYSzZfcDRJdFFBNnFpZzdYSmEyVDUtdjY4a3p3R0FXZ2hMLXFwMGdpNzhXT3ZZMUlYcVR0SEtyVW03dG53bHU0bEJGTjk?oc=5",
+                  "text": "Entre los compromisos pendientes figura la creación de un registro público de grupos de interés, conocidos como ‘lobbies’."
+                },
+                {
+                  "outlet": "Fuentes Informadas",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYndTdmRYZER4S2k5aGdYSVBQN3ByODVWcHdpZHVnTkhxNkdrRmttcTc5VGU0M0VfYnZzYjFOTEcyd0JoWHZXSUdldVJZcDl4bThJX2JraExRS1NyREJ5TC1CcTYtNGJxQXhtaGFMYnZYSzZfcDRJdFFBNnFpZzdYSmEyVDUtdjY4a3p3R0FXZ2hMLXFwMGdpNzhXT3ZZMUlYcVR0SEtyVW03dG53bHU0bEJGTjk?oc=5",
+                  "text": "Bruselas también cuestiona el cumplimiento del objetivo relacionado con la adquisición de pulseras antimaltrato."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las cifras proceden de Fuentes Informadas, y otros medios las recogen sin citar ningún documento oficial de la Comisión; ninguna fuente trata crisis de gobierno ni elecciones en Estados grandes.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que el pago sea a España y que sea de fondos de recuperación — Fuentes Informadas informa de que la Comisión Europea suspende 1.554,8 millones del último pago de fondos de recuperación a España por incumplir siete de 148 objetivos."
+        ]
+      },
+      "durations": {
+        "analyse": 478.7,
+        "bodies": 5.1,
+        "contrast": 15.7,
+        "gather": 0.2,
+        "narrate": 34.7,
+        "redteam": 67.8,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 393,
+      "picked": [
+        {
+          "title": "El PP acepta 23 enmiendas a los Presupuestos de Ayuso para 2027, 22 de la oposición y una propia",
+          "outlet": "Última Hora",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLW1XR0VtYjdMYU4tcEJaMHhCZlc5cEYzbGZfdldZemZaVU4yTERmXzBUY2o1NktmOC11MGhIQzdvZk1NOXRaQ3VoRXdEZHVwSWFMcEZuNGx2LUowYU5WQW1uRFdfTGVQQkl0d0lOa3ZrTE9sc1lGYThjeS1Zc2FKY2FFQmdQelhyajZ2ODV2XzhBeU90SzNBS2tSb2hkQXczMFJvcFRpdVkzSTVCbnZnb3BHLUxTTklaR0Fsd3N5clotdXhJU2g4T1BoNjFFQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Rave por la educación pública frente a la Asamblea de Madrid: \"Vamos a seguir con la huelga hasta que Zarzalejo se siente a negociar\"",
+          "outlet": "HuffPost España",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSHNNQ0FzN1BiM0x1NVcwejBDRkV0X3ZZUU5KUXNfTFVlOFhFc3N6NlRfU2V3Qi1BVHNhWV9MSm1INndrMVpNT0ZsaWJRUVcwYWpGRy04cHg1OC1najljRm10NUdZUUlZR1EzWWVwZjVGNVl4VmNQY0ZWNTlnX1lWOHNZdnkyMjhnNy1mR3A4VWg3aFhQQmFqS0NaRDFsZ25XbTNvOEpMOFpYUzA5LVhra1Y5b1BVdWs4YlJvRXJSLUhEa1UyQ1hDbmxZTHI1ZGVrVW5wazBhS3hiT2PSAe8BQVVfeXFMTWF0OUt5eGpDbzlLWXdiNG0ySEY4Z2RnMF9sRGxjSjRneGYwUXlxMjB2aGFZbTdMT1BpcEk2c0JqR1d0NHV1RUxpS0NWcXZoT0lRYWxiZUVVdzlpaDEtRFBiRDRWQ1NUVTBEcnRsNXdFYlVHWWNzM1dlbGpFOTZZT1BhTWN6V1JKRlZqbzNuZVJhZnFDOUlYRTY2cXdfM1hjV2hScGF4X25KVy0yM3c0blVqcnhsMk9uUWVmLTdGS0FRbnM3RDJaT2prekNHd2hqUG5xUlF1VGR4N3BIX1pDZmZTa2hIUk9VX3FLSFN1Mkk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ayuso anuncia una plataforma para reforzar los contenidos de la PAU por la huelga",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/local/madrid/20261218/11711628/ayuso-anuncia-plataforma-reforzar-contenidos-pau-huelga.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "El PP aprueba 23 enmiendas parciales a los presupuestos de la Comunidad para 2027",
+        "bluf": "El PP aprobó 23 enmiendas parciales en la Comisión de presupuestos de 2027, 22 de la oposición. Ayuso anunció una plataforma para reforzar la PAU. Rave mantiene la huelga hasta que Zarzalejo negocie.",
+        "facts": [
+          {
+            "text": "El Grupo Parlamentario Popular aprobó, según su comunicado, en el trámite de Comisión de los presupuestos de la Comunidad de Madrid para 2027 23 enmiendas parciales: 22 de la oposición y una propia. El PSOE informa de que el PP le aprobó 8, una de ellas de 40.000 euros; Vox otras seis y Más Madrid cinco.",
+            "quote": "El Grupo Parlamentario Popular ha aprobado en el trámite en Comisión de los Presupuestos de la Comunidad para 2027 un total de 23 enmiendas parciales, 22 de la oposición y una propia.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Rave, según HuffPost, dice ante la Asamblea de Madrid que seguirán con la huelga en la educación pública hasta que Mercedes Zarzalejo, consejera de Educación de la Comunidad de Madrid, se siente a negociar. La fuente no da su cargo ni fecha.",
+            "quote": "Rave por la educación pública frente a la Asamblea de Madrid: \"Vamos a seguir con la huelga hasta que Zarzalejo se siente a negociar\"",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, anunció el 17 de diciembre de 2026 en una entrevista en Cuatro la puesta en marcha la semana siguiente de una plataforma con podcasts, vídeos y exámenes para reforzar la PAU, y dijo que se pregunta en qué condiciones se examinarán en mayo los alumnos afectados por la huelga.",
+            "quote": "La presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, ha anunciado este jueves la puesta en marcha de una plataforma para reforzar los contenidos de la PAU",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Consejería de Educación no sienta a negociar con los sindicatos antes de las pruebas de la PAU de mayo de 2027 y responde a la huelga con medidas para el alumnado, mientras la movilización continúa.",
+        "term": "probable",
+        "assumption": "Los sindicatos mantienen la huelga y la Consejería de Educación no abre una mesa negociadora propia en enero."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Demócrata",
+          "stance": "reproduce",
+          "quote": "El PP aprueba 23 enmiendas a los Presupuestos de Ayuso para 2027, 22 de la oposición"
+        },
+        {
+          "fact": 1,
+          "outlet": "Gacetín Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Economista",
+          "stance": "reproduce",
+          "quote": "El PP aprueba 23 enmiendas a los Presupuestos de Ayuso para 2027"
+        },
+        {
+          "fact": 1,
+          "outlet": "Madridiario",
+          "stance": "matiza",
+          "quote": "Ayuso incorpora una veintena de enmiendas de la oposición a sus Presupuestos para 2027"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "infoLibre",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "reproduce",
+          "quote": "Ayuso anuncia una plataforma para reforzar los contenidos de la PAU por la huelga"
+        },
+        {
+          "fact": 3,
+          "outlet": "laSexta",
+          "stance": "matiza",
+          "quote": "Ayuso se ensaña con los profesores en huelga y critica que dejan \"tirados\" a los alumnos de la PAU"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 data el anuncio de Ayuso el '17 de diciembre de 2026'; la fuente solo dice 'este jueves' en una entrevista en Cuatro, sin fecha ni año. El resto (23 enmiendas, 22 de la oposición, plataforma PAU, huelga hasta que Zarzalejo negocie) sí consta en las fuentes.",
+        "verdict": "mantener",
+        "alternative": "La Consejería podría abrir tras las vacaciones una mesa negociadora para desbloquear la huelga, y el propio PP ya muestra disposición transaccional en el trámite de presupuestos, lo que ablandaría su posición antes de mayo.",
+        "missing": "Falta la versión de la Consejería de Educación sobre una posible mesa y confirmación de la fecha del anuncio de Ayuso; el hecho 2 va sin contraste."
+      },
+      "story": {
+        "title": "Ayuso anuncia plataforma para la PAU; el PP aprueba 23 enmiendas parciales",
+        "paragraphs": [
+          [
+            {
+              "text": "La Vanguardia informa de que Ayuso anunció una plataforma para reforzar la PAU con podcasts, vídeos y exámenes.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/local/madrid/20261218/11711628/ayuso-anuncia-plataforma-reforzar-contenidos-pau-huelga.html",
+                  "text": "Vamos a sacar una plataforma la semana que viene para reforzar por podcast, con exámenes, con vídeos"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Última Hora informa de que el Grupo Parlamentario Popular ha aprobado en Comisión 23 enmiendas parciales a los presupuestos de 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Última Hora",
+                  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLW1XR0VtYjdMYU4tcEJaMHhCZlc5cEYzbGZfdldZemZaVU4yTERmXzBUY2o1NktmOC11MGhIQzdvZk1NOXRaQ3VoRXdEZHVwSWFMcEZuNGx2LUowYU5WQW1uRFdfTGVQQkl0d0lOa3ZrTE9sc1lGYThjeS1Zc2FKY2FFQmdQelhyajZ2ODV2XzhBeU90SzNBS2tSb2hkQXczMFJvcFRpdVkzSTVCbnZnb3BHLUxTTklaR0Fsd3N5clotdXhJU2g4T1BoNjFFQQ?oc=5",
+                  "text": "ha aprobado en el trámite en Comisión de los Presupuestos de la Comunidad para 2027 un total de 23 enmiendas parciales"
+                },
+                {
+                  "outlet": "Última Hora",
+                  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLW1XR0VtYjdMYU4tcEJaMHhCZlc5cEYzbGZfdldZemZaVU4yTERmXzBUY2o1NktmOC11MGhIQzdvZk1NOXRaQ3VoRXdEZHVwSWFMcEZuNGx2LUowYU5WQW1uRFdfTGVQQkl0d0lOa3ZrTE9sc1lGYThjeS1Zc2FKY2FFQmdQelhyajZ2ODV2XzhBeU90SzNBS2tSb2hkQXczMFJvcFRpdVkzSTVCbnZnb3BHLUxTTklaR0Fsd3N5clotdXhJU2g4T1BoNjFFQQ?oc=5",
+                  "text": "22 de la oposición y una propia"
+                }
+              ]
+            },
+            {
+              "text": "Según Última Hora, Más Madrid ha recibido el sí del PP para cinco enmiendas que no mueven fondos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Última Hora",
+                  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLW1XR0VtYjdMYU4tcEJaMHhCZlc5cEYzbGZfdldZemZaVU4yTERmXzBUY2o1NktmOC11MGhIQzdvZk1NOXRaQ3VoRXdEZHVwSWFMcEZuNGx2LUowYU5WQW1uRFdfTGVQQkl0d0lOa3ZrTE9sc1lGYThjeS1Zc2FKY2FFQmdQelhyajZ2ODV2XzhBeU90SzNBS2tSb2hkQXczMFJvcFRpdVkzSTVCbnZnb3BHLUxTTklaR0Fsd3N5clotdXhJU2g4T1BoNjFFQQ?oc=5",
+                  "text": "ha recibido el 'sí' del PP para cinco enmiendas que no mueven fondos"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que la Consejería no siente a negociar con los sindicatos y responda con medidas para el alumnado, antes del 31 de mayo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que los sindicatos mantienen la huelga y que la Consejería no abre una mesa negociadora propia en enero.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Lo que está en juego: si los presupuestos de 2027 salen adelante con apoyos parciales de la oposición y cómo afecta la huelga escolar al curso y a la PAU de mayo.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según La Vanguardia, Ayuso se pregunta en qué condiciones se examinarán en mayo los alumnos afectados por la huelga.",
+          "las citas no lo dicen: Que la cifra de 40.000 corresponda a una de las 8 enmiendas y su unidad (euros). — El PSOE informa de que el PP le ha aprobado 8 enmiendas, una de ellas por un montante de 40.000.",
+          "las citas no lo dicen: Que Rave lo dijera ante la Asamblea; la cita solo menciona la Asamblea en el titular. — HuffPost informa de que Rave dice ante la Asamblea de Madrid que seguirán con la huelga hasta que Zarzalejo se siente a negociar."
+        ]
+      },
+      "durations": {
+        "analyse": 63.2,
+        "bodies": 1,
+        "contrast": 77.7,
+        "gather": 0.1,
+        "narrate": 48.7,
+        "redteam": 83.7,
+        "triage": 3.6
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 47,
+      "picked": [
+        {
+          "title": "b13448",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+          "letter": "A"
+        },
+        {
+          "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+          "letter": "A"
+        },
+        {
+          "title": "b13446: app: llama serve now uses service mode (#34350)",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+          "letter": "A"
+        },
+        {
+          "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+          "letter": "A"
+        },
+        {
+          "title": "b13437",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp comparte prefijos entre ranuras y pasa llama serve a modo servicio",
+        "bluf": "llama.cpp b13445-b13448, del 17 y 18 de diciembre de 2026, comparte prefijo de prompt entre ranuras con 256 tokens de ganancia mínima y pasa llama serve a modo servicio. Ninguna menciona Vulkan ni gfx1151.",
+        "facts": [
+          {
+            "text": "La versión llama.cpp b13445, publicada el 17 de diciembre de 2026, permite compartir prefijo de prompt entre ranuras del servidor y reutilizar puntos de control de las ranuras pasadas del prefijo común; exige una ganancia de 256 tokens para activarlo. La fuente no da cifra de velocidad ni menciona Vulkan.",
+            "quote": "server : allow shared-prefix prompt across slots […] server : require a gain of 256 tokens for prompt sharing",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La versión llama.cpp b13448, etiquetada el 18 de diciembre de 2026, añade soporte de MTP integrado para NemoChonk (#35052). La release lista dos activos, Source code (zip) y Source code (tar.gz). La fuente no informa de binarios Vulkan ni de gfx1151.",
+            "quote": "model : support built-in MTP for NemoChonk ( #35052 )",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La versión llama.cpp b13446, publicada el 17 de diciembre de 2026, pasa llama serve a modo servicio: el servicio sigue corriendo tras cerrarse su último llama serve y se detiene con llama service stop; el modelo se descarga cuando su último terminal se va. La fuente no da cifra de velocidad.",
+            "quote": "app: llama serve now uses service mode […] server: keep the service after its last llama serve",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La versión llama.cpp b13447, publicada el 17 de diciembre de 2026, rechaza al cargar un GGUF de qwen4exp con metadatos PLE cuyos rangos de cabezales se solapan: los enteros redondeados en la conversión, por ejemplo en bf16, hacían que los cabezales leyeran filas de otros.",
+            "quote": "A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Los cambios de llama.cpp del 17 y 18 de diciembre de 2026 no tocan kernels de Vulkan ni de ROCm: en un Strix Halo gfx1151 se notan en la gestión del servidor, con prefijos compartidos entre ranuras y el modelo retenido por el servicio, no en tokens por segundo.",
+        "term": "probable",
+        "assumption": "Que los commits listados en b13445, b13446, b13447 y b13448 no incluyan cambios en kernels de Vulkan ni de gfx1151; la fuente no los menciona."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 3 afirma que el servicio 'se detiene con llama service stop' y sigue tras cerrarse el último llama serve, pero la fuente solo cita 'llama service start' y dice que el iniciado por llama serve se detiene cuando ningún terminal retiene un modelo; además no fecha el b13445.",
+        "unsupported": "Falla (b): los hechos 1 y 3 solo describen cambios del servidor y no dicen nada de kernels, ROCm ni Strix Halo gfx1151; la exclusión se apoya en el silencio de las notas, no en la base citada.",
+        "verdict": "retirar",
+        "alternative": "Las notas de release resumen solo parte de los commits del rango, y los kernels de Vulkan/ROCm o el ajuste de filas KV de b13445 podrían sí cambiar el rendimiento en gfx1151 sin aparecer en esos mensajes.",
+        "missing": "Faltan los diffs completos del rango b13445-b13448, la ayuda de 'llama service stop' y cualquier benchmark en Strix Halo gfx1151."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna fuente informa de cambios de velocidad ni de soporte para gfx1151 o Vulkan; los hechos disponibles tratan de caché de prefijos, modo servicio y validación de metadatos, y no responden a la pregunta."
+      },
+      "durations": {
+        "analyse": 106.2,
+        "bodies": 6.7,
+        "contrast": 0.9,
+        "gather": 0.1,
+        "narrate": 5.6,
+        "redteam": 87.8,
+        "triage": 4.6
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 94,
+      "picked": [
+        {
+          "title": "Henko levanta 300 millones con su tercer fondo",
+          "outlet": "Expansión",
+          "url": "https://www.expansion.com/empresas/2026/12/18/henko-levanta-300-millones-tercer-fondo.html",
+          "letter": "B"
+        },
+        {
+          "title": "Nace Santalucía Ventures con 30 millones de euros para invertir en startups que transformen la protección de las familias",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/venture-capital/nace-santalucia-ventures-con-30-millones-de-euros-para-invertir-en-startups-que-transformen-la-proteccion-de-las-familias/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Santalucía Ventures nace con 30 millones para unas 20 startups de España y Europa",
+        "bluf": "Santalucía lanzó el 17 de diciembre Santalucía Ventures: 30 millones, unos 20 proyectos de España y Europa. Henko cerró el 18 su tercer fondo con 300 millones para pymes ibéricas. Ninguna fuente nombra Madrid.",
+        "facts": [
+          {
+            "text": "El 18 de diciembre de 2026, Expansión informa de que Henko Partners cerró su tercer fondo, Henko Capital Partners III, con compromisos de 300 millones de euros, un 71% más que el anterior. Comprará pymes de España y Portugal con ebitda de 2 a 10 millones, en cuatro áreas entre ellas tecnología e IA. La fuente no informa de Madrid.",
+            "quote": "Henko Partners ha logrado compromisos por importe de 300 millones de euros en el primer y único cierre de su tercer fondo de capital riesgo.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 17 de diciembre de 2026, El Referente informa del lanzamiento de Santalucía Ventures: 30 millones de euros y una cartera prevista de unas 20 startups de España y Europa. Ángel Uzquiza, director de Innovación Corporativa de Santalucía, dice que el vehículo incluye una línea de Venture Building. La fuente no informa de su sede.",
+            "quote": "El vehículo prevé construir una cartera de alrededor de 20 startups de España y Europa, tanto en fases iniciales como en etapas de crecimiento.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Ninguna de las dos operaciones es una ronda de una startup de Madrid: el capital nuevo de Henko y de Santalucía se desplegará en compañías ibéricas y europeas y la primera inversión de Santalucía Ventures se anunciará en 2027.",
+        "term": "probable",
+        "assumption": "Santalucía Ventures ejecuta el plan anunciado de invertir sus 30 millones y comunica sus operaciones con nombre y sede de la participada."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Referente",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Razón",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "unsupported": "El juicio añade que la primera inversión de Santalucía Ventures 'se anunciará en 2027' y da por hecho que el capital 'se desplegará' en esas geografías: los hechos 1 y 2 (y las fuentes) no contienen ningún calendario ni compromiso de despliegue, solo un plan anunciado.",
+        "verdict": "retirar",
+        "alternative": "Que Santalucía Ventures acabe invirtiendo precisamente en startups con sede en Madrid (la propia aseguradora es española y su programa Santalucía Impulsa ya incubó 40 startups) y que las primeras operaciones se comuniquen antes de lo que el juicio supone.",
+        "missing": "Falta la nota íntegra de El Referente o la comunicación de Santalucía con sede y calendario de inversiones, y la nota completa de Expansión sobre Henko; además falta una fuente de segunda línea (izquierda)."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna fuente informa de rondas, adquisiciones o cierres de startups de Madrid: el cierre de Henko Capital Partners III y el lanzamiento de Santalucía Ventures no dan sede en Madrid, y el resto de fuentes trata otros temas."
+      },
+      "durations": {
+        "analyse": 99.5,
+        "bodies": 0.3,
+        "contrast": 8.8,
+        "gather": 0.1,
+        "narrate": 5.1,
+        "redteam": 28.3,
+        "triage": 3.3
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S2",
+      "pool": 94,
+      "picked": [
+        {
+          "title": "EIT Food Accelerator Network destinará 600.000 euros a la validación tecnológica de 18 empresas emergentes agroalimentarias",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "EIT Food concede 600.000 euros a 18 startups agroalimentarias europeas",
+        "bluf": "EIT Food concedió 600.000 euros en validación tecnológica a 18 startups agroalimentarias europeas, 20.000, 30.000 o 50.000 euros cada una, con proyectos previstos en 2027.",
+        "facts": [
+          {
+            "text": "EIT Food, red con apoyo del Instituto Europeo de Innovación y Tecnología de la Unión Europea, anunció la concesión de 600.000 euros a 18 startups agroalimentarias europeas seleccionadas en la edición 2026 de su Accelerator Network. Tres empresas de cada uno de sus seis centros recibirán 50.000, 30.000 o 20.000 euros y ejecutarán los proyectos en 2027.",
+            "quote": "EIT Food ha anunciado la concesión de 600.000 euros en ayudas a la validación tecnológica a 18 prometedoras empresas emergentes europeas del sector agroalimentario, para que puedan dar un paso más hacia la comercialización de sus soluciones innovadoras.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El EIT Food ejecutará en 2027 los proyectos de validación de las 18 startups seleccionadas y mantendrá esa vía de ayuda para candidaturas posteriores, mientras ENISA, CDTI, Neotec y los órganos de la Comunidad y el Ayuntamiento de Madrid no anuncian convocatorias nuevas ni cambios en la Ley de Startups o el régimen de visados.",
+        "term": "probable",
+        "assumption": "que las 18 empresas mantienen sus proyectos de validación y que cualquier convocatoria de ENISA, CDTI o Neotec llega a esta fuente.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sin información de ENISA, CDTI, Neotec ni de cambios en la Ley de Startups o el régimen de visados. El EIT Food, programa europeo, concede 600.000 euros a 18 startups agroalimentarias para validación tecnológica, 20.000, 30.000 o 50.000 euros cada una, ejecución en 2027."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "La Razón",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la base (hecho 1) solo versa sobre EIT Food y no contiene nada sobre ENISA, CDTI, Neotec ni sobre la Comunidad y el Ayuntamiento de Madrid; además convierte su silencio en un \"no anuncian nada\".",
+        "verdict": "retirar",
+        "alternative": "La inexistencia de nuevas convocatorias puede reflejar solo el alcance limitado de la fuente consultada (un único medio centrado en EIT Food), no la ausencia real de ayudas; y EIT Food podría cambiar el importe o el formato del apoyo en próximas ediciones.",
+        "missing": "Fuentes sobre ENISA, CDTI, Neotec y el ámbito de la Comunidad y el Ayuntamiento de Madrid (y sobre la Ley de Startups) para contrastar la segunda parte del juicio."
+      },
+      "story": {
+        "title": "EIT Food concede 600.000 euros a 18 startups agroalimentarias europeas para validación tecnológica",
+        "paragraphs": [
+          [
+            {
+              "text": "Según El Referente, EIT Food anuncia la concesión de 600.000 euros en ayudas a 18 startups agroalimentarias europeas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
+                  "text": "EIT Food ha anunciado la concesión de 600.000 euros en ayudas a la validación tecnológica a 18 prometedoras empresas emergentes europeas del sector agroalimentario"
+                }
+              ]
+            },
+            {
+              "text": "Cada empresa recibirá entre 20.000 y 50.000 euros para un proyecto de validación tecnológica que se ejecutará en 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
+                  "text": "Tres empresas de cada centro recibirán, cada una, una ayuda de 50.000 euros, 30.000 euros o 20.000 euros para llevar a cabo un proyecto concreto de validación tecnológica."
+                },
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
+                  "text": "probar y validar sus tecnologías en condiciones reales a lo largo de 2027"
+                }
+              ]
+            },
+            {
+              "text": "Las ayudas se concedieron entre 65 proyectos de validación tecnológica presentados por empresas emergentes.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/eit-food-accelerator-network-destinara-600-000-euros-a-la-validacion-tecnologica-de-18-empresas-emergentes-agroalimentarias/",
+                  "text": "Las beneficiarias fueron elegidas entre 65 proyectos de validación tecnológica presentados por empresas emergentes"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La base es una sola fuente, sin documento oficial; no hay convocatorias de ENISA, CDTI, Neotec ni de Madrid, y la ayuda es europea y sectorial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — EIT Food cuenta con el apoyo del Instituto Europeo de Innovación y Tecnología, organismo de la Unión Europea."
+        ]
+      },
+      "durations": {
+        "analyse": 79.1,
+        "bodies": 0.3,
+        "contrast": 0.8,
+        "gather": 0.1,
+        "narrate": 25.7,
+        "redteam": 21.9,
+        "triage": 4.8
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 94,
+      "picked": [
+        {
+          "title": "Jaén activa el Expert Hub de Inclusión con el reto de convertirse en una provincia referente",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU3JMdDVVN05vZ2k3bWstb3hpdXdKOTNYa2Nnb09BVWY3RG5nMkRJM1BYRDFNeWhiRjlpZjFwOXdlQzdkUUNTcUJNZFhTSlA3QURFRkZWRk5YT3NJcFpVZ0tQVVlzeTJYNXVPYndxT3VxcVZXaGRKTVBadG91OGNON091YksxVFFjUHZ3MDNHbTJmQzBkeDB1QmpPRnFYZDJ5LXF2dW53T09WRHMwZm1sT2lmOFPSAboBQVVfeXFMTmsyMTI2bldrak1NU0I1a0Z5NDlocUpRVUVGUEVwTFlGVnh3Y3JFWm93NllRcEtsYmhEclVXSU9PZ3kySGU0cHlKemY1X2pQLXU1UmJjSG1TSHF5d1N2ZEs2ZlVWTjNzRWpHNUJsVFVqcmJvNHdkZzJfVFVFa0Z3VWYwdXNnQ0psNDBXTVNnRVRtN1FLbEZScnYyLXAxUms2WUt2WUhXWkpLTWFzcEY0Z1RqcERWMk0wLUxR?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "ABC informa de que Jaén activa el Expert Hub de Inclusión",
+        "bluf": "ABC informa el 17 de diciembre de 2026 de que Jaén activa el Expert Hub de Inclusión, con el reto de ser provincia referente. La fuente no da fecha, programa ni convocatorias. Ninguna fuente informa de cierres.",
+        "facts": [
+          {
+            "text": "El diario ABC informa el 17 de diciembre de 2026 de que Jaén activa el Expert Hub de Inclusión, con el reto de convertirse en provincia referente. La fuente no informa de la fecha de apertura, del tipo de programa, de convocatorias ni de número de plazas.",
+            "quote": "Jaén activa el Expert Hub de Inclusión con el reto de convertirse en una provincia referente",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Expert Hub de Inclusión de Jaén funcionará como espacio de servicios y no abrirá una convocatoria pública de proyectos antes del 31 de marzo de 2027.",
+        "term": "tan probable como no",
+        "assumption": "Que el Expert Hub de Inclusión de Jaén sea un espacio de asesoramiento y no un programa con convocatoria de startups."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "(b) falla: la base solo dice que la fuente calla sobre el tipo de programa y las convocatorias; de ese silencio no se sigue que el hub funcione como espacio de servicios ni que no abra una convocatoria pública.",
+        "verdict": "retirar",
+        "alternative": "La ausencia de detalles puede deberse a que la pieza de ABC disponible es un titular breve, no a que el hub carezca de convocatorias o sea un mero espacio de asesoramiento.",
+        "missing": "El texto completo de la nota de ABC y la nota oficial del organismo que activa el Expert Hub (tipo de programa, convocatorias, plazos)."
+      },
+      "story": {
+        "title": "Jaén activa el Expert Hub de Inclusión para ser provincia referente",
+        "paragraphs": [
+          [
+            {
+              "text": "ABC informa de que Jaén activa el Expert Hub de Inclusión, con el reto de convertirse en provincia referente.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU3JMdDVVN05vZ2k3bWstb3hpdXdKOTNYa2Nnb09BVWY3RG5nMkRJM1BYRDFNeWhiRjlpZjFwOXdlQzdkUUNTcUJNZFhTSlA3QURFRkZWRk5YT3NJcFpVZ0tQVVlzeTJYNXVPYndxT3VxcVZXaGRKTVBadG91OGNON091YksxVFFjUHZ3MDNHbTJmQzBkeDB1QmpPRnFYZDJ5LXF2dW53T09WRHMwZm1sT2lmOFPSAboBQVVfeXFMTmsyMTI2bldrak1NU0I1a0Z5NDlocUpRVUVGUEVwTFlGVnh3Y3JFWm93NllRcEtsYmhEclVXSU9PZ3kySGU0cHlKemY1X2pQLXU1UmJjSG1TSHF5d1N2ZEs2ZlVWTjNzRWpHNUJsVFVqcmJvNHdkZzJfVFVFa0Z3VWYwdXNnQ0psNDBXTVNnRVRtN1FLbEZScnYyLXAxUms2WUt2WUhXWkpLTWFzcEY0Z1RqcERWMk0wLUxR?oc=5",
+                  "text": "Jaén activa el Expert Hub de Inclusión con el reto de convertirse en una provincia referente"
+                }
+              ]
+            },
+            {
+              "text": "Es una única fuente, sin documento oficial ni confirmación de otro medio, y no informa de fecha de apertura, tipo de programa ni convocatoria o plazas.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 34.1,
+        "bodies": 0.4,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 12.4,
+        "redteam": 29.7,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 35,
+      "picked": [
+        {
+          "title": "Planes este fin de semana en Madrid: de un mercado artesanal en Recoletos al universo freudiano de Dalí",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREY2MklnQkFWODFrTDlmSS1tOU91d1VsTXp4MjAwRFFUeUpHR2VYSU9VSV9KdVdHeWhWbk5EZS0yQzdkS0x4dUZIaGF1b1ZJUi1oeDg4VlZwZWRYZWRBZU9URVNiVVQ4RzVhZTdoQUNrYTRPQUt0MmVxZW9MYnpvZHlYcmFkRjFOaVFPa1VQd3NuX3JYTF91S2duUFYyTTQzaEZmaHp6T0VGU0hT0gGyAUFVX3lxTE9NOXJhbEU4aTRnMjlKLXNPNGlzZ0hScjR2bmxack93RHpwQTh6SlFjNHBVcXpIdUpyUmhqc3EwWlRncTI2bWlyUGJNOTdvVkNENW4zNHdVQkVad1FrRmQ0VUc3OWRoSldGUVJjdS1jVnNqM25FZml3SFBPcGVKUDJOUi1qdm14bWRZRFBILWJtemVmYmpfZWduT1JJTzhvQVppTVFOLUVydmxNZmVTalVaekE?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid festeja los 100 años de la Generación del 27 con arte, exposiciones y cine",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWYzMkxZRGdVbG5sVWszNzhodEsyLXIwZGdhTEVJZW9PSGl4TENiR2ZqWjd2VUFQSlpLenRrQ1B0LXREUW9mU3BFZE05UjBycWZ0SC13QW5scC1XdjN2SVdvS0JFMzlFeE03NGJtWk1JaThST1lNZFZkekJDU3g2UTFXYlljRXJnNmVjWHJnSGpra3VQX3BONFljNkRXUUd1Qmw0WndYOXVhMGFEa3BTRHpmQ0VXLVlZZWtrdmtwRGhJTHpJcGE00gHbAUFVX3lxTE5YajlBeDNTMkJWQm5rUTVtX1lDVWx2clR3YTVFa3dERXMwSXB3LWk5NUFFWU5fS05FVndFemxmVGQwUUJzaFhQTjJ4S0V1eV81cE1xVEtPNW5maENDY1F0bTdsbDFPNzl1My1DdXlzdnV1WDJ6Ny1NODUwZXpXTnk3VnRqNWFteVhaa05MYXRzN3VXMmhPSUNrYXBOMC1kX0JEbUtuR1RyWW4zOXZhdldHWThrNFNFdzNDeWFBbXNKX2szZHlQc0I0YmhiRWlvZnpyalpnNzR3M3RnQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Madrid celebra la Navidad con música y artes escénicas por toda la ciudad",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNWjZNa01RbTZCM1BpTVFjNnF4eEVOVk16d2Vhb2hTODc3NVZpQ2ZiWjlrbWlfUUtWbWs2VE9xR2JLRU1ud2VjLTZyYmswOVBqU0czZUN3TDJzUkVKRXJGT0tkdWdkT1ZGM1E0cE5hNUNub01iUEp2Z0l4aV92TUplcFZvVmtySkZMWlo4azRDRVREaUFENmViT2g4STFXUE9YZS0tZHBMR3JieUlibThNcUppMkg0U3A5R3docmNmVVhzODh3T29TS3pDa3QtMFpzTjJiRjV5Q0JoVW5FWW1FOU1LbXpkRmFZcGdCdGVUYmlJY3BJNm5CNDVqTFZIMGs1SFMxdGpRWWp5cFJXN3Fzelh5Q2NWUHh4d2daQVExZG9sVDlMQXQtSjJtRzBwN01SNXIzeDdVMmV0QmFDa3B0Q3B0NFpkRTdmUFVpbjgwM0YtZDJsblJRVlBVN2ZqY0JWZTFLVG9PSVc2cFVFVjFxRTFjclZ4aW9KT0Z0aFFvbUF3aHZT?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Latinoamérica Colecciona",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNNmx4bG5ENEJNOGxvc2VnTlU0cVJESG5RREdFWGhDa2YxMTY3THZJVExVcV90THlqSllnX3RCVVdGeG9GaXp3eUk5R1l0RDM2ZDJVZnZQZklIZldKenhIenVOYU5zVWxlTF84Y2UwemlzZlA4NUR6RDNjYUZjRWdwdllPeUxMbV9WVlNhdW9PZmNHRTBaQ0RUbjNwTXFfVF9jcTVtaEY4U1VNRjUwSWJpOGp5REpXMVJBdllfVWFqWHVabWNWNUlWVWEzdnBuekVXcU51UjZqM2pPSmQ4Z1FhMTZCekRqdHBNNWR0OWFKWVlZUkp5SlRqd0FsblFkcUJoalI3bDZWQWRuRHRjNC1LVkVwLXZGd0FqdGU2SEpQYkhtTTF4U3pwOUw1TEZmV1U0TXVTS1F2cWo2TXdjYTlpbjJ5dkd2TTBEUkU0VlRia2dJVG4wcFp5VFkwOEhsTDZ6VXFRZQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Monir Shahroudy Farmanfarmaian",
+          "outlet": "Madrid City Tourism",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQmZtdFB5QWpBNzhFZ0Z3Z25TMzRmWkNUZm5pUGxtb0xDRmk0ellCemJobWZsR2s3UXNuWUptMUs1SFVOdjNuN25wMHlKSE8xZW9IaWhsWE5ITVhqRmc4Ylo5ZVdtUUdiRG1mTk5DNldJbGgwd1VmOGVQMjBENXo2QTAxU3dZb3U0ZDdPLU9mTVNGZUE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Lucas Muñoz Muñoz. Materia circular",
+          "outlet": "Madrid City Tourism",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQemxmM3huSUd2U3JYU1RuUHBmN05kWlUzUnlOWGtkTXZFNlRteVN3LTlXazVnNUpsNXVaYVpENUZ5LS1oX3lyZmptZUF0THV5NHZCMnh6OHlPZjdTRDBoT3BjdEtnMVNBQ0VwMjVIVnA3Z3o5SmU1eXlxVDdfY0tESlpVNlQyTWIzMEtTUk1mYWhKUGZIcVJjZWdOVmFCNnNXcUgzV0VDbjlIS2NhWnFlTA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Todos los conciertos y la música para disfrutar esta Navidad en Madrid",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rT0YxRnJaWWsyQkZzcUhlYWdLM2FybzE1NUFuNHU3alRvVU5fV2R4dWdaNmJ5VDFuX3dOZDZBZjlyQVE5RVNMSzVhWkxqbUh3TlJYOF9WUlBGY2I3UVVOOHBheFByVXZzNkN3N1gzdGtXYURleTc3V29NTko?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Más de 33.000 personas han visitado ya «El deber de lo nuevo», la exposición en la que dialogan fondos de Afundación y del Museo de Arte Contemporáneo de Madrid - Afundación - Obra Social ABANCA - Afundación",
+          "outlet": "Afundación - Obra Social ABANCA",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPZ1dyVzFXVVZaS1NGTDZlLTBfWlVhQnF5ME9sZzI5Y3lMbEw1Z3hLSWZzV3ZvM3RVZDRaYkdVeTRYYUhkSkZRc1JSbWhGWlRGd0Ftb2ZTaVRqSDU5ODB2dDVwb1BVS3VjM201YVRhR0YtdUU2SEFkMjk1NThqLXpXQWx0aFlzbmUtWFcyUGZyS1EyR1FkRzM4Tk1yV1E4cThZd2VqTmdRMTFzS0wyZ0lDYUdRck93M0VwQVpuS3JPSm1TNmNlVE5xYTA2YmQ1UFhxcng4MHdadUZFeTFGalB6cENaZkFHRE0tVkNsRHR4ODROYXhIc3l6MDY2bHRLY2ZRWnFSdS1WQUxVajltVmZTZmkwMFFMRzlDT2dTdmVScXJDaF9HYThFMzZ3VmI?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "3 planes para elegir, hasta el 18 dic 2026",
+        "facts": [
+          {
+            "text": "«Tontxu en Café Libertad 8 (Lavapiés)» en Café Libertad 8 (Centro), el 18 dic 2026, precio no indicado: Concierto de canción de autor con Tontxu en la sala vecinal Café Libertad 8.",
+            "quote": "TONTXU Fri 18 Dec 2026, 21:00 - Café Libertad 8 , Madrid",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Bodas de Sangre en el Ateneo de Madrid» en Ateneo de Madrid (Centro), el 18 dic 2026, precio no indicado: Concierto-espectáculo musical en el histórico Ateneo de Madrid (Sección del Prado).",
+            "quote": "BODAS DE SANGRE en Ateneo Madrid Fri 18 Dec 2026, 20:00 - Ateneo de Madrid",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Mastretta en Berlin Cafe (Cava Baja)» en Berlin Cafe (Centro), el 18 dic 2026, precio no indicado: Concierto en directo en una de las salas de música pequeñas más clásicas del Centro.",
+            "quote": "MASTRETTA Fri 18 Dec 2026, 20:00 - Berlin Cafe , Madrid",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 65.2,
+        "triage": 4.1
+      }
+    }
+  ]
+}

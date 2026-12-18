@@ -1,0 +1,51 @@
+{
+  "domain": "lanuevacronica.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe La Nueva Crónica como un periódico de información general publicado en León, España, con versiones en papel y digital. El aviso legal (E3) identifica a ALNUAR 2000, S.L. como responsable del sitio web, lo que confirma propietario y redacción. Los verificadores no señalan al medio (E5), aunque la ausencia de resultados no prueba fiabilidad por sí sola. La combinación de descripción externa en Wikipedia y propietario identificado cumple los criterios para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lanuevacronica.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-10-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lanuevacronica.com/",
+      "own": true,
+      "text": "título: La Nueva Crónica - Noticias de León, toda la información al instante; og:site_name: La Nueva Crónica; descripción: Noticias de León y provincia. Toda la información de actualidad, sucesos, política, deportes, cultura y Bierzo. Diario digital La Nueva Crónica."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lanuevacronica.com/aviso-legal.html",
+      "own": true,
+      "text": "La Nueva Crónica Actualidad Economía Educación Sanidad Alfoz San Andrés Villaquilambre Comarcas Campo Bierzo Ponferrada Bierzo Alto Bierzo Oeste Ciuden La Encina Sucesos Culturas Música Libros Exposiciones Artes escénicas Cine Agenda La ruta de la semana El restaurante de la semana Las recetas de Marcelo Ramón Especiales Deportes Cultural Ponferradina Ademar Baloncesto Lucha leonesa Polideportivo León club a club Opinión Extras La Cataplasma Los personajes de Ful A la contra Registro Iniciar sesión Buscar 1300\"\u003e 1300\"\u003e Aviso legal LEY DE LOS SERVICIOS DE LA SOCIEDAD DE LA INFORMACIÓN (LSSI) ALNUAR 2000, S.L., responsable del sitio web, en adelante RESPONSABLE, pone a disposición de los usuarios el presente documento, con el que pretende dar cumplimiento a las obligaciones dispuestas en la…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Nueva_Cr%C3%B3nica",
+      "own": false,
+      "text": "La Nueva Crónica. periódico publicado en León, España. La Nueva Crónica es un periódico de información general publicado en León (España). Tiene versiones tanto en papel como electrónica."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lanuevacronica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Convocan una protesta en León en solidaridad con los profesores en huelga de Madrid | Convocan una protesta en León en solidaridad con los profesores en huelga de Madrid"
+    }
+  ],
+  "failures": []
+}

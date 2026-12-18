@@ -1,0 +1,18 @@
+domain: madridesteatro.com
+name: 'Madrid Es Teatro'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'I.S.M.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (I.S.M.) pero sin redacción ni equipo periodístico conocido.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que avalen la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/madridesteatro.com' }
+  - { label: 'Página principal', url: 'https://madridesteatro.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://madridesteatro.com/aviso-legales/' }
+vettedAt: 2026-12-18
+vettedBy: modelo

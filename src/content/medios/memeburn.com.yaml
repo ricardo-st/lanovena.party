@@ -1,0 +1,21 @@
+domain: memeburn.com
+name: 'Memeburn'
+status: revisar
+kind: digital
+country: ZA
+language: en
+owner: 'Burn Media / Matthew Buckland'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como sitio web digital desde 2010, fundador Matthew Buckland, pero no lo clasifican explícitamente como periódico ni agencia.'
+  - 'El aviso legal muestra múltiples referidos de exchanges cripto y contenido tipo SEO; el titular analizado es un glossary genérico, lo que sugiere posible granja de contenidos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/memeburn.com' }
+  - { label: 'Página principal', url: 'https://memeburn.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://memeburn.com/about/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Memeburn' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q17068851' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22memeburn.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

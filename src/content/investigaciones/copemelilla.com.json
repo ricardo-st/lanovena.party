@@ -1,0 +1,39 @@
+{
+  "domain": "copemelilla.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como 'Cope Melilla – 98.4 FM' (E2), lo que corresponde a una emisora local de la Cadena COPERA/Cadena SER, grupo mediático español de referencia ampliamente conocido. La Cadena SER es un diario/emisora con propietario y redacción públicos. Sin embargo, no se dispone de una prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme la relación entre copemelilla.com y la Cadena SER; solo el propio medio lo afirma (E2). Los verificadores no arrojaron resultados negativos (E3), pero su ausencia tampoco constituye prueba de fiabilidad. Dado que falta una fuente externa que respalde la identidad del medio, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/copemelilla.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-02-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://copemelilla.com/",
+      "own": true,
+      "text": "título: Cope Melilla – 98.4 FM"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22copemelilla.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comisión Europea lleva a España ante la Justicia europea por la temporalidad en el sector público"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

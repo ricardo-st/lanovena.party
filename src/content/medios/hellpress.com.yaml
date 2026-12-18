@@ -1,0 +1,18 @@
+domain: hellpress.com
+name: 'Hellpress'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Webzine de nicho sobre heavy metal con contenido original pero sin prueba externa que respalde su fiabilidad.'
+  - 'Sin propietario ni redacción identificados; sin verificaciones externas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hellpress.com' }
+  - { label: 'Página principal', url: 'https://www.hellpress.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.hellpress.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hellpress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

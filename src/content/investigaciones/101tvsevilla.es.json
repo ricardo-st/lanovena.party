@@ -1,0 +1,39 @@
+{
+  "domain": "101tvsevilla.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E1 y E2 provienen del propio medio, que se presenta como edición digital de noticias locales en Sevilla. No se ha encontrado información externa (Wikipedia, Wikidata) que confirme la identidad ni el propietario del medio. Los verificadores no arrojan resultados (E3), pero la ausencia de resultados no prueba fiabilidad. Sin datos de RDAP y sin una prueba externa que respalde su condición de medio periodístico establecido, no puedo aprobarlo. Se requiere revisión adicional.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://101tvsevilla.es/",
+      "own": true,
+      "text": "título: Noticias de Sevilla y provincia | 101TV Sevilla; descripción: Noticias de Sevilla, su provincia y Andalucía. Actualidad, deportes y cultura en 101TV Sevilla."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://101tvsevilla.es/aviso-legal/",
+      "own": true,
+      "text": "Publicidad · Enlace de afiliado Ir al contenido Acceder Registrarse Buscar 101 TV SEVILLA Actualidad de Sevilla y su provincia EDICIÓN DIGITAL Sevilla Provincia Andalucía Deportes España Internacional Cultura Semana Santa Reviews Anúnciate Busca una noticia Buscar Portada / Sevilla"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22101tvsevilla.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Buxadé acusa a la Fiscalía Europea de querer influir en las negociaciones entre Vox y el PP"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

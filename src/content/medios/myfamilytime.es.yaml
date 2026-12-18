@@ -1,0 +1,17 @@
+domain: myfamilytime.es
+name: 'Family Time'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Blog de nicho sobre planes familiares sin identidad editorial ni propietario identificable.'
+  - 'Wikipedia no reconoce el dominio como medio de comunicación.'
+evidence:
+  - { label: 'Página principal', url: 'https://myfamilytime.es/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Family_Time' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22myfamilytime.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

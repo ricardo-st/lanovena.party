@@ -1,0 +1,18 @@
+domain: izquierdarevolucionaria.net
+name: 'Izquierda Revolucionaria'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: izq
+admiralty: C
+reasons:
+  - 'Es la web oficial de un partido político (Izquierda Revolucionaria), no un medio de comunicación con redacción identificable.'
+  - 'Sin resultados en verificadores; falta confirmación externa de fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/izquierdarevolucionaria.net' }
+  - { label: 'Página principal', url: 'https://izquierdarevolucionaria.net/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5575328' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22izquierdarevolucionaria.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

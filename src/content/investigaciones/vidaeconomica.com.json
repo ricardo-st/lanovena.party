@@ -1,0 +1,39 @@
+{
+  "domain": "vidaeconomica.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una revista económica digital de Málaga (E2, E3), con contenido periodístico sobre empresas y actualidad. El dominio tiene antigüedad razonable desde 2009 (E1). Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de medio establecido ni su fiabilidad editorial. Los fact checks no pudieron consultarse por un error HTTP 429, lo que impide descartar problemas. La ausencia de verificación externa es un déficit significativo; sin pruebas que confirmen ni nieguen, la decisión prudente es remitir a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vidaeconomica.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-07-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.vidaeconomica.com/",
+      "own": true,
+      "text": "título: Prensa Digital, Noticias y Revista Económica de Málaga | Vidaeconómica; og:site_name: Vida Económica - Revista económica de Málaga; descripción: Lea las últimas noticias económicas y de actualidad en la revista económica de Málaga. Su diario de prensa digital, española y gratuita."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.vidaeconomica.com/2026/10/sando-medalla-plata-ecovadis-2026/",
+      "own": true,
+      "text": "Cerrar Actualidad y Empresas Estilo Directo Tribuna Gran Angular Más que Empresas Suscripción revista Newsletter Tarifas Distribución Revistas Contacto Tarifas Distribución Revistas Contacto SUSCRIPCIÓN GRATUITA A LA REVISTA Author Publicado por Vida Económica Publicado 9 de octubre de 2026 07:00 28 de octubre de 2026 07:34 X (Twitter) Facebook LinkedIn Share this post Share this post Close sharing box Sando se consolida como constructora sostenible con la Medalla de Plata de EcoVadis X (Twitter) Facebook LinkedIn Email Vida Económica el 9 de octubre de 2026 . 28 de octubre de 2026 07:34 Sando Infraestructuras y Proyectos ha obtenido por segundo año consecutivo la Medalla de Plata de EcoVadis , una de las plataformas de evaluación de sostenibilidad empresarial con más reconocimiento intern…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "BIC Euronova celebra 35 años como mejor hub de emprendimiento de España"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

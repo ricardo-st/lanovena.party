@@ -1,0 +1,33 @@
+{
+  "domain": "enfoquedigital.cl",
+  "status": "vetado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que el medio se autodenomina canal de TV y noticias de la Provincia de Huasco, Chile, activo desde 2014. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde su identidad ni fiabilidad. E2 confirma que los verificadores no tienen resultados sobre este medio, lo cual no aporta confianza. No se encontró página legal ni RDAP, por lo que tampoco se puede identificar propietario ni estructura editorial. La regla establece que nunca se aprueba solo con lo que el medio dice de sí mismo; sin prueba externa alguna, se vetado por imposibilidad de verificar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://enfoquedigital.cl/",
+      "own": true,
+      "text": "título: Enfoque Digital - Canal de TV y Noticias de la Provincia de Huasco; og:site_name: Enfoque Digital - Noticias de Vallenar y Atacama, con cobertura de Chile y el mundo.; descripción: Medio de comunicación y canal de TV en la Provincia de Huasco. Desde 2014, Enfoque Digital te acerca la actualidad y la mejor producción audiovisual."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22enfoquedigital.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alcalde de Río Bueno queda en prisión preventiva por corrupción en licitaciones municipales"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "domain": "subterfuge.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "La web subterfuge.com es la página oficial de Subterfuge Records SL, un sello discográfico español fundado en 1989 por Carlos Galán (E4, E5). Wikipedia y Wikidata confirman que es una compañía discográfica independiente con sede en Madrid y que el dominio subterfuge.com es su web oficial (E4, E5). El aviso legal identifica a la empresa editora con CIF y datos mercantiles completos (E3). Los titulares publicados son notas informativas sobre artistas del propio sello, lo que encaja con una fuente primaria hablando de sí misma y de sus artistas (E2, E3, E7). No hay señales negativas en verificadores (E6) ni problemas detectados. Al ser la web oficial de una empresa sobre sus propias noticias, se aprueba como fuente primaria tipo 'empresa'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/subterfuge.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-11-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.subterfuge.com/",
+      "own": true,
+      "text": "título: Subterfuge: Música Independiente y Talento Alternativo de España; og:site_name: Subterfuge Records; descripción: Líder en música independiente en España desde 1989. Sello discográfico, booking, management y eventos. Artistas como Fangoria y Viva Suecia."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.subterfuge.com/aviso-legal/",
+      "own": true,
+      "text": "Noticias Artistas Conciertos Radio Tienda Conócenos Contacto Noticias Noticias NIÑA POLACA AGOTA LAS ENTRADAS PARA SU CONCIERTO MÁS GRANDE: EL MOVISTAR ARENA DE MADRID 17/12/2026 Noticias The New Raemon \u0026 McEnroe anuncian con “Gracia” el lanzamiento de «Recuerdo Cristalino” un doble LP en directo 03/12/2026 Noticias Marban publican «El submarinista», adelanto de «El camino del padre», su segundo álbum 02/12/2026 Noticias MÚLTIPLA publican «¿En qué acaba esto?», su nuevo álbum 26/11/2026 Noticias ¡¡TRONKAS! agotan las entradas en Madrid!! (de nuevo y en pocos meses) 25/11/2026 Artistas Conciertos Radio Tienda Conócenos Contacto Aviso legal y Política de privacidad Política de seguridad y confidencialidad SUBTERFUGE RECORDS SL: CIF B80858863 Dirección: Almirante 30,1º dcha 28004 Madrid. Esta…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Subterfuge_Records",
+      "own": false,
+      "text": "Subterfuge Records. Sello discográfico de España. Subterfuge Records es una compañía discográfica independiente española. Fundada en 1989 por Carlos Galán y teniendo como origen el fanzine Subterfuge —referente de la cultura underground desde su primer número— la compañía con sede en Madrid ha impulsado las carreras de bandas fundamentales como Australian Blonde, Manta Ray, Dover, Mastretta, Najwa Nimri, Carlos Jean, Ellos, Fangoria, Los Fresones Rebeldes, Sexy Sadie, Mercromina, Undershakers, Pauline en la Playa o Cycle, entre muchos otros."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4050308",
+      "own": false,
+      "text": "Subterfuge Records: Sello discográfico de España. Es: sello discográfico independiente. País: España. Desde: 1989. Web oficial: http://subterfuge.com (el dominio subterfuge.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22subterfuge.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "NIÑA POLACA AGOTA LAS ENTRADAS PARA SU CONCIERTO MÁS GRANDE: EL MOVISTAR ARENA DE MADRID"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "fuentesinformadas.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Fuentes Informadas como un periódico en línea español con la web oficial en este dominio, lo cual es una prueba externa suficiente para aprobar. El aviso legal (E3) identifica propietario: FUENTES INFORMADAS, S.L., con CIF y registro mercantil de Madrid. No hay señalamientos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. La sociedad se inscribió en el Registro Mercantil de Madrid pero tiene domicilio en Sevilla, lo cual no es inusual. Se cumplen los criterios de aprobación por descripción externa en Wikidata como periódico.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/fuentesinformadas.com",
+      "own": false,
+      "text": "Dominio registrado el 2021-07-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://fuentesinformadas.com/",
+      "own": true,
+      "text": "título: Fuentes Informadas | Periódico digital de investigación; og:site_name: FUENTES INFORMADAS; descripción: Fuentes Informadas: periodismo de investigación sobre tribunales, corrupción y política en España. Exclusivas, crónicas y opinión, cada día."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://fuentesinformadas.com/aviso-legal",
+      "own": true,
+      "text": "Portada Destacadas España Internacional Deportes Reflexiones / Opinión Crónicas Salud / Sociedad Política de privacidad Facebook-f Twitter Envelope-open-text Instagram Close La fe y el entusiasmo serán padres de buenos hijos P V Portada Destacadas España Internacional Deportes Reflexiones / Opinión Crónicas Salud / Sociedad Política de privacidad Facebook-f Twitter Envelope-open-text Instagram Close Aviso legal FUENTES INFORMADAS, S.L (en adelante “la empresa”), con domicilio en AVENIDA DE LAS CIENCIAS Nº 55, 1ºA, BAJO IZQUIERDA, 41020, SEVILLA (SEVILLA), y con CIF B10538163, inscrita en el Registro Mercantil de Madrid, Tomo 43399, Folio 80, Hoja M-766549. INFORMA: La utilización del nombre de dominio https://fuentesinformadas.com/ se encuentra debidamente registrado por la empresa, con to…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q112964399",
+      "own": false,
+      "text": "Fuentes Informadas: online Spanish journal. Es: periódico en línea. País: España. Desde: 2022. Web oficial: https://fuentesinformadas.com/ (el dominio fuentesinformadas.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22fuentesinformadas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bruselas bloquea 1.555 millones a España por los ‘lobbies’ y las pulseras antimaltrato"
+    }
+  ],
+  "failures": []
+}

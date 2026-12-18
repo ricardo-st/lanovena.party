@@ -1,0 +1,19 @@
+domain: foreignpolicyjournal.com
+name: 'Foreign Policy Journal'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: cen
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como periódico en línea de EE. UU. desde 2008, con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/foreignpolicyjournal.com' }
+  - { label: 'Página principal', url: 'https://www.foreignpolicyjournal.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Robert_Carmona-Borjas' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q140053273' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22foreignpolicyjournal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

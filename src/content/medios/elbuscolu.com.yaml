@@ -1,0 +1,18 @@
+domain: elbuscolu.com
+name: 'El Búscolu'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme su condición de medio periodístico.'
+  - 'No se identifica propietario ni redacción de forma verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elbuscolu.com' }
+  - { label: 'Página principal', url: 'https://www.elbuscolu.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elbuscolu.com/aviso-legal.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elbuscolu.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

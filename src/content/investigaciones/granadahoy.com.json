@@ -1,0 +1,53 @@
+{
+  "domain": "granadahoy.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican Granada Hoy como un periódico español editado en Granada, perteneciente al grupo Joly, con web oficial en granadahoy.com. El dominio tiene registro desde 2003 (E1), lo que confirma trayectoria. La página principal (E2) muestra contenido editorial coherente con un diario local de cobertura generalista. No se han encontrado señalamientos de verificadores contra el medio; la búsqueda en Google News (E5) no arrojó resultados relacionados con Granada Hoy sino con otros medios. Los criterios de aprobación se cumplen: medio descrito como periódico por fuentes externas fiables, propietario identificado y sin vetos conocidos.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/granadahoy.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-10-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.granadahoy.com/",
+      "own": true,
+      "text": "título: Granada Hoy | Diario de Granada, Andalucía y España, actualidad y última hora; og:site_name: Granada Hoy; descripción: Noticias de Granada y provincia en tiempo real: Alhambra, Sierra Nevada, Universidad, Granada CF y cultura. Información actualizada de toda la actualidad local, Costa Tropical y Alpujarra granadina."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Granada_Hoy",
+      "own": false,
+      "text": "Granada Hoy. periódico español. Granada Hoy es un periódico español editado en la ciudad de Granada, y pertenece al grupo Joly. Además de la edición en papel, el diario consta de una versión digital."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5797249",
+      "own": false,
+      "text": "Granada Hoy: periódico español. Es: periódico. País: España. Desde: 2003. Web oficial: https://www.granadahoy.com (el dominio granadahoy.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22granadahoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Eduardo Inda y Okdiario, condenados de nuevo por no rectificar un bulo sobre Rubén Sánchez - FACUA-Consumidores en Acción (FACUA-Consumidores en Acción)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dellafuente agota las entradas de sus cinco conciertos en Madrid y se defiende contra las críticas de \"centralismo\""
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

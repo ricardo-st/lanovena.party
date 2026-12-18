@@ -1,0 +1,21 @@
+domain: subterfuge.com
+name: 'Subterfuge Records'
+status: aprobado
+kind: empresa
+country: ES
+language: es
+owner: 'Subterfuge Records SL'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican subterfuge.com como web oficial de Subterfuge Records, sello discográfico español.'
+  - 'El aviso legal confirma propietario (Subterfuge Records SL, CIF B80858863) e inscripción mercantil.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/subterfuge.com' }
+  - { label: 'Página principal', url: 'https://www.subterfuge.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.subterfuge.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Subterfuge_Records' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q4050308' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22subterfuge.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

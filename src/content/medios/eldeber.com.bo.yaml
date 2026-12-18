@@ -1,0 +1,18 @@
+domain: eldeber.com.bo
+name: 'El Deber'
+status: aprobado
+kind: diario
+country: BO
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico boliviano con web oficial en este dominio.'
+  - 'Los verificadores no lo señalan como fuente de desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://eldeber.com.bo/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Deber' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5351111' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldeber.com.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

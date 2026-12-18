@@ -1,0 +1,46 @@
+{
+  "domain": "izquierdarevolucionaria.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que izquierdarevolucionaria.net es la web oficial del partido político marxista español Izquierda Revolucionaria, fundado en 1976. El medio no es un periódico ni una agencia de noticias, sino el órgano digital de un partido político con orientación izquierrdista radical. Al ser un partido y no un medio de comunicación profesional, no hay redacción identificable ni propietario empresarial distinto; la fuente es primaria sobre su propio discurso pero carece de criterio editorial periodístico verificable. No hay resultados en verificadores (E4), lo cual no aporta información positiva ni negativa. Sin prueba externa adicional que confirme fiabilidad editorial, se opta por revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/izquierdarevolucionaria.net",
+      "own": false,
+      "text": "Dominio registrado el 2015-10-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://izquierdarevolucionaria.net/",
+      "own": true,
+      "text": "título: Izquierda Revolucionaria - Inicio"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5575328",
+      "own": false,
+      "text": "Izquierda Revolucionaria: organización marxista española. Es: partido político. País: España. Desde: 1976. Web oficial: https://www.izquierdarevolucionaria.net/ (el dominio izquierdarevolucionaria.net)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22izquierdarevolucionaria.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "1986-1987. Cuando los estudiantes tomaron el cielo por asalto | 1986-1987. Cuando los estudiantes tomaron el cielo por asalto"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

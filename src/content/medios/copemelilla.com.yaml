@@ -1,0 +1,18 @@
+domain: copemelilla.com
+name: 'Cope Melilla'
+status: revisar
+kind: radio
+country: ES
+language: es
+owner: 'Cadena SER'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Se identifica como emisora de la Cadena SER en Melilla, pero sin prueba externa que lo confirme.'
+  - 'Sin hallazgos negativos en verificadores, pero tampoco confirmación positiva.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/copemelilla.com' }
+  - { label: 'Página principal', url: 'https://copemelilla.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22copemelilla.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

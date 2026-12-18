@@ -1,0 +1,26 @@
+{
+  "domain": "elchorrillero.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no se ha podido verificar la identidad del medio, su propietario ni su equipo redactor. No hay pruebas externas como Wikipedia o Wikidata que describan el medio. Los fact checks no pudieron consultarse (HTTP 429). El registro RDAP de 2016 (E1) es antiguo pero no basta para aprobar. Sin información verificable suficiente, corresponde marcar como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elchorrillero.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-05-17."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Corrupción en el Molino Fénix: el fiscal sustentó la acusación contra los ex diputados Lucero y Beltrán con pedidos de penas de 14 y 13 años de prisión"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403",
+    "fact checks: HTTP 429"
+  ]
+}

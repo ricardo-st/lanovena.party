@@ -1,0 +1,51 @@
+{
+  "domain": "digitaldemadrid.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 11 de septiembre de 2025 (E1), lo cual es muy reciente y no aporta credibilidad por sí solo. El propio medio se presenta como un sitio de noticias generalista sobre Madrid con secciones amplias, pero no se identifica propietario ni redacción en las pruebas disponibles (E2, E3). La entrada de Wikipedia encontrada (E4) corresponde a la Biblioteca Digital de Madrid, un depósito bibliotecario completamente distinto, por lo que no respalda este medio. No hay resultados en verificadores (E5), lo que tampoco es positivo para un medio recién creado sin historial. Sin prueba externa que confirme su identidad editorial ni fiabilidad, y con propietario desconocido, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/digitaldemadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2025-09-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://digitaldemadrid.com/",
+      "own": true,
+      "text": "título: Noticias de Madrid y su Comunidad | Digital de Madrid; og:site_name: Digital de Madrid; descripción: Toda la actualidad de Madrid: sociedad, política, economía, deportes, cultura y sucesos, al día."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://digitaldemadrid.com/aviso-legal",
+      "own": true,
+      "text": "Saltar al contenido En tendencia Isabel Díaz Ayuso José Luis Martínez-Almeida Más Madrid Policía Nacional Miguel Ángel García Martín Inma Sanz Metro de Madrid Asamblea de Madrid Consejo de Gobierno de la Comunidad de Madrid Adif Santiago Bernabéu Mercedes Zarzalejo Real Casa de Correos Alberto Núñez Feijóo Ana Dávila Renfe Teatros del Canal Jorge Rodrigo Reyes Maroto Hospital 12 de Octubre Carlos Baute Navidad en Sol Bosque de los Deseos Guardia Civil Audiencia Provincial de Madrid Violencia de género José María García Gómez Summa 112 ASEM112 Rocío Albert Buscar viernes, 18 de diciembre de 2026 Madrid 11 ° / 7 ° Gasolineras Añádenos a Google Sociedad Deporte Cultura Política Sucesos Salud Economía Tecnología Empresas Educación Notas de prensa Secciones Actualidad Clima Consulados Cotilleos…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Biblioteca_Digital_de_Madrid",
+      "own": false,
+      "text": "Biblioteca Digital de Madrid. depósito digital público oficial. La Biblioteca Digital de Madrid es una biblioteca digital española."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22digitaldemadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Préstamo ENISA: financiar tu startup sin ceder capital"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,19 @@
+domain: cienradios.com
+name: 'Cienradios'
+status: revisar
+kind: digital
+country: AR
+language: es
+owner: 'Grupo Clarín'
+orientation: cen-der
+admiralty: C
+reasons:
+  - 'Plataforma digital del Grupo Clarín (Radio Mitre), identificada por su propio aviso legal.'
+  - 'No hay prueba externa (Wikipedia, Wikidata o verificadores) que respalde la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cienradios.com' }
+  - { label: 'Página principal', url: 'https://ar.cienradios.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://radiomitre.cienradios.com/institucional/quienes-somos-radio-mitre/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cienradios.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

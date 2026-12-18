@@ -1,0 +1,44 @@
+{
+  "domain": "diariobitcoin.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2014 (E1) y se presenta como un medio de noticias sobre criptomonedas y blockchain (E2). Sin embargo, no hay ninguna prueba externa que confirme su fiabilidad: no consta en Wikipedia ni en Wikidata (E4), el aviso legal está prácticamente vacío o corrupto (E3), y los titulares analizados siguen una plantilla repetitiva típica de contenido generado automáticamente con IA para SEO (E5). No se identifica propietario ni equipo editorial. La ausencia de resultados en verificadores no es concluyente pero tampoco aporta confianza. Dada la falta de prueba externa y las señales de posible granja de contenido automatizado, se requiere revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariobitcoin.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-01-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diariobitcoin.com/",
+      "own": true,
+      "text": "título: DiarioBitcoin - Noticias y precios de Bitcoin hoy, cripto, blockchain, web 3.0, IA y CBDCs; og:site_name: DiarioBitcoin; descripción: Noticias y precios de Bitcoin hoy, cripto, blockchain, web 3.0, IA y CBDCs"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariobitcoin.com/educacion-verticales/como-descargar-videos-de-youtube-para-verlos-sin-conexion-de-forma-legal/",
+      "own": true,
+      "text": ", so we watch body's direct // children, then each shadow root, and tag its inputs with every // manager's ignore attribute. function ignorePasswordManagers(root){ var inputs = root.querySelectorAll('input:not([type=hidden]):not([type=password]):not([data-1p-ignore])'); for (var i = 0; i child, and its close control is a // (one per step). We click the visible one, so // Mailchimp runs its own close handling (cookies, animation); only ESC with the // popup on screen is touched, every other ESC goes on to the page as before. function closeNewsletterPopup(){ for (var i = 0; i 0 \u0026\u0026 r.height \u003e 0) { btns[b].click(); return true; } } } return false; } function onEscapeKey(ev){ if (ev.key !== 'Escape' \u0026\u0026 ev.keyCode !== 27) { return; } if (ev.defaultPrevented || ev.isComposing) { return; } try { c…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariobitcoin.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Chainlink (LINK) sube 3,38% el 17 de diciembre de 2026, pero sigue bajo presión técnica | AVAX repunta mientras la actividad en stablecoins mejora, pero persiste la presión técnica — 17 de diciembre de 2026 | CC el 17 de diciembre de 2026: rebote leve, pero la tendencia de fondo sigue débil | Canton (CC) el 17 de diciembre de 2026: avance diario y cautela estructural | ETH rebota 5,90% el 17 de diciembre de 2026, pero sigue bajo su SMA-20 | Stable sube 1,70% el 17 de diciembre de 2026, pero el rebote aún no confirma un giro | Stacks (STX) sube 2,01% el 17 de diciembre de 2026, pero sigue bajo presión técnica | APT sube 2,32% el 17 de diciembre de 2026, pero sigue bajo presión técnica"
+    }
+  ],
+  "failures": []
+}

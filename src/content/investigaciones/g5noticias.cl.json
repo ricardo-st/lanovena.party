@@ -1,0 +1,39 @@
+{
+  "domain": "g5noticias.cl",
+  "status": "vetado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E1 y E2 provienen exclusivamente del propio medio; no hay página de quiénes somos con propietario ni redacción identificados. No existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad o identidad editorial del medio (E3 sin resultados). El contenido de E2 parece legítimo en temática (Chile, infraestructura), pero sin verificación independiente no puede aprobarse. La ausencia total de datos externos y la imposibilidad de identificar propietario llevan a vetar por falta de criterio editorial verificable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://g5noticias.cl/",
+      "own": true,
+      "text": "título: G5noticias – Noticias, opinión e interacción multiplataforma; og:site_name: G5noticias; descripción: lo ultimo Seguridad vial: un compromiso de todos En este ciclo de espacios audiovisuales, el periodista Gino Henríquez conversó con Luz Infante Acevedo, Secretaria Ejecutiva de la Comisión Nacional de Seguridad de Tránsito (Conaset), con respecto a los preocupantes indicadores de siniestros viales en el país y las políticas públicas desarrolladas para enfrentar esta situación.…"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://g5noticias.cl/2026/12/18/mas-de-180-municipios-postulan-cerca-de-300-proyectos-para-recuperar-fachadas-en-todo-chile/",
+      "own": true,
+      "text": "Ir al contenido G5 TV Y YOUTUBE G5 RADIO Y PODCAST Facebook Twitter Youtube Instagram Buscar Buscar Región Nacional Deportes Política Opinión Internacional Educación Cultura y espectáculos Ciencia y Tecnología Economía Motor Región Nacional Deportes Política Opinión Internacional Educación Cultura y espectáculos Ciencia y Tecnología Economía Motor Más de 180 municipios postulan cerca de 300 proyectos para recuperar fachadas en todo Chile 18 diciembre 2026 12:02 am Codelco Ventanas inaugura nueva señalética informativa en el humedal Los Maitenes – Campiche La iniciativa, concretada en el marco de un acuerdo voluntario junto a empresas colaboradoras, contempla ocho letreros tratados especialmente para integrarse al ecosistema protegido, buscando orientar a los visitantes y resguardar los sit…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22g5noticias.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Llevar una startup chilena a España: qué actividades piden licencia"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

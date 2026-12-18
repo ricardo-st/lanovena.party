@@ -1,0 +1,39 @@
+{
+  "domain": "madridesteatro.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 identifica al propietario como I.S.M., una pequeña empresa con domicilio en Madrid y NIF. La web (E2) se presenta como cartelera cultural de teatro en Madrid, no como medio periodístico propiamente dicho. No hay pruebas externas (Wikipedia, Wikidata o verificadores) que corroboren su fiabilidad editorial; los fact checks no pudieron consultarse (E4). El registro del dominio es de 2013 (E1), pero eso por sí solo no avala la fuente. Sin verificación externa y tratándose de una web de nicho sin redacción identificable más allá de una empresa pequeña, procede revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madridesteatro.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-07-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://madridesteatro.com/",
+      "own": true,
+      "text": "título: Madrid Es Teatro, cartelera y actualidad de Teatro en Madrid; og:site_name: Madrid Es Teatro; descripción: Madrid Es teatro, tu referencia para el teatro en Madrid. Descubre la cartelera, compra entradas y conoce los detalles de las obras y actuaciones"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://madridesteatro.com/aviso-legales/",
+      "own": true,
+      "text": "--\u003e ✕ Aviso legales En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSICE), I.S.M. (en adelante, “Madrid es Teatro”), Responsable de esta web, pone a disposición de los Usuarios la presente información, para definir sus Condiciones de Uso. Adicionalmente a los contenidos aquí expuestos, los aspectos específicos relacionados con la protección de los datos personales y la privacidad de los usuarios de esta web se desarrollan en las páginas de Política de Privacidad y Política de Cookies. Identidad del Responsable del Tratamiento • Denominación Social: I.S.M. • Nombre Comercial: Madrid es Teatro • NIF: 15382401R • Domicilio Social: Calle Gandía 6, Piso 7, puerta 3, 28007, Madrid • Actividad: Cultura…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "SALVANDO A MOZART en los Teatros Luchana"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

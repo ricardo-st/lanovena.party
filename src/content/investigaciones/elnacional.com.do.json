@@ -1,0 +1,47 @@
+{
+  "domain": "elnacional.com.do",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que El Nacional es un periódico dominicano fundado en 1966, con web oficial en elnacional.com.do. La desambiguación de Wikipedia (E2) también lo lista como periódico dominicano. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. El medio es un diario con décadas de trayectoria y sin señalamientos de desinformación. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elnacional.com.do/",
+      "own": true,
+      "text": "título: El Nacional — La voz de todos; og:site_name: El Nacional; descripción: El Nacional"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Nacional",
+      "own": false,
+      "text": "El Nacional. página de desambiguación de Wikimedia. El Nacional es el nombre de los siguientes diarios:El Nacional, un extinto periódico argentino fundado por Dalmacio Vélez Sársfield. El Nacional, un extinto periódico argentino fundado en 1958. El Nacional; periódico semanal canadiense en español. El Nacional; periódico dominicano. El Nacional; periódico ecuatoriano. El Nacional; extinto periódico chileno. El Nacional; extinto periódico mexicano. El Nacional (1865-1903); extinto periódico peruano. El Nacional (1985-1992); extinto periódico peruano. El Nacional, extinto periódico uruguayo. El Nacional. periódico venezolano. El Nacional.cat periódico digital fundado en Cataluña que se publica en catalán y en castellano."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5351675",
+      "own": false,
+      "text": "El Nacional: periódico dominicano. Es: publicación periódica. País: República Dominicana. Desde: 1966. Web oficial: http://www.elnacional.com.do/ (el dominio elnacional.com.do)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnacional.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ministerio Público podría pactar con imputados del caso Senasa"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

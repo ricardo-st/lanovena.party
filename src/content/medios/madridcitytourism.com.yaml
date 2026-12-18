@@ -1,0 +1,18 @@
+domain: madridcitytourism.com
+name: 'Madrid City Tourism'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+owner: 'Madrid Destino Cultura Turismo y Negocio, S.A.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Propietario identificado: empresa municipal del Ayuntamiento de Madrid (Madrid Destino).'
+  - 'Se presenta como página oficial de turismo del Ayuntamiento de Madrid.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.madridcitytourism.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.madridcitytourism.com/otros-contenidos/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridcitytourism.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

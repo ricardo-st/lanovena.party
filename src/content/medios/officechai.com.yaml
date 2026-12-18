@@ -1,0 +1,17 @@
+domain: officechai.com
+name: 'OfficeChai'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; la sección ''about'' carece de información editorial.'
+  - 'No hay verificación externa (Wikipedia, Wikidata, verificadores) que respalde la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/officechai.com' }
+  - { label: 'Página principal', url: 'https://officechai.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://officechai.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22officechai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

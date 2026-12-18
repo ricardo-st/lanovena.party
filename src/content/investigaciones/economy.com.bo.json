@@ -1,0 +1,46 @@
+{
+  "domain": "economy.com.bo",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran que Economy Bolivia se presenta como un portal de negocios y economía en Bolivia, pero solo ofrece información autopromocional sin identificar propietario ni equipo editorial concreto. E3 es irrelevante (habla del Ministerio de Economía boliviano, no del medio). No hay prueba externa (Wikipedia, Wikidata) que confirme la existencia o fiabilidad del medio como periódico o revista. La ausencia de resultados en verificadores (E4) no aporta nada positivo. Sin redacción identificada, sin propietario conocido y sin validación externa alguna, el medio no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://economy.com.bo/",
+      "own": true,
+      "text": "título: Economy Bolivia — Negocios, Empresas y Liderazgo; og:site_name: Economy Bolivia; descripción: El portal de referencia económica de Bolivia. Noticias de negocios, empresas, finanzas y liderazgo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://economy.com.bo/quienes-somos",
+      "own": true,
+      "text": "Tendencias Bolivia | YPFB | Gobierno | Economía | Opinión | Empresas | Santa Cruz | Inversión | Bolivia | YPFB | Gobierno | Economía | Opinión | Empresas | Santa Cruz | Inversión | Jueves, 17 de diciembre de 2026 Cargando cotizaciones… VER MÁS → MERCADOS EN VIVO Revista Impresa Newsletter Lo Último Economía Banca \u0026 Finanzas Mercados Empresas ESN Economy Conecta Estilo de Vida Quiénes somos El medio multiplataforma de negocios, economía y finanzas líder en Bolivia Economy es una plataforma de inteligencia empresarial boliviana. Cubrimos la actualidad económica, empresarial y financiera del país con un enfoque práctico para quienes toman decisiones: ejecutivos, inversionistas, emprendedores y profesionales que necesitan estar un paso adelante. Además de las noticias diarias, Economy integra…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Ministry_of_Economy_(Bolivia)",
+      "own": false,
+      "text": "Ministry of Economy (Bolivia). Government ministry of Bolivia. The Ministry of Economy and Public Finance is a cabinet ministry of the government of Bolivia responsible for overseeing the nation's public finances and responsible for formulating and implementing macroeconomic policies that preserve stability and promote economic and social equity."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22economy.com.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Picante lanza un fondo de $us 3 millones para invertir en 25 startups latinoamericanas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

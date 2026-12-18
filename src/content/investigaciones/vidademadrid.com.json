@@ -1,0 +1,39 @@
+{
+  "domain": "vidademadrid.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido obtener la página legal del sitio (E-legal falló), por lo que no se conoce propietario ni redacción. No existe entrada en Wikipedia, Wikidata ni ningún verificador externo que respalde su fiabilidad (E3). La descripción del propio medio (E2) y sus titulares (E4) apuntan a un portal de estilo de vida y planes locales, sin criterio editorial identificable. Sin prueba externa alguna que lo avalé, y con falta total de transparencia sobre quién lo opera, el medio encaja como blog o granja de contenido sin estructura periodística verificable. Se veta por ausencia de propietario identificable y de cualquier validación externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vidademadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-09-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.vidademadrid.com/es/",
+      "own": true,
+      "text": "título: Vida de Madrid; og:site_name: Vida de Madrid; descripción: Noticias, planes para hacer, eventos, restaurantes, reportajes: todo para vivir la Vida de Madrid"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vidademadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Planes para este fin de semana en Madrid: 18, 19, 20 diciembre 2026. Mejores eventos y planes gratis"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

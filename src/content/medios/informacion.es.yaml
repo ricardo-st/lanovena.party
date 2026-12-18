@@ -1,0 +1,16 @@
+domain: informacion.es
+name: 'Información'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Se identifica como diario líder de Alicante pero sin prueba externa de su propiedad.'
+  - 'No se pudo verificar RDAP ni página legal del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.informacion.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22informacion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

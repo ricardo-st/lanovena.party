@@ -1,0 +1,39 @@
+{
+  "domain": "salmonexpert.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Salmonexpert.cl es un medio especializado en la industria salmonera chilena con 13 años de actividad (E2). La evidencia proviene exclusivamente del propio medio (E1, E2, E4); no hay pruebas externas como Wikipedia, Wikidata ni verificadores. E3 confirma que los verificadores no tienen resultados sobre el medio, lo cual no prueba fiabilidad pero tampoco indica problemas. El contenido actual (E4) parece una nota corporativa o de prensa sin señales de desinformación. Al faltar pruebas externas que respalden su identidad editorial e independencia, no puede aprobarse; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.salmonexpert.cl/",
+      "own": true,
+      "text": "título: Salmonexpert: Noticias del salmón en Chile y el mundo; og:site_name: Salmonexpert; descripción: Últimas noticias, análisis y tendencias sobre la industria del salmón en Chile y el mundo. Información clave para profesionales del sector acuícola."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.salmonexpert.cl/nosotros",
+      "own": true,
+      "text": "Ir al contenido principal Buscar Buscar Actualidad Mercados Empresas Política Biología Sostenibilidad Tecnología Investigación Opinión Eventos Contenido Patrocinado Perfil Destacado Opinión Editorial Cartas al Editor Noticias Mitos y Verdades Podcast Sin Escamas Feria ESA Seminars Comunicados Descargas SE - Nosotros Nosotros Todos los días, el equipo de Salmonexpert sostiene una conversación matutina sobre contingencia, investigación y pauta editorial, con el objetivo de estar a la vanguardia y presentar noticias frescas de la industria del salmón. Escribimos sobre salud de peces, sustentabilidad, tecnología, comunidad, economía, finanzas y mercados, entre otros. Somos independientes y editamos nuestros contenidos bajo los estándares éticos que rigen a una prensa libre, proporcionando a lo…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22salmonexpert.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Startup Lab Patagonia abre convocatoria para su programa de aceleración de startups biotech"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

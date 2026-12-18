@@ -1,0 +1,18 @@
+domain: elnacional.com.do
+name: 'El Nacional'
+status: aprobado
+kind: diario
+country: DO
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia lo identifican como periódico dominicano con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores de facto-checking.'
+evidence:
+  - { label: 'Página principal', url: 'https://elnacional.com.do/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Nacional' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5351675' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elnacional.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

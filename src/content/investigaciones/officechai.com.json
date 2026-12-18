@@ -1,0 +1,44 @@
+{
+  "domain": "officechai.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "OfficeChai es un sitio de contenido digital sobre startups, negocios y tecnología (E2). El dominio tiene antigüedad razonable (E1), pero no se identifica propietario ni redacción: la página 'quiénes somos' solo muestra categorías y navegación sin información editorial concreta (E3). No hay resultados en verificadores (E4), lo cual no aporta confirmación positiva. Tampoco hay entrada en Wikipedia o Wikidata que respalde su fiabilidad como medio. Sin prueba externa alguna, no puede aprobarse; los datos son insuficientes para vetarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/officechai.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-01-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://officechai.com/",
+      "own": true,
+      "text": "título: OfficeChai - Startups, Businesses And Careers; og:site_name: OfficeChai; descripción: Startups, Businesses And Careers"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://officechai.com/about/",
+      "own": true,
+      "text": "Skip to content About OfficeChai FAQs Privacy Policy Contact Us Search for: Follow @OfficeChai Categories AI Consciousness First Person Infographics Learn Manufacturing miscellaneous News Office Humour Offices Robotics Startups Stories Uncorporate Jobs Videos (C) OfficeChai 2026. All rights reserved. About OfficeChai FAQs Privacy Policy Contact Us Startups Stories Learn Office Humour Offices First Person Videos Write for us Contact Us"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22officechai.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mistral 5 Nano Benchmarks: 95B Open Model Scores 35.7 On Artificial Analysis Intelligence Index, Beats Much Larger Rivals On Hallucinations"
+    }
+  ],
+  "failures": []
+}

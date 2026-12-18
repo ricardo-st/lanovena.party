@@ -1,0 +1,39 @@
+{
+  "domain": "quadratin.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E2 describe Quadratín como medio fundado en 2002 en Morelia con alianzas con Grupo Fórmula y otros medios reconocidos, lo que sugiere una operación periodística real. Sin embargo, no se ha encontrado una prueba externa (Wikipedia, Wikidata) que confirme la identidad del medio ni su propietario concreto. E3 muestra titulares de Quadratín Tabasco con etiquetas de verificación ('Falso que…', 'Falso, supuesto…'), lo que indica actividad de fact-checking propia o recepción de contenido verificado, pero también confirma que es un medio activo en México. La falta de RDAP y de prueba externa impide aprobarlo con confianza; las evidencias son insuficientes para un veredicto firme.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.quadratin.com.mx/",
+      "own": true,
+      "text": "título: Quadratín Michoacán - Michoacan Noticias; og:site_name: Quadratín Michoacán; descripción: OTHÓN P. BLANCO, QRoo, 15 de septiembre de 2026.- Morena definió este martes a Eugenio Segura como el perfil mejor posicionado en su proceso interno para..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.quadratin.com.mx/quienes-somos/",
+      "own": true,
+      "text": "--\u003e --\u003e Principal Política Sucesos Justicia Deportes Municipios Regiones Opinión Economía Educativas Salud Turismo Nacionales Internacionales Entretenimiento Cultura Medio Ambiente Gastronomía Principal Política Sucesos Justicia Deportes Municipios Regiones Opinión Economía Educativas Salud Turismo Nacionales Internacionales Entretenimiento Cultura Medio Ambiente Gastronomía Política Política Política Política Política Política --\u003e --\u003e --\u003e --\u003e Quiénes somos Quadratín nació el 14 de enero de 2002, en Morelia, Michoacán , con el propósito fundamental de abastecer de materiales noticiosos, de opinión, gráficos y videográficos a los medios de comunicación de la entidad, de la Ciudad de México y de otras regiones del país. Y hoy, a 23 años de distancia, Quadratín es una institución plenamente c…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22quadratin.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Arranca 9.ª Semana de la Democracia enfocada al combate de desinformación - Quadratín Tabasco (Quadratín Tabasco) | Sheinbaum acordó con China formación mutua de personal en Salud - Quadratin Jalisco (Quadratin Jalisco) | Falso que salud esté peor: Sheinbaum en entrega 931 viviendas, Morelia - Quadratín Tabasco (Quadratín Tabasco) | La enfermedad de hoy es la degradación de la conversación pública: Oswald Lara - Quadratín Tabasco (Quadratín Tabasco) | Falso, supuesto subejercicio del gasto público durante 2025: Sefiplan - Quadratín Veracruz (Quadratín Veracruz)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La corrupción somos todos | Felifer encabeza encuesta del Heraldo para gubernatura de Querétaro"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

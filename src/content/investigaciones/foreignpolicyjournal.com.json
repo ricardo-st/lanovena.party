@@ -1,0 +1,53 @@
+{
+  "domain": "foreignpolicyjournal.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Foreign Policy Journal como periódico en línea estadounidense, fundado en 2008, con web oficial en este dominio. RDAP (E1) confirma registro desde 2008. Sin embargo, no se ha podido acceder a la página legal del medio para identificar propietario ni redacción. La página principal (E2) solo ofrece autodescripción genérica. Los verificadores (E5) no arrojan resultados negativos, pero su ausencia tampoco prueba fiabilidad. El contenido actual (E6) parece centrado en acciones y finanzas más que en política exterior, lo que genera cierta duda sobre la coherencia editorial. Al cumplirse la regla de Wikidata que describe al medio como periódico con web oficial coincidente y sin señalamiento de verificadores, se aprueba, aunque con fiabilidad moderada por falta de información sobre propietario y equipo editorial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/foreignpolicyjournal.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-09-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.foreignpolicyjournal.com/",
+      "own": true,
+      "text": "título: Foreign Policy Journal - Daily Politics and Business News; og:site_name: Foreign Policy Journal; descripción: The Foreign Policy Journal is a leading news publication, covering US and international politics and business news."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Robert_Carmona-Borjas",
+      "own": false,
+      "text": "Robert Carmona-Borjas. abogado venezolano. Robert Carmona-Borjas (1966) es un abogado, académico y escritor venezolano. Por años fue profesor en la Universidad Simón Bolívar en Caracas - Venezuela y profesor de Postgrado para estudiantes de Georgetown University y The George Washington University, en Washington, DC en la cátedra de Gerencia Política Latinoamericana y actualmente es profesor de la Universidad Americana en Washington D.C. El Profesor Robert Carmona-Borjas es conocido por promover en el mundo el tema de la gobernabilidad, de la defensa de los derechos humanos, la democracia y la lucha en contra de la corrupción. Además de publicar varios libros, es conferencista y colaborador de distintos medios de comunicación social de prestigio tanto en Estados Unidos como en Iberoamérica,…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q140053273",
+      "own": false,
+      "text": "Foreign Policy Journal: American news publication. Es: periódico en línea. País: Estados Unidos. Desde: 2008. Web oficial: https://www.foreignpolicyjournal.com/ (el dominio foreignpolicyjournal.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22foreignpolicyjournal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "IonQ's (NYSE: IONQ) $1.2 Billion Superion Backlog Positions It As Quantum Computing's Most Compelling 2027 Bet"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

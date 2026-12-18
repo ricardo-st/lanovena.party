@@ -1,0 +1,19 @@
+domain: dimensionturistica.com
+name: 'Dimensión Turística Magazine'
+status: revisar
+kind: digital
+country: MX
+language: es
+owner: 'iSG Group'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio se describe a sí mismo como publicación fundada en 1987 en México, pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores ni presencia en Wikipedia o Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dimensionturistica.com' }
+  - { label: 'Página principal', url: 'https://dimensionturistica.com/es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dimensionturistica.com/es/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dimensionturistica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

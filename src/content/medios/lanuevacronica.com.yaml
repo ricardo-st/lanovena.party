@@ -1,0 +1,20 @@
+domain: lanuevacronica.com
+name: 'La Nueva Crónica'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'ALNUAR 2000, S.L.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia confirma que es un periódico publicado en León, España.'
+  - 'El aviso legal identifica a ALNUAR 2000, S.L. como empresa responsable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lanuevacronica.com' }
+  - { label: 'Página principal', url: 'https://www.lanuevacronica.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lanuevacronica.com/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Nueva_Cr%C3%B3nica' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lanuevacronica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

@@ -1,0 +1,58 @@
+{
+  "domain": "afundacion.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que Afundación es una fundación en España desde 2014 con web oficial en este dominio. El aviso legal (E3) identifica a Fundación Galicia Obra Social como entidad copyright, lo que la vincula claramente a ABANCA. Wikipedia (E4) la menciona como sede de centros socioculturales, corroborando su actividad institucional. No es un medio de comunicación sino una organización cultural que publica contenido sobre sus propias actividades (exposiciones, eventos). Encaja como tipo 'organizador' y, al ser fuente primaria sobre sus propias noticias culturales, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/afundacion.org",
+      "own": false,
+      "text": "Dominio registrado el 2014-06-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.afundacion.org/es/",
+      "own": true,
+      "text": "título: Inicio - Afundación - Obra Social ABANCA; og:site_name: Afundación - Obra Social ABANCA; descripción: Afundación, institución privada sin ánimo de lucro, tiene por objeto promover actividades educativas, sociales y culturales que mejoren la sociedad gallega."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.afundacion.org/es/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido Centros Colección Sala de prensa Afundación TV Contacto Boletín Buscar ES GL Mi usuario Conócenos Educación Cultura Longevidad Sostenibilidad y social Conócenos Educación Cultura Longevidad Sostenibilidad y social Agenda X-twitter Instagram Linkedin Youtube Sobre Afundación Conócenos Noticias Boletín Webs destacadas afundacion.tv Ataquilla Cultura por Alimentos Plancton Ayuda y Legal Política de cookies Política de privacidad Aviso legal Declaración de accesibilidad Sistema interno de información Mapa web Contacto Sede Afundación Vigo 986 120 078 Sede Afundación A Coruña 981 185 060 Copyright 2026 © Fundación Galicia Obra Social ℹ️ Este contenido no está disponible en el idioma seleccionado. × Buscar Agenda Centros Cultura Educación Longevidad Sostenibilidad y social Solida…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Caf%C3%A9_Moderno_(Pontevedra)",
+      "own": false,
+      "text": "Café Moderno (Pontevedra). edificio Art Nouveau en Pontevedra, España. El Café Moderno es un edificio modernista y ecléctico localizado en la Plaza San José, en la ciudad española de Pontevedra. Es el edificio modernista más importante de la ciudad. Actualmente es la sede de uno de los centros socioculturales de Afundación Obra Social Abanca."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20541004",
+      "own": false,
+      "text": "Afundación: fundación en Pontevedra. Es: fundación. País: España. Desde: 2014. Web oficial: https://www.afundacion.org/ (el dominio afundacion.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22afundacion.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Más de 33.000 personas han visitado ya «El deber de lo nuevo», la exposición en la que dialogan fondos de Afundación y del Museo de Arte Contemporáneo de Madrid - Afundación - Obra Social ABANCA - Afundación"
+    }
+  ],
+  "failures": []
+}

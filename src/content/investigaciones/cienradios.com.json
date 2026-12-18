@@ -1,0 +1,44 @@
+{
+  "domain": "cienradios.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (aviso legal del propio medio) indica que Cienradios es la plataforma digital de Radio Mitre, propiedad del Grupo Clarín desde 1992. E2 confirma que se presenta como red de radios online argentina con contenido de emisoras del grupo. Sin embargo, no dispongo de prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme la identidad y fiabilidad del medio; solo tengo la autodescripción en E2 y E3. E4 muestra titulares de Radio Mitre y La 100 sin verificaciones negativas detectables, pero tampoco son verificadores externos. El Grupo Clarín es un conglomerado mediático conocido, lo que da algún indicio de legitimidad, pero la regla exige al menos una prueba externa para aprobar. Los titulares de E5 muestran cobertura internacional estándar. Con dudas sobre la ausencia de prueba externa, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cienradios.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-12-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ar.cienradios.com/",
+      "own": true,
+      "text": "título: La red de radios online más grande de la Argentina; og:site_name: Cienradios; descripción: Encontrá tu radio online en Cienradios. Escuchá música, leé noticias online y mirá los principales videos. La 100, Folklore, Latinos, Lentos, Románticos y Rock Nacional"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://radiomitre.cienradios.com/institucional/quienes-somos-radio-mitre/",
+      "own": true,
+      "text": "Secciones Secciones EN VIVO RADIO MITRE EN VIVO MIRÁ EN VIVO Cerrar Programación Mitre Opens in new window Últimas Noticias Política Economía Sociedad Deportes Tecnología Editoriales Espectáculos Curiosidades Policiales Efemérides Horóscopo Feriados 2026 Clima Loterías y Quinielas Salud y Bienestar Mitre Córdoba Mitre Mendoza Podcasts Radio Mitre Radio Mitre (AM790), es la radio líder en AM sintonizada por más de un millón de personas solo en Capital Federal y en el Gran Buenos Aires, con 90 años de trayectoria en la Argentina. 21 de noviembre de 2023 a las 1:54 p. m. whatsapp facebook twitter threads copy + Nace el 16 de Agosto de 1925, cuando transmitía bajo el nombre de Broadcasting La Nación. Pasa a manos del Estado durante el gobierno de Perón, y es reprivatizada recién hacia octubre…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cienradios.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Uno por uno, los puntos de la carta de Fernando Cerimedo para rechazar el intento de asesinato a Nadia Beller - Radio Mitre (Radio Mitre) | El insólito pedido de una mujer de 70 años tras ser detenida por vender cadenas de oro falsas por internet: “Para descontracturar” - La 100 (La 100) | León XIV ordenó la expulsión de un sacerdote español por acusar a Francisco de ser “un falso Papa” - Radio Mitre (Radio Mitre) | Søren Kierkegaard, filósofo danés: “Hay dos formas de ser engañado. Una es creer lo que no es cierto; la otra es negarse a creer lo que sí lo es” - Radio Mitre (Radio Mitre) | Cayó el “Doctor Estafa”: se hacía pasar por neurocirujano y estafaba a familias desesperadas - La 100 (La 100)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pedro Sánchez se despidió de la Unión Europea en su última cumbre en Bruselas con un video y un homenaje de António Costa | Filipinas: el Senado destituyó a Sara Duterte y la dejó sin chances para la presidencia de 2028"
+    }
+  ],
+  "failures": []
+}

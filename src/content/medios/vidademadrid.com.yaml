@@ -1,0 +1,17 @@
+domain: vidademadrid.com
+name: 'Vida de Madrid'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin página legal accesible; propietario y redacción desconocidos.'
+  - 'Ningún verificador ni base de datos externa (Wikipedia, Wikidata) reconoce el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/vidademadrid.com' }
+  - { label: 'Página principal', url: 'https://www.vidademadrid.com/es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vidademadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

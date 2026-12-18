@@ -1,0 +1,20 @@
+domain: fuentesinformadas.com
+name: 'Fuentes Informadas'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'FUENTES INFORMADAS, S.L.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como periódico en línea español con web oficial en este dominio.'
+  - 'Propietario identificado: FUENTES INFORMADAS, S.L., con CIF y registro mercantil.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/fuentesinformadas.com' }
+  - { label: 'Página principal', url: 'https://fuentesinformadas.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://fuentesinformadas.com/aviso-legal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q112964399' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22fuentesinformadas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

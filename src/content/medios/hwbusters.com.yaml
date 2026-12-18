@@ -1,0 +1,17 @@
+domain: hwbusters.com
+name: 'Hardware Busters'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'No se identifica propietario ni empresa editora; solo se conoce el nombre genérico del equipo.'
+  - 'Sin resultados en verificadores ni fuentes externas como Wikipedia o Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hwbusters.com' }
+  - { label: 'Página principal', url: 'https://hwbusters.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://hwbusters.com/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hwbusters.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

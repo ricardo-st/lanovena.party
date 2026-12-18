@@ -1,0 +1,53 @@
+{
+  "domain": "expansion.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que expansion.mx es la web oficial de Revista Expansión, revista mexicana de economía y finanzas fundada en 1969. Wikipedia (E3) menciona la revista de negocios mexicana bajo el término 'Expansión'. El aviso legal (E2) identifica a 5M2 Holding como empresa responsable. La página principal (E1) describe una redacción especializada en negocios y economía con más de 50 años de trayectoria. No hay señalamientos de verificadores ni de granja de contenido; los resultados de Google News (E5) son titulares normales del medio. Cumple los criterios de aprobación por prueba externa (Wikidata + Wikipedia) identificando un medio establecido con propietario conocido.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://expansion.mx/",
+      "own": true,
+      "text": "título: Expansión | Noticias de Negocios, Economía y Política en México; og:site_name: Expansión; descripción: Revista especializada en noticias de empresas, negocios, economía, mercados financieros, política, internacional y tecnología. Más de 50 años nos respaldan."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://expansion.mx/aviso-legal-y-privacidad",
+      "own": true,
+      "text": "Publicidad Últimas Noticias Empresas Política Economía Internacional Tecnología Obras ESG Mujeres Life and Style Publicidad Aviso de privacidad 5M2 HOLDING, S.A.P.I. de C.V., y/o sus empresas asociadas, afiliadas y subsidiarias (“GRUPO EXPANSIÓN”), con domicilio en Avenida Constituyentes 956, Colonia Lomas Altas, Código Postal 11950, Alcaldía de Miguel Hidalgo, Ciudad de México, es responsable de recabar sus datos personales, incluyendo: datos personales de identificación: (i) nombre completo; (ii) domicilio; (iii) teléfono; (iv) correo electrónico; y/o (v) datos financieros, ya sea en las páginas web de GRUPO EXPANSIÓN o a través de cualquier otro medio autorizado por GRUPO EXPANSIÓN, le comunicamos por este medio, que GRUPO EXPANSIÓN es el único responsable del tratamiento, uso, almac…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Expansi%C3%B3n",
+      "own": false,
+      "text": "Expansión. página de desambiguación de Wikimedia. El término expansión puede hacer referencia:a la expansión de un videojuego, la adición a un juego existente; a la expansión económica, un período de crecimiento; a la Revista Expansión, una revista de negocios mexicana; a Expansión, periódico económico español, propiedad del grupo Unidad Editorial.En físicaa la expansión adiabática.En cosmologíaexpansión métrica del espacio.En geofísicaExpansión terrestre, una teoría científica obsoleta Wikcionario tiene definiciones y otra información sobre expansión."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3916413",
+      "own": false,
+      "text": "Revista Expansión: Revista mexicana de economía y finanzas. Es: organización, revista. País: México. Desde: 1969. Web oficial: https://expansion.mx (el dominio expansion.mx)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22expansion.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La nueva modalidad de fraude con las multas de tránsito por SMS: las frases que evidencian si es falso - Expansión Política (Expansión Política) | El anhelo por adelgazar impulsa el mercado negro de Ozempic - Expansión Política (Expansión Política) | El falso dilema de las oposiciones - Expansión Política (Expansión Política) | ¿Morelia compra al Puebla FC? \"Es falso\" el regreso de José Luis Higuera a Liga MX - MARCA (MARCA) | Fábricas de odio en el mundo digital o el fenómeno ‘Incel’ - Expansión Política (Expansión Política)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mientras los niños pedirán un PlayStation a Santa, sus padres buscan consolas retro como Super Nintendo para revivir su infancia | Aguinaldo de Uber, DiDi y Rappi 2026: cómo se paga a repartidores y conductores | Las facturas de 2026 a revisar en diciembre para obtener saldo a favor en la declaración anual del SAT en 2027 | ¿Los agentes de IA van en el presupuesto de tecnología o en el de nómina? | Banxico llega a la Navidad sin sorpresas y mantiene la tasa de interés en 6.25% | Hoy No Circula 18 de diciembre de 2026: estos autos sí pueden salir en CDMX y Edomex este viernes | ¿Podrá México mantener la resiliencia en 2027? | El Dr. Simi invertirá cerca de 1,000 millones de pesos en una nueva planta farmacéutica en Chalco"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

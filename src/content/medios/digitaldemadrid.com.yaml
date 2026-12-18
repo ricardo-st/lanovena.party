@@ -1,0 +1,19 @@
+domain: digitaldemadrid.com
+name: 'Digital de Madrid'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio registrado en septiembre de 2025; sin propietario ni redacción identificados externamente.'
+  - 'La única entrada de Wikipedia encontrada corresponde a un proyecto homónimo distinto (Biblioteca Digital de Madrid).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/digitaldemadrid.com' }
+  - { label: 'Página principal', url: 'https://digitaldemadrid.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://digitaldemadrid.com/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Biblioteca_Digital_de_Madrid' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22digitaldemadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

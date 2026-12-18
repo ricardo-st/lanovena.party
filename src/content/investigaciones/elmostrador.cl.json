@@ -1,0 +1,53 @@
+{
+  "domain": "elmostrador.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican El Mostrador como un periódico en línea chileno fundado en 2000, con web oficial en elmostrador.cl. La propia cabecera (E1, E2) confirma la identidad editorial y la estructura de secciones. No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Cumple la regla de aprobación por descripción externa como diario con web oficial coincidente. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elmostrador.cl/",
+      "own": true,
+      "text": "título: El Mostrador; og:site_name: El Mostrador; descripción: El primer medio digital de Chile"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elmostrador.cl/page/quienes-somos.html",
+      "own": true,
+      "text": "Noticias Portada Destacados Noticias del día País Mundo Vodcast Sin Editar Aquí Regiones Portada Aquí Arica Aquí Biobío Aquí Coquimbo Aquí Los Ríos Aquí Magallanes Aquí Ñuble Aquí Valparaíso Contando Chile Mercados Portada Click Financiero Opinión Columnas Cartas al Director Editoriales Multimedia Portada Clic AM Al Pan Pan Corea del Centro Sin Tapujos Empieza x acá La Semana Política La Mesa Punto por Punto De aquí no sale Hora de conversar Lista de espera Entrevistas Entre Hilos Cita de Libros Diálogos de El Mostrador Vodcast Cultura Agenda País Portada Destacados Agenda Sostenible Agenda Saludable Agenda Inclusiva Agenda Niñez Agenda Innovación Agenda Social Agenda Digital Agenda Municipal Animales Revista Jengibre Portada Destacados Gastronomía Viajes Latinoamérica Vinos Braga Portada…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Mostrador",
+      "own": false,
+      "text": "El Mostrador. Diario en línea chileno. El Mostrador es un periódico en línea chileno, fundado el 1 de marzo de 2000. Su actual director es Federico Joannon Errázuriz."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5822569",
+      "own": false,
+      "text": "El Mostrador: Diario en línea chileno. Es: periódico en línea. País: Chile. Desde: 2000. Web oficial: http://www.elmostrador.cl (el dominio elmostrador.cl)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmostrador.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Al Pan Pan: cambios a la regulación de la IA y controversia constitucional por el IFE"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

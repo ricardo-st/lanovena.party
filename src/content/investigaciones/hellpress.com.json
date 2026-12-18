@@ -1,0 +1,44 @@
+{
+  "domain": "hellpress.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "Hellpress es una webzine española de heavy metal y hard rock, con contenido original (crónicas de conciertos, entrevistas, críticas de discos) según E2 y E3. El dominio tiene antigüedad razonable (E1). Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad como medio periodístico. No hay propietario ni redacción identificados en las pruebas disponibles. La ausencia de resultados en verificadores (E4) no aporta información positiva. Al tratarse de un medio de nicho sin criterio editorial verificable externamente y sin datos de propiedad, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hellpress.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-10-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.hellpress.com/",
+      "own": true,
+      "text": "título: Hellpress: Web de información de grupos de Heavy Metal; og:site_name: Hellpress; descripción: Descubre Hellpress, webzine sobre bandas de Heavy Metal y Hard Rock: noticias, reportajes, críticas de discos, crónicas de conciertos y más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.hellpress.com/aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram TikTok Twitter WhatsApp Noticias Discos Conciertos Entrevistas Reportajes Festivales Agenda Buscar HELLPRESS Hellpress, tu web de Heavy Metal y Hard Rock Alice Cooper concierto Pamplona Katatonia Triptykon Barcelona Okkult Session Toto concierto Barcelona Mgla Kampfar conciertos HELLPRESS Hellpress, tu web de Heavy Metal y Hard Rock Buscar Noticias Discos Conciertos Entrevistas Reportajes Festivales Agenda Últimas noticias DISFEAR seguirá adelante tras las muertes de Tomas Lindberg y Marcus Andersson y presenta a sus nuevos miembros LYNYRD SKYNYRD confirma conciertos en Barcelona y Madrid en 2027 Barcia Metal Fest 2027 de Torreperogil, Jaén, confirma su primera banda: MYSTIC PROPHECY ALICE COOPER suma Madrid a su gira de 2027 y ya son 4 los conciertos confirmados en Espa…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hellpress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LYNYRD SKYNYRD confirma conciertos en Barcelona y Madrid en 2027"
+    }
+  ],
+  "failures": []
+}

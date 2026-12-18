@@ -1,0 +1,16 @@
+domain: scanx.trade
+name: 'ScanX'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Plataforma financiera reciente sin identificación de propietario ni redacción.'
+  - 'Sin presencia en verificadores ni fuentes externas de referencia.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/scanx.trade' }
+  - { label: 'Página principal', url: 'https://scanx.trade/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22scanx.trade%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-18
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "scanx.trade",
+  "status": "revisar",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es muy reciente (mayo 2024, E1) y la página principal (E2) lo describe como una plataforma de stock screener e investigación de mercado para acciones indias, no como un medio de comunicación. No hay página legal ni información sobre propietario o redacción. No aparece en verificadores (E3), aunque la ausencia de resultados no avala fiabilidad. El contenido titular (E4) parece ser noticias financieras agregadas o generadas. Sin prueba externa que confirme su condición de medio periodístico, y con dudas razonables sobre su naturaleza editorial, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/scanx.trade",
+      "own": false,
+      "text": "Dominio registrado el 2024-05-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://scanx.trade/",
+      "own": true,
+      "text": "título: ScanX - Stock Screener \u0026 Market Research Platform Built for India; og:site_name: scanx.trade; descripción: Stock Screener for Indian Stocks - Get 50+ Readymade Screeners, Live Market Insights, Stock Heatmap, Balance Sheet, Cashflows \u0026 Technical Analysis on ScanX."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22scanx.trade%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Amazon prices $13 billion convertible notes at 0.75% coupon"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

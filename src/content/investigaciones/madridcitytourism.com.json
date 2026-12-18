@@ -1,0 +1,44 @@
+{
+  "domain": "madridcitytourism.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-18",
+  "vettedBy": "modelo",
+  "reasoning": "E3 identifica claramente al propietario: Madrid Destino Cultura Turismo y Negocio, S.A., empresa municipal del Ayuntamiento de Madrid, con NIF y datos registrales completos. E2 confirma que se presenta como página oficial de turismo del Ayuntamiento de Madrid. Se trata de una fuente oficial (gobierno local), no un medio de comunicación convencional. No hay pruebas en contra (E4 sin resultados negativos). Al ser la web oficial de turismo de una administración pública, se aprueba como fuente oficial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madridcitytourism.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-10-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.madridcitytourism.com/",
+      "own": true,
+      "text": "título: Página oficial de Turismo de la ciudad de Madrid | Madrid City Tourism; og:site_name: Madrid City Tourism; descripción: Página oficial de turismo del Ayuntamiento de Madrid con toda la información para planificar tu próxima visita a nuestra ciudad"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madridcitytourism.com/otros-contenidos/aviso-legal",
+      "own": true,
+      "text": "Saltar al contenido principal Profesional Tienda se abre en una nueva pestaña Favoritos Área privada Descubre Madrid Qué ver y qué hacer Comer y beber Prepara tu viaje Agenda Aviso Legal Aviso legal y Condiciones de uso web El acceso, navegación y utilización del sitio web (en adelante, el “Sitio Web”) implica la aceptación expresa de los términos de estas Condiciones de Uso, teniendo la misma validez y eficacia que cualquier contrato celebrado por escrito y firmado. Su observancia y cumplimiento será exigible respecto de cualquier persona que acceda, navegue o utilice el Sitio Web. Si usted (en adelante, el “usuario”) no está de acuerdo con los términos expuestos, no acceda, navegue o utilice ninguna página del Sitio Web. 1. Datos de la compañía En cumplimiento de lo dispuesto en el artíc…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridcitytourism.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lucas Muñoz Muñoz. Materia circular | Monir Shahroudy Farmanfarmaian"
+    }
+  ],
+  "failures": []
+}
