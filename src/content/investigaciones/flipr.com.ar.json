@@ -1,0 +1,44 @@
+{
+  "domain": "flipr.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio flipr.com.ar se registró en 2021 (E1). La página principal se presenta como medio de 'noticias ilimitadas y tendencias en tiempo real' (E2), pero el aviso legal no ofrece información real sobre propietario ni redacción: muestra un formulario de registro genérico (E3), lo que indica falta de transparencia editorial. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que identifiquen al medio. El único resultado de verificación externo (E4) parece una referencia a otro sitio ajeno, no una mención directa de Flipr. Sin propietario identificable, sin redacción visible y sin validación externa, las dudas son suficientes para no aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/flipr.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2021-09-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://flipr.com.ar/",
+      "own": true,
+      "text": "título: Flipr.news » Noticias ilimitadas y tendencias en tiempo real.; og:site_name: Flipr.news; descripción: Noticias ilimitadas y tendencias en tiempo real, las 24 hs. Informate de verdad."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://flipr.com.ar/about/",
+      "own": true,
+      "text": "Acceder Nombre de usuario o correo electrónico Contraseña Recuérdame Continua con Google REGISTRATE ¿Olvidaste la contraseña? Registrate gratis Nombre de pila Email * Username * Password * Confirm Password * Si ya tenés cuenta ingresá . ⛶ ✕"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22flipr.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Profesora Paulina Astroza desarrolló una agenda académica y de vinculación internacional en Uruguay - Facultad de Ciencias Jurídicas y Sociales UdeC (Facultad de Ciencias Jurídicas y Sociales UdeC)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta: qué fuerza política lidera la intención de voto si las elecciones fueran hoy"
+    }
+  ],
+  "failures": []
+}

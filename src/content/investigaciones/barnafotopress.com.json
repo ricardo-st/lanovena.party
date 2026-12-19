@@ -1,0 +1,33 @@
+{
+  "domain": "barnafotopress.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha encontrado ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad ni fiabilidad de Barnafotopress. La propia web (E2) se presenta como un sitio de actualidad cultural sin más detalles editoriales. No hay página legal accesible, lo que impide identificar propietario ni redacción. Los fact-checkers no pudieron consultarse (HTTP 429), por lo que tampoco hay verificación en su contra. Sin propietario identificable, sin prueba externa y sin criterio editorial claro, el medio se asemeja a un blog o sitio de nicho sin estructura periodística formal. Se vetó por falta de identificación del propietario y ausencia de redacción comprobable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/barnafotopress.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-02-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://barnafotopress.com/",
+      "own": true,
+      "text": "título: Barnafotopress – Toda la información de la actualidad cultural, artística, musical y gastronómica; og:site_name: Barnafotopress; descripción: Toda la información de la actualidad cultural, artística, musical y gastronómica"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mamen García: «Turismo rural es una obra para compartirla desde el primer momento»"
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

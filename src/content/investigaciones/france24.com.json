@@ -1,0 +1,39 @@
+{
+  "domain": "france24.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe France24.com como periódico en línea del canal de televisión francés France 24, con el dominio france24.com como web oficial. France 24 es la cadena internacional de Francia, un Estado con prensa libre y democrática. No hay resultados negativos en verificadores (E3). El dominio está registrado desde 2005 (E1), lo que respalda su trayectoria. Aunque no se pudo acceder a la home page (HTTP 403), la prueba externa de Wikidata es suficiente para aprobarlo según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/france24.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-12-01."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30097304",
+      "own": false,
+      "text": "France24.com: online newspaper of French news television network France 24. Es: periódico en línea. Propietario: France 24. Web oficial: https://www.france24.com/fr/ (el dominio france24.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22france24.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Francia: Lecornu logra la aprobación presupuestaria tras superar las últimas cuatro mociones de censura"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

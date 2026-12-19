@@ -1,0 +1,58 @@
+{
+  "domain": "eltorotv.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican El Toro TV como cadena de televisión privada española, propiedad del Grupo Intereconomía, con web oficial en eltorotv.com. La descripción de Wikipedia coincide exactamente con el dominio analizado. E6 menciona a El Toro TV entre medios de ultraderecha que ocultan su propietario, pero se trata de un reportaje general sobre varios medios, no de una verificación de contenidos falsos específicos. No hay señales de vetación por verificadores. Cumple la regla de aprobación por Wikipedia/Wikidata como cadena de televisión con web oficial confirmada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eltorotv.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-05-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://eltorotv.com/",
+      "own": true,
+      "text": "título: El Toro TV - Inicio; og:site_name: El Toro TV; descripción: Bienvenido a El Toro TV, un medio de comunicación que tiene como sentido de su existencia una sencilla pero poderosa razón: contar la verdad."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://eltorotv.com/aviso-legal",
+      "own": true,
+      "text": "Ir al contenido Youtube Instagram Telegram Directo Programación Programas A Primer Plano Dando Caña Detrás de El Gato al Agua Especiales El Toro TV Historias de Nuestros Médicos La Redacción Abierta Más se Perdió en Cuba Pulso Económico Tiempos Modernos Toroteca Abre los Ojos Andalucía por España Ciudadano Cake Con Ánimo de Ayudar Debería ser noticia Digo Lo Que Pienso El Gato ‘premium’ El Toro by Car Ellos Sí Pudieron En Dos Continentes España a Pie Especial informativo Estado de Alarma Hasta en la Sopa La Bibliotheca La Campana La España Viva La Lupa La Partytura La Redacción Abierta de la mañana Levántate OK Profesionales Reino Unido Vivir con Salud Noticias Economía España Internacional Rebelión en la granja Club de Amigos Sorteo El Toro TV Directo Programación Programas A Primer Plano…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Toro_TV",
+      "own": false,
+      "text": "El Toro TV. cadena de televisión privada española de emisión digital (TDT). El Toro TV, anteriormente denominado Intereconomía Televisión, es un canal de televisión español de pensamiento conservador, propiedad del Grupo Intereconomía que basa su programación en información política, económica, deportiva y social, películas, series y documentales de producción propia y ajena de contenido general, y reportajes de investigación. Fundado en 2005, pasó por graves dificultades económicas desde 2013 y el año siguiente dejó de emitir su señal para todo el país. Desde entonces sólo puede verse desde sus licencias de la TDT en abierto en la Comunidad de Madrid con 4 licencias: Móstoles, Fuenlabrada, Pozuelo de Alarcón y Madrid (Capital); las Islas Baleares y varias licencias en la Comunidad Valenci…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3064786",
+      "own": false,
+      "text": "El Toro TV: cadena de televisión privada española de emisión digital (TDT). Es: emisora de televisión. Propietario: Grupo Intereconomía. País: España. Desde: 2005. Web oficial: https://eltorotv.com/ (el dominio eltorotv.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eltorotv.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Ocho de los diez principales medios digitales de la ultraderecha española ocultan quién es su dueño - infoLibre (infoLibre) | No, ni “los menas” pueden percibir el Ingreso Mínimo Vital ni los jóvenes extutelados extranjeros son los únicos que pueden ser beneficiarios - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Fraude en la ‘Ley de nietos’? La Audiencia Nacional abre una causa"
+    }
+  ],
+  "failures": []
+}

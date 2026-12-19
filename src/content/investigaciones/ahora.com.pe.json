@@ -1,0 +1,53 @@
+{
+  "domain": "ahora.com.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que ahora.com.pe es el sitio web oficial de un periódico diario regional fundado en 1995 en Huánuco, Perú. La prueba E2 (del propio medio) menciona a Julio Trujillo Pazos como fundador y director, pero no hay confirmación externa del propietario actual. Wikipedia (E3) describe un Diario Ahora distinto (de Lima, años 30), por lo que no se usa como prueba principal. No hay señalamientos en verificadores (E5). Según la regla de Wikidata/Wikipedia que describe al medio como periódico con web oficial en este dominio y sin verificaciones en contra, procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://ahora.com.pe/",
+      "own": true,
+      "text": "título: Diario Ahora — Noticias de Huánuco y Perú | Política, Economía, Deportes; og:site_name: Diario Ahora; descripción: Diario Ahora: noticias, reportajes y opinión de Huánuco y Perú. Información actualizada sobre política, economía, deportes, cultura y más. Liderando la información regional."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://ahora.com.pe/quienes-somos",
+      "own": true,
+      "text": "DOODLES Iniciar Sesión Periódico de Hoy Pulso del día --:-- · Aire — Huánuco Elecciones 2026 Política Nacional Editorial Deportes Economía Sociedad Opinión Especiales Huánuco Elecciones 2026 Política Nacional Editorial Deportes Tablas de posiciones Economía Sociedad Opinión Especiales Secciones Iniciar Sesión Quiénes somos – Diario Ahora Última actualización: 19 de diciembre de 2026 El Diario Ahora es mucho más que un medio informativo: somos una institución viva y vibrante que ha acompañado el pulso social, político y cultural de Huánuco y del centro del país durante más de 30 años . Fundado y dirigido por Julio Trujillo Pazos , un periodista visionario y comprometido, el Diario Ahora nació con la misión de brindar un periodismo honesto, valiente y profundamente humano. Desde sus inicios…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Ahora_(Lima)",
+      "own": false,
+      "text": "Diario Ahora (Lima). periódico publicado en Lima, Perú. Ahora fue un diario peruano, editado en Lima. Inició su funcionamiento en los difíciles momentos de la historia del Perú comprendidos entre el asesinato del presidente del Perú Luis Miguel Sánchez Cerro ocurrido el 30 de abril de 1933 y los acontecimientos previos a las Elecciones Generales de 1936."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138578409",
+      "own": false,
+      "text": "Diario Ahora: periódico diario regional fundado en 1995 en Huánuco, Perú. Es: periódico. País: Perú. Desde: 1995. Web oficial: https://ahora.com.pe (el dominio ahora.com.pe)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ahora.com.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bruselas lleva a España al TJUE por las concesiones de las autopistas AP-9 y AP-66"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

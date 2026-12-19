@@ -1,0 +1,20 @@
+domain: efectococuyo.com
+name: 'Efecto Cocuyo'
+status: aprobado
+kind: digital
+country: VE
+language: es
+orientation: cen-izq
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican el medio como sitio web de noticias venezolano con fundadoras periodísticas conocidas.'
+  - 'El medio aparece en buscadores publicando verificaciones y desmentidos; no hay señalamiento como fuente de desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/efectococuyo.com' }
+  - { label: 'Página principal', url: 'https://efectococuyo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://efectococuyo.com/venezuela-migrante/tribunal-apelaciones-trump-cancelo-ilegalmente-tps/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Efecto_Cocuyo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q20647196' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22efectococuyo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

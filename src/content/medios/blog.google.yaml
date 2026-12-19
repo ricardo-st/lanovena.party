@@ -1,0 +1,19 @@
+domain: blog.google
+name: 'Google Blog'
+status: aprobado
+kind: empresa
+country: US
+language: en
+owner: 'Google LLC'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Blog oficial de Google según Wikidata y la propia web; fuente primaria tipo empresa.'
+  - 'Sin señalamientos de verificadores contra el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/blog.google' }
+  - { label: 'Página principal', url: 'https://blog.google/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q142396021' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22blog.google%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

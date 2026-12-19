@@ -1,0 +1,17 @@
+domain: techgig.com
+name: 'TechGig'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'El aviso legal revela que es una plataforma de formación/eventos tech, no un medio editorial.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que avalen su condición de medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/techgig.com' }
+  - { label: 'Página principal', url: 'https://techgig.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://techgig.com/data-science-unfiltered?ag=homepage_masterclass' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22techgig.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

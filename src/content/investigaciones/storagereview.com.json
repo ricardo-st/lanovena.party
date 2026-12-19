@@ -1,0 +1,44 @@
+{
+  "domain": "storagereview.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y el propio medio describe su actividad editorial con un equipo redactor identificable (E2, E3). Sin embargo, no se dispone de prueba externa que confirme su condición de medio (Wikipedia, Wikidata o verificadores), y la ausencia de resultados en verificadores (E4) no aporta información positiva. El contenido es técnico especializado en almacenamiento y hardware empresarial, sin orientación política. Al faltar pruebas externas de validación, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/storagereview.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.storagereview.com/",
+      "own": true,
+      "text": "título: Home - StorageReview.com; og:site_name: StorageReview.com; descripción: StorageReview.com is a world leading independent storage authority. While storage reviews is in the name, we look at the entire IT stack."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.storagereview.com/about-storagereview",
+      "own": true,
+      "text": "≡ Menu Home Storage Reviews End User Reviews Enterprise Reviews Ubiquiti Reviews SR Merch Leaderboards Best Storage Arrays Best Enterprise SSDs Best Servers Best Enterprise GPUs Best Desktops for Local AI Best Laptops for Local AI Best Local LLM Tools Agentic AI Hardware Best SSDs \u0026 Hard Drives Best Portable SSDs Best Business Laptops Best Mobile Workstations Best Desktop Workstations Best Mini PCs Best Laptop Battery Life Storage Reference Guide About SR Work With Us StorageReview.com Sweepstakes Rules and Regulations Search Home » About StorageReview About StorageReview Our Mission StorageReview.com is the leading independent publication in enterprise IT, known for real-world AI workload testing, deep infrastructure reviews, and comprehensive solution-level analysis. We provide hands-on…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22storagereview.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "HP ZBook Ultra G3a 16 Review: 192GB of Unified Memory With Up to 160GB for the GPU"
+    }
+  ],
+  "failures": []
+}

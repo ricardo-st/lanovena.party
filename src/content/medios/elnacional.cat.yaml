@@ -1,0 +1,20 @@
+domain: elnacional.cat
+name: 'El Nacional.cat'
+status: aprobado
+kind: digital
+country: ES
+language: ca
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman que es un periódico digital español desde 2016.'
+  - 'Propietario identificado: José Antich (creador del medio).'
+  - 'Sin alertas de verificadores contra el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elnacional.cat/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elnacional.cat/ca/politica/tres-detinguts-en-marc-operacio-financament-illegal-alvise-perez_1742373_102.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Nacional_(diario_digital_catal%C3%A1n)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q46041605' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elnacional.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

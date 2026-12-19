@@ -1,0 +1,18 @@
+domain: livetradingnews.com
+name: 'Live Trading News'
+status: revisar
+kind: digital
+language: en
+owner: 'KXCO by Knightsbridge'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+  - 'Propietario identificado (KXCO by Knightsbridge) pero sin redacción periodística reconocible ni trayectoria verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/livetradingnews.com' }
+  - { label: 'Página principal', url: 'https://www.livetradingnews.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.livetradingnews.com/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22livetradingnews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

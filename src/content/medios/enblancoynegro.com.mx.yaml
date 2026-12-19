@@ -1,0 +1,18 @@
+domain: enblancoynegro.com.mx
+name: 'En Blanco y Negro'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'No existe prueba externa (Wikipedia, Wikidata, verificadores) que identifique este dominio como medio periodístico.'
+  - 'Propietario y redacción no identificados; solo autodescripción del propio sitio.'
+evidence:
+  - { label: 'Página principal', url: 'https://enblancoynegro.com.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://enblancoynegro.com.mx/2026/12/18/desmiente-universal-music-triunfo-legal-de-christian-nodal-y-sus-padres-aseguran-que-el-juicio-sigue-vigente/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Fotograf%C3%ADa_en_blanco_y_negro' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22enblancoynegro.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

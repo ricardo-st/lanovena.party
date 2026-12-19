@@ -1,0 +1,18 @@
+domain: maspormas.com
+name: 'Máspormás'
+status: vetado
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'La descripción del sitio mezcla contenido noticioso con juegos, indicio de agregador o portal SEO.'
+  - 'No se identifica propietario ni redacción; Wikipedia solo lo referencia de pasada.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/maspormas.com' }
+  - { label: 'Página principal', url: 'https://www.maspormas.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mir%C3%A9ia_Anieva' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22maspormas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

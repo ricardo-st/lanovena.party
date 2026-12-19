@@ -1,0 +1,40 @@
+{
+  "domain": "laopiniondemurcia.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe La Opinión de Murcia como periódico español, activo desde 1988, con web oficial en este dominio. La página principal (E1) confirma que se presenta como diario digital regional de Murcia. No hay resultados negativos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. El titular es coherente con un diario local (E4). No consta propietario ni página legal, pero la descripción en Wikidata como periódico con dominio oficial satisface los criterios para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.laopiniondemurcia.es/",
+      "own": true,
+      "text": "título: La Opinión de Murcia, últimas noticias de Murcia y España.; descripción: Diario digital de Murcia, la actualidad de noticias de Murcia y España. Sigue las últimas noticias de la región de Murcia, foros, blogs, deportes... y toda la informacion meteorológica y del tráfico de Murcia."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5964586",
+      "own": false,
+      "text": "La Opinión de Murcia: periódico. Es: periódico. País: España. Desde: 1988. Web oficial: http://www.laopiniondemurcia.es/ (el dominio laopiniondemurcia.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laopiniondemurcia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ático sin ascensor | Dellafuente agota en una hora sus cinco conciertos en Madrid y niega su retirada"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "maspormas.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro antiguo (E1) y existe contenido editorial (E5), pero la descripción de su propia página (E2) mezcla noticias con «juegos dinámicos para pasar un gran rato», lo cual es señal de agregador o portal de bajo criterio. No se encontró página legal ni propietario identificable. Wikipedia solo lo menciona como medio donde colaboró una poeta, sin detalles sobre su estructura ni fiabilidad (E3). Los verificadores no tienen resultados al respecto (E4), pero la ausencia de hallazgos en verificadores no avala la fuente. Sin propietario conocido, sin redacción identificable y con rasgos de agregador/SEO, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/maspormas.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-10-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.maspormas.com/",
+      "own": true,
+      "text": "título: Máspormás; og:site_name: Máspormás; descripción: Además de ofrecerte lo mejor de la web en un solo lugar, en máspormás también encontrarás juegos dinámicos para pasar un gran rato."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mir%C3%A9ia_Anieva",
+      "own": false,
+      "text": "Miréia Anieva. poetisa mexicana. Miréia Anieva es una poeta y ensayista mexicana. Estudió Antropología social en la Universidad Veracruzana. Ha publicado en antologías y revistas como Punto de Partida, eSpiral y Periódico de Poesía. También se ha desempeñado como reportera y editora en diversos medios nacionales como Más por más y en la Revista Vice México."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22maspormas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Obras de teatro en CDMX para cerrar el 2026 e iniciar 2027"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

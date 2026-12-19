@@ -1,0 +1,58 @@
+{
+  "domain": "milenio.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe Milenio como un periódico nacional mexicano propiedad de Grupo Multimedios, fundado originalmente en 1974 y rebrandizado como Milenio en 2000. Wikidata (E5) lo confirma como diario de circulación nacional con web oficial en milenio.com. La página principal (E2) y el aviso legal (E3) son coherentes con la descripción externa. Los verificadores no arrojan resultados negativos (E6), aunque su ausencia no prueba fiabilidad por sí sola. México tiene prensa libre y Milenio es un medio establecido sin señalamientos de desinformación. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/milenio.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-03-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.milenio.com/",
+      "own": true,
+      "text": "título: MILENIO | Noticias de hoy en México y el mundo al momento- Grupo Milenio; og:site_name: Grupo Milenio; descripción: Noticias de última hora de México y el mundo. Entérate aquí de la información más importante sobre política, economía, policía, espectáculos y más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.milenio.com/aviso-legal",
+      "own": true,
+      "text": "header#onToggleMenu\"\u003e Secciones Cerrar ALERTAS NEWSLETTER Buscar Suscripciones Última Hora M+ Opinión Nacional Moneros Monterrey Jalisco Estado de México Laguna Tamaulipas Puebla León Hidalgo Impreso Televisión Videos Programas RealidadES Milenio Programación DOMINGA Café Milenio Política Policía Narcotráfico Estados Ediciones CDMX Monterrey Jalisco Estado de México Laguna Tamaulipas Puebla León Hidalgo Negocios Financial Times Mundo La Afición Liga Mx Futbol Int. Americano F1 Basquetbol Sultanes + Afición Espectáculos Estilo Viajes Autos Tecnología Ciencia y Salud Cultura Milenio Arte Librotea Laberinto Infografías Milenio Podcast Fotogalerías Virales Foros Newsletter Entrenamentes Milenio Puntos Milenio Visítanos en header-places#onSwitchToggle\"\u003e Nacional Cerrar Elige tu edición Nacional…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Milenio",
+      "own": false,
+      "text": "Milenio. Mexican newspaper. Milenio is a major national newspaper in Mexico, owned by Grupo Multimedios. It was founded by Jesús Dionisio González González on 22 November 1974, as El Diario de Monterrey, in Monterrey, Nuevo León, which covered national and international news, local news, entertainment, and sports, across eight pages. In 1994, the newspaper started publishing the weekly magazine Milenio Semanal. In 1997, El Diario de Monterrey began a regional expansion in northern Mexico, covering Tampico, Tamaulipas, and Torreón, Coahuila, which led to its national expansion and its rebranding as Milenio on 1 January 2000, the first day of the new millennium. Grupo Milenio also owns Milenio Televisión, the newspaper's 24-hour news channel, and Milenio Radio."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2273191",
+      "own": false,
+      "text": "Milenio Diario: diario de circulación nacional en México. Es: diario, sitio web de noticias, periódico. País: México. Desde: 2000. Web oficial: https://www.milenio.com/ (el dominio milenio.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22milenio.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Arte migrante: el Thyssen y el Pompidou en CDMX"
+    }
+  ],
+  "failures": []
+}

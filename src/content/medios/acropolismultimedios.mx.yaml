@@ -1,0 +1,17 @@
+domain: acropolismultimedios.mx
+name: 'Acrópolis Multimedios'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores); solo autodescripción propia.'
+  - 'Propietario no identificado con nombre; se usa correo Gmail genérico y plantilla WordPress básica.'
+evidence:
+  - { label: 'Página principal', url: 'https://acropolismultimedios.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://acropolismultimedios.mx/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22acropolismultimedios.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

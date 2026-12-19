@@ -1,0 +1,33 @@
+{
+  "domain": "latribunadeciudadreal.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que el medio se presenta como diario local de Ciudad Real, pero solo aporta información autopromocional sin verificación externa. No hay página legal accesible ni datos de RDAP, por lo que se desconoce el propietario y la estructura editorial. E2 confirma que no aparece en verificadores, pero la ausencia de resultados no avala su fiabilidad. Tampoco se ha encontrado entrada en Wikipedia o Wikidata que respalde su existencia como medio consolidado. Sin prueba externa alguna que confirme su identidad editorial ni su trasfondo corporativo, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://latribunadeciudadreal.es/",
+      "own": true,
+      "text": "título: La Tribuna de Ciudad Real. Noticias de Ciudad Real y provincia | latribunadeciudadreal.es; og:site_name: La Tribuna de Ciudad Real; descripción: Noticias e información de Ciudad Real. Actualidad, información local y última hora sobre Ciudad Real"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22latribunadeciudadreal.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tomelloso: un cuarto de siglo de arte y cooperativismo de la mano de Virgen de las Viñas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: eltorotv.com
+name: 'El Toro TV'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Grupo Intereconomía'
+orientation: der
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman que es cadena de televisión española con web oficial en este dominio.'
+  - 'Propietario identificado: Grupo Intereconomía.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Toro_TV' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3064786' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eltorotv.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

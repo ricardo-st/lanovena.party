@@ -1,0 +1,58 @@
+{
+  "domain": "centrocentro.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que CentroCentro es un centro cultural de Madrid con web oficial en este dominio. Wikipedia (E4) sitúa el centro cultural dentro del Palacio de Cibeles, sede del Ayuntamiento de Madrid, lo que indica que es una institución pública municipal. La propia página (E2) lo describe como espacio de encuentro intercultural y participación ciudadana, coherente con un centro cultural dependiente del Ayuntamiento. No es un medio de comunicación sino un organizador/evento cultural institucional. Al ser un espacio oficial de una institución pública (Ayuntamiento de Madrid), cabe la categoría 'aprobado' como tipo 'organizador'. No hay señales negativas en verificadores (E6).",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/centrocentro.org",
+      "own": false,
+      "text": "Dominio registrado el 2011-03-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.centrocentro.org/",
+      "own": true,
+      "text": "título: CentroCentro; descripción: CentroCentro es un espacio de encuentro intercultural, una gran plaza pública para el ciudadano y un escenario de participación, acción, ocio y aprendizaje. De manera trasversal y pluridisciplinar, desde el diseño y la ilustración, desde la arquitectura y el urbanismo, desde la poesía y la literatura, desde la moda y las artes, CentroCentro tiene como objetivo formalizar propuestas, reflexiones qu…"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.centrocentro.org/aviso-legal",
+      "own": true,
+      "text": "Pasar al contenido principal"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Palacio_de_Cibeles",
+      "own": false,
+      "text": "Palacio de Cibeles. edificio sede del Ayuntamiento de Madrid. El Palacio de Cibeles es un conjunto integrado por dos edificios de fachada blanca ubicados en uno de los centros del Madrid histórico, España. Se erigen en un lateral de la plaza de Cibeles en el barrio de los Jerónimos y ocupan alrededor de 30 000 metros cuadrados de lo que fueron los antiguos Jardines del Buen Retiro. La elección del sitio generó cierta polémica en su época por privar a Madrid de un lugar de recreo. La primera piedra del edificio se colocó en el año 1907 y se inauguraría oficialmente el 14 de marzo de 1919, comenzando su funcionamiento como moderna central de distribución de correos, telégrafos y teléfonos. Tras algunas evoluciones arquitectónicas del exterior del edificio —como la ampliación en dos pisos hac…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q56426764",
+      "own": false,
+      "text": "CentroCentro: centro cultural de Madrid. Es: centro cultural. País: España. Web oficial: https://www.centrocentro.org/centrocentro (el dominio centrocentro.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22centrocentro.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Carlos Franco"
+    }
+  ],
+  "failures": []
+}

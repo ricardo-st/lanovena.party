@@ -1,0 +1,39 @@
+{
+  "domain": "madridesnoticia.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra que el medio pertenece a la red MADVAL MEDIA, con una estructura editorial clara (secciones: Actualidad, Municipios, Cultura, A Fondo) y decenas de cabeceras locales hermanas. E1 confirma que se presenta como diario digital de la Comunidad de Madrid. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que corrobore su fiabilidad; E3 indica que no aparece en buscadores de verificación, lo cual no es positivo ni negativo por sí solo. La ausencia de RDAP impide verificar datos registrales. El contenido es hiperlocal y orientado a municipios concretos, lo que sugiere un modelo de producción periodística real pero también podría ser una operación SEO/agregador. Sin pruebas externas que confirmen propiedad y solvencia editorial, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.madridesnoticia.es/",
+      "own": true,
+      "text": "título: Madrid es Noticia | Noticias Madrid y última hora; og:site_name: Madrid es Noticia; descripción: Diario de la Comunidad de Madrid, noticias Madrid. Última hora y planes en Madrid. Hablamos de municipios, Cultura y Ocio."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madridesnoticia.es/legal/",
+      "own": true,
+      "text": "Saltar al contenido Madrid · sábado, 19 de diciembre de 2026 Newsletter Publicidad Buscar Avisos Suscríbete Actualidad Municipios Cultura A Fondo Buscar Buscar Última hora Los conciertos que ponen banda sonora a la Navidad en Madrid Madrid aprueba unos Presupuestos históricos de 32.911 millones Más de 350 actividades para disfrutar de la Navidad en Alcobendas El asesinato que cambió el rumbo de España: la muerte de Carrero Blanco y el principio del fin del franquismo Actualidad Municipios Cultura A Fondo Buscar Buscar SECCIONES Actualidad Municipios Cultura A Fondo SUPLEMENTOS Qué hacer hoy en Madrid Madrid para niños Magerit Marketing EL MEDIO Equipo editorial Envía tu noticia Publicidad RED DE MEDIOS MADVAL MEDIA Majadahonda es Noticia · Las Rozas es Noticia · Pozuelo es Noticia · Boadil…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridesnoticia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los conciertos que ponen banda sonora a la Navidad en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

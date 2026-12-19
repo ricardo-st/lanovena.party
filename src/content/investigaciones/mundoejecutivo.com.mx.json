@@ -1,0 +1,33 @@
+{
+  "domain": "mundoejecutivo.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "La propia web (E1) se presenta como revista digital de negocios, economía y liderazgo en México, pero no hay prueba externa que confirme su existencia ni trayectoria: RDAP no disponible, sin página legal, sin resultados en verificadores (E2). No consta propietario ni redacción identificada. Al no haber Wikipedia, Wikidata ni ninguna otra fuente independiente que corrobore el medio, no puedo aprobarlo. Los titulares observados (E3) son de negocio, coherentes con la línea editorial declarada, pero eso no basta. Sin pruebas suficientes, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.mundoejecutivo.com.mx/",
+      "own": true,
+      "text": "título: Mundo Ejecutivo | Negocios, Economía y Liderazgo en México; og:site_name: Mundo Ejecutivo; descripción: Mundo Ejecutivo ofrece noticias y análisis de negocios, economía y liderazgo empresarial en México."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mundoejecutivo.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Motai cierra ronda de inversión semilla por 110 millones de dólares"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,20 @@
+domain: gacetamedica.com
+name: 'Gaceta Médica'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'ROMCOM Media SL'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (ROMCOM Media SL) solo por la autodeclaración del medio.'
+  - 'Wikipedia describe una revista distinta (1845-1853); sin verificaciones externas ni confirmación independiente del portal actual.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gacetamedica.com' }
+  - { label: 'Página principal', url: 'https://gacetamedica.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gacetamedica.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Gaceta_M%C3%A9dica' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gacetamedica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

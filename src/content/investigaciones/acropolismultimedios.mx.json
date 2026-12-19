@@ -1,0 +1,39 @@
+{
+  "domain": "acropolismultimedios.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 son exclusivamente autodescripciones del propio medio, que se define como 'portal web, diario digital y TV por internet' en Xalapa, Veracruz. No hay prueba externa (Wikipedia, Wikidata ni verificadores) que respalde su identidad ni fiabilidad; E3 confirma ausencia de resultados en verificadores, lo cual no aporta garantía positiva. El propietario no está identificado con nombre concreto, solo una dirección física y un Gmail genérico. La plantilla es WordPress genérica y el contenido incluye páginas de prueba ('Sample Page', 'Draft'), lo que denota bajo rigor editorial. Sin verificación externa alguna, la evidencia no permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://acropolismultimedios.mx/",
+      "own": true,
+      "text": "título: Acrópolis Multimedios - Noticias locales, estatales, nacionales y mundiales.; og:site_name: Acrópolis Multimedios; descripción: Noticias locales, estatales, nacionales y mundiales."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://acropolismultimedios.mx/quienes-somos/",
+      "own": true,
+      "text": "Saltar al contenido (340 x 198 px) NUESTRA PROGRAMACIÓN NUESTRA PROGRAMACIÓN CONOCE NUESTROS SERVICIOS CONOCE NUESTROS SERVICIOS CONOCE NUESTROS SERVICIOS CONOCE NUESTROS SERVICIOS CONOCE NUESTROS SERVICIOS SOBRE NOSOTROS Una empresa de comunicación, que cumple con imparcialidad e informando verazmente. Acrópolis es un portal web, diario digital y TV por internet. CONTÁCTANOS Dirección: Km 2 Carretera Xalapa-Veracruz, No. 341, Col. Acueducto Ánimas, C.P. 91190, Xalapa, Veracruz, México Teléfono: (228) 8 41 72 85 Correo: lasnoticiasenacropolis@gmail.com Acrópolis Multimedios Noticias locales, estatales, nacionales y mundiales. Funciona gracias a WordPress | Tema: News Live de Themeansar Home Acrópolis Radio Acrópolis TV Aviso de Privacidad Ciencia y Tecnología Columnas Condiciones de Uso de…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22acropolismultimedios.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los resultados de las encuestas son herramientas útiles, pero imperfectas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

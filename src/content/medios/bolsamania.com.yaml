@@ -1,0 +1,19 @@
+domain: bolsamania.com
+name: 'Bolsamania'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Vortex Media Network S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (Vortex Media Network S.L.) en aviso legal del propio medio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata ni verificadores) que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/bolsamania.com' }
+  - { label: 'Página principal', url: 'https://www.bolsamania.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.bolsamania.com/legal/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22bolsamania.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: tomshardware.com
+name: 'Tom''s Hardware'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Future plc'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican el medio como publicación online de tecnología con propietario externo (Future plc / TechMediaNetwork).'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tomshardware.com' }
+  - { label: 'Página principal', url: 'https://www.tomshardware.com/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Tom''s_Hardware' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q575769' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tomshardware.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

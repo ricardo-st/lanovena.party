@@ -1,0 +1,46 @@
+{
+  "domain": "biobiochile.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Radio Bío-Bío como emisora de radio chilena con web oficial en biobiochile.cl, lo que confirma la identidad del medio. La propia web (E1, E2) se presenta como 'La Red de Prensa Más Grande de Chile' y muestra actividad editorial extensa. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. Cumple la regla de aprobación: Wikidata/Wikipedia describen el medio como periódico o emisora con web oficial en este dominio y los verificadores no lo señalan. Sin embargo, no consta propietario con prueba externa ni independiente; lo asigno aprobado con Admiralty B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.biobiochile.cl/",
+      "own": true,
+      "text": "título: BioBioChile - La Red de Prensa Más Grande de Chile; og:site_name: BioBioChile; descripción: La Red de Prensa Más Grande de Chile"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://legales.biobiochile.cl/",
+      "own": true,
+      "text": "Desde citaciones y licitaciones públicas hasta ordenanzas municipales y mucho más, en Legales BioBioChile puedes ver y publicar todo tipo de avisos legales que deben difundirse en medios de comunicación social. Todas las categorías Balances y Estados Financieros Bonos Bancarios Citaciones Concesiones Corfo Derechos de Agua Dirección General de Aguas Estudio Impacto Ambiental Extractos – Decretos Extravío de Documentos Extravío de Títulos-Acciones Hecho Esencial Licitaciones Públicas Llamados a Concursos y Convocatorias Minvu Municipalidades y Ordenanzas Notificaciones Notificaciones MOP Ocupaciones Ofrecen Órdenes de No Pago Otros Legales Pago de Dividendo, Reparto Beneficios, Disminución de Capital Posesiones Efectivas Publicaciones Fosis Remates Servicio de Registro Civil e Identificació…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6096198",
+      "own": false,
+      "text": "Radio Bío-Bío: estación de radio chilena. Es: emisora de radio. País: Chile. Desde: 1966. Web oficial: http://www.biobiochile.cl/ (el dominio biobiochile.cl)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22biobiochile.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bajo la Ley de Reconstrucción: SII recauda más de $718 millones en impuesto a las donaciones"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

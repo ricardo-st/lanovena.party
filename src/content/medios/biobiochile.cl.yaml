@@ -1,0 +1,18 @@
+domain: biobiochile.cl
+name: 'BioBioChile'
+status: aprobado
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica Radio Bío-Bío como emisora chilena con web oficial en biobiochile.cl.'
+  - 'Sin hallazgos negativos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.biobiochile.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://legales.biobiochile.cl/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6096198' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22biobiochile.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

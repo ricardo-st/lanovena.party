@@ -1,0 +1,47 @@
+{
+  "domain": "diariodemallorca.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen Diario de Mallorca como un periódico español, propiedad de Editora Balear S.A. dentro del grupo Prensa Ibérica, con web oficial en este dominio. La prueba E1 confirma que el propio medio se presenta como periódico de actualidad en Mallorca. No hay señalamientos en verificadores (E4). Según las reglas, un medio descrito como periódico por Wikipedia y Wikidata con la web oficial en este dominio y sin verificaciones en su contra es aprobado aunque no conste propietario en la ficha legal. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodemallorca.es/",
+      "own": true,
+      "text": "título: Diario de Mallorca, últimas noticias de Mallorca, España y el mundo; descripción: Encuentra todas las noticias de actualidad de Mallorca. Las últimas noticias, tráfico, ocio, deportes y fiestas en Mallorca. Noticias de actualidad de Palma de Mallorca en diariodemallorca, periódico líder en las Islas Baleares"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_Mallorca",
+      "own": false,
+      "text": "Diario de Mallorca. periódico español. El Diario de Mallorca es un periódico español, uno de los más importantes y relevantes de la isla de Mallorca, en Baleares. Esta publicación, propiedad de la empresa Editora Balear S.A., pertenece al grupo Prensa Ibérica, presidido por Francisco Javier Moll de Miguel. Cuenta con tres delegaciones en la isla ubicadas en Palma, Inca y Manacor. En 2006 recibió el premio Ortega y Gasset y el premio del Consejo General de la Abogacía por desvelar una trama internacional de la CIA de secuestros en aviones, trabajo firmado por los periodistas Matías Vallés, Marisa Goñi y Felipe Armendáriz. Anualmente recibe varios galardones internacionales por la excelencia en el diseño."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4358417",
+      "own": false,
+      "text": "Diario de Mallorca: periódico español. Es: periódico. Propietario: Prensa Ibérica. País: España. Desde: 1953. Web oficial: http://www.diariodemallorca.es/ (el dominio diariodemallorca.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodemallorca.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PP recupera el liderato de la corrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "domain": "elnacional.cat",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican El Nacional como un periódico digital catalán fundado en 2016, con web oficial en elnacional.cat. La página principal (E1) indica que fue creado por José Antich, lo que permite identificar propietario y redacción. Los resultados de verificadores (E5) no señalan al medio por difusión de bulos; los artículos encontrados son de otros medios (El Caso, Capgròs). La línea editorial independentista (E3) sitúa al medio en cen-izq. Al cumplir los criterios de Wikipedia/Wikidata como periódico digital con dominio oficial confirmado y sin alertas de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elnacional.cat/",
+      "own": true,
+      "text": "título: El Nacional.cat - Última hora política i econòmica de Catalunya, Espanya i internacional; og:site_name: ElNacional.cat; descripción: El Nacional.cat - Última hora política i econòmica de Catalunya, Espanya i internacional. Creat per José Antich"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elnacional.cat/ca/politica/tres-detinguts-en-marc-operacio-financament-illegal-alvise-perez_1742373_102.html",
+      "own": true,
+      "text": "Segueix-nos a Discover Puigdemont Albert Batet Jorge Buxadé Comiats Parlament Detinguts finançament Alvise Borrell Junts Illa Puigdemont L'Empordanet Maragall Estrenes Netflix Preu de la llum avui Temps Catalunya Test De Llengua Mapa de notícies Més Tancar sessió Sí No Iniciar sessió No ets membre d'ElNacional.cat? Uneix-te al Club Has perdut la teva contrasenya? Hi ha massa dispositius amb sessions obertes Vols tancar les sessions obertes a d'altres dispositius? Sí No Política En directe Economia Esports En Blau Societat Cultura Internacional El Temps Eleccions Generals 2026 Notícies Barcelona La Gourmeteria Estil de vida Consum Salut Tecnologia Motor Sostenibilitat Opinió José Antich Jordi Barbeta Gonzalo Boye Pilar Rahola Xavier Antich Pep Antoni Roig Elisa Beni Jordi Cabré Montse Caste…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Nacional_(diario_digital_catal%C3%A1n)",
+      "own": false,
+      "text": "El Nacional (diario digital catalán). periódico digital. El Nacional.cat es un diario digital de información general que nace en Barcelona en marzo de 2016. Su línea editorial asume la opción independentista y, en general, es favorable al catalanismo y el avance del autogobierno de Cataluña."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q46041605",
+      "own": false,
+      "text": "El Nacional: periódico digital. Es: periódico en línea. País: España. Desde: 2016. Web oficial: https://www.elnacional.cat/ (el dominio elnacional.cat)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnacional.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La nueva estafa de WhatsApp: alerta con el falso concurso de baile que te puede acabar robando la cuenta - El Caso (El Caso) | Tres personas heridas por la caída de un falso techo en la estación de Fabra i Puig de Rodalies - El Caso (El Caso) | Usan la cara de Antonio Banderas para vender un falso remedio para la próstata - El Caso (El Caso) | Estas señales delatan un perfil falso cuando buscas pareja por internet - El Caso (El Caso) | Una noticia falsa que alarma: el peligro de las mentiras sobre el Maresme en las redes - Capgròs (Capgròs)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Uno de los asesores de Vox investigados por la Fiscalía Europea fue elegido diputado el 29N"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cat/domain/elnacional.cat\": remote error: tls: handshake failure"
+  ]
+}

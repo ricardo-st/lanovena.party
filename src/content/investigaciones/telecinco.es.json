@@ -1,0 +1,40 @@
+{
+  "domain": "telecinco.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica Telecinco como cadena de televisión generalista privada española, propiedad de Mediaset España, con web oficial en telecinco.es. Wikipedia (E1) confirma que Informativos Telecinco es el espacio informativo de la cadena. Maldita.es (E3) aparece como verificador externo que ha tratado contenidos del medio, lo cual no descalifica al medio sino que muestra actividad de verificación sobre él. La regla establece que si Wikidata o Wikipedia describen el medio como cadena de televisión con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. Es una fuente primaria fiable para sus propias noticias y de referencia general en España.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Informativos_Telecinco",
+      "own": false,
+      "text": "Informativos Telecinco. espacio informativo de la cadena de televisión española Telecinco. Informativos Telecinco es el espacio de noticias de la cadena de televisión española Telecinco. Los informativos están producidos por Atlas News, compañía del mismo grupo."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q301129",
+      "own": false,
+      "text": "Telecinco: canal de televisión generalista privado español. Es: emisora de televisión. Propietario: Mediaset España. País: España. Desde: 1990. Web oficial: https://www.telecinco.es/ (el dominio telecinco.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telecinco.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "No, Ana Pastor no ha sido detenida por promocionar una plataforma de inversión en El Programa de Ana Rosa de Telecinco: es un timo - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Rajoy dice que la corrupción está ligada a la condición humana y no a un partido político | Una manifestación de cientos de familias lucharán por evitar el cierre del colegio Decroly: \"Son 100 años de historia\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

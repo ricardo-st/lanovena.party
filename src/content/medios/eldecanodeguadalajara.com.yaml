@@ -1,0 +1,17 @@
+domain: eldecanodeguadalajara.com
+name: 'El Decano de Guadalajara'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local de Guadalajara con redacción identificada parcialmente, pero sin propietario confirmado.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldecanodeguadalajara.com' }
+  - { label: 'Página principal', url: 'https://eldecanodeguadalajara.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eldecanodeguadalajara.com/index.php/news/21881/accem-reclama-v%C3%ADas-legales-y-seguras-para-evitar-muertes-en-las-rutas-migratorias/' }
+vettedAt: 2026-12-19
+vettedBy: modelo

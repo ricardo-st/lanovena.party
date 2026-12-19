@@ -1,0 +1,17 @@
+domain: eldistrito.es
+name: 'El Distrito'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: F
+reasons:
+  - 'Sin propietario, sin redacción identificable y sin prueba externa (Wikipedia, Wikidata, verificadores) que valide el medio.'
+  - 'Eslogan ''lo que otros callan'' y falta de página legal apuntan a blog o sitio sin criterio editorial formal.'
+evidence:
+  - { label: 'Página principal', url: 'https://eldistrito.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Distrito_de_Braganza' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldistrito.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

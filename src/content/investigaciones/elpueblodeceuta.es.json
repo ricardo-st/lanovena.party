@@ -1,0 +1,40 @@
+{
+  "domain": "elpueblodeceuta.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que el medio se presenta como un portal de noticias de Ceuta, pero no hay ninguna prueba externa (Wikipedia, Wikidata) que confirme que sea un periódico o medio establecido. La prueba E2 sobre Wikipedia solo describe un partido político homónimo ('Partido Socialista del Pueblo de Ceuta'), no el medio digital. No se ha encontrado página legal ni datos RDAP, por lo que el propietario y la redacción son desconocidos. Los verificadores no arrojaron resultados (E3), pero la ausencia de hallazgos en verificadores no prueba fiabilidad. Sin propietario identificado, sin redacción conocida, sin prueba externa de legitimidad periodística y con falta total de transparencia editorial, el veredicto es vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elpueblodeceuta.es/",
+      "own": true,
+      "text": "título: Últimas noticias de Ceuta | El Pueblo de Ceuta; og:site_name: El Pueblo de Ceuta; descripción: Toda la actualidad de Ceuta: política, sociedad, economía, deportes, cultura, sanidad y más."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Partido_Socialista_del_Pueblo_de_Ceuta",
+      "own": false,
+      "text": "Partido Socialista del Pueblo de Ceuta. El Partido Socialista del Pueblo de Ceuta (PSPC) es un partido político español cuyo ámbito de actuación es la ciudad autónoma de Ceuta. Fue inscrito en el registro de partidos políticos del Ministerio del Interior el 31 de enero de 1986, culminando el trabajo de la gestora creada en 1985. Su secretario general actual es José Antonio Sáiz Castañeda."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elpueblodeceuta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comisión Europea lleva a España ante la Justicia europea por la temporalidad en el sector público"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

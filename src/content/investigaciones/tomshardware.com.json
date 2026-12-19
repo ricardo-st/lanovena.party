@@ -1,0 +1,53 @@
+{
+  "domain": "tomshardware.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que Tom's Hardware es una publicación online de tecnología propiedad de Future plc, fundada en 1996. Wikidata (E4) corrobora la existencia del medio y su web oficial en este dominio, aunque atribuye la propiedad a TechMediaNetwork (razón histórica). El RDAP (E1) muestra un registro antiguo de 1997, coherente con la antigüedad declarada. No hay resultados negativos en verificadores (E5), pero tampoco positivos; la ausencia no prueba fiabilidad por sí sola. Se trata de un medio tecnológico consolidado con propietario externo identificado (Future plc) y respaldo en Wikipedia y Wikidata, lo que satisface los requisitos para aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tomshardware.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-09-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tomshardware.com/",
+      "own": true,
+      "text": "título: Tom's Hardware: For The Hardcore PC Enthusiast; og:site_name: Tom's Hardware; descripción: Tom's Hardware helps you buy the best hardware and build the best PC to play, create and work.."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Tom's_Hardware",
+      "own": false,
+      "text": "Tom's Hardware. Online publication owned by Future. Tom's Hardware is an online publication owned by Future plc and focused on technology. It was founded in 1996 by Thomas Pabst. It provides articles, news, price comparisons, videos and reviews on computer hardware and high technology. The site features coverage on CPUs, motherboards, RAM, PC cases, graphics cards, display technology, power supplies and displays, storage, smartphones, tablets, gaming, consoles, and computer peripherals."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q575769",
+      "own": false,
+      "text": "Tom's Hardware: online publication focused on technology. Es: sitio web. Propietario: TechMediaNetwork, Inc.. Desde: 1996. Web oficial: https://www.tomshardware.com (el dominio tomshardware.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tomshardware.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

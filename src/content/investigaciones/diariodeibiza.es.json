@@ -1,0 +1,46 @@
+{
+  "domain": "diariodeibiza.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Diario de Ibiza es un periódico español fundado en 1893, propiedad de Prensa Ibérica, con web oficial en este dominio. Se trata de una prueba externa sólida que cumple los criterios para aprobar. Los verificadores no arrojan resultados negativos (E4), aunque su ausencia tampoco aporta información positiva adicional. El aviso legal (E2) muestra una redacción extensa y secciones bien definidas. La evidencia de Wikidata es suficiente para clasificarlo como aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodeibiza.es/",
+      "own": true,
+      "text": "título: Diario de Ibiza | Noticias y última hora de Ibiza y Formentera; descripción: Encuentra todas las noticias de última hora de Ibiza. Últimas noticias y actualidad de las Pitiusas y sus islas de Ibiza y Formentera"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariodeibiza.es/ibiza/2026/12/18/consell-tramita-multazo-1-34-137633280.html",
+      "own": true,
+      "text": "Saltar al contenido principal Saltar al pie de página Secciones Pitiusas Pitiusas Ibiza Formentera Esquelas Idò! Mola Dominical Baleares Municipios Municipios Ibiza ciudad Formentera Santa Eulària Sant Antoni Sant Joan Sant Josep Fiestas populares Más noticias Más noticias Nacional Internacional Sociedad Tendencias 21 Medio Ambiente Educar es todo Deportes Deportes Deporte local UD Ibiza Fútbol Resultados Baloncesto Fórmula 1 MotoGP Juegos Olímpicos Economía Economía Activos Empresas en Ibiza Especiales Finanzas personales Opinión Opinión Fernando de Lama Cristina Martín Pilar Ruiz Costa Miguel Ángel González Xescu Prats Cartas de los lectores Humor Sucesos Sucesos Delitos informáticos Cultura Cultura abril La recomendación literaria Cine Música Teatro Eventos Club Diario Ocio Ocio Cine TV…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q24937943",
+      "own": false,
+      "text": "Diario de Ibiza: newspaper in Spain. Es: periódico. Propietario: Prensa Ibérica. País: España. Desde: 1893. Web oficial: http://www.diariodeibiza.es/ (el dominio diariodeibiza.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodeibiza.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Aina Calvo declara como investigada por la entrada masiva de inmigrantes a Ceuta"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

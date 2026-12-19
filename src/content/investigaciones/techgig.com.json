@@ -1,0 +1,44 @@
+{
+  "domain": "techgig.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) se presenta como medio de noticias tecnológicas, pero el aviso legal (E3) muestra que en realidad es una plataforma de formación y eventos para desarrolladores (cursos de data science, cumbres empresariales, másterclasses), no un periódico ni un diario. No hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde su condición de medio editorial (E4 sin resultados). El contenido del aviso legal parece además ser código HTML sin renderizar con mezclas de eventos y publicidad, lo que sugiere una web desorganizada o en transición. Sin propietario identificado y sin validación externa alguna, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/techgig.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-01-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://techgig.com/",
+      "own": true,
+      "text": "título: TechGig: Technology News | Latest Tech, AI, Startup \u0026 Developer Updates; og:site_name: techgig.com; descripción: Technology News: Stay ahead with the latest technology and developer news covering AI, machine learning, cloud computing, cybersecurity, startups, funding, programming, DevOps, gadgets, and digital transformation. Get real-time updates from India and the global tech ecosystem."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://techgig.com/data-science-unfiltered?ag=homepage_masterclass",
+      "own": true,
+      "text": "--\u003e Data Science Unfiltered 06 - 07 Jan 2027 Online Location Locations Delhi Mumbai Bangalore --\u003e Why It Matters Overview Outcome Curriculum Instructor More Register Now Login Rajasthan Business Summit 4th Edition Location Locations Delhi Mumbai Bangalore --\u003e Why It Matters Overview Outcome Curriculum Instructor More Overview Sectors in Focus Key Discussion Points Who Should Attend Contact Us --\u003e 2-DAY LIVE ONLINE MASTERCLASS What Nobody Teaches You About Being a Data Scientist From Model Training to Real-World ML: Learn to Evaluate Models, Challenge Assumptions, and Make Better Data-Driven Decisions Nathan Jacob · Data Scientist · Meesho 06–07 January · 4:00 PM–5:00 PM 2-Day Masterclass Series Live Online Certificate of Participation Register Now — ₹5000 FREE View curriculum Limited seats…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22techgig.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Open models gain traction in 2026 as token economics shift"
+    }
+  ],
+  "failures": []
+}

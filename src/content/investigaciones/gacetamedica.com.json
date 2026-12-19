@@ -1,0 +1,51 @@
+{
+  "domain": "gacetamedica.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a ROMCOM Media SL como titular del dominio, con CIF y domicilio en Madrid. La entrada de Wikipedia (E4) describe una revista histórica homónima (1845-1853), no el sitio actual, por lo que no confirma la continuidad editorial ni la fiabilidad del medio digital vigente. El registro RDAP es antiguo (E1), pero eso por sí solo no avala la fuente. No hay resultados en verificadores (E5) ni pruebas externas independientes que corroboren la calidad editorial del sitio actual. Sin una prueba externa que vincule la Gaceta Médica histórica con el portal actual o que valide su labor periodística, no se puede aprobar; se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gacetamedica.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-11-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gacetamedica.com/",
+      "own": true,
+      "text": "título: Gaceta Médica - Periódico líder en información sanitaria y de salud; og:site_name: Gaceta Médica; descripción: Gaceta Médica: Noticias, última hora y actualidad dirigida a médicos, enfermeras y todos los profesionales de la Sanidad"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gacetamedica.com/aviso-legal/",
+      "own": true,
+      "text": "TEMAS Premios BIC 2026 MIR 2027 Gripe Pandemias Estatuto Marco COVID-19 Newsletter Buscar: SECCIONES Política Profesión Investigación Opinión TEMAS POPULARES Premios BIC 2026 Gripe Pandemias Estatuto Marco MIR 2027 Virus Shamonda COVID-19 Premios BIC 2026 Gripe Pandemias Estatuto Marco MIR 2027 Virus Shamonda COVID-19 NOSOTROS Newsletter Hemeroteca El Globalfarma SÍGUENOS EN REDES ANUARIO 2026 Los líderes del sector dibujan la hoja de ruta de este año SÍGUENOS EN REDES Aviso Legal En cumplimiento de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información y de comercio electrónico, ROMCOM Media SL le informa de que es titular del website WWW.GACETAMEDICA.COM De acuerdo con la exigencia del artículo 10 de la Citada Ley, ROMCOM Media SL informa de los siguientes datos:El…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Gaceta_M%C3%A9dica",
+      "own": false,
+      "text": "Gaceta Médica. revista editada en Madrid (1845-1853). La Gaceta Médica, o simplemente Gaceta Médica, fue una revista española de medicina, publicada entre 1845 y 1853 en Madrid."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gacetamedica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid aprueba sus Presupuestos para 2027 con 1.169 millones de euros adicionales para Sanidad | La gripe llama a la puerta en Navidad"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: latribunadeciudadreal.es
+name: 'La Tribuna de Ciudad Real'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio.'
+  - 'Sin página legal ni datos de registro; propietario y redacción no identificados.'
+evidence:
+  - { label: 'Página principal', url: 'https://latribunadeciudadreal.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22latribunadeciudadreal.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

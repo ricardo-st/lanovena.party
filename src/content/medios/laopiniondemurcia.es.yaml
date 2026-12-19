@@ -1,0 +1,17 @@
+domain: laopiniondemurcia.es
+name: 'La Opinión de Murcia'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico español con web oficial en este dominio.'
+  - 'Sin señalamiento en verificadores ni indicios de contenido falso.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.laopiniondemurcia.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5964586' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laopiniondemurcia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

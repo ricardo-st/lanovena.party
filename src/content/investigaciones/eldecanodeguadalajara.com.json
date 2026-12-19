@@ -1,0 +1,39 @@
+{
+  "domain": "eldecanodeguadalajara.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como diario digital local de Guadalajara (E2, E3) y menciona a una jefa de sección y redacción (E3), pero no se identifica al propietario ni empresa editora. No hay prueba externa (Wikipedia, Wikidata, verificadores) que corrobore su fiabilidad; los fact checks no pudieron consultarse (HTTP 429). El contenido visible parece ser noticias locales legítimas, pero sin verificación independiente y con propietario desconocido, la regla exige no aprobar solo con lo que el medio dice de sí mismo. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eldecanodeguadalajara.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-09-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://eldecanodeguadalajara.com/",
+      "own": true,
+      "text": "título: EL DECANO DE GUADALAJARA; og:site_name: EL DECANO DE GUADALAJARA; descripción: Las noticias de Guadalajara ciudad, Provincia y Región. Información al minuto"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://eldecanodeguadalajara.com/index.php/news/21881/accem-reclama-v%C3%ADas-legales-y-seguras-para-evitar-muertes-en-las-rutas-migratorias/",
+      "own": true,
+      "text": "Nube de Tags energía fotovoltaica Actualidad Guadalajaram candidaturas Guadalagua liquidación presupuesto 2023 pensiones alberto rojo colegios gestión directa Ernesto Esteban Trillo siglo futuro Alberto Rojo Beleña pablo bellido sequía y además... El Ayuntamiento cerrará mañana los parques y jardines de la ciudad ante el aviso amarillo por fuertes vientos 18/12/2026 02:29 PM La Banda Provincial de Música ofrecerá su tradicional Concierto de Navidad el 21 de diciembre 18/12/2026 01:39 PM La UAH destina 7,9 millones de euros al futuro campus de Guadalajara en sus presupuestos de 2027 18/12/2026 01:30 PM Guadalajara contará con 30 plazas más en 2027 para atender a personas con discapacidad 18/12/2026 01:19 PM Más noticias noticias destacadas El Ayuntamiento cerrará mañana los parques y jardin…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UAH destina 7,9 millones de euros al futuro campus de Guadalajara en sus presupuestos de 2027"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

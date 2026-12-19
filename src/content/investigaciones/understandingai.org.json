@@ -1,0 +1,39 @@
+{
+  "domain": "understandingai.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) indica que se trata de una publicación en Substack escrita por Timothy B. Lee, un periodista tecnológico conocido que cubre IA para Axios previously. Sin embargo, no hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del autor ni su trayectoria editorial. El dominio es relativamente reciente (E1, 2023). No hay resultados en verificadores (E3), lo cual no aporta información positiva. Los titulares (E4) sugieren contenido analítico sobre IA, pero sin contexto editorial completo. Al faltar pruebas externas y tratarse de un newsletter personal en plataforma de subscriptores sin redacción identificable como organización, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/understandingai.org",
+      "own": false,
+      "text": "Dominio registrado el 2023-01-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.understandingai.org/",
+      "own": true,
+      "text": "título: Understanding AI | Timothy B. Lee | Substack; descripción: Exploring how AI works and how it's changing our world. Click to read Understanding AI, a Substack publication with hundreds of thousands of subscribers."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22understandingai.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "The rapid pace of AI progress is a little bit illusory"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,21 @@
+domain: milenio.com
+name: 'Milenio'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Grupo Multimedios'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que Milenio es un diario nacional mexicano con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores de desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/milenio.com' }
+  - { label: 'Página principal', url: 'https://www.milenio.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.milenio.com/aviso-legal' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Milenio' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2273191' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22milenio.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

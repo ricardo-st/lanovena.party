@@ -1,0 +1,44 @@
+{
+  "domain": "livetradingnews.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como un medio de noticias sobre mercados financieros y tecnología, publicado bajo la marca KXCO by Knightsbridge (E3), lo que permite identificar propietario. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad ni su condición de medio periodístico reconocido (E4). La descripción hace hincapié en un sistema de verificación criptográfica propio (E2, E3), lo cual es inusual y no equivale a validación editorial independiente. El titular actual (E5) es de análisis de mercado, no problemático en sí mismo. Al faltar pruebas externas que confirmen la identidad del medio como fuente fiable y dado que las reglas prohíben aprobar solo con la información que el medio aporta sobre sí mismo, corresponde marcar para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/livetradingnews.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-04-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.livetradingnews.com/",
+      "own": true,
+      "text": "título: Live Trading News — Quantum AI Blockchain Markets | Shayne Heffernan; og:site_name: Live Trading News; descripción: Quantum AI and blockchain market intelligence by Shayne Heffernan. Real-time analysis of stocks, FX, biotech, cryptocurrency, and emerging technology. Every new story cryptographically signed."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.livetradingnews.com/about",
+      "own": true,
+      "text": "Trading Stocks FX Gold AI Quantum Blockchain Research Energy Space Biotech ASEAN Knightsbridge Live Wires Write for us Sign in LiveTradingNews .com Trading Stocks FX Gold AI Quantum Blockchain Research More AI Quantum Blockchain Research Energy Space Biotech ASEAN Knightsbridge Write for us Sign in S\u0026P 500 — — BTC — — ETH — — NVDA — — GOLD — — NASDAQ 100 — — SOL — — XRP — — About Live Trading News A newsroom you can verify. Markets, policy and the architecture of global trade. Every new story is signed, anchored and auditable. Live Trading News is published under the kxco brand by KXCO by Knightsbridge — the unification layer for global trade. Our coverage runs from traditional capital markets and policy through the infrastructure that quietly settles the world’s commerce — tokenisation ra…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22livetradingnews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "The Battle for High-Speed Compute: Quantum vs GPUs"
+    }
+  ],
+  "failures": []
+}

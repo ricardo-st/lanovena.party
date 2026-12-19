@@ -1,0 +1,46 @@
+{
+  "domain": "blog.google",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que blog.google es el blog oficial de Google y lo clasifica como blog. La página principal (E2) indica que es el canal de noticias corporativo de Google. Se trata de una web oficial de una empresa sobre sus propias noticias, lo cual encaja en la categoría 'empresa' como fuente primaria sobre sí misma. No se han encontrado señalamientos de verificadores ni indicios de granja de contenido o IA. Al ser un blog corporativo y no un medio periodístico independiente, su fiabilidad es alta para noticias sobre Google, aunque limitada a ese ámbito.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/blog.google",
+      "own": false,
+      "text": "Dominio registrado el 2016-08-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://blog.google/",
+      "own": true,
+      "text": "título: News from Google | Google Product and Technology News and Stories; og:site_name: blog.google; descripción: Get the latest news and stories about Google products, technology and innovation on News from Google, Google's official blog."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q142396021",
+      "own": false,
+      "text": ": Google’s official company blog. Es: blog. Web oficial: https://blog.google/ (el dominio blog.google)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22blog.google%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Todas las aplicaciones de Google Play son seguras. ¿Verdadero o falso? - Kaspersky (Kaspersky) | Estos son los lugares donde Google Maps no permite añadir reseñas - Xataka Móvil (Xataka Móvil) | Google limita las respuestas de su chatbot de IA Gemini sobre elecciones - Forbes México (Forbes México)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Gemini Helium: fast AI for high-volume workloads"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "chicureohoy.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como portal de noticias local de Chicureo (E1), una comuna de Chile. Su aviso legal indica registro en DIBAM y depósito legal desde 2016, lo que sugiere cierta formalidad (E2). Sin embargo, no hay prueba externa: no aparece en Wikipedia ni Wikidata, y los verificadores no arrojan resultados (E3), lo cual no avala su fiabilidad. No se identifica propietario ni redacción con nombre. Al ser un medio local sin criterio editorial verificable externamente y sin prueba de tercera parte, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.chicureohoy.cl/",
+      "own": true,
+      "text": "título: Chicureohoy - Chicureo Hoy; og:site_name: Chicureo Hoy; descripción: El portal de noticias de Chicureo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.chicureohoy.cl/quienes-somos/",
+      "own": true,
+      "text": "Copyright © 2024 ChicureoHoy Medio electrónico registrado en DIBAM | conforme a la Ley 19,733 Deposito Legal 2016 QUIENES SOMOS CONTACTO"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22chicureohoy.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Operación Alcatraz: Gendarmería acusa daño a la moral institucional por corrupción en Colina 2"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

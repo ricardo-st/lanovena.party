@@ -1,0 +1,26 @@
+{
+  "domain": "elindicadornoticias.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido acceder ni a la página de inicio (HTTP 403) ni al RDAP (HTTP 404), lo que impide verificar la identidad del propietario, la redacción o cualquier dato institucional. No hay resultados en verificadores (E1), pero esa ausencia no avala la fiabilidad. El único titular disponible (E2) proviene del propio medio inaccesible, por lo que no aporta contexto externo. Sin Wikipedia, Wikidata ni ninguna prueba externa que respalde la existencia y seriedad del medio, y con imposibilidad de acceso a su web, no es posible aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elindicadornoticias.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "COCODI fortalece el orden, la evaluación y el cumplimiento de objetivos en la Fiscalía Anticorrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

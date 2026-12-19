@@ -1,0 +1,40 @@
+{
+  "domain": "noticiastrabajo.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe NoticiasTrabajo como periódico digital español desde 2017 con web oficial en este dominio, lo que en principio permitiría aprobarlo. Sin embargo, el aviso legal (E2) revela que la propiedad es de una agencia de SEO y marketing (BECA, S.L.) con domicilio en Roquetas de Mar, lo que apunta fuertemente a un medio operado por una empresa de servicios SEO más que por una redacción periodística tradicional. No se ha podido consultar verificadores externos ni RDAP. La combinación de propietario SEO sin redacción identificable genera dudas razonables sobre su criterio editorial. Con estas dudas, procedo a marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.noticiastrabajo.es/",
+      "own": true,
+      "text": "título: NoticiasTrabajo: Líder en noticias de economía, empleo y laboral en España; og:site_name: NoticiasTrabajo; descripción: Última hora sobre economía nacional, europea y mundial, empleo, derecho laboral, educación, vivienda, tecnología y estilo de vida."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.noticiastrabajo.es/aviso-legal/",
+      "own": true,
+      "text": "Es noticia: Precio de la luz PGE Mercadona Lotería Navidad Philip Morris Hernández de Cos Hackeo Escudo social Pensión de viuedad Banco de España Ley de empleo de calidad Figaredo Ayudas Precio Gasolina BCE Ofertas de Empleo Oposiciones Derecho Laboral Economía Pensiones Consumo Ahorro e Inversión Declaración de la Renta Agricultura Educación Sociedad Autónomos Política Estilo de vida Cómo Síguenos en: Noticiastrabajo en Facebook Noticiastrabajo en X.com Noticiastrabajo en Instagram Noticiastrabajo en Tiktok Noticiastrabajo en Youtube Noticiastrabajo en Google News Noticiastrabajo ÚLTIMA HORA EMPLEO ECONOMÍA SOCIEDAD EDUCACIÓN ESTILO DE VIDA Seguir Aviso legal Información general Con el fin de cumplir con la legalidad vigente y otorgar seguridad y confianza a todos sus usuarios, le informa…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q125822421",
+      "own": false,
+      "text": "NoticiasTrabajo: Periódico digital. Es: periódico en línea. País: España. Desde: 2017. Web oficial: https://www.noticiastrabajo.es/ (el dominio noticiastrabajo.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tabla con la subida de las pensiones de viudedad en 2027 y cómo quedan las cuantías mínimas, media y máxima | Tabla con la subida de las pensiones de jubilación en 2027 y cómo quedan las cuantías mínimas, máxima y según tu nómina"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

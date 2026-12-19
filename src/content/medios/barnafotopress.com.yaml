@@ -1,0 +1,16 @@
+domain: barnafotopress.com
+name: 'Barnafotopress'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que avale el medio.'
+  - 'Sin página legal ni propietario identificable; no se puede verificar quién opera el sitio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/barnafotopress.com' }
+  - { label: 'Página principal', url: 'https://barnafotopress.com/' }
+vettedAt: 2026-12-19
+vettedBy: modelo

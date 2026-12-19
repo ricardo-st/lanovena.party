@@ -1,0 +1,58 @@
+{
+  "domain": "atlas-news.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Atlas News como agencia de noticias española, filial de Mediaset España, con web oficial en este dominio. El aviso legal (E3) confirma que el propietario es Grupo Audiovisual Mediaset España Comunicación, S.A.U., empresa identificada con CIF y domicilio social. Los verificadores no muestran señalamientos negativos (E6). La prueba externa de Wikipedia y Wikidata junto con la identificación clara del propietario满足 los criterios para aprobar. Se trata de una agencia de prensa legítima y establecida desde 1998.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/atlas-news.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.atlas-news.com/",
+      "own": true,
+      "text": "título: Atlas news; descripción: Atlas News es la agencia de noticias y productora audiovisual de Grupo Audiovisual Mediaset España Comunicación."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.atlas-news.com/aviso-legal/",
+      "own": true,
+      "text": "common.go-to-content NEWS AGENCY BROADCAST CORPORATE CREATIVITY QUIÉNES SOMOS CONTACTO Buscar contenidos Aviso Legal 1. Deber de la información 2. Descripción de Servicios 3. Normativa aplicable 4. Responsabilidad por el uso de los contenidos en internet 5. Responsabilidad por el uso de enlaces a través del portal www.atlas-news.com 6. Propiedad intelectual e industrial 7. Responsabilidad de MEDIASET ESPAÑA por el funcionamiento del portal www.atlas-news.com 8. Privacidad y protección de datos de carácter personal 9. Uso de cookies por parte de MEDIASET ESPAÑA 10. Modificaciones de las Condiciones Generales 11. Responsabilidad del usuario 12. Fuero 1. Deber de la información En cumplimiento con el deber de información recogido en el artículo 10 de la Ley 34/2002 de 11 de julio, de Servicio…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Atlas_News",
+      "own": false,
+      "text": "Atlas News. Agencia de noticias de España. Atlas News, o simplemente Atlas, es una agencia de información audiovisual perteneciente a Mediaset España y constituida en 1998. En sus cinco primeros años, se convirtió en la principal proveedora de noticias de televisión para los medios locales. Desde sus inicios en la sede de Telecinco, Atlas nació como una agencia multimedia y multisoporte, cubriendo diariamente más de 200 informaciones. Actualmente, la agencia filial a Mediaset España produce noticias nacionales, internacionales, sucesos, política, economía y deportes, entre otras cosas. Las redacciones de Informativos Telecinco y Noticias Cuatro se informan diariamente a través de su agencia."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8191322",
+      "own": false,
+      "text": "Atlas News: Agencia de noticias de España. Es: agencia de noticias. Propietario: MFE - MediaForEurope. País: España. Desde: 1998. Web oficial: http://www.atlas-news.com (el dominio atlas-news.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22atlas-news.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Novena semana de huelga del profesorado de la educación pública en la Comunidad de Madrid"
+    }
+  ],
+  "failures": []
+}

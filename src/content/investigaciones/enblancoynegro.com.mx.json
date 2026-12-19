@@ -1,0 +1,46 @@
+{
+  "domain": "enblancoynegro.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "La única prueba externa relevante (E3) corresponde a Wikipedia sobre el concepto fotográfico 'fotografía en blanco y negro', no al medio homónimo, por lo que no aporta verificación alguna. E1 y E2 son autodescripciones del propio sitio; se identifica como un portal de noticias locales de Chihuahua, México, pero no se confirma propietario ni equipo redactor. E4 muestra ausencia de resultados en verificadores, lo cual no avala fiabilidad. Sin una prueba externa que confirme la existencia editorial del medio como periódico o diario, y con dudas razonables sobre su estructura organizativa, se decide revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://enblancoynegro.com.mx/",
+      "own": true,
+      "text": "título: En blanco y Negro | Noticias de Chihuahua | Noticias chihuahua; og:site_name: En Blanco y Negro; descripción: Noticias de Chihuahua. Mantente informado de los sucesos más importantes a través de En Blanco y Negro. Denuncia Ciudadana (614) 312 2629"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://enblancoynegro.com.mx/2026/12/18/desmiente-universal-music-triunfo-legal-de-christian-nodal-y-sus-padres-aseguran-que-el-juicio-sigue-vigente/",
+      "own": true,
+      "text": "Skip to content Heroica ciudad de Chihuahua, Chih. México 18 de diciembre 2026 9:06 pm Local Estado Columna Internacional Nacional Policiaca Principales Deportes Ocio Horoscopos Obituario Podcast Local Estado Columna Internacional Nacional Policiaca Principales Deportes Ocio Horoscopos Obituario Podcast Desmiente Universal Music triunfo legal de Christian Nodal y sus padres; aseguran que el juicio sigue vigente Ocio Samantha M diciembre 18, 2026 12:07 pm Publicidad CDMX.- La disquera Universal Music Group calificó como “totalmente falso” el comunicado difundido por la empresa JG Music Group, en el que se aseguraba que Christian Nodal y sus padres, Jaime González y Christy Nodal, habían ganado el litigio que mantienen desde hace años en tribunales. A través de una tarjeta informativa presen…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Fotograf%C3%ADa_en_blanco_y_negro",
+      "own": false,
+      "text": "Fotografía en blanco y negro. género fotográfico. La fotografía en blanco y negro es una frase adjetiva utilizada sobre todo en el cine y la fotografía para describir varias formas de tecnología visual. La fotografía en blanco y negro se caracteriza por la ausencia de colorido, debido a su naturaleza química, que se compone de haluros de plata. En un primer paso, la película se expone a una determinada cantidad de luz en una cámara oscura o fotográfica, con lo que se obtiene una imagen latente que aún no se puede ver. Se revela con líquidos especiales, y puede pasarse por un baño de paro, con lo que se obtiene la imagen. Por último se fija la imagen, para que sea químicamente estable y no reaccione ante la luz ni ante otros agentes exteriores."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22enblancoynegro.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Andrea Chávez rumbo a 2027: encuesta revela cómo se divide la intención de voto en Ciudad Juárez 👉 Estado"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

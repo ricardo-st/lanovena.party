@@ -1,0 +1,58 @@
+{
+  "domain": "efectococuyo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Efecto Cocuyo como un sitio web de noticias venezolano, cofundado en 2015 por periodistas reconocidas (Laura Weffer, Luz Mely Reyes, Josefina Ruggiero), con web oficial en este dominio. Wikidata lo cataloga además como organización de verificación de datos. Los resultados de verificadores (E6) muestran que el propio medio publica desmentidos y fact-checks, no que sea señalado como fuente falsa. La prueba externa de Wikipedia y Wikidata es suficiente para aprobar según las reglas. El propietario exacto no consta explícitamente en las pruebas, pero la identidad editorial está clara (E4). Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/efectococuyo.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-12-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://efectococuyo.com/",
+      "own": true,
+      "text": "título: Página de Inicio – Efecto Cocuyo; og:site_name: Efecto Cocuyo; descripción: Lo Más Reciente"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://efectococuyo.com/venezuela-migrante/tribunal-apelaciones-trump-cancelo-ilegalmente-tps/",
+      "own": true,
+      "text": "Apóyanos Apóyanos Buscar: Política La Humanidad Economía Solaz Venezuela Migrante Cocuyo Chequea Más Noticias Internacionales Opinión Salud Sucesos Deportes Especiales Sobre nosotras Nuestra filosofía institucional Política de neutralidad Metodología de verificación Apóyanos Política La Humanidad Economía Solaz Venezuela Migrante Cocuyo Chequea Más Noticias Internacionales Opinión Salud Sucesos Deportes Especiales Sobre nosotras Nuestra filosofía institucional Política de neutralidad Metodología de verificación Buscar: Publicidad Tribunal de apelaciones reafirma que Trump canceló ilegalmente el TPS a migrantes venezolanos En el fallo, los jueces de apelaciones otorgaron una suspensión administrativa de siete días. Por EFE @EFEnoticias ● Venezuela Migrante ● 8 diciembre, 2026 8:25 pm El Tri…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Efecto_Cocuyo",
+      "own": false,
+      "text": "Efecto Cocuyo. sitio web de noticias venezolano. Efecto Cocuyo es un sitio web venezolano dedicado a los medios independientes. La página web fue cofundada en enero de 2015 por Laura Weffer, la exdirectora del periódico venezolano Diario 2001 Luz Mely Reyes, ambas periodistas premiadas, y Josefina Ruggiero, exdirectora de contenido de Cadena Capriles."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20647196",
+      "own": false,
+      "text": "Efecto Cocuyo: sitio web de noticias venezolano. Es: sitio web, sitio web de noticias, organización de verificación de datos. País: Venezuela. Desde: 2015. Web oficial: https://efectococuyo.com (el dominio efectococuyo.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22efectococuyo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Vivir dos años en EEUU no garantiza la residencia: la estafa viral de abogados hechos con Inteligencia Artificial - Efecto Cocuyo (Efecto Cocuyo) | Tribunal estadounidense no confirmó que Maduro es colombiano, como dijo Blanca Rosa Mármol - Efecto Cocuyo (Efecto Cocuyo) | Son falsas las facturas y el comunicado del SENIAT sobre IVA por «Defensa de Maduro» - Efecto Cocuyo (Efecto Cocuyo) | Corpoelec no publicó comunicado sobre racionamientos eléctricos de cinco horas desde mayo - Efecto Cocuyo (Efecto Cocuyo) | Ministro del Trabajo confirma que no hubo aumento del salario mínimo: El incremento fue $200 de bono de guerra y 40 de cestatickets - Efecto Cocuyo (Efecto Cocuyo)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuestadora que da 47% de intención de voto a Delcy Rodríguez no tiene ficha técnica ni estudios de opinión previos"
+    }
+  ],
+  "failures": []
+}

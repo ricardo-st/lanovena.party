@@ -1,0 +1,18 @@
+domain: flipr.com.ar
+name: 'Flipr.news'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificables; el aviso legal solo muestra un formulario de registro.'
+  - 'Dominio registrado recientemente (2021) y sin prueba externa de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/flipr.com.ar' }
+  - { label: 'Página principal', url: 'https://flipr.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://flipr.com.ar/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22flipr.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

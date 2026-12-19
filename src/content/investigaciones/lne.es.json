@@ -1,0 +1,40 @@
+{
+  "domain": "lne.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que La Nueva España es un periódico español fundado en 1936, propiedad de Prensa Ibérica, con web oficial en lne.es. Se trata de un medio histórico y consolidado. Los verificadores no arrojan resultados negativos (E3), aunque la ausencia de hallazgos no prueba fiabilidad por sí sola. El propietario está identificado externamente. Cumple los criterios para aprobación como diario con prueba externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lne.es/",
+      "own": true,
+      "text": "título: La Nueva España - Diario Independiente de Asturias; descripción: Diario Líder de Asturias, las noticias y la información de Asturias, Gijón, Oviedo, Avilés, Siero, Las Cuencas, Oriente, Occidente y toda la información nacional e internacional, deportes, opinión, economía, sociedad, ocio, blogs y participación de los lectores."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2227240",
+      "own": false,
+      "text": "La Nueva España: periódico de Asturias (1936-). Es: periódico. Propietario: Prensa Ibérica. País: España. Desde: 1936. Web oficial: http://www.lne.es/ (el dominio lne.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lne.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Javi Amann, que representará la obra «Cucaracha» en Oviedo: «El teatro tiene que plantear preguntas»"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

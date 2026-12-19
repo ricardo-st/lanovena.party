@@ -1,0 +1,18 @@
+domain: identidadcorrentina.com.ar
+name: 'Identidad Correntina'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin página legal accesible; propietario y redacción no identificados.'
+  - 'La descripción del sitio menciona ''HTML Template'', lo que sugiere falta de identidad editorial real.'
+  - 'Sin resultados en verificadores ni fuentes externas que avalen al medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/identidadcorrentina.com.ar' }
+  - { label: 'Página principal', url: 'https://www.identidadcorrentina.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22identidadcorrentina.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

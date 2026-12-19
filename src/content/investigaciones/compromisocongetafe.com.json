@@ -1,0 +1,44 @@
+{
+  "domain": "compromisocongetafe.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (aviso legal del propio medio) describe claramente que se trata de la web oficial de comunicación de Más Madrid Compromiso con Getafe, una coalición política local que obtuvo tres concejales en las elecciones locales de 2023. E2 confirma la identidad como organización política. Sin embargo, no hay prueba externa (Wikipedia, Wikidata ni verificadores) que corrobore la fuente; E4 muestra que no hay resultados en verificadores, lo cual no prueba fiabilidad. El contenido es esencialmente informativo/comunicado de una organización política, más cercano a un portal de organizador o nota de prensa que a un periodístico independiente. Al faltar prueba externa y tratarse de un medio puramente orgánico/político sin redacción periodística identificable, la evidencia no basta para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/compromisocongetafe.com",
+      "own": false,
+      "text": "Dominio registrado el 2018-12-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://compromisocongetafe.com/",
+      "own": true,
+      "text": "título: Más Madrid Compromiso con Getafe; og:site_name: Más Madrid Compromiso con Getafe; descripción: Últimas noticias Facebook Twitter Youtube Instagram ¡Inscríbete! La actividad la realizamos en nombre de Más Madrid Compromiso con Getafe, que es la coalición…"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://compromisocongetafe.com/quienes-somos/",
+      "own": true,
+      "text": "Saltar al contenido Más Madrid Compromiso con Getafe Alternar el menú móvil Alternar el campo de búsqueda Buscar: Inicio Quiénes somos Actividades ¡Únete! No te quedes sin votar Prensa Contacta Inicio Quiénes somos Actividades ¡Únete! No te quedes sin votar Prensa Contacta Quiénes somos Compromiso con Getafe es una organización comprometida con la defensa y el desarrollo de un espacio político abierto, plural y progresista capaz de incidir en un mayor bienestar de la ciudadanía de Getafe. Creemos en la necesidad de trabajar en respuestas colectivas con vocación de permanencia trabajando a medio y largo plazo. En las elecciones locales de 2023 , la candidatura de Más Madrid Compromiso con Getafe conseguimos 10.034 votos (10,81%), aumentando la representación en el Ayuntamiento de Getafe con…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22compromisocongetafe.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Tienes derecho a voto?"
+    }
+  ],
+  "failures": []
+}

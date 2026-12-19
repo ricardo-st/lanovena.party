@@ -1,0 +1,18 @@
+domain: telecinco.es
+name: 'Telecinco'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Mediaset España'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que Telecinco es cadena de televisión española propiedad de Mediaset España con web oficial en telecinco.es.'
+  - 'Wikipedia describe Informativos Telecinco como el espacio informativo de la cadena.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Informativos_Telecinco' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q301129' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22telecinco.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

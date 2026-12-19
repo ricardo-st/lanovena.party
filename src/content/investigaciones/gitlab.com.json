@@ -1,0 +1,47 @@
+{
+  "domain": "gitlab.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) confirma que GitLab es un producto de GitLab Inc., una compañía de código abierto dedicada al control de versiones y DevOps. La página principal (E2) y el aviso legal (E3) identifican claramente a la empresa, su propietario y su actividad. Se trata de la web oficial de una empresa sobre sus propias noticias y productos, lo que la convierte en fuente primaria (tipo 'empresa'). No hay indicios de granja de contenido ni señalamiento por verificadores. Se aprueba como fuente primaria sobre sí misma.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gitlab.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-01-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://about.gitlab.com/",
+      "own": true,
+      "text": "título: GitLab - Speed with control for agentic software engineering; og:site_name: GitLab; descripción: Teams and agents ship trusted software faster with GitLab, the intelligent orchestration platform with context and governance for the entire software lifecycle."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://about.gitlab.com/company/",
+      "own": true,
+      "text": "Close To search repositories and projects, login to gitlab.com . Suggestions GitLab Duo Agent Platform Code Suggestions (AI) CI/CD GitLab on AWS GitLab on Google Cloud Why GitLab? Platform DevOps CI/CD Source Code Management Agile Delivery Artifact Management Security \u0026 Governance Application Security Testing Governance \u0026 Compliance Secrets Management Supply Chain Security Dependency Firewall Agentic AI \u0026 Context Duo Agent Platform Orbit Context Graph Visibility \u0026 Measurement Explore the Platform Solutions Outcomes DevOps Modernization Security Modernization AI Modernization By size Enterprise Small Business Startups Industries Financial Services Public Sector Telecommunications Automotive Education Aerospace View all Solutions Pricing Resources Discover Docs University Demo Series Demo Hu…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/GitLab",
+      "own": false,
+      "text": "GitLab. Software de control de versiones. Gitlab Inc. es una compañía de núcleo abierto y es la principal proveedora del software GitLab, un servicio web de forja, control de versiones y DevOps basado en Git. Además de gestor de repositorios, el servicio ofrece también alojamiento de wikis y un sistema de seguimiento de errores, todo ello publicado bajo una licencia de código abierto, principalmente."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Amazon Ergo is now on GitLab Duo Agent Platform"
+    }
+  ],
+  "failures": [
+    "Wikidata Q16639197: unexpected end of JSON input",
+    "fact checks: HTTP 429"
+  ]
+}

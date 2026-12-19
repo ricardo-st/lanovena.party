@@ -1,0 +1,39 @@
+{
+  "domain": "identidadcorrentina.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "El medio no tiene página legal accesible (E2), por lo que no se puede identificar propietario ni redacción. La descripción del sitio incluye 'Newspaper \u0026 Magazine HTML Template', lo que sugiere que podría estar construido sobre una plantilla genérica sin contenido editorial real (E2). No hay entradas en Wikipedia, Wikidata ni verificadores externos (E3) que respalden su existencia como medio legítimo. Un registro RDAP antiguo (E1) por sí solo no aporta fiabilidad. Sin propietario identificable, sin prueba externa y con indicios de ser una web de bajo esfuerzo editorial, corresponde enviar a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/identidadcorrentina.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2017-03-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.identidadcorrentina.com.ar/",
+      "own": true,
+      "text": "título: Identidad Correntina; og:site_name: Identidad Correntina » www.identidadcorrentina.com.ar; descripción: Newspaper \u0026 Magazine HTML Template"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22identidadcorrentina.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vox endurece su discurso migratorio y habla de 10,43 millones | Vox endurece su discurso migratorio y habla de 10,43 millones"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

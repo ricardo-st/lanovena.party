@@ -1,0 +1,19 @@
+domain: diariodeibiza.es
+name: 'Diario de Ibiza'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Prensa Ibérica'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico español desde 1893, propiedad de Prensa Ibérica.'
+  - 'Sin señalamientos en verificadores de fact-checking.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diariodeibiza.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariodeibiza.es/ibiza/2026/12/18/consell-tramita-multazo-1-34-137633280.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q24937943' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodeibiza.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

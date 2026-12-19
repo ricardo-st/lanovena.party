@@ -1,0 +1,17 @@
+domain: elpueblodeceuta.es
+name: 'El Pueblo de Ceuta'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que identifique el medio como periódico o publicación establecida.'
+  - 'Propietario y redacción desconocidos; sin página legal ni datos de registro.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elpueblodeceuta.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Partido_Socialista_del_Pueblo_de_Ceuta' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elpueblodeceuta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: france24.com
+name: 'France24.com'
+status: aprobado
+kind: digital
+country: FR
+language: fr
+owner: 'France 24'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata confirma que France24.com es el periódico en línea de France 24, cadena internacional de Francia.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/france24.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q30097304' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22france24.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

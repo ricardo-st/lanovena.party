@@ -1,0 +1,18 @@
+domain: rtings.com
+name: 'RTINGS.com'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo describe como sitio de reseñas de tecnología, no como medio periodístico formal.'
+  - 'Sin propietario identificado externamente ni verificaciones disponibles.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rtings.com' }
+  - { label: 'Página principal', url: 'https://www.rtings.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.rtings.com/company/about-us' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q131125380' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rtings.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

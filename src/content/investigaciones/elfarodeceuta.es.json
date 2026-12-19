@@ -1,0 +1,53 @@
+{
+  "domain": "elfarodeceuta.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-19",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen El Faro de Ceuta como un diario español editado en Ceuta desde 1934, con web oficial en elfarodeceuta.es. El aviso legal (E2) confirma que la empresa editora es Joaquín Ferrer y Cía, S.L., registrada en el Registro Mercantil de Ceuta. No hay señalamientos en verificadores (E5). La prueba externa de Wikipedia/Wikidata más los datos legales del propio medio son suficientes para aprobarlo según las reglas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elfarodeceuta.es/",
+      "own": true,
+      "text": "título: El Faro de Ceuta | Edición digital del Decano de la ciudad; og:site_name: El Faro de Ceuta; descripción: Toda la información sobre Ceuta, actualizada al minuto. Últimas noticias y vídeos de FaroTV sobre sucesos, política, inmigración, frontera, cultura, sanidad..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elfarodeceuta.es/aviso-legal/",
+      "own": true,
+      "text": "Contacto Horarios de Barcos by Kikoto Vuelos Sorteo Cruz Roja COPE Ceuta Portal del suscriptor sábado 19 de diciembre de 2026 Sucesos Tribunales Política Frontera Educación Sociedad Sociedad caballa Deportes Marruecos Opinión Editorial Cartas al director Colaboraciones Viñeta Sin resultados Ver todos los resultados Sucesos Tribunales Política Frontera Educación Sociedad Sociedad caballa Deportes Marruecos Opinión Editorial Cartas al director Colaboraciones Viñeta Sin resultados Ver todos los resultados Sin resultados Ver todos los resultados Aviso legal - Protección de datos Compartir en Whatsapp Compartir en Facebook Edita: Joaquín Ferrer y Cía, S.L. C.Sargento Mena, 8 Ceuta T.956-524148 En conformidad al Art.10 de la Ley 34/2002, de 11 de julio, de servicios de la sociedad de la informac…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Faro_de_Ceuta",
+      "own": false,
+      "text": "El Faro de Ceuta. periódico. El Faro de Ceuta es un diario español editado en Ceuta desde el 2 de octubre de 1934. Pertenece al Grupo Faro, propietario también de El Faro de Melilla, y en la actualidad constituye el periódico más antiguo de Ceuta."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17276360",
+      "own": false,
+      "text": "El Faro de Ceuta: periódico. Es: diario. Desde: 1934. Web oficial: http://elfarodeceuta.es/ (el dominio elfarodeceuta.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elfarodeceuta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Adiós a algunas jubilaciones a los 60 años: qué cambia en 2027 y qué ocurre con los coeficientes reductores"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

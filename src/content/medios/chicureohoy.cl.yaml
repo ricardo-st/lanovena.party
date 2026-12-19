@@ -1,0 +1,17 @@
+domain: chicureohoy.cl
+name: 'Chicureo Hoy'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Portal local de noticias de Chicureo (Chile) con某些 formalidad legal pero sin propietario identificado.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata que respalden su fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.chicureohoy.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.chicureohoy.cl/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22chicureohoy.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

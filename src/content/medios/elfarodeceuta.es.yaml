@@ -1,0 +1,20 @@
+domain: elfarodeceuta.es
+name: 'El Faro de Ceuta'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Joaquín Ferrer y Cía, S.L.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español con web oficial en este dominio.'
+  - 'Propietario identificado: Joaquín Ferrer y Cía, S.L., con datos registrales.'
+evidence:
+  - { label: 'Página principal', url: 'https://elfarodeceuta.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elfarodeceuta.es/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Faro_de_Ceuta' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q17276360' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elfarodeceuta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo

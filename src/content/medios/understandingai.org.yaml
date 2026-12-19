@@ -1,0 +1,17 @@
+domain: understandingai.org
+name: 'Understanding AI'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Newsletter personal en Substack sin prueba externa de fiabilidad ni verificación independiente.'
+  - 'Dominio registrado en 2023, sin historial editorial verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/understandingai.org' }
+  - { label: 'Página principal', url: 'https://www.understandingai.org/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22understandingai.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-19
+vettedBy: modelo
