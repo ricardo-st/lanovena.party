@@ -1,0 +1,18 @@
+domain: eldigitalsur.com
+name: 'El Digital Sur'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se identifica como periódico digital de Tenerife desde 2007, pero sin prueba externa que lo respalde.'
+  - 'No consta en Wikipedia, Wikidata ni en informes de verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldigitalsur.com' }
+  - { label: 'Página principal', url: 'https://eldigitalsur.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eldigitalsur.com/tenerifesur/granadilla/granadilla-abona-incorpora-planta-escombros-complejo-ambiental-tenerife/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldigitalsur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

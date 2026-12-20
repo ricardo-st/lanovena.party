@@ -1,0 +1,39 @@
+{
+  "domain": "adnmichoacan.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 12 de noviembre de 2025 (E1), lo que indica un medio extremadamente nuevo. No se ha encontrado ninguna página legal ni información sobre propietario o redacción (solo E2, que es autodescritiva). No hay presencia en verificadores (E3) ni en Wikipedia o Wikidata. Sin al menos una prueba externa que respalde la identidad y fiabilidad del medio, no es posible aprobarlo. La ausencia total de datos verificables externos lleva a vetar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/adnmichoacan.com",
+      "own": false,
+      "text": "Dominio registrado el 2025-11-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://adnmichoacan.com/",
+      "own": true,
+      "text": "título: ADN Michoacán - Noticias Locales y Regionales; descripción: ADN Michoacán - Tu fuente de noticias locales, municipales, seguridad, cultura y deportes en Michoacán"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22adnmichoacan.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Noticias Locales y Regionales"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

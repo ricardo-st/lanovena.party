@@ -1,0 +1,19 @@
+domain: eldiarioar.com
+name: 'elDiarioAR'
+status: aprobado
+kind: digital
+country: AR
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico en línea argentino con web oficial en este dominio.'
+  - 'No hay señalamiento de verificadores contra el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldiarioar.com' }
+  - { label: 'Página principal', url: 'https://www.eldiarioar.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldiarioar.com/quienes-somos/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q101152914' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldiarioar.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

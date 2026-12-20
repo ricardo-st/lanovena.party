@@ -1,0 +1,51 @@
+{
+  "domain": "meer.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Meer es una revista en línea de artes y cultura con sede en Montenegro y que meer.com es su web oficial, lo cual cumple el criterio de prueba externa. Sin embargo, la propia descripción del medio (E2) se define como un 'canal de información innovador' sin precisar modelo editorial ni equipo periodístico identificable. El contenido visible (E3) parece más literario/creativo que periodístico riguroso. No hay resultados en verificadores (E5), pero su ausencia tampoco avala fiabilidad. La fecha de registro antigua (E1) no aporta valor probatorio por sí sola. Falta confirmar propietario, redacción y si opera con criterios editoriales reales; sin esa información, la duda impide aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/meer.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-12-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.meer.com/en",
+      "own": true,
+      "text": "título: Meer | English edition; descripción: Meer is an innovative information channel providing a constant stream of updates, stories and articles written in six different languages."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.meer.com/en/106326-death-life-and-a-return-to-imagination",
+      "own": true,
+      "text": "Menu Feature Magazine Calendar Authors Categories Architecture \u0026 Design Art Culture Economy \u0026 Politics Entertainment Fashion Feature Food \u0026 Beverage Science \u0026 Technology Sport Travel Wellness Profiles Artists Associations Curators Fairs Festivals Foundations Galleries Libraries Museums Places Publishers Theatres Editions English Español Français Deutsch Italiano Português Death, life, and a return to imagination A tale of fire thieves 9 May 2026, John Macanas She believed she was the heat, and as the heat, she felt everything ancient about it, and the primal knowledge that came with it IKaggen, Matarisvan, Prometheus, and Maui were heroes, tricksters, and fire thieves. Adila has been thinking of fire a lot lately. It’s likely due to the scorching summer in Vancouver, the smoke from the int…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q130481425",
+      "own": false,
+      "text": "Meer: online arts and culture magazine. Es: publicación en línea, revista en línea. País: Montenegro. Web oficial: https://meer.com (el dominio meer.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22meer.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cien años, tres meses y tres días"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,47 @@
+{
+  "domain": "elcomercio.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen El Comercio como un periódico español editado en Gijón, propiedad de Vocento, con fundación en 1878. La web oficial coincide con el dominio evaluado (E4). La página principal (E1) confirma la identidad editorial. Se trata de un diario consolidado, con propietario identificado y más de un siglo de historia. Los verificadores no arrojaron resultados por error HTTP 429, pero dado el respaldo externo de Wikipedia y Wikidata como periódico reconocido, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elcomercio.es/",
+      "own": true,
+      "text": "título: EL COMERCIO de Asturias - Últimas noticias y actualidad; og:site_name: El Comercio: Diario de Asturias; descripción: Diario de Asturias. Noticias de Asturias, Oviedo, Gijón, Avilés, Cuencas, Siero, Centro, Oriente, Occidente y toda la actualidad sobre España y el resto del mundo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elcomercio.es/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Alerta roja en la costa asturiana Entrevista exclusiva a José Riestra Última hora del caso Óscar Freire Última hora del Sporting Actualidad del Real Oviedo Innovación social Obituarios de mascotas Portada Gijón Barrios y parroquias de Gijón Sporting de Gijón Grupo Covadonga FICX: Festival Cine Santa Olaya Oviedo Barrios y zona rural de Oviedo Real Oviedo La Voz de Avilés Barrios de Avilés Castrillón Corvera Bajo Nalón Deportes Avilés Real Avilés Asturias Oriente Occidente Enlace con la junta Universidad Nuestro Campo Pegados a la tierra Asturianos por el mundo Área Metropolitana Siero y centro Cuencas Llanera Villaviciosa Gozón Carreño Sporting de Gijón Resultados y clasificación Calendario Real Oviedo Resultados y clasificación Calendario Gastronomía Rest…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Comercio_(Espa%C3%B1a)",
+      "own": false,
+      "text": "El Comercio (España). periódico español. El Comercio es un diario editado en Gijón. Es el segundo más leído del Principado de Asturias tras La Nueva España y el periódico más antiguo de la región tras la desaparición de El Oriente de Asturias."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1294311",
+      "own": false,
+      "text": "El Comercio: periódico español. Es: periódico. Propietario: Vocento. Desde: 1878. Web oficial: http://www.elcomercio.es/ (el dominio elcomercio.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El peaje ante el tribunal | El Huerna: una batalla que se va a ganar"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

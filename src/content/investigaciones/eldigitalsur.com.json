@@ -1,0 +1,44 @@
+{
+  "domain": "eldigitalsur.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "E3 describe el medio como «periódico digital de Tenerife desde 2007», con secciones bien diferenciadas y una cobertura local detallada. E1 confirma un registro del dominio en 2007, lo que es coherente con la antigüedad declarada. Sin embargo, no hay prueba externa (Wikipedia, Wikidata ni verificadores) que confirme su condición de medio. La única referencia en verificadores (E4) proviene de otro medio distinto («Día a Día»), no sobre El Digital Sur. E5 muestra titulares locales ordinarios sin señales de alarma. Al faltar prueba externa, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eldigitalsur.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-07-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://eldigitalsur.com/",
+      "own": true,
+      "text": "título: Noticias de Tenerife Hoy y Última Hora | El Digital Sur; og:site_name: El Digital Sur; descripción: Últimas noticias de Tenerife hoy: sucesos, tráfico en TF-1 y TF-5 y actualidad en Tenerife Sur, Santa Cruz, La Laguna y Norte."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://eldigitalsur.com/tenerifesur/granadilla/granadilla-abona-incorpora-planta-escombros-complejo-ambiental-tenerife/",
+      "own": true,
+      "text": "Facebook Instagram Telegram TikTok X WhatsApp Youtube Threads TENERIFE SUR ADEJE ARAFO ARICO ARONA CANDELARIA FASNIA GRANADILLA DE ABONA GUÍA DE ISORA GÜÍMAR SAN MIGUEL DE ABONA SANTIAGO DEL TEIDE VILAFLOR TENERIFE SANTA CRUZ DE TENERIFE La Laguna El Rosario Tegueste Tenerife Norte Garachico Icod de los Vinos La Orotava Los Realejos Puerto de la Cruz Santa Úrsula Tacoronte CANARIAS La Palma La Gomera El Hierro Gran Canaria Las Palmas de Gran Canaria Lanzarote Fuerteventura La Graciosa SUCESOS Accidentes de Tráfico DELITOS INFORMÁTICOS DESAPARECIDOS VIOLENCIA GÉNERO ECONOMÍA EMPLEO EMPRESAS TURISMO VIVIENDA POLÍTICA DEPORTES BALONCESTO FÚTBOL LUCHA CANARIA MOTOR NACIONAL VIDA Y ESTILO Sociedad CULTURA Ocio y Eventos GASTRONOMÍA SALUD HOGAR MEDIO AMBIENTE TECNOLOGÍA MODA Y BELLEZA Buscar Per…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldigitalsur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La atleta rusa Yelena Isinbáyeva se instala en España tras ser sancionada por Zelenski - Día a Día (Día a Día)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "ASG pregunta a Clavijo si España defenderá los fondos RUP en Bruselas"
+    }
+  ],
+  "failures": []
+}

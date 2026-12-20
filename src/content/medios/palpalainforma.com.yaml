@@ -1,0 +1,17 @@
+domain: palpalainforma.com
+name: 'PalpaláInforma'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, verificadores) que confirme identidad ni fiabilidad.'
+  - 'Titular nacional ajeno al perfil local declarado, posible contenido agregado.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/palpalainforma.com' }
+  - { label: 'Página principal', url: 'https://palpalainforma.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22palpalainforma.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

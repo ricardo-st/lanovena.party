@@ -1,0 +1,46 @@
+{
+  "domain": "naiz.eus",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 confirma vía Wikipedia que Naiz es propiedad y gestión de Grupo EKHE, conglomerado de medios del País Vasco y Navarra, lo que identifica propietario y redacción. Se trata de un medio con actividad periodística real y continuada (E1, E2). La búsqueda en verificadores (E4) no arrojó señalamientos contra el medio. Al existir prueba externa (Wikipedia) identificando propietario y carácter de medio de comunicación, se cumple el criterio de aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.naiz.eus/",
+      "own": true,
+      "text": "título: naiz:; og:site_name: naiz:; descripción: Euskal Herriko eta munduko albisteak, iritzia eta analisiak. Noticias del País Vasco opinión y análisis. Basque Country. Pays Basque."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.naiz.eus/eu/info/noticia/20261218/la-ilegalizacion-de-afd-sera-estudiada-por-una-comision-del-senado-aleman",
+      "own": true,
+      "text": "Ongi etorri harpidedunentzako albisteetara Ordaindu beharreko albiste batean sartu zara eta zure kontu pertsonaleko klik bat kontsumitu duzu. 2026 ABEN. 18 - 16:37h NAIZ La ilegalización de AfD será estudiada por una comisión del Senado alemán Los estados federados alemanes respaldan por amplia mayoría estudiar si es viable ilegalizar a la ultraderechista AfD, un paso que divide al país por el riesgo de que, lejos de frenarla, impulse aún más a la formación que lidera las encuestas. El presidente del Estado federado de Sajonia-Anhalt, Ulrich Siegmund, del partido de extrema derecha AfD. (RALF HIRSCHBERGER | AFP) El Bundesrat, la cámara que representa a los dieciséis estados federados de Alemania, ha dado hoy luz verde a la creación de un grupo de trabajo que analizará si existen bases lega…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Grupo_EKHE",
+      "own": false,
+      "text": "Grupo EKHE. grupo de comunicación español. Euskal Komunikabideen Hedapenerako Elkartea, S.A., también conocido como Grupo EKHE, es un conglomerado de medios de comunicación radicados en las comunidades autónomas de País Vasco y Navarra y en el País Vasco francés. El grupo es dueño y gestiona los medios Gara, Naiz, 7K, Gaur8, Mediabask, Kazeta, Naiz Irratia, Info7, Hamaika Telebista y Hamaika Irratia."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22naiz.eus%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cesan al ertzaina que accedió al puesto de jefe de Seguridad de Osakidetza con documentación falsificada - Diario Socialista (Diario Socialista)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La injusticia y la corrupción no puede ser lo normal en una democracia"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.eus/domain/naiz.eus\": remote error: tls: handshake failure"
+  ]
+}

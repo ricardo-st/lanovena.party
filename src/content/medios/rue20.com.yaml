@@ -1,0 +1,17 @@
+domain: rue20.com
+name: 'Rue20.com (زنقة 20)'
+status: revisar
+kind: digital
+country: MA
+language: ar
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa de fiabilidad; línea editorial aparentemente alineada con intereses marroquíes.'
+  - 'No consta propietario ni redacción identificada; sin página legal accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rue20.com' }
+  - { label: 'Página principal', url: 'https://rue20.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rue20.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

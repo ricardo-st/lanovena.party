@@ -1,0 +1,40 @@
+{
+  "domain": "alfredogarcialopez.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio alfredogarcialopez.es, según E1, es la página de un despacho de abogados en Oviedo que ofrece servicios legales. No es un medio de comunicación ni una fuente informativa; es un sitio comercial profesional. E2 solo describe genéricamente qué es un colegio de abogados y no aporta información sobre el medio. E3 confirma que no hay verificaciones, pero eso es esperable porque no es un medio de prensa. Al no ser un medio informativo sino una web corporativa de servicios legales, no puede aprobarse como fuente para un informe de inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.alfredogarcialopez.es/",
+      "own": true,
+      "text": "título: Despacho de Abogados en Oviedo: Servicios Legales | ABOGADOS; og:site_name: ABOGADOS; descripción: Descubre el despacho de abogados en Oviedo que ofrece servicios legales personalizados y de calidad para tus necesidades."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Colegio_de_abogados",
+      "own": false,
+      "text": "Colegio de abogados. organización o entidad de carácter gremial que agrupa a los abogados, para tratar asuntos referentes al ejercicio de su profesión. Un colegio de abogados es una asociación de carácter gremial que agrupa a los abogados, para tratar asuntos referentes al ejercicio de su profesión, a la que generalmente se atribuyen funciones de ordenación y disciplina de la actividad profesional. La incorporación de los abogados a los colegios puede resultar obligatoria o voluntaria, dependiente del respectivo ordenamiento jurídico."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22alfredogarcialopez.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Despacho de Abogados en Oviedo: Servicios Legales ..."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no text"
+  ]
+}

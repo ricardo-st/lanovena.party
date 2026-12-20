@@ -1,0 +1,39 @@
+{
+  "domain": "rue20.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado en 2011 (E1), pero no hay prueba externa que confirme su fiabilidad. La página principal (E2) está en árabe y no ofrece información verificable sobre propietario ni redacción. Los resultados de Google News (E3) muestran que el medio cubre sistemáticamente temas relacionados con Marruecos y España, incluyendo titulares sobre bulos y desinformación, lo que sugiere una línea editorial fuertemente alineada con intereses marroquíes. No se encontró página legal ni información de propiedad. Sin verificación independiente ni identificadores claros de redacción, la fuente queda en revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rue20.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-07-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://rue20.com/",
+      "own": true,
+      "text": "título: زنقة 20 - زنقة 20; og:site_name: زنقة 20; descripción: زنقة 20 -"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rue20.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Tragedia y bulo: la derecha española convierte el falso regalo a Marruecos en arma electoral - Rue20 Español (Rue20 Español) | Marruecos atribuye la crisis migratoria en Ceuta y Melilla a la desinformación, las mafias y decisiones judiciales españolas - Rue20 Espagnol (Rue20 Espagnol) | Falso rechazo de Marruecos: España no pidió ayuda a Rabat para los incendios - Rue20 Espagnol (Rue20 Espagnol) | Albares afirma que su Gobierno trabaja con la prensa marroquí contra la desinformación sobre Ceuta - Rue20 Espagnol (Rue20 Espagnol) | El bulo sobre los 642.000 euros que España destina a un colegio en Marruecos: el centro es español - Rue20 Espagnol (Rue20 Espagnol)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "PP y Vox, entre sus casos de corrupción y las negociaciones para gobernar España | PP y Vox, entre sus casos de corrupción y las negociaciones para gobernar España"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

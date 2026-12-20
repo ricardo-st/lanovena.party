@@ -1,0 +1,18 @@
+domain: nasdaq.com
+name: 'Nasdaq'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que nasdaq.com es la web oficial de la bolsa de valores Nasdaq (EE.UU.), entidad regulada y con identidad corporativa clara.'
+  - 'No aparece en listas de verificadores como fuente de bulos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/nasdaq.com' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Nasdaq' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q82059' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nasdaq.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "culturamas.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Según E2, Culturamas es una revista digital cultural editada por Culturamas SL en Madrid, con colaboradores identificados. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de medio establecido; E3 no arroja resultados en verificadores. La ausencia de verificaciones externas y de entrada enciclopédica impide aprobarlo con confianza. Se trata de un medio especializado en cultura sin sesgo político aparente, pero la falta de validación externa lleva a marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.culturamas.es/",
+      "own": true,
+      "text": "título: Inicio - Culturamas; og:site_name: Culturamas"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.culturamas.es/quienes-somos/",
+      "own": true,
+      "text": "Sobre nosotros Culturamas es una revista de información cultural en Internet, independiente y de espíritu colaborativo, donde generamos nuestros propios contenidos en forma de reseñas, entrevistas, novedades, concursos, columnas de opinión, etc., para cada una de las secciones actuales. Nuestra misión es ser un sitio de referencia y de excelencia de información cultural en la Red. Edita Culturamas SL en Madrid. Contáctanos en info@culturamas.com Blogs de Colaboradores Andrés Muglia David G. Panadero Ernesto García López Eugenia Rico Isabel Camblor Javier Puebla Jesús Marchamalo Juan Aparicio Belmonte Manuel Rico Pedro de Paz Samantha Devin Sergi Bellver Partners Art Discover Art Madrid Asociación de Escritoras ECU film festival Fundación Adolfo Domínguez La Noche de los Libros Melobusco Qu…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22culturamas.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "«El niño y la bestia»: Elvira Lindo y su padre en tiempos de guerra"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

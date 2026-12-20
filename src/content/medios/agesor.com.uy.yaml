@@ -1,0 +1,17 @@
+domain: agesor.com.uy
+name: 'AGESOR - Agencia Soriano de Noticias'
+status: revisar
+kind: digital
+country: UY
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local uruguayo con nombres propios pero sin estructura corporativa clara.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://agesor.com.uy/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://agesor.com.uy/quienes_somos.php' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agesor.com.uy%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

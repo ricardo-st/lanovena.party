@@ -1,0 +1,16 @@
+domain: alfredogarcialopez.es
+name: 'Alfredo Garcia Lopez'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Es la web de un despacho de abogados, no un medio de comunicación ni fuente informativa.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.alfredogarcialopez.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Colegio_de_abogados' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22alfredogarcialopez.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,26 @@
+{
+  "domain": "electromineria.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "No se pudo acceder a la home page del dominio (timeout), por lo que no hay contenido verificable. E1 indica que no hay resultados en verificadores, pero eso no prueba fiabilidad. No se dispone de RDAP ni de ninguna prueba externa (Wikipedia, Wikidata) que identifique al medio, su propietario o su línea editorial. Sin acceso al sitio y sin pruebas externas, es imposible determinar la naturaleza, fiabilidad o incluso la existencia operativa del medio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22electromineria.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Escondida y Aster proyectan impulsar 100 nuevas startups por hasta US$10 millones"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://electromineria.cl/\": context deadline exceeded"
+  ]
+}

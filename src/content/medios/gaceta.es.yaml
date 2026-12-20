@@ -1,0 +1,16 @@
+domain: gaceta.es
+name: 'gaceta.es'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: C
+reasons:
+  - 'La única entrada de Wikipedia (E1) corresponde a otro medio homónimo argentino, no a gaceta.es.'
+  - 'Titulares y referencias cruzadas sugieren que es un diario español de derecha vinculado a Vox, pero falta prueba externa directa del propietario.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gaceta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,21 @@
+domain: elcorreo.com
+name: 'El Correo'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Diario El Correo S.A. (Grupo Vocento)'
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico diario de Bilbao, propiedad de Grupo Vocento.'
+  - 'El aviso legal confirma la sociedad editora (Diario El Correo S.A.) y el CIF.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elcorreo.com' }
+  - { label: 'Página principal', url: 'https://www.elcorreo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elcorreo.com/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Correo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1324043' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elcorreo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

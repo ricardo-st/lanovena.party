@@ -1,0 +1,58 @@
+{
+  "domain": "elcorreo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen El Correo como un periódico diario de pago con sede en Bilbao, propiedad del Grupo Vocento, y confirman el dominio elcorreo.com como su web oficial. El aviso legal (E3) identifica a la sociedad editora: Diario El Correo S.A. Sociedad Unipersonal. No hay resultados negativos en verificadores (E6). Se trata de un diario consolidado desde 1910 con amplia cuota de mercado en Vizcaya, lo que respalda su fiabilidad. Su línea editorial histórica se ha situado en el centro-derecha. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elcorreo.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-07-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elcorreo.com/",
+      "own": true,
+      "text": "título: EL CORREO - Diario con las últimas noticias, fotos y vídeos de Bizkaia; og:site_name: El Correo; descripción: Últimas noticias de Bizkaia con la más completa actualidad informativa de Bizkaia con fotos, videos, ocio y deporte."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elcorreo.com/aviso-legal.html",
+      "own": true,
+      "text": "Elige una edición: Bizkaia Araba/Álava Borrar Buscar Cancelar Es noticia Tubos Reunidos Bellas Artes Luces de Navidad Prisión para Óscar Freire Nico Serrano Cayetano Rivera Precios navideños Última hora Bizkaia Margen izquierda Margen derecha Duranguesado Costa Nervión Ibaizabal Álava Gipuzkoa Miranda Política Opinión Mundo Economía STARTInnova Talento\u0026Negocios Cultura Libros Agenda Arte Teatro Música Ópera Cine Televisión Aula de Cultura Sociedad Educación Startinnova Sucesos Athletic Clasificación Athletic femenino Bilbao Athletic Bilbao Basket Clasificación Deportes Fútbol Baloncesto Ciclismo Golf Pelota Tenis Fórmula 1 Motociclismo Otros deportes Vivir Bizkaia Dmoda Jantour Restaurantes en Bizkaia Zurekin GPS Agenda Esquí Jaiak Playas Esquelas La Mirilla Territorios Libros XLSemanal Pa…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Correo",
+      "own": false,
+      "text": "El Correo. periódico de Bilbao, España. El Correo —antes El Correo Español-El Pueblo Vasco y aún antes en su primer número con fecha 6 de julio de 1937, El Correo Español-Diario de la falange española tradicionalista y de las JONS—, es un periódico matutino diario de pago español con sede en Bilbao, propiedad del Grupo Vocento. Es, con diferencia, el periódico más leído en Vizcaya, donde tiene una cuota de mercado superior al 75 %. Consta de ocho ediciones regionales: cinco de ellas en la provincia de Vizcaya: Vizcaya, Álava, Duranguesado, Guipúzcoa, Margen Derecha, Margen Izquierda, Miranda de Ebro y Nervión-Ibaizábal. Se edita principalmente en castellano, aunque incluye algún contenido y suplementos en euskera."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1324043",
+      "own": false,
+      "text": "El Correo: periódico de Bilbao, España. Es: diario. Propietario: Vocento. País: España. Desde: 1910. Web oficial: http://www.elcorreo.com/ (el dominio elcorreo.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcorreo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "PP-Vox, estabilidad y gestión"
+    }
+  ],
+  "failures": []
+}

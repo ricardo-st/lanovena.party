@@ -1,0 +1,40 @@
+{
+  "domain": "unitel.bo",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) describe Unitel como una cadena de televisión abierta boliviana, propiedad del Grupo Monasterios y operada por la Empresa de Comunicaciones de Oriente Ltda., lo que identifica propietario y tipo de medio con claridad. Los resultados de Bolivia Verifica en E3 no señalan a Unitel como emisora de desinformación; por el contrario, los hallazgos son verificaciones sobre suplantaciones o cuentas falsas que usan su nombre, lo que confirma que es un medio reconocido y referenciado. La página principal (E1) y los titulares (E4) son coherentes con un canal de noticias generalista activo. Al tratarse de una cadena de televisión descrita así en Wikipedia, con propietario identificado y sin problemas de fiabilidad señalados por verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://unitel.bo/",
+      "own": true,
+      "text": "título: Unitel | Noticias de Bolivia y el mundo; og:site_name: unitel.bo; descripción: Portal web de noticias sobre Bolivia y el mundo. Política, policiales, sociedad, salud, educación, cultura, tecnología, entretenimiento y deportes"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Unitel_(Bolivia)",
+      "own": false,
+      "text": "Unitel (Bolivia). Cadena de televisión boliviano. Unitel o también Red Unitel es un canal de televisión abierta boliviano de programación generalista. Fue lanzado oficialmente el 21 de febrero de 1987 como Canal 9 - Red TeleOriente. Es propiedad del Grupo Monasterios y es operada por la Empresa de Comunicaciones de Oriente Ltda."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22unitel.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Unitel y la presentadora Maywa Jáuregui no promocionaron la plataforma BitdexApp V3, es una estafa - Bolivia Verifica (Bolivia Verifica) | Este enlace no pertenece a Unitel y busca robar tus datos a través de una falsa publicación - Bolivia Verifica (Bolivia Verifica) | Carlos Mesa no hizo público su apoyo a favor de algún candidato presidencial - Bolivia Verifica (Bolivia Verifica) | TikTok: Unitel.beni.bo no es una cuenta oficial del medio televisivo - Bolivia Verifica (Bolivia Verifica) | La cuenta de Unitel en TikTok no fue bloqueada por difundir desinformación - Bolivia Verifica (Bolivia Verifica)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Jueza Áñez estará frente a un juez este sábado tras ser imputada por prevaricato e incumplimiento de deberes | Cae en Cochabamba un pesado criminal brasileño de la banda Balanacara; es acusado de siete asesinatos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

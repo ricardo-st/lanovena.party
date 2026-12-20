@@ -1,0 +1,40 @@
+{
+  "domain": "asiae.co.kr",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe asiae.co.kr como un periódico financiero surcoreano (business newspaper), con web oficial en este dominio, activo desde 2005. E1 confirma que la página principal corresponde a ese medio económico digital. No hay resultados negativos en verificadores (E3). La ausencia de hallazgos en verificadores no prueba fiabilidad por sí sola, pero Wikidata es una prueba externa suficiente para clasificarlo como diario establecido. Se trata de un periódico financiero sin sesgo político marcado, por lo que la orientación es n/a. Falta identificar propietario concreto, pero eso no impide la aprobación dado el respaldo externo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.asiae.co.kr/",
+      "own": true,
+      "text": "título: 아시아경제 : 투자가를 위한 경제콘텐츠 플랫폼; og:site_name: 아시아경제; descripción: 디지털이 강한 경제미디어"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q12605302",
+      "own": false,
+      "text": "The Asia Business Daily: periódico financiero surcoreano. Es: business newspaper. País: Corea del Sur. Desde: 2005. Web oficial: https://www.asiae.co.kr/ (el dominio asiae.co.kr)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22asiae.co.kr%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "[Reading Science] What Will Quantum Computers Solve with Supercomputers in 2027?"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

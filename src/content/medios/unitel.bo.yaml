@@ -1,0 +1,18 @@
+domain: unitel.bo
+name: 'Unitel'
+status: aprobado
+kind: television
+country: BO
+language: es
+owner: 'Grupo Monasterios'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia la identifica como cadena de televisión boliviana con propietario conocido (Grupo Monasterios).'
+  - 'Los verificadores no la señalan por difusión de desinformación propia; las verificaciones tratan suplantaciones.'
+evidence:
+  - { label: 'Página principal', url: 'https://unitel.bo/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Unitel_(Bolivia)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22unitel.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

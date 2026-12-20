@@ -1,0 +1,17 @@
+domain: gomeraverde.es
+name: 'Gomera Verde'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como periódico digital local de La Gomera con estructura editorial visible.'
+  - 'Sin resultados en verificadores ni pruebas externas (Wikipedia, Wikidata) que corroboren la fuente.'
+evidence:
+  - { label: 'Página principal', url: 'https://gomeraverde.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gomeraverde.es/pag/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gomeraverde.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

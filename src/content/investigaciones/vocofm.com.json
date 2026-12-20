@@ -1,0 +1,44 @@
+{
+  "domain": "vocofm.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio vocofm.com es la página corporativa de VOCO Media Inc. (E2, E3), que se describe como un grupo de medios digitales multilingüe para audiencias chinas en todo el mundo. Sin embargo, no existe ninguna prueba externa: no aparece en Wikipedia ni Wikidata (no se aportó evidencia al respecto), y los verificadores no tienen resultados sobre este medio (E4). La propia descripción del medio revela una estructura inusual para un grupo de noticias: combina redacción periodística con una tienda de e-commerce de muebles (VOCO Store) y tours turísticos de YouTube, lo que sugiere más una operación comercial diversificada que una redacción periodística tradicional. El titular citado (E5) sobre Meta open-sourcing parece ser contenido agregado o reproducido, no reportaje original. Al faltar pruebas externas que confirmen identidad editorial seria y criterio periodístico verificable, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/vocofm.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-08-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://vocofm.com/",
+      "own": true,
+      "text": "título: VOCO Media｜全球華人網絡新聞媒體集團; og:site_name: VOCO Media Inc. 網絡新聞媒體集團; descripción: VOCO Media Inc. 是服務全球華人的網絡新聞媒體集團，經營五種語言的 VOCO News 新聞網、美國在地電商 VOCO Store，以及「天高海闊」張修杰的 YouTube 頻道與旅行團，秉持新聞中立、獨立觀點。"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://vocofm.com/",
+      "own": true,
+      "text": "跳至主要內容 VOCO Media Inc. 網絡新聞媒體集團 集團介紹 Close 集團介紹 Open 集團介紹 集團介紹 最新消息 集團介紹 最新消息 新聞 Close 新聞 Open 新聞 前往 VOCO News 新聞網介紹 媒體渠道 前往 VOCO News 新聞網介紹 媒體渠道 數位商店 Close 數位商店 Open 數位商店 前往 VOCO Store 數位商店介紹 前往 VOCO Store 數位商店介紹 廣告業務 Close 廣告業務 Open 廣告業務 廣告服務介紹 News 廣告版位 廣告服務介紹 News 廣告版位 行銷整合 Close 行銷整合 Open 行銷整合 媒體採購 網站設計 活動策劃執行 餐飲廣告 媒體採購 網站設計 活動策劃執行 餐飲廣告 繁中 繁體中文 English 简体中文 日本語 한국어 Español Tiếng Việt 聯絡我們 VOCO Media Inc. 網絡新聞媒體集團 繁中 繁體中文 English 简体中文 日本語 한국어 Español Tiếng Việt VOCO Media Inc.・全球華人網絡新聞媒體集團 新聞中立， 獨立觀點。 VOCO Media 是服務全球華人的網絡新聞媒體集團。我們經營多渠道的 VOCO News 新聞網、美國在地電商 VOCO Store，以及「天高海闊」張修杰的旅行團。 閱讀 VOCO News 我們的編輯原則 01 VOCO News 新聞網 網站、YouTube、直播與社群，多渠道即時新聞 02 VOCO Store 美國電商 美國在地線上家具商店，全美免運 03 天高海闊旅行團 跟著張修杰，看世界也吃遍在地美食 47,000+ 篇新聞報導 5 種語言版本 25.9 萬 YouTube 頻道訂閱 2 條 2027 旅遊路線 我們的編輯原則 讓事實先於立場， 讓讀者自…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22vocofm.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Meta open-sources Muse Glimmer 1.5 30B model: runs full 1M tokens on 32GB of memory"
+    }
+  ],
+  "failures": []
+}

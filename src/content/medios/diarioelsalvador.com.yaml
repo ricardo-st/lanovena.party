@@ -1,0 +1,20 @@
+domain: diarioelsalvador.com
+name: 'Diario El Salvador'
+status: vetado
+kind: diario
+country: SV
+language: es
+owner: 'Gobierno de El Salvador'
+orientation: cen-der
+admiralty: E
+reasons:
+  - 'Propiedad del gobierno de El Salvador según Wikipedia; diario estatal.'
+  - 'Sin resultados en verificadores independientes.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diarioelsalvador.com' }
+  - { label: 'Página principal', url: 'https://diarioelsalvador.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diarioelsalvador.com/acerca-de-nosotros' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Diario_El_Salvador' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diarioelsalvador.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

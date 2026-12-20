@@ -1,0 +1,20 @@
+domain: autobild.es
+name: 'Auto Bild España'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Henneo Magazines, S.A.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Propietario identificado: Henneo Magazines, S.A., sociedad mercantil española.'
+  - 'Auto Bild es una revista automotriz alemana reconocida según Wikipedia.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.autobild.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.autobild.es/estaticos/aviso-legal-condiciones-uso.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Auto_Bild' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22autobild.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

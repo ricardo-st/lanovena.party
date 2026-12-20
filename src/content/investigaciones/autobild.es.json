@@ -1,0 +1,46 @@
+{
+  "domain": "autobild.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica a Henneo Magazines, S.A. como titular y gestora de autobild.es. La prueba E3 confirma que Auto Bild es una revista de automóviles alemana reconocida con sede en Hamburgo, lo que sitúa la edición española dentro de una marca periodística consolidada. La prueba E4 no arroja resultados negativos en verificadores, aunque su ausencia tampoco constituye una aval positivo por sí sola. No hay pruebas de granjas de contenido, IA ni sanciones UE. La combinación de propietario identificado (E2), marca periodística externa reconocida (E3) y ausencia de señalamientos en verificadores (E4) permite aprobar la fuente, aunque sin verificación externa adicional sobre la edición española concreta se le asigna fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.autobild.es/",
+      "own": true,
+      "text": "título: AUTOBILD.ES Revista Web de coches y del mundo del motor; og:site_name: Auto Bild España; descripción: Autobild.es la revista de coches en la Web especializada en el mundo del motor y la actualidad del automóvil, con noticias, vídeos, pruebas de coches y mucho más."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.autobild.es/estaticos/aviso-legal-condiciones-uso.html",
+      "own": true,
+      "text": "Autobild Iniciar sesión Mis datos Mis noticias Salir Iniciar sesión Especial 20 años Lo Último Coches F1 Eléctrico Híbridos Pruebas Vídeos Coches Ranking coches Comparativas Motor Deportes Motos Tecnología Secciones Noticias Reportajes Práctico Listas Opinión Todos los temas PArtners E-mobility de Volkswagen Hyundai: El Futuro de la Movilidad newsletters La revista Temas del día Frédéric Vasseur Nissan Skyline 2027 Paul Bracq Graziano Rossi Mercedes Jim Farley Coche eléctrico Mecánico GWM Haval 7 CATL Stellantis Síguenos en nuestras RRSS Aviso legal y condiciones de uso Política de privacidad Política de cookies Transparencia Política de afiliación Misión y valores Suscripciones Configuración de cookies Lo Último Coches F1 eléctrico híbridos pruebas Especial 20 años AVISO LEGAL Y CONDICION…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Auto_Bild",
+      "own": false,
+      "text": "Auto Bild. revista de automóviles alemana. Auto Bild es una de las principales revistas alemanas de automóviles con sede en Hamburgo, Alemania."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22autobild.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Ayuntamiento de Almeida tiene 1.600 balizas en los túneles de la M-30: cómo ayuda a Google Maps y Waze a guiar a los conductores"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

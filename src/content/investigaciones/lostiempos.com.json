@@ -1,0 +1,53 @@
+{
+  "domain": "lostiempos.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Los Tiempos es un periódico de Bolivia, publicado desde 1943, con web oficial en lostiempos.com. Wikipedia (E3) lo describe como periódico boliviano editado en Cochabamba. El dominio tiene una antigüedad registral notable (E1). No se encontraron señalamientos de verificadores (E5), aunque la ausencia no prueba fiabilidad por sí sola. Se trata de un medio consolidado, con décadas de historia y reconocimiento como diario de referencia en Cochabamba. Pesa más la confirmación externa de Wikipedia y Wikidata que cualquier otra consideración; se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lostiempos.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-09-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lostiempos.com/",
+      "own": true,
+      "text": "título: Noticias de Bolivia y del mundo | Los Tiempos; og:site_name: Los Tiempos; descripción: Últimas noticias de Bolivia. Información actualizada de Bolivia. Infórmese de las últimas noticias de Bolivia y de Cochabamba con la versión digital del periódico Los Tiempos."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Los_Tiempos",
+      "own": false,
+      "text": "Los Tiempos. página de desambiguación de Wikimedia. Los Tiempos puede referirse a:Los Tiempos, periódico boliviano editado en Cochabamba. Los Tiempos (España), periódico desaparecido de España. Se publicó desde finales de marzo de 1865 hasta finales de ese mismo año, siendo su propietario el ministro Luis González Bravo. Los Tiempos , periódico desaparecido de Chile. Los Tiempos , periódico desaparecido de Chile."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6683294",
+      "own": false,
+      "text": "Los Tiempos: periódico de Bolivia. Es: publicación periódica. País: Bolivia. Desde: 1943. Web oficial: http://www.lostiempos.com/ (el dominio lostiempos.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lostiempos.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vicepresidencia cuestiona designación en Fiscalía Anticorrupción y pide reconsiderarla"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

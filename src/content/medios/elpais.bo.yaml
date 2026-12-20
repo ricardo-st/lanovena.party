@@ -1,0 +1,19 @@
+domain: elpais.bo
+name: 'El País (Tarija)'
+status: aprobado
+kind: diario
+country: BO
+language: es
+owner: 'Boquerón Multimedia'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como periódico boliviano con propietario conocido (Boquerón Multimedia).'
+  - 'El propio medio documenta fundación en 1991 y circulación continua.'
+evidence:
+  - { label: 'Página principal', url: 'https://elpais.bo/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elpais.bo/quienes-somos' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/El_Pa%C3%ADs_(Tarija)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elpais.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

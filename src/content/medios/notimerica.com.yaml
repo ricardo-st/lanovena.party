@@ -1,0 +1,19 @@
+domain: notimerica.com
+name: 'Notimerica'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Agencia Europa Press, S.A.'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Propietario identificado: Agencia Europa Press, S.A., agencia de noticias consolidada.'
+  - 'No se aporta prueba externa (Wikipedia, Wikidata o verificadores) que respalde la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/notimerica.com' }
+  - { label: 'Página principal', url: 'https://www.notimerica.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.notimerica.com/avisolegal.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22notimerica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

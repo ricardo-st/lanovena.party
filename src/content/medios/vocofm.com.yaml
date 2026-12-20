@@ -1,0 +1,17 @@
+domain: vocofm.com
+name: 'VOCO Media / VOCO News'
+status: revisar
+kind: digital
+language: zh
+owner: 'VOCO Media Inc.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio.'
+  - 'La estructura del negocio mezcla noticias con e-commerce y turismo, lo que cuestiona el criterio editorial periodístico.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/vocofm.com' }
+  - { label: 'Página principal', url: 'https://vocofm.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vocofm.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

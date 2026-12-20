@@ -1,0 +1,51 @@
+{
+  "domain": "diarioelsalvador.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E4 (Wikipedia en inglés) confirma que Diario El Salvador es un periódico salvadoreño propiedad del gobierno de El Salvador. La evidencia E2 y E3 corroboran la identidad del medio con su propia web, pero no prueban fiabilidad. Que el propietario sea el gobierno de un país con serios problemas de libertad de prensa, sumado a la ausencia de resultados en verificadores (E5), lo convierte en una fuente estatal propagandística poco fiable. Sin verificación externa independiente ni credibilidad editorial demostrada, la calificación es F.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarioelsalvador.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-09-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diarioelsalvador.com/",
+      "own": true,
+      "text": "título: Diario El Salvador — Noticias de El Salvador, política, economía, deportes; og:site_name: Diario El Salvador; descripción: Noticias de El Salvador en tiempo real: política, economía, deportes, sucesos, opinión, cultura y entretenimiento."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diarioelsalvador.com/acerca-de-nosotros",
+      "own": true,
+      "text": "secciones De País De Palabra De Dinero De Comercio De Planeta De Innovación De Cultura De Vida De Diversión De Deportes destacados De Coop Especiales Síguenos — De País De Palabra De Dinero De Comercio De Planeta De Innovación De Cultura De Vida De Diversión De Deportes De Coop Especiales Tendencias Destacado Fútbol Fútbol Playa El Salvador Clima Primera División Secciones De País De Palabra De Dinero De Planeta De Innovación De Vida De Diversión De Deportes Tendencias Palco 360 República Gamer Carnaval de San Miguel De Coop Destacado Fútbol Fútbol Playa El Salvador Clima Primera División Institucional Especiales Acerca de nosotros Contáctenos Términos y condiciones XPOT.SV ↗ © 2026 Diario El Salvador · Todos los derechos reservados Versión: 1797449584451 Acerca de nosotros — Diario El Sal…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Diario_El_Salvador",
+      "own": false,
+      "text": "Diario El Salvador. Newspaper in El Salvador. Diario El Salvador is a newspaper published in El Salvador. The newspaper is owned by the government of El Salvador."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioelsalvador.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Minec lanza INCUBATECH SV para convertir ideas de jóvenes en emprendimientos | Tether y Key Institute se unen a Deploy, la aceleradora de IA de El Salvador"
+    }
+  ],
+  "failures": []
+}

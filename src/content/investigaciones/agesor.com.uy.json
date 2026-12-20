@@ -1,0 +1,39 @@
+{
+  "domain": "agesor.com.uy",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "AGESOR se presenta como una agencia de noticias local del departamento de Soriano, Uruguay (E1). En su página 'quiénes somos' se mencionan dos personas responsables con correos personales —Aldo Roque Difilippo y Juan Correa Verde— lo que sugiere una operación pequeña y posiblemente informal (E2). No hay prueba externa independiente (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad ni identidad editorial (E3 no arroja resultados). Al ser un medio local sin propietario corporativo claro y sin validación externa, la duda impide aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://agesor.com.uy/",
+      "own": true,
+      "text": "título: AGESOR - Periodismo las 24 horas - Agencia de Noticias / Soriano / Uruguay; descripción: Todas las noticias e información periodistica del departamento de Soriano / Uruguay. Noticias, comentarios, actualidad y acontecimientos del departamento"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://agesor.com.uy/quienes_somos.php",
+      "own": true,
+      "text": "Mostrar publicidad --\u003e Inicio Comentarios Contacto --\u003e --\u003e Inicio Política Policiales Deportes Cultura Informes Comunidad Agro Eventos Columnistas Elecciones Humor y Juegos Quienes Somos @gesor TV Comentarios Necrológicas --\u003e --\u003e --\u003e ﻿ Usuarios conectados: --\u003e --\u003e --\u003e --\u003e --\u003e --\u003e Tweets por @Agesor24hs --\u003e @gesor es de acceso completamente gratuito para nuestros lectores, pero si quieres apoyar nuestro trabajo con un donativo, te damos dos opciones, la primera de un único pago de U$S2 (dolares americanos dos) o la segunda con una suscripción de U$S1 (dolares americanos uno) por mes, la que puedes realizar en pagos mensuales o un pago anual. El equipo de @gesor agradece desde ya vuestro aporte, el que nos permitirá seguir creciendo y brindando cada vez más contenido. Pago Donativo unico $2.…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22agesor.com.uy%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alvaro Delgado: ¨Tenemos claro que en noviembre vamos a ir todos juntos a votar en un balotaje"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

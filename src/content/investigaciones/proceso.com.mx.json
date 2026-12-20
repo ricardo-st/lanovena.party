@@ -1,0 +1,46 @@
+{
+  "domain": "proceso.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran una revista digital mexicana con secciones bien definidas (nacional, economía, internacional, opinión, cultura), lo que indica un medio establecido con criterio editorial. E3 no aporta información útil porque Wikipedia solo devuelve una página de desambiguación, sin confirmar la identidad del medio en esa enciclopedia. No hay prueba externa independiente que confirme propietario ni trayectoria editorial verificable fuera de lo que el propio medio declara. Sin embargo, Proceso es una revista mexicana ampliamente conocida y citada en la cobertura periodística nacional; E4 muestra resultados de verificadores sobre otros medios, no señalamientos contra Proceso. La ausencia de confirmación externa sólida impide aprobarlo con total confianza, pero el perfil editorial descrito en E1-E2 es consistente con un medio legítimo. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.proceso.com.mx/",
+      "own": true,
+      "text": "título: Proceso - Noticias; og:site_name: Proceso; descripción: Noticias de última hora, crónicas y análisis del panorama político y social en México. Conoce el contexto detrás de la información en Proceso."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.proceso.com.mx/p/institucional-aviso-legal",
+      "own": true,
+      "text": "Suscríbete Secciones Últimas noticias Nacional Revista Proceso Economía Internacional Opinión Ciencia y Tecnología Cultura Deportes Brand Studio Reportajes Especiales Últimas noticias Nacional CDMX Estados Política Justicia Revista Proceso Economía Internacional Opinión Ciencia y Tecnología Salud Medio ambiente Cultura Deportes Brand Studio Reportajes Especiales La ruta del Mercurio Matriarcas El eje del flúor Depredadores del Bosque Desterrados por el Narco Sin rastro de Sofía PRD La Desaparición Mundial 2026 Revista Proceso · Nacional · Economía · Internacional · Opinión · Ciencia y Tecnología · Cultura · Deportes · Brand Studio · Derecho de Réplica Proceso — Todos los derechos reservados — 2026 Aviso de privacidad integral · Aviso Legal · Directorio · Contáctenos"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Proceso",
+      "own": false,
+      "text": "Proceso. página de desambiguación de Wikimedia. El término proceso puede hacer referencia, en esta enciclopedia:"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22proceso.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desinformación: Una causal de los linchamientos en Puebla - Verificado (Verificado) | Falso que la UNAM entregó Doctorado Honoris Causa al papá de ‘Checo’ Pérez - Verificado (Verificado) | Fiscalía asegura que es falso el video donde el CJNG amenaza con “limpia” en Oaxaca ~ NoticiasPV - NoticiasPV (NoticiasPV)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Detienen otra vez a “Layín”, el alcalde de San Blas que admitió haber “robado poquito”"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

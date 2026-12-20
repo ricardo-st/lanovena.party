@@ -1,0 +1,17 @@
+domain: hoydia.com.ar
+name: 'Hoy Día Córdoba'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) ni resultados en verificadores; solo se conoce por su propia web.'
+  - 'Propietario y redacción desconocidos; no se encontró página legal.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hoydia.com.ar' }
+  - { label: 'Página principal', url: 'https://hoydia.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hoydia.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

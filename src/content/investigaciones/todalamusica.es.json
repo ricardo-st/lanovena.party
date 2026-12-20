@@ -1,0 +1,39 @@
+{
+  "domain": "todalamusica.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como blog personal de música (E1: og:site_name 'Mi blog personal'). La página legal (E2) muestra un volumen considerable de contenido musical (~16.000 notas) con titulares sobre conciertos y orquestas reales, lo que sugiere un sitio establecido y con criterio editorial en su nicho. Sin embargo, no hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad ni identidad del propietario. E3 no arroja resultados en verificadores, lo cual no es concluyente. Al no cumplirse el requisito de prueba externa para aprobar, y ante la ambigüedad entre blog personal y publicación establecida, corresponde marcar 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.todalamusica.es/",
+      "own": true,
+      "text": "título: TLM | Toda la Música | Toda la Música; og:site_name: Mi blog personal; descripción: Noticia destacada"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.todalamusica.es/aviso-legal-politica-de-privacidad-rgpd-cookies/",
+      "own": true,
+      "text": "Saltar al contenido Busca entre 16.000 notas Claves de la música ¿Qué es un leitmotiv? Ahora en la portada Recordatorio: Pierre Bleuse dirige el Concierto Extraordinario de Navidad de la OSCyL Recordatorio: Pacho Flores inicia su residencia artística con la Orquesta de València La Orquesta Barroca de Sevilla interpreta El Mesías en el Maestranza Ver todas © Copyright Toda La Música - 2026 | Aviso Legal - Política de Privacidad - RGPD - Cookies Utilizamos cookies propias y de terceros para garantizar el funcionamiento de la web, medir su uso y mejorar nuestros servicios. Puede aceptar todas las cookies, rechazar las no necesarias o configurar sus preferencias. Política de cookies Aceptar todo Rechazar Configurar Configurar cookies cerrar Necesarias Necesarias para que la web funcione correc…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22todalamusica.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid celebrará el centenario de la Generación del 27 con música y poesía"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

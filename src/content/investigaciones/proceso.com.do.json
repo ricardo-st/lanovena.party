@@ -1,0 +1,40 @@
+{
+  "domain": "proceso.com.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) se identifica como un medio de noticias digitales dominicano, pero no hay ninguna prueba externa que confirme su identidad editorial. Wikipedia (E2) solo ofrece una página de desambiguación sin entrada específica para este medio. No se encontró página legal ni datos RDAP, por lo que el propietario y la redacción son desconocidos. Los verificadores no arrojaron resultados (E3), lo cual no aporta información positiva ni negativa. Sin propietario identificado, sin prueba externa de legitimidad y sin página legal, las dudas impiden aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://proceso.com.do/",
+      "own": true,
+      "text": "título: Proceso; og:site_name: Proceso; descripción: Noticias de última hora de todo lo que acontece en la República Dominicana y el mundo a solo un clíc"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Proceso",
+      "own": false,
+      "text": "Proceso. página de desambiguación de Wikimedia. El término proceso puede hacer referencia, en esta enciclopedia:"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22proceso.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Divorcio en caso SeNaSa: \"Esta jugada podría llevar a la esposa al banquillo\", advierte Presidente de ADOCCO"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

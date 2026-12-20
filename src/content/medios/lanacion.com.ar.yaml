@@ -1,0 +1,19 @@
+domain: lanacion.com.ar
+name: 'La Nación'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Bartolomé Mitre'
+orientation: cen-der
+admiralty: A
+reasons:
+  - 'Wikidata confirma que La Nación es un diario argentino con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lanacion.com.ar' }
+  - { label: 'Página principal', url: 'https://www.lanacion.com.ar/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1507630' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lanacion.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

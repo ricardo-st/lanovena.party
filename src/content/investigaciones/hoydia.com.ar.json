@@ -1,0 +1,39 @@
+{
+  "domain": "hoydia.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario digital de Córdoba, Argentina (E2), pero no hay ninguna prueba externa que lo respalde: no existe entrada en Wikipedia ni Wikidata, y los verificadores no tienen resultados sobre él (E3). No se ha podido acceder a la página legal, por lo que tampoco se conoce el propietario ni la redacción. El dominio tiene antigüedad razonable (E1), pero esa sola circunstancia no es suficiente para aprobarlo. Sin validación externa, sin propietario identificado y sin presencia en verificadores o bases de datos de medios, no se puede garantizar su fiabilidad. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hoydia.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2009-05-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://hoydia.com.ar/",
+      "own": true,
+      "text": "título: Hoy Día Córdoba | Noticias de Córdoba, Argentina y el Mundo; og:site_name: Hoy Día Córdoba; descripción: Noticias actualizadas al instante con todo lo que sucede en Córdoba, Argentina y el Mundo. ¡Encontrá acá la información de último momento!"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hoydia.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lijo envió la causa de Adorni al fuero Penal Económico por evasión fiscal | 19 de diciembre de 2026"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

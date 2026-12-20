@@ -1,0 +1,17 @@
+domain: rfi.fr
+name: 'Radio France Internationale (RFI)'
+status: aprobado
+kind: radio
+country: FR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica RFI como emisora de radio francesa con web oficial en rfi.fr.'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rfi.fr' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q19912' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rfi.fr%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

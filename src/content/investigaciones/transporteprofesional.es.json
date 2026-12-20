@@ -1,0 +1,39 @@
+{
+  "domain": "transporteprofesional.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 identifican el medio como una revista digital española especializada en transporte de mercancías por carretera y logística, con contenido vinculado a CETM y CEFTRAL. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata) que corrobore su identidad ni su trayectoria editorial. E3 muestra que no hay resultados en verificadores, lo cual no confirma fiabilidad pero tampoco la desmiente. El propietario o empresa editora concreto no queda identificado en las pruebas disponibles. La ausencia de veredicto externo impide aprobarlo con seguridad.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://transporteprofesional.es/",
+      "own": true,
+      "text": "título: Noticias de Transporte - Transporte Profesional; og:site_name: Transporte Profesional; descripción: TRANSPORTE PROFESIONAL - Noticias e información del Transporte de Mercancias por carretera y la Logística. Actualidad de CETM y CEFTRAL, Formación y cursos. La industria Auxiliar del camión"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://transporteprofesional.es/noticias-cetm/asociaciones-transporte/froet-murcia/froet-facilita-la-incorporacion-de-conductores-extranjeros-con-un-nuevo-servicio-de-extranjeria",
+      "own": true,
+      "text": "Domingo, 20 Diciembre 2026 Acceso Contacto Login Registro Login No tienes una cuenta Todavía? Registrese ahora! Usuario Password * Recordarme Olvidó su password? Olvidó su usuario? Crear una cuenta Los campos marcados con un asterisco (*) son obligatorios. Nombre Usuario Password * Verificar password * Email * Verificar email * Captcha * Reload Captcha Registrar REVISTA TRANSPORTE PROFESIONAL Noticias del Transporte de Mercancias por carretera y la Logística. Actualidad de CETM y CEFTRAL, Formación y cursos. Carreras de Camiones © 2026 - Revista Transporte Profesional Inicio CETM Actualidad Legislación Reportajes Fabricantes Industria Auxiliar Multimodal Opinión × × Este sitio Web usa Cookies. Al hacer clic en \"ACEPTAR\", usted acepta el uso de cookies en el sitio web. Más información ACEPT…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22transporteprofesional.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Bruselas denunciará a España por prorrogar los peajes de la AP-9 y la AP-66 | Bruselas denunciará a España por prorrogar los peajes de la AP-9 y la AP-66"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

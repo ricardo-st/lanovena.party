@@ -1,0 +1,44 @@
+{
+  "domain": "segundoasegundo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario de noticias regional de Chihuahua, México (E2), con antigüedad desde 2007 (E1) y una empresa editora identificada, ImaginaZion Comunicaciones (E3). Sin embargo, no hay prueba externa que confirme su condición de medio: ni Wikipedia, ni Wikidata, ni verificadores lo respaldan (E4 solo indica ausencia de resultados en Google News, lo cual no es positivo). La estructura del sitio incluye secciones muy heterogéneas (salud, cine, crecimiento espiritual, policiaca) que generan dudas sobre el criterio editorial. Al faltar prueba externa que avale la fiabilidad del medio, procedo marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/segundoasegundo.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-08-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://segundoasegundo.com/",
+      "own": true,
+      "text": "título: Segundo a Segundo - Noticias de Chihuahua, México y el mundo - Segundo a Segundo - Noticias de Chihuahua, México y el mundo; og:site_name: Segundo a Segundo - Noticias de Chihuahua, México y el mundo; descripción: Noticias de Chihuahua, Mexico y el mundo. Informamos con Pasión. Caleb Ordoñez -Director"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://segundoasegundo.com/llega-a-los-cines-nosotros-los-de-la-fe-de-las-risas-a-la-reflexion/",
+      "own": true,
+      "text": "Inicio Principales Chihuahua Juárez México Resto del mundo Opinión Revista Policiaca ¡Anúnciate en Segundo a Segundo! Connect with us Más visto Resto del mundo 20 horas ago Alcalde de Nueva York se disculpa por respuesta a ataque en el metro Resto del mundo 22 horas ago Telangana enfrenta brote del virus Nipah tras cinco muertes Resto del mundo 18 horas ago Jensen Huang comparece ante el Congreso de EU por escándalo de espionaje México 17 horas ago Más de 257 mil menores separados de sus padres por detenciones de ICE Inicio Noticias Chihuahua Juárez Policiaca México Resto del mundo Política Dinero Ciencia y Tecnología ¡De Revista! Desde Casa Afrodisiaco Cine Galerías de Fotos Crecimiento Espiritual Salud y Bienestar Video Increible Opinión ¡Anúnciate en Segundo a Segundo! © Segundo a Segun…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22segundoasegundo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción de Chihuahua aprueba programas de trabajo para 2027 | Fiscalía Anticorrupción de Chihuahua aprueba programas de trabajo para 2027"
+    }
+  ],
+  "failures": []
+}

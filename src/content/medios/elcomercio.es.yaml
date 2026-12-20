@@ -1,0 +1,18 @@
+domain: elcomercio.es
+name: 'El Comercio'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Vocento'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico español con propietario Vocento.'
+  - 'La web oficial corresponde al dominio elcomercio.es según Wikidata.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elcomercio.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Comercio_(Espa%C3%B1a)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1294311' }
+vettedAt: 2026-12-20
+vettedBy: modelo

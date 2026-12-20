@@ -1,0 +1,39 @@
+{
+  "domain": "politicargentina.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro desde 2008 (E1), pero esa fecha por sí sola no aporta credibilidad. La página principal (E2) se identifica como 'Política Argentina', un nombre genérico que sugiere contenido agregado o de SEO sobre política. No hay página legal accesible, lo cual indica falta de transparencia sobre propietario y redacción. No se encontró información externa (Wikipedia, Wikidata, verificadores) que respalde la existencia del medio como fuente fiable (E3). El titular recogido (E4) habla de un acuerdo UE-India, tema ajeno a la supuesta especialización argentina, lo que refuerza la sospecha de granja de contenido o agregador. Sin propietario identificable, sin redacción visible, sin prueba externa y con señales de agregador SEO, el veredicto es vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/politicargentina.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-05-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.politicargentina.com/",
+      "own": true,
+      "text": "título: Política Argentina"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22politicargentina.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Unión Europea e India sellaron un histórico acuerdo comercial"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

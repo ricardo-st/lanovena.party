@@ -1,0 +1,18 @@
+domain: insurgenciamagisterial.com
+name: 'Insurgencia Magisterial'
+status: revisar
+kind: blog
+language: es
+owner: 'Colectivo Insurgencia Magisterial'
+orientation: izq
+admiralty: D
+reasons:
+  - 'Se identifica como colectivo/blog anticapitalista sin redacción periodística profesional.'
+  - 'Sin verificaciones externas ni prueba de fiabilidad independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/insurgenciamagisterial.com' }
+  - { label: 'Página principal', url: 'https://insurgenciamagisterial.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://insurgenciamagisterial.com/el-exodo-silencioso-que-provoca-la-mineria-ilegal-en-el-choco-y-narino/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22insurgenciamagisterial.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

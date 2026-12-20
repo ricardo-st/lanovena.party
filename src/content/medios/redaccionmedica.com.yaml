@@ -1,0 +1,19 @@
+domain: redaccionmedica.com
+name: 'Redacción Médica'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'SANITARIA 2000, S.L.U.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado: SANITARIA 2000, S.L.U. según aviso legal.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/redaccionmedica.com' }
+  - { label: 'Página principal', url: 'https://www.redaccionmedica.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.redaccionmedica.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22redaccionmedica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

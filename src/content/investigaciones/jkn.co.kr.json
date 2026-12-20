@@ -1,0 +1,39 @@
+{
+  "domain": "jkn.co.kr",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como 재경일보, un diario económico coreano registrado como internet newspaper desde 2006 (E1, E2). El aviso legal detalla propietario (publisher An Jae-jin), dirección en Seúl y número de registro oficial. Sin embargo, no se dispone de pruebas externas que confirmen su fiabilidad: no hay entrada de Wikipedia o Wikidata verificada, ni resultados de verificadores externos. Los titulares encontrados en Google News (E3) son de contenido ordinario sin señalamiento por desinformación, pero tampoco avalan la fuente. La cobertura es amplia (economía, política, sociedad, deportes) lo que es típico de medios coreanos de bajo perfil editorial. Sin prueba externa suficiente, la decisión es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.jkn.co.kr/",
+      "own": true,
+      "text": "título: 재경일보 - 경제·금융·증시 전문 뉴스; og:site_name: 재경일보; descripción: 재경일보는 국내외 경제, 금융, 증시, 부동산, 기업, 산업 분야의 심층 뉴스를 전달하는 경제 전문 매체입니다."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.jkn.co.kr/about",
+      "own": true,
+      "text": "섹션 검색 경제 금융 기업·산업 부동산 정치 사회 국제 연예 스포츠 리뷰 경제 금융 기업·산업 부동산 정치 사회 국제 연예 스포츠 리뷰 재경일보 경제 정책·지표 창업 금융 한국증시 해외증시 외환 금리 유가 기업·산업 기업 산업 인물 부동산 정책·법령 거래 건축 정치 국회 외교 청와대 사회 사건사고 환경 교육 국제 미국 중국/일본 유럽 연예 방송 음악 영화 스포츠 축구 야구 농구 골프 NBA NFL MLB EPL 해외축구 NHL 테니스 라리가 챔피언스리그 F1 UFC MLS NCAA풋볼 NCAA농구 리그1 국제축구 리뷰 재경일보 선정 10인 회사소개 About JaeKyung Ilbo 경제를 읽는 눈, 재경일보입니다 재경일보는 2006년 창간 이래 경제, 금융, 산업 분야의 심층 보도를 통해 독자들에게 정확하고 신뢰할 수 있는 경제 뉴스를 전달해 왔습니다. 급변하는 글로벌 경제 환경 속에서 국내외 경제 동향을 빠르고 깊이 있게 분석하며, 정치, 사회, 문화, 국제 등 다양한 분야의 뉴스를 종합적으로 보도하고 있습니다. 재경일보는 디지털 시대에 발맞춰 웹과 모바일을 통해 실시간 뉴스를 제공하며, 독자 여러분께 가장 가치 있는 정보를 전달하기 위해 끊임없이 노력하고 있습니다. 독자 여러분들의 많은 관심과 성원 부탁드립니다. 감사합니다. 기본 정보 제호 재경일보 인터넷신문등록번호 서울, 아00201 등록·발행일자 2006년 05월 09일 발행인 / 편집인 안재진 / 김상찬 청소년보호책임자 왕미선 주소 서울특별시 서초구 고무래로 6-5 (반포동 58-4) 연락처 편집부 (기사 관련) 전화: 070-4471-3305 이…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22jkn.co.kr%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Tras las críticas del presidente Lee a la desinformación, Han Jun-ho afirma que \"todas las sospechas son infundadas\" - 재경일보 (재경일보) | Revelan detalles de la estafa de Jeon Cheong-jo... ¿Qué hubo detrás de la mentira del embarazo falso que hizo llorar a la madre de Nam Hyun-hee? - 재경일보 (재경일보) | Hombre multado con 5 millones de wones por encargar un video sexual falso por 15.000 wones - 재경일보 (재경일보) | Fiscalía especial solicita órdenes de arresto contra 3 empleados de la Comisión Electoral por la alteración de registros de votación - 재경일보 (재경일보) | Audiencia de Kim Gyu-ha sin el Partido del Poder Popular... el Comité de Defensa Nacional continúa desde la tarde - 재경일보 (재경일보)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Reafirman el apoyo a Ucrania en Bruselas y firman el TLC entre la UE e India"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

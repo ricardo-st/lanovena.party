@@ -1,0 +1,39 @@
+{
+  "domain": "lacerca.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe La Cerca como periódico español, con web oficial en lacerca.com y fundado en 1998. El RDAP (E1) confirma un dominio registrado desde 1999, lo que es coherente con la antigüedad declarada. No hay señalamientos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. La home page devolvió un error HTTP 500 durante esta ejecución, lo cual impide verificar el contenido actual del sitio. Pesa más la confirmación externa de Wikidata como periódico con identidad clara y trayectoria, y los verificadores no lo cuestionan; se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lacerca.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-04-21."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18644283",
+      "own": false,
+      "text": "La Cerca: newspaper. Es: periódico. País: España. Desde: 1998. Web oficial: http://www.lacerca.com/ (el dominio lacerca.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lacerca.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El presidente del Gobierno en funciones Pedro Sánchez asiste al Consejo Europeo |Recursos multimedia"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 500"
+  ]
+}

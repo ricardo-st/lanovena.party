@@ -1,0 +1,46 @@
+{
+  "domain": "elpais.bo",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (Wikipedia) confirma que El País es un periódico boliviano publicado en Tarija, parte del grupo editorial Boquerón Multimedia. E2 corrobora su trayectoria desde 1991 como diario de referencia en Tarija. La única mención en verificadores (E4) no señala al medio como fuente de bulos, sino que menciona a un tercero. Al ser descrito por Wikipedia como periódico con web oficial en este dominio y sin señalamiento de verificadores, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elpais.bo/",
+      "own": true,
+      "text": "título: El País » Noticias de Tarija, Bolivia y el mundo; og:site_name: El País Tarija; descripción: Infórmate con el mejor análisis político, la crónica deportiva del momento, y todo sobre el entretenimiento y la cultura."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elpais.bo/quienes-somos",
+      "own": true,
+      "text": "19 de diciembre 2026 --\u003e --\u003e Menú Opinión Editorial Reflexión Tema del día Columnas Suplementos La Gobernación Informa La Alcaldía Informa EMTAGAS Informa La Subgobernación de Cercado informa --\u003e El SEDEGES informa --\u003e YPFB Chaco informa --\u003e Secciones Ecos de Tarija Nacional Internacional Campeón Pura Cepa Crónica Multimedia Merodeos Reportajes El Paisito Búsqueda Listado de autores Semanarios La Mano del Moto La Billetera Cántaro Patria Grande Suscripción Digital Edición Archivo Histórico Archivo Web Despertador / Newsletter Lugares Favoritos --\u003e Menú Suscripción Digital Edición Archivo Histórico Archivo Web El Despertador --\u003e Opinión Editorial Reflexión Tema del día Columnas Suplementos La Gobernación Informa La Alcaldía Informa EMTAGAS Informa La Subgobernación de Cercado informa --\u003e El…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/El_Pa%C3%ADs_(Tarija)",
+      "own": false,
+      "text": "El País (Tarija). Bolivian newspaper. El País is a newspaper published in Tarija, Bolivia, the capital city of the homonymous Bolivian department. It is a part of the editorial group Boquerón Multimedia."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elpais.bo%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Esposa de “falso médico” huyó de Tarija por estafa - eju.tv (eju.tv)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vicepresidencia cuestiona designación de exdelegada de Paz como Fiscal Anticorrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

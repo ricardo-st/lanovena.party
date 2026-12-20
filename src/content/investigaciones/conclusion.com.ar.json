@@ -1,0 +1,44 @@
+{
+  "domain": "conclusion.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como «Diario Digital Conclusión» (E2) y su aviso legal detalla propietario (Asociación Empleados de Comercio de Rosario), redacción con nombres propios, dirección física en Rosario y teléfono (E3). Eso satisface los requisitos internos de propietario y redacción identificados. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y aquí solo hay un RDAP sin más (E1) y una búsqueda de verificadores sin resultados (E4), lo cual no aporta confirmación independiente. Al faltar esa prueba externa y no poder aprobar solo con lo que el medio dice de sí mismo, corresponde «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/conclusion.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2015-01-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.conclusion.com.ar/",
+      "own": true,
+      "text": "título: Diario Digital Conclusión; og:site_name: Diario Digital Conclusión; descripción: Noticias Nacionales e Internacionales, de Rosario y la región, policiales, espectáculos, deportes, política, economía, gremiales y mucho más"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.conclusion.com.ar/quienes-somos/",
+      "own": true,
+      "text": "Último JUEVES, 10 DE DIC. Argentina Info general Región Internacionales Política Economía Rosario Policiales Buenos Aires Opiniones Religión Gremiales Deportes Rosario Central Newells Old Boys Espectáculos CLN TV Café Internacional Consumidores Política XL Más que Fútbol Astrología JUEVES, 10 DE DIC. --\u003e Rosario, Santa FE, Argentina --\u003e Argentina Info general Región Internacionales Política Economía Rosario Policiales Buenos Aires Opiniones Religión Gremiales Deportes Rosario Central Newells Old Boys Espectáculos CLN TV Café Internacional Consumidores Política XL Más que Fútbol Astrología Quiénes Somos Propietario ASOCIACION EMPLEADOS DE COMERCIO DE ROSARIO . Corrientes 450. Rosario - Santa Fe, Argentina. Staff Redacción: Walter Alfredo Pereyra, Aldo Battisacco, Candelaria De La Cruz, Elis…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22conclusion.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Causa Adorni: Lijo resolvió que deje de ser investigado por enriquecimiento ilícito y se analice posible evasión impositiva"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "rfi.fr",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que RFI es una emisora de radio francesa, radiodifusión internacional y empresa estatal, con web oficial en rfi.fr. La regla establece que si Wikidata o Wikipedia describen el medio como radio con la web oficial en este dominio, y los verificadores no lo señalan (E3: sin resultados), se aprueba aunque no conste el propietario. No obstante, E2 indica que es una empresa estatal; al ser Francia un país con prensa libre, la regla de 'medio de un Estado sin prensa libre' no aplica aquí. El registro del dominio es antiguo (E1, 1994). Se trata de una cadena de radio pública reconocida internacionalmente, por lo que se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rfi.fr",
+      "own": false,
+      "text": "Dominio registrado el 1994-12-31."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q19912",
+      "own": false,
+      "text": "Radio Francia Internacional: emisora de radio francesa. Es: emisora de radio, radiodifusión internacional, empresa estatal. País: Francia. Desde: 1975. Web oficial: http://www.rfi.fr/ (el dominio rfi.fr)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rfi.fr%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El gobierno francés aprueba los presupuestos de 2027 con fuerte ajuste fiscal"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: periodicovirtual.com
+name: 'Periódico Virtual'
+status: revisar
+kind: digital
+country: CO
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local colombiano con antigüedad (2009) pero sin propietario ni redacción identificados.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia o Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/periodicovirtual.com' }
+  - { label: 'Página principal', url: 'https://periodicovirtual.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://periodicovirtual.com/video-muestra-como-hombres-armados-instalaron-un-reten-ilegal-y-quemaron-una-tractomula-cargada-de-vehiculos-nuevos-en-la-panamericana/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22periodicovirtual.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,46 @@
+{
+  "domain": "lanacion.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe La Nación como un diario argentino, prensa de referencia, con propietario Bartolomé Mitre, fundado en 1870, y confirma que la web oficial es lanacion.com.ar. El RDAP (E1) muestra un dominio registrado desde 1996, lo que es coherente con un medio longevo. No hay señalamientos en verificadores (E4). La página principal (E2) confirma su actividad informativa actual. Los verificadores no encontraron problemas. Cumple los criterios para aprobación: Wikidata lo identifica como diario con web oficial en este dominio y sin problemas en verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lanacion.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 1996-01-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lanacion.com.ar/",
+      "own": true,
+      "text": "título: Últimas noticias de Argentina y el mundo - LA NACION; og:site_name: LA NACION; descripción: LA NACION ofrece las últimas noticias, fotos y videos de la Argentina y el mundo. Política, economía, deportes y toda la información en tiempo real."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1507630",
+      "own": false,
+      "text": "La Nación: diario argentino. Es: diario, prensa de referencia. Propietario: Bartolomé Mitre. País: Argentina. Desde: 1870. Web oficial: https://www.lanacion.com.ar/ (el dominio lanacion.com.ar)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lanacion.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La fractura de Occidente: el G20 debía reforzar el liderazgo de EE.UU., pero dejó al descubierto su desgaste"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

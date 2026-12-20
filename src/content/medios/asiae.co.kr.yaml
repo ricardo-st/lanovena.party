@@ -1,0 +1,17 @@
+domain: asiae.co.kr
+name: '아시아경제 (The Asia Business Daily)'
+status: aprobado
+kind: diario
+country: KR
+language: ko
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico financiero surcoreano con web oficial en este dominio.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.asiae.co.kr/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q12605302' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22asiae.co.kr%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

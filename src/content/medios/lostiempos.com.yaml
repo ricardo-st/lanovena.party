@@ -1,0 +1,19 @@
+domain: lostiempos.com
+name: 'Los Tiempos'
+status: aprobado
+kind: diario
+country: BO
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Los Tiempos como periódico boliviano con web oficial en este dominio.'
+  - 'Sin señalamientos de verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lostiempos.com' }
+  - { label: 'Página principal', url: 'https://www.lostiempos.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Los_Tiempos' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6683294' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lostiempos.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

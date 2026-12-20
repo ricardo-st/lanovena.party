@@ -1,0 +1,16 @@
+domain: lmdiario.com.ar
+name: 'LM Diario'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'La home page no es accesible (HTTP 403), impidiendo verificar propietario ni redacción.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lmdiario.com.ar' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lmdiario.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: jkn.co.kr
+name: '재경일보 (JaeKyung Ilbo)'
+status: revisar
+kind: digital
+country: KR
+language: ko
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio coreano con registro oficial de internet newspaper desde 2006, con redacción identificada.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que corroboren la fiabilidad del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.jkn.co.kr/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.jkn.co.kr/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22jkn.co.kr%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

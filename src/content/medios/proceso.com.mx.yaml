@@ -1,0 +1,18 @@
+domain: proceso.com.mx
+name: 'Proceso'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Medio con estructura editorial completa y secciones definidas, pero sin prueba externa que confirme propietario ni fiabilidad.'
+  - 'Wikipedia no ofrece artículo específico del medio, solo desambiguación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.proceso.com.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.proceso.com.mx/p/institucional-aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Proceso' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22proceso.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

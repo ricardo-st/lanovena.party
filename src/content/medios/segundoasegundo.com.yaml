@@ -1,0 +1,19 @@
+domain: segundoasegundo.com
+name: 'Segundo a Segundo'
+status: revisar
+kind: diario
+country: MX
+language: es
+owner: 'ImaginaZion Comunicaciones'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Diario regional mexicano con propietario identificado (ImaginaZion Comunicaciones) y antigüedad desde 2007.'
+  - 'Sin verificación externa (Wikipedia, Wikidata o verificadores); la ausencia de resultados no avala fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/segundoasegundo.com' }
+  - { label: 'Página principal', url: 'https://segundoasegundo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://segundoasegundo.com/llega-a-los-cines-nosotros-los-de-la-fe-de-las-risas-a-la-reflexion/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22segundoasegundo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "notimerica.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica claramente a Agencia Europa Press, S.A. como titular del sitio web, con datos mercantiles completos y estructura accionarial detallada. Europa Press es una de las agencias de noticias privadas más grandes de España, lo que aporta credibilidad institucional. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; E4 solo indica ausencia de resultados en verificadores, pero no hay entrada en Wikipedia ni Wikidata entre las pruebas aportadas. La ausencia de verificaciones negativas es neutra, pero tampoco sustituye la prueba externa requerida. El contenido de los titulares (E5) tiene sesgo político claro en la formulación. Pesa más la falta de prueba externa que la solidez del propietario; con dudas, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/notimerica.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-03-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.notimerica.com/",
+      "own": true,
+      "text": "título: Notimérica: Noticias de Iberoamérica; descripción: Últimas noticias de actualidad, política, economía, sociedad, cultura y deporte de Iberoamérica. Toda la actualidad, información y última hora"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.notimerica.com/avisolegal.html",
+      "own": true,
+      "text": "europa press noti mérica Hemeroteca portada Aviso legal TITULAR DEL SITIO WEB DENOMINACIÓN SOCIAL: AGENCIA EUROPA PRESS, S.A NIF: A41606534 DOMICILIO SOCIAL: PASEO DE LA CASTELLANA, 210, 28046, MADRID CONTACTO: Teléfono: 91 359 26 00 Email: protecciondedatos@europapress.es DATOS DE INSCRIPCIÓN EN EL REGISTRO MERCANTIL: Tomo: 9730 Libro: Folio: 24 Secc.: 8 Hoja: M-156.338 Inscripción: 61 PAQUETES ACCIONARIALES SIGNIFICATIVOS y TITULARIDAD REAL La sociedad AGENCIA EUROPA PRESS, S.A. se encuentra participada en un 99,98 % por la matriz del Grupo Europa Press, EPSUMMA MEDIA, S.L. Los socios de EPSUMMA MEDIA, S.L de mayor relevancia e influencia son: - Instituto de Investigación y Transferencia de Conocimiento, S.L.U., cuyo titular real tal y como se define en el artículo 3.6, de la Directiva (…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22notimerica.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Al menos seis agentes heridos en altercados durante las manifestaciones contra Eisenkot alentadas por Netanyahu"
+    }
+  ],
+  "failures": []
+}

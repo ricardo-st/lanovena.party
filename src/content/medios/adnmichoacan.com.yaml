@@ -1,0 +1,17 @@
+domain: adnmichoacan.com
+name: 'ADN Michoacán'
+status: vetado
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio recién registrado (nov. 2025), sin historial verificable.'
+  - 'Sin página legal, sin propietario identificado, sin verificaciones externas ni presencia en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/adnmichoacan.com' }
+  - { label: 'Página principal', url: 'https://adnmichoacan.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22adnmichoacan.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

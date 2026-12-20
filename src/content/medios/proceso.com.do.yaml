@@ -1,0 +1,17 @@
+domain: proceso.com.do
+name: 'Proceso'
+status: revisar
+kind: digital
+country: DO
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que confirme la existencia del medio como periódico o diario.'
+  - 'Propietario y redacción no identificados; sin página legal ni RDAP accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://proceso.com.do/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Proceso' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22proceso.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

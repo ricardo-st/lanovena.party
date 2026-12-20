@@ -1,0 +1,51 @@
+{
+  "domain": "eldiarioar.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe elDiarioAR como un periódico en línea argentino, fundado en 2020, con web oficial en eldiarioar.com, lo cual coincide con el dominio evaluado. La página principal (E2) y el aviso legal (E3) muestran una redacción activa con cobertura de política argentina. El registro RDAP es antiguo (E1), coherente con la fecha de Wikidata. Los verificadores (E5) no señalan al medio como fuente de bulos; Chequeado aparece como verificador externo. Según las reglas, si Wikidata o Wikipedia describen el medio como periódico/digital con la web oficial en este dominio y los verificadores no lo señalan, se aprueba aunque no conste el propietario. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eldiarioar.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-07-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.eldiarioar.com/",
+      "own": true,
+      "text": "título: elDiarioAR.com"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldiarioar.com/quienes-somos/",
+      "own": true,
+      "text": "Hoy hablamos de... TramBus-DOTA Presupuesto 2027 Súper RIGI Mil lianas Lutereau Levy Yetati Declaración de El Picadero Ley de Soberanía Suspensión de las PASO Manuel Adorni Peter Thiel Centro de datos"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q101152914",
+      "own": false,
+      "text": "elDiarioAR: periódico argentino. Es: periódico en línea. País: Argentina. Desde: 2020. Web oficial: https://www.eldiarioar.com/ (el dominio eldiarioar.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldiarioar.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "No, el padre de Javier Milei no es accionista del grupo DOTA - Chequeado (Chequeado)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Cámara Federal impidió a la fiscalía anticorrupción apelar el sobreseimiento de Milei"
+    }
+  ],
+  "failures": []
+}

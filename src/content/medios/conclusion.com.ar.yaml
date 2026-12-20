@@ -1,0 +1,19 @@
+domain: conclusion.com.ar
+name: 'Diario Digital Conclusión'
+status: revisar
+kind: diario
+country: AR
+language: es
+owner: 'Asociación Empleados de Comercio de Rosario'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario y redacción identificados en aviso legal del propio medio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/conclusion.com.ar' }
+  - { label: 'Página principal', url: 'https://www.conclusion.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.conclusion.com.ar/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22conclusion.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

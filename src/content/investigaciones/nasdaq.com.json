@@ -1,0 +1,46 @@
+{
+  "domain": "nasdaq.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 confirma en Wikidata que nasdaq.com es la web oficial de Nasdaq, bolsa de valores con sede en Nueva York. E2 corrobora desde Wikipedia que es el segundo mercado bursátil electrónico más grande de EE.UU., con CEO identificada (Adena Friedman). E1 muestra un registro del dominio desde 1993, lo que refuerza su antigüedad y solidez. Sin embargo, Nasdaq no es un medio informativo tradicional sino la plataforma de la bolsa de valores; su sección de noticias reproduce comunicados y análisis financieros. No consta propietario editorial independiente de la propia entidad. Al ser una fuente primaria sobre sus propias cotizaciones y datos de mercado, pero no un medio periodístico propiamente dicho, se aprueba como fuente oficial/empresa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/nasdaq.com",
+      "own": false,
+      "text": "Dominio registrado el 1993-12-16."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Nasdaq",
+      "own": false,
+      "text": "Nasdaq. bolsa de valores con sede en Nueva York, Estados Unidos. NASDAQ es el segundo mercado de valores y bolsa de valores automatizada y electrónica más grande de los Estados Unidos, siendo la primera la Bolsa de Nueva York, con más de 3800 compañías y corporaciones. Tiene más volumen de intercambio por hora que cualquier otra bolsa de valores en el mundo. Más de 7000 acciones de pequeña y mediana capitalización cotizan en la NASDAQ. Se caracteriza por comprender las empresas de alta tecnología en electrónica, informática, telecomunicaciones, biotecnología, y muchas otras más. Sus índices más representativos son el Nasdaq 100 y el Nasdaq Composite. Su oficina principal está en Nueva York y su actual director ejecutivo es Adena Friedman."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q82059",
+      "own": false,
+      "text": "Nasdaq: bolsa de valores con sede en Nueva York, Estados Unidos. Es: bolsa de valores, organización. País: Estados Unidos, Suecia. Desde: 1971. Web oficial: https://www.nasdaq.com (el dominio nasdaq.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22nasdaq.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Qué hay detrás de la caída de Facebook, Instagram y Whatsapp? - Estrategias de Inversión (Estrategias de Inversión) | La FDA rechazó el fármaco de Summit, pero su carta no menciona la reducción del 48 % que le atribuye un post en X - Ecuador Chequea (Ecuador Chequea)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Is Quantinuum a Buy at Over $50 a Share?"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://www.nasdaq.com/\": stream error: stream ID 1; INTERNAL_ERROR; received from peer"
+  ]
+}

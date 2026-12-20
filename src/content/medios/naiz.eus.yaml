@@ -1,0 +1,19 @@
+domain: naiz.eus
+name: 'Naiz'
+status: aprobado
+kind: digital
+country: ES
+language: eu
+owner: 'Grupo EKHE (Euskal Komunikabideen Hedapenerako Elkartea, S.A.)'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia confirma que Naiz pertenece al Grupo EKHE, conglomerado de medios identificado.'
+  - 'Medio activo con redacción propia y producción periodística regular.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.naiz.eus/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.naiz.eus/eu/info/noticia/20261218/la-ilegalizacion-de-afd-sera-estudiada-por-una-comision-del-senado-aleman' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Grupo_EKHE' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22naiz.eus%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo

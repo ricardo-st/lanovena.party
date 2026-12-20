@@ -1,0 +1,39 @@
+{
+  "domain": "bbntimes.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-20",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido acceder a la página legal del medio (E4 falló), por lo que no se conoce propietario ni redacción. No hay entrada en Wikipedia, Wikidata ni verificadores externos (E3). La descripción propia (E2) sugiere contenido tipo blog/PR de nicho sobre tecnología y liderazgo. Sin prueba externa alguna que respalde su fiabilidad, y sin posibilidad de verificar propiedad ni equipo editorial, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/bbntimes.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-03-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.bbntimes.com/",
+      "own": true,
+      "text": "título: BBN Times; descripción: BBN Times provides the latest insights from experts in technology, healthcare, leadership, entrepreneurship and global economy"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22bbntimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Diamond-Based Maser Amplifier Could Give Quantum Computers a Clearer Signal"
+    }
+  ],
+  "failures": [
+    "legal page: Get \"https://www.bbntimes.com/support/about-us\": context deadline exceeded"
+  ]
+}

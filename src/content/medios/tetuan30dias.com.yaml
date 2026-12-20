@@ -1,0 +1,19 @@
+domain: tetuan30dias.com
+name: 'Tetuán 30 Días'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Josefa Plaza López'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio local con propietario identificado y contenido editorial propio sobre Tetuán.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tetuan30dias.com' }
+  - { label: 'Página principal', url: 'https://www.tetuan30dias.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tetuan30dias.com/privacidad/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tetuan30dias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-20
+vettedBy: modelo
