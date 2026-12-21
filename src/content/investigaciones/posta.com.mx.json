@@ -1,0 +1,39 @@
+{
+  "domain": "posta.com.mx",
+  "status": "vetado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "No hay prueba externa alguna: sin Wikipedia, sin Wikidata, sin verificadores (E3), sin RDAP. El propio medio no identifica propietario ni empresa editora en su aviso legal (E2). La presencia de resúmenes generados por IA («Desarrollado por SACS IA», E2) apunta a un flujo de producción automatizado o semiautomatizado, lo que es indicio de posible granja de contenido o agregador con IA. Sin ninguna validación externa y con señales de generación asistida por IA, la fuente no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.posta.com.mx/",
+      "own": true,
+      "text": "título: POSTA; og:site_name: PostaMx; descripción: Creamos contenidos innovadores dándole un toque cool y 100 por ciento confiable. Llevamos las noticias más destacadas con presencia en 16 estados de México"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.posta.com.mx/edomex/nuevo-alcalde-de-malinalco-joel-lopez-estara-al-frente-del-municipio-tras-situacion-legal-de-la-alcaldesa/vl2293320",
+      "own": true,
+      "text": "﻿ INICIO MéXICO NUEVO LEÓN CDMX DURANGO EDOMEX TAMAULIPAS COAHUILA BCS YUCATÁN MÁS ESTADOS ▾ QUERÉTARO JALISCO DEPORTES ENTRETENIMIENTO SHARE INTERNACIONAL PERSPECTIVAS Inicio EdoMex Por: Erandi Jukari Arizmendi Mostrar versión resumida con IA Resumen y análisis automáticos realizados con Inteligencia Artificial Tiempo de lectura: — Resumen + Datos + ¿Fue útil este resumen? Este resumen y su análisis fueron generados con apoyo de Inteligencia Artificial. Aunque buscamos ofrecer claridad y precisión, pueden existir errores, omisiones o interpretaciones inexactas. Úsalo como guía rápida y consulta la nota completa para obtener el contexto completo. Desarrollado por SACS IA La situación administrativa de Malinalco ha registrado cambios luego de que l a presidenta municipal , Marlen Nieto Vázq…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22posta.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción de Durango pide denunciar actos de corrupción a través de Chatbot; así funciona"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

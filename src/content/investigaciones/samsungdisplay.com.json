@@ -1,0 +1,53 @@
+{
+  "domain": "samsungdisplay.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (Wikipedia) y E4 (Wikidata) confirman que Samsung Display es una empresa surcoreana de paneles OLED/QD-OLED, filial de Samsung Electronics, con este dominio como web oficial. El contenido del sitio (E6) son titulares corporativos sobre sus propios productos, lo que encaja con la categoría 'empresa': fuente primaria sobre sí misma. No hay señales de granja de contenido ni de problemas con verificadores (E5). Al ser la web oficial de una empresa sobre sus propias noticias, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/samsungdisplay.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-09-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://samsungdisplay.com/",
+      "own": true,
+      "text": "título: SAMSUNGDISPLAY"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Samsung_Display",
+      "own": false,
+      "text": "Samsung Display. South Korean manufacturing company. Samsung Display Co., Ltd. (Korean: 삼성디스플레이) is a manufacturer of OLED and QD-OLED panels, and former manufacturer of liquid crystal displays (LCDs). Display markets include smartphones, TVs, laptops, computer monitors, smartwatches, virtual reality, handheld game consoles, and automotive applications."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q489661",
+      "own": false,
+      "text": "S-LCD: company. Es: negocio. Propietario: Samsung Electronics. País: Corea del Sur. Desde: 2004. Web oficial: https://www.samsungdisplay.com/ (el dominio samsungdisplay.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22samsungdisplay.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Samsung Display’s QD-OLED Earns QuantumChroma™ Verification, Demonstrating Unrivaled Color Performance"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

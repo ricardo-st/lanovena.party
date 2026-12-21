@@ -1,0 +1,53 @@
+{
+  "domain": "kissfm.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Kiss FM es una emisora de radio española, propiedad de Grupo KISS Media, con web oficial en kissfm.es. Wikipedia (E3) corrobora que se trata de una radio musical española de formato AC del Grupo KISS Media. El aviso legal del propio medio (E2) muestra dirección física en Pozuelo de Alarcón y referencia a Grupo KISS Media. No hay resultados negativos en verificadores (E5). Cumple los criterios: medio de radio identificado en Wikidata y Wikipedia con propietario conocido, sin señalamientos de verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.kissfm.es/",
+      "own": true,
+      "text": "título: KISS FM – Lo mejor de los 80 y los 90 hasta hoy; og:site_name: KISS FM; descripción: Lo mejor de los 80 y los 90 hasta hoy"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.kissfm.es/aviso-legal/",
+      "own": true,
+      "text": "--\u003e Skip to content Menu DIRECTO Emisión CADENA Emisión CANARIAS Programación Parrilla Emisoras de radio KISS FM NOTICIAS Las Mañanas KISS PlayKISS NOCHE, TRASNOCHE MusicBox Siempre 80´s y más THE BRYAN ADAMS RADIO SHOW Club KISS Actualidad Noticias Musicales CuriosiKISS Estrenos de Cine ESTRENOS EN VIDEO Entrevista KISS A Escena BiblioKISS Concursos Publirreportajes Eventos KISS FITUR 2026 Transparencia Podcasts Las Mañanas KISS Play KISS Noche, Trasnoche Music BOX Siempre 80’s y más Entrevistas KISS FM Noticias, el Podcast A Escena BiblioKISS Especiales KISS FM El MegaKISS Entradas Search for: Search Menu DIRECTO Emisión CADENA Emisión CANARIAS Programación Parrilla Emisoras de radio KISS FM NOTICIAS Las Mañanas KISS PlayKISS NOCHE, TRASNOCHE MusicBox Siempre 80´s y más THE BRYAN ADAMS R…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Kiss_FM",
+      "own": false,
+      "text": "Kiss FM. página de desambiguación de Wikimedia. Kiss FM puede referirse a:Kiss FM Chisinau, anteriormente conocida como \"100.9FM\", rama moldava de Kiss FM Rumanía. Kiss FM (Rumanía), emisora nacional sindicada de Rumania con sede en Bucarest. Kiss FM (España), radio musical española de formato AC, propiedad del Grupo KISS Media. KIIS-FM, una estación de radio de Los Ángeles (California, Estados Unido"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3325253",
+      "own": false,
+      "text": "Kiss FM: emisora de radio española. Es: emisora de radio. Propietario: Grupo KISS Media. País: España. Web oficial: https://www.kissfm.es/ (el dominio kissfm.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22kissfm.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "20/12/2026 – Domingo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

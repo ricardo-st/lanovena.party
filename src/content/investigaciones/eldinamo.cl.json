@@ -1,0 +1,39 @@
+{
+  "domain": "eldinamo.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un portal de noticias chileno con secciones variadas (E1, E2), pero no consta propietario ni empresa editora en ninguna prueba. No hay verificación externa: Wikipedia o Wikidata no aparecen entre las pruebas y los verificadores no arrojan resultados (E3), lo que no aporta información positiva. La presencia de una 'política editorial' sugerida en E2 es prometedora, pero sin confirmación externa no basta. Sin datos suficientes para aprobar ni vetar, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eldinamo.cl/",
+      "own": true,
+      "text": "título: El Dínamo | Noticias de Chile y el mundo; og:site_name: El Dínamo | Noticias de Chile y el mundo; descripción: Infórmate de lo que ocurre en Chile, Latinoamérica y el mundo. Actualidad, política, deportes, entretención y más."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldinamo.cl/page/quienes-somos/",
+      "own": true,
+      "text": "Secciones Política País Economía Negocios Emprendedores Startups Dinero Reportajes Opinión Mundo Entretención Cultura Panoramas Espectáculos Beber Recetas Reseñas Deportes Sociedad Innovación Medio Ambiente Mujeres D Vida Social Buen Dato Avisos Legales Presentado por Suscripción Revista D Papel Digital Viernes D Mujeres D Newsletters Política País Economía Reportajes Opinión Mundo Entretención Deportes Sociedad Buen Dato Cambio de Gabinete Río Mapocho × × --\u003e Política País Economía Reportajes Opinión Mundo Entretención Deportes Sociedad Buen Dato Quiénes somos Contacto Política editorial Publicidad Términos y condiciones"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldinamo.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Por qué es grave la investigación de la UE sobre Vox?"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

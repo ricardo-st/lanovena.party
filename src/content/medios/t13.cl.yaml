@@ -1,0 +1,17 @@
+domain: t13.cl
+name: 'T13 (Teletrece)'
+status: aprobado
+kind: television
+country: CL
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica Teletrece como noticiero de televisión chileno con web oficial en t13.cl.'
+  - 'El resultado de verificación no señala a T13 como fuente de bulos, sino que desmiente una noticia atribuida falsamente al medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.t13.cl/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q7695709' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22t13.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

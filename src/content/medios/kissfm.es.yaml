@@ -1,0 +1,21 @@
+domain: kissfm.es
+name: 'KISS FM'
+status: aprobado
+kind: radio
+country: ES
+language: es
+owner: 'Grupo KISS Media'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican a Kiss FM como emisora de radio española propiedad de Grupo KISS Media.'
+  - 'El aviso legal del propio medio confirma datos de contacto y grupo editor.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.kissfm.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.kissfm.es/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Kiss_FM' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3325253' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22kissfm.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

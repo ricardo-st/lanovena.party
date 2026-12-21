@@ -1,0 +1,17 @@
+domain: eldinamo.cl
+name: 'El Dínamo'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: cen
+admiralty: D
+reasons:
+  - 'Medio digital chileno con secciones editoriales amplias, pero sin propietario identificado.'
+  - 'Sin verificaciones externas; ausencia de resultados en verificadores no avala fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://eldinamo.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldinamo.cl/page/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldinamo.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

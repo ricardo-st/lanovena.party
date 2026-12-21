@@ -1,0 +1,39 @@
+{
+  "domain": "newsdigitales.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido identificar propietario ni equipo editorial: la página legal no existe (E2) y el propio medio solo ofrece una descripción genérica ('Las noticias en internet'). No hay entrada en Wikipedia, Wikidata ni verificadores (E3), por lo que no se cumple la regla de aprobar sin prueba externa. La ausencia de página legal, combined with un registro reciente (E1) y sin redacción identificable, apunta a una posible granja de contenido o sitio SEO. Sin pruebas suficientes para aprobar ni vetar formalmente, pero los indicios son muy negativos.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/newsdigitales.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-06-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.newsdigitales.com/",
+      "own": true,
+      "text": "título: NewsDigitales; og:site_name: NewsDigitales; descripción: Las noticias en internet"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22newsdigitales.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta 2027: Fuerza Patria le gana por 8 a La Libertad Avanza, pero tiene más rechazo"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

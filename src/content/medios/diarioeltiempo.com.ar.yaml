@@ -1,0 +1,19 @@
+domain: diarioeltiempo.com.ar
+name: 'Diario El Tiempo (Azul)'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital local de Azul (Argentina) con contenido comunitario; sin embargo, no se identifica propietario ni equipo editorial mediante fuentes externas.'
+  - 'La única entrada de Wikipedia (E4) corresponde a un diario venezolano distinto; los verificadores no tienen datos (E5).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diarioeltiempo.com.ar' }
+  - { label: 'Página principal', url: 'https://www.diarioeltiempo.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diarioeltiempo.com.ar/nota-si-todos-ponemos-un-poco--azul-crecera-con-nosotros-211005' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Tiempo_(Trujillo)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diarioeltiempo.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

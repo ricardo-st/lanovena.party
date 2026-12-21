@@ -1,0 +1,53 @@
+{
+  "domain": "diariocorreo.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Diario Correo es un periódico peruano fundado en 1962 con web oficial en diariocorreo.pe, lo que satisface la regla de aprobación por prueba externa. La página principal (E1) y el aviso legal (E2) muestran contenido periodístico real sobre política, economía y sucesos del Perú. E3 no aporta información relevante (artículo genérico sobre correo postal). No se hallaron señalamientos de verificadores contra el medio; E5 no menciona a Diario Correo como fuente problemática. Al ser un diario establecido con más de 60 años de historia y sin alertas de desinformación, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diariocorreo.pe/",
+      "own": true,
+      "text": "título: Noticias del Perú y regiones | Diario Correo | CORREO; og:site_name: Correo; descripción: Últimas noticias del Perú y sus regiones: política, economía, policiales y actualidad minuto a minuto en Diario Correo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diariocorreo.pe/espectaculos/mario-hart-revela-por-que-demando-a-leslie-shaw-y-termina-ofreciendole-disculpas-noticia/",
+      "own": true,
+      "text": "Cuadro de búsqueda Menú Política Perú Mundo Deportes Economía Espectáculos Tendencia Videos Mario Hart revela por qué demandó a Leslie Shaw y termina ofreciéndole disculpas diariocorreo.pe Términos y Condiciones Política de Privacidad Politica de Cookies Oficinas Concesionarias CORREO \u003e espectaculos Añadir Correo como fuente preferida en Mario Hart revela por qué demandó a Leslie Shaw y termina ofreciéndole disculpas “Vienen 100 días complicados”: Ministro Marco Vinelli alerta por lluvias intensas ¿Expulsión o extradición? Chile define el futuro de “Óscar Pulpo” Ministro Astudillo: “Óscar Pulpo” será trasladado a una cárcel segura de Lima tras su captura en Chile Durante su reencuentro en el podcast Sin + Que Decir, la cantante cuestionó a su expareja por las acciones legales que inició tr…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Correo_postal",
+      "own": false,
+      "text": "Correo postal. sistema para transportar físicamente postales, cartas y parcelas. El servicio postal es un sistema dedicado a transportar documentos escritos, así como paquetes de tamaño pequeño o mediano (encomiendas) alrededor del mundo. Todo envío a través del sistema postal es llamado correo o correspondencia. Los paquetes y las cartas son \"envíos postales\" que se pueden transportar por tierra, mar, o aire, cada uno con tarifas diferentes dependiendo de la duración de la entrega y el peso."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5805253",
+      "own": false,
+      "text": "Diario Correo: periódico peruano. Es: publicación periódica, periódico. País: Perú. Desde: 1962. Web oficial: http://diariocorreo.pe/ (el dominio diariocorreo.pe)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariocorreo.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Asesor parlamentario presentó título de magíster falso - América TV (América TV)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lambayeque: Fiscalía acumula denuncias por contrato de dragado de la presa Limón"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

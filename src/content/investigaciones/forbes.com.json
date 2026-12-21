@@ -1,0 +1,39 @@
+{
+  "domain": "forbes.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que Forbes es una revista estadounidense de negocios y finanzas, con web oficial en forbes.com, propiedad de Forbes, desde 1917. El RDAP (E1) muestra un registro antiguo del dominio (1993), lo cual corrobora la trayectoria pero no es decisivo por sí solo. Las verificaciones encontradas en E3 son de verificadores externos (Maldita.es, Ecuador Chequea) que desmienten bulos atribuidos o circundantes a ediciones internacionales de Forbes, pero no señalan a la marca principal como fuente de desinformación repetida; al contrario, Maldita.es desmiente un bulo sobre Pedro Sánchez usando el nombre Forbes como origen erróneo, y Ecuador Chequea desmiente una portada falsa atribuida a Forbes, lo que indica que Forbes es víctima de suplantación más que generador de bulos. Cumple los criterios de aprobación: medio reconocido como revista/sitio de noticias con propietario identificado y sin señalamiento como fuente de desinformación por verificadores. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/forbes.com",
+      "own": false,
+      "text": "Dominio registrado el 1993-06-17."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q25161472",
+      "own": false,
+      "text": "Forbes: revista estadounidense de negocios y finanzas. Es: revista, sitio web de noticias, sitio web. Propietario: Forbes. País: Estados Unidos. Desde: 1917. Web oficial: https://www.forbes.com (el dominio forbes.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22forbes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Lula y Flávio Bolsonaro bajan el nivel en internet con la vacilación de la justicia - Forbes México (Forbes México) | Trump republica un falso respaldo de Denzel Washington • Internacional - Forbes México (Forbes México) | No, Pedro Sánchez no ha recomendado comprar acciones de Iberdrola para conseguir grandes ingresos: es un timo - Maldita.es (Maldita.es) | Gastos corrientes o de capital: un falso dilema - Forbes Ecuador (Forbes Ecuador) | Forbes no publicó una portada con Lavinia Valbonesi y Annabella Azín: la imagen viral es falsa - Ecuador Chequea (Ecuador Chequea)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "2027 AI Predictions From Six Chatbots: What They Agree And Disagree On"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

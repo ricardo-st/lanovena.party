@@ -1,0 +1,44 @@
+{
+  "domain": "dosyahaber.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 revela que la titularidad de Dosya Haber corresponde a TTCC İnşaat Elektrik İthalat İhracaat Sanayi ve Ticaret Limited Şirketi, una empresa de construcción y electricidad turca, lo cual es inusual para un medio de noticias. La versión en español (E2) parece ser una extensión SEO con contenido agregado sobre temas muy dispares (IBEX 35, IPC México, IA, deportes). No hay verificaciones externas (E4) ni referencias en Wikipedia o Wikidata. La ausencia de redacción identificable más allá del director editorial y el arquitecto técnico refuerza las dudas sobre su criterio editorial. Sin pruebas externas que avalen su fiabilidad como medio periodístico, se veta por comportamiento típico de granja de contenido/SEO.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dosyahaber.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-07-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://dosyahaber.com/es/",
+      "own": true,
+      "text": "título: Dosya Haber ES — Noticias en Español, Wall Street, IBEX 35, IPC México, IA y Deportes en Vivo; og:site_name: Dosya Haber; descripción: Noticias independientes en español para Estados Unidos, México, España y América Latina: economía, política, IA, salud y deportes en vivo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dosyahaber.com/es/aviso-legal",
+      "own": true,
+      "text": "d\u003e Aviso Legal Información editorial y titularidad de Dosya Haber (Edición en Español) Titularidad TTCC İnşaat Elektrik İthalat İhracaat Sanayi ve Ticaret Limited Şirketi (Dosya Haber) Director Editorial: Hakan Göksel · Arquitectura Técnica: Osman Aktaş Contacto: info@dosyahaber.com Aviso informativo Los artículos, datos financieros y resultados deportivos tienen carácter estrictamente informativo y no constituyen asesoramiento financiero ni jurídico. Türkiye'nin farklı, güncel, güvenilir, hızlı ve modern haber portalı. Haberler, son dakika haberleri, yerel ve dünyadan en güncel gelişmeler, köşe yazıları, ekonomi, spor, teknoloji, gündem ve derinlemesine dosya haberler. Künye | İletişim | KVKK ve Gizlilik | Çerez Politikası | Sitemap | RSS | LLMs.txt | AI Catalog"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dosyahaber.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Beirut: un muerto y tres heridos tras la protesta de Hezbollah"
+    }
+  ],
+  "failures": []
+}

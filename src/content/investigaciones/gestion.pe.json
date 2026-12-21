@@ -1,0 +1,53 @@
+{
+  "domain": "gestion.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Gestión como un periódico peruano de economía, propiedad de Grupo El Comercio, con web oficial en gestion.pe. La página del propio medio (E2) confirma que es publicado por Empresa Editora El Comercio S.A., empresa conocida dueña de otros diarios peruanos (El Comercio, Diario Correo, Trome). Los resultados de verificadores (E5) no señalan al medio por desinformación; los titulares encontrados son de El Comercio Perú sobre bulos ajenos. Se trata de un diario económico establecido y reconocido del Perú, sin problemas de fiabilidad conocidos. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://gestion.pe/",
+      "own": true,
+      "text": "título: Gestión | El diario de Economía, Finanzas y Negocios | GESTIÓN; og:site_name: Gestión; descripción: Manténgase informado con el contenido más completo sobre economía y finanzas, así como las últimas noticias del plano empresarial del Perú y el Mundo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gestion.pe/quienes-somos/",
+      "own": true,
+      "text": "Últimas Noticias Empresas G El Niño Empresas G de Gestión Finanzas Personales Newsletters Suscríbete Inicia sesión Lo último Peru Quiosco Portada Empresas Management \u0026 Empleo Economía Mercados Perú Política Tu Dinero Finanzas Personales Inmobiliarias Plus G Opinión Editorial Pregunta de hoy Blogs Tendencias Lujo Viajes Moda Estilos Mundo EEUU México España Internacional Tecnología Club del Suscriptor Mix G de Gestión Notas Contratadas Podcast Gestión TV Videos Fotogalerías gestion.pe ¿quiénes somos? términos y condiciones política de privacidad politica de cookies preguntas frecuentes Gestión Director Periodístico (e) VÍCTOR MELGAREJO © Empresa Editora El Comercio S.A. Calle Paracas #532, Pueblo Libre, Lima. Copyright© | Gestion.pe | Grupo El Comercio | Todos los derechos reservados Seccio…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Gesti%C3%B3n",
+      "own": false,
+      "text": "Gestión. conjunto de actividades de coordinación de los esfuerzos de las personas. La gestión es el conjunto de actividades, procesos y decisiones coordinadas que permiten dirigir, organizar y utilizar eficientemente los recursos para alcanzar los objetivos de una organización o proyecto."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q104743815",
+      "own": false,
+      "text": "Gestión: periódico peruano de economía. Es: periódico. Propietario: Grupo El Comercio. Web oficial: https://gestion.pe/ (el dominio gestion.pe)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gestion.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Surco: falso repartidor roba celular y es atropellado al escapar - El Comercio Perú (El Comercio Perú) | Falso taxista robaba a jóvenes en Punta Hermosa: así captaba a sus víctimas fuera de discotecas - El Comercio Perú (El Comercio Perú)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Denuncian presuntas irregularidades en 15 contrataciones por la visita del papa León XIV"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

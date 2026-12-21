@@ -1,0 +1,33 @@
+{
+  "domain": "elsiglodetorreon.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) identifica El Siglo de Torreón como periódico diario de la Comarca Lagunera, México, con publicación continua desde 1922 y web oficial en este mismo dominio. No hay resultados negativos en verificadores (E2), aunque su ausencia no prueba fiabilidad por sí sola. La home page devolvió 403 y RDAP 404, lo que impide confirmar propiedad, pero la regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. Se trata de un diario mexicano de referencia regional con casi un siglo de historia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q500197",
+      "own": false,
+      "text": "El Siglo de Torreón: periódico diario de la Comarca Lagunera, México. Es: publicación periódica, sitio web de noticias, periódico. País: México. Desde: 1922. Web oficial: http://www.elsiglodetorreon.com.mx/ (el dominio elsiglodetorreon.com.mx)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elsiglodetorreon.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción de Durango capacitó a mil 957 personas en 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

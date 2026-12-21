@@ -1,0 +1,40 @@
+{
+  "domain": "t13.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que Teletrece es un noticiero de televisión chileno con web oficial en t13.cl, lo que cumple la regla de aprobación para medios descritos como cadena de televisión o programa de noticias. La página principal (E1) muestra una identidad periodística coherente. El hallazgo de E3 no señala a T13 como medio que publica bulos, sino a otro medio (Mala Espina) desmintiendo una noticia falsa atribuida erróneamente a T13; esto no afecta la fiabilidad del propio canal. Sin embargo, no se ha identificado el propietario ni empresa editora en las pruebas disponibles, y falta confirmación externa adicional sobre su estructura corporativa. Aun así, la regla establece que si Wikidata describe el medio como cadena de televisión con web oficial en este dominio y los verificadores no lo señalan negativamente, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.t13.cl/",
+      "own": true,
+      "text": "título: Teletrece - Noticias de Chile y el Mundo | T13; og:site_name: https://www.facebook.com/teletrece; descripción: Las últimas noticias, reportajes y coberturas de Chile y el mundo en T13.cl. Mantente informado con contenido confiable y actualizado sobre política, economía, tendencias y mucho más."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7695709",
+      "own": false,
+      "text": "Teletrece: noticiero de televisión chileno. Es: programa de noticias. Web oficial: https://www.t13.cl/ (el dominio t13.cl)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22t13.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falso: T13 no publicó una noticia sobre Kast pidiendo devolver computadores para entregarlos a otros estudiantes - Mala Espina (Mala Espina)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ministro Schalper plantea revisar la Ley de 40 horas: \"Modernicemos la conversación\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

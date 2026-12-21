@@ -1,0 +1,19 @@
+domain: cultura.gob.es
+name: 'Ministerio de Cultura (cultura.gob.es)'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+owner: 'Ministerio de Cultura de España'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que cultura.gob.es es la web oficial del Ministerio de Cultura de España.'
+  - 'El aviso legal identifica al titular como el Ministerio de Cultura con CIF oficial.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.cultura.gob.es/portada.html' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cultura.gob.es/comunes/aviso-legal.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3113895' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cultura.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

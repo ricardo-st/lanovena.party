@@ -1,0 +1,47 @@
+{
+  "domain": "servimedia.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen consistentemente a Servimedia como agencia de noticias española, fundada en 1988, perteneciente al Grupo Social ONCE. Wikidata confirma la propiedad por Fundación ONCE y señala servimedia.es como web oficial. No hay señalamientos en verificadores (E4). La propia página principal carece de título ni descripción (E1), pero las pruebas externas son concluyentes. Al ser una agencia con propietario institucional identificable y respaldo externo sólido, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.servimedia.es/",
+      "own": true,
+      "text": "sin título ni descripción"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Servimedia",
+      "own": false,
+      "text": "Servimedia. agencia de noticias de España (1988). Servimedia es una agencia de noticias de España fundada en 1988. Especializada en proveer información y comunicación social a nivel nacional. Pertenece al Grupo Social ONCE, compuesto por la Organización Nacional de Ciegos Españoles (ONCE), Fundación ONCE e Ilunion."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6126207",
+      "own": false,
+      "text": "Servimedia: agencia de noticias de España (1988). Es: agencia de noticias. Propietario: Fundación ONCE. País: España. Desde: 1988. Web oficial: https://www.servimedia.es/ (el dominio servimedia.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22servimedia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE cierra el procedimiento contra España por la contaminación de Madrid y Barcelona, que ya no acarreará multa | La UE cierra el procedimiento contra España por la contaminación de Madrid y Barcelona, que ya no acarreará multa | La UE cierra el procedimiento contra España por la contaminación de Madrid y Barcelona, que ya no acarreará multa"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

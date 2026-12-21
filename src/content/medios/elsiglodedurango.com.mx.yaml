@@ -1,0 +1,17 @@
+domain: elsiglodedurango.com.mx
+name: 'El Siglo de Durango'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico mexicano con web oficial en este dominio desde 1993.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elsiglodedurango.com.mx/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q65032582' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elsiglodedurango.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

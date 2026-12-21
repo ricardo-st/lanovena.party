@@ -1,0 +1,19 @@
+domain: gestion.pe
+name: 'Gestión'
+status: aprobado
+kind: diario
+country: PE
+language: es
+owner: 'Empresa Editora El Comercio S.A.'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico peruano de economía propiedad de Grupo El Comercio, confirmado por el aviso legal del propio medio.'
+  - 'No hay señalamientos de verificadores contra el medio por contenido falso.'
+evidence:
+  - { label: 'Página principal', url: 'https://gestion.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://gestion.pe/quienes-somos/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q104743815' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gestion.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

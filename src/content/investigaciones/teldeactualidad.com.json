@@ -1,0 +1,44 @@
+{
+  "domain": "teldeactualidad.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como diario digital local de Telde (Gran Canaria) con ISSN propio y fundación en 2005 (E3), lo cual sugiere un registro formal. Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad (E4). El propietario no está identificado en las pruebas disponibles. La ausencia de resultados en verificadores no es concluyente. Al faltar pruebas externas que corroboren la información del propio medio, corresponde marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/teldeactualidad.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-01-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://teldeactualidad.com/",
+      "own": true,
+      "text": "título: Telde Actualidad; og:site_name: TeldeActualidad; descripción: LAS NOTICIAS DE TELDE AL INSTANTE. LIDER DIGITAL EN TELDE"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://teldeactualidad.com/art/187060/tino-deniz-la-ocasion-mas-facil-para-valkyrias-se-la-regalamos-nosotros",
+      "own": true,
+      "text": "Menú --\u003e Buscar Iniciar sesión Registro como usuario Portada Telde Geografía e historia Calles de Telde Telde en Blanco y Negro Telde Solidaria Telde Gran Ciudad Telde Ciudad Comercial Entrevistas Editorial La voz del ciudadano Runruneo El Majadero Rostros Hemeroteca TA PODCAST TA PODCAST ISSN1885-5636| Primer diario digital de Telde, fundado en 2005 Telde --\u003e 695 692 764 --\u003e info@teldeactualidad.com Lunes, 21 de Diciembre de 2026 Actualizada Domingo, 20 de Diciembre de 2026 a las 22:12:14 horas ACTUALIDAD Política Gran Canaria Canarias Valsequillo Encuesta Nacional Cultura Deportes Economía Educación Medio Ambiente Tecnología Tribuna Libre Necrológicas Opinión Primera Plana Sociedad Sucesos La Alameda Portada ACTUALIDAD Política Gran Canaria Canarias Valsequillo Encuesta Nacional Cultura…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22teldeactualidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El suministro de su ministro | El suministro de su ministro"
+    }
+  ],
+  "failures": []
+}

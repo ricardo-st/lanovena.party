@@ -1,0 +1,39 @@
+{
+  "domain": "cronicasdelanzarote.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario online local de Lanzarote (E1), y su aviso legal no identifica propietario ni redacción de forma clara (E2). No hay pruebas externas: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E3), y RDAP falla. La regla exige al menos una prueba externa para aprobar, y aquí no existe ninguna. Sin propietario identificado, sin verificaciones externas y sin datos de registro accesibles, no es posible certificar la fiabilidad del medio. Se deriva a 'revisar' por insuficiencia de pruebas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cronicasdelanzarote.es/",
+      "own": true,
+      "text": "título: Crónicas de Lanzarote - Diario online con la actualidad de Canarias; og:site_name: Crónicas de Lanzarote; descripción: Las Noticias de Lanzarote en Crónicas. El Diario digital más leido de Lanzarote te presenta todas las noticias y actualidad Canaria."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cronicasdelanzarote.es/informacion/lanzarote/concejales-psoe-han-querido-hacer-lioso-tema-feria-naviland-ano/20261218132751368934.html",
+      "own": true,
+      "text": "Menú Lanzarote Canarias Nacional Sociedad Esquelas Sucesos Opinión Deportes Media Galerías Vídeos El tiempo Arrecife 18 °C muy nuboso San Bartolomé 16.3 °C muy nuboso Tías 17.4 °C muy nuboso Tinajo 17.5 °C muy nuboso Teguise 16.1 °C muy nuboso Haría 16.2 °C muy nuboso Corralejo 19.5 °C muy nuboso Puerto del Rosario 18.9 °C nubes Las Palmas 18.2 °C nubes Santa Cruz de Tenerife 18.3 °C nubes Madrid 6.3 °C cielo claro Barcelona 9.4 °C cielo claro lunes. 21.12.2026 Hemeroteca Crónicas 18 de diciembre de 2026, 13:27 \"Yo no tengo miedo a salir a la calle como le pasa a Pedro Sánchez\" \"Los corruptos no son los partidos políticos, los corruptos son las personas, y aquella persona que venga a lucrarse de la administración pública tiene que pagar por ello\" \"Muchos querían paralizar la gestión del Ay…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronicasdelanzarote.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Reflexiones sobre la huelga en la enseñanza en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

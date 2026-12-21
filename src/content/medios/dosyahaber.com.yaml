@@ -1,0 +1,19 @@
+domain: dosyahaber.com
+name: 'Dosya Haber'
+status: vetado
+kind: digital
+country: TR
+language: es
+owner: 'TTCC İnşaat Elektrik İthalat İhracaat Sanayi ve Ticaret Limited Şirketi'
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Titularidad de una empresa de construcción eléctrica turca, sin perfil periodístico reconocible.'
+  - 'Sin redacción identificable ni verificadores externos; patrón típico de sitio SEO/agregador.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dosyahaber.com' }
+  - { label: 'Página principal', url: 'https://dosyahaber.com/es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dosyahaber.com/es/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dosyahaber.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

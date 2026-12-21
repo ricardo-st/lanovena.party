@@ -1,0 +1,58 @@
+{
+  "domain": "medium.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que Medium es una plataforma de blogs y servicio de red social propiedad de Evan Williams, con web oficial en medium.com. Sin embargo, no es un medio editorial tradicional sino una plataforma abierta donde cualquier usuario puede publicar contenido sin revisión editorial previa. El ejemplo de titular (E7) muestra un artículo individual publicado por un usuario cualquiera, no contenido editorial curado. La ausencia de criterio editorial propio y la naturaleza de plataforma de autpublicación impiden tratarla como fuente fiable para un informe de inteligencia. Las pruebas no permiten aprobarla como medio ni vetarla formalmente; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/medium.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-05-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://medium.com/",
+      "own": true,
+      "text": "título: Medium; og:site_name: Medium; descripción: On Medium, anyone can share insightful perspectives, useful knowledge, and life wisdom with the world."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://medium.com/about?autoplay=1",
+      "own": true,
+      "text": "Sitemap Sign in Sign up Everyone has a story to tell Medium is a home for human stories and ideas. Here, anyone can share knowledge and wisdom with the world—without having to build a mailing list or a following first. The internet is noisy and chaotic; Medium is quiet yet full of insight. It’s simple, beautiful, collaborative, and helps you find the right readers for whatever you have to say. Ultimately, our goal is to deepen our collective understanding of the world through the power of writing. We believe that what you read and write matters. Words can divide or empower us, inspire or discourage us. In a world where the most sensational and surface-level stories often win, we’re building a system that rewards depth, nuance, and time well spent. A space for thoughtful conversation more t…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/M%C3%A9dium_(desambiguaci%C3%B3n)",
+      "own": false,
+      "text": "Médium (desambiguación). página de desambiguación de Wikimedia. El término médium o medium puede referirse:Médium o clarividente, persona supuestamente dotada de facultades paranormales de percepción extrasensorial que le permiten actuar de mediadora en la consecución de fenómenos parapsicológicos o comunicaciones con los espíritus. Medium, serie de televisión de la cadena NBC estrenada en 2005 y finalizada en 2011. La médium, ópera de 1947. La médium, película de terror tailandesa de 2021. Medium, un vino dulce generoso de licor. En artes plásticas, el medio o elemento con el cual se puede realizar una obra de arte sobre un soporte ; Médium, programa de telerrealidad de Televisión Nacional de Chile estrenado en 2012. Medium, sitio web de blogs. Campanula, género botánico."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16186120",
+      "own": false,
+      "text": "Medium: plataforma de blogs. Es: servicio de internet, publishing platform, empresa punto com, blog software, servicio de red social, comunidad en línea, sitio web, aplicación móvil. Propietario: Evan Williams. País: Estados Unidos. Desde: 2012. Web oficial: https://medium.com (el dominio medium.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22medium.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Figura de la semana: 6 millones de dólares - EUvsDisinfo (EUvsDisinfo) | Un documento falso pone nombre al iPhone 11, el lanzamiento de iOS 13 y nuevos iPad en octubre - Applesfera (Applesfera) | Gracias trolls y bots; chao también - Plan V (Plan V) | Expertos de la ONU reafirman importancia del enfoque de género en protección de derechos humanos - Diario Constitucional (Diario Constitucional) | Medios, caos, pánico y desinformación en el toque de queda - Cuestión Pública (Cuestión Pública)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Quantum Sundays |96⟩ Quantum computing in 2026: The year error correction came of age"
+    }
+  ],
+  "failures": []
+}

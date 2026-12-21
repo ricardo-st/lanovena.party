@@ -1,0 +1,18 @@
+domain: forbes.com
+name: 'Forbes'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Forbes Media LLC'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata identifica Forbes como revista de negocios con web oficial en este dominio y propietario conocido.'
+  - 'Los verificadores encontrados no señalan a Forbes como generador de bulos; las referencias son a bulos que suplantan o citan indebidamente al medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/forbes.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q25161472' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22forbes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

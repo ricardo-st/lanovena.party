@@ -1,0 +1,39 @@
+{
+  "domain": "diarioneuquino.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio diarioneuquino.com.ar se registró en 2020 (E1) y la página principal se presenta como un diario regional con secciones de Neuquén, Río Negro, nacionales e internacionales (E2). Sin embargo, no hay ninguna prueba externa que confirme su identidad: no consta página legal, ni entrada en Wikipedia o Wikidata, ni resultado en verificadores (E3). La ausencia de resultados en verificadores no avala la fiabilidad. Al faltar pruebas externas que confirmen propietario, redacción o trayectoria editorial, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarioneuquino.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2020-06-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diarioneuquino.com.ar/",
+      "own": true,
+      "text": "título: Inicio - Diario Neuquino - Responsabilidad profesional y compromiso con la realidad; og:site_name: Diario Neuquino - Responsabilidad profesional y compromiso con la realidad; descripción: NEUQUÉN Más noticias MULTIMEDIA Más noticias RÍO NEGRO Más noticias NACIONALES Más noticias EL MUNDO Más noticias Timeline SOCIEDAD Más noticias ENERGÍA Más noticias DEPORTES Más noticias TURISMO Más noticias EDITORIAL Más noticias"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioneuquino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Se define qué juzgado investigará a Manuel Adorni por evasión, tras el cierre de la causa por enriquecimiento ilícito"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

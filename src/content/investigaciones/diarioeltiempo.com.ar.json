@@ -1,0 +1,51 @@
+{
+  "domain": "diarioeltiempo.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio diarioeltiempo.com.ar corresponde a un medio local de Azul, Argentina, con contenido predominantemente local (E2, E3). La entrada de Wikipedia en E4 se refiere a un diario venezolano distinto sin relación con este medio. No hay prueba externa que confirme propietario ni redacción identificada: solo se conoce el nombre de una colaboradora (Dalila Ibáñez) en una entrevista (E3), lo cual no basta para identificar la propiedad. Los verificadores no arrojaron resultados (E5), lo que no aporta información positiva. Al faltar prueba externa sobre propietario y redacción, y no poder aprobar solo con la información del propio medio, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarioeltiempo.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2004-08-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diarioeltiempo.com.ar/",
+      "own": true,
+      "text": "título: Diario El Tiempo de Azul; og:site_name: Diario El Tiempo; descripción: Un documento de Fabricaciones Militares SAU fechado el 21 de noviembre de 2025 confirma el arrendamiento \"de espacios pertenecientes a la Fábrica Militar de Azul con destino de pastoreo de hacienda y siembra de cultivo en potreros\", a través de un \"acuerdo arribado con la Sra. Cristina María Boubeé\"."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diarioeltiempo.com.ar/nota-si-todos-ponemos-un-poco--azul-crecera-con-nosotros-211005",
+      "own": true,
+      "text": "Casas de Hoy | Encontrá tu propiedad Lunes 21 de diciembre de 2026 Azul Cacharí Gral. Alvear Chillar --\u003e Azul Cacharí Gral. Alvear Chillar Clasificados --\u003e Ahora mismo LOCALES SOCIEDAD DEPORTES POLICIALES OPINIÓN AGROPECUARIAS POLITICA PROVINCIALES PAIS TECNOLOGÍA EDICIÓN PDF NECROLOGICAS Inicio LOCALES SOCIEDAD DEPORTES POLICIALES OPINIÓN AGROPECUARIAS POLITICA PROVINCIALES PAIS TECNOLOGÍA EDICIÓN PDF NECROLOGICAS Cerrar Buscar Categorías Inicio LOCALES SOCIEDAD DEPORTES POLICIALES OPINIÓN AGROPECUARIAS POLITICA PROVINCIALES PAIS TECNOLOGÍA EDICIÓN PDF NECROLOGICAS Si tiene alguna consulta comuniquese al 17 de diciembre de 2026 DALILA IBÁÑEZ DALILA IBÁÑEZ . \"Si todos ponemos un poco, Azul crecerá con nosotros\" 17/12/2026 09:22 Compartir --\u003e “La ciudad podría ser mucho más prospera si acom…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Tiempo_(Trujillo)",
+      "own": false,
+      "text": "El Tiempo (Trujillo). El Tiempo Trujillo es un diario venezolano de circulación regional editado en Valera, Estado Trujillo. Se distribuye en todos los municipios Trujillo y parcialmente en los Estados Lara, Mérida y Zulia. No tiene relación con el diario El Tiempo de Puerto La Cruz."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioeltiempo.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Expresidente de la CEAL, más cerca de ser juzgado"
+    }
+  ],
+  "failures": []
+}

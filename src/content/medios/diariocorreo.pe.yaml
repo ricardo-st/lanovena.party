@@ -1,0 +1,18 @@
+domain: diariocorreo.pe
+name: 'Diario Correo'
+status: aprobado
+kind: diario
+country: PE
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico peruano desde 1962 con web oficial en este dominio.'
+  - 'Contenido periodístico verificable sobre actualidad peruana en su propia web.'
+evidence:
+  - { label: 'Página principal', url: 'https://diariocorreo.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diariocorreo.pe/espectaculos/mario-hart-revela-por-que-demando-a-leslie-shaw-y-termina-ofreciendole-disculpas-noticia/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5805253' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariocorreo.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

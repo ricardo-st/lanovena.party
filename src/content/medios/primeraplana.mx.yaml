@@ -1,0 +1,15 @@
+domain: primeraplana.mx
+name: 'Primera Plana'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin acceso a la web ni RDAP; no se identifica propietario ni redacción.'
+  - 'La única prueba externa no confirma la fiabilidad del medio.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22primeraplana.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

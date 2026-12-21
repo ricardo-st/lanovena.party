@@ -1,0 +1,21 @@
+domain: medium.com
+name: 'Medium'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'Evan Williams'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Plataforma de blogs abierta, no un medio con redacción propia.'
+  - 'Cualquier usuario publica sin control editorial; los artículos no representan una línea editorial verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/medium.com' }
+  - { label: 'Página principal', url: 'https://medium.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://medium.com/about?autoplay=1' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/M%C3%A9dium_(desambiguaci%C3%B3n)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16186120' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22medium.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

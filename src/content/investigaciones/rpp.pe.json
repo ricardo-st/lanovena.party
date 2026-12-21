@@ -1,0 +1,46 @@
+{
+  "domain": "rpp.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que rpp.pe es la web oficial de Radio Programas del Perú, cadena de radio peruana propiedad de Grupo RPP. La propia web (E1, E2) muestra una redacción extensa con secciones de política, economía, deportes y demás. No hay resultados negativos en verificadores (E4). Al ser una cadena de radio identificada en Wikidata con propietario conocido, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://rpp.pe/",
+      "own": true,
+      "text": "título: Últimas Noticias del Perú y el Mundo en RPP Noticias; og:site_name: RPP Noticias; descripción: Las Últimas Noticias del Perú y el Mundo desde la multiplataforma de RPP Noticias EN VIVO sobre Política, Economía, Deportes, Espectáculos y Tecnología."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://rpp.pe/futbol/descentralizado/universitario-se-pronuncio-tras-la-renuncia-de-adrian-gilabert-y-anuncio-a-su-reemplazante-noticia-1723547",
+      "own": true,
+      "text": "Política Actualidad Deportes Tecnología Tecnología Perú Entretenimiento Mundo Videojuegos Vital Radio Videos Noticias Humor Sintoniza tu región FENÓMENO EL NIÑO Política Actualidad Deportes Mundo FENÓMENO EL NIÑO Videos --\u003e Menú Buscar Señal en vivo: RPP TV RADIO Síguenos en redes sociales Únete a nuestro canal en WhatsApp Calcula tu \"CTS\" con la calculadora RPP 💰 Únete a nuestro canal de Deportes --\u003e Secciones Últimas noticias Política Congreso Elecciones Estado Gobierno Historia Judiciales Actualidad Ver toda la sección Lima Policiales Actualidad Accidentes Judiciales Obras Seguridad Ver toda la sección Perú Amazonas Áncash Apurímac Arequipa Ayacucho Cajamarca Callao Cusco Desastres Naturales Huancavelica Huánuco Ica Junín La Libertad Lambayeque Loreto Moquegua Piura Puno Pasco San Martí…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3090686",
+      "own": false,
+      "text": "Radio Programas del Perú: cadena de radio peruana. Es: emisora de radio. Propietario: Grupo RPP. País: Perú. Web oficial: https://rpp.pe (el dominio rpp.pe)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rpp.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción investigará presuntas irregularidades en 15 contrataciones por visita del papa León XIV | Fiscalía Anticorrupción investigará presuntas irregularidades en 15 contrataciones por visita del papa León XIV"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

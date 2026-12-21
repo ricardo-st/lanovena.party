@@ -1,0 +1,14 @@
+domain: lr21.com.uy
+name: 'lr21.com.uy'
+status: revisar
+kind: digital
+country: UY
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin pruebas externas que confirmen identidad ni propiedad del medio; home y RDAP inaccesibles.'
+  - 'No se pudo consultar verificadores por error HTTP 429.'
+evidence: []
+vettedAt: 2026-12-21
+vettedBy: modelo

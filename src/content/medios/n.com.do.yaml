@@ -1,0 +1,18 @@
+domain: n.com.do
+name: 'N Digital'
+status: revisar
+kind: digital
+country: DO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa que confirme la identidad ni trayectoria del medio; Wikipedia no tiene artículo sobre N Digital.'
+  - 'Propietario no confirmado con fuentes independientes; solo autopresentación vincula a Nuria Piera.'
+evidence:
+  - { label: 'Página principal', url: 'https://n.com.do/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://n.com.do/2025/10/18/nuevos-contratos-senasa-irregularidades-n-investiga/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Televisi%C3%B3n_digital' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22n.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

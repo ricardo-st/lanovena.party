@@ -1,0 +1,58 @@
+{
+  "domain": "patch.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) describe Patch como un periódico en línea estadounidense con web oficial en patch.com, lo cual coincide con la propia descripción del medio (E2). Wikipedia (E4) menciona 'Patch Media' como un periódico digital estadounidense. No hay resultados negativos en verificadores (E6), aunque su ausencia no prueba fiabilidad por sí sola. El aviso legal (E3) indica que tiene editores profesionales y estructura corporativa. Sin embargo, no se ha identificado el propietario concreto con una fuente externa independiente. Aplicando la regla de que Wikidata/Wikipedia describen al medio como periódico con web oficial en este dominio y los verificadores no lo señalan, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/patch.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-03-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://patch.com/",
+      "own": true,
+      "text": "título: Patch - Everything Local: Breaking News, Events, Discussions; og:site_name: Patch; descripción: The best breaking news, stories, and events from the Patch network of local news sites"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://patch.com/about",
+      "own": true,
+      "text": "Skip to main content ​ ​ ​ Post See all communities Promote on Patch See All Communities Regional Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District Of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New Hampshire New Jersey New Mexico New York North Carolina North Dakota Ohio Oklahoma Oregon Pennsylvania Rhode Island South Carolina South Dakota Tennessee Texas US Utah Vermont Virginia Washington West Virginia Wisconsin Wyoming About Patch What is Patch? Patch is an innovative way to find out about, and participate in, what's going on near you. What can you do on Patch? Contribute content! Patch welcomes and encourages community m…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Patch",
+      "own": false,
+      "text": "Patch. página de desambiguación de Wikimedia. El término Patch puede referirse a:Parche en computación. Patch Adams, alias Hunter Adams, fundador del Instituto Gesundheit! Patch Cipriano, su nombre real es Jev. Personaje de Hush Hush. Patch Media, un periódico digital estadounidense. Patch, un personaje de La Tribu. Wolverine, un superhéroe de DC Comics."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138820999",
+      "own": false,
+      "text": "Patch: American local news website. Es: periódico en línea. Web oficial: https://patch.com (el dominio patch.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22patch.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Southampton High School Student Introduces Teens To Quantum Computing With New App"
+    }
+  ],
+  "failures": []
+}

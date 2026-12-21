@@ -1,0 +1,44 @@
+{
+  "domain": "europapress.tv",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a Europa Press Noticias S.A. como titular, con NIF y datos registrales, lo que confirma que europapress.tv es un canal de vídeo del grupo Europa Press, la mayor agencia de noticias privada de España. La página principal (E2) describe el sitio como archivo de vídeos de EuropaPress.es, coherente con ser una plataforma digital complementaria de la agencia. Sin embargo, no cuento con una prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad de este dominio concreto; la regla exige al menos una prueba externa para aprobar. Los resultados de Google News (E4) son neutros y no aportan verificación externa. A falta de esa confirmación externa, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/europapress.tv",
+      "own": false,
+      "text": "Dominio registrado el 2008-01-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.europapress.tv",
+      "own": true,
+      "text": "título: EuropaPress.tv | Archivo de vídeos; descripción: Archivo de vídeos de EuropaPress.es, clasificados por temáticas | EuropaPress.tv"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.europapress.tv/legal",
+      "own": true,
+      "text": "AVISO LEGAL DEL SITIO WEB DE EUROPA PRESS TITULAR DEL SITIO WEB DENOMINACIÓN SOCIAL: EUROPA PRESS NOTICIAS S.A. NIF: A28078343 DOMICILIO SOCIAL: PASEO DE LA CASTELLANA, 210, 28046, MADRID CONTACTO: Teléfono: 91 359 26 00 Email: protecciondedatos@europapress.es DATOS DE INSCRIPCIÓN EN EL REGISTRO MERCANTIL: Tomo: 1433 Libro: Folio: 16 Secc.: Hoja: M-26.655 Inscripción: 61 CONDICIONES GENERALES DE USO DEL SITIO WEB DE EUROPA PRESS La utilización de este Sitio Web atribuye al navegante la condición de Usuario del sitio, lo que implica la adhesión a las presentes condiciones generales de uso (las Condiciones) en la versión publicada en el momento en que se acceda al mismo. Por ello, EUROPA PRESS recomienda al Usuario leer estas Condiciones atentamente cada vez que acceda al Sitio Web. Estas Co…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22europapress.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Óscar Casas se deja tatuar por una chica morena, sobre una carroza del orgullo LGTBI - EuropaPress.tv (EuropaPress.tv) | Sánchez señala a \"la desinformación\" en la crisis de Ceuta y llama a no \"convertir al migrante en enemigo\" - PressDigital (PressDigital)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La protesta en defensa de la Casa de Campo rechaza la \"urbanización y gentrificación\""
+    }
+  ],
+  "failures": []
+}

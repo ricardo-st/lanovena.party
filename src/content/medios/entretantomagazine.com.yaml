@@ -1,0 +1,18 @@
+domain: entretantomagazine.com
+name: 'Entretanto Magazine'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio; solo consta información autopromocional.'
+  - 'Dominio activo desde 2012 con director identificado, pero insuficiente para aprobación sin verificación independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/entretantomagazine.com' }
+  - { label: 'Página principal', url: 'https://www.entretantomagazine.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.entretantomagazine.com/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22entretantomagazine.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

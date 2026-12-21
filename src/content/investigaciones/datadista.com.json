@@ -1,0 +1,58 @@
+{
+  "domain": "datadista.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Datadista como un periódico digital español de información y datos, con web oficial en datadista.com. La propia cabecera (E3) menciona premios periodísticos reconocidos (Asociación de Periodistas de Investigación de España, Climate Journalism Award). No hay resultados negativos en verificadores (E6), aunque su ausencia no prueba fiabilidad por sí sola. Los verificadores externos no señalan al medio. Según las reglas, si Wikipedia o Wikidata lo describen como periódico con la web oficial en este dominio y los verificadores no lo señalan, es aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/datadista.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-11-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.datadista.com/",
+      "own": true,
+      "text": "título: DATADISTA - Periodismo de investigación y datos para salir del ruido; og:site_name: DATADISTA; descripción: Somos un medio especializado en investigación, datos y nuevas narrativas para gente que quiere entender, no reafirmarse en sus opiniones."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.datadista.com/quienes-somos/",
+      "own": true,
+      "text": "Ir al contenido DDJ.io Temas Hiperia Tienda Nosotros 10 años Investigación, datos y narrativas para salir del ruido Suscríbete Inicia sesión Inicio Infoagua.es Medio Ambiente Playa Burbuja Mar Menor Empleo Transparencia 🎙Crisis de Memoria Suscríbete Inicia sesión Inicio Infoagua.es Medio Ambiente Playa Burbuja Mar Menor Empleo Transparencia 🎙Crisis de Memoria DDJ.io Temas Hiperia Tienda Nosotros Medio independiente especializado en periodismo de investigación, datos y nuevas narrativas. Premio Rey de España de periodismo medioambiental 2025, premio europeo Climate Journalism Award 2023 y tres veces premio de la Asociación de Periodistas de Investigación de España, entre otros galardones. Apóyanos Secciones Medioambiente Dinero público Empleo Vivienda Agua Transparencia Temas Más Quiénes so…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Datadista",
+      "own": false,
+      "text": "Datadista. periódico digital de información y datos. Datadista es un medio de comunicación digital español creado en 2016 por los periodistas Ana Tudela y Antonio Delgado. Está especializado en periodismo de investigación, infografías, gráficos y estadísticas."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q90014958",
+      "own": false,
+      "text": "Datadista: periódico digital de información y datos. Es: periódico en línea. Desde: 2016. Web oficial: https://www.datadista.com (el dominio datadista.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22datadista.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "PP y Vox quieren suspender el impuesto a los vertidos al mar en Andalucía, donde cinco depuradoras que vierten al mar o a estuarios incumplen los límites europeos"
+    }
+  ],
+  "failures": []
+}

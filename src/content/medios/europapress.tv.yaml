@@ -1,0 +1,19 @@
+domain: europapress.tv
+name: 'EuropaPress.tv'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Europa Press Noticias S.A.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Titular identificado como Europa Press Noticias S.A., filial de la agencia Europa Press.'
+  - 'No hay prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del dominio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/europapress.tv' }
+  - { label: 'Página principal', url: 'https://www.europapress.tv' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.europapress.tv/legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22europapress.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

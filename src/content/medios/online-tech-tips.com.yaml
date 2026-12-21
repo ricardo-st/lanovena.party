@@ -1,0 +1,19 @@
+domain: online-tech-tips.com
+name: 'Online Tech Tips'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'AK Internet Consulting (Aseem Kishore)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (Aseem Kishore / AK Internet Consulting) solo según autodescripción; sin prueba externa.'
+  - 'Sin resultados en verificadores ni fuentes independientes que corroboren.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/online-tech-tips.com' }
+  - { label: 'Página principal', url: 'https://www.online-tech-tips.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.online-tech-tips.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22online-tech-tips.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

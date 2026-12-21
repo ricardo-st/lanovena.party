@@ -1,0 +1,46 @@
+{
+  "domain": "cultura.gob.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikidata que cultura.gob.es es la web oficial del Ministerio de Cultura de España, departamento ministerial desde 1977. E2 muestra el aviso legal con CIF y datos de contacto oficiales del ministerio. El dominio .gob.es es propio del sector público español. No hay señalamiento de verificadores ni indicios de desinformación. Se trata de una fuente primaria oficial del Gobierno de España.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cultura.gob.es/portada.html",
+      "own": true,
+      "text": "título: Portada de la web del Ministerio de Cultura | Ministerio de Cultura; descripción: Web del Ministerio de Cultura. Incluye información sobre funciones, áreas, organismos, noticias de actualidad, agenda, becas y ayudas, etc."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cultura.gob.es/comunes/aviso-legal.html",
+      "own": true,
+      "text": "Menú Menú Cerrar Ministerio Áreas Actualidad Agenda cultural Prensa Servicios a la ciudadanía Idioma Castellano Català Galego Euskara Valencià English Enlaces Direcciones y teléfonos Buscar Buscar en el ministerio Abrir buscador Buscar Ministerio Áreas Actualidad Agenda cultural Prensa Servicios a la ciudadanía Ud está aquí: Inicio Aviso legal Este es un dominio en internet de la titularidad del Ministerio de Cultura (CIF S-2800239-B). Plaza del Rey 1, Madrid 28004. Medios de contacto: teléfono 917 017 000; consultas electrónicas a través del formulario de consultas del Ministerio y, para el resto de trámites, la sede electrónica . El Ministerio de Cultura le informa de que el acceso y uso de este portal, dominios asociados y subdominios (en adelante, \"el portal\"), así como los servicios o…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3113895",
+      "own": false,
+      "text": "Ministerio de Cultura de España: departamento ministerial del Gobierno de España. Es: ministerio de cultura, ministerio de España. País: España. Desde: 1977. Web oficial: https://www.cultura.gob.es/ (el dominio cultura.gob.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cultura.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Una mesa redonda y un juego de mesa, «Contra la desinformación», lema de la Dirección General del Libro, del Cómic y de la Lectura del Ministerio de Cultura para celebrar el Día de las Bibliotecas - Gobierno de Canarias (Gobierno de Canarias) | La Biblioteca AECID se une al lema \"Contra la desinformación: bibliotecas” - aecid.es (aecid.es)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Concierto navideño por el Coro Ecuménico Alemán de Madrid y la Friedenscamerata"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

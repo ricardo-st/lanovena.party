@@ -1,0 +1,47 @@
+{
+  "domain": "eltiempo.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) identifica 'El Tiempo' como un diario peruano fundado en 1916 con web oficial en eltiempo.pe, lo que confirma que se trata de un medio periodístico legítimo. La página principal (E1) muestra que es la edición de Piura del mismo diario. Wikipedia (E2) solo ofrece una desambiguación sin información detallada sobre este medio concreto. No hay resultados negativos en verificadores (E4), aunque su ausencia tampoco prueba fiabilidad por sí sola. Según las reglas, un medio descrito en Wikidata como diario con su web oficial en el dominio y sin señalamiento de verificadores se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://eltiempo.pe/",
+      "own": true,
+      "text": "título: Diario El Tiempo Piura | Noticias de Piura hoy, Perú y el mundo; og:site_name: El Tiempo; descripción: Noticias de Piura hoy: lluvias y Fenómeno El Niño en vivo, política, economía y deportes. Diario El Tiempo informa a Piura desde 1916."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Tiempo",
+      "own": false,
+      "text": "El Tiempo. página de desambiguación de Wikimedia. El Tiempo puede referirse a:"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q97300559",
+      "own": false,
+      "text": "El Tiempo: diario peruano. Es: diario. País: Perú. Desde: 1916. Web oficial: https://eltiempo.pe/ (el dominio eltiempo.pe)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eltiempo.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Andrés Hurtado se retira de audiencia donde Fiscalía solicita 18 meses de prisión preventiva por lavado de activos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

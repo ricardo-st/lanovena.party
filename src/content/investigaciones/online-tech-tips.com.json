@@ -1,0 +1,44 @@
+{
+  "domain": "online-tech-tips.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como un medio de tutoriales y reseñas tecnológicas fundado por Aseem Kishore, identificado con nombre propio y empresa editora (AK Internet Consulting), según su propia página 'About Us' (E3). El dominio tiene antigüedad desde 2007 (E1), lo que aporta cierta credibilidad temporal. Sin embargo, no hay pruebas externas (Wikipedia, Wikidata) que corroboren la identidad del medio ni verificadores que lo evalúen (E4). Al no cumplirse el requisito de al menos una prueba externa para aprobar, y tratándose de un sitio de contenido SEO/tutoriales sin confirmación independiente, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/online-tech-tips.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-04-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.online-tech-tips.com/",
+      "own": true,
+      "text": "título: Online Tech Tips - Computer Tips from a Computer Guy; og:site_name: Online Tech Tips - Computer Tips from a Computer Guy; descripción: Online Tech Tips is dedicated to providing you with advice, tips, and reviews about online tools, social networks, streaming, AI, and the Android ecosystem."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.online-tech-tips.com/about/",
+      "own": true,
+      "text": "Skip to content How-To AI Social Streaming Gaming Reviews Videos News Go Ad-Free + Perks Go Ad-Free Search for: Search Explore ✕ How-To AI Social Streaming Gaming Reviews Videos News About \u0026 help About Us Editorial Standards Contact Us Terms of Use Privacy Policy Advertise About Online Tech Tips Trusted technology guides since 2007 Online Tech Tips has been a trusted destination for technology tutorials, honest product reviews and practical how-to guides since 2007. What started as one person documenting IT solutions has grown into a library of thousands of articles read by millions of people around the world. We cover everything from Windows and macOS to smart home devices, streaming services, gaming and productivity tools. Every article is written to be clear, accurate and actionable — s…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22online-tech-tips.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Meta launches Muse Glimmer 1.5 open-weight 30B model that runs locally on Mac"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: forkast.news
+name: 'Forkast'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen la fiabilidad del medio.'
+  - 'Propietario y redacción no identificados con claridad; solo se sabe que está ''powered by Beats''.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/forkast.news' }
+  - { label: 'Página principal', url: 'https://forkast.news/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://forkast.news/about-forkast/' }
+vettedAt: 2026-12-21
+vettedBy: modelo

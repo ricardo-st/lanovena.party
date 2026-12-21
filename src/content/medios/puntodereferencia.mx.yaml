@@ -1,0 +1,19 @@
+domain: puntodereferencia.mx
+name: 'Punto de Referencia'
+status: revisar
+kind: digital
+country: MX
+language: es
+owner: 'Sistema Público de Radiodifusión del Estado Mexicano (SPR)'
+orientation: cen-der
+admiralty: E
+reasons:
+  - 'Medio estatal mexicano (SPR) con línea editorial claramente propagandística hacia el gobierno en el poder.'
+  - 'Sin entrada enciclopédica ni verificaciones externas disponibles.'
+evidence:
+  - { label: 'Página principal', url: 'https://puntodereferencia.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://puntodereferencia.mx/videos/punto-de-referencia/tu_noticiero/19722' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Punto_de_referencia_cambiante' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22puntodereferencia.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

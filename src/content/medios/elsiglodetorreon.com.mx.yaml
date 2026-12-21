@@ -1,0 +1,16 @@
+domain: elsiglodetorreon.com.mx
+name: 'El Siglo de Torreón'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como periódico diario con web oficial en este dominio, activo desde 1922.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q500197' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elsiglodetorreon.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

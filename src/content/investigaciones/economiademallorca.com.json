@@ -1,0 +1,33 @@
+{
+  "domain": "economiademallorca.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2015 (E1), pero esa fecha por sí sola no avala la fiabilidad. El medio se presenta como periódico digital económico de Mallorca y Baleares (E2) y publica titulares sobre empresas locales (E3), lo que sugiere actividad editorial real, pero no hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores lo respaldan. No se pudo acceder a la página legal ni consultar los verificadores. Sin propietario identificado y sin confirmación externa, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/economiademallorca.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-07-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.economiademallorca.com/",
+      "own": true,
+      "text": "título: EconomíadeMallorca | El periódico económico de Illes Balears; og:site_name: Economía de Mallorca; descripción: Periódico digital de noticias sobre economía de Mallorca y Baleares. La última hora económica y actualidad de Mallorca y Baleares"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LogIA: la startup de Artà que quiere convertir los excedentes alimentarios en una oportunidad de negocio"
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

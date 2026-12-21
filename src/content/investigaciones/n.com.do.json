@@ -1,0 +1,46 @@
+{
+  "domain": "n.com.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como N Digital, vinculado a Nuria Piera (E1), periodista dominicana conocida. Sin embargo, no existe un artículo de Wikipedia específico sobre este medio digital; la búsqueda en Wikipedia arrojó un artículo genérico sobre televisión digital (E3), que no aporta información verificable externa. No hay resultados en verificadores de hechos (E4), lo cual no prueba fiabilidad. El propietario no queda identificado formalmente con pruebas externas, solo por mención propia. La ausencia de veredicto externo y de prueba independiente impide aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://n.com.do/",
+      "own": true,
+      "text": "título: Inicio - N Digital; og:site_name: N Digital; descripción: Todas las noticias de hoy, nacionales e internacionales en un solo lugar. Con el sello de transparencia de Nuria Piera."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://n.com.do/2025/10/18/nuevos-contratos-senasa-irregularidades-n-investiga/",
+      "own": true,
+      "text": "Suscribete a nuestro Newsletter Envía Tu Denuncia DIGITAL Newsletter Envíar Denuncia En Vivo Últimas Noticias Nacionales Internacionales N Investiga Deportes Últimas Noticias Nacionales Internacionales N Investiga Deportes N Investiga N Videos Nacionales Portada Últimas Noticias Dos nuevos contratos de Senasa revelan niveles de improvisación e ilegalidad Dos nuevos contratos de Senasa revelan niveles de improvisación e ilegalidad Autor: N DIGITAL • octubre 18, 2025 • 2 Min Por: N DIGITAL • octubre 18, 2025 • 2 Min Revelan nuevos contratos de SENASA con empresas vinculadas a familiares del exdirector, pagos millonarios y falta de transparencia. También puedes: Dos nuevos contratos del Seguro Nacional de Salud (SENASA) revelan los niveles de improvisación en esa institución. En esta ocasión…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Televisi%C3%B3n_digital",
+      "own": false,
+      "text": "Televisión digital. codificador de transmisión y recepción audiovisual a través de señales digitales. La televisión digital (TVD) se refiere al conjunto de tecnologías de transmisión y recepción de imagen y sonido, a través de señales digitales. En contraste con la televisión tradicional, que codifica los datos de manera analógica, la televisión digital codifica sus señales de forma binaria, habilitando así la posibilidad de crear vías de retorno entre consumidor y productor de contenidos, abriendo la posibilidad de crear aplicaciones interactivas, y la capacidad de transmitir varias señales en un mismo canal asignado, gracias a la diversidad de formatos existentes."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22n.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Roberto Santana pide no responsabilizar al juez por libertad de imputado en caso Francheska"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

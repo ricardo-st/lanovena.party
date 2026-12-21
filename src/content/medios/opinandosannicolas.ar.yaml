@@ -1,0 +1,15 @@
+domain: opinandosannicolas.ar
+name: 'Opinión San Nicolás'
+status: vetado
+kind: blog
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio; acceso al sitio bloqueado (HTTP 403); dominio reciente sin historial verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/opinandosannicolas.ar' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22opinandosannicolas.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

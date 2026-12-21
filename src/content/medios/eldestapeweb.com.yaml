@@ -1,0 +1,22 @@
+domain: eldestapeweb.com
+name: 'El Destape'
+status: aprobado
+kind: digital
+country: AR
+language: es
+owner: 'Roberto Navarro'
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican el medio como portal de noticias argentino con propietario conocido.'
+  - 'Redacción y dirección periodística identificadas en aviso legal propio.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldestapeweb.com' }
+  - { label: 'Página principal', url: 'https://www.eldestapeweb.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldestapeweb.com/sobre-nosotros' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Destape_Web' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q22946491' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldestapeweb.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

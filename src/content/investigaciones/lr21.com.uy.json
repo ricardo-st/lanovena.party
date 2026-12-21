@@ -1,0 +1,20 @@
+{
+  "domain": "lr21.com.uy",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio lr21.com.uy sugiere una conexión con El País de Uruguay (antiguo laredacción21), pero no se ha podido confirmar esta relación con ninguna prueba externa. La home page devolvió HTTP 403, RDAP devolvió 404 y los verificadores no respondieron (HTTP 429). Sin pruebas externas que confirmen identidad, propiedad ni fiabilidad editorial, y sin posibilidad de verificar en verificadores, no se puede aprobar. Se marca como revisar dado que la evidencia es insuficiente para decidir.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los 12 escándalos políticos que marcaron Uruguay en 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403",
+    "fact checks: HTTP 429"
+  ]
+}

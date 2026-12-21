@@ -1,0 +1,18 @@
+domain: pressenza.com
+name: 'Pressenza'
+status: aprobado
+kind: agencia
+country: EC
+language: es
+orientation: cen-izq
+admiralty: C
+reasons:
+  - 'Wikidata identifica Pressenza como agencia internacional de noticias con este dominio como web oficial.'
+  - 'La línea editorial está fuertemente orientada a causes pacifistas y humanistas, lo que sugiere sesgo activista.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/pressenza.com' }
+  - { label: 'Página principal', url: 'https://www.pressenza.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.pressenza.com/about-us/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q30107239' }
+vettedAt: 2026-12-21
+vettedBy: modelo

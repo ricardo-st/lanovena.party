@@ -1,0 +1,16 @@
+domain: newsdigitales.com
+name: 'NewsDigitales'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario, redacción ni página legal identificables; sin verificaciones externas.'
+  - 'Posible granja de contenido o sitio SEO sin criterio editorial claro.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/newsdigitales.com' }
+  - { label: 'Página principal', url: 'https://www.newsdigitales.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22newsdigitales.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

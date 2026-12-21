@@ -1,0 +1,32 @@
+{
+  "domain": "opinandosannicolas.ar",
+  "status": "vetado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es reciente (2023, E1) y no se pudo acceder a la home page (HTTP 403), lo que impide verificar su línea editorial ni su propietario. No hay resultados en verificadores (E2), pero tampoco Wikipedia ni Wikidata que describan este medio. El nombre sugiere un sitio local de nicho (San Nicolás es un partido bonaerense), sin criterio editorial identificable. Sin pruebas externas que respalden su fiabilidad y con acceso bloqueado, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/opinandosannicolas.ar",
+      "own": false,
+      "text": "Dominio registrado el 2023-01-13."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22opinandosannicolas.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuestas presidenciales 2027: Milei y Kicillof aparecen en un escenario electoral competitivo"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

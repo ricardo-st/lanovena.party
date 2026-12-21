@@ -1,0 +1,39 @@
+{
+  "domain": "elmundo.sv",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como Diario El Mundo de El Salvador (E1), un vespertino fundado en 1967 por el Dr. Juan José Borja Nathan, con una larga trayectoria y estructura editorial descrita en su aviso legal (E2). Los resultados de Google News (E3) muestran titulares legítimos sobre temas salvadoreños e internacionales sin señalamientos de verificadores. Sin embargo, no se ha encontrado una prueba externa independiente como Wikipedia o Wikidata que confirme la identidad del medio, y las reglas exigen al menos una prueba externa para aprobar. El propietario actual no consta explícitamente. Con estas dudas, corresponde marcar para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diario.elmundo.sv/",
+      "own": true,
+      "text": "título: Diario El Mundo; og:site_name: Diario El Mundo; descripción: Noticias de El Salvador, El Mundo, Economia, Deportes, Politica, Tecnologia, Tendencias, Negocios, Entretenimiento"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diario.elmundo.sv/nosotros/historia.html",
+      "own": true,
+      "text": "Section Page - Diario El Mundo Buscar Kiosko Digital ... INICIO EDITORIAL POLÍTICA ECONOMÍA NACIONALES EL MUNDO OPINIÓN DEPORTES ESCENA CLASIFICADOS ANUNCIOS Nuestra Historia Estructura Empresarial Fuentes Anónimas Estándares de corroboración Política de correcciones Retroalimentación factible --\u003e Acerca de nosotros Diario EL MUNDO fue fundado por el Dr. Juan José Borja Nathan de grata recordación, en noviembre de 1966, siendo su primera fecha de circulación como vespertino el día 6 de febrero de 1967. Desde sus inicios EL MUNDO se ha caracterizado por ser un periódico de progreso continuo, con la constante lucha de aplicar los últimos avances tecnológicos, coherente y con independencia informativa, dando pluralidad en sus contenidos, con la superior misión de llevar a sus lectores la info…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmundo.sv%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "«El cáncer de mama no se previene, se detecta a tiempo»: Oncólogo alerta sobre mitos y desinformación en TikTok - Diario El Mundo (Diario El Mundo) | Desinformación y más de 130 ataques a candidatos y periodistas empañaron elecciones en Perú: informe de misión de la ONU y comisión - Diario El Mundo (Diario El Mundo) | Hombre que ofreció un falso alquiler de ranchos por $630 en playa San Blas fue condenado a cinco años de prisión - Diario El Mundo (Diario El Mundo) | El éxito del Barça 3.0 de Flick o cómo recuperar el libreto del falso nueve - Diario El Mundo (Diario El Mundo) | Falso arquitecto recibe más de tres años de cárcel por estafa de $8,500 en Santa Tecla - Diario El Mundo (Diario El Mundo)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Gobierno saliente de España indultará a exfiscal condenado por revelar secretos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: eltiempo.pe
+name: 'El Tiempo (Piura)'
+status: aprobado
+kind: diario
+country: PE
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como diario peruano desde 1916 con web oficial en eltiempo.pe.'
+  - 'Sin resultados negativos en verificadores externos.'
+evidence:
+  - { label: 'Página principal', url: 'https://eltiempo.pe/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Tiempo' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q97300559' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eltiempo.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

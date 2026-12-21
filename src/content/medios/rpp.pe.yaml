@@ -1,0 +1,19 @@
+domain: rpp.pe
+name: 'RPP Noticias'
+status: aprobado
+kind: radio
+country: PE
+language: es
+owner: 'Grupo RPP'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata identifica rpp.pe como web oficial de Radio Programas del Perú, cadena de radio con propietario Grupo RPP.'
+  - 'Redacción extensa y secciones variadas confirmadas en la propia web.'
+evidence:
+  - { label: 'Página principal', url: 'https://rpp.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://rpp.pe/futbol/descentralizado/universitario-se-pronuncio-tras-la-renuncia-de-adrian-gilabert-y-anuncio-a-su-reemplazante-noticia-1723547' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3090686' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rpp.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

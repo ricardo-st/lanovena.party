@@ -1,0 +1,44 @@
+{
+  "domain": "lasvocesdelpueblo.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se autodefine como diario digital (E2, E3), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia ni en Wikidata, y los verificadores no arrojan resultados (E4). El aviso legal (E3) no identifica propietario ni equipo redactor de forma clara. Los titulares analizados (E5) siguen una línea editorial de extrema derecha con terminología cargada («lucha por los valores occidentales», «ataques islamistas»), propia de medios sin rigor periodístico acreditado. La ausencia de veredicto externo neutro y la falta de propietario identificado impiden aprobarlo; el perfil general —sin validación externa, propietario anónimo, contenido sesgado— apunta a vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lasvocesdelpueblo.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-10-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lasvocesdelpueblo.com/",
+      "own": true,
+      "text": "título: Lasvocesdelpueblo - Noticias y actualidad de España; og:site_name: Lasvocesdelpueblo; descripción: Diario digital dedicado a noticias sobre España, política nacional, tribunales, economía, actualidad internacional y lucha por los valores occidentales."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lasvocesdelpueblo.com/anunciate-con-nosotros/",
+      "own": true,
+      "text": "Registrarse INICIO POLÍTICA ESPAÑA GENTE SALUD CULTURA FAMILIA Opinión Columna Florencio Garrido Vela COLUMNA Amaya Guerra Columna Agustín Fariña Columna Edmundo Fuster Caso Agustín Calatayud Mateo INTERNACIONAL Israel SOCIEDAD Entretenimiento COVID-19 Ataques islamistas DEPORTE El Tiempo LASVOCES Anúnciate con nosotros Millones de visitas Conócenos Donaciones a Lasvocesdelpueblo Contacto Lasvocesdelpueblo Nota legal Política de cookies (UE) Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de Privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de Privacidad R…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lasvocesdelpueblo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vox denuncia una \"tomadura de pelo\" de Sánchez en La Moncloa mientras el PP cifra en un 1,1 % los papeles inéditos"
+    }
+  ],
+  "failures": []
+}

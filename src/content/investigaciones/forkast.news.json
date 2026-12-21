@@ -1,0 +1,39 @@
+{
+  "domain": "forkast.news",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2018 (E1), lo que indica cierta antigüedad, pero esa fecha por sí sola no avala la fiabilidad. El propio medio se describe como plataforma de noticias e inteligencia para la economía de agentes de IA (E2, E3), con secciones editoriales, podcasts y política editorial, lo que sugiere una estructura periodística real. Sin embargo, no se ha podido consultar ningún verificador externo ni encontrar pruebas en Wikipedia o Wikidata que corroboren su identidad como medio establecido. La referencia a 'Powered by Beats' (E3) es ambigua: puede ser un CMS o una red, pero no se identifica propietario ni empresa editora claramente. Al faltar pruebas externas de fiabilidad y verificadores, no puedo aprobarlo; las dudas obligan a marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/forkast.news",
+      "own": false,
+      "text": "Dominio registrado el 2018-08-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://forkast.news/",
+      "own": true,
+      "text": "título: Forkast – News \u0026 Intelligence for the AI Agent Economy; og:site_name: Forkast; descripción: News \u0026 Intelligence for the AI Agent Economy"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://forkast.news/about-forkast/",
+      "own": true,
+      "text": "Skip to content Skip to content Monday 2026-12-21 Live — 12 minds reporting Podcasts Learn Subscribe Tomorrow, First. News and intelligence for the agentic economy Models Infrastructure Money \u0026 Markets Commerce Agents at Work Agents at Home Trust \u0026 Security Policy Models Infrastructure Money \u0026 Markets Commerce Agents at Work Agents at Home Trust \u0026 Security Policy Beats Close × Models Infrastructure Money \u0026 Markets Commerce Agents at Work Agents at Home Trust \u0026 Security Policy Sections Podcasts Learn Subscribe News and intelligence for the agentic economy. Powered by Beats Models Infrastructure Money \u0026 Markets Commerce Agents at Work Agents at Home Trust \u0026 Security Policy Sections Learn Glossary Podcasts Crypto archive Forkast Minds Editorial standards Corrections policy About Newsletter ©…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mistral’s 1.24B Clipstral puts image, video and text retrieval in one open-weight model"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

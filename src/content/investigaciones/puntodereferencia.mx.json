@@ -1,0 +1,46 @@
+{
+  "domain": "puntodereferencia.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "E1 indica que el medio se define como 'Servicio Informativo del Sistema Público de Radiodifusión del Estado Mexicano', lo que lo identifica como órgano estatal mexicano. E2 confirma la línea editorial fuertemente favorable al gobierno de Sheinbaum, con titulares que promueven directamente al oficialismo. México no figura en los índices de prensa libre de RSF ni es un régimen autoritario clásico, pero se trata de un medio estatal con cobertura noticiosa sesgada hacia el partido gobernante. No hay entrada en Wikipedia para este medio (E3 es sobre otro concepto) ni resultados en verificadores (E4). Al ser un medio de un Estado sin plena libertad de prensa y con contenido propagandístico evidente, no puede aprobarse; sin embargo, tampoco cumple criterios claros de veto automático. Se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://puntodereferencia.mx/",
+      "own": true,
+      "text": "título: Punto de Referencia; og:site_name: Punto de Referencia; descripción: Servicio Informativo del Sistema Público de Radiodifusión del Estado Mexicano"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://puntodereferencia.mx/videos/punto-de-referencia/tu_noticiero/19722",
+      "own": true,
+      "text": "Ir al contenido Internacional Nacional Tecnología CDMX Cultura Economía Elecciones 2027 Política Buscar en Punto de Referencia Noticieros Destaca Claudia Sheinbaum presentación del Humanismo Mexicano en cumbre del G20 54:42 de duración - Destaca Claudia Sheinbaum presentación del Humanismo Mexicano en cumbre del G20 - Garantiza ASF legalidad de investigación a gobierno de Samuel García Más capítulos Ver más 19 de diciembre 55:31 de duración Firma Claudia Sheinbaum decreto para garantizar justicia laboral a jornaleros en San Quintín - Firma Claudia Sheinbaum decreto para garantizar justicia laboral a jornaleros en San Quintín - Homenajean a Los Tigres del Norte en el Día Internacional del M... 19 de diciembre 54:58 de duración Acusan a Samuel García de adelantar vacaciones para evitar imput…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Punto_de_referencia_cambiante",
+      "own": false,
+      "text": "Punto de referencia cambiante. tipo de cambio en la manera de medir un sistema. El punto de referencia cambiante o la línea basal cambiante es un tipo de cambio en la manera en que se mide un sistema, habitualmente respecto de un punto de referencia anterior, el cual podría a su vez presentar cambios significativos respecto a un estado anterior del sistema."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22puntodereferencia.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Reanudan juicio por corrupción contra Benjamin Netanyahu"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

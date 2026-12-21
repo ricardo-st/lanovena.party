@@ -1,0 +1,18 @@
+domain: teldeactualidad.com
+name: 'Telde Actualidad'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se autodefine como diario digital con ISSN pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores; falta confirmación independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/teldeactualidad.com' }
+  - { label: 'Página principal', url: 'https://teldeactualidad.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://teldeactualidad.com/art/187060/tino-deniz-la-ocasion-mas-facil-para-valkyrias-se-la-regalamos-nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22teldeactualidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

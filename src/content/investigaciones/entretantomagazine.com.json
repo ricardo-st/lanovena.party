@@ -1,0 +1,44 @@
+{
+  "domain": "entretantomagazine.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio lleva registrado desde 2012 (E1) y su aviso legal identifica una revista digital de ocio y cultura con dirección general a nombre de Javier Vázquez Losada (E3), lo que sugiere un medio con estructura editorial mínima. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata ni verificadores) que respalde su fiabilidad: los verificadores no arrojaron resultados (E4), y la regla establece que la ausencia de hallazgos negativos no equivale a confirmación positiva. El contenido es de entretenimiento y cultura general, sin sesgo político identificable. Al faltar pruebas externas que avalen la fuente, corresponde marcar «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/entretantomagazine.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-11-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.entretantomagazine.com/",
+      "own": true,
+      "text": "título: Entretantomagazine | Revista de Ocio, Cultura y Mundo; og:site_name: Entretantomagazine; descripción: Revista de Ocio, Cultura y Mundo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.entretantomagazine.com/quienes-somos/",
+      "own": true,
+      "text": "Home Agenda Suscríbete info@entretantomagazine.com Cultura Cine Música Letras Arte Fotografía Viñeta Teatro Pensamiento Mundo Viajar Escapadas Culturas del mundo Historia Sociedad En verde Geografías secretas Estilo de vida Gastronomía Moda Belleza y Salud Arquitectura Decoración Estilo + Deporte y Motor Objetos con historia Curiosidades El mundo insólito Ciencia Vidas extraordinarias Leyendas Eros y Psique Eros y Psique Deconstruyendo el amor Sexualidad positiva Firmas Columnas Entrevistas Creación Rincón del lector El archivo Trending Topics Agenda Ocio Recetas Gastronomía Entretanto Quiénes somos EntreTanto Magazine es una revista digital de ocio, cultura y mundo nacida en 2012. Reúne miradas sobre el cine, la literatura, la música, el arte, los viajes, la historia, la ciencia y la vida…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22entretantomagazine.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Góspel, rock navideño y un homenaje a José Menese: los conciertos de este domingo en la Navidad de Madrid"
+    }
+  ],
+  "failures": []
+}

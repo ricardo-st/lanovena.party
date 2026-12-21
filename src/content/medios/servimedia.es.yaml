@@ -1,0 +1,19 @@
+domain: servimedia.es
+name: 'Servimedia'
+status: aprobado
+kind: agencia
+country: ES
+language: es
+owner: 'Fundación ONCE (Grupo Social ONCE)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Agencia de noticias española confirmada por Wikipedia y Wikidata, con propietario identificado (Fundación ONCE).'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.servimedia.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Servimedia' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6126207' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22servimedia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

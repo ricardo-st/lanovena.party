@@ -1,0 +1,16 @@
+domain: economiademallorca.com
+name: 'Economía de Mallorca'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'Propietario y redacción no identificados; página legal inaccesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/economiademallorca.com' }
+  - { label: 'Página principal', url: 'https://www.economiademallorca.com/' }
+vettedAt: 2026-12-21
+vettedBy: modelo

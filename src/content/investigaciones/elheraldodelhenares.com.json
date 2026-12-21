@@ -1,0 +1,44 @@
+{
+  "domain": "elheraldodelhenares.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "E3 proporciona datos identificativos completos desde el aviso legal del propio medio: propietario (David Recio Gil, autónomo), NIF, domicilio en Guadalajara y actividad de edición de periódicos. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; E4 no arroja resultados en verificadores y no hay entrada en Wikipedia ni Wikidata entre las pruebas. Se trata de un pequeño diario digital local con identidad identificable, pero sin validación externa suficiente. Al faltar prueba externa que confirme su existencia como medio legítimo, corresponde marcar 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elheraldodelhenares.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-09-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elheraldodelhenares.com/",
+      "own": true,
+      "text": "título: El Heraldo del Henares; og:site_name: El Heraldo del Henares"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elheraldodelhenares.com/op/aviso-legal-ley-34-2002/",
+      "own": true,
+      "text": "Aviso Legal Ley 34/2002: En cumplimiento del artículo 10 de la Ley 34/2002, del 11 de julio , de servicios de la Sociedad de la Información y Comercio Electrónico (LSSICE) se exponen a continuación los datos identificativos de la empresa editora de www.elheraldodelhenares.com Denominación social/Editor: David Recio Gil (autónomo) N.I.F.: 3.098.170-R IAE 476.1 Edicion de Libros, Catalogos… IAE 476.2 Edicion de Periodicos y Revistas IAE 844 Servicios de Publicidad Domicilio social: Calle Virgen de la Soledad, 16 C, 4º D 19003 Guadalajara Correo electrónico: publicidad@elheraldodelhenares.com // redaccion@elheraldodelhenares.com Teléfono: Móvil 690 19 73 73 Fijo: 949 22 97 14 Diario fundado el día 1 de marzo de 2009 de acceso libre y gratuito a través de Internet en cualquier soporte técnico…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elheraldodelhenares.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tribuna libre de Antonio de Miguel Antón, miembro de la asociación Democrática Ciudadana, ADC: ‘La corrupción no tiene carné de partido’"
+    }
+  ],
+  "failures": []
+}

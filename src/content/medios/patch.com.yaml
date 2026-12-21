@@ -1,0 +1,20 @@
+domain: patch.com
+name: 'Patch'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo clasifica como periódico en línea estadounidense; Wikipedia lo menciona como Patch Media, periódico digital.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/patch.com' }
+  - { label: 'Página principal', url: 'https://patch.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://patch.com/about' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Patch' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q138820999' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22patch.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

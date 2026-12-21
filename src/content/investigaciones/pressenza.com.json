@@ -1,0 +1,46 @@
+{
+  "domain": "pressenza.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Pressenza es una agencia internacional de noticias con web oficial en pressenza.com, lo cual cumple el criterio de aprobación por prueba externa. Sin embargo, la propia estructura editorial (E3) muestra secciones fuertemente orientadas a temáticas como no violencia, pacifismo, ecología y derechos humanos, con un marcado sesgo humanista/pacifista que la aleja del periodismo convencional. No se ha podido consultar verificadores externos (HTTP 429), por lo que no hay confirmación ni de fiabilidad ni de señalamientos. La ausencia de propietario identificado y la naturaleza activista de la línea editorial generan dudas razonables. Se aprueba como agencia según Wikidata, pero con fiabilidad moderada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pressenza.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-03-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.pressenza.com/",
+      "own": true,
+      "text": "título: Pressenza - International Press Agency; og:site_name: Pressenza; descripción: Agenzia di Stampa Internazionale"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.pressenza.com/about-us/",
+      "own": true,
+      "text": "Mastodon Skip to content Newsletter | Donation English Español Deutsch Français العربية Català Čeština Ελληνικα Italiano Português Русский বাংলা × International Region Africa Asia Central America Europe Middle East North America Oceania South America Section Culture and Media Diversity Ecology and Environment Economics Education Gender and Feminisms Health Human Rights Humanism and Spirituality Indigenous peoples International issues Migrants Nonviolence Peace and Disarmament Politics Science and Technology Youth issues News Interviews Opinions Press Releases News in pictures Radio Video Pressenza About us Partners Work with us Contact Pressenza In The World Imprint Search ×"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30107239",
+      "own": false,
+      "text": "Pressenza: agencia internacional de noticias. Es: agencia de noticias. País: Ecuador. Web oficial: https://www.pressenza.com (el dominio pressenza.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La huelga indefinida del profesorado de Madrid alcanza los 68 días, la más larga de la región - Pressenza"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: elheraldodelhenares.com
+name: 'El Heraldo del Henares'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'David Recio Gil (autónomo)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario e identidad editorial identificados en aviso legal del propio medio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elheraldodelhenares.com' }
+  - { label: 'Página principal', url: 'https://www.elheraldodelhenares.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elheraldodelhenares.com/op/aviso-legal-ley-34-2002/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elheraldodelhenares.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

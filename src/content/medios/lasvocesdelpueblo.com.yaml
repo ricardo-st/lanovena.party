@@ -1,0 +1,18 @@
+domain: lasvocesdelpueblo.com
+name: 'Las Voces del Pueblo'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: der
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide la fiabilidad del medio.'
+  - 'Propietario y redacción no identificados con claridad en sus propias páginas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lasvocesdelpueblo.com' }
+  - { label: 'Página principal', url: 'https://www.lasvocesdelpueblo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lasvocesdelpueblo.com/anunciate-con-nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lasvocesdelpueblo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: samsungdisplay.com
+name: 'Samsung Display'
+status: aprobado
+kind: empresa
+country: KR
+language: en
+owner: 'Samsung Electronics'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Empresa identificada en Wikipedia y Wikidata como filial de Samsung Electronics, con web oficial en este dominio.'
+  - 'Fuente primaria: publica exclusivamente noticias sobre sí misma (productos, certificaciones).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/samsungdisplay.com' }
+  - { label: 'Página principal', url: 'https://samsungdisplay.com/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Samsung_Display' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q489661' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22samsungdisplay.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-21
+vettedBy: modelo

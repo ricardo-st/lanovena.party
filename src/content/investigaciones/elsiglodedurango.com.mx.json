@@ -1,0 +1,40 @@
+{
+  "domain": "elsiglodedurango.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-21",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe El Siglo de Durango como periódico y sitio web de noticias, con el dominio actual como web oficial, activo desde 1993. Esto cumple la regla de aprobación por descripción externa en Wikidata como periódico. Los verificadores (E3) no arrojaron resultados negativos, aunque su ausencia tampoco es confirmación positiva. No se pudo acceder a la página legal ni a RDAP, por lo que no se confirma propietario ni redacción con detalle. Sin embargo, la evidencia de Wikidata como periódico con más de 30 años de trayectoria es suficiente para aprobarlo bajo la regla establecida.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elsiglodedurango.com.mx/",
+      "own": true,
+      "text": "título: El Siglo de Durango, domingo 20 diciembre de 2026; descripción: El periódico diferente, comprometido con la veracidad y libertad para nuestra comunidad."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q65032582",
+      "own": false,
+      "text": "El Siglo de Durango. Es: sitio web de noticias, periódico. País: México. Desde: 1993. Web oficial: https://www.elsiglodedurango.com.mx (el dominio elsiglodedurango.com.mx)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elsiglodedurango.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Capacitan a más de mil adultos y 921 estudiantes contra la corrupción en Durango"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: HTTP 404"
+  ]
+}
