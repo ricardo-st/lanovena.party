@@ -1,0 +1,44 @@
+{
+  "domain": "stairwaytorock.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró el 15 de agosto de 2024 (E1), lo que indica una web muy reciente. La propia web se presenta como un medio de heavy metal y rock con contenido original, entrevistas y enfoque auténtico (E2, E3), pero no hay ninguna prueba externa que respalde su condición de medio: no aparece en Wikipedia, Wikidata ni en verificadores (E4). Se identifican varios autores con nombre (Jordi Tàrrega Amorós, Yolanda Sabater Algarra, Javier Paredes, Joaquín Padilla) (E3), lo que sugiere alguna redacción real, pero la ausencia de verificación externa impede aprobarlo. No hay señales de vetación, pero tampoco pruebas suficientes para aprobación; la falta de resultados en verificadores no avala fiabilidad. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/stairwaytorock.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-08-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://stairwaytorock.com/",
+      "own": true,
+      "text": "título: Stairway to Rock; og:site_name: Stairway to Rock; descripción: Stairway to Rock (S2R) es una nueva web de heavy metal y rock creada con la intención de ofrecer contenido original, profundo y sin censura. Entrevistas reales y un enfoque auténtico en la escena nacional e internacional."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://stairwaytorock.com/quienes-somos/",
+      "own": true,
+      "text": "Skip to content Generic selectors Exact matches only Search in title Search in content Post Type Selectors Home Quiénes somos Lo más leído esta semana Joaquín Padilla, alma de Legado de una tragedia: El primer disco que compré con mi propio dinero diciembre 20, 2026 Jordi Tàrrega Amorós Saurom celebra sus 30 años con D’Artagnan y Alestorm en una noche histórica diciembre 16, 2026 Javier Paredes Trivium - Crown in the Grave diciembre 21, 2026 Yolanda Sabater Algarra Canciones perfectas: \"Dreams\" de The Cranberries (1992) diciembre 21, 2026 Yolanda Sabater Algarra Entrevista a Talco (Parte 2): ‘Si no hay cultura no hay democracia’ diciembre 20, 2026 Jordi Tàrrega Amorós Entrevista a Dirty Honey (Youtube): \"Ross Halfin bromea y nos hace dar lo mejor de nosotros mismos\" diciembre 20, 2026 Yola…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22stairwaytorock.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "WarCry celebrarán su 30 aniversario con conciertos especiales en Madrid y Murcia"
+    }
+  ],
+  "failures": []
+}

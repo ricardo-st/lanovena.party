@@ -1,0 +1,1714 @@
+{
+  "day": "2026-12-22",
+  "vetted": [
+    {
+      "domain": "eldiariodechihuahua.mx",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico mexicano con web oficial en este dominio."
+    },
+    {
+      "domain": "propakistani.pk",
+      "status": "revisar",
+      "reason": "Medio digital pakistaní con equipo directivo visible solo en su propia web."
+    },
+    {
+      "domain": "ellitoral.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como diario de Santa Fe, Argentina, desde 1918, con web oficial en este dominio."
+    },
+    {
+      "domain": "binaural.es",
+      "status": "revisar",
+      "reason": "La web no es accesible y no se puede verificar su existencia como medio activo."
+    },
+    {
+      "domain": "anpearagon.es",
+      "status": "revisar",
+      "reason": "Medio de un sindicato (ANPE Aragón) con contenido informativo; sin prueba externa que lo respalde como medio de comunicación."
+    },
+    {
+      "domain": "emprenemjunts.es",
+      "status": "revisar",
+      "reason": "Portal de nicho sobre emprendimiento; el aviso legal no permite identificar propietario ni redacción."
+    },
+    {
+      "domain": "foro3d.com",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; sin página legal."
+    },
+    {
+      "domain": "fashionnetwork.com",
+      "status": "revisar",
+      "reason": "Verificadores de Google News señalan contenidos generados por IA, aunque los titulares corresponden a hechos reales."
+    },
+    {
+      "domain": "laguiago.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Grupo Go Ediciones, S.L."
+    },
+    {
+      "domain": "capital.es",
+      "status": "revisar",
+      "reason": "Medio económico conocido con contenido propio extenso, sin alertas en verificadores."
+    },
+    {
+      "domain": "techcabal.com",
+      "status": "revisar",
+      "reason": "Medio con redacción visible pero sin prueba externa (Wikipedia, Wikidata o verificadores) que lo respalde."
+    },
+    {
+      "domain": "lamarea.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "comunicae.es",
+      "status": "vetado",
+      "reason": "Plataforma de distribución de notas de prensa, no un medio con redacción ni criterio editorial propio."
+    },
+    {
+      "domain": "stairwaytorock.com",
+      "status": "revisar",
+      "reason": "Web reciente (registro 2024) sin prueba externa de identidad editorial ni presencia en verificadores o enciclopedias."
+    },
+    {
+      "domain": "cronicabalear.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa que valide la identidad ni fiabilidad del medio; solo autopresentación."
+    },
+    {
+      "domain": "tribunaleon.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Tribuna Grupo Contenidos Digitales, S.L."
+    },
+    {
+      "domain": "diario-red.com",
+      "status": "revisar",
+      "reason": "Estructura editorial identificable con president, director y consejo, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad."
+    },
+    {
+      "domain": "diariocordoba.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico con web oficial en este dominio; la propia web confirma perfil de diario local."
+    },
+    {
+      "domain": "diarioderivas.es",
+      "status": "revisar",
+      "reason": "Propietario identificado: NUEVO SURESTE, S.L.U., con NIF y datos registrales."
+    },
+    {
+      "domain": "diariodesanse.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "diariodetorrejon.es",
+      "status": "revisar",
+      "reason": "Medio digital local sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "diariodetransporte.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Ediciones Hifra, S.L., con datos societarios completos."
+    },
+    {
+      "domain": "diputadosbsas.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio; home inaccesible (HTTP 403)."
+    },
+    {
+      "domain": "elpregonerord.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que confirme la identidad del medio como periódico o diario."
+    },
+    {
+      "domain": "euribor.com.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; estructura tipo agregador SEO con herramientas de IA."
+    },
+    {
+      "domain": "fmmundo.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme el medio; solo autodescripción y RDAP."
+    },
+    {
+      "domain": "interdiario.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa que verifique propiedad ni redacción; solo autopresentación."
+    },
+    {
+      "domain": "interempresas.net",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como grupo editorial español pero lo tipifica como 'empresa', no como medio de comunicación clásico."
+    },
+    {
+      "domain": "interior.gob.es",
+      "status": "aprobado",
+      "reason": "Web oficial confirmada en Wikidata como el sitio del Ministerio del Interior de España."
+    },
+    {
+      "domain": "lacronicadelparque.com",
+      "status": "revisar",
+      "reason": "Dominio registrado en junio 2024; sin propietario ni redacción identificados en pruebas."
+    },
+    {
+      "domain": "mediapart.fr",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como diario digital francés con web oficial en mediapart.fr."
+    },
+    {
+      "domain": "mercado.com.ar",
+      "status": "revisar",
+      "reason": "Sin verificación externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "metapolitica.news",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; el aviso legal solo expone una declaración ideológica."
+    },
+    {
+      "domain": "metropolitano.gal",
+      "status": "revisar",
+      "reason": "Propietario identificado (Hansei Media, S.L.) solo por el propio medio, sin verificación externa."
+    },
+    {
+      "domain": "ndtnoticiasdetijuana.com",
+      "status": "revisar",
+      "reason": "Dominio registrado el 2025-02-01 sin prueba externa de trayectoria ni credibilidad."
+    },
+    {
+      "domain": "newtral.es",
+      "status": "aprobado",
+      "reason": "Propietario y redacción identificados con datos registrales completos."
+    },
+    {
+      "domain": "noticias247.hn",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados por prueba externa; la única referencia en Wikipedia (E4) es a otro medio chileno."
+    },
+    {
+      "domain": "novabonaerense.com",
+      "status": "revisar",
+      "reason": "Sin página legal ni prueba externa (Wikipedia, Wikidata) que identifique propietario ni redacción."
+    },
+    {
+      "domain": "nuevoenfoqueurbano.com.ar",
+      "status": "vetado",
+      "reason": "Sin página legal, propietario ni redacción identificables; perfil de blog local sin criterio editorial."
+    },
+    {
+      "domain": "orain.eus",
+      "status": "aprobado",
+      "reason": "Se identifica como el servicio digital de noticias de EITB, radiotelevisión pública vasca."
+    },
+    {
+      "domain": "debate.com.mx",
+      "status": "aprobado",
+      "reason": "Wikidata identifica debate.com.mx como web oficial de El Debate, periódico mexicano desde 1941."
+    },
+    {
+      "domain": "poresto.com",
+      "status": "aprobado",
+      "reason": "Wikipedia lo identifica como periódico mexicano de circulación en Yucatán."
+    },
+    {
+      "domain": "rtvc.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican a RTVC como radiodifusora pública autonómica española con web oficial en rtvc.es."
+    },
+    {
+      "domain": "pulzo.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican Pulzo como medio digital colombiano con propietario y fundadores conocidos."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 349,
+      "picked": [
+        {
+          "title": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+          "outlet": "Expansión",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcEJqSFlHMnpZZ1pNZkVqMVBBTm9xZjBGeEZGeXNOMmd5eXRtYVBDbk0tWTh5aWxtZHZiR2xuTUpRV0JMMk9MakRJRlRiOWlOR05oZE5xZVU4UFFWNlRsLWRfaTh3R1FzQm9QM25BRFlYNjJLbkZmOHY3aEhZWWRRWWRGR1l5dUdMMVFQR3RCcG4zLWNrQWRxQTVIc0cxZE0xUW1hS05BQXh1Sy1Ra0pIcW0xblFyTEJKM0RReVFpV2xtOHZ5ajBj0gHHAUFVX3lxTE5wQmpIWUcyellnWk1mRWoxUEFOb3FmMEZ4RkZ5c04yZ3l5dG1hUENuTS1ZOHlpbG1kdmJHbG5NSlFXQkwyT0xqRElGVGI5aU5HTmhkTnFlVThQUVY2VGwtZF9pOHdHUXNCb1AzbkFEWVg2MktuRmY4djdoSFlZZFFZZEZHWXl1R0wxUVBHdEJwbjMtY2tBZHFBNUhzRzFkTTFRbWFLTkFBeHVLLVFrSkhxbTFuUXJMQkozRFF5UWlXbG04dnlqMGM?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+          "letter": "B"
+        },
+        {
+          "title": "Las izquierdas pactan para las mesas: el PSOE cede un puesto en el Congreso a ERC y otro en el Senado al Frente Amplio",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/izquierdas-pactan-mesas-psoe-cede-puesto-congreso-erc-senado-frente-amplio_1_13752304.html",
+          "letter": "B"
+        },
+        {
+          "title": "ERC entrará en la Mesa del Congreso por primera vez gracias al PSOE, pero la derecha conserva la mayoría",
+          "outlet": "El Confidencial",
+          "url": "https://www.elconfidencial.com/espana/2026-12-21/erc-congreso-psoe-senado-frente-amplio_4489780/",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid aprueba este martes los últimos presupuestos del mandato con 6.901 millones y la bajada del IBI al mínimo legal",
+          "outlet": "Telemadrid",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMnBLZUJQMnN0ajlQc19UZjdKdkZzbXd0NjUwMmdOeGlHYmlXRHBtSzhJemR3ZHUwdGZKdkczNGZfclhwZ0xCS0prcVNrZGg0d2d1b0o1eWVPTVJtc0RuWEdTVTF4NlFudEhPWmEtaG50TVVncklXTms5ZVdMazVQMEhGa2ptZTVWUU9oUF9zSDlQNUp4V212eUpzRE5CdHF60gGmAUFVX3lxTE5tZklMSmpGazBhOHQ1T2hFYkxTOEYwSV9GM1JzYjBpempYR0lVNXJ2NFRGTTEwYWsybm5fUVN4Q1hoQWhFU29fTTJDLVh6cWI4U3pKRjZSa2lPVXFPNUNFbmNwYnZ6M2p6a081MzlGQm10dDZuZEhJX0pKSlpXd1E2TVRhWHhqMFlGVHpVSTMxTVRMSng5ckxFVTI5U0dfVzZBY0J5M1E?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "PP y Vox cierran el acuerdo de las Mesas del Congreso y el Senado",
+        "bluf": "PP y Vox cierran el reparto de las Mesas del Congreso y del Senado, con presidencia del PP. Vox dice que sigue explorando el Ejecutivo. El traspaso avanza con dos reuniones técnicas.",
+        "facts": [
+          {
+            "text": "El PP y Vox cierran el 21 de diciembre de 2026 un acuerdo para la Mesa del Congreso y del Senado: el PP presidirá ambas cámaras y Vox tendrá presencia en cada una. Vox afirma que seguirá explorando puntos de encuentro sobre el poder Ejecutivo.",
+            "quote": "un acuerdo para la Mesa del Congreso y del Senado. El PP presidirá ambas cámaras […] y Vox tendrá presencia en las respectivas mesas. […] «seguiremos explorando puntos de encuentro en lo referido al poder Ejecutivo»",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Expansión informa el 21 de diciembre de 2026 de que el traspaso de poderes avanza con dos reuniones técnicas, una en economía y otra en política exterior.",
+            "quote": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Confidencial indica el 21 de diciembre de 2026 que PP y Vox no han despejado los puestos pactados ni los nombres que ocuparán las sillas de las Mesas del Congreso y del Senado, y afirma que el PP presidirá las dos Cámaras.",
+            "quote": "Solo hay una cosa clara : que el PP presidirá las dos Cámaras. […] aún no han despejado los puestos pactados y los nombres que ocuparán esas sillas.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El PSOE confirma el 21 de diciembre de 2026 un acuerdo con ERC y con el Frente Amplio para unas mesas plurales en el Congreso y el Senado: cede un puesto de la Mesa del Congreso a ERC y uno del Senado al Frente Amplio.",
+            "quote": "El PSOE confirmó este lunes que “ha acordado con el resto de las formaciones de izquierda unas mesas plurales en el Congreso y el Senado”, un pacto que pasa por que los socialistas cederán a ERC un puesto",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "PP y Vox suscriben un acuerdo de Gobierno y el PP propone candidato a la investidura antes del 31 de enero de 2027.",
+        "term": "probable",
+        "assumption": "Que la negociación del Ejecutivo avanza al ritmo del acuerdo de las Mesas y que Vox no rompe el entendimiento.",
+        "answer": {
+          "state": "parcial",
+          "text": "PP y Vox cierran el reparto de las Mesas del Congreso y del Senado el 21 de diciembre de 2026, con presidencia del PP. Vox dice que sigue explorando el Ejecutivo. Expansión informa dos reuniones técnicas de traspaso. Sin información sobre el BOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Atresplayer",
+          "stance": "matiza",
+          "quote": "Acuerdo entre PP y Vox para que los populares presidan el Congreso y el Senado"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Confidencial",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "contradice",
+          "quote": "Ambas formaciones han pactado el reparto de las Mesas del Congreso y del Senado, con el que pretenden asegurarse una mayoría en las dos cámaras"
+        },
+        {
+          "fact": 3,
+          "outlet": "The Objective",
+          "stance": "matiza",
+          "quote": "La presidencia tanto en el Congreso como en el Senado recaerá en el PP, tras el pacto alcanzado con Vox"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "los de Alberto Núñez Feijóo se quedarán con la presidencia del Congreso de los Diputados y del Senado, según confirman fuentes del partido"
+        },
+        {
+          "fact": 4,
+          "outlet": "La Voz de Galicia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Público",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "ha planteado un acuerdo para las Mesas de ambas cámaras, acordadO con el resto de formaciones de izquierda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Confidencial",
+          "stance": "confirma",
+          "quote": "Un diputado de ERC tendrá un puesto en la Mesa del Congreso […] También ha cerrado un acuerdo en el Senado, donde Frente Amplio contará con un miembro en la Mesa"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 da por dicho un \"no\" (puestos y nombres de la Mesa sin despejar) que el fragmento del Confidencial transcrito no recoge: ese texto solo afirma que PP y Vox sumarán cinco asientos y detalla el reparto de la izquierda.",
+        "verdict": "mantener",
+        "alternative": "Que el \"cierre\" de las Mesas sea solo aritmética de mayorías y no señal de cercanía en el pacto de Ejecutivo: Vox podría prolongar la negociación programática y el PP fracasar en la investidura.",
+        "missing": "Falta la versión del PP sobre calendario y candidato del Ejecutivo, y una fuente que confirme o desmienta lo que se atribuye al Confidencial sobre los puestos sin despejar."
+      },
+      "story": {
+        "title": "PP y Vox cierran el reparto de las Mesas del Congreso y el Senado",
+        "paragraphs": [
+          [
+            {
+              "text": "PP y Vox cierran el reparto de las Mesas del Congreso y el Senado.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/pp-vox-cierran-reparto-mesas-congreso-y-senado_1_2887914.html",
+                  "text": "PP y Vox cierran el reparto de las Mesas del Congreso y el Senado"
+                }
+              ]
+            },
+            {
+              "text": "La Vanguardia informa de que el PP presidirá ambas cámaras y Vox tendrá presencia en las respectivas mesas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+                  "text": "El PP presidirá ambas cámaras, donde la derecha tiene mayoría absoluta, y Vox tendrá presencia en las respectivas mesas"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "The Objective informa de que el PSOE cede un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en el Senado.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-21/psoe-erc-congreso-frente-amplio-senado/",
+                  "text": "El PSOE cede un puesto a ERC en la Mesa del Congreso y otro a Frente Amplio en el Senado"
+                }
+              ]
+            },
+            {
+              "text": "Vox afirma que seguirá explorando puntos de encuentro en lo referido al poder Ejecutivo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+                  "text": "seguiremos explorando puntos de encuentro en lo referido al poder Ejecutivo"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que PP y Vox suscriban un acuerdo de Gobierno y que el PP proponga candidato a la investidura antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la negociación del Ejecutivo avanza al ritmo del acuerdo de las Mesas y que Vox no rompe el entendimiento.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "El acuerdo de las Mesas marca cuánto falta para la investidura y el traspaso, y quién gobierna las Cámaras; ninguna fuente informa de normas del BOE.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Expansión es un diario económico y el traspaso de poderes es un asunto político que requiere fuente institucional o política. — Expansión informa de que el traspaso de poderes avanza con dos reuniones técnicas, en economía y en política exterior."
+        ]
+      },
+      "durations": {
+        "analyse": 111.2,
+        "bodies": 1,
+        "contrast": 67,
+        "gather": 0.2,
+        "narrate": 36.1,
+        "redteam": 78.4,
+        "triage": 5.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 349,
+      "picked": [
+        {
+          "title": "Desarticulada una organización criminal responsable del fraude de más 21MM€ a la Hacienda pública española eludiendo el pago del IVA",
+          "outlet": "Ministerio del Interior de España",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSFZFbnJhZ3BXWDRrdURaZ2prWUFuWkZfT1YzbU1aNjRRX29lRW1EUEd4b0FTSnB4MWNRZkZOQ3NuQm5TdTFWT2tBYWNsNmNmT1BocjM2Ri1YZjBiX0xVWG5tb0hnUF9KNTBraFVhanRmMEJ4eG1PYUxqTFY4dUttZzUzWDR0eWdpa0NFdkVmcDNkSEtKZTZSVlRvUEZzcXZxd1Ffay1yamlBNWE3NEpfT0VvS24xMWo2aTJ4bkcyczZ2REhpbk05ZFczbWU4YVJJc1dsanAteklfSnQwUVVvODVVaTVaQlF1VTNQY0FUV1VseVdGbHhhZkZZM2ZaMHh3ak5UbjFzb2s5dWJKY2MxODBFb0h5bm8?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Policía Nacional desvincula a 508 agentes por faltas graves y corrupción",
+          "outlet": "Diario Libre",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ2pLM0NKaTUwdk9mYmtDV0I1Wkhza1Vmc1R4WFkyaTN6eUVobndfZkZSNXZWZkVPRmwtbTFjbm9hbkRfbnp6SkJIYnFUVDAwdmUzenIzRmU2YWpSY1F1aFFZT1hTWkZOT1pITkNtRnBuTWNzNGJJY1NfdFJaNUMwbG9nUTdjejh0bVBXSzgtc0haU2doX2ItY0hhLXlLOVJla0RNT1lSWlo0ZmlwUDRnaVFUMjRLZnVmZFF1ZFRjMzkxVGJsc1hJ0gHMAUFVX3lxTFBMTHBxeENjNjNjejlQT1dNZVl3OV8zdVJQdnZsQ3Ruc0NOeUtRUHJvRkVDRTBLOHp2US02TGtyNjNJQTk4Ym1la3VnSXVoY0s5YW9qakExUnhWbzhTbnRrYVRMUzA1aVVNMV9CNnNhRlFKbHFubmRfNzdlMjNFejh2cHVUOTNoaW9oWVJwRmlNX0U2dmtmeUNMWWtadzlpZE5zRjRkRExWN0E5Nk94NUl2TXJ0X3EtaFlpSmVBOFQ2c0dsTkNuc0xLYkF3TQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
+          "outlet": "El País",
+          "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+          "letter": "B"
+        },
+        {
+          "title": "Ayuso denuncia que Sánchez se marcha «abrazado a la corrupción» con un «autoindulto»",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa0tpbjJ3blpzM2RySnpzQTdqam1KaWs3bkYyamZ1TVU5YjF0U09Ec0p2QWpTTUQtRzJRckFvaFV5eTkxMXoxYUJXWGNMVWpzajhIOFpDOEhRRzhSSG1pY19RTDFmWk1uVHFBR2tUSUNCM3BCZXNfTHRwcEdKOFVnVHJiUTVKNXBYdTZzYnc4VHpZMU9LaGZ1YnBNbFM1N0NnQWNacFVXQzVzaHFFelpRekREZ9IBuAFBVV95cUxOU3lVR29iVU9PeEg5M0JqOUk0bXkxSmlsa1NZOG9wQWxwWVRwbHhjLWg4U3FhQkNxZHY0eVlQbklMeko1OHFuNjNUdUhNWXp6M3BSUkI4Mkl4d2lndkxjMnhqcFdfMDJscHM5R2xBNDNld1ZaSGlOZHpWT2lHVGtSSTAwQzhKREw1TzBLQlo1YUxGdzRsVE8zMWtUeGVXcHRodURaWjV5R3YwNnJNaVJxeWk4anRTUEpv?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "González Amador recurrirá el indulto al ex fiscal general García Ortiz",
+        "bluf": "El Gobierno indultó el 21 de diciembre de 2026 al ex fiscal general Álvaro García Ortiz. González Amador recurrirá. Interior informa de 21 millones en fraude de IVA desarticulados. Feijóo promete no indultar corruptos.",
+        "facts": [
+          {
+            "text": "El Ministerio del Interior informa el 21 de diciembre de 2026 de la desarticulación de una organización criminal responsable de un fraude de más de 21 millones de euros a Hacienda mediante elusión del IVA. La fuente no informa de cargos públicos ni de partidos afectados.",
+            "quote": "Desarticulada una organización criminal responsable del fraude de más 21MM€ a la Hacienda pública española eludiendo el pago del IVA",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Diario Libre informa el 21 de diciembre de 2026 de que la Policía Nacional desvincula a 508 agentes por faltas graves y corrupción. La fuente no informa de procedimientos judiciales abiertos.",
+            "quote": "La Policía Nacional desvincula a 508 agentes por faltas graves y corrupción",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Alberto González Amador, expareja de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, recurrirá el indulto concedido el 21 de diciembre de 2026 al ex fiscal general del Estado Álvaro García Ortiz, confirman fuentes de su defensa a El País. González Amador fue condenado en noviembre de 2025 por el Tribunal Supremo a dos años de inhabilitación.",
+            "quote": "Alberto González Amador, expareja de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, recurrirá el indulto concedido este lunes al exfiscal general del Estado, según confirman a EL PAÍS fuentes de su defensa.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Alberto Núñez Feijóo, líder del PP y candidato a la Presidencia del Gobierno, afirma el 21 de diciembre de 2026 que su Gobierno «no indultará a los corruptos». Europa Press informa de que la Sala de lo Contencioso-Administrativo del Tribunal Supremo estudiará el real decreto del indulto.",
+            "quote": "Feijóo ve en el indulto a García Ortiz \"el desprecio\" de Sánchez a la Justicia: \"Mi Gobierno no indultará a corruptos\"",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Sala de lo Contencioso-Administrativo del Tribunal Supremo revisará el real decreto de indulto a Álvaro García Ortiz a recurso de González Amador, y el PP usará el caso como acusación de impunidad durante la campaña.",
+        "term": "probable",
+        "assumption": "El Gobierno en funciones mantiene el indulto y el real decreto se publica en el BOE."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "RTVE.es",
+          "stance": "confirma",
+          "quote": "El Gobierno indulta al ex fiscal general del Estado Álvaro García Ortiz por \"justicia y equidad\""
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "Alberto González Amador, expareja de la presidenta madrileña, Isabel Díaz Ayuso, recurrirá ante el Tribunal Supremo el indulto concedido por el Gobierno al ex fiscal general del Estado Álvaro García Ortiz. Así lo han trasladado fuentes jurídicas a Europa Press"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Vanguardia",
+          "stance": "matiza",
+          "quote": "Alberto González Amador, expareja de la presidenta madrileña, Isabel Díaz Ayuso, recurrirá ante el Tribunal Supremo el indulto concedido por el Gobierno al ex fiscal general del Estado Álvaro García Ortiz. Así lo han trasladado fuentes jurídicas a Europa Press"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Última Hora",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "ha asegurado que se trata de \"indultar la corrupción\" y ha asegurado que el futuro Gobierno de Alberto Núñez Feijóo no lo hará"
+        },
+        {
+          "fact": 4,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "aplicar la medida de gracia a la corrupción \"es una de las peores formas de ejercerla\""
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Otra explicación de los mismos hechos: el recurso de González Amador puede retirarse o ser estimado solo en parte, y el PP podría explotar el indulto sobre todo contra el Gobierno de Ayuso o en la vía judicial, no como eje de una campaña estatal.",
+        "missing": "Falta una fuente de derecha (0 en el informe) y confirmación independiente de que la Sala del Supremo conoce del real decreto y de que hay campaña convocada y con qué fechas."
+      },
+      "story": {
+        "title": "González Amador recurrirá ante el Supremo el indulto a García Ortiz",
+        "paragraphs": [
+          [
+            {
+              "text": "El País informa de que Alberto González Amador, expareja de Isabel Díaz Ayuso, recurrirá el indulto concedido al exfiscal general García Ortiz.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El País",
+                  "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
+                  "text": "Alberto González Amador, expareja de la presidenta de la Comunidad de Madrid, Isabel Díaz Ayuso, recurrirá el indulto concedido este lunes al exfiscal general del Estado"
+                }
+              ]
+            },
+            {
+              "text": "Según El País, en noviembre de 2025 el Tribunal Supremo condenó a García Ortiz a dos años de inhabilitación.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "El País",
+                  "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
+                  "text": "En noviembre de 2025, Álvaro García Ortiz fue condenado por el Tribunal Supremo a dos años de inhabilitación por un delito de revelación de datos reservados"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Europa Press indica que la inhabilitación queda reducida de dos años a un mes.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+                  "text": "que verá reducida su condena a inhabilitación de dos años a un mes"
+                }
+              ]
+            },
+            {
+              "text": "Europa Press recoge que el recurso llegará a la Sala de lo Contencioso-Administrativo del Tribunal Supremo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-feijoo-ve-indulto-garcia-ortiz-desprecio-sanchez-justicia-gobierno-no-indultara-corruptos-20261221111149.html",
+                  "text": "será la Sala de lo Contencioso-Administrativo del alto tribunal la que estudiará el real decreto"
+                }
+              ]
+            },
+            {
+              "text": "Es probable (55–80 %) que la Sala de lo Contencioso-Administrativo del Tribunal Supremo revise el real decreto del indulto antes del 30 de abril de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el Gobierno en funciones mantiene el indulto y que el real decreto se publica en el BOE.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "El recurso lo confirman fuentes de la defensa y fuentes jurídicas, sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Gobierno en funciones ha concedido el indulto, según El País.",
+          "las citas no lo dicen: la cita no atribuye la frase a Feijóo ni a su cargo de líder del PP — Europa Press recoge que Feijóo, líder del PP, promete: «Mi Gobierno no indultará a los corruptos».",
+          "no responde a la pregunta — El Ministerio del Interior informa de la desarticulación de una organización criminal por un fraude de más de 21 millones de euros al IVA."
+        ]
+      },
+      "durations": {
+        "analyse": 260.4,
+        "bodies": 101,
+        "contrast": 50.1,
+        "gather": 0.2,
+        "narrate": 49.8,
+        "redteam": 83.4,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 349,
+      "picked": [
+        {
+          "title": "La cumbre China-Estados Unidos-Rusia coloca a Europa al mismo tiempo en el centro y fuera de juego",
+          "outlet": "Mediapart",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcy1MY25DU0xEODV0a0h2ODNuMHVTMHJlUWd4cjljN1JmTUg0Wm9nUnFvazFtSUV4T3JrS0NtM3JmVThxRXJZVHJxT1hyT0RYem50My0xWEozWWxLWURfVkFlUHM4aEg1OWsyMFFZRVRWOFBkdTdDaFUzd09TVmZibVdEUDg1NkhSTnZVT1NEcjJsYVNmeXh4b2pJNGd4a3FYWFBEWHpiS29nQjFEa2hwTl9oLWd2UURlVVBRMmpmTVFZTjJfU3FEdVo0dTRNU2FpenVSZWo4MGdmV011bl9pTXFvMmo3NGVI?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La UE eliminará o reducirá aranceles para productos Venezuela: afecta a café, cacao, productos químicos o cemento",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQjA1SDV0bXY0N054WUxnM3lRcTFxVFFSalpWMUF5d2dwTC1ka3VOMlNMRFkwRTF2NUM4TXR2Szd3eEVGTG1HUjd0MXpER0pualY3eGc2TU92aWpjb0dtZVdxbENoR3hRbWJZcUJwOURPNy05ZTNRUHJ4cTZLS2NNZXBxQ25rTkdQSVVBWXA5dlNSd1hmMmVpY0M3T3pMWXB4TVdYeGsxcVdYalNLU1hMVUdZR3U0R3Y5dlEwSThwaDA0UzhtazAwcjJYNmZZSC14SXI5ellUaV9yUGJ0bUdNamJxZGFWTWVW0gGDAkFVX3lxTE9hVk1hUS1OZXVzUWNEUWRHNmZFTTlZUURRbGpKTGJJeXI5ZENXUU9QQ01hUU1SWU03bGs4S1dUZXdYSmd0WTYxdWJ5QS1UM3d6TFBITWN3cVZzZHlBeThsU0wtNXU3LTNpRldjTW9Eam1uNHdQSEE2dFpXcmx1V1M3YjFCaG5OWjZqUFNWcUxmbHJQNmRDWVVFdGxrQUlUYUVGTWozZ19GVXI0QUYzTm9OY09TMFk2NXY4d2hka1NCWWQtME9EbkZKdnY2ekNuVHp4UlJDUTY4cVRkNkRSQ1VuSUNMWjhQMXdvR2pyLUxxSHNVTlNpcE5PVzM0MzV2OVlMUWs?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El Gobierno en funciones prevé otro Consejo de Ministros en enero para cerrar asuntos pendientes",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSW5vallmU1NzaHZaWWZmejBfMjNzQkNNcmw1WnVwdE9TLXpEOUtubF9LRlA5QXlFc1RBWWpRUS1OYmRrZUpmLXVFenlfSE9Rc18wNnhRMFh2b3phUVJnbENUYVQxVzg1VC1mRktscFpHOE5BaUxqTElGTE4tRmZDOFhjZ9IBiAFBVV95cUxQMXNmZV9yMXhRSjRZTWxJS1dNMklsYUZaZW9ieFVxSEFGMkZ0RjJhdXh4VUIyb21HeTVNSkk1Q2M0WVBha3hXQVdDdk83UnkyWExfY2hyMGNCbEdDQ0pRWUtFVzQzcXd5QzM4b1VkTFROV3JDa2V1RFlRRWllM1VMUkN5VE90Z0tD?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "El Gobierno en funciones prevé otro Consejo de Ministros en enero, según Demócrata",
+        "bluf": "El Gobierno en funciones prevé otro Consejo de Ministros en enero, según Demócrata. António Costa (Consejo Europeo) emitió el 21 de diciembre una declaración por el MATCH Act aprobado en el Congreso.",
+        "facts": [
+          {
+            "text": "Demócrata informa, el 21 de diciembre de 2026, de que el Gobierno en funciones prevé otro Consejo de Ministros en enero para cerrar asuntos pendientes. La fuente no informa del país ni del motivo de la interinidad.",
+            "quote": "El Gobierno en funciones prevé otro Consejo de Ministros en enero para cerrar asuntos pendientes",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "António Costa, presidente del Consejo Europeo, emitió el 21 de diciembre de 2026 una declaración tras la adopción por el Congreso de Estados Unidos del MATCH Act, según el Consejo de la Unión Europea. La fuente no informa del contenido de la ley ni de su efecto sobre España.",
+            "quote": "President of the European Council, António Costa, issued a statement following the adoption by the US Congress of the MATCH Act, on 21 December 2026.",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "assumption": "La fuente se refiere al mismo ejecutivo en funciones del informe anterior y no cambia de composición antes de enero.",
+        "answer": {
+          "state": "sin-respuesta",
+          "text": "Nada en la ventana."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Debate",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "La nota de Demócrata podría referirse al ejecutivo de otro país o ser una previsión periodística de calendario, y el hecho 2 (declaración de Costa) podría estar incluido por proximity temporal, sin relación con el Consejo de Ministros previsto.",
+        "missing": "Falta identificar el país, el motivo de la interinidad y la fuente original y fecha de Demócrata; y el texto completo de la declaración del Consejo de la UE para ver su efecto sobre España."
+      },
+      "story": {
+        "title": "Las Cortes se constituyen el 23 de diciembre; Feijóo busca acuerdo con Vox",
+        "paragraphs": [
+          [
+            {
+              "text": "Las Provincias informa de que la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre"
+                }
+              ]
+            },
+            {
+              "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                },
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna decisión de la UE con efecto sobre España aparece en las fuentes; la declaración de Costa trata de una ley de Estados Unidos.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Mundo informa el 13 de diciembre de que Disenso, la fundación de Vox, insta al futuro Gobierno a contar con lo que Vox aporta."
+        ]
+      },
+      "durations": {
+        "analyse": 143.5,
+        "bodies": 1.8,
+        "contrast": 7.6,
+        "gather": 0.2,
+        "narrate": 32,
+        "redteam": 14.5,
+        "triage": 3.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 349,
+      "picked": [
+        {
+          "title": "Madrid despide el año con un 'superpleno' para aprobar los Presupuestos de Almeida para 2027: 8.103 millones, récord de gasto social y rebaja del IBI",
+          "outlet": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSFlSUXdmNDBFMTREUkd4TGtBLUsxcF9qT2QzOEJ1ZVVlYWJRN1Y3Ty1ySWQ5MzFxTGtFaHBhQ2hsWUhZRU1vS09qUVJrbVF6Vl9EU3dYNWI3VFVUYW0zTWZTWktEMnhkX0VTZFVDOG90T3g4emxSa2Vtal9TTTFuNVdvUnh1Z3l3UEtuMzc3bkZWaFBsOFNFcFVrbWdyczNXUzN3QXo3dXA4SFFGNllzR0ptakp1ZnVJa1FLc0dDcEkxNFpBRnc1cjVFVWJTdF81TVJXTVd6anNwU045ZTdocUdIck9vQkdKTlY1bXlDYy1UcmdmcFJBUnRXRTZZYzhUSHAtd09BdUZFZlVqUTFZZU9kSkFlOEVCa2pPZ3lkdTl2X2xXVHlkV3IySi1Ybjl6eHotYQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Fuentes teñidas de verde en Madrid: Almeida tacha de \"inaceptable\" la última protesta educativa",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnk5UEtWLWtHWkk5MG85LW84elZvZjdHZHMwbUJVS213NU13dTFjU2VESzdkUVExbENtYWpINnlaS0FWNW5la05yLXBTaF93U3dPeHpMVU9MbFBzUVdrVEMxd2h2X2VYS3MyVU96cnBrMmVHU0pTSUJyUU1mUVR5SW92M1RONVFhZWsyVjI0VmYxY3I2dmc1cnA5ZHo3R3RZLUlqbzQ3ajZmRXZHbWFDRUZKM3JFZWREWFducmNyTWlOa1VXblhNVmZjZUlHZ9IB0wFBVV95cUxQQW43S29YWHFfQVBJelV5RFVFcmxVT3NLQ2kwa2dTdVpjUUV0c1VJT2hVNk1ZaF9QbzVnU1lnV0wwQWJLYzJtb3FWRTR6M0dWa1BpUy1sb3RvZXViSXloYlBTWGZkS3JHcU9lZ25HZjJYa3g1ajZ4a0N1eWtvUmtLX1JFYkRUVi13cDZmdDJPUHVIQlg2S0FBNHZJNFJIeEZBNUJvakNyQ0NQUFFyRFFKQTlBVTVSU0M2alRMR0dZR01YYXlLenl3S3Bqd3VuY1lmcDRj?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Consejería de Educación constituirá la nueva Mesa Sectorial este miércoles, tras las elecciones sindicales del día 3",
+          "outlet": "Última Hora",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNazdiUjY1SmRGSkNBbmpsTFlNRFJvZ0lyTHNBMUxyMFRfSzc3N3c0dmFPSHdIbGVBVVBsZGw0c251OFExSFE3Z2JkRWV6VWptQXlRbWZ2c1pvWlJfdGt2a0dDYUJaR3E1MGFIMTM0aFg5U05lcG93dHcxeUJlU01mNW5ITjc0dVVzVFBIUEFlMjNhOWEtclVxNERUeUR0QzVpYndsc1dmR05iNTh3WGRKV20tM0dOS1EtT19PNmZfSzF3eHRjS0hoazhPNVduOXFDeU52S21mcVhHT3M5XzBZNGFNOU1tbnBIM051aUJ1OHdZOFNjNmZlM05lMUtPYmVHbU9mOHNCbw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La estructura del intercambiador de Conde de Casal estará en enero y en marzo llegarán los primeros interurbanos",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/madrid/estructura-intercambiador-conde-casal-enero-marzo-llegaran-20261221163234-nt.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Almeida lleva a un superpleno los presupuestos de 2027, 8.103 millones",
+        "bluf": "El Ayuntamiento somete a un 'superpleno' los presupuestos de 2027: 8.103 millones y rebaja del IBI. Almeida llamó \"inaceptable\" la última protesta educativa. La Comunidad prevé estructura de Conde de Casal en enero de 2027.",
+        "facts": [
+          {
+            "text": "El Economista informa el 21 de diciembre de 2026 de que el Pleno del Ayuntamiento de Madrid celebra un 'superpleno' para aprobar los presupuestos de 2027 de Almeida, alcalde de Madrid: 8.103 millones de euros y rebaja del IBI. La fuente no informa del resultado de la votación.",
+            "quote": "Madrid despide el año con un 'superpleno' para aprobar los Presupuestos de Almeida para 2027: 8.103 millones, récord de gasto social y rebaja del IBI",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "José Luis Martínez-Almeida, alcalde de Madrid, calificó de \"inaceptable\" la última protesta educativa, según El Plural, 21 de diciembre de 2026. La fuente no detalla el motivo de la protesta ni una medida del Consistorio.",
+            "quote": "Almeida tacha de \"inaceptable\" la última protesta educativa",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "ABC informa el 22 de diciembre de 2026: José María García Gómez, consejero de Vivienda, Transportes e Infraestructuras de la Comunidad de Madrid, señala que la estructura del intercambiador de Conde de Casal estará completa a principios de enero de 2027 y que a finales de marzo vuelven cuatro líneas interurbanas a su cabecera; 31,16 millones de inversión.",
+            "quote": "Según ha avanzado el consejero, a finales de marzo comenzará el regreso a Conde de Casal de cuatro de las líneas de autobuses interurbanos cuyas cabeceras se trasladaron temporalmente por las obras",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Pleno del Ayuntamiento de Madrid aprueba en el superpleno de diciembre los presupuestos de 2027 de 8.103 millones, con la rebaja del IBI incluida en el texto votado.",
+        "term": "probable",
+        "assumption": "El dato procede de la entradilla de El Economista, sin resultado de votación; se asume que la sesión se celebra antes del cierre de año y que el alcalde dispone de votos suficientes."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Servimedia",
+          "stance": "contradice",
+          "quote": "Madrid aprueba este martes los últimos presupuestos del mandato con 6.901 millones y la bajada del IBI al mínimo legal"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "contradice",
+          "quote": "Madrid aprueba este martes los últimos presupuestos del mandato con 6.901 millones y la bajada del IBI al mínimo legal"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC Madrid",
+          "stance": "matiza",
+          "quote": "A su juicio, «reivindicar la educación pública en los términos en los que lo están haciendo es incompatible con vandalizar las fuentes»."
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo Madrid",
+          "stance": "confirma",
+          "quote": "«Es inaceptable que se vandalicen las fuentes como forma de protesta, ya sea por la educación pública o por cualquier otra causa, por legítima que pueda ser», ha denunciado el alcalde, José Luis Martínez-Almeida"
+        },
+        {
+          "fact": 2,
+          "outlet": "Libertad Digital",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es Madrid",
+          "stance": "confirma",
+          "quote": "Cuatro líneas de autobuses interurbanos volverán a salir de Conde de Casal a finales de […] Con una inversión de 31,16 millones de euros"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Economista",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El título y el resumen dan por hecho el superpleno y la cifra de 8.103 millones, contradicha por Servimedia y Telemadrid (6.901 millones y ya aprobados); El Economista solo anuncia la sesión y no da resultado de votación.",
+        "unsupported": "(c): Servimedia y Telemadrid contradicen los 8.103 millones que el juicio enuncia como ciertos (6.901 millones, ya aprobados); además la fecha de la sesión y los votos suficientes son asunción, no hechos de la base.",
+        "verdict": "retirar",
+        "alternative": "La discrepancia puede reflejar perímetros distintos de cómputo (por ejemplo, incluir fondos europeos, S.A.M./EMT o inversiones extraordinarias) más que un error de El Economista, o una cifra provisional anterior a las enmiendas.",
+        "missing": "Faltan el texto completo de Servimedia y Telemadrid con el resultado y el importe votado, y el reparto de votos en la corporación para saber si había mayoría."
+      },
+      "story": {
+        "title": "El intercambiador tendrá su estructura completa a principios de enero",
+        "paragraphs": [
+          [
+            {
+              "text": "El Economista informa de que el Pleno celebra un 'superpleno' para aprobar los presupuestos de 2027 por 8.103 millones de euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Economista",
+                  "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSFlSUXdmNDBFMTREUkd4TGtBLUsxcF9qT2QzOEJ1ZVVlYWJRN1Y3Ty1ySWQ5MzFxTGtFaHBhQ2hsWUhZRU1vS09qUVJrbVF6Vl9EU3dYNWI3VFVUYW0zTWZTWktEMnhkX0VTZFVDOG90T3g4emxSa2Vtal9TTTFuNVdvUnh1Z3l3UEtuMzc3bkZWaFBsOFNFcFVrbWdyczNXUzN3QXo3dXA4SFFGNllzR0ptakp1ZnVJa1FLc0dDcEkxNFpBRnc1cjVFVWJTdF81TVJXTVd6anNwU045ZTdocUdIck9vQkdKTlY1bXlDYy1UcmdmcFJBUnRXRTZZYzhUSHAtd09BdUZFZlVqUTFZZU9kSkFlOEVCa2pPZ3lkdTl2X2xXVHlkV3IySi1Ybjl6eHotYQ?oc=5",
+                  "text": "Madrid despide el año con un 'superpleno' para aprobar los Presupuestos de Almeida para 2027: 8.103 millones, récord de gasto social y rebaja del IBI."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según ABC, la estructura del intercambiador estará completa a principios de enero, con una inversión de 31,16 millones de euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/madrid/estructura-intercambiador-conde-casal-enero-marzo-llegaran-20261221163234-nt.html",
+                  "text": "permitirá contar con la estructura completa del mismo a principios del próximo mes de enero"
+                },
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/madrid/estructura-intercambiador-conde-casal-enero-marzo-llegaran-20261221163234-nt.html",
+                  "text": "Con una inversión de 31,16 millones de euros, el nuevo intercambiador tendrá tres plantas"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna de las fuentes recoge decisiones de la Comunidad de Madrid o del Ayuntamiento sobre vivienda, sanidad o educación.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Servimedia informa de que Madrid aprueba los últimos presupuestos del mandato con 6.901 millones y la bajada del IBI al mínimo legal.",
+          "las citas no lo dicen: Nombre del consejero, José María García Gómez, que no aparece en la cita. — ABC informa de que el consejero José María García Gómez avanza que a finales de marzo volverán cuatro líneas interurbanas a Conde de Casal."
+        ]
+      },
+      "durations": {
+        "analyse": 104.3,
+        "bodies": 0.6,
+        "contrast": 13.3,
+        "gather": 0.1,
+        "narrate": 38.2,
+        "redteam": 73.2,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 349,
+      "picked": [
+        {
+          "title": "La Consejería de Educación se reúne este miércoles con la nueva Mesa Negociadora para intentar poner fin a la huelga indefinida en la pública",
+          "outlet": "Telemadrid",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDI4Q1ByZzFzRkduYkM5aXhVZW1mUEFBSGR1R0w4b1c3bW9VTlJfOFFwTmlpZlQ3SlFRWW40RW41LTloX0tlZVhNeVc3WUdIWTdURkhZV2xZWWtwWUZGZVRpLURyZmV3ckxFVkpzS0dyWktMRklhUTQ3UmdrbnpJTHdPVXhHTDdmQkZuRUFTc0owdEVOdTZTWU1VeWpqdE800gGmAUFVX3lxTFA2R3JEVnVoVGVOVEpRNzU1clN6V3VNUFd6MFVxdzZsWEZNR3FNVkxNMGZId1FjTGxwV2hHcGwwclk0MWpuZ204TXJGbjRVUXdCWVZPS0d1LVk3ZzFlTlphSjIyQzZQWVBQdWR6aUYwclUtLXZrbWxvRG0yYmh5eUxNN0tfV1VqNFFsSlRCNTkzX2cxWC0tTm8teUJaN1l6Si16clptbkE?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "69 días de huelga educativa en Madrid: el profesorado exige a Ayuso reabrir la negociación",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yTGVJTXpLUnBYWWEyeFJJZkpGZmJaWkt1YzFqenNDOVFQUXN4Tk91Q1BWeU01LU9KTjVxeHFlVmx6ZlJJV3kyNGNDdmk2T1NsN2pKLXR1NENidkV2QWkwYWE5eW5rWDhwbHJENWRnOA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El TSJM admite varios recursos contra las órdenes del Gobierno de Ayuso para \"censurar\" a profesores en colegios públicos",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObDg5YTZfLXlpYkR0SGlrMkJ1aTg1NGYxN1BrVVhCbmhSWjlHU19oVzROaUd0MHVlMXg5TXM3QWNrdUpadVd0UEs2MEszVlM1LVh3aHdRdlZ1ZjMzQjE0Q0U5OE9xMy0zR085ZlEyOWVHeV9wbGZBTFBHcTlyNVg2Y1k0NUs1NWdRWHN5YnpXdmZhNW9EbEtlVUs2c1pzd2hBd2llOUowMVVFLWVXWmZmbDJuX184T1RwOGNmd185UzFLWUxlNmRVVXVpYWFudmdJaEE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los profesores madrileños se concentran de nuevo en Sol al grito de \"Zarzalejo dimisión\" y \"suspende\" al Gobierno de Ayuso",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbHJBSkYxbGJYb3QtRVNrSGVSN2tOcVNqNUtJQWxPdXdTU3laNHRQaFpUS2dDV19TaUJ4YTB0TlRUM0ZWR3lEcE1hZlNMLWpwT0RCV3hwZGpDc05qTWduQ1psV19EZ1NWYW15SE1pV3BPTTJkNXBZVmw5ZTd6LU9ILVBzQ1RVSHZPcXRXaklMdU11cXllMkRSamFtNkx6MWR4a1h4amZrOHRrb3Z1ZEhGY0V0UEI4dUNDdDBaVGF3RzEzSW5LU2thXzI0VzJBb0RRc1VFSXhHWjdkU1JzYlZwX2VMUGtXUUtSZmhyNlJ1bFh1VlBORTV6ZDhkVjh3Y1BncXfSAYICQVVfeXFMTkdZZHhSeTNzd2R5TGc3djBaOGRuX3FONktqMFNiVlp6TTctYm9UTjF6MU5YSXJQNWUtS2pRd3diYUo4ZXZEY2o0TlZ4ZGVlelVsRTR2cEhxejJnMWJtdUp6RmhLZnI2TUdEb1hTanB3bF9SeTJXQmFmaXBtSmZEalkxVEhPODhoMmlUR0lGTXI1WUJmVzNrTGRLMlNZRDRXTDVxRjJzLWdraVpOcTJXbldnNHBLc0dsVWpQc0ttOWRYZEE0VnlkRDNPd1I4WG03RGRrV2hzYmZjR2dPaGVFWHdnaWlYV2h6d194TXRHNnNEbUhaNml4NjZDcm1KbWJFNDZR?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid llega a 69 días de huelga escolar y el profesorado se concentra en Sol",
+        "bluf": "La huelga indefinida en la pública madrileña llega a 69 días y el profesorado se concentra de nuevo en Sol. La Consejería de Educación se reúne el miércoles con la nueva Mesa Negociadora.",
+        "facts": [
+          {
+            "text": "La huelga en la enseñanza pública de Madrid llega a 69 días el 21 de diciembre de 2026, según Qué!, y el profesorado exige a Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, reabrir la negociación.",
+            "quote": "69 días de huelga educativa en Madrid: el profesorado exige a Ayuso reabrir la negociación",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Profesores de Madrid se concentran de nuevo en Sol el 21 de diciembre de 2026 y gritan \"Zarzalejo dimisión\" y \"suspende\", según laSexta, contra el Gobierno de Ayuso.",
+            "quote": "Los profesores madrileños se concentran de nuevo en Sol al grito de \"Zarzalejo dimisión\" y \"suspende\" al Gobierno de Ayuso",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Consejería de Educación de la Comunidad de Madrid se reúne el miércoles 23 de diciembre de 2026 con la nueva Mesa Negociadora para intentar poner fin a la huelga indefinida en la enseñanza pública, según Telemadrid.",
+            "quote": "La Consejería de Educación se reúne este miércoles con la nueva Mesa Negociadora para intentar poner fin a la huelga indefinida en la pública",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Tribunal Superior de Justicia de Madrid admite recursos contra órdenes del Gobierno de Ayuso para \"censurar\" a profesores de colegios públicos, según Público. La fuente no informa del número de recursos ni de su fecha.",
+            "quote": "El TSJM admite varios recursos contra las órdenes del Gobierno de Ayuso para \"censurar\" a profesores en colegios públicos",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La huelga sigue en pie durante enero de 2027: la reunión del 23 de diciembre no la levanta y el profesorado mantiene convocatorias de protesta en Madrid.",
+        "term": "probable",
+        "assumption": "La Consejería de Educación y la nueva Mesa Negociadora no cierran en la reunión del 23 de diciembre un acuerdo que levante la huelga."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Ayuntamiento de Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Público",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Última Hora",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "laSexta",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El conflicto puede descomprimirse antes de enero: un acuerdo salarial en la reunión del 23, el desgaste de una huelga de 69 días con convocatoria diluida o un golpe de la vía judicial (los recursos del TSJM) pueden vaciar de contenido la huelga aunque siga declarada.",
+        "missing": "Falta la versión de la Consejería/Ayuso (línea derecha, 0 fuentes) y el texto íntegro de Público y Qué! para fechar los recursos y confirmar el conteo de días."
+      },
+      "story": {
+        "title": "Huelga educativa de 69 días en Madrid y protestas del profesorado en Sol",
+        "paragraphs": [
+          [
+            {
+              "text": "Telemadrid informa de que la Consejería de Educación se reúne este miércoles con la nueva Mesa Negociadora para intentar poner fin a la huelga indefinida en la pública.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDI4Q1ByZzFzRkduYkM5aXhVZW1mUEFBSGR1R0w4b1c3bW9VTlJfOFFwTmlpZlQ3SlFRWW40RW41LTloX0tlZVhNeVc3WUdIWTdURkhZV2xZWWtwWUZGZVRpLURyZmV3ckxFVkpzS0dyWktMRklhUTQ3UmdrbnpJTHdPVXhHTDdmQkZuRUFTc0owdEVOdTZTWU1VeWpqdE800gGmAUFVX3lxTFA2R3JEVnVoVGVOVEpRNzU1clN6V3VNUFd6MFVxdzZsWEZNR3FNVkxNMGZId1FjTGxwV2hHcGwwclk0MWpuZ204TXJGbjRVUXdCWVZPS0d1LVk3ZzFlTlphSjIyQzZQWVBQdWR6aUYwclUtLXZrbWxvRG0yYmh5eUxNN0tfV1VqNFFsSlRCNTkzX2cxWC0tTm8teUJaN1l6Si16clptbkE?oc=5",
+                  "text": "La Consejería de Educación se reúne este miércoles con la nueva Mesa Negociadora para intentar poner fin a la huelga indefinida en la pública."
+                }
+              ]
+            },
+            {
+              "text": "Qué! informa de que la huelga educativa en Madrid llega a 69 días y de que el profesorado exige a Ayuso reabrir la negociación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Qué!",
+                  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yTGVJTXpLUnBYWWEyeFJJZkpGZmJaWkt1YzFqenNDOVFQUXN4Tk91Q1BWeU01LU9KTjVxeHFlVmx6ZlJJV3kyNGNDdmk2T1NsN2pKLXR1NENidkV2QWkwYWE5eW5rWDhwbHJENWRnOA?oc=5",
+                  "text": "69 días de huelga educativa en Madrid: el profesorado exige a Ayuso reabrir la negociación."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "laSexta informa de que los profesores madrileños se concentran de nuevo en Sol contra el Gobierno de Ayuso.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbHJBSkYxbGJYb3QtRVNrSGVSN2tOcVNqNUtJQWxPdXdTU3laNHRQaFpUS2dDV19TaUJ4YTB0TlRUM0ZWR3lEcE1hZlNMLWpwT0RCV3hwZGpDc05qTWduQ1psV19EZ1NWYW15SE1pV3BPTTJkNXBZVmw5ZTd6LU9ILVBzQ1RVSHZPcXRXaklMdU11cXllMkRSamFtNkx6MWR4a1h4amZrOHRrb3Z1ZEhGY0V0UEI4dUNDdDBaVGF3RzEzSW5LU2thXzI0VzJBb0RRc1VFSXhHWjdkU1JzYlZwX2VMUGtXUUtSZmhyNlJ1bFh1VlBORTV6ZDhkVjh3Y1BncXfSAYICQVVfeXFMTkdZZHhSeTNzd2R5TGc3djBaOGRuX3FONktqMFNiVlp6TTctYm9UTjF6MU5YSXJQNWUtS2pRd3diYUo4ZXZEY2o0TlZ4ZGVlelVsRTR2cEhxejJnMWJtdUp6RmhLZnI2TUdEb1hTanB3bF9SeTJXQmFmaXBtSmZEalkxVEhPODhoMmlUR0lGTXI1WUJmVzNrTGRLMlNZRDRXTDVxRjJzLWdraVpOcTJXbldnNHBLc0dsVWpQc0ttOWRYZEE0VnlkRDNPd1I4WG03RGRrV2hzYmZjR2dPaGVFWHdnaWlYV2h6d194TXRHNnNEbUhaNml4NjZDcm1KbWJFNDZR?oc=5",
+                  "text": "Los profesores madrileños se concentran de nuevo en Sol al grito de \"Zarzalejo dimisión\" y \"suspende\" al Gobierno de Ayuso."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Esto indica si el Gobierno de Ayuso mantiene abierta la negociación escolar y si la presión del profesorado se sostiene.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Público informa de que el TSJM admite recursos contra las órdenes del Gobierno de Ayuso para censurar a profesores."
+        ]
+      },
+      "durations": {
+        "analyse": 58.3,
+        "bodies": 0.6,
+        "contrast": 8.1,
+        "gather": 0.1,
+        "narrate": 25.1,
+        "redteam": 82.1,
+        "triage": 3.7
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 27,
+      "picked": [
+        {
+          "title": "High-performance AI model 'Muse Glimmer 1.5' released free of charge, outperforming comparable models in the 30B class.",
+          "outlet": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdW9rRWVWdGRXbDVndG9KZl9ULUJJTEVUWjV1aEVKTG1Ia0RXamNFUE9RTGJibm9zT2FBak1jSWZCM3JJSXBIaDU1UWJ2eXVIbGZkeW8xVDVLdGRSRmIyM3NURGpYck5uTmpPRWxobUhGQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Neutrino Mass Ordering Without Prior Hypothesis Testing",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.31365v1",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "Muse Glimmer 1.5 open weights model size parameters benchmarks GGUF",
+        "reason": "Titular de GIGAZINE menciona modelo abierto 30B con benchmarks pero faltan detalles de pesos, tamaño y compatibilidad",
+        "kind": "corroborar"
+      },
+      "analysis": {
+        "title": "Muse Glimmer 1.5 sale gratis y supera a modelos comparables de 30B",
+        "bluf": "La fuente afirma que Muse Glimmer 1.5 se publica de forma gratuita y supera a modelos comparables de la clase de 30B. No da parámetros totales ni activos, licencia, lugar de descarga ni cifras de benchmarks.",
+        "facts": [
+          {
+            "text": "GIGAZINE informa el 21 de diciembre de 2026 que Muse Glimmer 1.5 se publica de forma gratuita y supera a modelos comparables de la clase de 30B. La fuente no da número de parámetros totales ni activos, licencia, lugar de descarga ni cifras de benchmarks.",
+            "quote": "High-performance AI model 'Muse Glimmer 1.5' released free of charge, outperforming comparable models in the 30B class.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Muse Glimmer 1.5 se podrá descargar con pesos abiertos en un tamaño próximo a 30B, que cabe en 128 GB en Q4, y acompañará su publicación con una tabla de benchmarks.",
+        "term": "probable",
+        "assumption": "La referencia a la «clase de 30B» describe el propio modelo y la publicación gratuita incluye pesos, no solo acceso por servicio.",
+        "answer": {
+          "state": "parcial",
+          "text": "Sí hay un modelo gratuito, Muse Glimmer 1.5, que la fuente compara con modelos de la clase de 30B. Falta número de parámetros totales y activos, confirmación de pesos abiertos, lugar de descarga y cifras de benchmarks."
+        }
+      },
+      "lint": [
+        "tecnologia: BLUF: 'se publica' dice el medio, no el contenido, regla R14",
+        "tecnologia: Hecho 1: 'se publica' dice el medio, no el contenido, regla R14"
+      ],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 1 fecha la información en el 21 de diciembre de 2026 y esa fecha no aparece en el texto de la fuente, que solo reproduce el titular; el título y el resumen sí se sostienen.",
+        "unsupported": "Falla (b): la base solo dice que la publicación es gratuita y que supera a modelos de la clase de 30B, y señala expresamente que la fuente no da licencia, lugar de descarga ni cifras de benchmarks; de ahí no se sigue la descarga con pesos abiertos ni que se publique una tabla de benchmarks.",
+        "verdict": "retirar",
+        "alternative": "\"De forma gratuita\" puede referirse a acceso libre por servicio o API, y \"clase de 30B\" puede designar solo a los modelos rivales contra los que se compara, no el propio Muse Glimmer 1.5; la nota de GIGAZINE podría ser un resumen de un comunicado sin pesos ni tabla de resultados.",
+        "missing": "El artículo completo de GIGAZINE y la ficha oficial del modelo (repositorio, licencia y carta técnica) para verificar pesos abiertos, tamaño real y benchmarks."
+      },
+      "story": {
+        "title": "Muse Glimmer 1.5 se publica gratis y supera a modelos de 30B, según GIGAZINE",
+        "paragraphs": [
+          [
+            {
+              "text": "GIGAZINE informa de que Muse Glimmer 1.5 se publica gratis y supera a modelos comparables de la clase de 30B.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "GIGAZINE",
+                  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMdW9rRWVWdGRXbDVndG9KZl9ULUJJTEVUWjV1aEVKTG1Ia0RXamNFUE9RTGJibm9zT2FBak1jSWZCM3JJSXBIaDU1UWJ2eXVIbGZkeW8xVDVLdGRSRmIyM3NURGpYck5uTmpPRWxobUhGQQ?oc=5",
+                  "text": "High-performance AI model 'Muse Glimmer 1.5' released free of charge, outperforming comparable models in the 30B class."
+                }
+              ]
+            },
+            {
+              "text": "Es una única fuente, y no da número de parámetros, licencia, lugar de descarga ni cifras de benchmarks.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El 19 de diciembre de 2026, llama.cpp publica la versión b13489 con el proyector muse-glimmer-1.5 para visión y vídeo y su conversor GGUF.",
+          "no responde a la pregunta — Los binarios Vulkan de esa versión cubren Ubuntu y Windows en x64 y arm64."
+        ]
+      },
+      "durations": {
+        "analyse": 76.7,
+        "bodies": 2.7,
+        "contrast": 0.3,
+        "gather": 1.1,
+        "narrate": 23.1,
+        "redteam": 17.1,
+        "triage": 4.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T3",
+      "pool": 27,
+      "picked": [
+        {
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "outlet": "Hugging Face blog",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+          "letter": "B"
+        },
+        {
+          "title": "b13583",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Drafters DFlash2 multiplican por 3,4 a 4,5 la velocidad de LFM3 en 4 bits",
+        "bluf": "Drafters DFlash2 de 338,8M dan a LFM3-1.7B en 4 bits 1.353 tokens/s en M5 Max (antes 400) y 178 en Galaxy S26 Ultra (antes 40). llama.cpp corrige el conteo doble de páginas especulativas en Apple.",
+        "facts": [
+          {
+            "text": "Liquid AI informa de los drafters especulativos LFM3-1.7B-DFlash2 y LFM3-VL-2B-DFlash2, de 338,8M de parámetros, 15 tokens por pasada, sobre objetivos en 4 bits. En Apple M5 Max, LFM3-1.7B pasa de 400 a 1.353 tokens por segundo (3,4x); en Galaxy S26 Ultra, de 40 a 178 (4,5x).",
+            "quote": "With a tree of 15, LFM3-1.7B generates 1,353 tokens per second, 3.4x the 400 tokens per second without a drafter. […] With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "llama.cpp corrige en macOS e iOS que vm_statistics64.free_count ya incluye vm_statistics64.speculative_count: sumar ambos sobrestima la memoria disponible y retrasa el umbral de E/S directa de 1,2x. La corrección resta speculative_count de free_count (PR #34961).",
+            "quote": "On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count […] Summing both overestimates available memory and delays the 1.2x direct I/O threshold.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Drafters de 0,3B sobre objetivos en 4 bits repetirán ganancias de 3x o más en hardware de consumo, y el multiplicador crecerá cuanto menor sea el ancho de banda del dispositivo, sin reentrenar el drafter por variante de cuantización.",
+        "term": "probable",
+        "assumption": "El objetivo en 4 bits sigue cerca del modelo BF16, como el Q4_0 público y el formato de 4 bits para la NPU de Snapdragon, y un mismo drafter cubre las dos variantes."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El salto mayor en el móvil podría explicarse por el árbol más grande verificado (34 nodos frente a 15), por el distinto formato de cuantización de la NPU y por el propio motor de inferencia del fabricante, y no por el ancho de banda; además las cifras son autorreportadas y podrían no replicarse en otros runtimes como llama.cpp.",
+        "missing": "Falta el pasaje del blog con las cifras del Galaxy S26 Ultra (40→178) y qué modelo las alcanza, un benchmark independiente y más puntos de ancho de banda para sostener la tendencia."
+      },
+      "story": {
+        "title": "Liquid AI mide 3,4x y 4,5x más tokens por segundo en Apple y Samsung",
+        "paragraphs": [
+          [
+            {
+              "text": "Liquid AI mide la velocidad con su propio motor de inferencia, con objetivos en 4 bits.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Hugging Face blog",
+                  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+                  "text": "We measure speed with our own inference engine, released for Apple silicon as lfm3-metal , at batch size 1 with 4-bit targets"
+                }
+              ]
+            },
+            {
+              "text": "Liquid AI informa de que LFM3-1.7B pasa de 400 a 1.353 tokens por segundo en un Apple M5 Max, 3,4 veces más.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Hugging Face blog",
+                  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+                  "text": "Apple M5 Max. With a tree of 15, LFM3-1.7B generates 1,353 tokens per second, 3.4x the 400 tokens per second without a drafter."
+                }
+              ]
+            },
+            {
+              "text": "En un Samsung Galaxy S26 Ultra, LFM3-1.7B pasa de 40 a 178 tokens por segundo, 4,5 veces más.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Hugging Face blog",
+                  "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+                  "text": "Samsung Galaxy S26 Ultra. With a tree of 34, LFM3-1.7B generates 178 tokens per second, 4.5x the 40 tokens per second without a drafter."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que los drafters de 0,3B sobre objetivos en 4 bits repitan ganancias de 3x o más en hardware de consumo, antes del 31 de diciembre de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el objetivo en 4 bits sigue cerca del modelo BF16 y que un mismo drafter cubre ambas variantes.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Dice si la velocidad en local se compra con drafters pequeños y verificación de árboles en vez de cambiar de modelo.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Los nombres concretos LFM3-1.7B-DFlash2 y LFM3-VL-2B-DFlash2; la cita solo dice «LFM3-DFlash2 drafter family». — Liquid AI publica los drafters LFM3-1.7B-DFlash2 y LFM3-VL-2B-DFlash2, de 338,8M de parámetros, que proponen 15 tokens por pasada."
+        ]
+      },
+      "durations": {
+        "analyse": 186.5,
+        "bodies": 0.4,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 31.9,
+        "redteam": 83.1,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 27,
+      "picked": [
+        {
+          "title": "Quoting Artificial Analysis",
+          "outlet": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+          "letter": "B"
+        },
+        {
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+          "letter": "C"
+        },
+        {
+          "title": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
+          "outlet": "Phoronix",
+          "url": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Anthropic pone Claude Opus 5.6 primero en el Intelligence Index con 65 puntos",
+        "bluf": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6. Artificial Analysis lo pone primero con 65 puntos y al 10 % del coste por tarea de Fable 5.2. FastFlowLM pasa a licencia MIT.",
+        "facts": [
+          {
+            "text": "Anthropic lanzó Claude Opus 5.6 y Claude Sonnet 5.6; según Artificial Analysis, Opus 5.6 encabeza el Intelligence Index con 65 puntos en el ajuste max, 3 puntos por encima del anterior líder Fable 5.2 y 10 sobre Opus 5.5.",
+            "quote": "Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "The Decoder cita a Artificial Analysis: Claude Opus 5.6 en ajuste xhigh iguala a Fable 5.2 en max con el 10 % del coste por tarea (3,35 frente a 32,63 dólares), lidera Terminal-Bench 4.1 con 73 % y baja la tasa de alucinación de AA-Omniscience del 50 % de Opus 5.5 al 31 %; cae de 1.789 a 1.758 Elo en AA-Briefcase.",
+            "quote": "Opus 5.6 leads in three of the index's nine individual tests, scoring 73 percent on Terminal-Bench 4.1 […] On \"xhigh,\" Opus 5.6 matches Fable 5.2 on \"max\" at about 10 percent of the cost ($3.35 versus $32.63).",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Phoronix informa el 21 de diciembre de 2026 de que FastFlowLM 1.0.17, incluido en ROCm desde antes de este año para ejecutar modelos de lenguaje en las NPU de Ryzen AI, pasa a estar íntegramente licenciado bajo MIT. La fuente no da benchmarks.",
+            "quote": "AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Los cerrados fijan la referencia pública y la distancia con los abiertos se mide por coste por tarea, no solo por puntuación: Anthropic iguala el nivel de Fable 5.2 al 10 % del coste. Ningún modelo de pesos abiertos encabezará el Intelligence Index de Artificial Analysis antes del 31 de marzo de 2027.",
+        "term": "probable",
+        "assumption": "Artificial Analysis mantiene el Intelligence Index con modelos de pesos abiertos y no publica en esa ventana una puntuación abierta por encima de 65."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "The Decoder",
+          "stance": "confirma",
+          "quote": "Claude Opus 5.6 took first place in the Artificial Analysis Intelligence Index (v5.1), scoring 65 points at its highest effort setting, \"max.\" Claude Fable 5.2 came in second with 62 points"
+        },
+        {
+          "fact": 2,
+          "outlet": "Simon Willison",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 2 atribuye a The Decoder cifras que no figuran en el texto citado (3,35 frente a 32,63 dólares, Terminal-Bench 4.1 al 73 %, alucinación del 50 % al 31 %, Elo 1.789 a 1.758) y el ajuste 'xhigh', que la fuente no especifica; solo dice 'alrededor del 10 % del coste por tarea'.",
+        "verdict": "mantener",
+        "alternative": "El propio juicio sugiere que los abiertos están cerca en puntuación y se separan por coste; si así fuera, un modelo de pesos abiertos podría alcanzar o superar los 65 puntos antes de marzo de 2027, o el índice puede simplemente no incluirlos.",
+        "missing": "Faltan las puntuaciones de modelos de pesos abiertos en el Intelligence Index de Artificial Analysis y una fuente directa del propio Artificial Analysis sobre el ranking."
+      },
+      "story": {
+        "title": "Claude Opus 5.6 encabeza el Intelligence Index de Artificial Analysis con 65 puntos",
+        "paragraphs": [
+          [
+            {
+              "text": "Simon Willison informa de que Anthropic ha lanzado Claude Opus 5.6 y Sonnet 5.6, y Opus 5.6 encabeza el Intelligence Index de Artificial Analysis.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Simon Willison",
+                  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+                  "text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index"
+                }
+              ]
+            },
+            {
+              "text": "The Decoder informa de que Opus 5.6 obtiene 65 puntos en su ajuste máximo, y Fable 5.2 queda segundo con 62.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+                  "text": "Claude Opus 5.6 took first place in the Artificial Analysis Intelligence Index (v5.1), scoring 65 points at its highest effort setting"
+                },
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+                  "text": "Claude Fable 5.2 came in second with 62 points"
+                }
+              ]
+            },
+            {
+              "text": "Simon Willison cita a Artificial Analysis: Opus 5.6 supera en 3 puntos a Fable 5.2 y en 10 a Opus 5.5.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Simon Willison",
+                  "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+                  "text": "up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que ningún modelo de pesos abiertos encabece el Intelligence Index de Artificial Analysis antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Artificial Analysis mantiene el índice con modelos de pesos abiertos y no publica en esa ventana una puntuación abierta por encima de 65.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Ninguna de las fuentes da la puntuación de un modelo de pesos abiertos, así que la distancia con los abiertos no se mide aquí.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El coste por tarea de Opus 5.6 es menos de la mitad que el de Fable 5.2, según Simon Willison."
+        ]
+      },
+      "durations": {
+        "analyse": 88.1,
+        "bodies": 4,
+        "contrast": 83.9,
+        "gather": 0.1,
+        "narrate": 29.6,
+        "redteam": 86.8,
+        "triage": 1.9
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 67,
+      "picked": [
+        {
+          "title": "El hólding público Avançsa entra en el capital de Qilimanjaro",
+          "outlet": "Expansión",
+          "url": "https://www.expansion.com/catalunya/2026/12/21/holding-publico-avancsa-entra-capital-qilimanjaro.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Comunidad de Madrid amplía el asesoramiento gratuito a emprendedores, autónomos y pymes",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/madrid-amplia-el-asesoramiento-gratuito-a-emprendedores/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "El Consejo de Gobierno de Madrid autoriza 1,2 millones en asesoramiento a emprendedores",
+        "bluf": "No hay rondas, adquisiciones ni cierres de startups de Madrid informados. La Comunidad de Madrid autorizó 1,2 millones en 2027-2028 para asesoramiento. Avançsa entró en la capital de la catalana Qilimanjaro con 4,5 millones.",
+        "facts": [
+          {
+            "text": "El 21 de diciembre de 2026 Expansión informa de que Avançsa, el hólding público de la Generalitat, entra en el capital de Qilimanjaro Quantum Tech, startup catalana de computación cuántica dirigida por Marta P. Estarellas, con la capitalización de un préstamo participativo de 4,5 millones de euros.",
+            "quote": "La compañía capitaliza un préstamo participativo de 4,5 millones de euros y se convierte en accionista de la empresa emergente especializsada [sic] en computación cuántica.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 21 de diciembre de 2026 El Referente informa de que el Consejo de Gobierno de la Comunidad de Madrid autorizó un contrato, de 18 meses prorrogables, para ampliar el asesoramiento y la mentoría gratuita a emprendedores, autónomos y pymes. Destinará más de 1,2 millones de euros en 2027 y 2028, con fondos del Servicio Público de Empleo Estatal.",
+            "quote": "La Comunidad de Madrid destinará más de 1,2 millones de euros en 2027 y 2028 a ampliar el servicio gratuito de asesoramiento y mentoría para emprendedores […] con un equipo que pasará de cinco a diez asesores.",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El capital público entrará en startups por participadas directas, como Avançsa en Qilimanjaro; la Comunidad de Madrid seguirá en 2027 sosteniendo emprendedores con los 1,2 millones de asesoramiento autorizados y sin ronda propia declarada antes del 30 de junio de 2027.",
+        "term": "tan probable como no",
+        "assumption": "Que el contrato autorizado por el Consejo de Gobierno se licita y ejecuta en 2027 y 2028, y que la Comunidad de Madrid no activa ningún instrumento de capital para startups.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 21 de diciembre de 2026 no hay fuentes de rondas, adquisiciones o cierres de startups de Madrid. La Comunidad de Madrid autorizó 1,2 millones para asesoramiento y mentoría en 2027-2028. La única entrada de capital es la catalana Qilimanjaro, con 4,5 millones de Avançsa."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "Movistar Arena",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen cuenta como hecho consumado que Avançsa \"entró\" en Qilimanjaro \"con 4,5 millones\", cuando la fuente dice que el Govern solo \"tiene previsto autorizar\" la entrada y que esos 4,5 M son la capitalización de un préstamo participativo ya concedido",
+        "verdict": "mantener",
+        "alternative": "También cabe que la Comunidad de Madrid acabe activando algún instrumento de capital o que el contrato se licite o ejecute fuera de 2027, y que Avançsa repita participación sin que ello signifique una línea general del capital público.",
+        "missing": "Falta confirmación oficial de la autorización del Govern a la entrada de Avançsa y fuente oficial (BOCM/Consejería) o adicional sobre políticas de capital público de Madrid."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna fuente informa de rondas, adquisiciones ni cierres de startups de Madrid: S1 trata de una startup catalana, S2 de un contrato de asesoramiento y S4 declara no tener esos datos."
+      },
+      "durations": {
+        "analyse": 165.3,
+        "bodies": 0.4,
+        "contrast": 3.7,
+        "gather": 0.1,
+        "narrate": 3.9,
+        "redteam": 114.3,
+        "triage": 2.8
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S2",
+      "pool": 67,
+      "picked": [
+        {
+          "title": "European tech policy in 2027: What to expect",
+          "outlet": "Sifted",
+          "url": "https://sifted.eu/articles/european-tech-policy-2027/",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Sifted mira a la política tecnológica europea de 2027 sin datos de ayudas españolas",
+        "bluf": "Sifted, 21 de diciembre de 2026, presenta qué esperar de la política tecnológica europea en 2027. No informa de ayudas de ENISA, CDTI o Neotec, ni de cambios en la Ley de Startups o en el régimen de visados.",
+        "facts": [
+          {
+            "text": "Qué esperar de la política tecnológica europea en 2027 (Sifted, 21 de diciembre de 2026). La fuente no informa de ayudas o programas públicos para startups en España —ENISA, CDTI, Neotec, Comunidad o Ayuntamiento de Madrid— ni de cambios en la Ley de Startups o el régimen de visados.",
+            "quote": "European tech policy in 2027: What to expect",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ],
+        "answer": {
+          "state": "sin-respuesta",
+          "text": "Nada en la ventana."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El artículo es una prospectiva de alcance europeo y no cubre por diseño las políticas nacionales: su silencio sobre España refleja ese ámbito, no una carencia de datos ni una omisión de Sifted.",
+        "missing": "Falta el cuerpo completo del artículo de Sifted y alguna fuente (española o europea) que sí trate las ayudas citadas, para contrastar el vacío."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "La única fuente sobre el periodo, Sifted (S1), no informa de ayudas o programas públicos nuevos para startups ni de cambios en la Ley de Startups o el régimen de visados, y las demás fuentes tratan otros asuntos."
+      },
+      "durations": {
+        "analyse": 30,
+        "bodies": 3,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 4.3,
+        "redteam": 73.7,
+        "triage": 1.5
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 30,
+      "picked": [
+        {
+          "title": "El libérrimo y audaz Carlos Franco: de los dioses de la Casa de la Panadería a los paisajes oníricos que desbordan 60 años de creación",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11VzZyVFgwQUJPa29INTlWWlBqTGtyenBQNlZodjBBZy1ISWxpWFdtOUVsejBhRDhVTjYxZEFsNVhKVDRPLTlqQ1Iza0VNQ0g2SEtFZTlQRC1Gajd2LUFUeTJHVUp1azJhRVROMk1IeUtaN3FNYnh3cURn0gF6QVVfeXFMTmFfSklCSVI0Qld6SnZVYmJqV0x1NjI0NmlGZ1VHUzhuMzlrNy1aeGlHQkEwLU92WGh5aHBtUTgtYS1qMk5PdlJ0U0l0Y2p6MlVPSUFFQ1dWQWpfb3hMZzQ3WVI4Z0xUdGdjU0cwYW9qUE4tUVdPTmI2OEE?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "La exposición 'Fragmentos', dentro de Actual 2027, recoge la \"deriva\" de 25 años de trabajo del colectivo 'Boa Mistura'",
+          "outlet": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeElxRVpiLXhBU3ppTlhfUjE5RFJYWU0xcjlTSnM3aklXd2pqbkRaTU8xb3NwcGZ2WnVYajhMOG1nck1jR19Xcm1vVk05ZE9kOEg0UERJSWd1MmdXWUNGNlA5bDRqMEUwd1BoSm1mQVZvWmxrQ3d1TmdVcmpoNl85N3NVOFpfQmZtWElxU2JCSGZmS25rbTZQdGlJVEwzOF9zb0swNUdpczczNEFzS080NThCM0YtaFZDODdzZ0tXZUxkUlk1YzZFeGxweDlveHl0bWhxRDlGWmNrZTk2V21ROWxTamo3T1BuaDh4Nw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Twisted Teens pasarán por Barcelona, Donostia y Madrid",
+          "outlet": "Mondo Sonoro",
+          "url": "https://www.mondosonoro.com/noticias-actualidad-musical/twisted-teens/",
+          "letter": "C"
+        },
+        {
+          "title": "Declive suma nuevas fechas de presentación de “El final de Occidente”",
+          "outlet": "Mondo Sonoro",
+          "url": "https://www.mondosonoro.com/noticias-actualidad-musical/declive/",
+          "letter": "C"
+        },
+        {
+          "title": "Trentemøller presentará su nuevo disco en Barcelona y Madrid",
+          "outlet": "Mondo Sonoro",
+          "url": "https://www.mondosonoro.com/noticias-actualidad-musical/trentemoller-presentara-su-nuevo-disco-en-barcelona-y-madrid/",
+          "letter": "C"
+        },
+        {
+          "title": "Conde Duque expone la Eva moderna de Enrique Ochoa hasta el 4 de abril",
+          "outlet": "Madrid Actual",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGFiUEliVFNxUnJ1SS1JdzdoMmFIcHlvbkV1ay1MUWIzNEUtX0hwNEZhU0NsMDZKS2RDWGpFRnhrQUtYOFBha2NPcHBRcE9iWlJ6d3k4N2FFZkpNeXNDMU0wOGNmSFZVSGh1VUZ5QTBxM3BVV1dfWU9jWldKRk03RDNySUJpbVhZWDRDQnZ6bnJLZkZ4VVdpSmZUMkk0bmpuTWRkMDEybnNacDJJMkFJ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "3 planes para elegir, hasta el 4 ene 2027",
+        "facts": [
+          {
+            "text": "«Orlando, en el ciclo Invierno en las Ciudades / Siempre Clásicos (Cineteca)» en Cineteca Madrid (La Rioja 2, Arganzuela) (Arganzuela), el 22 dic 2026, precio no indicado: Proyección de 'Orlando' (94'), película de.autor del programa de Cineteca Madrid.",
+            "quote": "[Orlando](https://www.cinetecamadrid.com/programacion/orlando-0) (94') Diciembre : Mar-22 (20:00)",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Teatro de Autómatas en la Plaza Matadero (Madrid Navidad de Encuentro)» en Plaza Matadero, Plaza de Legazpi 8 (Legazpi) (Legazpi), del 22 dic 2026 al 4 ene 2027, gratis: Barraca de feria mecánica de los años 40 con diez escenarios de autómatas y orquesta automática.",
+            "quote": "Navidad 2026-27: del 19 de diciembre al 4 de enero",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«El amor de Swann, en el ciclo Siempre Clásicos (Cineteca)» en Cineteca Madrid (La Rioja 2, Arganzuela) (Arganzuela), el 26 dic 2026, precio no indicado: Sesión de 'El amor de Swann' (106') dentro del ciclo Siempre Clásicos.",
+            "quote": "[El amor de Swann](https://www.cinetecamadrid.com/programacion/el-amor-de-swann) (106') Diciembre : Sáb-26 (20:00)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 79.3,
+        "triage": 2.1
+      }
+    }
+  ]
+}

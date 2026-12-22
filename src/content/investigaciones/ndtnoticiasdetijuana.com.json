@@ -1,0 +1,39 @@
+{
+  "domain": "ndtnoticiasdetijuana.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 1 de febrero de 2025, lo cual es extremadamente reciente (E1). El propio medio declara pertenecer a Grupo Editorial Noticias de Tijuana S.A. de C.V. y se define como «Periodismo y Comunicación Digital │ Marketing» (E2), lo que mezcla actividad periodística con marketing. No hay página legal accesible ni prueba externa (Wikipedia, Wikidata) que respalde su existencia como medio. Los verificadores no tienen resultados sobre este medio (E3), pero la ausencia de resultados en verificadores no prueba fiabilidad. Sin ninguna prueba externa que corrobore la identidad del medio, sumado al registro tan reciente y la descripción ambigua entre periodismo y marketing, no se puede aprobar; se envía a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ndtnoticiasdetijuana.com",
+      "own": false,
+      "text": "Dominio registrado el 2025-02-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ndtnoticiasdetijuana.com/",
+      "own": true,
+      "text": "título: Noticias de Tijuana - Noticias de Baja California; og:site_name: NDT Noticias de Tijuana; descripción: Noticias de Tijuana y Baja California. Periodismo y Comunicación Digital │ Marketing. Propiedad de Grupo Editorial Noticias de Tijuana S.A. de C. V."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ndtnoticiasdetijuana.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Julieta Ramírez, apuntalada con el 39% de los votantes"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

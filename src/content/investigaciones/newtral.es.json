@@ -1,0 +1,53 @@
+{
+  "domain": "newtral.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "E2 identifica al titular de la empresa (Newtral Media Audiovisual S.L.U.) con domicilio social, CIF y registro mercantil en Madrid. E3 confirma en Wikipedia que Newtral es un medio español de verificación de hechos, miembro de la International Fact-Checking Network. E4 en Wikidata lo describe como organización de verificación de datos con web oficial en newtral.es desde 2018. Como Newtral es a la vez verificador reconocido, sus propios artículos sobre bulos no son verificaciones externas, pero las pruebas externas (Wikipedia, Wikidata) respaldan suficientemente su identidad y labor. Se trata de una fuente primaria fiable para información sobre sí misma y de referencia para fact-checking general.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.newtral.es/",
+      "own": true,
+      "text": "título: Newtral | Periodismo, fact-checking, tecnología y datos; og:site_name: Newtral; descripción: Periodismo, fact-checking, tecnología y datos"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.newtral.es/aviso-legal-y-politica-de-privacidad/",
+      "own": true,
+      "text": "Buscar Verificación Fact-checks Fakes Nos preguntáis por... PactoCheck Metodología y Transparencia Política de rectificación Equipo de Verificación Transparentia Artículos Buscador de Sueldos Qué es y cómo funciona el buscador Parlamentia Artículos Buscador de Leyes Qué es y cómo funciona ProgramIA Explora Data Ciencia Dinero Público Política Internacional Cambio Climático Derechos Economía Igualdad Energía Deporte Femenino Firmas Desinfodemia Plata o Plomo Órbita Femme Fact-Fiction Algoritma Solo en América Contenido Implícito Detrás de la Red Sobre nosotros ¿Qué es Newtral.es? Proyectos de Innovación y Tecnología Interesa Negociaciones PP-Vox Remigración Calendario investidura Injerencia extranjera Bulos Aviso legal El acceso, navegación y utilización del Sitio Web www.newtral.es (en ade…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Newtral",
+      "own": false,
+      "text": "Newtral. medio de verificación de España. Newtral es un medio de comunicación español constituido como empresa dedicada a la comprobación de hechos y producción de programas de televisión. Su finalidad como verificadora es informar a los ciudadanos y verificar bulos que circulan por las redes sociales, especialmente en Twitter, TikTok, Instagram y Facebook y plataformas como YouTube. Es miembro de la International Fact-Checking Network. Como productora es partícipe de la producción de varios programas de La Sexta, así como productora de Nevenka (Netflix) y Un Sueño Real (HBO)."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q107551735",
+      "own": false,
+      "text": "Newtral: medio de verificación de España. Es: medio de comunicación de masas, organización de verificación de datos, sitio web. País: España. Desde: 2018. Web oficial: https://www.newtral.es/ (el dominio newtral.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22newtral.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Unas elecciones generales y más de 30 bulos: las desinformaciones difundidas sobre los comicios del 29N - LaSexta (LaSexta) | Este comunicado de Interpol que alerta sobre la comisión de delitos relacionados con la pornografía es falso - Mala Espina (Mala Espina)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los españoles dicen encontrarse con menos bulos que hace un año, pero les cuesta más identificarlos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

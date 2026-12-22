@@ -1,0 +1,18 @@
+domain: diariodesanse.com
+name: 'Diario de Sanse'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'El aviso legal menciona jurisdicción en Burgos sin identificar propietario ni empresa editora.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariodesanse.com' }
+  - { label: 'Página principal', url: 'https://www.diariodesanse.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariodesanse.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodesanse.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

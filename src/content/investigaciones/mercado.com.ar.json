@@ -1,0 +1,39 @@
+{
+  "domain": "mercado.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una revista corporativa argentina fundada en 1969 (E2), lo cual sugiere trayectoria. Sin embargo, no se ha podido verificar su existencia ni reputación mediante fuentes externas independientes como Wikipedia, Wikidata o verificadores de datos (E3). La página legal no está disponible, por lo que no se puede confirmar la identidad del propietario ni del equipo editorial. El registro RDAP es de 2014 (E1), lo que no coincide exactamente con la fecha de fundación declarada de 1969, aunque podría tratarse de un dominio posterior al medio impreso. Sin pruebas externas que confirmen su fiabilidad editorial y sin posibilidad de verificar propietario, no se puede aprobar; tampoco hay indicios claros de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mercado.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2014-10-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mercado.com.ar/",
+      "own": true,
+      "text": "título: Revista Mercado; og:site_name: Revista Mercado; descripción: Medio multiplataforma fundado en 1969, que aborda en profundidad las temáticas más relevantes del mundo corporativo."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mercado.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mirziyoyev llevó al G20 en Miami una agenda para potencias medias emergentes"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

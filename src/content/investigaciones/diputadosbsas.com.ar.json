@@ -1,0 +1,32 @@
+{
+  "domain": "diputadosbsas.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2016 (E1), pero no hay ninguna prueba externa que confirme la identidad del medio: la home page devuelve HTTP 403, impidiendo verificar propietario, redacción ni línea editorial. No aparece en verificadores (E2), lo cual no aporta fiabilidad positiva. El titular de E3 sugiere contenido político-electoral sobre Buenos Aires, pero sin contexto ni autoría verificable. Sin posibilidad de confirmar si es un sitio oficial de diputados, un portal de noticias o una granja de contenido SEO, y con las reglas que exigen al menos una prueba externa para aprobar, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diputadosbsas.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2016-03-01."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diputadosbsas.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta PBA: el PJ es el espacio de mayor intención de voto"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

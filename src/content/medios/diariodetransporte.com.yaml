@@ -1,0 +1,19 @@
+domain: diariodetransporte.com
+name: 'Diario de Transporte'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Ediciones Hifra, S.L.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Propietario identificado en aviso legal: Ediciones Hifra, S.L., con datos societarios completos.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariodetransporte.com' }
+  - { label: 'Página principal', url: 'https://www.diariodetransporte.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.diariodetransporte.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodetransporte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

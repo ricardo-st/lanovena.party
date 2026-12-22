@@ -1,0 +1,16 @@
+domain: lamarea.com
+name: 'La Marea'
+status: revisar
+kind: digital
+language: es
+orientation: izq
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio.'
+  - 'Sin resultados en verificadores; esto no aporta fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lamarea.com' }
+  - { label: 'Página principal', url: 'https://www.lamarea.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lamarea.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

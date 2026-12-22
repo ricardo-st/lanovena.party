@@ -1,0 +1,51 @@
+{
+  "domain": "poresto.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia en español (E4) describe Por Esto! como un periódico mexicano, uno de los de mayor circulación en la península de Yucatán, fundado en 1991. La propia web (E2, E3) confirma que es un medio de noticias con redacción identificable ('Por Redacción Por Esto!'). No hay resultados negativos en verificadores (E5), aunque su ausencia tampoco prueba fiabilidad. El dominio tiene registro desde 2001 (E1). Según las reglas, si Wikipedia o Wikidata describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. Falta confirmar propietario externo, pero la condición de Wikipedia como diario es suficiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/poresto.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-01-31."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.poresto.com:443/",
+      "own": true,
+      "text": "título: PorEsto! | Últimas noticias de la península de Yucatán en México; og:site_name: Por Esto!; descripción: Noticias de última hora sobre la actualidad en la península de Yucatán, así como del resto de México y del mundo: sucesos, política, economía, deportes, cultura, sociedad, entretenimiento, diversidad, opinión, turismo, celebrities, ocio, televisión"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.poresto.com:443/entretenimiento/2026/12/19/angela-aguilar-christian-nodal-lanzan-nuevo-video-cuenta-nosotros.html",
+      "own": true,
+      "text": "Yucatán Sucesos Mérida Quintana Roo Sucesos Cancún Isla Mujeres Riviera Maya Chetumal Campeche Sucesos Ciudad del Carmen México Sucesos Tren Maya Entretenimiento Celebrities Televisión Virales Ocio Horóscopo Deportes Opinión Internacional Última Hora El Tiempo Turismo Gastronomía Viajes Turismo México A Dónde Ir Cultura Videos Fotos Temas Lo más leído Lo más leído de 2024 Lo más leído de 2023 Ediciones Impresas Campeche Cancún Chetumal Mérida Síguenos Yucatán Quintana Roo Campeche México Entretenimiento Deportes Opinión Última hora Quintana Roo Rescatan a personas atrapadas de elevador de Plaza La Isla 2 en la Zona Hotelera de Cancún Entretenimiento Ángela Aguilar y Christian Nodal lanzan nuevo video desde su cuenta: \"Lo de Nosotros\" La pareja de cantantes ha sorprendido a sus fans con una…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Por_Esto!",
+      "own": false,
+      "text": "Por Esto!. periódico mexicano. Por Esto! es uno de los periódicos de mayor circulación en la península de Yucatán en México. Fundado por Mario Renato Menéndez Rodríguez el 21 de marzo de 1991. Sus oficinas se encuentran en las ciudades de Mérida y Cancún. Cubre con información los estados de Yucatán, Campeche y Quintana Roo."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22poresto.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ordena juez federal que FGR atraiga investigación contra funcionarios y exfuncionarios del Ayuntamiento de Campeche | Ordena juez federal que FGR atraiga investigación contra funcionarios y exfuncionarios del Ayuntamiento de Campeche"
+    }
+  ],
+  "failures": []
+}

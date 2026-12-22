@@ -1,0 +1,19 @@
+domain: tribunaleon.com
+name: 'Tribuna León'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado en aviso legal: Tribuna Grupo Contenidos Digitales, S.L.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata que confirmen fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tribunaleon.com' }
+  - { label: 'Página principal', url: 'https://www.tribunaleon.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tribunaleon.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tribunaleon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

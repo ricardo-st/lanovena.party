@@ -1,0 +1,58 @@
+{
+  "domain": "mediapart.fr",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican Mediapart como un diario digital francés de información e investigación fundado en 2008 por Edwy Plenel, ex redactor jefe de Le Monde. La web oficial confirma una estructura editorial clara con directora de publicación, directora general y equipo de dirección editorial identificado (E3). El modelo de negocio es de suscripción sin publicidad ni subvenciones (E2), lo que refuerza su independencia financiera. No hay señalamientos de verificadores ni de granjas de contenido; la única referencia externa adicional (E6) trata sobre un conflicto legal con el medio, no sobre falsedades. Cumple los criterios de aprobación por estar descrito como periódico/diario digital en fuentes externas con dominio coincidente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mediapart.fr",
+      "own": false,
+      "text": "Dominio registrado el 2007-09-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.mediapart.fr/",
+      "own": true,
+      "text": "título: Mediapart - Actualité, enquêtes et dossiers d’investigation en toute indépendance !; og:site_name: Mediapart; descripción: Mediapart est un journal d’information numérique, participatif et indépendant, sans publicité ni subvention, et qui ne vit que du soutien de ses lecteurs et lectrices."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.mediapart.fr/mentions-legales",
+      "own": true,
+      "text": "Contenu principal Recherche Pied de page Mediapart Nous contacter Se connecter S’abonner Rechercher Menu Menu Rechercher À la Une Vidéos Rubriques Enquêtes Dossiers Séries Podcasts International Écologie Économie et social France Politique Culture et idées Le Club Présidentielle 2027 David Lisnard Mouvement social Le Club de Mediapart Participez au débat Mediapart Fermer S’abonner au journal Se connecter À la Une Dernière édition Vidéos Enquêtes Dossiers Séries Rubriques International Écologie Économie et social France Politique Culture et idées Fil d’actualité Multimédia Podcasts Portfolios Panoramiques Vidéos Documentaires Le Club de Mediapart Participez au débat À la Une du Club Depuis 48h Les blogs Les éditions L’agenda La charte Participer Rechercher Newsletters Découvrez notre offre…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mediapart",
+      "own": false,
+      "text": "Mediapart. diario digital francés. Mediapart es un diario digital francés de información, investigación y opinión creado en 2008 por Edwy Plenel, ex redactor jefe de Le Monde, en francés, con secciones en inglés y en español."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q619342",
+      "own": false,
+      "text": "Mediapart: diario digital francés. Es: periódico en línea. País: Francia. Desde: 2007. Web oficial: https://www.mediapart.fr/en/english (el dominio mediapart.fr)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mediapart.fr%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sarkozy planea denunciar a la web que reveló sus lazos con Gadafi - El Progreso de Lugo (El Progreso de Lugo)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La cumbre China-Estados Unidos-Rusia coloca a Europa al mismo tiempo en el centro y fuera de juego"
+    }
+  ],
+  "failures": []
+}

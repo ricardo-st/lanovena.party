@@ -1,0 +1,51 @@
+{
+  "domain": "metropolitano.gal",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a Hansei Media, S.L. como propietaria con CIF y datos registrales del Registro Mercantil de Pontevedra, lo que da trazabilidad corporativa. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores). La búsqueda en Wikipedia (E4) solo devuelve una página de desambiguación sin relación con este medio digital. No hay resultados en verificadores (E5), pero su ausencia tampoco avala la fiabilidad. El contenido se describe como nativo digital local de Vigo (E2), con titulares de agenda y sucesos locales (E6). Al no existir confirmación externa de su condición editorial ni respaldo independiente, no puede aprobarse; se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/metropolitano.gal",
+      "own": false,
+      "text": "Dominio registrado el 2017-05-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://metropolitano.gal/",
+      "own": true,
+      "text": "título: Metropolitano.gal - el digital de Vigo y su área; og:site_name: Metropolitano; descripción: Noticias de Vigo y su área metropolitana. El nativo digital líder de Vigo: información cultural, deportiva, de ocio, planes..."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://metropolitano.gal/aviso-legal/",
+      "own": true,
+      "text": "Proyecto cabañas Vigo El tiempo Nochebuena Precampanadas Cíes Tardeo O Porriño Tardebuena Vigo Planes Navidad Roscón único Vigo Aniversario taberna Mercadillo Vigo Agenda Qué hacer Enfoque Celta Fogones Planes No hemos encontrado nada con ese término de búsqueda Ver todos los resultados Agenda Qué hacer Enfoque Celta Fogones Planes No hemos encontrado nada con ese término de búsqueda Ver todos los resultados PORTADA Aviso Legal Aviso Legal Compartir en Facebook Compartir en X Compartir en Whatsapp 1. Datos identificativos De acuerdo con lo dispuesto en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI), ponemos en su conocimiento que: La empresa propietaria de este periódico digital y, por tanto, del dominio “met…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Metropolitano",
+      "own": false,
+      "text": "Metropolitano. documento de desambiguación de Wikimedia. Metropolitano puede referirse aladjetivo que designa lo perteneciente o relativo a una metrópoli, entendida tanto como ciudad de gran tamaño como la nación respecto de sus colonias. a un Ferrocarril metropolitano, sistema de transporte masivo de personas en ciudades de cierto tamaño; a Metropolitano, antigua denominación de la estación de Vicente Aleixandre del metro de Madrid (España); a Metropolitano, un antiguo consorcio ferroviario de Argentina; a Metropolitano, sistema de transporte urbano masivo de Lima (Perú); al Metropolitano de Tenerife, empresa de transportes de la isla de Tenerife (España); al Sistema de Transporte Metropolitano de Montevideo (Uruguay); al Stadium Metropolitano, antiguo estadio de fútbol del Club Atlético…"
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22metropolitano.gal%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Rueda califica de \"urgente\" el rescate de la AP-9 tras las irregularidades detectadas por la Comisión Europea"
+    }
+  ],
+  "failures": []
+}

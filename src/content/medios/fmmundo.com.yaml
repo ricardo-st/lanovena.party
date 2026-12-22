@@ -1,0 +1,15 @@
+domain: fmmundo.com
+name: 'FM Mundo'
+status: revisar
+kind: radio
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme el medio; solo autodescripción y RDAP.'
+  - 'No se pudo verificar la página legal ni consultar verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/fmmundo.com' }
+  - { label: 'Página principal', url: 'https://fmmundo.com/' }
+vettedAt: 2026-12-22
+vettedBy: modelo

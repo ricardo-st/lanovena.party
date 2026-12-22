@@ -1,0 +1,20 @@
+domain: interempresas.net
+name: 'Interempresas'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Grupo Interempresas (Interempresas Media)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como grupo editorial español pero lo tipifica como ''empresa'', no como medio de comunicación clásico.'
+  - 'La propia web lo presenta como portal B2B con noticias sectoriales y el titular capturado es de contenido técnico-normativo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/interempresas.net' }
+  - { label: 'Página principal', url: 'https://www.interempresas.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.interempresas.net/PrimeraPagina/AvisoLegal.asp' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q137300758' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22interempresas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

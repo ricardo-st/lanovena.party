@@ -1,0 +1,58 @@
+{
+  "domain": "pulzo.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) identifica a Pulzo como medio de comunicación fundado en 2014 por Luis Fernando Santos y Guillermo Franco, perteneciente al grupo Santo Domingo, y miembro de la AMI. Wikidata (E5) lo describe como periódico en línea colombiano con web oficial en pulzo.com. Los verificadores no muestran señalamientos (E6). El aviso legal del propio medio (E3) confirma su actividad editorial y publicitaria en Colombia. La combinación de Wikipedia y Wikidata como pruebas externas, junto con la ausencia de problemas señalados por verificadores, sostiene la aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pulzo.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-11-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.pulzo.com/",
+      "own": true,
+      "text": "título: Noticias en Español 24 horas - Pulzo; og:site_name: PULZO; descripción: Noticias de Colombia y el Mundo 24 horas: nación, entretenimiento, economía, mundo, deportes, vivir bien, tecnología, video, opinión - Pulzo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.pulzo.com/paute-con-nosotros",
+      "own": true,
+      "text": "¿QUIÉNES SOMOS? ALCANCE CLIENTES CASOS DE ÉXITO ALIADO CONTÁCTANOS 100% DIGITAL SOMOS EL MEDIO NATIVO DIGITAL CON MAYOR AUDIENCIA DEL PAÍS Pulzo es el espacio ideal para conectar tu marca con audiencias jóvenes y dispuestas al cambio. A través de contenidos de alta calidad, damos a conocer el mensaje de nuestros clientes de la mejor forma posible. ¿QUIÉNES SOMOS? Contamos con diversos formatos de pauta tradicional, programática y contenidos pensados y creados con el objetivo de tener el mejor alcance en nuestro medio de comunicación y las redes sociales. Creamos contenidos Que cumplen con las necesidades de nuestros clientes. Los producimos De la mano de un equipo creativo enfocado 100% en comunicar de manera efectiva. Los publicamos En todas nuestras plataformas, siempre pensando en llega…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Pulzo_(medio_digital)",
+      "own": false,
+      "text": "Pulzo (medio digital). Pulzo es un medio de comunicación, fundado en 2014 por Luis Fernando Santos, Guillermo Franco y otros integrantes de InQlab, sociedad registrada en Panamá que pertenece al grupo Santo Domingo. Es miembro de la Asociación Colombiana de medios de información AMI.org."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q62129644",
+      "own": false,
+      "text": "Pulzo. Es: periódico en línea. País: Colombia. Desde: 2013. Web oficial: https://www.pulzo.com/ (el dominio pulzo.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pulzo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Carlos Mattos enfrenta nuevo proceso por salidas irregulares de La Picota y presunto uso indebido de remisiones médicas | Carlos Mattos enfrenta nuevo proceso por salidas irregulares de La Picota y presunto uso indebido de remisiones médicas"
+    }
+  ],
+  "failures": []
+}

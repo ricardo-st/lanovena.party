@@ -1,0 +1,17 @@
+domain: techcabal.com
+name: 'TechCabal'
+status: revisar
+kind: digital
+country: NG
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio con redacción visible pero sin prueba externa (Wikipedia, Wikidata o verificadores) que lo respalde.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/techcabal.com' }
+  - { label: 'Página principal', url: 'https://techcabal.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://techcabal.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22techcabal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

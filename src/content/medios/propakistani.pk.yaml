@@ -1,0 +1,17 @@
+domain: propakistani.pk
+name: 'ProPakistani'
+status: revisar
+kind: digital
+country: PK
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital pakistaní con equipo directivo visible solo en su propia web.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que corrobore su fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://propakistani.pk/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://propakistani.pk/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22propakistani.pk%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

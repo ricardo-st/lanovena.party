@@ -1,0 +1,39 @@
+{
+  "domain": "capital.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Capital.es es una revista económica de referencia en España con contenido propio extenso (E1, E2). Las búsquedas en verificadores (E3) no señalan al medio como fuente de bulos; los resultados mencionan a Maldita.es y RTVE.es pero como fuentes que desmienten otras informaciones, no como verificaciones negativas contra Capital. Sin embargo, no dispongo de una prueba externa directa (Wikipedia, Wikidata) que confirme la identidad del medio ni su propietario editorial. La ausencia de RDAP tampoco aporta información. Al no poder verificar externamente la propiedad ni la redacción con pruebas independientes, aunque el medio parece legítimo por su trayectoria y tipo de contenido, procedo marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://capital.es/",
+      "own": true,
+      "text": "título: Revista Capital | Revista de economía; og:site_name: dem_capt23; descripción: El portal de referencia para estar al día en el mundo de la economía y los negocios. Finanzas personales, mercados y mucho más en Capital.es"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://capital.es/revista-capital/el-empleo-y-la-inversion-ante-los-cambios-legales-y-tecnologicos/243575/",
+      "own": true,
+      "text": "Ir al contenido Economía Macroeconomía Mercados e inversión Cripto Empresas Capital Brand Capital Women Directivos Startups Actualidad Capitales Opinión Revista Capital Tecnología IA Capital Verde Lifestyle Moda After Office Gastronomía Viajes Motor Deportes Premios Capital Premios Capital 2026 Ediciones anteriores Premios Capital 2025 Premios Capital 2024 Premios Capital 2023 Premios capital 2022 Premios Capital 2021 Buscar Economía Macroeconomía Mercados e inversión Mis finanzas Logista cae un 8,75% ante el plan de Altria para reducir el peso de Imperial Brands El plan de actividad económica del aeropuerto de Girona concentra 61 hectáreas en dos polos Bank of America eleva al 3,94% sus derechos de voto declarados en Bankinter Venezuela prevé recuperar las preferencias arancelarias de la…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22capital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Detenido el camionero que volcó sobre un taxi en Málaga: el taxista continúa ingresado en la UCI - Onda Capital (Onda Capital) | Qué sabemos de que Amber Capital haya comprado el Grupo Prisa: es el principal accionista desde 2018 y El País y la SER sí escriben sobre Gaza - Maldita.es (Maldita.es) | Almeida culpa a la Ley Trans de la falta de recursos contra los incendios mientras deja a Madrid sin bomberos - Izquierda diario.es (Izquierda diario.es) | Aparatoso accidente en Málaga: un tráiler vuelca sobre un taxi en el falso túnel de Carlos Haya y deja un herido grave - Onda Capital (Onda Capital) | No se ha registrado una explosión en el Metro de Madrid, es falso - RTVE.es (RTVE.es)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "UPN apoyará la investidura de Feijóo y reclamará avances en las infraestructuras de Navarra"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "lacronicadelparque.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró el 28 de junio de 2024 (E1), lo cual es muy reciente. El medio se presenta como un periódico digital local del Cabo de Gata (E2, E3), pero no se identifica propietario ni equipo redactor en ninguna prueba. No hay resultados en verificadores (E4) ni referencias externas como Wikipedia o Wikidata que avalen su existencia como medio consolidado. La ausencia de verificaciones no prueba fiabilidad. Sin pruebas externas que confirmen identidad editorial, propietario o trayectoria periodística, y tratándose de un blog o web de nicho sin criterio editorial verificable, la evidencia no permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lacronicadelparque.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-06-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lacronicadelparque.com/",
+      "own": true,
+      "text": "título: La Crónica del Parque; og:site_name: La Crónica del Parque; descripción: Web oficial de La Crónica del Parque, el periódico digital del Cabo de Gata. Noticias de Almería, del Cabo de Gata, gastronomía, lugares de interés, etc."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lacronicadelparque.com/aviso-legal/",
+      "own": true,
+      "text": "Publicidad Últimas noticias Martes de cielos muy nubosos y fuerte oleaje en el Parque Natural de Cabo de Gata-Níjar hace 3 horas Cabo de Gata El Museo de Almería acoge el espectáculo familiar «Magia Potagia» del mago Pedro Lucas hace 3 horas La provincia Albox celebra hoy la IV Feria Gastronómica «Albox con mucho gusto» hace 4 horas La provincia Ecologistas en Acción denuncia la quema de residuos agrícolas con plásticos en pleno Parque Natural de Cabo de Gata-Níjar hace 4 horas Cabo de Gata Martín acusa a PP y Vox de consumar una “estafa” al Almanzora al destinar solo 300.000 euros a la autovía en 2027 hace 4 horas La provincia El alquiler exprés en Almería: pisos de 550 euros en la capital que desaparecen del mercado en menos de 24 horas hace 4 horas La provincia Suscríbete al periódico d…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lacronicadelparque.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Frente Amplio exige explicaciones a Vox tras la intervención de la Fiscalía Europea en su sede por una investigación sobre fondos comunitarios"
+    }
+  ],
+  "failures": []
+}

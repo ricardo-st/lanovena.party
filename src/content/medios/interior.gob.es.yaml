@@ -1,0 +1,16 @@
+domain: interior.gob.es
+name: 'Ministerio del Interior de España'
+status: aprobado
+kind: oficial
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Web oficial confirmada en Wikidata como el sitio del Ministerio del Interior de España.'
+  - 'Dominio .gob.es corresponde a la administración pública española.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3113889' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22interior.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

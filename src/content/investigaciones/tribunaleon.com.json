@@ -1,0 +1,44 @@
+{
+  "domain": "tribunaleon.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica como titular a TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L., con NIF y domicilio en Salamanca, lo que da propietario y empresa editora. La página principal (E2) se presenta como periódico digital de León con secciones variadas. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni la fiabilidad del medio; los verificadores no tienen resultados sobre él (E4), pero la ausencia de resultados no prueba fiabilidad. Al faltar una prueba externa que confirme que es un diario legítimo, no puedo aprobarlo y lo remito a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tribunaleon.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-06-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tribunaleon.com/",
+      "own": true,
+      "text": "título: Noticias León - Castilla y León | Tribuna León; og:site_name: Tribuna de León.; descripción: Noticias sobre León y su provincia. Deportes, sucesos, cultura, economía, empresas, en tu periódico digital de León."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tribunaleon.com/aviso-legal",
+      "own": true,
+      "text": "Menú Buscar Noticias 24h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid martes, 22 dic Iniciar sesión 24 h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid martes, 22 de diciembre de 2026 León . 03:48 Actualizado Última hora 03:48 24 horas El primer diario digital de Castilla y León Provincia León Castilla y León Sucesos León Cultura León Deportes León +Universidad Última hora Powered by Aviso legal Aviso Legal IDENTIFICACIÓN El presente Sitio Web es titularidad de TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L. (en adelante, \" TRIBUNA \"), con ”), con N.I.F.: B37508223 y domicilio en Plaza de España 7-9 oficina A / 37009 / Salamanca El acceso y uso de este sitio web le atribuye la condición de usuario, y acepta, desde dicho acceso y/o uso, e…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tribunaleon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El MUSAC refuerza su oferta de visitas guiadas durante la Navidad en torno a la exposición 'Spazio Libero'"
+    }
+  ],
+  "failures": []
+}

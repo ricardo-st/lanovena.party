@@ -1,0 +1,33 @@
+{
+  "domain": "orain.eus",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E1) identifica claramente a Orain como el servicio digital de noticias de EITB, la radiotelevisión pública vasca, lo que establece una relación de propiedad directa con una entidad pública. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme esta afiliación ni la fiabilidad del medio; los verificadores no arrojaron resultados (E2), lo cual no es probatorio en sí mismo. Al ser un medio dependiente de una corporación pública audiovisual, la línea editorial podría estar sujeta a intereses institucionales, aunque EITB goza de cierto grado de autonomía periodística. La ausencia de página legal y de datos RDAP impide verificar propietario formalmente. Se aprueba con Admiralty C por tratarse de un canal digital de una entidad pública reconocida con contenido informativo verificable, pero sin confirmación externa suficiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://orain.eus/",
+      "own": true,
+      "text": "título: ORAIN | EITBren albiste-zerbitzu digitalaren webgunea; descripción: Albisteak, gaurkotasuna, eztabaidak, gizartea, kultura, aisialdia eta azken orduko albisteak Euskal Herrian eta munduan."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22orain.eus%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno aprueba el indulto parcial a Álvaro García Ortiz y reducirá su inhabilitación a un mes. | El Gobierno aprueba el indulto parcial a Álvaro García Ortiz y reducirá su inhabilitación a un mes."
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.eus/domain/orain.eus\": remote error: tls: handshake failure",
+    "legal page: no link found"
+  ]
+}

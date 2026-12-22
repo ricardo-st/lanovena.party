@@ -1,0 +1,51 @@
+{
+  "domain": "interempresas.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Interempresas Media es un grupo editorial español con web oficial en este dominio, pero lo clasifica como 'empresa', no como periódico, diario, agencia o revista. La página principal (E2) lo describe como portal B2B de referencia con noticias sectoriales y artículos técnicos, y el aviso legal (E3) menciona el Grupo Interempresas y sus revistas. El titular capturado (E6) sobre normativa del RPC sugiere contenido periodístico técnico-legislativo. Sin embargo, la clasificación en Wikidata no encaja exactamente con las categorías que permitirían aprobar sin propietario identificado, y no hay verificadores externos (E5) que corroboren ni señalen. Se trata de un portal profesional/industrial legítimo con propietario identificable, pero su carácter de medio informativo no está plenamente confirmado por fuentes externas. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/interempresas.net",
+      "own": false,
+      "text": "Dominio registrado el 1998-12-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.interempresas.net/",
+      "own": true,
+      "text": "título: Interempresas: Productos e Informaci�n para la industria y la empresa; descripción: Portal B2B de referencia para empresas y profesionales. Encuentra noticias sectoriales, an�lisis t�cnico-profesionales, art�culos especializados, la hemeroteca digital de Interempresas Media, directorio de empresas, productos industriales y oportunidades de negocio en m�s de 100 sectores. Contenidos actualizados para impulsar la competitividad, la innovaci�n y la toma de decisiones empresariales."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.interempresas.net/PrimeraPagina/AvisoLegal.asp",
+      "own": true,
+      "text": "ody id=\"pgAvisLegal\" class=\"embut\"\u003e Conmutar navegaci�n A�adir empresa gratis A�adir empresa gratis Identificarse Otras Webs del Grupo: Nuestras revistas Nuestros productos Contactar Informaci�n ⌂ Aviso Legal Alcance del Aviso Legal Este Aviso Legal establece las Condiciones Generales que regulan tanto el acceso, como la navegaci�n, as� como el uso de los contenidos de los web titularidad de las empresas del Grupo Interempresas(*). A parte de las Condiciones Generales reguladas en el presente aviso legal, se podr�n establecer condiciones particulares que regulen el uso de servicios espec�ficos ofrecidos a trav�s de los diferentes web. En caso de discrepancia entre lo establecido en estas condiciones generales y las condiciones particulares que regulen un servicio espec�fico, prevalecer�n l…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137300758",
+      "own": false,
+      "text": "Interempresas Media: grupo editorial español especializado en información técnica y profesional. Es: empresa. País: España. Web oficial: https://www.interempresas.net/ (el dominio interempresas.net)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22interempresas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El nuevo RPC redefine las reglas de producto y su sostenibilidad"
+    }
+  ],
+  "failures": []
+}

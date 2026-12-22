@@ -1,0 +1,20 @@
+domain: rtvc.es
+name: 'Radio Televisión Canaria'
+status: aprobado
+kind: television
+country: ES
+language: es
+owner: 'Gobierno de Canarias'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican a RTVC como radiodifusora pública autonómica española con web oficial en rtvc.es.'
+  - 'Los resultados de verificadores corresponden a un medio homónimo colombiano, no a la cadena canaria.'
+evidence:
+  - { label: 'Página principal', url: 'https://rtvc.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://rtvc.es/trabaja-con-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Radio_Televisi%C3%B3n_Canaria' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6140704' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rtvc.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

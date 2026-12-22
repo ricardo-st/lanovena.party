@@ -1,0 +1,16 @@
+domain: diputadosbsas.com.ar
+name: 'diputadosbsas.com.ar'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio; home inaccesible (HTTP 403).'
+  - 'No aparece en verificadores de hecho, lo que no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diputadosbsas.com.ar' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diputadosbsas.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

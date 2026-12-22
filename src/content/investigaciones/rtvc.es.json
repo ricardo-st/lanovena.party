@@ -1,0 +1,53 @@
+{
+  "domain": "rtvc.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "E3 (Wikipedia) confirma que RTVC es una radiodifusora pública española dependiente del Gobierno de Canarias, y E4 (Wikidata) vincula el dominio rtvc.es con la cadena. La evidencia en E5 sobre verificaciones corresponde a un medio homónimo colombiano (RTVC Noticias), no a esta cadena canaria, por lo que no afecta. Al ser un medio público autonómico de España (país con prensa libre) y estar descrito como radiodifusora en Wikipedia sin señalamiento de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://rtvc.es/",
+      "own": true,
+      "text": "título: Radio Televisión Canaria - Últimas noticias en las Islas Canarias; og:site_name: Radio Televisión Canaria; descripción: Web oficial de Radio Televisión Canaria. Disfruta de todo el contenido en directo y las últimas noticias en nuestros informativos."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://rtvc.es/trabaja-con-nosotros/",
+      "own": true,
+      "text": "Facebook Instagram Mail Telegram TikTok X Youtube En Directo Canarias Tenerife Gran Canaria Lanzarote y La Graciosa Fuerteventura La Palma La Gomera El Hierro Noticias Sociedad El Tiempo en Canarias Deportes Sucesos Política Cultura Economía Nacional Internacional Televisión Buenos días Canarias Ponte al día Telenoticias 1 Telenoticias 2 Telenoticias Fin de Semana La mañana en juego Parlamento 1 Hora menos Somos Cultura Radio La Radio Canaria En Directo Radio a la Carta De la noche al día Todo Goles Radio Prensa Corporativa Transparencia Servicios Publicidad Trabaja con nosotros Venta y cesión de imágenes de archivo Campus RTVC Descargas Responsabilidad Social Corporativa Sorteo Copa del Rey Lotería Navidad Comprobador de números Buscar números Premios Televisión Canaria derbi canario El a…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Radio_Televisi%C3%B3n_Canaria",
+      "own": false,
+      "text": "Radio Televisión Canaria. radiodifusora pública española. La Radio Televisión Canaria (RTVC) es un ente autonómico público de televisión y radio dependiente del Gobierno de Canarias. Su sede principal se encuentra en la ciudad de Santa Cruz de Tenerife."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6140704",
+      "own": false,
+      "text": "Televisión Canaria HD. País: España. Web oficial: http://www.rtvc.es/ (el dominio rtvc.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rtvc.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Semana reconoce que miente. RTVC exige rectificación - RTVC (RTVC) | Revista Semana admite que publicó información falsa sobre RTVC. El Sistema de Medios Públicos exige rectificación proporcional al daño causado - RTVC Noticias (RTVC Noticias) | RTVC toma acciones legales para proteger a sus periodistas y colaboradores ante campañas sistemáticas de desinformación - RTVC (RTVC) | ¡Es falso! Frailejón Ernesto Pérez nunca ha estado en peligro ¡Es falso! - RTVC (RTVC) | Gerente de RTVC Holman Morris sin historial de quejas - Radio Nacional de Colombia (Radio Nacional de Colombia)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cuelga y cierre del Sorteo Extraordinario de Navidad 2026 | Nuevos horarios de Titsa en Nochebuena, Navidad y Reyes | Raphael actuará el 16 de octubre en Las Palmas de Gran Canaria | Comienza el invierno y trae dos eclipses, tres lunas llenas y lluvia de meteoros | Incendio en una vivienda en Guía de Isora | Armengol y los barones socialistas eligen a las direcciones de los grupos parlamentarios"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

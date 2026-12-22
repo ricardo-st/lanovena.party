@@ -1,0 +1,44 @@
+{
+  "domain": "laguiago.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica al titular como Grupo Go Ediciones, S.L., con NIF y domicilio en Burgos, lo que permite conocer propietario y empresa editora. El dominio tiene antigüedad razonable (E1, 2005). Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la naturaleza editorial del medio ni su fiabilidad periodística. La ausencia de resultados en verificadores (E4) no es concluyente. Los contenidos descritos (E2) son de agenda cultural y ocio, no de investigación periodística. Al faltar una prueba externa que respalde la identificación, no puedo aprobarlo; procede revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/laguiago.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-09-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.laguiago.com/",
+      "own": true,
+      "text": "título: Guía de España, qué hacer y ver - La Guía Go!; descripción: Agenda y noticias de conciertos, festivales, teatro y exposiciones. Guía de España con información de actualidad, música, festivales, cine, series."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.laguiago.com/aviso-legal/",
+      "own": true,
+      "text": "Suscríbete Añadir fuente preferida Suscríbete Ciudad España A Coruña Álava Albacete Alicante Almería Asturias Ávila Badajoz Baleares Barcelona Bizkaia Burgos Cáceres Cádiz Canarias Cantabria Castellón Ciudad Real Córdoba Cuenca Gipuzkoa Girona Granada Guadalajara Huelva Huesca Jaén La Rioja León Lleida Lugo Madrid Málaga Murcia Navarra Ourense Palencia Pontevedra Salamanca Segovia Sevilla Soria Tarragona Teruel Toledo Valencia Valladolid Zamora Zaragoza Ciudad España A Coruña Álava Albacete Alicante Almería Asturias Ávila Badajoz Baleares Barcelona Bizkaia Burgos Cáceres Cádiz Canarias Cantabria Castellón Ciudad Real Córdoba Cuenca Gipuzkoa Girona Granada Guadalajara Huelva Huesca Jaén La Rioja León Lleida Lugo Madrid Málaga Murcia Navarra Ourense Palencia Pontevedra Salamanca Segovia Sevi…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22laguiago.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Acid Mothers Temple en concierto en la Sala Moby Dick de Madrid"
+    }
+  ],
+  "failures": []
+}

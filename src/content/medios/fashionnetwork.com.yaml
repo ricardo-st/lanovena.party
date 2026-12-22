@@ -1,0 +1,14 @@
+domain: fashionnetwork.com
+name: 'FashionNetwork.com'
+status: revisar
+kind: digital
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Verificadores de Google News señalan contenidos generados por IA, aunque los titulares corresponden a hechos reales.'
+  - 'Dominio con registro antiguo (2000), pero sin prueba externa que confirme identidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/fashionnetwork.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22fashionnetwork.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

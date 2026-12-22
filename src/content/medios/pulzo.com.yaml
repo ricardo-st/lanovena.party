@@ -1,0 +1,21 @@
+domain: pulzo.com
+name: 'Pulzo'
+status: aprobado
+kind: digital
+country: CO
+language: es
+owner: 'Grupo Santo Domingo (InQlab)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Pulzo como medio digital colombiano con propietario y fundadores conocidos.'
+  - 'Sin hallazgos negativos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/pulzo.com' }
+  - { label: 'Página principal', url: 'https://www.pulzo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.pulzo.com/paute-con-nosotros' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Pulzo_(medio_digital)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q62129644' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pulzo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

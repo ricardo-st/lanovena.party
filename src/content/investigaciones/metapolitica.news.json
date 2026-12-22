@@ -1,0 +1,51 @@
+{
+  "domain": "metapolitica.news",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (aviso legal del propio medio) muestra una declaración de principios sin identificar propietario, director ni redacción. La sección E4 de Wikipedia trata sobre un filósofo argentino y su concepto de 'metapolítica', no sobre este medio periodístico. No hay entrada en Wikipedia ni Wikidata que describa a Metapolítica como periódico o revista. El registro del dominio es de 2021 (E1), lo cual es relativamente reciente. Los verificadores (E5) no arrojan resultados específicos sobre este medio. Sin propiedad identificada, sin validación externa y con contenido claramente de opinión política desde Michoacán, México, no se cumplen los requisitos para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/metapolitica.news",
+      "own": false,
+      "text": "Dominio registrado el 2021-11-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://metapolitica.news/",
+      "own": true,
+      "text": "título: Donde comienza el debate - Metapolítica; og:site_name: Metapolítica"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://metapolitica.news/quienes-somos/",
+      "own": true,
+      "text": "Registrarse Política Entrevistas Parlamento GeoPolítica Economía Gobierno Educación Michoacán Morelia Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar ¿Quiénes Somos? Facebook X Youtube type here... Buscar lunes, 21 - diciembre - 2026 17.5 C Morelia MXN - Peso mexicano USD 19.83 Política Entrevistas Parlamento GeoPolítica Economía Gobierno Educación Michoacán Morelia Opinión Política Entrevistas Parlamento GeoPolítica Economía Gobierno Educación Michoacán Morelia Opinión ¿Quiénes Somos? Vivir en sociedad es ya hacer política. Por ello, la Metapolítica es divulgar en la mentalidad colectiva y en la sociedad civil, valores e ideales excluyendo cualqu…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Alberto_Buela",
+      "own": false,
+      "text": "Alberto Buela. filósofo argentino. Alberto Buela Lamas es un filósofo y escritor existencial argentino con marcada influencia de la fenomenología, discípulo de Pierre Aubenque e investigador acerca de Aristóteles. Además ha trabajado temas específicos como: América y el problema de la identidad, el pensamiento nacional iberoamericano, la teoría del disenso, la metapolítica, la ética aretaica, la idea de comunidad organizada y la filosofía en Argentina.[cita requerida]"
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22metapolitica.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Redes sociales transforman la política y generan confusión ciudadana - El Congresista (El Congresista)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "☞ TAN CERCA, TAN LEJOS | RAZONES DEL PORQUÉ PERDIÓ LA IZQUIERDA EN ESPAÑA"
+    }
+  ],
+  "failures": []
+}

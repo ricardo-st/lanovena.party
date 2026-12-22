@@ -1,0 +1,17 @@
+domain: mercado.com.ar
+name: 'Revista Mercado'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin verificación externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+  - 'No se pudo acceder a la página legal ni identificar propietario ni redacción.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mercado.com.ar' }
+  - { label: 'Página principal', url: 'https://mercado.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mercado.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

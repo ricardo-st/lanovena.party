@@ -1,0 +1,46 @@
+{
+  "domain": "ellitoral.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Litoral como un diario de Santa Fe, Argentina, fundado en 1918, con web oficial en ellitoral.com. La página principal (E2) confirma que es un medio de noticias con actualizaciones continuas. El contenido visible (E3) muestra secciones editoriales variadas y redacción propia. No hay pruebas de vetos por verificadores (la consulta falló por HTTP 429, lo cual no es concluyente). Dado que Wikidata lo cataloga como diario con la web oficial coincidente y no hay señales negativas, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ellitoral.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-09-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ellitoral.com/",
+      "own": true,
+      "text": "título: El Litoral - Noticias - Santa Fe - Argentina - ellitoral.com; descripción: Noticias de Santa Fe, Argentina y El Mundo. El Litoral de Santa Fe. Noticias actualizadas las 24 horas."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ellitoral.com/um/revista-nosotros",
+      "own": true,
+      "text": "+ SECCIONES BUSCAR #HOY: Maximiliano Pullaro Javier Milei Colón Unión Compartir: Entrevistas Cocina Moda Edición Impresa El exclusivo reloj de más de 400 mil dólares que Robert Downey Jr. estrenó en su regreso a Marvel El actor dejó atrás su icónico papel de Iron Man y presentó una pieza de alta relojería diseñada especialmente para él. El accesorio es único en el mundo, combina materiales preciosos con un complejo mecanismo y está valuado en una cifra millonaria. Por Revista Nosotros Bolsos de fibras naturales: el accesorio artesanal que conquista los looks urbanos Con materiales de inspiración artesanal, diseños versátiles y tonos neutros, este complemento suma textura y personalidad a los conjuntos cotidianos. Por Revista Nosotros Horóscopo de Hoy Panorama astrológico Horóscopo de hoy 2…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5351521",
+      "own": false,
+      "text": "El Litoral: diario de Santa Fe, Argentina. Es: diario. País: Argentina. Desde: 1918. Web oficial: http://www.ellitoral.com/ (el dominio ellitoral.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Incorporan a la fécula, harina y derivados de la mandioca en el artículo 28 de la Ley de IVA"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

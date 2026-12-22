@@ -1,0 +1,33 @@
+{
+  "domain": "interior.gob.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "E1 confirma en Wikidata que interior.gob.es es la web oficial del Ministerio del Interior de España, un departamento gubernamental existente desde 1812. El dominio .gob.es pertenece a la administración pública española. E2 muestra verificaciones sobre suplantaciones del ministerio (correos falsos), lo que paradójicamente refuerza que es una fuente institucional real y reconocida. Se trata de una fuente primaria oficial del Gobierno de España, con fiabilidad máxima.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3113889",
+      "own": false,
+      "text": "Ministerio del Interior: departamento del Gobierno de España responsable de la seguridad pública, derechos fundamentales y elecciones. Es: ministerio del Interior, ministerio de España. País: España. Desde: 1812. Web oficial: http://www.interior.gob.es/ (el dominio interior.gob.es)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22interior.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Este correo sobre las elecciones del 23J no es del Ministerio del Interior, es falso - RTVE.es (RTVE.es) | No, el Ministerio del Interior no ha modificado el nivel de \"alerta de propagación\" por el coronavirus al \"nivel 2A\": el comunicado no es real y esta modificación no ha sucedido - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Desarticulada una organización criminal responsable del fraude de más 21MM€ a la Hacienda pública española eludiendo el pago del IVA"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://interior.gob.es/\": context deadline exceeded"
+  ]
+}

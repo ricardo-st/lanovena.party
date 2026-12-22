@@ -1,0 +1,39 @@
+{
+  "domain": "diarioderivas.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica al editor como NUEVO SURESTE, S.L.U., con NIF y datos registrales, lo que satisface el criterio de propietario identificado. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la naturaleza editorial del medio; E3 solo indica ausencia de resultados en verificadores, lo cual no es positivo por sí mismo. El contenido es local (Rivas-Vaciamadrid) y parece un periódico digital comarcal con estructura editorial definida. Al faltar corroboración externa, no puedo aprobarlo con confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diarioderivas.es/",
+      "own": true,
+      "text": "título: Diario de Rivas - Noticias de Rivas Vaciamadrid; og:site_name: Diario de Rivas; descripción: noticias de Rivas-Vaciamadrid"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diarioderivas.es/aviso-legal/",
+      "own": true,
+      "text": "Rivas Vaciamadrid Medio ambiente Educación Sucesos Cultura y ocio Empresas Historia de Rivas Vaciamadrid Agenda: qué hacer en Rivas Opinión Boletín gratuito Publicidad Diario de Arganda Nuevo Sureste Rivas Vaciamadrid Medio ambiente Educación Sucesos Cultura y ocio Empresas Historia de Rivas Vaciamadrid Agenda: qué hacer en Rivas Opinión Boletín gratuito Publicidad Diario de Arganda Nuevo Sureste div:eq(0)' data-code='PGRpdiBjbGFzcz0nY29kZS1ibG9jayBjb2RlLWJsb2NrLTInIHN0eWxlPSdtYXJnaW46IDA7IHRleHQtYWxpZ246IGNlbnRlcjsgZGlzcGxheTogYmxvY2s7IGNsZWFyOiBib3RoOyc+CjxkaXYgaWQ9J2RpYXJpb2Rlcml2YXNfOTkweDI1MF8xLTEnIHN0eWxlPSdtYXJnaW46IDhweCAwcHg7IHdpZHRoOmF1dG87IGhlaWdodDphdXRvOyc+CiAgICA8c2NyaXB0IHR5cGU9J3RleHQvamF2YXNjcmlwdCc+IAogICAgZ29vZ2xldGFnLmNtZC5wdXNoKGZ1bmN0aW9uKCkgeyBnb29nbGV0YWcuZGlzcGxheS…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioderivas.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Asamblea rechaza todas las enmiendas de PSOE, Más Madrid y Vox para Rivas en los presupuestos regionales de 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

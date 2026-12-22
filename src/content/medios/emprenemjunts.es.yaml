@@ -1,0 +1,17 @@
+domain: emprenemjunts.es
+name: 'EmprenemJunts'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Portal de nicho sobre emprendimiento; el aviso legal no permite identificar propietario ni redacción.'
+  - 'Sin verificaciones externas ni prueba de fiabilidad independiente.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.emprenemjunts.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.emprenemjunts.es/?op=63&n=1045' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22emprenemjunts.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

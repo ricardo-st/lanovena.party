@@ -1,0 +1,20 @@
+domain: metropolitano.gal
+name: 'Metropolitano.gal'
+status: revisar
+kind: digital
+country: ES
+language: gl
+owner: 'Hansei Media, S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (Hansei Media, S.L.) solo por el propio medio, sin verificación externa.'
+  - 'Sin entrada en Wikipedia/Wikidata ni resultados en verificadores independientes.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/metropolitano.gal' }
+  - { label: 'Página principal', url: 'https://metropolitano.gal/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://metropolitano.gal/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Metropolitano' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22metropolitano.gal%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

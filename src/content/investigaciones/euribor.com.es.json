@@ -1,0 +1,39 @@
+{
+  "domain": "euribor.com.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio (E1, E2) es un portal de datos sobre el Euríbor con secciones muy amplias (economía, tecnología, empleo, luz…) y herramientas generadas por IA («Generador contrato de arras (IA)»). No consta propietario ni redacción identificada. La búsqueda en verificadores (E3) no arroja resultados, pero la ausencia de señalamientos no prueba fiabilidad. Un titular del propio medio (E4) sobre presupuesto francés 2027 no parece su especialidad principal, lo que refuerza la sensación de agregador SEO. Sin prueba externa (Wikipedia, Wikidata, verificadores) que lo respalde como medio con criterio editorial, y con dudas razonables sobre su naturaleza de granja de contenido, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.euribor.com.es/",
+      "own": true,
+      "text": "título: Euríbor hoy (3,368%) · Euríbor diario y media diciembre 2026; og:site_name: Euribor.com.es; descripción: Euríbor hoy a 12 meses: 3,368% (21 de diciembre de 2026, sube 0,020). Euríbor diario actual y media provisional de diciembre 2026: 3,321%."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.euribor.com.es/sobre-nosotros/",
+      "own": true,
+      "text": "Seguir en Google Discover ★ Sobre nosotros Sitemap RSS Secciones y guías El Becario del Euríbor ¿Qué es el Euríbor? Euríbor más diferencial Hipoteca fija o variable Euríbor Hipotecas y vivienda Economía y tipos Bancos Bolsa y mercados Ahorro y finanzas personales Empleo Luz y energía Tecnología Actualidad Artículos Euríbor e hipotecas Euríbor hoy (12M) Euríbor a 6 meses Euríbor a 3 meses Histórico del Euríbor Comparativa anual Euríbor oficial BOE Calendario Euríbor Calendario reuniones BCE Calculadora de hipoteca Gastos compra vivienda e ITP Generador contrato de arras (IA) Subrogación de hipoteca Amortizar cuota o plazo Calculadora préstamo personal Interés legal del dinero (3,25%) Previsión del Euríbor IRPH hoy vs Euríbor Tipos de interés BCE Bancos centrales (BCE vs Fed) Tipos hipotecas…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22euribor.com.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El proyecto de presupuesto de Francia para 2027 no incluye impuestos a…"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

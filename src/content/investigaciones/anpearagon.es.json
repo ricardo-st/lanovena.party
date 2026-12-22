@@ -1,0 +1,33 @@
+{
+  "domain": "anpearagon.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que el sitio es la página de ANPE Aragón, un sindicato educativo (asociación de profesorado). No hay prueba externa (Wikipedia, Wikidata) que confirme su identidad ni su actividad editorial. E2 no aporta información legible (PDF sin extraer). E3 sugiere que publican contenido informativo sobre temas educativos, pero no basta para considerarlos medio de comunicación. Al ser una organización sindical/publicadora de contenidos sobre su ámbito temático, podría considerarse un organizador, pero falta confirmación externa y el contenido parece más informativo que puramente institucional. Sin pruebas externas suficientes, se deriva a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://anpearagon.es/",
+      "own": true,
+      "text": "título: ANPE Aragon; descripción: Sindicato independiente, al servicio del profesorado de la enseñanza pública"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://anpearagon.es/aviso-legal.pdf",
+      "own": true,
+      "text": "%PDF-1.7 %���� 28 0 obj \u003e endobj xref 28 30 0000000016 00000 n 0000001251 00000 n 0000001435 00000 n 0000001899 00000 n 0000001934 00000 n 0000002047 00000 n 0000003107 00000 n 0000004072 00000 n 0000004899 00000 n 0000005811 00000 n 0000006899 00000 n 0000007531 00000 n 0000008292 00000 n 0000008403 00000 n 0000008663 00000 n 0000009281 00000 n 0000009539 00000 n 0000010057 00000 n 0000011100 00000 n 0000011407 00000 n 0000012525 00000 n 0000013628 00000 n 0000016276 00000 n 0000027420 00000 n 0000036906 00000 n 0000042516 00000 n 0000042787 00000 n 0000043125 00000 n 0000051401 00000 n 0000000896 00000 n trailer ]/Prev 90873\u003e\u003e startxref 0 %%EOF 57 0 obj \u003estream h�b```b``�``e`�\u003e� ��\u0000\u0002@16\u0006\u0016\u0006�\u0013 �;�d��10��/@(\u0010j�����r� �\u0014��xPi�\u0010\u001a\u001a\u001a��\u0000���\u0001\u0002\u0010�*@L���:X\u0018f#H\u001d\u0003���@Z\u001a�5�\"\u0012 |l\u000f\u00186����m12�Ǣ�٠' z� �\u0007߂��…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "GRABAR NO ES LO MISMO QUE PUBLICAR: recomendaciones de la AEPD sobre las imágenes del alumnado en eventos escolares."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,16 @@
+domain: foro3d.com
+name: 'Foro3D'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificables; sin página legal.'
+  - 'Titular actual incoherente con la temática declarada del medio, lo que sugiere secuestro del dominio o contenido spam.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/foro3d.com' }
+  - { label: 'Página principal', url: 'https://foro3d.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22foro3d.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

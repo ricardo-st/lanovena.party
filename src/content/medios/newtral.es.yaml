@@ -1,0 +1,19 @@
+domain: newtral.es
+name: 'Newtral'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Newtral Media Audiovisual S.L.U.'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Propietario y redacción identificados con datos registrales completos.'
+  - 'Wikipedia y Wikidata confirman que es un medio de verificación español reconocido internacionalmente.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.newtral.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.newtral.es/aviso-legal-y-politica-de-privacidad/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Newtral' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q107551735' }
+vettedAt: 2026-12-22
+vettedBy: modelo

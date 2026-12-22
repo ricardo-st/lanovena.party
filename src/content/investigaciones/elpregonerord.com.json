@@ -1,0 +1,46 @@
+{
+  "domain": "elpregonerord.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 muestra que el medio se presenta como 'El Pregonero - La Verdad a Viva Voz', pero no hay ninguna prueba externa (Wikipedia, Wikidata) que lo identifique como medio de comunicación. E3 sobre Wikipedia solo describe la palabra 'pregonero' en general, no este medio concreto. No hay página legal accesible, por lo que se desconoce propietario ni redacción. Los verificadores no tienen resultados sobre él (E4), lo cual no aporta fiabilidad positiva. El titular (E5) sugiere cobertura política dominicana, pero sin más contexto editorial no se puede confirmar su naturaleza periodística. Sin pruebas externas suficientes para aprobarlo ni señales claras de vetarlo, se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elpregonerord.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-11-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elpregonerord.com/",
+      "own": true,
+      "text": "título: El Pregonero - La Verdad a Viva Voz; og:site_name: El Pregonero; descripción: La Verdad a Viva Voz"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Pregonero",
+      "own": false,
+      "text": "Pregonero. persona que difunde en alta voz información pública. El pregonero era antiguamente, en España y los virreinatos hispanos, el oficial público que en alta voz daba difusión a los pregones, para hacer público y notorio todo lo que se quería hacer saber a la población."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elpregonerord.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta sitúa a Gonzalo Castillo con un 29 % de intención de voto presidencial"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

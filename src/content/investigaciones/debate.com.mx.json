@@ -1,0 +1,33 @@
+{
+  "domain": "debate.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) confirma que debate.com.mx es el sitio web oficial de 'El Debate', un periódico mexicano fundado en 1941, catalogado como publicación periódica y sitio de noticias. La búsqueda de verificaciones (E2) no arrojó señalamientos de desinformación contra este medio; los resultados son artículos con la palabra 'falso' en el titular pero sin relación con fact-checking del diario. Los titulares propios (E3) muestran contenido periodístico local rutinario (clima, trámites), coherente con un diario regional. Al cumplirse la regla de que Wikidata/Wikipedia describe al medio como periódico con web oficial en este dominio y no hay señalamiento de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5351109",
+      "own": false,
+      "text": "El Debate: periódico mexicano. Es: publicación periódica, sitio web de noticias. País: México. Desde: 1941. Web oficial: http://www.debate.com.mx (el dominio debate.com.mx)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22debate.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Julián Cerati se adentra en el erotismo con la serie Perfil falso - PressReader (PressReader) | Secretaría del Trabajo alerta por sitio falso para conseguir empleo a cambio de dinero - Mi bolsillo (Mi bolsillo) | ‘Perfil Falso’ y todo lo que debes saber de la temporada 2 del drama colombiano - Nación Flix (Nación Flix) | ¿Te salió un billete falso del cajero? Este es el plazo y los pasos para reclamar en el banco - Mi bolsillo (Mi bolsillo) | ¿Descubriste un billete falso demasiado tarde? Esto es lo que debes hacer, según Banxico - Mi bolsillo (Mi bolsillo)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pronóstico del clima en Mexicali hoy 21 de diciembre de 2026 | INE confirma último día para trámites en 2026 y cuándo reabrirán los módulos | Pronóstico del clima en Guadalajara hoy 21 de diciembre de 2026 | Pronóstico del clima en Cancun hoy 21 de diciembre de 2026 | Pronóstico del clima en Los Mochis hoy 21 de diciembre de 2026 | Pronóstico del clima en Puerto Vallarta hoy 21 de diciembre de 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

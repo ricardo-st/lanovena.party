@@ -1,0 +1,33 @@
+{
+  "domain": "fmmundo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "FM Mundo se presenta como una emisora de radio (E2) con contenido variado. El dominio tiene antigüedad razonable desde 2005 (E1), pero la regla establece que una fecha de registro sola no aprueba. No se ha podido consultar la página legal ni los verificadores (HTTP 429), por lo que no hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores confirman la identidad del medio. Tampoco se identifica propietario ni país con certeza. Sin al menos una prueba externa que respalde la fiabilidad del medio, no es posible aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/fmmundo.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-10-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://fmmundo.com/",
+      "own": true,
+      "text": "título: FM Mundo; og:site_name: FM Mundo; descripción: Tu mundo en una sola radio RADIO: Lo mejor de la m�sica, noticias, deportes, far�ndula, variedades y mucho m�s"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Diana Salazar recibe premio internacional a la lucha contra la corrupción y defiende las investigaciones de los casos Sobornos y Magnicidio FV"
+    }
+  ],
+  "failures": [
+    "legal page: no text",
+    "fact checks: HTTP 429"
+  ]
+}

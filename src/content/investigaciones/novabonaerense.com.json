@@ -1,0 +1,39 @@
+{
+  "domain": "novabonaerense.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2020 (E1) y la propia web se presenta como un medio de noticias de la Provincia de Buenos Aires (E2). Sin embargo, no hay página legal accesible, lo que impide identificar propietario ni equipo redactor. No aparece en verificadores (E3), pero la ausencia de resultados tampoco avala su fiabilidad. Tampoco se encuentra en Wikipedia o Wikidata una ficha que respalde su condición de medio establecido. Los titulares son de sucesos locales menores (E4), coherentes con un portal comarcal. Al faltar propietario, redacción y prueba externa, no puede aprobarse; se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/novabonaerense.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-06-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://novabonaerense.com/",
+      "own": true,
+      "text": "título: Noticias de la Provincia de Buenos Aires; og:site_name: NOVA Bonaerense; descripción: Noticias de la Provincia de Buenos Aires"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22novabonaerense.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pehuajó: detuvieron a un hombre acusado de amenazar y privar de la libertad a una mujer"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

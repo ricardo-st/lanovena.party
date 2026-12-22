@@ -1,0 +1,39 @@
+{
+  "domain": "diariodetorrejon.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-22",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico digital local de Torrejón de Ardoz (E1, E2), con secciones variadas y presencia en redes sociales. Sin embargo, no hay ninguna prueba externa que confirme su fiabilidad: no aparece en Wikipedia ni en Wikidata, y los verificadores no tienen resultados sobre él (E3). El aviso legal es genérico y no identifica propietario ni redacción (E2). Al faltar pruebas externas que lo respalden como medio establecida, la regla exige «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodetorrejon.es/",
+      "own": true,
+      "text": "título: Diario de Torrejón - Noticias de Torrejón de Ardoz - Diario de Torrejón; og:site_name: Diario de Torrejón; descripción: Diario de Torrejón de Ardoz: noticias, información general, ocio, cultura, trabajo, política, deporte, tráfico y más sobre Torrejón de Ardoz."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariodetorrejon.es/aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram Mail Telegram X WhatsApp Youtube Noticias Comercios Ocio Cultura Salud Deportes Comunidad Política Sociedad Más Torrejón se mueve Historia Contacto Publicidad Aviso Legal Política de privacidad Política de Cookies Buscar Facebook Instagram Mail Telegram X WhatsApp Youtube Iniciar sesión ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Obtén ayuda Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Diario de Torrejón Noticias Comercios Ocio Cultura Salud Deportes Comunidad Política Sociedad Más Torrejón se mueve Historia Contacto Publicidad Aviso Legal Política de privacidad Política de Cookies Inicio Aviso Legal div:eq(0)' data-code='PGRpdiBjbGFzcz0nY…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodetorrejon.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Más Madrid denuncia el rechazo de su propuesta para construir un instituto público en Torrejón"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

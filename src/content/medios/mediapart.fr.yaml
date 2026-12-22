@@ -1,0 +1,20 @@
+domain: mediapart.fr
+name: 'Mediapart'
+status: aprobado
+kind: digital
+country: FR
+language: fr
+orientation: cen-izq
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo describen como diario digital francés con web oficial en mediapart.fr.'
+  - 'Redacción y dirección identificadas en aviso legal del propio medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mediapart.fr' }
+  - { label: 'Página principal', url: 'https://www.mediapart.fr/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.mediapart.fr/mentions-legales' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mediapart' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q619342' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mediapart.fr%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo

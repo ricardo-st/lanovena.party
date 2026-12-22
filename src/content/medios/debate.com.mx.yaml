@@ -1,0 +1,16 @@
+domain: debate.com.mx
+name: 'El Debate'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica debate.com.mx como web oficial de El Debate, periódico mexicano desde 1941.'
+  - 'No se encontraron verificaciones ni señalamientos de desinformación contra el medio.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5351109' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22debate.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-22
+vettedBy: modelo
