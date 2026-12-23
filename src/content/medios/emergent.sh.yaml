@@ -1,0 +1,15 @@
+domain: emergent.sh
+name: 'Emergent'
+status: revisar
+kind: empresa
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'El sitio es una empresa de herramientas SaaS de IA, no un medio de comunicación identificable.'
+  - 'Publica titulares técnicos pero sin redacción ni equipo editorial identificable.'
+evidence:
+  - { label: 'Página principal', url: 'https://emergent.sh/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://emergent.sh/about-us' }
+vettedAt: 2026-12-23
+vettedBy: modelo

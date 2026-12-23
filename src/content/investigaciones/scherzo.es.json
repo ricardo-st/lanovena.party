@@ -1,0 +1,47 @@
+{
+  "domain": "scherzo.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Scherzo como una revista española de música clásica fundada en 1985, con web oficial en el dominio scherzo.es. La propia cabecera (E1) confirma la misma identidad editorial y antigüedad. Wikipedia (E2) no trata sobre la revista sino sobre el término musical, por lo que no aporta verificación externa adicional. No hay resultados negativos en verificadores (E4), pero tampoco se ha encontrado una segunda fuente externa que corrobore la entidad más allá de Wikidata. Al tratarse de una publicación especializada y de larga trayectoria sin señales de alerta, se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://scherzo.es/",
+      "own": true,
+      "text": "título: Home - Scherzo; og:site_name: Scherzo; descripción: Scherzo. Revista de música. Desde 1985, un referente en la divulgación, reflexión y análisis de la música clásica y sus protagonistas."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Scherzo",
+      "own": false,
+      "text": "Scherzo. pieza o movimiento de una obra más grande como una sonata o sinfonía. El scherzo (plural italiano: scherzi, aunque en español se usa también scherzos, pronunciado ['skɛrʦo][cita requerida], la palabra italiana equivale a la española escarceo es el nombre que se da a ciertas obras musicales o a algunos movimientos de una composición más grande como una sonata o una sinfonía. Significa \"broma\" en italiano. A veces se coloca la palabra scherzando en la notación musical para indicar que un pasaje se debe tocar de una manera juguetona o graciosa."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6122381",
+      "own": false,
+      "text": "Scherzo: revista española (1985-). Es: revista. Web oficial: http://www.scherzo.es/ (el dominio scherzo.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22scherzo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "MADRID / OCRTVE: Un concierto de Navidad con muy buen gusto y divertido"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

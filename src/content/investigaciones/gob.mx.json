@@ -1,0 +1,41 @@
+{
+  "domain": "gob.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 confirma en Wikidata que gob.mx es la web oficial del gobierno federal de México, lo que lo clasifica como fuente oficial. La prueba E1 muestra que se trata de un portal institucional de trámites y programas sociales federales. La búsqueda de verificadores (E3) no arrojó señalamientos contra el dominio. Al ser un portal gubernamental oficial con respaldo externo (Wikidata), se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.gob.mx/",
+      "own": true,
+      "text": "título: Portal Gob MX; descripción: El portal gob.mx permite consultar el listado de trámites y programas sociales federales disponibles y a los cuales tienes acceso."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5440529",
+      "own": false,
+      "text": "Gobierno federal de México: tres ramas que conforman el gobierno federal de México. Es: gobierno federal. País: México. Web oficial: http://www.gob.mx/ (el dominio gob.mx)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gob.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Gobierno del Estado de Morelos - Gobierno del Estado de Morelos (Gobierno del Estado de Morelos) | Firma El Colech pacto contra la Desinformación en Congreso Internacional en España - Secretaría de Educación y Deporte (Secretaría de Educación y Deporte) | Gobierno advierte de “Programa del Bienestar falso”: cuál es y cómo evitar caer en la estafa - Infobae (Infobae) | 1940: Para disfrutar unas vacaciones de verano seguras, la SSC emite recomendaciones para prevenir robos a casa habitación y estafas telefónicas modalidad “la patrona” y “falso repartidor” - Secretaría de Seguridad Ciudadana de la CDMX (Secretaría de Seguridad Ciudadana de la CDMX) | Jóvenes yucatecos podrán ganar hasta 15 mil pesos con videos sobre desinformación e IA - Gobierno del Estado de Yucatán (Gobierno del Estado de…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Se firma el Acuerdo Global Modernizado en el marco de la VIII Cumbre México-Unión Europea | Se firma el Acuerdo Global Modernizado en el marco de la VIII Cumbre México-Unión Europea"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found",
+    "Wikidata Q96: unexpected end of JSON input"
+  ]
+}

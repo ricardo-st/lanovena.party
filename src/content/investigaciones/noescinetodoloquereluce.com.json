@@ -1,0 +1,44 @@
+{
+  "domain": "noescinetodoloquereluce.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2008 (E1) y se presenta como una web de crítica de cine y series con secciones variadas (E2, E3), lo que sugiere un proyecto editorial de cierta antigüedad. Sin embargo, no se ha identificado propietario ni equipo redactor a través de ninguna prueba externa; el aviso legal (E3) no aporta datos de titularidad. No hay resultados en verificadores (E4), pero la ausencia de señalamientos tampoco confirma fiabilidad. Tampoco hay entrada en Wikipedia o Wikidata que respalde su condición de medio establecido. Al faltar pruebas externas que confirmen identidad editorial y propietario, la evidencia no permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noescinetodoloquereluce.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-05-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://noescinetodoloquereluce.com/",
+      "own": true,
+      "text": "título: No es cine todo lo que reluce | Web de cine y series; og:site_name: No es cine todo lo que reluce; descripción: No es cine todo lo que reluce es una web dedicada al mundo del séptimo arte y las series, con especial atención a la crítica."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://noescinetodoloquereluce.com/aviso-legal",
+      "own": true,
+      "text": "Facebook Instagram RSS Telegram X Website Youtube Crítica Cine TV Teatro Formato Físico Festivales Contacto Buscar miércoles 23 diciembre 2026 Facebook Instagram RSS Telegram X Website Youtube Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de Privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. No es cine todo lo que reluce Crítica Crítica de ‘En nombre de otro’: Oriol Paulo y la eficacia… Crítica de ‘Talento para matar’: Qué importante es saber contar Volvemos a Arrakis (Parte 2): Crítica de ‘Dune: Parte tres’, el… Crítica de ‘Meditar’: Un viaje hacia el interior Crítica de ‘Cartas de Estado’: Los límites de la libertad a…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noescinetodoloquereluce.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La perra roja: crítica de la obra teatral en Nave 73"
+    }
+  ],
+  "failures": []
+}

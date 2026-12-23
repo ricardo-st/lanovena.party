@@ -1,0 +1,16 @@
+domain: elgeneracionalpost.com
+name: 'El Generacional'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni trayectoria del medio.'
+  - 'No se ha podido acceder a página legal; propietario y redacción desconocidos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elgeneracionalpost.com' }
+  - { label: 'Página principal', url: 'https://elgeneracionalpost.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elgeneracionalpost.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: madridenvivo.com
+name: 'Madrid en Vivo'
+status: revisar
+kind: organizador
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se autodefine como asociación de salas y agenda cultural, no como medio de prensa.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde su identidad ni fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/madridenvivo.com' }
+  - { label: 'Página principal', url: 'https://madridenvivo.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Una_noche_en_Madrid_(en_vivo)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridenvivo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

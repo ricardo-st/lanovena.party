@@ -1,0 +1,17 @@
+domain: elperiodista.cl
+name: 'El Periodista'
+status: aprobado
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como medio digital chileno con web oficial en este dominio.'
+  - 'Sin resultados en verificadores y sin propietario confirmado por fuente externa.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elperiodista.cl/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q119861014' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodista.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

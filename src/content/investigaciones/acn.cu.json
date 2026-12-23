@@ -1,0 +1,33 @@
+{
+  "domain": "acn.cu",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) confirma que ACN es la agencia de noticias estatal de Cuba, un organismo público con web oficial en acn.cu. Al ser un medio de un Estado sin prensa libre (Cuba), el criterio establece que debe marcarse como 'revisar' aunque se trate de una fuente primaria sobre sí misma para asuntos cubanos. No hay verificadores independientes que la evalúen (E2 no aporta verificación relevante). La imposibilidad de acceder a su web no cambia la naturaleza del medio. Se aprueba condicionadamente solo si el informe trata exclusivamente sobre Cuba; en cualquier otro tema, su fiabilidad es muy limitada por ser propaganda estatal.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137994679",
+      "own": false,
+      "text": "Agencia Cubana de Noticias: state news agency of Cuba. Es: agencia de noticias, organismo público. País: Cuba. Desde: 1974. Web oficial: https://www.acn.cu (el dominio acn.cu)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22acn.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Proyecta Empresa Eléctrica de Villa Clara nuevas inversiones solares - Howl.link (Howl.link)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Boletín deportivo del 22 de diciembre de 2026 - ACN"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"http://www.acn.cu/\": context deadline exceeded"
+  ]
+}

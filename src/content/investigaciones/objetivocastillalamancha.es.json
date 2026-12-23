@@ -1,0 +1,39 @@
+{
+  "domain": "objetivocastillalamancha.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico digital regional de Castilla-La Mancha (E1), pero no hay ninguna prueba externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E3) y sin RDAP disponible. El aviso legal (E2) es escueto y no identifica propietario ni redacción; la frase «La información con trato humano. Tecnología con raíces» sugiere posible contenido generado o asistido por tecnología, aunque no es concluyente. Los titulares analizados (E4) parecen notas informativas ordinarias. Al faltar pruebas externas que confirmen identidad editorial, propiedad y criterio editorial, y ante la duda, el veredicto prudente es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://objetivocastillalamancha.es/",
+      "own": true,
+      "text": "título: Objetivo CLM Noticias | Noticias de Castilla-La Mancha; og:site_name: Objetivo CLM Noticias; descripción: Noticias de actualidad de Castilla-La Mancha: Albacete, Ciudad Real, Cuenca, Guadalajara, Toledo. Informacion regional, politica, sociedad, sucesos, cultura, economia, turismo, gastronomia. Nuestro Objetivo eres tu..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://objetivocastillalamancha.es/aviso-legal",
+      "own": true,
+      "text": "Pasar al contenido principal Miércoles, 23 de diciembre de 2026 © 2026 Objetivo CLMNews · La información con trato humano. Tecnología con raíces."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22objetivocastillalamancha.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Consejo de Gobierno aprueba un decreto que simplifica 175 procedimientos administrativos | El Consejo de Gobierno aprueba un decreto que simplifica 175 procedimientos administrativos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: pnt.cl
+name: 'Puranoticia.cl'
+status: revisar
+kind: digital
+country: CL
+language: es
+owner: 'Medios Digitales de Chile S.A.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (Medios Digitales de Chile S.A.) solo por autodeclaración.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fuente.'
+evidence:
+  - { label: 'Página principal', url: 'https://puranoticia.pnt.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://puranoticia.pnt.cl/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pnt.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

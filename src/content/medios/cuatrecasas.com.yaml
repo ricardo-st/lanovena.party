@@ -1,0 +1,19 @@
+domain: cuatrecasas.com
+name: 'Cuatrecasas'
+status: aprobado
+kind: empresa
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Fuente primaria: web oficial de un despacho de abogados sobre sus propias noticias.'
+  - 'Identidad corroborada externamente por Wikipedia y Wikidata; dominio registrado desde 1997.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cuatrecasas.com' }
+  - { label: 'Página principal', url: 'https://www.cuatrecasas.com/es/spain/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Cuatrecasas' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2888301' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cuatrecasas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

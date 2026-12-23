@@ -1,0 +1,39 @@
+{
+  "domain": "hdnh.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "No hay prueba externa alguna: sin Wikipedia, sin Wikidata, sin verificadores (E3), sin RDAP. La página 'Sobre nosotros' (E2) no identifica propietario ni equipo editorial concreto; solo ofrece una dirección en Madrid y un email de contacto genérico. El contenido es de nicho SEO (tecnología, videojuegos, cine/series, tendencias) con estructura repetitiva que recuerda a granja de contenido o sitio generado con IA. Sin ninguna validación externa y con indicios claros de agregador SEO sin criterio editorial verificable, el medio queda vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://hdnh.es/",
+      "own": true,
+      "text": "título: Historias de nuestra historia : noticias tech, ciencia \u0026 entretenimiento; og:site_name: Historias de nuestra historia; descripción: Acceda a las últimas noticias de tecnología, ciencia, videojuegos, cine/series y tendencias. Manténgase al día con nuestra cobertura experta y actualizaciones en tiempo real."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://hdnh.es/sobre-nosotros/",
+      "own": true,
+      "text": "Saltar al contenido Registro Acceso Menú Menú Noticias Ciencia Alta tecnología Videojuegos Película/Serie Tendencias Menú Noticias Ciencia Alta tecnología Videojuegos Película/Serie Tendencias Noticias Ciencia Alta tecnología Videojuegos Película/Serie Tendencias Enlaces útiles Sobre nosotros Equipo editorial Contacto Media Registro Acceso Datos de contacto C. Mayor, 10, Centro, 28005 Madrid, Espagne contact@hdnh.es +34 91 567 8420 @ 2026 | Reservados todos los derechos | Historias de nuestra historia Avisos legales Cerrar Noticias Ciencia Alta tecnología Videojuegos Película/Serie Tendencias Buscar: Utilizamos cookies para garantizar que obtenga la mejor experiencia en nuestro sitio web. Si continúa utilizando este sitio asumiremos que está satisfecho con él. Acepto"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hdnh.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Operación Kitchen: exministro condenado a 12 años"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

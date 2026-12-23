@@ -1,0 +1,39 @@
+{
+  "domain": "informat.ro",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "La propia descripción del medio (E1) indica que ofrece un 'resumen de noticias de diversas publicaciones', lo que confirma su naturaleza de agregador. La página 'Sobre nosotros' (E2) describe un proyecto mediático sin identificar propietario ni empresa editora concreta, y menciona un equipo con experiencia pero sin nombres verificables. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que respalden la fiabilidad del medio; los verificadores no arrojan resultados (E3), lo cual no es positivo por sí mismo. Sin RDAP y sin identificación de propietario, no se puede aprobar. Al ser esencialmente un agregador de contenido ajeno sin criterio editorial propio claro ni propietario identificable, se deriva a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://informat.ro/es",
+      "own": true,
+      "text": "título: Últimas noticias - Informat.ro; descripción: ¡Entérate de las últimas noticias rumanas e internacionales! Actualidad, política, economía, tecnología y deportes. Resumen de noticias de diversas publicaciones."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://informat.ro/es/resources/despre-noi",
+      "own": true,
+      "text": "Buscar Română Magyar English Français Deutsch Italiano Español Русский 日本語 中国人 Cambiar idioma Română Magyar English Français Deutsch Italiano Español Русский 日本語 中国人 Secciones Última hora Exclusivo Sondeos INSCOP Podcast UE Diaspora República de Moldavia Política Economía Actualidad Internacional Deporte Salud Educación Tecnologías de la Información y la Comunicación Arte y Estilo de Vida Opiniones Elecciones 2025 Medio Sobre nosotros Contacto Política de privacidad Términos y condiciones ¡Desplácese rápidamente por los resúmenes de noticias y vea cómo se cubren en diferentes publicaciones! Última hora Exclusivo Sondeos INSCOP Podcast UE Diaspora República de Moldavia Política Economía Actualidad Internacional Deporte Salud Educación Tecnologías de la Información y la Comunicación Arte y E…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22informat.ro%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PNL critica el presupuesto de 2027, pero no apoyará la moción de censura | AUR, sin las firmas necesarias para la moción de censura / El partido quiere impugnar ante el Tribunal Constitucional el presupuesto de 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

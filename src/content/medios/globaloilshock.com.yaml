@@ -1,0 +1,16 @@
+domain: globaloilshock.com
+name: 'Global Oil Shock'
+status: vetado
+kind: blog
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio recién registrado (abril 2026) sin propietario ni redacción identificables.'
+  - 'Sin presencia en verificadores ni fuentes externas de referencia.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/globaloilshock.com' }
+  - { label: 'Página principal', url: 'https://globaloilshock.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22globaloilshock.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

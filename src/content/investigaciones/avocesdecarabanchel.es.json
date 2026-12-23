@@ -1,0 +1,39 @@
+{
+  "domain": "avocesdecarabanchel.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica propietario (VOCES MEDIA S.L, CIF B87822284, Madrid), lo cual es positivo. Sin embargo, la única prueba externa disponible sobre verificadores (E3) arrojó cero resultados, lo que no aporta confianza adicional. No hay entrada en Wikipedia ni Wikidata que respalde su condición de medio establecido. La web describe una estructura editorial amplia con hemerotecas desde 2014 y secciones variadas, pero todo proviene del propio medio. Al no existir prueba externa que confirme su fiabilidad ni su papel como periódico reconocido, la decisión debe ser 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.avocesdecarabanchel.es/",
+      "own": true,
+      "text": "título: A Voces de Carabanchel; og:site_name: avocesdecarabanchel.es; descripción: El periódico de Carabanchel"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.avocesdecarabanchel.es/aviso-legal/aviso-legal",
+      "own": true,
+      "text": "Buscar Buscar Portada Carabanchel Opinión Editorial Denuncias Cultura Historia de Carabanchel Agenda Salud Educación Deportes Hemeroteca Hemeroteca 2026 Hemeroteca 2025 Hemeroteca 2024 Hemeroteca 2023 Hemeroteca 2022 Hemeroteca 2021 Hemeroteca 2020 Hemeroteca 2019 Hemeroteca 2018 Hemeroteca 2017 Hemeroteca 2016 Hemeroteca 2015 Hemeroteca 2014 Entrevistas Reportajes La guía Regístrate Login Imprimir Twitter Facebook LinkedIn WhatsApp Pinterest Aviso legal Admin, 11 de julio de 2023 Aviso Legal e información sobre las condiciones de uso del sitio web En cumplimiento con el deber de información estipulado en artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico, VOCES MEDIA S.L , en calidad de titular del sitio web WWW.AVOCESCA…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22avocesdecarabanchel.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "MANIFESTACIÓN CONTRA LOS CIEs | 26D"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

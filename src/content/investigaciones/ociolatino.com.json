@@ -1,0 +1,44 @@
+{
+  "domain": "ociolatino.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como revista latina en España fundada en 1995 (E3), con un dominio registrado desde 1998 (E1) y una trayectoria editorial extensa. Sin embargo, no existe ninguna prueba externa que lo respalde: no hay entrada en Wikipedia ni Wikidata, y los verificadores no arrojan resultados (E4). La única información sobre su identidad y propietario proviene del propio medio (E2, E3), lo cual no es suficiente para aprobarlo según las reglas. La ausencia de hallazgos negativos tampoco equivale a fiabilidad confirmada. Dado que la evidencia es exclusivamente autodeclarada y falta validación externa, corresponde marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ociolatino.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-09-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ociolatino.com/",
+      "own": true,
+      "text": "título: Ociolatino.com – Revista latina en España - La mejor revista latina en España. Contiene información sobre, ocio latino, música, discos, espectáculos, deportes, agenda y una selección de artículos de interés sobre la vida de los latinoamericanos en España. Ocio Latino, decanos en prensa latina en España.; descripción: La mejor revista latina en España. Contiene información sobre, ocio latino, música, discos, espectáculos, deportes, agenda y una selección de artículos de interés sobre la vida de los latinoamericanos en España. Ocio Latino, decanos en prensa latina en España."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ociolatino.com/nosotros",
+      "own": true,
+      "text": "Home Comunidad Música Ocio Nosotros Tarifas Contacto Hemeroteca Connect with us Hi, what are you looking for? Nosotros En 1995 se fundó Ocio Latino, la primera revista latina y agencia de publicidad dirigida al público latinoamericano residente en España. Pioneros y referentes del sector desde nuestros orígenes, creamos la primera revista latina en España . Nacimos en junio de 1995 para ofrecer un periodismo de proximidad a una comunidad latinoamericana en pleno auge, sirviendo a la vez como canal publicitario estratégico. La identidad visual, el estilo editorial y la innovación de nuestras secciones sentaron escuela en el sector, una trayectoria respaldada por múltiples premios y reconocimientos. La fuerza de Ocio Latino en su formato tradicional de papel, impulsó la publicación mensual c…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ociolatino.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid celebró el Pase del Niño, una tradición ecuatoriana con 26 años de historia en la capital española | Madrid celebró el Pase del Niño, una tradición ecuatoriana con 26 años de historia en la capital española"
+    }
+  ],
+  "failures": []
+}

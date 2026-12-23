@@ -1,0 +1,53 @@
+{
+  "domain": "elnuevosiglo.com.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que El Nuevo Siglo es un periódico diario colombiano fundado en 1936, con web oficial en el dominio evaluado. La propia cabecera (E1, E2) muestra una redacción extensa con secciones variadas, lo que indica actividad editorial real. Los verificadores no arrojan resultados negativos (E5), aunque la ausencia de resultados no prueba fiabilidad. Wikipedia menciona su fundación por conservadores (Laureano Gómez), lo que sitúa su orientación como derechista. Cumple los criterios para aprobación: medio con identidad periodística verificada externamente como diario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elnuevosiglo.com.co/",
+      "own": true,
+      "text": "título: El Nuevo Siglo | Noticias de Bogotá, Colombia y el mundo; og:site_name: El Nuevo Siglo; descripción: Noticias de Colombia, últimas noticias de hoy en Bogotá, Colombia y el mundo, periódico diario El Nuevo Siglo, últimas noticias de Colombia y el mundo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elnuevosiglo.com.co/quienes-somos",
+      "own": true,
+      "text": "Pasar al contenido principal Iniciar sesión Menú Buscar Buscar Secciones SERVICIOS Suscripciones Impresos Clasificados judiciales y edictos Puntos de venta Política Off the record Protagonista Entrevista Nación Loterías Internacional Economía Opinión Columnistas Cultura Editorial Top Bogotá Bienestar Deportes Fútbol + Deportes IA Emprendedores El periódico Quiénes somos Contacto Puntos de venta Suscríbase Publicidad Especiales Tu cuenta Inicia sesión para guardar noticias, comentar y seguir tus temas. Iniciar sesión Crear cuenta Síguenos Suscríbete El Nuevo Siglo Buscar Buscar Iniciar sesión Navegación principal SERVICIOS Suscripciones Impresos Clasificados judiciales y edictos Puntos de venta Política Off the record Protagonista Entrevista Nación Loterías Internacional Economía Opinión Co…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Nuevo_Siglo",
+      "own": false,
+      "text": "El Nuevo Siglo. editorial periodística colombiana. El Nuevo Siglo es un periódico diario colombiano, fundado el 1 de febrero de 1936 por los conservadores Laureano Gómez y José de la Vega en Bogotá."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3050132",
+      "own": false,
+      "text": "El Nuevo Siglo: editorial periodística colombiana. Es: diario. País: Colombia. Desde: 1936. Web oficial: http://elnuevosiglo.com.co/ (el dominio elnuevosiglo.com.co)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnuevosiglo.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alcalde de Sincelejo no aceptó cargos de presunta corrupción | España: líder de Vox garantiza la investidura de Núñez Feijóo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

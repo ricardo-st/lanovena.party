@@ -1,0 +1,16 @@
+domain: hoydiariodelmagdalena.com.co
+name: 'Hoy Diario del Magdalena'
+status: revisar
+kind: diario
+country: CO
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad, propietario ni trayectoria.'
+  - 'Se autodefine como diario regional de Santa Marta sin posibilidad de corroboración independiente.'
+evidence:
+  - { label: 'Página principal', url: 'https://hoydiariodelmagdalena.com.co/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hoydiariodelmagdalena.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

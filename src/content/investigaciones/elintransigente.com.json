@@ -1,0 +1,51 @@
+{
+  "domain": "elintransigente.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) identifica El Intransigente como un diario argentino con web oficial en el dominio elintransigente.com, lo que activa la regla de aprobación por ser un medio descrito como periódico en Wikidata. La página principal (E2) y el aviso legal (E3) confirman que es un medio activo con secciones editoriales definidas. No hay resultados en verificadores (E5), pero tampoco hay señales de vetado. Sin embargo, no se ha identificado propietario ni redacción de forma externa; la ausencia de esa información impide otorgar una fiabilidad alta. Se aprueba conforme a la regla de Wikidata, con fiabilidad B al no conocerse el propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elintransigente.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-04-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elintransigente.com/",
+      "own": true,
+      "text": "título: Últimas Noticias de Argentina y el mundo en tiempo real - El Intransigente: Últimas noticias de Argentina y el mundo en tiempo real; og:site_name: El Intransigente: Últimas noticias de Argentina y el mundo en tiempo real; descripción: El intransigente ofrece las ultimas noticias sobre politica , economia y deportes de Argentina en tiempo real, basado en su principio editorial que la verdad debe contarse entera, siempre."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elintransigente.com/2026/12/22/camara-diputados-aprobo-proyecto-contra-juego-ilegal-giro-senado/",
+      "own": true,
+      "text": "ÚLTIMAS NOTICIAS POLÍTICA ECONOMÍA MINERÍA SOCIEDAD MUNDO DEPORTES BOCA JUNIORS RIVER PLATE ESPECTÁCULO LOTERIAS VIDA Y ESTILO RECETAS HISTORIAS QUE INSPIRAN JOSÉ DE ÁLZAGA Seguinos Hola, qué estás buscando? POLÍTICA La Cámara de Diputados aprobó el proyecto contra el juego ilegal y lo giró al Senado POLÍTICA «Solo así pueden sancionar leyes»: Cecilia Moreau denunció personal con armas largas en plena sesión POLÍTICA Javier Milei sostuvo que el petróleo duplicó su precio y golpeó la economía mundial: «Les agradezco por soportar» POLÍTICA Juan Grabois cuestionó el proyecto contra las apuestas ilegales en Diputados: «Es una mala ley» POLÍTICA Juan Carlos Giordano repudió a Javier y Karina Milei por su presencia en Diputados (BUENOS AIRES).- « No vamos a permitir que por la ventana se desande…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3027765",
+      "own": false,
+      "text": "El Intransigente: periódico de la Argentina. Es: diario. Desde: 1920. Web oficial: http://www.elintransigente.com/ (el dominio elintransigente.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elintransigente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Causa $LIBRA: la PIA presentó una nueva queja para reabrir la investigación contra Javier y Karina Milei"
+    }
+  ],
+  "failures": []
+}

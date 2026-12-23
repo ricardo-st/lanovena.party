@@ -1,0 +1,19 @@
+domain: kaosenlared.net
+name: 'Kaos en la Red'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: izq
+admiralty: D
+reasons:
+  - 'Medio alternativo de contrainformación según Wikipedia, no un periódico ni agencia establecida.'
+  - 'Autodescripción como colectivo anticapitalista sin verificación externa que respalde fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/kaosenlared.net' }
+  - { label: 'Página principal', url: 'https://kaosenlared.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://kaosenlared.net/col%c2%b7lectiu-kaos-en-la-red-quienes-somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Medio_alternativo_de_informaci%C3%B3n' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5957996' }
+vettedAt: 2026-12-23
+vettedBy: modelo

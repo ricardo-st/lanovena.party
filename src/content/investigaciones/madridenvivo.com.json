@@ -1,0 +1,51 @@
+{
+  "domain": "madridenvivo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "E2 y E3 indican que Madrid en Vivo se presenta como una asociación de salas de conciertos y espectáculos con agenda cultural, no como un medio de comunicación tradicional. E6 menciona su 25 aniversario como asociación. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su naturaleza ni su actividad editorial. E4 es irrelevante (habla de un álbum). E5 no aporta nada. Al carecer de prueba externa verificable, no puedo aprobarlo automáticamente, pero su condición de organizador/asociación del sector le da algún peso. Queda en revisar hasta confirmar con fuente externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madridenvivo.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-07-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://madridenvivo.com/",
+      "own": true,
+      "text": "título: Madrid en Vivo - Agenda de Conciertos y Espectáculos en Madrid; og:site_name: Madrid en Vivo; descripción: Madrid en Vivo: Asociación de salas conciertos y espectáculos - Agenda de conciertos en Madrid: salas, tablaos y teatros musicales."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://madridenvivo.com/",
+      "own": true,
+      "text": "¡SUSCRÍBETE A NUESTRA NEWSLETTER! DESCUBRE TODAS LAS NOVEDADES He leído y acepto el Aviso Legal y la Política de Privacidad Δ COLABORADORES Contacto Calle San Bernardo 5-7, Escalera C, 1o, Oficina 33, 28013, Madrid miguelhm@madridenvivo.com Información Aviso legal Política de privacidad Política de privacidad en RRSS Política de Cookies Quiénes somos Zona Asociados Diseñado por © Madrid en Vivo 2026. Todos los derechos reservados. hola mundo Gestionar el consentimiento de las cookies Utilizamos tecnologías como las cookies para almacenar y/o acceder a la información del dispositivo. Lo hacemos para mejorar la experiencia de navegación y para mostrar anuncios personalizados. El consentimiento a estas tecnologías nos permitirá procesar datos como el comportamiento de navegación o los ID's ún…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Una_noche_en_Madrid_(en_vivo)",
+      "own": false,
+      "text": "Una noche en Madrid (en vivo). álbum en vivo de Marco Antonio Solis. Una noche en Madrid es un Álbum en vivo de Marco Antonio Solís lanzado el 10 de junio del 2008. Este álbum fue grabado en el Palacio de congresos en, el 12 de octubre de 2007 y se convirtió en el top número ocho en el Billboard Top Latin Albums para Solís, empatando el récord de más álbumes número uno en la lista con Luis Miguel."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridenvivo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid en Vivo pone el broche a su 25 aniversario rememorando los orígenes de la asociación: De «garitos» a Patrimonio Cultural"
+    }
+  ],
+  "failures": []
+}

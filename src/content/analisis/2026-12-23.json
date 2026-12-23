@@ -1,0 +1,1577 @@
+{
+  "day": "2026-12-23",
+  "vetted": [
+    {
+      "domain": "rankia.com",
+      "status": "revisar",
+      "reason": "Se describe como comunidad financiera con foros y blogs, no como medio periodístico."
+    },
+    {
+      "domain": "emergent.sh",
+      "status": "revisar",
+      "reason": "El sitio es una empresa de herramientas SaaS de IA, no un medio de comunicación identificable."
+    },
+    {
+      "domain": "box-office.es",
+      "status": "revisar",
+      "reason": "Propietario identificado como Duesse Communication Italia mediante autodeclaración."
+    },
+    {
+      "domain": "clavoardiendo-magazine.com",
+      "status": "revisar",
+      "reason": "Medio con actividad editorial sostenida desde 2015, pero sin prueba externa (Wikipedia, Wikidata) que confirme su identidad ni reputación."
+    },
+    {
+      "domain": "elnuevosiglo.com.co",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como diario colombiano con web oficial en este dominio."
+    },
+    {
+      "domain": "primeintellect.ai",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman externamente que es una empresa real con web oficial en este dominio."
+    },
+    {
+      "domain": "elperiodista.cl",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como medio digital chileno con web oficial en este dominio."
+    },
+    {
+      "domain": "consaludmental.org",
+      "status": "aprobado",
+      "reason": "Wikidata identifica la entidad como ONG española con web oficial en este dominio."
+    },
+    {
+      "domain": "informat.ro",
+      "status": "revisar",
+      "reason": "Se autodefine como agregador de resúmenes de otras publicaciones, sin propietario identificable."
+    },
+    {
+      "domain": "pnt.cl",
+      "status": "revisar",
+      "reason": "Propietario identificado (Medios Digitales de Chile S.A.) solo por autodeclaración."
+    },
+    {
+      "domain": "madridenvivo.com",
+      "status": "revisar",
+      "reason": "Se autodefine como asociación de salas y agenda cultural, no como medio de prensa."
+    },
+    {
+      "domain": "noticiasparamunicipios.com",
+      "status": "revisar",
+      "reason": "Medio digital local con estructura de periódico, pero sin propietario identificado."
+    },
+    {
+      "domain": "noescinetodoloquereluce.com",
+      "status": "revisar",
+      "reason": "Web de cine con antigüedad (desde 2008) pero sin propietario ni redacción identificados por fuentes externas."
+    },
+    {
+      "domain": "actualidadvalencia.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio; solo se conoce por su propia web."
+    },
+    {
+      "domain": "scherzo.es",
+      "status": "aprobado",
+      "reason": "Wikidata identifica Scherzo como revista española (1985-) con web oficial en este dominio; la propia web confirma esa identidad."
+    },
+    {
+      "domain": "alertachiapas.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como medio digital mexicano de noticias con web oficial en este dominio."
+    },
+    {
+      "domain": "almomento.net",
+      "status": "revisar",
+      "reason": "Propietario y redacción identificados por el propio medio (E3), con dominio antiguo (E1)."
+    },
+    {
+      "domain": "avocesdecarabanchel.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (VOCES MEDIA S.L) solo por el propio medio, sin confirmación externa."
+    },
+    {
+      "domain": "cadiznoticias.es",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificados; el aviso legal no aporta datos."
+    },
+    {
+      "domain": "correodelcaroni.com",
+      "status": "revisar",
+      "reason": "Wikidata lo describe como diario venezolano con web oficial en este dominio."
+    },
+    {
+      "domain": "cuatrecasas.com",
+      "status": "aprobado",
+      "reason": "Fuente primaria: web oficial de un despacho de abogados sobre sus propias noticias."
+    },
+    {
+      "domain": "diarioelnorte.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores); solo RDAP y titulares propios."
+    },
+    {
+      "domain": "diariolalibertad.com",
+      "status": "revisar",
+      "reason": "Medio se autodenomina diario digital colombiano con sede en Barranquilla, pero sin propietario identificado externamente."
+    },
+    {
+      "domain": "elcolombiano.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican El Colombiano como diario colombiano con web oficial en este dominio."
+    },
+    {
+      "domain": "elgeneracionalpost.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni trayectoria del medio."
+    },
+    {
+      "domain": "elintransigente.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como diario argentino con web oficial en este dominio."
+    },
+    {
+      "domain": "eltelescopiodigital.com",
+      "status": "revisar",
+      "reason": "Medio local con antigüedad pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni su propietario."
+    },
+    {
+      "domain": "eltime.es",
+      "status": "revisar",
+      "reason": "Se identifica como periódico digital local de La Palma por sus propias páginas."
+    },
+    {
+      "domain": "eluniversal.com.co",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como diario colombiano desde 1948 con web oficial en este dominio."
+    },
+    {
+      "domain": "gacetaperutv.pe",
+      "status": "revisar",
+      "reason": "Director e identidad editorial constan en aviso legal propio, pero sin confirmación externa."
+    },
+    {
+      "domain": "globaloilshock.com",
+      "status": "vetado",
+      "reason": "Dominio recién registrado (abril 2026) sin propietario ni redacción identificables."
+    },
+    {
+      "domain": "gob.mx",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que gob.mx es la web oficial del gobierno federal de México."
+    },
+    {
+      "domain": "hdnh.es",
+      "status": "vetado",
+      "reason": "Sin propietario identificado ni prueba externa (Wikipedia, verificadores)."
+    },
+    {
+      "domain": "hechosdehoy.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Media Marketing y Web, S.L."
+    },
+    {
+      "domain": "hoydiariodelmagdalena.com.co",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad, propietario ni trayectoria."
+    },
+    {
+      "domain": "kaosenlared.net",
+      "status": "revisar",
+      "reason": "Medio alternativo de contrainformación según Wikipedia, no un periódico ni agencia establecida."
+    },
+    {
+      "domain": "lapostanoticias.com.ar",
+      "status": "revisar",
+      "reason": "Medio local sin prueba externa de identidad editorial ni verificaciones."
+    },
+    {
+      "domain": "lasillarota.com",
+      "status": "revisar",
+      "reason": "Medio con estructura editorial visible pero sin prueba externa de propietario ni redacción."
+    },
+    {
+      "domain": "lavozdelsur.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico local de Jerez de la Frontera (España)."
+    },
+    {
+      "domain": "noteolvidesdelsaharaoccidental.org",
+      "status": "vetado",
+      "reason": "Sin propietario, sin redacción identificable, sin prueba externa (Wikipedia, Wikidata o verificadores); blog de nicho sin criterio editorial."
+    },
+    {
+      "domain": "gob.mx",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que gob.mx es la web oficial del gobierno federal de México."
+    },
+    {
+      "domain": "tecnautas.cl",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (Wikipedia, Wikidata, verificadores); sin propietario ni redacción identificables; sin página legal."
+    },
+    {
+      "domain": "objetivocastillalamancha.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la existencia y fiabilidad del medio."
+    },
+    {
+      "domain": "acn.cu",
+      "status": "revisar",
+      "reason": "Agencia estatal de noticias de Cuba según Wikidata."
+    },
+    {
+      "domain": "ociolatino.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores); toda la información procede del propio medio."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 314,
+      "picked": [
+        {
+          "title": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán continuará al frente del Senado",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
+          "letter": "B"
+        },
+        {
+          "title": "Abascal da por hecha la investidura de Feijóo y cree PP y Vox podrían llegar a las consultas con el Rey sin acuerdo",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-abascal-da-hecha-investidura-feijoo-cree-pp-vox-podrian-llegar-consultas-rey-acuerdo-20261222133028.html",
+          "letter": "B"
+        },
+        {
+          "title": "Prórroga del escudo anticrisis en el BOE: despidos prohibidos hasta el 31 de enero y más plazo para el Moves III",
+          "outlet": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVTdjMk5WMjZqdldTUHdVM1ZPSHVMTWZkcUVBeWVVVVl5MzYxZ1ZYc29qNmhydjFzSVdDT184VWsyLVUxOVZ0RkxmM2pUaWM2MjU1eDdtNEtISjAzM2hTUlo2ZWdYa00wNlhsT1ZHVU4zZlVRVlc0N2liamxjVTY2bkVIUkJaS3R4aFdIYVgzSEI?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "España recibe 21.322,6 millones de euros en el último desembolso del Plan de Recuperación",
+          "outlet": "La Moncloa",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTGtGYUxpN1RMaVpNYUlxUE9zLTJrbVBBbGR5MVN4d2dmZXU1QkRUSDFGOGhib3QwUV9sUVFscjQxWkFSZG9tUS1FZDVRVnA3cUdZTmszb0VjQTNaU1FUeGJ3cFYtcUk1Z2VXVTBKdEx5WVVRMVVhbXRFbEdZZVY4XzE4VXkwVUlEQ21hcGphNl9JODlxcWY3Y3FPcUExNDZEanlyeGlHOUxPZ3NpUVhVbTZ5SUN3YkRSXzJVX01HdnQ1ZnBZM093cFh3aExZWHZUMF9uUFlaQXdWdEJuU0E?oc=5",
+          "letter": "A"
+        },
+        {
+          "title": "El Gobierno limita la entrega de documentación al PP hasta la investidura de Alberto Núñez Feijóo",
+          "outlet": "Radio Televisión Canaria",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFFUWJ6Y2ZuZVRPczBncG15OXlSa3BIcWJVckRHUXQtcjZNb3JSTkhjUlRmUE1lQVE4RThWNk5TM0F4SFUxaThETWJrNmxxanhOT2V4V1BLZHpHQVR5NjFhRk00N0FZU0FmRDRuWmM5SjVmVjRLZ1Jma0c0UjgtOGlIZ1JIRmdzaFE?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Feijóo pone a Cayetana Álvarez de Toledo en el Congreso y Rollán en el Senado",
+        "bluf": "Feijóo pone a Cayetana Álvarez de Toledo en el Congreso; Rollán repite en el Senado. Abascal da por hecha la investidura. El BOE prorroga la prohibición de despidos hasta el 31 de enero.",
+        "facts": [
+          {
+            "text": "El PP informa el 22 de diciembre de 2026 de que Alberto Núñez Feijóo, presidente del PP, designó a Cayetana Álvarez de Toledo para presidir el Congreso y de que Pedro Rollán continuará en el Senado. Las Cortes se constituyen el 23 de diciembre de 2026.",
+            "quote": "Cayetana Álvarez de Toledo estará al frente del Congreso, mientras que Pedro Rollán repetirá en el Senado. Este miércoles se constituyen las Cortes y, oficialmente, echa a andar la XVI legislatura.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Radio Televisión Canaria informa el 22 de diciembre de 2026 de que el Gobierno en funciones enviará al PP información adicional sobre los asuntos más urgentes del traspaso y de que el resto de la documentación esperará hasta la investidura de Alberto Núñez Feijóo. Dos reuniones en la Moncloa: política exterior, 75 minutos; economía, dos horas.",
+            "quote": "El resto de la documentación solicitada tendrá que esperar hasta que Alberto Núñez Feijóo sea investido presidente del Ejecutivo.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las Cortes se constituyen el 23 de diciembre de 2026 con Cayetana Álvarez de Toledo en el Congreso y Pedro Rollán en el Senado, y Feijóo recibe las consultas del rey antes del 8 de enero de 2027 con el acuerdo programático PP-Vox sin cerrar.",
+        "term": "probable",
+        "assumption": "Que el calendario de consultas con el rey se mantenga en la semana del 28 de diciembre de 2026 y que la designación de las presidencias no cambie tras la constitución.",
+        "answer": {
+          "state": "respondida",
+          "text": "PP y Vox cierran la Mesa: Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado; las Cortes se constituyen el 23 de diciembre. El BOE prorroga la prohibición de despidos hasta el 31 de enero. Pendiente el acuerdo programático."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Alberto Núñez Feijóo ha decidido que Cayetana Álvarez de Toledo sea la próxima presidenta del Congreso de los Diputados […] En el caso del Senado la apuesta vuelve a ser Pedro Rollán."
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "Cayetana Álvarez de Toledo Peralta-Ramos (Madrid, 1974) será elegida presidenta del Congreso este miércoles durante el acto fundacional de la XVI legislatura"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "El líder del PP, Alberto Núñez Feijóo, ha elegido a su 'número dos' de la lista por Madrid, Cayetana Álvarez de Toledo, como su candidata para presidir el Congreso de los Diputados, mientras que ha decidido que Pedro Rollán repita como presidente del Senado"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "La apuesta de Alberto Núñez Feijóo para presidir las Cortes de la XVI Legislatura son Cayetana Álvarez de Toledo para el Congreso y Pedro Rollán para continuar al frente del Senado"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "Cayetana Álvarez de Toledo será la presidenta del Congreso y Pedro Rollán presidirá el Senado. Así lo acaban de confirmar fuentes del PP"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "El Gobierno en funciones ha vuelto a reunirse con PP y Vox en Moncloa. Lo ha hecho en dos encuentros por el traspaso de poderes, en materia de economía y hacienda. La primera reunión, sobre política exterior, ha durado 75 minutos."
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "El Gobierno en funciones de Pedro Sánchez se ha comprometido este martes a enviar \"información adicional\" a PP y Vox sobre \"los asuntos más urgentes\", después de dos reuniones de más de tres horas"
+        },
+        {
+          "fact": 2,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "El Gobierno enviará al PP los datos urgentes del traspaso de poderes y dejará el resto para después de la investidura de Feijóo"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Nuevo Siglo",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen añade que 'Abascal da por hecha la investidura' y que 'el BOE prorroga la prohibición de despidos hasta el 31 de enero': ni esos hechos ni ninguna de las ocho fuentes los recogen. La fuente solo habla de nombres 'despejados' y de la 'futura presidenta' antes del voto del miércoles.",
+        "unsupported": "Falla (b): el hecho 1 y su fuente cubren solo la designación de los presidentes de Congreso y Senado; no hablan del calendario de consultas con el Rey, del 8 de enero de 2027 ni de que el acuerdo programático PP-Vox siga sin cerrar, que es lo que sostiene el plazo del juicio.",
+        "verdict": "retirar",
+        "alternative": "También cabe leer los hechos como el simple cierre del reparto de mesas PP-Vox y una señal política de Feijóo frente a Sánchez, sin que de ahí se deduzca ningún calendario de investidura ni el estado de un futuro pacto de coalición.",
+        "missing": "Falta fuente sobre el calendario de consultas con el Rey y el estado del acuerdo PP-Vox, y fuentes (o hechos) que sostengan lo de Abascal y la prórroga del BOE citadas en el resumen."
+      },
+      "story": {
+        "title": "Feijóo elige a Álvarez de Toledo para el Congreso; Rollán repite en el Senado",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Europa Press, Feijóo ha elegido a Cayetana Álvarez de Toledo para presidir el Congreso.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+                  "text": "ha elegido a su 'número dos' de la lista por Madrid, Cayetana Álvarez de Toledo, como su candidata para presidir el Congreso"
+                }
+              ]
+            },
+            {
+              "text": "Pedro Rollán repetirá como presidente del Senado, también según Europa Press.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-feijoo-elige-cayetana-alvarez-toledo-presidir-congreso-pedro-rollan-repetira-senado-20261222125512.html",
+                  "text": "mientras que ha decidido que Pedro Rollán repita como presidente del Senado"
+                }
+              ]
+            },
+            {
+              "text": "Según La Vanguardia, PP y Vox cerraron un acuerdo para las mesas del Congreso y del Senado: el PP presidirá ambas cámaras.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+                  "text": "El PP y Vox cierran el 21 de diciembre de 2026 un acuerdo para la Mesa del Congreso y del Senado"
+                },
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+                  "text": "el PP presidirá ambas cámaras y Vox tendrá presencia en cada una"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Las Provincias, la sesión constitutiva de las Cortes es el miércoles 23 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre"
+                }
+              ]
+            },
+            {
+              "text": "Según La Vanguardia, PP y Vox no podrán poner en marcha su agenda desde el Gobierno hasta la investidura de Feijóo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
+                  "text": "hasta que Feijóo no sea investido, PP y Vox no podrán poner en marcha su agenda política desde el Gobierno"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Radio Televisión Canaria informa de que el Gobierno en funciones se ha comprometido a enviar información urgente al PP.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Radio Televisión Canaria",
+                  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFFUWJ6Y2ZuZVRPczBncG15OXlSa3BIcWJVckRHUXQtcjZNb3JSTkhjUlRmUE1lQVE4RThWNk5TM0F4SFUxaThETWJrNmxxanhOT2V4V1BLZHpHQVR5NjFhRk00N0FZU0FmRDRuWmM5SjVmVjRLZ1Jma0c0UjgtOGlIZ1JIRmdzaFE?oc=5",
+                  "text": "se ha comprometido a enviar al Partido Popular información adicional sobre los asuntos más urgentes del traspaso de poderes"
+                }
+              ]
+            },
+            {
+              "text": "El resto de la documentación esperará hasta la investidura de Feijóo, según la misma fuente.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Radio Televisión Canaria",
+                  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFFUWJ6Y2ZuZVRPczBncG15OXlSa3BIcWJVckRHUXQtcjZNb3JSTkhjUlRmUE1lQVE4RThWNk5TM0F4SFUxaThETWJrNmxxanhOT2V4V1BLZHpHQVR5NjFhRk00N0FZU0FmRDRuWmM5SjVmVjRLZ1Jma0c0UjgtOGlIZ1JIRmdzaFE?oc=5",
+                  "text": "el resto de la documentación solicitada tendrá que esperar hasta que Alberto Núñez Feijóo sea investido presidente del Ejecutivo"
+                }
+              ]
+            },
+            {
+              "text": "Ninguna de las fuentes recoge normas publicadas en el BOE, y la base son medios sin documento oficial que lo confirme.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que las reuniones se celebraran en la Moncloa — Hubo dos reuniones en la Moncloa, de 75 minutos sobre política exterior y de dos horas sobre economía."
+        ]
+      },
+      "durations": {
+        "analyse": 232.8,
+        "bodies": 1.6,
+        "contrast": 90.2,
+        "gather": 0.2,
+        "narrate": 37.8,
+        "redteam": 60.7,
+        "triage": 5.3
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 314,
+      "picked": [
+        {
+          "title": "\"Jorge Buxadé\" discute en directo con sus asesores por los que le investiga la Fiscalía Europea: \"Que me vayan a empurar por estos incompetentes...\"",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOWctZG0tbVdMc3NOZ01wZm9qd1l6ZnpvYkZ2STF2bUtwZkVGZkpXeExVckgxZ19CeTB2TGtWTXo2Qk41OVVrNEhwQnRQY25ubTZKQVZBVTRCbW5Oemc5UEJmaXhMdWVmX20zbXZoWlVpWl9IUFNIaHctc0o0LVljb0U2emRha25Lb0VpaDQ3alZNMlVZbnhTaUxraTBRSFlocVZSS0hXd19aRHdZNmUtSEc1WUhPUHhWQmhwQWF5Um5fYWFCWlNoNXRMSFU4LTdudTUtT0hfRVE2Vnd6OFB2cE5uYzRBWEtTQTVDaUJhWUdpVkdTdWVqMm0wRFJCU2J6eVNIejVqTGdoczNESkRDbnZpR203R3lXR1Z6aUVUYURhd9IBogJBVV95cUxPdVZ1R29QRS0yMTBzTTdlM1BlNUJ4dlBsZ3U1VUpodWRxV2NpS2t1SjVIbnFTUDBnT013dHlRVHlrUDJzR3FjM0xiSE5ubl9zNmMtcm1UaXBiNTBiMDVwam10N29vUVg2U2dEbWRBckZUODBxLVNxRlExTHBPeC1EeXVnd2dDdURnMTlxVVk3Rl9FN0pyeHp3QTV1MUxPeE5JaFVpTHV1d1QyT2ZUWERZRVJmVlN4OUd1cjBnZTVzcHdXa3lWOGpYLXlRbnc3dGRzN254SXRKTnJpbFRuWEg3X3B1NXQyX1EzMlhDcGIteFNtbXN1MDBCb3R0WXVfdE1OMXR3V2JFSkpJUUZDMEVic2hKMW1kT2x6ejh6RDY0S2JiUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Libertad provisional para Ferrer y Llera, del CPE de Valencia, por el caso Spider",
+          "outlet": "Diario de Sevilla",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnZnanNrb1owU2JxMGV4c281QWtBa2FvOEQ3N3VzamY4b1k2VXBhb0JEZXkwRW9vMlFBQ3plYWd2bnFTaE5aTEVIVnI4akVkc3R5SWdmM0xXMzZIY3Eyd1dnUmNqMV9KblBITEpQb1gwalFuaFBHOVV1YWxaWVFBbDVFQzAtZktZcy1yMnY1Mi1Vd2RUOVpTbNIBngFBVV95cUxPZldmb0w5TWdWMDczVnhkVTBZc3JNZnhPTGRxVUVmRjhWNjFGcEV3OWNhSDhNOGtBQnUzWmhKVy1WbzBXOC10U0JOUlBaNUZPb1hpX3VLU3EwN2ZlT282UFZqYzlteXRpc0V4UHFTbENMMktER09wTno1Xy1QNnk1Z0NEX2ptSjZDRk9BQmhQMlhLbFVDY2NLWF8yZTdIQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Rafael Delgado no ingresará en prisión provisional por su condena en la 'Trama eólica'",
+          "outlet": "Diario de Burgos",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTl2T1JkbWp0OURsY0psc0kzdDliTXN3UGJ2LUU0RURlenIxZnNkNUo3UklXSzhUdFZTMVFNdmxGRWFHLVZuYTVrcm1jSWlTV3VtTFlSTlVKaHhaTXpIUXBhSWd0VzB6VzZvYmNGcTdCM3pacWdnQTk4N0tPM21FOUdkUFlRVHVpS01DaGkxQ1pjaUp1UmhMbWZ4WmFDQWpxTEFrVDVJNF9wMGE1cGRyaVlMNnJZTW94X3FJNVIyYkJpQVB2MTdaU1NLTW0?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Fiscalía Europea investiga a Jorge Buxadé, informa laSexta",
+        "bluf": "LaSexta informa de que la Fiscalía Europea investiga a Jorge Buxadé. Rafael Delgado no ingresa en prisión provisional por su condena en la trama eólica. Hay libertad provisional en el caso Spider de Valencia.",
+        "facts": [
+          {
+            "text": "LaSexta informa el 22 de diciembre de 2026 de que la Fiscalía Europea investiga a Jorge Buxadé, que discute en directo con sus asesores por el motivo de la investigación. La fuente no informa del objeto de la causa ni del cargo que ocupa Buxadé.",
+            "quote": "\"Jorge Buxadé\" discute en directo con sus asesores por los que le investiga la Fiscalía Europea: \"Que me vayan a empurar por estos incompetentes...\"",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Diario de Burgos informa el 22 de diciembre de 2026 de que Rafael Delgado no ingresará en prisión provisional por su condena en la trama eólica. La fuente no informa de la pena impuesta ni del cargo que ocupa Delgado.",
+            "quote": "Rafael Delgado no ingresará en prisión provisional por su condena en la 'Trama eólica'",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Diario de Sevilla informa el 22 de diciembre de 2026 de la libertad provisional de Ferrer y Llera, del CPE de Valencia, en el caso Spider. La fuente no informa del delito investigado ni de si hay cargos públicos o partidos afectados.",
+            "quote": "Libertad provisional para Ferrer y Llera, del CPE de Valencia, por el caso Spider",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La investigación de la Fiscalía Europea sobre Jorge Buxadé no pasa a acusación formal ni a juicio oral antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "que la investigación de la Fiscalía Europea que cita laSexta esté abierta en la fecha del informe y no archivada.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 22 de diciembre de 2026 avanzan tres causas: la Fiscalía Europea investiga a Jorge Buxadé; Rafael Delgado no ingresa en prisión provisional por su condena en la trama eólica; hay libertad provisional en el caso Spider. Ninguna fuente identifica cargo o partido."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (b): el hecho 1 es solo un titular de laSexta sobre una discusión en directo y no dice la fase procesal, el objeto ni el ritmo de la causa; el juicio se apoya en la ausencia de datos, no en la base citada.",
+        "verdict": "retirar",
+        "alternative": "La causa podría estar en fase avanzada o, por el contrario, archivarse o derivar a la jurisdicción nacional (aforamiento), y en ningún caso el silencio informativo permite fijar un plazo de 18 meses.",
+        "missing": "Falta el objeto y la fase procesal de la causa (apertura formal, imputación o archivo) y la versión de Buxadé o de la Fiscalía Europea para contrastar."
+      },
+      "story": {
+        "title": "Fiscalía Europea investiga a Buxadé; Delgado sin prisión provisional; Ferrer y Llera en libertad",
+        "paragraphs": [
+          [
+            {
+              "text": "LaSexta informa de que la Fiscalía Europea investiga a Jorge Buxadé.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPOWctZG0tbVdMc3NOZ01wZm9qd1l6ZnpvYkZ2STF2bUtwZkVGZkpXeExVckgxZ19CeTB2TGtWTXo2Qk41OVVrNEhwQnRQY25ubTZKQVZBVTRCbW5Oemc5UEJmaXhMdWVmX20zbXZoWlVpWl9IUFNIaHctc0o0LVljb0U2emRha25Lb0VpaDQ3alZNMlVZbnhTaUxraTBRSFlocVZSS0hXd19aRHdZNmUtSEc1WUhPUHhWQmhwQWF5Um5fYWFCWlNoNXRMSFU4LTdudTUtT0hfRVE2Vnd6OFB2cE5uYzRBWEtTQTVDaUJhWUdpVkdTdWVqMm0wRFJCU2J6eVNIejVqTGdoczNESkRDbnZpR203R3lXR1Z6aUVUYURhd9IBogJBVV95cUxPdVZ1R29QRS0yMTBzTTdlM1BlNUJ4dlBsZ3U1VUpodWRxV2NpS2t1SjVIbnFTUDBnT013dHlRVHlrUDJzR3FjM0xiSE5ubl9zNmMtcm1UaXBiNTBiMDVwam10N29vUVg2U2dEbWRBckZUODBxLVNxRlExTHBPeC1EeXVnd2dDdURnMTlxVVk3Rl9FN0pyeHp3QTV1MUxPeE5JaFVpTHV1d1QyT2ZUWERZRVJmVlN4OUd1cjBnZTVzcHdXa3lWOGpYLXlRbnc3dGRzN254SXRKTnJpbFRuWEg3X3B1NXQyX1EzMlhDcGIteFNtbXN1MDBCb3R0WXVfdE1OMXR3V2JFSkpJUUZDMEVic2hKMW1kT2x6ejh6RDY0S2JiUQ?oc=5",
+                  "text": "Jorge Buxadé\" discute en directo con sus asesores por los que le investiga la Fiscalía Europea"
+                }
+              ]
+            },
+            {
+              "text": "Diario de Burgos informa de que Rafael Delgado no ingresará en prisión provisional por su condena en la trama eólica.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Diario de Burgos",
+                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTl2T1JkbWp0OURsY0psc0kzdDliTXN3UGJ2LUU0RURlenIxZnNkNUo3UklXSzhUdFZTMVFNdmxGRWFHLVZuYTVrcm1jSWlTV3VtTFlSTlVKaHhaTXpIUXBhSWd0VzB6VzZvYmNGcTdCM3pacWdnQTk4N0tPM21FOUdkUFlRVHVpS01DaGkxQ1pjaUp1UmhMbWZ4WmFDQWpxTEFrVDVJNF9wMGE1cGRyaVlMNnJZTW94X3FJNVIyYkJpQVB2MTdaU1NLTW0?oc=5",
+                  "text": "Rafael Delgado no ingresará en prisión provisional por su condena en la 'Trama eólica'."
+                }
+              ]
+            },
+            {
+              "text": "Diario de Sevilla informa de la libertad provisional de Ferrer y Llera, del CPE de Valencia, en el caso Spider.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Diario de Sevilla",
+                  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQnZnanNrb1owU2JxMGV4c281QWtBa2FvOEQ3N3VzamY4b1k2VXBhb0JEZXkwRW9vMlFBQ3plYWd2bnFTaE5aTEVIVnI4akVkc3R5SWdmM0xXMzZIY3Eyd1dnUmNqMV9KblBITEpQb1gwalFuaFBHOVV1YWxaWVFBbDVFQzAtZktZcy1yMnY1Mi1Vd2RUOVpTbNIBngFBVV95cUxPZldmb0w5TWdWMDczVnhkVTBZc3JNZnhPTGRxVUVmRjhWNjFGcEV3OWNhSDhNOGtBQnUzWmhKVy1WbzBXOC10U0JOUlBaNUZPb1hpX3VLU3EwN2ZlT282UFZqYzlteXRpc0V4UHFTbENMMktER09wTno1Xy1QNnk1Z0NEX2ptSjZDRk9BQmhQMlhLbFVDY2NLWF8yZTdIQQ?oc=5",
+                  "text": "Libertad provisional para Ferrer y Llera, del CPE de Valencia, por el caso Spider."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las tres fuentes son titulares sin delito, pena ni cargo confirmados, y ninguna se contrasta con otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 74.2,
+        "bodies": 0.7,
+        "contrast": 1.5,
+        "gather": 0.2,
+        "narrate": 26.8,
+        "redteam": 52.2,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 314,
+      "picked": [
+        {
+          "title": "El canciller chino pide a UE reforzar cooperación y evitar visión de China como adversario",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRWlKQkpPd3lWMlpYekxlRG13R0NBZFhjOFVPX2ZhTlRld3NlVmZzWDdJVTBqQTEyRVRaMFl2czBBbkhNTGtVOXN0aFdBMXNXY3BWaWxLUzFoV3hXMkNzaFNuNUNRaXlWQld4TTRIdEtQU2dvUUU4TUhhSGU1UFNTbVJJSm9oTFBoYkFuaTNVWkhKNG9OeFBva0Fjb0M0TGZ6UUcyV2FNVERTR01rTDdxYUxDV05rbE9jWTM2UmRQWndTYm40alo5V2swUkZLWWFOZW5jZHlPeVVoZGPSAfYBQVVfeXFMUHphVk85aEhlTXp6YXB0UTg2dWJUbFY2YUhWM09Ob3luNXRYZVM5Zmo1STQ0NUZ0cDc4RFd6T19JOTFWX1VwTWpteDhSYVBxTDdOeHBLbmR1UE05ZlRTLV9WWE9DZ0JMRUxYdGhMWWlTU25ZQlVjNnY1OTJ6b3hMZW53RW1rbzNIOXNrSVIwT2t4QjFuWDNsX0g4WHdaQ2Nrejl0WkhpTmZvVzR4WDNKRlkydTdFV1dqZXhIRXo1NlNaR0kwdTNMMWVWWHRBSEk3bWZMUzlvN0E0bzhqMWtCMjl6VGJSMm04TjVtaFU3eWpGdElfMlBR?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ucrania y Moldavia, próximos a abrir todos los capítulos de negociación para su adhesión a la UE",
+          "outlet": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGpSTnBLU2I3TWJyZzBhWmhuWm5qN3RMZDRQX0p3d1pJc3FBS2xhaWFmREs5Ujc4dmIySFd0c2RfdVZTNjk5cEdjWDRzOVBlMXljTzJlRTg0dFVrUjlWWHpDMFhMdU16NGFwWXA1UlZEaEY3bGlvVkhrbFh1VFdWRjN5LW41ZlFkUDl6cVhNREg3am9WTTM0ZVJkVUpxZXVENVpIbw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "España recibe 21.322 millones del séptimo y último pago de los fondos Next Generation",
+          "outlet": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXQ5N3pOREdQcUhQUkN5cVFKN0pjZWU2aTFCLU1nY1FldkhIbTVsUl9aQjJ4Zm5NVE1wdkQ5dXJsUm1wQUtCOGRPR0NJQ0VoaHpyQ1pNdXJEVHZrLVN6eV9BMThPaFdBb1dRV3QxdHcyVUQ2S0dHb2RVdXQ2NGpRTjY4R3lSbG84M0I1dVZHcWs2ZVpEUW1QU19Ma2tqV0FKTnRfdG9fTUdGdG5VbGc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "España recibe el séptimo y último pago de los fondos Next Generation",
+        "bluf": "España recibió el 22 de diciembre de 2026 los 21.322 millones del último pago Next Generation. Ucrania y Moldavia están próximos a abrir todos los capítulos con la UE. Crisis de gobierno: sin información.",
+        "facts": [
+          {
+            "text": "Yahoo informa el 22 de diciembre de 2026 de que Ucrania y Moldavia están próximos a abrir todos los capítulos de negociación para su adhesión a la UE. La fuente no informa del efecto sobre España.",
+            "quote": "Ucrania y Moldavia, próximos a abrir todos los capítulos de negociación para su adhesión a la UE",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "RTVE informa el 22 de diciembre de 2026 de que España recibe 21.322 millones correspondientes al séptimo y último pago de los fondos Next Generation. La fuente no informa del destino de esos fondos.",
+            "quote": "España recibe 21.322 millones del séptimo y último pago de los fondos Next Generation",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Consejo de la UE abre todos los capítulos de negociación con Ucrania y Moldavia en el primer semestre de 2027 y España consume el tramo final del mecanismo Next Generation dentro de su plazo, sin crisis de gobierno ni elecciones en ningún Estado grande que retrase esos pagos.",
+        "term": "probable",
+        "assumption": "Que la apertura de capítulos con Ucrania y Moldavia no reabra el marco financiero europeo ni retrase los pagos pendientes a España.",
+        "answer": {
+          "state": "parcial",
+          "text": "España recibió el 22 de diciembre de 2026 los 21.322 millones del séptimo y último pago Next Generation. Ucrania y Moldavia están próximos a abrir todos los capítulos de adhesión. Ninguna fuente informa de crisis de gobierno ni elecciones en un Estado grande."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Moncloa",
+          "stance": "matiza",
+          "quote": "España recibe 21.322,6 millones de euros en el último desembolso del Plan de Recuperación"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Nacional.cat",
+          "stance": "contradice",
+          "quote": "Bruselas abona a España 21.300 millones en el último desembolso de los fondos Next Gen"
+        },
+        {
+          "fact": 2,
+          "outlet": "ARA",
+          "stance": "confirma",
+          "quote": "España recibe el último pago de los fondos europeos seis años después"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Razón",
+          "stance": "matiza",
+          "quote": "La UE abona el último pago de los fondos europeos de recuperación, pero descuenta 1.555 millones por incumplir el Gobierno siete hitos y objetivos más"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Que 'próximos a abrir' sea solo un anuncio político y la apertura se retrase o se haga por bloques; y que el 'último pago' ya recibido no impida revisiones o devoluciones pendientes.",
+        "missing": "Falta el comunicado original del Consejo (y su fecha), una segunda fuente sobre los capítulos, la fecha exacta del pago en la fuente y datos sobre estabilidad política en los grandes Estados."
+      },
+      "story": {
+        "title": "España recibe 21.322 millones de Next Generation y la UE descuenta 1.555 millones",
+        "paragraphs": [
+          [
+            {
+              "text": "RTVE.es informa de que España recibe 21.322 millones del séptimo y último pago de los fondos Next Generation.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "RTVE.es",
+                  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbXQ5N3pOREdQcUhQUkN5cVFKN0pjZWU2aTFCLU1nY1FldkhIbTVsUl9aQjJ4Zm5NVE1wdkQ5dXJsUm1wQUtCOGRPR0NJQ0VoaHpyQ1pNdXJEVHZrLVN6eV9BMThPaFdBb1dRV3QxdHcyVUQ2S0dHb2RVdXQ2NGpRTjY4R3lSbG84M0I1dVZHcWs2ZVpEUW1QU19Ma2tqV0FKTnRfdG9fTUdGdG5VbGc?oc=5",
+                  "text": "España recibe 21.322 millones del séptimo y último pago de los fondos Next Generation"
+                }
+              ]
+            },
+            {
+              "text": "Según La Razón, la UE descuenta 1.555 millones por incumplir el Gobierno siete hitos y objetivos más.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Razón",
+                  "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPTms3RHJBU0FYbl9tR0JUVllWUVlORHJaSGhIYnA1T1dSV0h0N1hVV0RxYU9xWlVYTS16ZjdJNXBiZ19kOXlwaURqcDVuLWRNYVBtRUdPYXZ3bDF2MmVRWUZidWRLMHVmVDVnYmtNYjJYSDNCWUYzRXZrTkhkSHhjZkV3Ym5uQ2RmYnZPa25pTVZVampSVF9PNl9EeUVILXF2OFJvM2lNMVBpcVVIUS11ZlNQQWItaHo1WlRZRlN3UU9Uc0pJaVFjU09kM2xFX3RwNzhLUEJJeE41bjhJRnhoWUVFOUE1RnNfekRzMHlMY3YzX2NzNkpRQmtOVkV5c3pBQ0dxLXBUMTlyckFZcXJMTkhhcU1VTHRFc1FxXzYzWU9CU3NsdmtHczFoUmFIVS1ZeHhIedIByAJBVV95cUxNRHlCd3VsZlYzZmU1YVlzRkFpZ1JubGE1ZTlGOEkzU2dMZU5lQjBhTjVwd0pkUEVjNXVBNjZLVkNjZ0JteVZHQTM4Z29OeTRoWGZUS2J4WUpVWS00Ym1iS1B3MEJXTHlBakYzMk5aMWUybGdnWGxXeTJZZm5KbW1ycWdCR2ZjdDdpcWt6dGo1V3JOZGxwdzkxdGN1SkwyUU9qX3VUS2dEc2lFVGdxa1dpNThUV3FoUUp0VEFZQ2xFVVotdjd3OXljd3ZuQnRicDBEaEZSYkQ5ZkJCcTE4M0lKXzlYLWNiTU42RmkxZ1pOWTZ5UXZtbUhEbDBxUVAxTmtlSVJVMTRZN3MtZmJKcENfZmFfS2ZaWlg2ZmRhellyakdtcjJ2d2pEdC1KVFZ6WTNxMmIyLWMteXBrRm80VVpSVDJlaDQtQTlZ?oc=5",
+                  "text": "descuenta 1.555 millones por incumplir el Gobierno siete hitos y objetivos más"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La fuente no informa del efecto sobre España; el análisis lo vincula al debate del marco financiero europeo y a la posición española.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "El PP y Vox cierran un acuerdo para la Mesa del Congreso y del Senado: el PP presidirá ambas cámaras.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+                  "text": "El PP y Vox cierran el 21 de diciembre de 2026 un acuerdo para la Mesa del Congreso y del Senado: el PP presidirá ambas cámaras"
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Nacional.cat cifra el pago en 21.300 millones de euros, y La Moncloa, en 21.322,6 millones.",
+          "medio no adecuado: Yahoo no es fuente experta en adhesión a la UE y la frase no trata de efectos sobre España. — Yahoo informa de que Ucrania y Moldavia están próximos a abrir todos los capítulos de negociación para su adhesión a la UE.",
+          "no responde a la pregunta — El PSOE confirma un acuerdo con ERC y el Frente Amplio para las mesas plurales del Congreso y del Senado.",
+          "medio no adecuado: Las Provincias es un diario regional; la fecha de la sesión constitutiva debe venir de fuente oficial. — Las Provincias informa de que la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre."
+        ]
+      },
+      "durations": {
+        "analyse": 142.2,
+        "bodies": 8.5,
+        "contrast": 8.9,
+        "gather": 0.2,
+        "narrate": 36.9,
+        "redteam": 152.2,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 314,
+      "picked": [
+        {
+          "title": "El Pleno aprueba el presupuesto de 2027 para Madrid con el IBI al mínimo, más tasa de basuras y ventas millonarias de suelo",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+          "letter": "B"
+        },
+        {
+          "title": "Almeida aprueba un presupuesto de 6.901 millones para Madrid en 2027 y reduce el IBI al mínimo legal",
+          "outlet": "Estrella Digital",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMS1pdmhENjdZSkh2alp2U3d0NEVHeXJTbmo1WTR3VVFNRDVIY0w0ZDNscnh1aG1vd01WWm1kSEJDbDhGUmlERmJBS0FURWYzLTAtTnhnaE5YMmhobHIxb2JqUlZwTURjVjIxWWpQM0pnb0NlWTN2VEk0eVFaMXhyZjVDQnhQMFRmV2RBY1A4S3BNclc5NFBXbXJQQkNSQ3RUUUJxN0pacmM5ZjhPSTdqRldFRnVoTk9yWU0teGNfSng3a1ZWblRRdHlEMUlhVmZGSUpwdmdILU1uMHUtRkVYSWVB0gHnAUFVX3lxTE1zMnZTdlROYm1qbVVzcVFoODFWNk1zSVRkUnR1SWVncnk5aXppVTlUVzl1UU1KWUJlbFlHS2hqMTR3RjVWcmVtNGU1dmtrS2ROMFQ0WXd3ZXpZWnhRZjF6VnF3WEhsUEEtdE15Z0tWdEdHX0NNOGJDSnVVWXpjNjM5dUFNLXdpQ2xoRzdtQVhPbWp6c2lHcmFhQmEyWlQzSzVYb1RURGtubkRsSEV4Z0QzVnkyMVJaQUpBb2VmWWhhaTFFRGFZNDcyRFFMZjcyME5fVWtQOUJEMHh2ZUFJVk12S1hkZDdVYw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Almeida aprueba en solitario sus últimos Presupuestos para Madrid: 6.901 millones, récord de gasto social y rebaja del IBI al mínimo legal",
+          "outlet": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNeWpVTWhKaHhsWWwzaGxram5uTmU0UG1xMWQxaTNKYVlIVHNlWjF2a0pfTW5TUkQ1dFVvZFh2MjVBdzE4LS1HZFlmZUNfOGxrZTgxUlFRYVAtWDFEdlByVFM2ZTJ3b0dGbUE2aW1mMlZmNFFyRDR5Z05WenRPUG0tck5XSUZxand4cFl2bTR4STFRYXFGQzBoWDU2bklWU0Z0QnNhUzZ0VE5ESHJWRHlIWDhGeDUyV09nRVpNRmI3RzJ5VUJDMDRWcW00VmphU0N5Q0c5SlpYUEVkMC1xRHRUTG9wOEt4N3VBQ3djRjVoUF9LYjh3cl8tenYwdDB0TlBNTHU4Z0UzZVVrQm4yNTI5X1ZQdjl2MUo0SHJBdVZWZGRQb3NEZXB0aw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Asamblea Regional aprueba por unanimidad eliminar el copago a las personas con dependencia extrema",
+          "outlet": "Cadena SER",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN05VQlJDbWFheUxZOHphVzdJMlc1RVFBbGtfZ2lIWldNbnNteTl6aUlnTHdMWkcyejlkbTFmOENnTnhfSjZPbEFKYmp6RzJFUjRlX0ZyN2w2empJQjJzenR6WkFyT3hrVU9hX01fQUU0eTNQWjNKTllOcjRGTXdsNHB0ZERRNU12LV8zb2pUbWk1RkdhMGtNTXR3R2V1emRpVk1VNHJhZjQwWTkyaWZXazRMeTV4a0JjQTNkbWxCNHFxUFNETEltVkNfaGV5bkt1MHRkRTg1eWZWSkNqbnNPSzJoZl9lR21hRjhV0gH_AUFVX3lxTE9VSE80bnUxRV9SWFlrMVl2QURHZ0hlMkN2Z3c2a1pmMGZvRU40M251MGJmTU1saXlFbUhTTDktZnhCX25fZGV2QnZmUmNTNFJZQUZnRGJzbjBiZWk1YUFpS3MtdXdKM2Q3UnZFMXkybWJ3dUdvZVVpb1hrSkRKUmt2OWQ4a2RVVnkwSTJDcWltdmJXc05fTDNyMFNOVTBDZWM2cER0MHZoOENib2x6SE52NnY1ektCWUgzVWhjWl9NQXg0MFV6TGo1Wjg3czdNVXJpX3c1S19lTWg4NWVFMm8zTzJWS3U4Tmo5bFB3S3dvMnVnb1lzenBoR1VEVHlpYw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos ante la huelga",
+          "outlet": "Europa Press",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnVSZUZUYUNmSHBvZndybWRGbWhFalFUZk82VTR6b2Y4Q0VzYy1ncmRSMFhKN2hpYS1mb1BwSHJHeWluZFVsaFZ3TU1UUG9maUJMaGVnY3BfaDNBem1mMjZGa2ppcVNVRlFKZ0JxR3VKb0pBUGwxaGtQNjZKTkhYX0pxYlJDSjNoeVRHQnlYVTY4MXlBY0hMd2RXSElxMUh4SXlTSW8xd010Ym95QkluZl8yanJTQUFGeFg0bmVDZFc2VjNrQjg4WTZ4am9uU0xE?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "El Pleno de Madrid aprueba los presupuestos de 2027 solo con los votos del PP",
+        "bluf": "El Pleno aprueba el 22 de diciembre el presupuesto 2027: 6.901 millones, IBI al 0,4%, tasa de basuras a 143 euros, con votos solo del PP. La Asamblea suprime el copago de dependencia extrema.",
+        "facts": [
+          {
+            "text": "El Pleno del Ayuntamiento de Madrid aprueba el 22 de diciembre de 2026 el presupuesto de 2027: 6.901 millones de euros, 8.103 con el sector público empresarial. Vox, PSOE y Más Madrid votan en contra, los no adscritos se abstienen, según El Diario.es. IBI al 0,4%, tasa de basuras a 143 euros.",
+            "quote": "Las cuentas han salido adelante solo con los votos favorables del PP, que cuenta con mayoría absoluta. Los concejales no adscritos se han abstenido mientras que Vox, PSOE y Más Madrid han votado en contra.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Economista informa el 22 de diciembre de 2026 de que José Luis Martínez-Almeida, alcalde de Madrid, aprueba en solitario sus últimos presupuestos, con 6.901 millones de euros, gasto social y rebaja del IBI al mínimo legal.",
+            "quote": "Almeida aprueba en solitario sus últimos Presupuestos para Madrid: 6.901 millones, récord de gasto social y rebaja del IBI al mínimo legal",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Cadena SER informa el 22 de diciembre de 2026 de que la Asamblea Regional aprueba por unanimidad eliminar el copago a las personas con dependencia extrema. La fuente no precisa qué cámara ni qué comunidad autónoma.",
+            "quote": "La Asamblea Regional aprueba por unanimidad eliminar el copago a las personas con dependencia extrema",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Europa Press informa el 22 de diciembre de 2026 de que la Comunidad lanza Modo14, una plataforma con inteligencia artificial para preparar la PAU en los centros públicos ante la huelga. La fuente no da número de centros ni fecha de puesta en marcha.",
+            "quote": "La Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos ante la huelga",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Ayuntamiento aplica desde el 1 de enero de 2027 el presupuesto aprobado el 22 de diciembre, con IBI en el 0,4% y tasa de basuras de 143 euros, y ejecuta durante 2027 la venta de suelo municipal prevista en los ingresos.",
+        "term": "probable",
+        "assumption": "El presupuesto sale del Pleno sin modificación posterior y la aplicación de la tasa de basuras no depende de una decisión del Gobierno central.",
+        "answer": {
+          "state": "respondida",
+          "text": "Pleno aprueba el 22 de diciembre los presupuestos 2027 de Madrid: 6.901 millones, IBI al 0,4%, tasa de basuras a 143 euros, 248 millones en vivienda. La Asamblea suprime por unanimidad el copago de dependencia extrema; la Comunidad lanza Modo14 para la PAU."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "reproduce",
+          "quote": "El Pleno aprueba el presupuesto de 2027 para Madrid con el IBI al mínimo, más tasa de basuras y ventas millonarias de suelo"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "confirma",
+          "quote": "Contarán con un presupuesto de 6.901 millones de euros. […] tras la negativa de PSOE, Más Madrid y Vox, y las abstenciones de los concejales no adscritos"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Estrella Digital",
+          "stance": "confirma",
+          "quote": "Almeida aprueba un presupuesto de 6.901 millones para Madrid en 2027 y reduce el IBI al mínimo legal"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Economista",
+          "stance": "confirma",
+          "quote": "Almeida aprueba en solitario sus últimos Presupuestos para Madrid: 6.901 millones, récord de gasto social y rebaja del IBI al mínimo legal"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "El Pleno aprueba el presupuesto de 2027 para Madrid con el IBI al mínimo, más tasa de basuras y ventas millonarias de suelo"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo Madrid",
+          "stance": "confirma",
+          "quote": "con la mayoría absoluta del PP, las cuentas, con 6.901 millones de euros, estaban destinadas al éxito. Y así fue, a pesar de los reproches y las críticas de la oposición"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Estrella Digital",
+          "stance": "confirma",
+          "quote": "Almeida aprueba un presupuesto de 6.901 millones para Madrid en 2027 y reduce el IBI al mínimo legal"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es Madrid",
+          "stance": "matiza",
+          "quote": "Sus 6.901 millones de euros —escala hasta los 8.103 millones si se incluye el sector público empresarial— […] el gasto social alcanzará los 1.355 millones de euros. […] se reduce el IBI al mínimo legal del 0,4%"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Que la aplicación effective de la tasa de 143 euros y la venta de las 29 parcelas se retrase: el propio El Diario.es recoge una \"reserva\" esperando que el futuro Gobierno central no obligue a aplicar la tasa y describe la enajenación como una previsión del alcalde, no como suelo ya vendido.",
+        "missing": "Falta la fuente que identifique qué cámara y qué comunidad aprueba la supresión del copago de dependencia (Cadena SER no lo precisa) y una fuente que fije la fecha exacta de la votación del presupuesto."
+      },
+      "story": {
+        "title": "El Pleno aprueba 6.901 millones para 2027 con el IBI al mínimo legal",
+        "paragraphs": [
+          [
+            {
+              "text": "El Pleno del Ayuntamiento aprueba el presupuesto de 2027 con 6.901 millones de euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "El Pleno aprueba el presupuesto de 2027 para Madrid"
+                },
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "Luz verde al Presupuesto del Ayuntamiento de Madrid para el año 2027. Sus 6.901 millones de euros"
+                }
+              ]
+            },
+            {
+              "text": "elDiario.es informa de que Vox, PSOE y Más Madrid votaron en contra y los no adscritos se abstuvieron.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "Los concejales no adscritos se han abstenido mientras que Vox, PSOE y Más Madrid han votado en contra"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "elDiario.es informa de que el IBI baja al mínimo legal del 0,4 % y la tasa de basuras sube hasta 143 euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "se reduce el IBI al mínimo legal del 0,4%"
+                },
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "sigue subiendo el coste de la Tasa de Gestión de Residuos -más conocida como tasa de basuras-, hasta los 143 euros"
+                }
+              ]
+            },
+            {
+              "text": "El Ayuntamiento prevé enajenar 29 parcelas municipales valoradas en 121 millones de euros, según elDiario.es.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "prevé enajenar 29 parcelas municipales valoradas en 121 millones de euros"
+                }
+              ]
+            },
+            {
+              "text": "En vivienda, el gasto se eleva un 10 %, en 248 millones, según el mismo medio.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/pleno-aprueba-presupuesto-2027-madrid-ibi-minimo-tasa-basuras-ventas-millonarias-suelo_1_13753381.html",
+                  "text": "que se eleva al 10% en el caso de la vivienda (248 millones)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que el Ayuntamiento aplique el presupuesto desde enero de 2027 y ejecute la venta de suelo prevista, antes del 31 de diciembre de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el presupuesto sale del Pleno sin modificación posterior y que la tasa de basuras no depende de una decisión del Gobierno central.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Fija el gasto municipal de 2027 en vivienda, personal e impuestos, y afecta a la factura de los vecinos y a la venta de suelo público.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Según Europa Press, la Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnVSZUZUYUNmSHBvZndybWRGbWhFalFUZk82VTR6b2Y4Q0VzYy1ncmRSMFhKN2hpYS1mb1BwSHJHeWluZFVsaFZ3TU1UUG9maUJMaGVnY3BfaDNBem1mMjZGa2ppcVNVRlFKZ0JxR3VKb0pBUGwxaGtQNjZKTkhYX0pxYlJDSjNoeVRHQnlYVTY4MXlBY0hMd2RXSElxMUh4SXlTSW8xd010Ym95QkluZl8yanJTQUFGeFg0bmVDZFc2VjNrQjg4WTZ4am9uU0xE?oc=5",
+                  "text": "La Comunidad lanza Modo14, una plataforma con IA para preparar la PAU en los centros públicos ante la huelga"
+                }
+              ]
+            },
+            {
+              "text": "Cadena SER informa de que la Asamblea Regional aprueba por unanimidad eliminar el copago a las personas con dependencia extrema.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Cadena SER",
+                  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN05VQlJDbWFheUxZOHphVzdJMlc1RVFBbGtfZ2lIWldNbnNteTl6aUlnTHdMWkcyejlkbTFmOENnTnhfSjZPbEFKYmp6RzJFUjRlX0ZyN2w2empJQjJzenR6WkFyT3hrVU9hX01fQUU0eTNQWjNKTllOcjRGTXdsNHB0ZERRNU12LV8zb2pUbWk1RkdhMGtNTXR3R2V1emRpVk1VNHJhZjQwWTkyaWZXazRMeTV4a0JjQTNkbWxCNHFxUFNETEltVkNfaGV5bkt1MHRkRTg1eWZWSkNqbnNPSzJoZl9lR21hRjhV0gH_AUFVX3lxTE9VSE80bnUxRV9SWFlrMVl2QURHZ0hlMkN2Z3c2a1pmMGZvRU40M251MGJmTU1saXlFbUhTTDktZnhCX25fZGV2QnZmUmNTNFJZQUZnRGJzbjBiZWk1YUFpS3MtdXdKM2Q3UnZFMXkybWJ3dUdvZVVpb1hrSkRKUmt2OWQ4a2RVVnkwSTJDcWltdmJXc05fTDNyMFNOVTBDZWM2cER0MHZoOENib2x6SE52NnY1ektCWUgzVWhjWl9NQXg0MFV6TGo1Wjg3czdNVXJpX3c1S19lTWg4NWVFMm8zTzJWS3U4Tmo5bFB3S3dvMnVnb1lzenBoR1VEVHlpYw?oc=5",
+                  "text": "La Asamblea Regional aprueba por unanimidad eliminar el copago a las personas con dependencia extrema"
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Economista recoge que Almeida aprueba en solitario sus últimos Presupuestos para Madrid."
+        ]
+      },
+      "durations": {
+        "analyse": 168.6,
+        "bodies": 2.3,
+        "contrast": 10.4,
+        "gather": 0.1,
+        "narrate": 56.6,
+        "redteam": 125.5,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 314,
+      "picked": [
+        {
+          "title": "Alma, una IA socrática de refuerzo para los alumnos que pierden clase por la huelga: \"No sustituye a ningún profesor\"",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92bzc5aHBJQXB0amp6WWVMckxMNEdySUpPaDc3VDhyQ1RZZDVPaVh1ekRKMmZucTVEMkJoMXhRMGp6RHlyTFEyMHloYVJ6VkQ3T1AzNkxmbHQtSXVCNkRUeHZYU0F6NkxZZjlUNWE5MVNBTlNBNWljaWxB0gF6QVVfeXFMTnl2X0dwUUQtOThleFpmQmhLOWJzaE1GbWxsQXJhd0hudjRyTHlWbjVWOVQ0TnFiZTVRU2pBa2JpNUZPNDNHcVM3ZkpWSk1Oc3ZyUUNidkg3dVFCeElOT1hvRkVCMnFSUWlNVXIycUhXTzEwRjlVY3lwdXc?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Educación convoca a la nueva Mesa Sectorial madrileña entre protestas",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnR2OHEwVUZnNEJwcFl3cnctVjV2cmoyWVN4M3JVMTFwckxvT2Y3RDFjMllQUFdWYlB3MWN0X3Y4a3ZDN2ktcmktN3d5cHVoMHRzaE1CcjVSa2pubERlWVlRQ3V0dXhPX2NIZUFGM1RjMHpjTTFFd0tld3dES2ZkNldqSjJsX1p3SVZtVFN1bmRMN3hVT1h3UUxlM19BY05YRVpNN3FFejduMzRjRDJZSzdBRUZzcERsdHlrZFM3OHE2WlRy0gHYAUFVX3lxTE1KX0hBajlkOXdhRGZabE1YeXBXbC1fTzZSMTlQTDZQd3dKX005ck9PbWQyc2d6RUhHZzJ5aEpVa0xjN1NxVVowakVEOWotTWtGTnhVMlRMeFF6VHVzZjk0Q2d0VEFUcWRWTy01aWRHTGVDcHVWNE9xRDhkN01MdGFhVDlZR21sQnQ2U3VwZV9Xd1daYWxMSXkxakpVNFlwN01PTGhCSDgwaDRXWlI2RHZQUms5YXdPYXlsZUpFUTBIU3dnRXZrTk14QjBONUVpNlU2cDR2VElqeA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Zarzalejo reúne a los sindicatos sin tratar la huelga educativa: \"Que no lo venda como una negociación\"",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHE0TjFtYWs1eXpuMzhWMEFYdU84ZkV0aDg3TjFKVmJKRnpJZldVQ3ZtcnhQcS1jM2dxSmFrUXRxR0oyaWxMYU42OTVhQ3Zxd195Y3k3Rm51Zjd4LUU2WEpUMWdZZmo5ZUFlZVlGckN2NXJ6bmQ1ZGJERGo5QmVJRWxMQTJNUFNPQ0tFYzZnQVJ3U2NiS1BwMmVlQk9wVFNGcjZJTm04MlotUUVBcWpUd2RoVXFZZw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El TSJM admite a trámite un recurso contra las instrucciones de \"neutralidad\" del Gobierno de Ayuso en las aulas",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZzNod19OUVZYNDdmdGNQQTI5N1FVQWVacXFUY0dQZkowb3ExelRmV2t1M2ZDRGlqLWpKRVR1LUdEVUZ6NWhvUE1pSUNxVEp3YVlOdFo2UVRGRnRJYTFoMXVPblZVbjJha0xZVzhLdC1mTnBrWFloN3lZWWN0MXBmZ1RQbmNOam1sNE5rakVycXhDQTZpaXppSnhnWVNPRm9WNEZTcHNKcC1adnUzaV90M0RhYU15d1piZzJOOG4yYUl0SWI1VE8tY1dvaDdiZ3fSAdQBQVVfeXFMT2gxVHVCc2puek9UUXM2VzZPbVM1eGhDU0tYMkVWZGRRN1ZNT0hDUnFIenJBdHhsb0FzQTR1cHFqX1M1THB5UVJZNW45Ni1GRTNpQlRWcTNTRHRIVE1PS2stUUlVRGYxczZhdGFXN2xVam04a0lCMDJITkV6RkNJT3R6S1NGV1dKNDZXSG5JcVc4Rjc1MGZyNG9QUldZeng5bS1XWURBNlc5akd4YjlsLUw4UDdMSl9nZFFEUGJWaEhVOHlTdjVXaDItcWlYNk8xZHhEVGk?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Educación convoca la Mesa Sectorial madrileña entre protestas",
+        "bluf": "La Consejería de Educación de Madrid convoca la nueva Mesa Sectorial entre protestas, según La Razón. Julen Zarzalejo se reúne con los sindicatos sin tratar la huelga, según Público. El Mundo informa de alumnos que pierden clase. Ninguna fuente aporta encuestas.",
+        "facts": [
+          {
+            "text": "La Consejería de Educación de la Comunidad de Madrid convoca a la nueva Mesa Sectorial en un contexto de protestas, según La Razón, publicada el 23 de diciembre de 2026. La fuente no informa de la fecha de la reunión ni del número de asistentes.",
+            "quote": "Educación convoca a la nueva Mesa Sectorial madrileña entre protestas",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Julen Zarzalejo, consejero de Educación de la Comunidad de Madrid, se reúne con los sindicatos sin tratar la huelga educativa y pide que no lo venda como una negociación, según Público.",
+            "quote": "Zarzalejo reúne a los sindicatos sin tratar la huelga educativa: \"Que no lo venda como una negociación\"",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Alumnos de la Comunidad de Madrid pierden clase por la huelga en la enseñanza pública, según El Mundo, que informa de Alma, una IA socrática de refuerzo para esos alumnos y afirma que no sustituye a ningún profesor.",
+            "quote": "Alma, una IA socrática de refuerzo para los alumnos que pierden clase por la huelga: \"No sustituye a ningún profesor\"",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La movilización en la enseñanza pública de Madrid continúa después del 23 de diciembre de 2026: la Consejería sienta a los sindicatos con la Mesa Sectorial convocada y deja la huelga fuera de la reunión.",
+        "term": "probable",
+        "assumption": "La Mesa Sectorial convocada no incorpora el fin de la huelga a su orden del día y los sindicatos mantienen la protesta.",
+        "answer": {
+          "state": "respondida",
+          "text": "Sin encuestas en las fuentes. En Madrid persiste la huelga en la enseñanza pública: alumnos que pierden clase (El Mundo), protestas junto a la convocatoria de la Mesa Sectorial (La Razón) y una reunión de Zarzalejo con los sindicatos sin tratar la huelga (Público)."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Madrid recurre a la IA para apoyar a los alumnos de la PAU frente a la huelga educativa"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo Madrid",
+          "stance": "confirma",
+          "quote": "Alma, un agente de IA que acompaña al alumno durante todo el proceso de estudio […] «La aplicación no sustituye a ningún profesor». Se concibe como un refuerzo"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Que la propia convocatoria de la Mesa Sectorial anticipa una negociación que lleve a los sindicatos a levantar la huelga en enero, de modo que la protesta no se prolonga más allá de finales de curso.",
+        "missing": "Faltan las fuentes sindicales (CSIF, UGT, ANPE) sobre si mantienen o levantan la huelga y el texto íntegro de las cuatro piezas: solo se aportan titulares, sin fecha de la Mesa ni orden del día."
+      },
+      "story": {
+        "title": "Educación convoca nueva Mesa Sectorial entre protestas; Zarzalejo se reúne sin tratar la huelga",
+        "paragraphs": [
+          [
+            {
+              "text": "La Razón informa de que Educación convoca la nueva Mesa Sectorial madrileña entre protestas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Razón",
+                  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTnR2OHEwVUZnNEJwcFl3cnctVjV2cmoyWVN4M3JVMTFwckxvT2Y3RDFjMllQUFdWYlB3MWN0X3Y4a3ZDN2ktcmktN3d5cHVoMHRzaE1CcjVSa2pubERlWVlRQ3V0dXhPX2NIZUFGM1RjMHpjTTFFd0tld3dES2ZkNldqSjJsX1p3SVZtVFN1bmRMN3hVT1h3UUxlM19BY05YRVpNN3FFejduMzRjRDJZSzdBRUZzcERsdHlrZFM3OHE2WlRy0gHYAUFVX3lxTE1KX0hBajlkOXdhRGZabE1YeXBXbC1fTzZSMTlQTDZQd3dKX005ck9PbWQyc2d6RUhHZzJ5aEpVa0xjN1NxVVowakVEOWotTWtGTnhVMlRMeFF6VHVzZjk0Q2d0VEFUcWRWTy01aWRHTGVDcHVWNE9xRDhkN01MdGFhVDlZR21sQnQ2U3VwZV9Xd1daYWxMSXkxakpVNFlwN01PTGhCSDgwaDRXWlI2RHZQUms5YXdPYXlsZUpFUTBIU3dnRXZrTk14QjBONUVpNlU2cDR2VElqeA?oc=5",
+                  "text": "Educación convoca a la nueva Mesa Sectorial madrileña entre protestas"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Público recoge que Zarzalejo, consejero de Educación, se reúne con los sindicatos sin tratar la huelga educativa.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Público",
+                  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHE0TjFtYWs1eXpuMzhWMEFYdU84ZkV0aDg3TjFKVmJKRnpJZldVQ3ZtcnhQcS1jM2dxSmFrUXRxR0oyaWxMYU42OTVhQ3Zxd195Y3k3Rm51Zjd4LUU2WEpUMWdZZmo5ZUFlZVlGckN2NXJ6bmQ1ZGJERGo5QmVJRWxMQTJNUFNPQ0tFYzZnQVJ3U2NiS1BwMmVlQk9wVFNGcjZJTm04MlotUUVBcWpUd2RoVXFZZw?oc=5",
+                  "text": "Zarzalejo reúne a los sindicatos sin tratar la huelga educativa"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que la movilización en la enseñanza pública de Madrid continúe después del 23 de diciembre de 2026, antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la Mesa Sectorial convocada no incorpora el fin de la huelga a su orden del día y que los sindicatos mantienen la protesta.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Importa porque marca si el conflicto docente madrileño se resuelve por negociación o se prolonga; la base es débil: cuatro fuentes originales, sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Mundo informa de que Alma, una IA socrática de refuerzo, acompaña a los alumnos que pierden clase por la huelga y no sustituye a ningún profesor.",
+          "no responde a la pregunta — Según Público, Zarzalejo pide que no se venda la reunión como una negociación."
+        ]
+      },
+      "durations": {
+        "analyse": 81.3,
+        "bodies": 0.6,
+        "contrast": 9.4,
+        "gather": 0.1,
+        "narrate": 30.5,
+        "redteam": 63.8,
+        "triage": 5
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 34,
+      "picked": [
+        {
+          "title": "b13637",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+          "letter": "A"
+        },
+        {
+          "title": "b13636",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+          "letter": "A"
+        },
+        {
+          "title": "b13628",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13628",
+          "letter": "A"
+        },
+        {
+          "title": "b13627",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13627",
+          "letter": "A"
+        },
+        {
+          "title": "v1.0.0",
+          "outlet": "SGLang releases",
+          "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp añade Flash Attention con KV en FP8 a su backend Vulkan",
+        "bluf": "llama.cpp añade el 22 de diciembre de 2026 al backend Vulkan Flash Attention con KV en FP8 y aceleración de matriz fp8 nativa, además de rutas nuevas para mul_mat con K pequeño y baja densidad.",
+        "facts": [
+          {
+            "text": "El 22 de diciembre de 2026, llama.cpp añade a su backend Vulkan Flash Attention con caché KV en FP8 e incluye aceleración nativa de matriz fp8 si el dispositivo la soporta (PR 35377); activa el flip en fp8 en AMD y relaja la precisión de fp8 nativo en test-backend-ops.",
+            "quote": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported ( #35377 ) […] enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 22 de diciembre de 2026, llama.cpp añade al backend Vulkan una ruta mul_mat para K muy pequeño (PR 35102) y la limita a 8 filas de src0 en GCN; las formas con hasta mul_mat_vec_max_cols columnas mantienen su ruta actual en todos los dispositivos.",
+            "quote": "vulkan: add a mul_mat path for very small K ( #35102 ) […] Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device […] vulkan: small-K mul_mat: limit to 8 rows of src0 on GCN",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 22 de diciembre de 2026, llama.cpp registra en su backend HIP la agrupación de filas pequeñas en chunks de subida por etapas (PR 35322). La fuente da solo el título del cambio.",
+            "quote": "HIP: batch small rows into staged upload chunks ( #35322 )",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Quien ejecute llama.cpp con el backend Vulkan en gfx1151 recibirá Flash Attention con KV en FP8 y rutas mul_mat nuevas en una compilación posterior al 22 de diciembre de 2026; las notas de la fuente no dan cifras de ganancia en ese backend.",
+        "term": "probable",
+        "assumption": "Los PR 35377, 35102 y 27332 siguen en la rama principal de llama.cpp y el dispositivo expone las extensiones Vulkan de fp8 que exige el camino nativo."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "(b): gfx1151 no aparece ni en la base ni en la fuente; los hechos 1 y 2 condicionan el fp8 nativo al soporte del dispositivo y limitan la ruta de K pequeño por forma y a GCN, de donde no se sigue que ese equipo reciba ambas cosas.",
+        "verdict": "retirar",
+        "alternative": "Es igual de compatible que en gfx1151 (RDNA3, no GCN) el FA con KV en FP8 tome la vía no nativa o fp16, y que las formas con hasta mul_mat_vec_max_cols columnas conserven su ruta mul_mat actual, sin cambio visible para el usuario.",
+        "missing": "Faltan datos de las extensiones Vulkan de fp8 en gfx1151 y mediciones por backend; no hay segunda fuente que contraste el comportamiento en RDNA3."
+      },
+      "story": {
+        "title": "llama.cpp activa FP8 en GPUs AMD y limita una ruta Vulkan a GCN",
+        "paragraphs": [
+          [
+            {
+              "text": "Según las mismas notas, la ruta FP8 se activa de forma general en GPUs AMD.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+                  "text": "enable flip generally on fp8 AMD"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La ruta se limita a 8 filas de src0 en GCN.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+                  "text": "vulkan: small-K mul_mat: limit to 8 rows of src0 on GCN"
+                }
+              ]
+            },
+            {
+              "text": "Las formas con hasta mul_mat_vec_max_cols columnas mantienen su ruta actual en todos los dispositivos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+                  "text": "Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente menciona gfx1151 ni Strix Halo, y cada cambio figura en una sola nota de versión.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: la fecha del 22 de diciembre de 2026 — Las notas de versión de llama.cpp del 22 de diciembre de 2026 recogen soporte de caché KV FP8 en Flash Attention para Vulkan.",
+          "las citas no lo dicen: la fecha del 22 de diciembre — El 22 de diciembre, llama.cpp añade a Vulkan una ruta de multiplicación de matrices para K muy pequeño.",
+          "las citas no lo dicen: la versión b13627 y la fecha del 22 de diciembre — La versión b13627, también del 22 de diciembre, agrupa filas pequeñas en subidas por etapas en el backend HIP.",
+          "las citas no lo dicen: la versión b13523 y la fecha del 19 de diciembre — El 19 de diciembre, la versión b13523 ya había añadido bfloat16 en Vulkan."
+        ]
+      },
+      "durations": {
+        "analyse": 140.3,
+        "bodies": 0.1,
+        "contrast": 0.6,
+        "gather": 0.1,
+        "narrate": 37,
+        "redteam": 252.1,
+        "triage": 4.2
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T3",
+      "pool": 34,
+      "picked": [
+        {
+          "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Un PR de llama.cpp decodifica UE4M3 y F8_E4M3 por bits y acelera MUL_MAT un 20-93%",
+        "bluf": "Un PR de llama.cpp decodifica UE4M3 y F8_E4M3 por bits, igual a la CPU en 256 entradas. Mide MUL_MAT +11-22% (NVFP4) y +20-93% (F8_E4M3) en RX 7800 XT y elimina regresiones de ocupación en gfx908.",
+        "facts": [
+          {
+            "text": "Eddie Zhou, autor de un PR de llama.cpp, sustituye ldexpf por construcción directa de bits en la decodificación UE4M3 y F8_E4M3 a fp32: coincide bit a bit con la CPU en las 256 entradas y acelera MUL_MAT en una RX 7800 XT un 11-22% (NVFP4) y un 20-93% (F8_E4M3) (n=1..8), y elimina regresiones de ocupación en gfx908 en 7468 kernels.",
+            "quote": "Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-93% for F8_E4M3 (n=1..8) […] Eliminates all gfx908 blocking regressions across 7468 kernels",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Estas ganancias de decodificación por bits se mantienen en builds estables de llama.cpp y en otro hardware AMD: NVFP4 y F8_E4M3 ganan decenas de puntos porcentuales en MUL_MAT en GPU RDNA y CDNA, sin perder exactitud frente a la CPU.",
+        "term": "probable",
+        "assumption": "Los números medidos en el PR se conservan en lanzamientos posteriores de llama.cpp y en hardware AMD comparable al del autor.",
+        "answer": {
+          "state": "respondida",
+          "text": "En llama.cpp, decodificar UE4M3 y F8_E4M3 a fp32 por bits da el mismo resultado que la CPU en 256 entradas y MUL_MAT +11-22% (NVFP4) y +20-93% (F8_E4M3) en RX 7800 XT. Regresiones de ocupación eliminadas en gfx908 en 7468 kernels. Sin información de KV ni MTP."
+        }
+      },
+      "lint": [
+        "tecnologia: Respuesta 1: 'T3' más de 45 palabras, regla R24"
+      ],
+      "contrast": [],
+      "redteam": {
+        "headline": "El título y el resumen presentan la decodificación por bits como ganancia general, pero la fuente limita la reescritura a compilaciones HIP: en Ampere es más lenta, en Pascal y Volta neutra, y fuera de HIP se conserva la decodificación original.",
+        "unsupported": "Falla (c): la fuente dice que en AMDGPU ldexpf baja a una sola instrucción, que la ruta por bits provoca regresiones de ocupación y que v_ldexp_f32 mejora F8_E4M3 frente a la ruta por bits en MI300X y W7900; el juicio generaliza las ganancias a CDNA.",
+        "verdict": "retirar",
+        "alternative": "Las mejoras podrían ser propias de esa RX 7800 XT y de ese micro-benchmark (n=1..8), por reducción de branches y presión de VGPRs, sin trasladarse a otras arquitecturas ni a builds estables.",
+        "missing": "Faltan mediciones en NVIDIA (Ampere/Ada), en CDNA/MI300X con la ruta por bits y confirmación del merge en una release estable."
+      },
+      "story": {
+        "title": "Cambio de Eddie Zhou acelera MUL_MAT en RX 7800 XT con NVFP4 y F8_E4M3",
+        "paragraphs": [
+          [
+            {
+              "text": "El cambio de Eddie Zhou en llama.cpp acelera MUL_MAT en una RX 7800 XT un 11-22% con NVFP4 y un 20-93% con F8_E4M3 (n=1..8).",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+                  "text": "speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-93% for F8_E4M3 (n=1..8)"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+                  "text": "Signed-off-by: Eddie Zhou e.zhou@chocolat.chaud.io Signed-off-by: Eddie Zhou e.zhou@chocolat.chaud.io"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Solo la nota de llama.cpp b13639 trae cifras medidas y ninguna otra fuente las confirma; la de b13523, sobre Vulkan bfloat16, no da ninguna.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — La nota de la versión b13639 recoge que el cambio construye los bits fp32 directamente y coincide con la CPU en las 256 entradas.",
+          "las citas no lo dicen: La cita no dice que las regresiones sean de ocupación; dice solo 'blocking regressions'. — Para AMD, la misma nota informa de que el cambio elimina las regresiones de ocupación en gfx908 en 7468 kernels."
+        ]
+      },
+      "durations": {
+        "analyse": 214.5,
+        "bodies": 0.1,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 25.9,
+        "redteam": 46.3,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 34,
+      "picked": [
+        {
+          "title": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+          "letter": "C"
+        },
+        {
+          "title": "INTELLECT-5-mini: Automating Pretraining Research",
+          "outlet": "Prime Intellect",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13aFRkVE9lUXRzRVFmSkV1eEdBN2FOQTZxLWJQRDdRU2xVVDNveFNDZFZOeW85SGhVdWVoZC1DTkpNT0s1ZGtWcHkzYnBMNTVlMXpF?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Moonshot presenta Kimi K3.2 Flash con 43 puntos y planea publicar los pesos",
+        "bluf": "Kimi K3.2 Flash suma 43 puntos en el Intelligence Index v5.1, igualando a K3.1 Pro, con 277.000 tokens de salida por tarea. Moonshot planea publicar los pesos con licencia en próximas semanas.",
+        "facts": [
+          {
+            "text": "The Decoder informa el 22 de diciembre de 2026 de que Kimi K3.2 Flash, de Moonshot, marca 43 puntos en la versión 5.1 del Intelligence Index de Artificial Analysis y empata con Kimi K3.1 Pro, con Elo de 1.747 en AA-Briefcase frente a 1.750 el de GPT-6.3 Astra. Genera 277.000 tokens de salida por tarea de media.",
+            "quote": "Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro.[…]K3.2 Flash generates an average of 277,000 output tokens per task.[…]K3.2 Flash earned an Elo rating of 1,747",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Moonshot planea ofrecer acceso por su plataforma de API y publicar los pesos de Kimi K3.2 Flash en las próximas semanas, con licencia por anunciar en ese momento. El modelo tiene ventana de un millón de tokens y entrada de texto, imagen y vídeo.",
+            "quote": "Moonshot plans to offer access through the Kimi API platform and release the model's weights in the coming weeks. The company says it will announce the license when it releases the weights.",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Moonshot publica los pesos de Kimi K3.2 Flash antes del 31 de enero de 2027; quien espere podrá correr en local un modelo que ya marca 43 puntos en el Intelligence Index v5.1.",
+        "term": "probable",
+        "assumption": "La licencia que anuncie Moonshot permite uso local y los pesos publicados igualan al modelo servido por API.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 22 de diciembre The Decoder informa de Kimi K3.2 Flash: 43 puntos en el Intelligence Index v5.1, igualando a Kimi K3.1 Pro; Elo 1.747 en AA-Briefcase frente a 1.750 de GPT-6.3 Astra. Moonshot planea publicar los pesos. Sin dato de modelos cerrados en la fuente."
+        }
+      },
+      "lint": [
+        "tecnologia: Respuesta 1: 'T4' más de 45 palabras, regla R24"
+      ],
+      "contrast": [],
+      "redteam": {
+        "headline": "Título y resumen afirman que Moonshot 'planea publicar los pesos con licencia en próximas semanas'; el texto citado solo menciona los precios de la API y no dice nada de apertura de pesos, licencia ni plazo.",
+        "verdict": "rebajar",
+        "alternative": "Moonshot podría limitarse a lanzar el modelo por API con precios bajos y reservar la apertura de pesos para otros modelos, o publicarla bajo una licencia restrictiva que no permita uso local ni comercial.",
+        "missing": "Falta el anuncio oficial de Moonshot (blog o ficha del modelo) que confirme la apertura de pesos y su licencia; la única fuente citada está truncada y cubre solo el benchmark y los precios."
+      },
+      "story": {
+        "title": "Moonshot planea ofrecer por API y publicar los pesos en las próximas semanas",
+        "paragraphs": [
+          [
+            {
+              "text": "The Decoder recoge que Moonshot planea ofrecer acceso por su API y publicar los pesos en las próximas semanas, con licencia por anunciar.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+                  "text": "Moonshot plans to offer access through the Kimi API platform and release the model's weights in the coming weeks."
+                },
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+                  "text": "The company says it will announce the license when it releases the weights."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que Moonshot publique los pesos de Kimi K3.2 Flash antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la licencia que anuncie Moonshot permite uso local y que los pesos publicados igualan al modelo servido por API.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Las cifras de Kimi y de Opus proceden cada una de una sola fuente, sin documento oficial ni confirmación de otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que Opus 5.6 es de Anthropic — Según Simon Willison, Artificial Analysis sitúa a Opus 5.6, de Anthropic, al frente del Intelligence Index con 65 puntos.",
+          "las citas no lo dicen: Que Kimi K3.2 Flash es de Moonshot — The Decoder informa de que Kimi K3.2 Flash, de Moonshot, marca 43 puntos en la versión 5.1 del Intelligence Index, igual que Kimi K3.1 Pro.",
+          "las citas no lo dicen: El nombre del benchmark AA-Briefcase — Según The Decoder, K3.2 Flash obtiene un Elo de 1.747 en AA-Briefcase, frente a 1.750 de GPT-6.3 Astra.",
+          "no responde a la pregunta — Flash genera de media 277.000 tokens de salida por tarea, 3,4 veces más que K3.1 Pro."
+        ]
+      },
+      "durations": {
+        "analyse": 379.6,
+        "bodies": 1.2,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 37.2,
+        "redteam": 66.5,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 73,
+      "picked": [
+        {
+          "title": "Kintai cierra una financiación de 250 millones con el fondo británico Pollen Street Capital",
+          "outlet": "Expansión",
+          "url": "https://www.expansion.com/catalunya/2026/12/22/kintai-cierra-financiacion-250-millones-fondo-britanico-pollen-street-capital.html",
+          "letter": "B"
+        },
+        {
+          "title": "SAP ultima la compra de la IA Pigment por 2.150 millones",
+          "outlet": "Expansión",
+          "url": "https://www.expansion.com/empresas/2026/12/23/sap-ultima-compra-ia-pigment-2-150-millones.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Las fuentes informan de operaciones de Kintai y Pigment, fuera de Madrid",
+        "bluf": "El Referente informa de que Kintai, de Barcelona, cerró una línea de 250 millones con Pollen Street Capital. Expansión informa de que SAP negocia la compra de Pigment, francesa, por 3.000 millones. Ninguna fuente informa de Madrid.",
+        "facts": [
+          {
+            "text": "El 22 de diciembre de 2026 El Referente informa de que Kintai, fintech con sede en Barcelona de financiación alternativa para pymes, cerró una línea de financiación sénior garantizada de hasta 250 millones de euros con Pollen Street Capital, tras una ronda de 10 millones de euros en julio con Barlon Capital, Prosegur, TQ Eurocredit",
+            "quote": "La fintech española Kintai , especializada en soluciones de financiación alternativa para pymes, ha cerrado una línea de financiación sénior garantizada de hasta 250 millones de euros con el fondo británico Pollen Street Capital",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 22 de diciembre de 2026 Expansión informa de que SAP, fabricante alemán de software empresarial, negocia en exclusiva la compra de Pigment, startup francesa de inteligencia artificial valorada en 2.150 millones de euros en su última ronda de octubre",
+            "quote": "SAP, fabricante alemán de software empresarial, está en negociaciones en exclusiva para comprar la start up gala de inteligencia artificial (IA) Pigment, en la que sería su mayor adquisición en ocho años",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "answer": {
+          "state": "sin-respuesta",
+          "text": "Nada en la ventana."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Referente",
+          "stance": "confirma",
+          "quote": "La fintech española Kintai, especializada en soluciones de financiación alternativa para pymes, ha cerrado una línea de financiación senior garantizada de hasta 250 millones de euros con el fondo británico Pollen Street Capital"
+        },
+        {
+          "fact": 2,
+          "outlet": "Merca2.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Referente",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen fija el precio de Pigment en 3.000 millones, pero la fuente dice que las empresas no ofrecieron detalles financieros y que esa cifra solo la elevan fuentes del FT (su propio titular habla de 2.150 millones); además la línea de Kintai es \"hasta 250 millones\", no 250 millones cerrados.",
+        "verdict": "mantener",
+        "alternative": "Que se trate de dos notas corporativas inconexas y que el énfasis \"fuera de Madrid\" proceda del encuadre del informe y no de las fuentes; o que el importe final de Pigment se anuncie en la valoración (2.150 millones) y no en los 3.000 de fuentes del FT.",
+        "missing": "Confirmación oficial de SAP y Pigment y al menos una fuente de izquierda: las dos fuentes son del mismo grupo (Expansión) y ninguna contrasta el importe."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna fuente informa de una ronda, adquisición o cierre de una startup de Madrid; las dos operaciones recogidas son de una empresa de Barcelona (Kintai) y de una startup francesa (Pigment), por lo que no responden a la pregunta."
+      },
+      "durations": {
+        "analyse": 52.8,
+        "bodies": 0.4,
+        "contrast": 8.3,
+        "gather": 0.1,
+        "narrate": 4,
+        "redteam": 63.8,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 31,
+      "picked": [],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 117.9,
+        "triage": 1.9
+      }
+    }
+  ]
+}

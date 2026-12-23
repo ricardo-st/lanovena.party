@@ -1,0 +1,58 @@
+{
+  "domain": "cuatrecasas.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Cuatrecasas es un despacho de abogados español, no un medio de comunicación. Las pruebas E4 (Wikipedia) y E5 (Wikidata) confirman que es una firma de abogados con presencia en el dominio cuatrecasas.com, registrado desde 1997 (E1). No hay resultados negativos en verificadores (E6). Al ser la web oficial de una empresa sobre sus propias noticias y actividades, se trata de una fuente primaria sobre sí misma, lo que encaja en la categoría 'empresa'. Se aprueba como fuente primaria corporativa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cuatrecasas.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-02-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cuatrecasas.com/es/spain/",
+      "own": true,
+      "text": "título: Cuatrecasas: Despacho de abogados líder; og:site_name: Cuatrecasas; descripción: Firma de abogados líder, con presencia en 11 países y marcada implantación en España, Portugal y América Latina | Cuatrecasas"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cuatrecasas.com/es/spain/firma/firma-vision",
+      "own": true,
+      "text": "Saltar al contenido principal Gestionar el consentimiento de las cookies Cuatrecasas utiliza cookies propias y de terceros para permitir el correcto funcionamiento de la web y analizar el uso, lo que nos ayuda a realizar mejoras midiendo cómo utiliza el sitio. Puede aceptar, rechazar o configurar el uso de cookies seleccionando en los botones a continuación. Más información en Política de cookies . Cookies técnicas Son aquellas que permiten al usuario la navegación a través de la página web y la utilización de las diferentes opciones o servicios, incluyendo aquellas que se utilizan para permitir la gestión y operativa de la página web y habilitar sus funciones y servicios. La web no puede funcionar correctamente sin estas cookies. Cookies de preferencias Las cookies de preferencias permite…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Cuatrecasas",
+      "own": false,
+      "text": "Cuatrecasas. bufete de abogados de Barcelona. Cuatrecasas es una firma de abogados con oficinas en España, Portugal y América Latina. Está especializada en derecho de empresa y, según datos de la propia firma, cuenta con más de 1900 profesionales y 24 oficinas en 11 países. En 2023 era el segundo despacho de España por facturación y en 2025 facturó 447,1 millones de euros."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2888301",
+      "own": false,
+      "text": "Cuatrecasas: bufete de abogados de Barcelona. Es: firma de abogados. País: España. Desde: 1917. Web oficial: https://www.cuatrecasas.com/ (el dominio cuatrecasas.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cuatrecasas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "RDL 43/2026: Ampliado el plazo del Veri*factu"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "alertachiapas.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Alerta Chiapas como un medio digital mexicano de noticias, con web oficial en este dominio y actividad desde 2013, lo que confirma su condición de medio establecido. El RDAP (E1) corrobora el registro del dominio desde 2013. La página principal y el aviso legal (E2, E3) muestran una estructura editorial completa con secciones temáticas y cobertura regional detallada. No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Sin embargo, no se ha identificado propietario ni empresa editora mediante pruebas externas. Al cumplir la regla de Wikidata describiéndolo como sitio de noticias con web oficial en el dominio, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/alertachiapas.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-09-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://alertachiapas.com/",
+      "own": true,
+      "text": "título: Alerta Chiapas: noticias de Chiapas hoy y última hora; og:site_name: Alerta Chiapas; descripción: Noticias de Chiapas al momento: seguridad, salud, economía, cultura y emergencias, desde Tuxtla Gutiérrez, Tapachula, San Cristóbal y todo el estado."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://alertachiapas.com/nosotros/",
+      "own": true,
+      "text": "Cerrar Buscar: Buscar Inicio Noticias Abrir submenú Seguridad Economía Salud Educación Cultura Comida de Chiapas Qué hacer en Chiapas Medio ambiente y clima Migración y frontera sur Pueblos originarios Deporte Chiapas Abrir submenú Tuxtla Gutiérrez Tapachula San Cristóbal de Las Casas Palenque Chiapa de Corzo Los 124 municipios Comitán de Domínguez Ocosingo Servicios Abrir submenú Directorio de negocios Rutas de combi Abrir submenú Rutas de Tuxtla Rutas de Tapachula Rutas San Cristóbal Rutas de Comitán Negocios por municipio Gasolineras Calidad del aire Sismos Historias Abrir submenú Historias de acoso Eventos Video Podcast Contacto Abrir submenú Aviso de Privacidad Twitter Facebook Facebook Page TikTok Instagram YouTube Twitter WhatsApp Telegram Spotify Linkedin Cerrar Saltar al contenido…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q139504989",
+      "own": false,
+      "text": "Alerta Chiapas: medio digital mexicano de noticias. Es: sitio web de noticias. País: México. Desde: 2013. Web oficial: https://alertachiapas.com/ (el dominio alertachiapas.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22alertachiapas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fideicomiso anticorrupción de Chiapas: piden abrogarlo"
+    }
+  ],
+  "failures": []
+}

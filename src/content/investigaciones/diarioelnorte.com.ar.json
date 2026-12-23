@@ -1,0 +1,32 @@
+{
+  "domain": "diarioelnorte.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El único indicio de identidad es el RDAP (E1), que confirma un registro antiguo pero no aporta datos sobre propietario ni línea editorial. No hay prueba externa: sin Wikipedia, sin Wikidata, sin verificadores (E2). La home page devuelve 403, lo que impide verificar redacción ni propiedad. Los titulares (E3) son del propio medio y no bastan. Sin ninguna prueba externa que respalde su fiabilidad, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarioelnorte.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2011-10-11."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioelnorte.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Elecciones 2027: una encuesta proyecta un empate entre Javier Milei y Kicillof en un eventual balotaje - Diario El Norte"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

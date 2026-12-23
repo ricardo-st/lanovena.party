@@ -1,0 +1,46 @@
+{
+  "domain": "box-office.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2, aunque es autodeclaración del propio medio, identifica con detalle al propietario (Duesse Communication Italia, editorial italiana con sede en Milán) y su historial desde 1992 con nueve revistas especializadas. La prueba E3 confirma que Box Office es un sello conocido dentro de ese grupo editorial italiano. Sin embargo, la regla exige al menos una prueba externa independiente (Wikipedia o verificadores) para aprobar; E3 se refiere a Box Office Mojo, un sitio distinto, no a box-office.es. No hay resultados en verificadores (E4), lo cual no constituye aval de fiabilidad. Al faltar confirmación externa directa de este dominio concreto, procedo a marcar «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://box-office.es/",
+      "own": true,
+      "text": "título: Frontpage - BoxOffice; og:site_name: BoxOffice; descripción: En Profundidad News Leer los últimos articulos Leer los últimos articulos"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://box-office.es/sobre-nosotros/",
+      "own": true,
+      "text": "Ir al contenido Envelope Buscar News Box Office Best Movie Sobre nosotros Contacto Sobre nosotros De empresa a empresa, y de empresa a consumidor, digital y en papel. Este es el contenido que Duesse Communication Italia (originalmente Editorial Duesse) ofrece desde 1992 a una amplia audiencia de expertos, así como a un público apasionado. Con sede en Milán, perseguimos nuestra misión a través de 9 revistas especializadas en diversos sectores: Box Office , en el cine; Tivù , en la televisión; UpTrade , en electrónica de consumo y electrodomésticos; Toy Store , en juguetes; Progetto Cucina , en el diseño; Beauty Business , en cosmética; B-Bellezza e Benessere in Farmacia , en cosméticos y productos farmacéuticos; Los años de experiencia en prensa especializada nos ha puesto en contacto con t…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Box_Office_Mojo",
+      "own": false,
+      "text": "Box Office Mojo. sitio web que rastrea los ingresos de taquilla. Box Office Mojo es un sitio web dedicado al seguimiento y conteo de los ingresos en taquilla que consiguen las películas. Esto lo realiza de forma sistemática gracias a una serie de algoritmos. La web cubre los ingresos de taquilla semanales en más de cincuenta países."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22box-office.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno destinará hasta 2,5 millones de euros para financiar proyectos innovadores del sector audiovisual"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

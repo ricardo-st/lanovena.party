@@ -1,0 +1,47 @@
+{
+  "domain": "elperiodista.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que El Periodista es un medio digital chileno activo desde 2001, con web oficial en elperiodista.cl, lo que constituye una prueba externa fiable. La página principal (E1) indica que es dirigido por Francisco Martorell, pero no se ha verificado externamente esa propiedad ni la identidad del director. No hay resultados en verificadores (E4), lo cual no aporta confirmación positiva. Al tratarse de un medio digital chileno reconocido en Wikidata sin señalamientos negativos, se aprueba, aunque la falta de propietario confirmado externamente resta confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elperiodista.cl/",
+      "own": true,
+      "text": "título: El Periodista | Noticias de Chile y el mundo; og:site_name: El Periodista; descripción: Noticias de Chile y el mundo, política, economía, deportes y cultura. Periodismo independiente dirigido por Francisco Martorell desde 2001."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Periodista_de_Buenos_Aires",
+      "own": false,
+      "text": "El Periodista de Buenos Aires. revista de información en Argentina. El Periodista de Buenos Aires fue una revista de información general editada en Argentina desde 1984 hasta 1989 por Ediciones de la Urraca."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q119861014",
+      "own": false,
+      "text": "El Periodista: medio digital chileno. Es: medio de comunicación. País: Chile. Desde: 2001. Web oficial: https://www.elperiodista.cl (el dominio elperiodista.cl)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodista.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Feria navideña de Ñuñoa: jefe de Emprendimiento deja su cargo en medio de reclamos por incumplimientos de la administración de Sichel"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

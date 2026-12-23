@@ -1,0 +1,17 @@
+domain: eluniversal.com.co
+name: 'El Universal (Colombia)'
+status: aprobado
+kind: diario
+country: CO
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como diario colombiano desde 1948 con web oficial en este dominio.'
+  - 'Los verificadores consultados no señalan al medio por contenidos falsos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.eluniversal.com.co:443/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3050292' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eluniversal.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

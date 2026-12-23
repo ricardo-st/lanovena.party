@@ -1,0 +1,58 @@
+{
+  "domain": "kaosenlared.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "E4 (Wikipedia) lo describe como medio alternativo de contrainformación, no como periódico ni agencia regulada. E2 y E3 confirman su carácter colectivo y anticapitalista con redacción identificada (Col·lectiu Kaos en la Red), pero se trata de autodescripción sin verificación externa independiente. No hay pruebas de verificadores externos que avalen o descalifiquen al medio; E6 no aporta información relevante sobre Kaos en la Red. Al ser un medio de contrainformación financiado por colectas, sin estructura periodística tradicional y sin validación externa, las dudas impiden aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/kaosenlared.net",
+      "own": false,
+      "text": "Dominio registrado el 2001-06-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://kaosenlared.net/",
+      "own": true,
+      "text": "título: Contrainformación; descripción: Noticias destacadas Opinión Estado español América latina Internacional Barricada gráfica Agenda anticapitalista"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://kaosenlared.net/col%c2%b7lectiu-kaos-en-la-red-quienes-somos/",
+      "own": true,
+      "text": "Ir al contenido Inicio Col·lectiu Kaos en la Red: ¿Quiénes somos? Opinión América Latina Estado Español Internacional Agenda Barricada gráfica Hemeroteca ¿Quiénes somos? Contacto Publicar en Kaos Colabora con Kaos DONAR por Paypal o Tarjeta O ingreso en : IBAN: ES60 3183 4100 1510 1211 5422 COL.LECTIU KAOS EN LA RED Suscríbete Recibe en tu e-mail el BOLETÍN con las novedades diarias Suscripción ¡SÍGUENOS! 🔴 Mastodon 🟠 Pixelfed 🟡 Bluesky 🟢 X 🔵 Instagram 🟣 Facebook ⚫️ FediverseTV 🟢 Youtube 🟤 Telegram Política de privacidad Política de cookies Usamos cookies en nuestro sitio web para brindarte la experiencia más relevante recordando tus preferencias y visitas repetidas. Al hacer clic en \"Aceptar todo\", acepta el uso de TODAS las cookies. También puedes visitar \"Configuración de cookies\" para…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Medio_alternativo_de_informaci%C3%B3n",
+      "own": false,
+      "text": "Medio alternativo de información. Un medio alternativo de información, medio de comunicación alternativo, medio alternativo, medio de contrainformación o medio partidario es un emisor de información independiente que no constituye una agencia de información ni de los medios masivos de comunicación organizados como empresas. Está compuesto por periodistas que trabajan de forma independiente, individuales o de organizaciones sociales, ecologistas, culturales y/o políticas. A menudo, estos medios son financiados a través de un sistema de colectas o suscripciones, dejando de lado la base de la publicidad."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5957996",
+      "own": false,
+      "text": "Kaosenlared. Es: sitio web. Web oficial: https://kaosenlared.net/ (el dominio kaosenlared.net)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22kaosenlared.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Corte de Apelaciones de Santiago confirma multa a McDonald’s por no informar dentro de plazo contratación de menor de edad. - Diario Constitucional (Diario Constitucional)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El mundo en 2027: diez temas que marcarán la agenda internacional"
+    }
+  ],
+  "failures": []
+}

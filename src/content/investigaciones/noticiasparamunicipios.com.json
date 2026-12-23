@@ -1,0 +1,44 @@
+{
+  "domain": "noticiasparamunicipios.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico digital local centrado en municipios de la zona sur y oeste de Madrid (E2, E3), con secciones variadas y presencia en redes sociales. Utiliza Newspack, plataforma WordPress orientada a medios de prensa. Sin embargo, no hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores lo respaldan (E4 solo indica ausencia de resultados, que no es aval positivo). El aviso legal (E3) no identifica propietario ni equipo editorial concreto. La regla establece que nunca se apruebe solo por lo que el medio dice de sí mismo y que hace falta al menos una prueba externa. Sin esa prueba externa, la decisión debe ser \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiasparamunicipios.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-10-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://noticiasparamunicipios.com/",
+      "own": true,
+      "text": "título: Noticias Para Municipios - Hacemos de lo local algo importante; og:site_name: Noticias para Municipios; descripción: No te pierdas las noticias más relevantes para tus municipios. Descubre todo lo relacionado con cultura y eventos en tu localidad."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://noticiasparamunicipios.com/aviso-legal/",
+      "own": true,
+      "text": "Cerrar Iniciar sesión Buscar: Buscar Regional Madrid ELLAS Municipios Open dropdown menu Alcalá de Henares Alcorcón Aranjuez Arganda del Rey Arroyomolinos Ciempozuelos Collado Villalba Coslada Fuenlabrada Getafe Humanes de Madrid Leganés Móstoles Parla Pinto Rivas Vaciamadrid San Fernando de Henares Torrejón de Ardoz Torrelodones Valdemoro Cultura y Ocio Deportes Reportajes Sucesos Entrevistas Negocios Opinión Quiénes somos Contacto Media Kit Facebook Twitter Instagram TikTok Youtube Telegram Cerrar Cerrar Iniciar sesión Regional Madrid ELLAS Municipios Open dropdown menu Alcalá de Henares Alcorcón Aranjuez Arganda del Rey Arroyomolinos Ciempozuelos Collado Villalba Coslada Fuenlabrada Getafe Humanes de Madrid Leganés Móstoles Parla Pinto Rivas Vaciamadrid San Fernando de Henares Torrejón…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasparamunicipios.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "CC.OO denuncia que impidieron camisetas verdes en el Teatro Real durante la retransmisión de la Lotería de Navidad | Zarzalejo pide a los sindicatos dejar las calles y negociar en la Mesa Sectorial de Educación"
+    }
+  ],
+  "failures": []
+}

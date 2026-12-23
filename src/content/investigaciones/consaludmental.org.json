@@ -1,0 +1,39 @@
+{
+  "domain": "consaludmental.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que consaludmental.org es la web oficial de Confederación Salud Mental España, una ONG sin fines de lucro fundada en 1983. No es un medio de comunicación sino una organización del tercer sector. La página no fue accesible durante la verificación. El contenido citado (E4) parece ser sobre su actividad o divulgación en salud mental, no periodístico. Al tratarse de una organización (tipo 'organizador') con identidad clara verificada externamente, puede aprobarse como fuente primaria sobre sus propias noticias y actividades.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/consaludmental.org",
+      "own": false,
+      "text": "Dominio registrado el 2015-02-10."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111201143",
+      "own": false,
+      "text": "Confederación Salud Mental España: ONG. Es: organización sin fines de lucro. País: España. Desde: 1983. Web oficial: https://consaludmental.org/ (el dominio consaludmental.org)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22consaludmental.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La salud mental en el trabajo hace ‘Click!’ en Madrid y Zaragoza"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://consaludmental.org/\": context deadline exceeded"
+  ]
+}

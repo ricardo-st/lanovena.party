@@ -1,0 +1,17 @@
+domain: informat.ro
+name: 'Informat.ro'
+status: revisar
+kind: agregador
+country: RO
+language: ro
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se autodefine como agregador de resúmenes de otras publicaciones, sin propietario identificable.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia o Wikidata.'
+evidence:
+  - { label: 'Página principal', url: 'https://informat.ro/es' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://informat.ro/es/resources/despre-noi' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22informat.ro%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

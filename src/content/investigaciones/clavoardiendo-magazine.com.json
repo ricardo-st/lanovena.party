@@ -1,0 +1,44 @@
+{
+  "domain": "clavoardiendo-magazine.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Clavoardiendo Magazine es una revista digital de fotografía con dominio registrado desde 2015 (E1) y contenido editorial propio sobre exposición y fotógrafos (E5). Sin embargo, no se dispone de prueba externa que confirme su condición de medio: no hay entrada en Wikipedia ni Wikidata citada, el aviso legal (E3) no identifica propietario ni equipo editorial concreto, y los verificadores no arrojan resultados (E4), lo cual tampoco avala su fiabilidad. La ausencia de pruebas externas impide aprobarlo según las reglas, aunque el perfil general sugiere una publicación legítima de nicho. Se clasifica como \"revisar\" por falta de verificación externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/clavoardiendo-magazine.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-11-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://clavoardiendo-magazine.com/",
+      "own": true,
+      "text": "título: Clavoardiendo Magazine; og:site_name: Clavoardiendo Magazine; descripción: Clavoardiendo Magazine - Pasión por la fotografía"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://clavoardiendo-magazine.com/aviso-legal/",
+      "own": true,
+      "text": "instagram facebook Bluesky Quiénes somos Socios Contacto Mundo Foto Actualidad Columnas Talleres Socios Contacto Quiénes somos"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22clavoardiendo-magazine.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Chema Madoz reúne una década de fotografía en ‘Manual de un distraído’"
+    }
+  ],
+  "failures": []
+}

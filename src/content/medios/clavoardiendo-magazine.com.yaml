@@ -1,0 +1,18 @@
+domain: clavoardiendo-magazine.com
+name: 'Clavoardiendo Magazine'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio con actividad editorial sostenida desde 2015, pero sin prueba externa (Wikipedia, Wikidata) que confirme su identidad ni reputación.'
+  - 'No se identifica propietario ni redacción; verificadores sin resultados, lo que no equivale a validación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/clavoardiendo-magazine.com' }
+  - { label: 'Página principal', url: 'https://clavoardiendo-magazine.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://clavoardiendo-magazine.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clavoardiendo-magazine.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

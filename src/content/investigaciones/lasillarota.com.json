@@ -1,0 +1,44 @@
+{
+  "domain": "lasillarota.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "La Silla Rota es un medio digital mexicano con estructura editorial clara (secciones de Nación, Estados, Opinión, etc.) según su propio aviso legal (E3). El dominio tiene antigüedad razonable desde 2010 (E1). Sin embargo, no se dispone de prueba externa que confirme propietario ni redacción identificada: solo el medio describe su propia estructura (E2, E3). No hay resultados en verificadores (E4), lo cual no aporta información positiva. Al faltar prueba externa y propietario identificado, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lasillarota.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-06-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lasillarota.com/",
+      "own": true,
+      "text": "título: La Silla Rota; og:site_name: La Silla Rota; descripción: Sitio web de La Silla Rota"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lasillarota.com/p/quienes-somos",
+      "own": true,
+      "text": "Secciones Última Hora Especiales Nación Metrópoli Estados Negocios Dinero Mundo Opinión Columnas Lenguas Viperinas Adelantos Editoriales Así veo México Deportes Regionales Veracruz Hidalgo Guanajuato Podcast Juegos Yo Soi Tu Sazon y sabor Qué ver Espectáculos Turismo Sumédico Cadera de Eva Newsletters Última Hora Especiales Nación Metrópoli Estados Negocios Dinero Mundo Opinión Columnas Lenguas Viperinas Adelantos Editoriales Así veo México Deportes Regionales Veracruz Hidalgo Guanajuato Podcast Juegos Yo Soi Tu Sazon y sabor Qué ver Espectáculos Turismo Sumédico Cadera de Eva"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lasillarota.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Beatriz Mojica lidera la intención de voto en Guerrero con 52%, revela encuesta"
+    }
+  ],
+  "failures": []
+}

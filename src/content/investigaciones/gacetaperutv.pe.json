@@ -1,0 +1,39 @@
+{
+  "domain": "gacetaperutv.pe",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "E2 muestra una página de aviso legal con director identificado (José Montalvo), grupo editorial (Grupo de Medios Gaceta), ubicación (Pucallpa, Perú) y años de operación desde 2007. Sin embargo, no hay prueba externa que confirme la fiabilidad del medio: E3 indica que no hay resultados en verificadores, lo cual no avala su credibilidad. Tampoco se pudo verificar el registro del dominio (RDAP 404). No consta propietario corporativo concreto ni información independiente. Al faltar pruebas externas, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://gacetaperutv.pe/",
+      "own": true,
+      "text": "título: Gaceta Perú TV | Noticias y señal en vivo; og:site_name: Gaceta Perú TV; descripción: Noticias, programas y transmisiones de Gaceta Perú TV."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gacetaperutv.pe/aviso-legal",
+      "own": true,
+      "text": "Ir al contenido Gaceta Perú TV ¡Te informa primero! Más Actualidad Nacional Podcasts Buenas Noticias Gastronomía Actualidad Ambiental POLÍTICA Opinan ECONOMÍA SALUD Turismo Tecnología CARTELERA Espectáculos Entre Nosotras Más noticias Últimas noticias Vídeos Contenido patrocinado Contacto Boletín Grupo de Medios Gaceta Gaceta Ucayalina Gaceta Perú TV Tu Pasión Deportiva La Gaceta de Comas La Gaceta San Juan de Lurigancho Explorar las secciones de la portada Portada Nacional Podcasts Política Opinión En vivo Contacto Boletín Buscar noticias Buscar Clima Lima 26°C Tipo de cambio Compra S/3.48 • , Venta S/3.50 Sismos Último 3.6 Ver más Lo último 22/12 · 16:22 Puno: Keiko Fujimori coordina respuesta por huaico Inicio / Aviso legal Regístrate en nuestro boletín Institucional Director: José Mont…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gacetaperutv.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía investigará 15 contrataciones irregulares por visita del papa León XIV"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

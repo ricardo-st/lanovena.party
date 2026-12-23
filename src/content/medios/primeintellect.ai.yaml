@@ -1,0 +1,21 @@
+domain: primeintellect.ai
+name: 'Prime Intellect'
+status: aprobado
+kind: empresa
+country: US
+language: en
+owner: 'Prime Intellect, Inc.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman externamente que es una empresa real con web oficial en este dominio.'
+  - 'Fuente primaria (empresa) sobre sus propias noticias e investigaciones; propietario identificado.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/primeintellect.ai' }
+  - { label: 'Página principal', url: 'https://www.primeintellect.ai/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.primeintellect.ai/legal/model-factory-terms' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Prime_Intellect' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q137409007' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22primeintellect.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

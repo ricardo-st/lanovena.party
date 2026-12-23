@@ -1,0 +1,40 @@
+{
+  "domain": "eluniversal.com.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica claramente a El Universal como un diario colombiano fundado en 1948, con su web oficial en el dominio evaluado. La página principal (E1) confirma que es un periódico de Cartagena y la región Caribe. Los resultados de verificadores (E3) no señalan al medio por desinformación; los resultados obtenidos son sobre otros temas y fuentes distintas. No se ha encontrado información sobre el propietario actual, pero según las reglas, si Wikidata describe el medio como diario con la web oficial en este dominio y los verificadores no lo señalan, procede aprobar. Se aprueba con fiabilidad B al ser un medio consolidado sin alertas de verificadores, aunque sin confirmación independiente del propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.eluniversal.com.co:443/",
+      "own": true,
+      "text": "título: El Universal | Últimas noticias de Cartagena, Colombia y el mundo.; og:site_name: www.eluniversal.com.co; descripción: Periódico líder en noticias de Cartagena, Costa Caribe, Colombia y el mundo. Actualidad en Deportes, Sociales, Política, Economía, Salud y Belleza"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3050292",
+      "own": false,
+      "text": "El Universal (Colombia): editorial periodística colombiana. Es: diario. País: Colombia. Desde: 1948. Web oficial: https://www.eluniversal.com.co/ (el dominio eluniversal.com.co)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eluniversal.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Segundo falso positivo de la Fiscalía contra Sigifredo López? - Las2orillas (Las2orillas) | AI-Generated Deepfake Video of Shakira Used in Cryptocurrency Scam in Colombia - OECD AI Policy Observatory (OECD AI Policy Observatory)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Imputan al alcalde de Sincelejo, Yahir Acuña, por presunta corrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

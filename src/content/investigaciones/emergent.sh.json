@@ -1,0 +1,33 @@
+{
+  "domain": "emergent.sh",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "La evidencia E1 y E2 muestran que emergent.sh es una plataforma SaaS de creación de aplicaciones web y móviles con IA, no un medio de comunicación. Sin embargo, E3 revela que publica titulares de contenido técnico (papers, noticias de IA), lo cual genera confusión sobre su naturaleza editorial. No se ha podido consultar RDAP ni verificadores externos para confirmar identidad corporativa o fiabilidad. Al no tratarse de un medio informativo convencional sino de una herramienta tecnológica que ocasionalmente publica contenido, y sin pruebas externas que confirmen estructura editorial seria, la fuente no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://emergent.sh/",
+      "own": true,
+      "text": "título: Emergent | Vibe Code Web \u0026 Mobile Apps in Minutes with AI; descripción: Transform ideas into production-ready web and mobile apps with vibe coding. Emergent's AI agents build in minutes through conversation, no code."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://emergent.sh/about-us",
+      "own": true,
+      "text": "Products Sites \u0026 Pages AI Website Builder Build and publish websites fast AI Landing Page Builder Launch pages that convert AI Form Builder Create forms, collect responses AI Survey and Quiz Builder Build surveys and quizzes fast Apps \u0026 Products AI App Builder Create \u0026 launch mobile apps fast AI Web App Builder Build and ship web apps fast AI SaaS Builder Build complete SaaS products AI Schedule Builder Create schedules \u0026 automate Data \u0026 AI AI Dashboard Builder Build dashboards and track KPIs AI CRM Builder Build CRMs, manage leads AI Automation Builder Automate workflows across tools AI Agent Builder Create AI agents to automate tasks Solutions SMB Owners Build internal tools without dev IT Agencies Deliver client apps faster Product Managers Turn requirements into real apps Operations Te…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Paper Says AsyncRUA Lets Robots Move While VLM Thinks | Liquid AI DFlash2 Speeds LFM3 Edge Decoding Up to 4.5x"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

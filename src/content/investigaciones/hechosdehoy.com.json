@@ -1,0 +1,44 @@
+{
+  "domain": "hechosdehoy.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica una empresa editora concreta (Media Marketing y Web, S.L., con CIF y datos registrales), lo cual es positivo. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio como periódico o revista established. La estructura de secciones (E3) recuerda a un agregador de contenidos SEO más que a una redacción periodística tradicional, y la ausencia de resultados en verificadores (E4) no aporta información positiva. El dominio tiene antigüedad (E1, 2004), pero esa fecha por sí sola no aprueba. Sin prueba externa que respalde su condición de medio fiable, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hechosdehoy.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-01-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://hechosdehoy.com/",
+      "own": true,
+      "text": "título: Hechos de Hoy - Información de valor y análisis; og:site_name: Hechos de Hoy; descripción: Hechos de Hoy, medio de comunicación digital con información de valor y análisis. Noticias de actualidad, opinión, cultura, sociedad y entretenimiento para España y Latinoamérica."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://hechosdehoy.com/aviso-legal/",
+      "own": true,
+      "text": "Miércoles, 23 de diciembre 2026 Madrid: 03:51 h HECHOS DE HOY Información de valor y análisis Redes: HOME INTERNACIONAL ESPAÑA ECONOMÍA CIENCIA Y TECNOLOGÍA ESPECTÁCULOS DEPORTES SALUD EDITORIALES COMUNIDAD DE BLOGUEROS RADAR LATINO COMUNICACIÓN TENDENCIAS Y ESTILO GENTE Y TV GALERÍA DE IMÁGENES Especiales Tecnología Redes | Tecnología personal Especiales Ocio y Cultura Viajes | Recetas Especiales Salud Investigación médica | Psicología | Neurología Especiales Enfoques Empresas y negocios | Momentos estelares | Relatos | Actualidad empresarial Miércoles, 23 de diciembre 2026 Madrid: 03:51 h HECHOS DE HOY Información de valor y análisis Menú Inicio Internacional España Economía Ciencia y tecnología Espectáculos Deportes Salud Editoriales Comunidad de blogueros Radar latino Comunicación Tend…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hechosdehoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Feijóo insiste en respeto al Estado y lealtad en el traspaso de poderes"
+    }
+  ],
+  "failures": []
+}

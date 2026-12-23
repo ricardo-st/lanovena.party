@@ -1,0 +1,18 @@
+domain: eltime.es
+name: 'ElTime.es'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como periódico digital local de La Palma por sus propias páginas.'
+  - 'Sin prueba externa: Wikipedia cubre una localidad homónima, no el medio; verificadores sin resultados.'
+evidence:
+  - { label: 'Página principal', url: 'https://eltime.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://eltime.es/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Time' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eltime.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

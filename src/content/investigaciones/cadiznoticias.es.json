@@ -1,0 +1,39 @@
+{
+  "domain": "cadiznoticias.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido obtener información RDAP (E-ninguno). El aviso legal del propio medio no aporta datos de propietario ni redacción identificables (E2). No existe entrada en Wikipedia, Wikidata ni verificadores externos que respalde la identidad del medio (E3). Sin propietario identificado, sin prueba externa y sin criterio editorial demostrable, el medio encaja en el perfil de blog o sitio sin estructura periodística verificable. Se veta por falta total de verificación externa y ausencia de propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://cadiznoticias.es/",
+      "own": true,
+      "text": "título: Cadiznoticias · Cadiznoticias; og:site_name: Cadiznoticias"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cadiznoticias.es/aviso-legal/",
+      "own": true,
+      "text": "Inicio / Aviso legal"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cadiznoticias.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE abona a España 21.322,6 millones en el último pago del Plan de Recuperación"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

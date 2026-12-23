@@ -1,0 +1,20 @@
+domain: elintransigente.com
+name: 'El Intransigente'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como diario argentino con web oficial en este dominio.'
+  - 'Medio activo con contenido editorial propio y secciones definidas.'
+  - 'Sin hallazgos en verificadores, pero tampoco señales negativas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elintransigente.com' }
+  - { label: 'Página principal', url: 'https://elintransigente.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elintransigente.com/2026/12/22/camara-diputados-aprobo-proyecto-contra-juego-ilegal-giro-senado/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3027765' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elintransigente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: hdnh.es
+name: 'Historias de nuestra historia (hdnh.es)'
+status: vetado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario identificado ni prueba externa (Wikipedia, verificadores).'
+  - 'Estructura tipo granja de contenido SEO sin criterio editorial demostrable.'
+evidence:
+  - { label: 'Página principal', url: 'https://hdnh.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://hdnh.es/sobre-nosotros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hdnh.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

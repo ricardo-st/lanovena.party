@@ -1,0 +1,40 @@
+{
+  "domain": "lavozdelsur.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que La Voz del Sur es un periódico local de Jerez de la Frontera, España, activo desde 2014, con web oficial en este dominio. Es una prueba externa válida. No hay resultados en verificadores (E3), lo cual no aporta información positiva ni negativa. El propio medio se describe como independiente (E1), pero sin propietario identificable ni página legal accesible. Sin embargo, la regla establece que si Wikidata o Wikipedia describen el medio como periódico y los verificadores no lo señalan, se aprueba. Al ser un periódico local sin señales de alerta, se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lavozdelsur.es/",
+      "own": true,
+      "text": "título: lavozdelsur.es - Periodismo en Andaluz, Libre e Independiente; descripción: lavozdelsur.es - actualidad, noticias y entretenimiento desde Andalucía, periodismo en andaluz"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q125389603",
+      "own": false,
+      "text": "La Voz del Sur: periódico de Jerez de la Frontera (2014-). Es: periódico local. País: España. Desde: 2014. Web oficial: https://www.lavozdelsur.es/ (el dominio lavozdelsur.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavozdelsur.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Preocupación en PP y Vox por las cuentas públicas: el Gobierno en funciones de Sánchez promete facilitar información adicional"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

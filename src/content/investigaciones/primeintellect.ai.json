@@ -1,0 +1,58 @@
+{
+  "domain": "primeintellect.ai",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E4 (Wikipedia) y E5 (Wikidata) confirman de forma externa que Prime Intellect es una empresa estadounidense de infraestructura de IA con sede en San Francisco, y que la web oficial corresponde al dominio primeintellect.ai. El aviso legal (E3) identifica a Prime Intellect, Inc. como entidad responsable. Se trata de una web corporativa donde la empresa publica sobre sus propios productos e investigaciones, lo que la convierte en fuente primaria sobre sí misma (tipo 'empresa'). No hay señalamientos en verificadores (E6), aunque su ausencia tampoco prueba fiabilidad adicional. Al ser una empresa comunicando sobre sus propios proyectos, se aprueba como fuente primaria para sus propias noticias.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/primeintellect.ai",
+      "own": false,
+      "text": "Dominio registrado el 2023-08-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.primeintellect.ai/",
+      "own": true,
+      "text": "título: Prime Intellect - The Open Superintelligence Stack; og:site_name: Prime Intellect; descripción: Train, deploy, and continuously improve your own models on an integrated compute, training, inference, and sandbox stack."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.primeintellect.ai/legal/model-factory-terms",
+      "own": true,
+      "text": "Try INTELLECT-4 Prime Inference Prime Agent inference compute research resources careers 33 open roles book a demo Login get started Login get started Get started Products Model Factory Compute Inference Sandboxes New Research 01 About us Careers 33 Merch Contact 02 Community X LinkedIn Luma 03 Resources Docs Changelog Blog Case Studies Events 04 Legal Terms of Service Online MSA DPA Model Factory Terms Privacy Policy Security Policy Trust Center Security Advisories 05 © 2026 Prime Intellect, Inc. All rights reserved."
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Prime_Intellect",
+      "own": false,
+      "text": "Prime Intellect. American AI company (founded 2024). Prime Intellect, Inc. is an American artificial intelligence (AI) infrastructure and computing technology company headquartered in San Francisco, California. The company develops decentralized computing software designed to aggregate distributed GPU infrastructure, enabling multi-node training, reinforcement learning (RL), and autonomous agent execution over the internet."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137409007",
+      "own": false,
+      "text": "Prime Intellect: company in San Francisco, United States. Es: negocio. País: Estados Unidos. Web oficial: https://www.primeintellect.ai (el dominio primeintellect.ai)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22primeintellect.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "INTELLECT-5-mini: Automating Pretraining Research"
+    }
+  ],
+  "failures": []
+}

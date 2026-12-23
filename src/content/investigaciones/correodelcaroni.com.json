@@ -1,0 +1,51 @@
+{
+  "domain": "correodelcaroni.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) identifica Correo del Caroní como diario de noticias en Venezuela, con publicación digital y web oficial en este dominio, desde 1977. La página principal (E2) confirma que es un medio de noticias regional de Ciudad Guayana. No hay resultados negativos en verificadores (E5), aunque su ausencia tampoco prueba fiabilidad. Sin embargo, Venezuela es un país sin prensa libre plena, donde los medios regionales suelen estar sujetos a presión del gobierno estatal o de poderes fácticos locales. El titular de la muestra (E6) sobre encuestas políticas sugiere cobertura activa del escenario electoral venezolano. Al tratarse de un medio de un Estado sin prensa libre, aunque sea un diario reconocido por Wikidata, aplico el criterio de 'revisar' para un medio estatal o bajo influencia en ese contexto.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/correodelcaroni.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-05-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://correodelcaroni.com/",
+      "own": true,
+      "text": "título: Correo del Caroní - La Casa de las Ideas; og:site_name: Correo del Caroní – La casa de las Ideas; descripción: Noticias de Ciudad Guayana, el estado Bolívar, Venezuela y el mundo desde la Casa de las Ideas - Correo del Caroní."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://correodelcaroni.com/opinion/quiza-los-discapacitados-somos-nosotros/",
+      "own": true,
+      "text": "Ir al contenido Twitter Instagram Youtube Telegram Envelope País Político Laboral y Economía Economía Empresarial Región Ciudad Guayana Expresión Vecinal Sucesos Sociedad Ambiente Cultura Educación Horóscopo Lo Actual Salud Coronavirus Valores Espirituales Deportes Baloncesto Béisbol Fútbol Motor Síntesis deportiva Mundo Opinión Agrazadas Bienmesabe Hagamos las paces Kairós Resquicios Público \u0026 Confidencial Anuncios Publicidad Comunicados Convocatorias Clasificados Habitaciones Inmuebles: Compra, venta y alquiler Ofertas de empleo Servicios Vehículos: Compra y venta Legales Obituarios Publicitarios Especiales 43° Aniversario 44° Aniversario 45° Aniversario 46° Aniversario 47° Aniversario 48° Aniversario Control Obrero Depredación minera Día del trabajador Kumarakapay Sobrevivir en tierra h…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5789313",
+      "own": false,
+      "text": "Correo del Caroní: diario de noticias en Venezuela. Es: periódico, publicación digital. País: Venezuela. Desde: 1977. Web oficial: http://www.correodelcaroni.com/ (el dominio correodelcaroni.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22correodelcaroni.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta Meganálisis: 81,1% prioriza elecciones presidenciales y 72,3% votaría por María Corina Machado"
+    }
+  ],
+  "failures": []
+}

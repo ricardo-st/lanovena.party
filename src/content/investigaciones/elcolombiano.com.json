@@ -1,0 +1,58 @@
+{
+  "domain": "elcolombiano.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que El Colombiano es un diario colombiano con sede en Medellín, fundado en 1912, y señalan el dominio elcolombiano.com como su web oficial. Wikipedia lo describe como de tendencia conservadora. No hay resultados negativos en verificadores (E6). El registro del dominio es de 1996 (E1), coherente con la antigüedad del medio. Cumple los criterios de aprobación por ser un diario identificado externamente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elcolombiano.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-02-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elcolombiano.com/",
+      "own": true,
+      "text": "título: El Colombiano | noticias de Medellín, Antioquia, Colombia y el mundo.; og:site_name: El Colombiano; descripción: Las principales noticias de Medellín, Antioquia, Colombia y el Mundo. Manténte al día con información confiable de Deportes, Cultura, Entretenimiento, Política, Economía y mucho más."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elcolombiano.com/antioquia/se-puso-a-disparar-al-aire-en-itagui-y-termino-capturado-por-porte-ilegal-de-armas-EG45163153",
+      "own": true,
+      "text": "person Mi Perfil graphic_eq Pódcast play_arrow Videos photo_camera Reportajes gráficos account_circle Suscríbete Cintillo de indicadores económicos Colombia pico y placa Pico y Placa Medellín Pico y Placa Medellín viernes 7 y 9 7 y 9 pico y placa Pico y Placa Medellín Pico y Placa Medellín jueves 3 y 6 3 y 6 pico y placa Pico y Placa Medellín Pico y Placa Medellín miercoles 0 y 2 0 y 2 pico y placa Pico y Placa Medellín Pico y Placa Medellín martes 1 y 4 1 y 4 pico y placa Pico y Placa Medellín Pico y Placa Medellín domingo no no pico y placa Pico y Placa Medellín Pico y Placa Medellín sabado no no pico y placa Pico y Placa Medellín Pico y Placa Medellín lunes 5 y 8 5 y 8 person Mi perfil search account_circle Mi Cuenta description Periódico impreso graphic_eq Pódcast play_arrow Videos pho…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Colombiano",
+      "own": false,
+      "text": "El Colombiano. editorial periodística colombiana. El Colombiano es un diario de tendencia conservadora, que circula en Medellín, Colombia. La primera edición se publicó el 6 de febrero de 1912, de una sola hoja, 13 anuncios, y sin ninguna noticia.[cita requerida] En 1976 se le añadieron las primeras imágenes en color, y en 1980 el contenido cambió de ocho a seis columnas. El formato de su diseño actual se realizó en 2012 por un equipo de periodistas y diseñadores del ECOLAB, el laboratorio de innovación de El Colombiano."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q403038",
+      "own": false,
+      "text": "El Colombiano: editorial periodística colombiana. Es: diario. País: Colombia. Desde: 1912. Web oficial: http://www.elcolombiano.com (el dominio elcolombiano.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcolombiano.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alcalde Yahir Acuña se declaró inocente por los cargos de corrupción formulados por la Fiscalía | El Colombiano"
+    }
+  ],
+  "failures": []
+}

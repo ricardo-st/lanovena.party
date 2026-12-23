@@ -1,0 +1,17 @@
+domain: ociolatino.com
+name: 'Ociolatino.com'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores); toda la información procede del propio medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ociolatino.com' }
+  - { label: 'Página principal', url: 'https://www.ociolatino.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ociolatino.com/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ociolatino.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

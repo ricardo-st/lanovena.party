@@ -1,0 +1,18 @@
+domain: rankia.com
+name: 'Rankia'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se describe como comunidad financiera con foros y blogs, no como medio periodístico.'
+  - 'Sin verificaciones externas ni referencias en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rankia.com' }
+  - { label: 'Página principal', url: 'https://www.rankia.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.rankia.com/rankia/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rankia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: eltelescopiodigital.com
+name: 'El Telescopio Digital'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Medio local con antigüedad pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni su propietario.'
+  - 'Sin resultados en verificadores; la ausencia no equivale a fiabilidad confirmada.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eltelescopiodigital.com' }
+  - { label: 'Página principal', url: 'https://eltelescopiodigital.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'http://eltelescopiodigital.com/index.php/es/futbol-sala/3656-aviso-legal.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eltelescopiodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

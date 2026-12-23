@@ -1,0 +1,17 @@
+domain: gob.mx
+name: 'Gobierno de México (Portal gob.mx)'
+status: aprobado
+kind: oficial
+country: MX
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que gob.mx es la web oficial del gobierno federal de México.'
+  - 'Sin señalamientos de verificadores contra el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.gob.mx/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5440529' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gob.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

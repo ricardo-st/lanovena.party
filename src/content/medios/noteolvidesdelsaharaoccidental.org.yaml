@@ -1,0 +1,15 @@
+domain: noteolvidesdelsaharaoccidental.org
+name: 'No te olvides del Sahara Occidental'
+status: vetado
+kind: blog
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario, sin redacción identificable, sin prueba externa (Wikipedia, Wikidata o verificadores); blog de nicho sin criterio editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noteolvidesdelsaharaoccidental.org' }
+  - { label: 'Página principal', url: 'https://noteolvidesdelsaharaoccidental.org/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noteolvidesdelsaharaoccidental.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

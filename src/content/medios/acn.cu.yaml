@@ -1,0 +1,16 @@
+domain: acn.cu
+name: 'Agencia Cubana de Noticias'
+status: revisar
+kind: agencia
+country: CU
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Agencia estatal de noticias de Cuba según Wikidata.'
+  - 'Medio de un país sin prensa libre: requiere revisión según criterios.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q137994679' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22acn.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

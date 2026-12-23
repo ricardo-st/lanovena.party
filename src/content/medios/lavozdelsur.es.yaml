@@ -1,0 +1,17 @@
+domain: lavozdelsur.es
+name: 'La Voz del Sur'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico local de Jerez de la Frontera (España).'
+  - 'Sin alertas en verificadores externos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lavozdelsur.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q125389603' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavozdelsur.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

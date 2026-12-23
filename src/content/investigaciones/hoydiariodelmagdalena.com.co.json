@@ -1,0 +1,33 @@
+{
+  "domain": "hoydiariodelmagdalena.com.co",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como diario regional de Santa Marta y el Magdalena (E1), pero no hay ninguna prueba externa que lo respalde: no existe entrada en Wikipedia ni Wikidata, no hay página legal accesible y RDAP devuelve 404. Los verificadores no tienen resultados sobre él (E2), lo cual no es prueba de fiabilidad. Sin propietario identificado ni redacción verificable, no puedo aprobarlo. Se trata aparentemente de un diario digital colombiano regional, pero la falta de cualquier validación externa obliga a marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://hoydiariodelmagdalena.com.co/",
+      "own": true,
+      "text": "título: Noticias Santa Marta | HOY DIARIO DEL MAGDALENA; og:site_name: HOY DIARIO DEL MAGDALENA; descripción: Noticias de Santa Marta, el Magdalena y Colombia. Actualidad, judicial, política, deportes, opinión y reportajes en Hoy Diario del Magdalena."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hoydiariodelmagdalena.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Yahir Acuña no aceptó cargos por presunta corrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

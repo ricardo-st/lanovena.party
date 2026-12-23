@@ -1,0 +1,19 @@
+domain: almomento.net
+name: 'AlMomento.net'
+status: revisar
+kind: digital
+country: DO
+language: es
+owner: 'Noticias Al Momento SRL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario y redacción identificados por el propio medio (E3), con dominio antiguo (E1).'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/almomento.net' }
+  - { label: 'Página principal', url: 'https://almomento.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://almomento.net/nosotros-2/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22almomento.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

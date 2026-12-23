@@ -1,0 +1,39 @@
+{
+  "domain": "actualidadvalencia.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró recientemente en agosto de 2023 (E1), lo cual es una señal de precaución. No hay página legal disponible, por lo que no se puede identificar propietario ni redacción. No existe información externa verificable: sin Wikipedia, sin Wikidata, sin verificadores externos (E3). La descripción del propio medio presume 'periodismo cercano y veraz' (E2), pero eso no es comprobable sin pruebas externas. Al no haber prueba externa alguna que confirme su existencia como medio legítimo, y con registro reciente y falta de transparencia, la evidencia es insuficiente para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/actualidadvalencia.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-08-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://actualidadvalencia.com/",
+      "own": true,
+      "text": "título: Actualidad Valencia - Noticias urgentes, locales y positivas hoy; og:site_name: Actualidad Valencia; descripción: Actualidad Valencia te trae noticias locales, urgentes y positivas hoy. Infórmate con periodismo cercano y veraz"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22actualidadvalencia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Europa da un paso para ampliar el poder de decisión de las diputaciones sobre los fondos comunitarios"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: hechosdehoy.com
+name: 'Hechos de Hoy'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Media Marketing y Web, S.L.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado en aviso legal: Media Marketing y Web, S.L.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme fiabilidad; estructura similar a agregador SEO.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hechosdehoy.com' }
+  - { label: 'Página principal', url: 'https://hechosdehoy.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://hechosdehoy.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hechosdehoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-23
+vettedBy: modelo

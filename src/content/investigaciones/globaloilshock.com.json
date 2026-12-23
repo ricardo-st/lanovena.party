@@ -1,0 +1,39 @@
+{
+  "domain": "globaloilshock.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-23",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró el 12 de abril de 2026 (E1), lo que indica una web muy reciente. La página principal (E2) se autodescribe como un sitio independiente sobre la crisis del petróleo, pero no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad ni identidad editorial. No existe página legal ni información sobre propietario o redacción. Los verificadores no tienen resultados al respecto (E3), lo cual no aporta confianza. El titular de E4 muestra contenido especulativo sobre precios futuros. Sin propietario identificable, sin redacción visible y sin validación externa, se trata de un blog de nicho sin criterio editorial verificable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/globaloilshock.com",
+      "own": false,
+      "text": "Dominio registrado el 2026-04-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://globaloilshock.com/",
+      "own": true,
+      "text": "título: Global Oil Shock: Oil Crisis 2026 Map in Four Languages; og:site_name: Global Oil Shock; descripción: Independent site on the 2026 oil crisis: a status map of straits, pipelines and ports, heating oil and Brent prices with sources. Choose your language."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22globaloilshock.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Gasolina y diésel en 2027: rebaja fiscal en enero, previsión del petróleo y el impuesto europeo aplazado"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}
