@@ -1,0 +1,39 @@
+{
+  "domain": "teleonuba.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2, aunque es del propio medio, identifica al propietario como TELEVISIONES DIGITALES DE ANDALUCÍA S.L.U. (TDA), una empresa identificable, y describe una redacción con periodistas, técnicos y equipo humano (E2). Se presenta como canal de televisión local de Huelva (E1, E2). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su condición de medio ni su fiabilidad; E3 solo indica ausencia de resultados en verificadores, lo cual no es positivo. La regla establece que nunca se apruebe solo por lo que el medio dice de sí mismo y que para 'aprobado' hace falta al menos una prueba externa. Al no disponer de ella, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://teleonuba.es/",
+      "own": true,
+      "text": "título: Teleonuba - La televisión líder de la provincia onubense, con toda la información de Huelva y su provincia; og:site_name: Teleonuba - La televisión líder de la provincia onubense, con toda la información de Huelva y su provincia; descripción: La televisión líder de la provincia onubense, con toda la información de Huelva y su provincia"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://teleonuba.es/quienes-somos/",
+      "own": true,
+      "text": "Quiénes somos La televisión líder en la provincia de Huelva, Teleonuba es el canal de televisión local de Huelva , dedicado a ofrecer noticias, información y contenidos de actualidad a todos los habitantes de la provincia. Nuestro objetivo es mantener a la comunidad informada con rigor, cercanía y profesionalidad. Somos un referente informativo y audiovisual para miles de espectadores que encuentran en nuestra señal una forma cercana, rigurosa y actual de conocer todo lo que ocurre en su entorno. Teleonuba forma parte de TELEVISIÓNES DIGITALES DE ANDALUCÍA S.L.U. (TDA) y desde nuestros inicios mantenemos intactos nuestros valores y objetivos: informar, entretener y poner en valor los recursos naturales, culturales y sociales de Huelva, así como dar visibilidad a los eventos, iniciativas y…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22teleonuba.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno en funciones prorroga durante el mes de enero los descuentos a gasolinas y gasóleo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

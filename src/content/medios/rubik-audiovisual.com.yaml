@@ -1,0 +1,19 @@
+domain: rubik-audiovisual.com
+name: 'Revista RUBIK'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Maratón Audiovisual SL'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (Maratón Audiovisual SL) en aviso legal propio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que corrobore la fuente; dominio de registro reciente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rubik-audiovisual.com' }
+  - { label: 'Página principal', url: 'https://rubik-audiovisual.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://rubik-audiovisual.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rubik-audiovisual.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

@@ -1,9 +1,9 @@
 {
   "domain": "efe.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-11",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
   "vettedBy": "modelo",
-  "reasoning": "Wikidata (E5) confirma que EFE es una agencia de noticias española, sociedad mercantil estatal propiedad del Gobierno de España, con efe.com como web oficial. Wikipedia (E4) la menciona como servicio de noticias internacional fundada en 1939. La propia página (E2, E3) la identifica como Agencia EFE, S.A., con sede en Madrid. Los resultados de verificadores (E6) muestran que EFE Verifica es un servicio de comprobación de datos propio del medio, lo cual refuerza su credibilidad sin señalar problemas editoriales. Al ser una empresa estatal bajo la propiedad directa del Gobierno de España, se aplica el criterio de «medio de un Estado» y, pese a su enorme trayectoria periodística, la condición de sociedad mercantil estatal lleva a marcarla como «revisar».",
+  "reasoning": "Wikidata (E5) confirma que efe.com es la web oficial de la Agencia EFE, agencia de noticias española fundada en 1939, propiedad del Gobierno de España. Wikipedia (E4) también menciona la Agencia EFE como servicio de noticias internacional. El propio medio se identifica como agencia de noticias (E2, E3). Los verificadores no lo señalan; de hecho, EFE Verifica (E6) es su propio servicio de verificación. Al ser una agencia de noticias reconocida con prueba externa (Wikidata y Wikipedia), se aprueba.",
   "evidence": [
     {
       "id": "E1",
@@ -45,13 +45,13 @@
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22efe.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Una menor no fue asesinada en Esplugues en un atentado - EFE Verifica (EFE Verifica) | 29N: Así se desinforma en los debates electorales - EFE Verifica (EFE Verifica) | El vídeo de supuestos terroristas que amenazan con quemar Notre Dame es antiguo y tiene indicios de ser fabricado - EFE Verifica (EFE Verifica) | Es falso que la gente no utilizase protección ocular durante un eclipse en 1951 - EFE Verifica (EFE Verifica) | Campañas de desinformación en EE. UU. evolucionan con las elecciones - EFE Comunica (EFE Comunica)"
+      "text": "29N: Verificaciones y explicativos frente a la desinformación electoral - EFE Verifica (EFE Verifica) | EE.UU. no tendrá setenta congresistas musulmanes en enero - EFE Verifica (EFE Verifica) | La Agencia EFE, nominada al Premio Daphne Caruana del Parlamento Europeo por «Noticias falsas, víctimas reales» - EFE Verifica (EFE Verifica) | 29N: Así se desinforma en los debates electorales - EFE Verifica (EFE Verifica) | Es falso que la gente no utilizase protección ocular durante un eclipse en 1951 - EFE Verifica (EFE Verifica)"
     },
     {
       "id": "E7",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El presidente del Consejo Europeo aplaza a enero la negociación del presupuesto de la UE a petición de España - EFE | El Eurogrupo pide a España un presupuesto para 2027 y cumplir las reglas fiscales - EFE | El negociador del PPE para el presupuesto europeo acusa a Sánchez de incumplir su deber - EFE | El traspaso de Sánchez a Feijóo obliga a aplazar las negociaciones del nuevo presupuesto de la UE - EFE"
+      "text": "La Fiscalía Europea eleva al Tribunal Supremo la investigación a un diputado de Vox - EFE | La Fiscalía Europea eleva al Tribunal Supremo la investigación a un diputado de Vox - EFE"
     }
   ],
   "failures": []

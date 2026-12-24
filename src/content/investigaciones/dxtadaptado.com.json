@@ -1,0 +1,51 @@
+{
+  "domain": "dxtadaptado.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe dxtadaptado.com como medio digital español sobre deporte adaptado y paralímpico, con propietario identificado (Tododisca), país (España) y fecha de inicio (2011). La propia web (E2, E3) confirma la línea editorial y una redacción con secciones definidas. No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. El titular de muestra (E6) es claramente fuera de temática, lo que podría indicar un error de scraping o mezcla de contenidos, pero no compromete la identidad del medio. Al cumplirse la regla de Wikidata + dominio oficial coincidente + sin señalamiento de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dxtadaptado.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-12-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://dxtadaptado.com/",
+      "own": true,
+      "text": "título: dxtadaptado.com | noticias de deporte adaptado y paralímpico; og:site_name: dxtadaptado.com; descripción: Actualidad del deporte adaptado y paralímpico en España: baloncesto en silla de ruedas, atletismo, natación, ciclismo, entrevistas y noticias sobre discapacidad."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dxtadaptado.com/aviso-legal-y-condiciones-de-uso/",
+      "own": true,
+      "text": "Saltar al contenido Menú Menú Actualidad Discapacidad Baloncesto Atletismo Natación Ciclismo Otros deportes Badmintón Boccia Deportes de invierno Duatlón – Triatlón Esgrima Fútbol Goalball Halterofilia Judo Piragüismo Remo Rugby Taekwondo Tenis Tenis de mesa Tiro Entrevistas"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q142203706",
+      "own": false,
+      "text": "Dxtadaptado: medio de comunicación digital español sobre deporte adaptado y paralímpico. Es: sitio web de noticias, empresa de medios. Propietario: Tododisca. País: España. Desde: 2011. Web oficial: https://dxtadaptado.com (el dominio dxtadaptado.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dxtadaptado.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Línea 10 de Metro llegará a Móstoles: la Comunidad de Madrid aprueba 4,5 millones para el proyecto desde Alcorcón"
+    }
+  ],
+  "failures": []
+}

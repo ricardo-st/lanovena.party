@@ -1,0 +1,58 @@
+{
+  "domain": "tiempoar.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen Tiempo Argentino como un diario argentino fundado en 2010, editado por la cooperativa de trabajadores 'Por Más Tiempo', con web oficial en el dominio tiempoar.com.ar. La propia cabecera (E2) y la sección 'Sobre Tiempo' (E3) confirman que es una cooperativa periodística fundada en 2010 y convertida en cooperativa en 2016, con autoridades identificadas. Los verificadores no arrojan resultados negativos (E6). Cumple los criterios: medio identificado como diario con propietario y redacción conocidos, sin señalamientos de verificadores. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tiempoar.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2016-03-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tiempoar.com.ar/",
+      "own": true,
+      "text": "título: Tiempo Argentino • Dueños de nuestras palabras; og:site_name: Tiempo Argentino; descripción: Tiempo Argentino todas las noticias de Argentina y el mundo en un solo lugar. Dueños de nuestras palabras."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tiempoar.com.ar/quienes-somos/",
+      "own": true,
+      "text": "Comunidad Tiempo --\u003e Mundial 2026 Tiempo Rural Activo ambiental Tiempo de viajes Tiempo Universitario | Buenos Aires Ingresar ASOCIATE BUSCAR BUSCAR BUSCAR BUSCAR BUSCAR INGRESAR ASOCIATE Beneficios para la comunidad SOBRE TIEMPO SECCIONES Política Información General Géneros Economía Mundo Gestión Cultura Deportes Espectáculos ESPECIALES 25 años del 2001 Mundial 2026 Tiempo de viajes Tiempo Universitario Activo ambiental Malvinas - 40 años Tiempo Rural Ediciones Impresas Fotogalerías Nuestro Documental Newsletter SOBRE TIEMPO Más sobre Tiempo Argentino Nuestra historia Tiempo Argentino es una experiencia de periodismo colectivo. Somos un medio de información plural, rigurosa y de calidad construida con el apoyo indispensable de nuestra comunidad. Tu aporte nos permite crecer. Nos impulsa…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Tiempo_Argentino_(diario_fundado_en_2010)",
+      "own": false,
+      "text": "Tiempo Argentino (diario fundado en 2010). diario argentino fundado en 2010. Tiempo Argentino es un semanario dominical de Argentina, editado en la ciudad de Buenos Aires que pertenece a la cooperativa de trabajadores \"Por Más Tiempo\", creada luego de la quiebra del grupo editorial encabezado por el empresario Sergio Szpolski. Su primer número apareció el 16 de mayo de 2010 en formato de tabloide de 56 páginas color, el primer ejemplar a cargo de la cooperativa salió el 24 de abril de 2016. Desde optar por el camino autogestionado, el medio extendió su propuesta al ámbito digital, que incluye a las áreas audiovisual y de redes sociales."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6146480",
+      "own": false,
+      "text": "Tiempo Argentino: diario argentino fundado en 2010. Es: periódico. Desde: 2010. Web oficial: http://www.tiempoar.com.ar (el dominio tiempoar.com.ar)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tiempoar.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Causa ANDIS: citaron a Diego Spagnuolo para que amplíe su indagatoria"
+    }
+  ],
+  "failures": []
+}

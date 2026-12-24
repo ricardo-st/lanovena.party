@@ -1,0 +1,32 @@
+{
+  "domain": "proceso.hn",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene un registro antiguo (E1), pero eso por sí solo no aporta valor. La única mención externa (E2) es una referencia a verificaciones de ElHeraldo.hn sobre contenido migratorio, sin relación directa con proceso.hn ni información sobre su fiabilidad. E3 muestra un titular cultural del propio medio, lo que confirma actividad editorial pero no acredita solidez. No se pudo cargar la página web (HTTP 307), por lo que no hay pruebas externas verificables como Wikipedia o Wikidata. Sin propietario identificado, sin verificadores externos y sin acceso al contenido, no es posible aprobar ni vetar con certeza; se remite a revisión manual.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/proceso.hn",
+      "own": false,
+      "text": "Dominio registrado el 2005-04-15."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22proceso.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Registros confirman que hubo caravanas migrantes durante el gobierno de Libre, pese a lo que dice Carlos Raudales - ElHeraldo.hn (ElHeraldo.hn)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tláloc y otros dioses confinados en museos cobran vida en Teatro María Guerrero de Madrid"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 307"
+  ]
+}

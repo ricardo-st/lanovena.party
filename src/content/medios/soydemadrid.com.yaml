@@ -1,0 +1,19 @@
+domain: soydemadrid.com
+name: 'SoyDeMadrid'
+status: vetado
+kind: digital
+country: ES
+language: es
+owner: 'S.E.I. EDETRONIK S.A.'
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio.'
+  - 'Señales de agregador/SEO local: cubre decenas de municipios, email genérico de otro dominio, titularidad empresarial sin redacción identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/soydemadrid.com' }
+  - { label: 'Página principal', url: 'https://www.soydemadrid.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.soydemadrid.com/topic/aviso-legal-4.aspx' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22soydemadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

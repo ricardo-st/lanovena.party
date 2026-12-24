@@ -1,0 +1,20 @@
+domain: change.org
+name: 'Change.org'
+status: revisar
+kind: digital
+country: US
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Change.org es una plataforma de peticiones ciudadanas, no un medio de comunicación con redacción ni línea editorial.'
+  - 'El contenido es generado por usuarios individuales sin verificación editorial previa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/change.org' }
+  - { label: 'Página principal', url: 'https://www.change.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.change.org/about' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Change.org' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3090589' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22change.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

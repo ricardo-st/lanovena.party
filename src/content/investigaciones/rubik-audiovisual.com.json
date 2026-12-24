@@ -1,0 +1,44 @@
+{
+  "domain": "rubik-audiovisual.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 identifica al titular como Maratón Audiovisual SL, con NIF y domicilio en Madrid, lo que satisface el requisito de propietario. La prueba E2 muestra que se presenta como una revista digital de la industria audiovisual, pero no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su existencia ni fiabilidad. El registro del dominio es reciente (2023, E1) y no hay resultados en verificadores (E4), lo cual no aporta confirmación positiva. Sin prueba externa que valide el medio como publicación reconocida, la decisión prudente es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rubik-audiovisual.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-10-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://rubik-audiovisual.com/",
+      "own": true,
+      "text": "título: Revista RUBIK - Revista de la industria audiovisual - Noticias de cine y series; og:site_name: Revista RUBIK; descripción: Revista de la industria audiovisual. Noticias de cine y series, críticas de cine, rodajes, plataformas OTT y videojuegos,"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://rubik-audiovisual.com/aviso-legal/",
+      "own": true,
+      "text": "Sugerencias Reportajes Noticias Formación Entrevistas Análisis Dónde Revista de la industria audiovisual - Noticias de cine y series News Inicio Noticias Cine TV y plataformas Internacional Tecnología Videojuegos Reportajes Entrevistas Análisis Crítica Informes Taquilla Dónde Dónde ver Dónde se rodó Formación Cursos y formación audiovisual Breakdowns y Making Of Glosario técnico Convocatorias Ayudas y subvenciones Inscripciones en Festivales y Eventos Revistas Revistas RUBIK Anuario APCE Mercado de Proyectos Rubik Audiovisual ¿Quiénes somos? ¿A qué público nos dirigimos? Principales contenidos Trayectoria, presencia y valores Contacto Aviso Legal Identificación y Titularidad En cumplimiento del artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y C…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rubik-audiovisual.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Enisa destina 2,5 millones de euros a financiar proyectos audiovisuales y de videojuegos"
+    }
+  ],
+  "failures": []
+}

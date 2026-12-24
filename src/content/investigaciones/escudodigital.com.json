@@ -1,0 +1,44 @@
+{
+  "domain": "escudodigital.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2019 (E1) y el medio se presenta como un diario online de seguridad y tecnología (E2, E3), con secciones amplias y contenido variado que incluye ciberseguridad, defensa y temas generales. Sin embargo, no se ha podido identificar al propietario ni a la redacción mediante pruebas externas. La búsqueda en verificadores no arrojó resultados negativos (E4), pero tampoco hay ninguna prueba externa (Wikipedia, Wikidata u otro verificador) que confirme la identidad del medio. Los titulares son coherentes con un medio especializado (E5). Al faltar pruebas externas que respalden la fiabilidad y la identidad editorial, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/escudodigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-05-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.escudodigital.com/",
+      "own": true,
+      "text": "título: Escudo Digital | Diario online de Seguridad y Tecnología; descripción: Noticias de seguridad, ciberseguridad y tecnología. Actualidad, análisis y entrevistas en el diario online Escudo Digital."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.escudodigital.com/internacional/rusia/en-moscu-viven-tranquilos-mientras-nosotros-ponemos-los-muertos-el-impuesto-de-sangre-que-alimenta-la-guerra-de-putin.html",
+      "own": true,
+      "text": "Destacado Ola de ciberataques Drones Digital Shield Mercados de Defensa Marruecos Ediciones: Escudo Digital Digital Shield Comparador de alarmas Registro Iniciar Sesión Ciberseguridad Vigilancia Defensa expand_more Espacio Desarrollo y defensa España Interior Internacional expand_more Europa Estados Unidos Latinoamérica Oriente Medio África Asia Australasia Rusia Empresas Tecnología expand_more Centros de Datos 5G Cloud and Edge Digitalización Int. Artificial IoE Sostenibilidad Expertos expand_more Opinión Entrevistas podcast Partners expand_more FEINDEF Huawei Ingenostrum MOVISTAR PROSEGUR ALARMAS National Cyberleague GC Samsung Knox Santander Rusia \"En Moscú viven tranquilos mientras nosotros ponemos los muertos\": el impuesto de sangre que alimenta la guerra de Putin En Escudo Digital co…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22escudodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Moisés Martín Carretero (CDTI): \"Estamos al servicio de la política de innovación del ministerio de Defensa\""
+    }
+  ],
+  "failures": []
+}

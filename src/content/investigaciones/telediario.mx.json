@@ -1,0 +1,46 @@
+{
+  "domain": "telediario.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica claramente a MULTIMEDIOS, S.A. DE C.V. como propietaria y editorial del sitio telediario.mx, lo que confirma propietario y redacción. La página principal (E1) muestra una estructura editorial completa con secciones de política, economía, deportes, etc., y ediciones regionales en México. No hay pruebas externas de Wikipedia o Wikidata específicas para este medio mexicano (E3 corresponde al Telediario de TVE España, no a este). Los verificadores no arrojaron resultados negativos (E4), pero la ausencia tampoco es confirmación positiva. Al ser un medio establecido con propietario corporativo identificable y presencia editorial real, se aprueba con fiabilidad B.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.telediario.mx/",
+      "own": true,
+      "text": "título: Telediario: Noticias hoy en México y el mundo - Telediario México; og:site_name: Telediario; descripción: Sigue en Telediario la cobertura en vivo de última hora en México. Información al momento sobre política, economía, deportes y tendencias."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.telediario.mx/aviso-legal",
+      "own": true,
+      "text": "miércoles, 23.12.2026 / 21:07 Ediciones Nacional CdMx Monterrey Guadalajara Laguna Puebla Saltillo Bajío Durango TV EN VIVO Nacional CdMx Monterrey Guadalajara Laguna Puebla Saltillo Bajío Durango Policía Espectáculos Tendencias Deportes Futbol Liga MX Estadísticas Liga MX Internacional Economía Política Televisión CDMX TV MONTERREY TV PUEBLA TV BAJÍO TV GUADALAJARA TV LAGUNA TV SALTILLO TV CGTN OPINIÓN Newsletter TV EN VIVO Aviso Legal AVISO LEGAL DE MULTIMEDIOS, S.A. DE C.V. SITIO WEB MULTIMEDIOS.COM Y TELEDIARIO.MX TÉRMINOS Y CONDICIONES DE USO TÉRMINOS DE USO DEL SITIO. Los términos de uso que a continuación se presentan (en lo sucesivo los TÉRMINOS DE USO) constituyen el acuerdo entre MULTIMEDIOS, S.A. de C.V. (en lo sucesivo GRUPO MULTIMEDIOS) y cualquier usuario del SITIO WEB cuya d…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Telediario",
+      "own": false,
+      "text": "Telediario. programa informativo de Televisión Española. Telediario (TD) es el programa informativo de Televisión Española. Se emitió por primera vez el 15 de septiembre de 1957 desde los estudios del paseo de La Habana de Madrid. Con tres ediciones diarias entre semana y cuatro ediciones en el fin de semana, informa de las noticias más relevantes en los ámbitos nacional, internacional, social, económico, cultural, deportivo y meteorológico."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telediario.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción notifica al Congreso de NL la reapertura de la investigación contra Samuel García"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

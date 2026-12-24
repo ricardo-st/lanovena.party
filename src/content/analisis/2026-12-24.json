@@ -1,0 +1,1557 @@
+{
+  "day": "2026-12-24",
+  "vetted": [
+    {
+      "domain": "101tv.es",
+      "status": "revisar",
+      "reason": "El propio medio se identifica como cadena de TV regional andaluza, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "blockonomi.com",
+      "status": "revisar",
+      "reason": "Propietario declarado por el propio medio pero sin confirmación externa (ni Wikipedia, ni Wikidata, ni verificadores)."
+    },
+    {
+      "domain": "escudodigital.com",
+      "status": "revisar",
+      "reason": "Se identifica como diario digital de seguridad y tecnología, pero sin propietario externo confirmado."
+    },
+    {
+      "domain": "elledecor.com",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que Elle Decor es una revista de estilo con web oficial en este dominio."
+    },
+    {
+      "domain": "abcnoticias.mx",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico mexicano con web oficial en abcnoticias.mx."
+    },
+    {
+      "domain": "indianweb2.com",
+      "status": "revisar",
+      "reason": "Blog personal en Blogger sin propietario identificado ni redacción verificable; sin respaldo externo."
+    },
+    {
+      "domain": "financialfood.es",
+      "status": "revisar",
+      "reason": "Sin página legal ni RDAP accesible; propietario y redacción no identificados."
+    },
+    {
+      "domain": "mercadeopop.com",
+      "status": "revisar",
+      "reason": "Sin propietario, redacción ni verificación externa identificados."
+    },
+    {
+      "domain": "adndigital.com.py",
+      "status": "revisar",
+      "reason": "Se presenta como diario gratuito paraguayo con contenido propio."
+    },
+    {
+      "domain": "makeuseof.com",
+      "status": "revisar",
+      "reason": "Propiedad de Valnet, red de medios digitales conocida por operación SEO/agregadora."
+    },
+    {
+      "domain": "rubik-audiovisual.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (Maratón Audiovisual SL) en aviso legal propio."
+    },
+    {
+      "domain": "proceso.hn",
+      "status": "revisar",
+      "reason": "Sin pruebas externas suficientes (ni Wikipedia, ni verificadores, ni propietario identificado); la web no es accesible."
+    },
+    {
+      "domain": "cba24n.com.ar",
+      "status": "revisar",
+      "reason": "Se identifica como radio FM/AM con web de noticias en Córdoba, pero sin prueba externa de su solvencia."
+    },
+    {
+      "domain": "manilatimes.net",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican The Manila Times como periódico filipino con web oficial en este dominio."
+    },
+    {
+      "domain": "zonamovilidad.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (Novocuatro Ediciones S.L.) solo por el propio medio."
+    },
+    {
+      "domain": "change.org",
+      "status": "revisar",
+      "reason": "Change.org es una plataforma de peticiones ciudadanas, no un medio de comunicación con redacción ni línea editorial."
+    },
+    {
+      "domain": "wccftech.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como sitio web de noticias de tecnología y videojuegos con dominio propio desde 2006."
+    },
+    {
+      "domain": "cubadebate.cu",
+      "status": "revisar",
+      "reason": "Medio de propaganda del gobierno cubano en un país sin prensa libre."
+    },
+    {
+      "domain": "diarioya.ar",
+      "status": "vetado",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la existencia ni fiabilidad del medio."
+    },
+    {
+      "domain": "dxtadaptado.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica el medio con propietario (Tododisca), país y fecha de inicio, y confirma la web oficial."
+    },
+    {
+      "domain": "elimpulso.com",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia identifican El Impulso como periódico venezolano con web oficial en este dominio."
+    },
+    {
+      "domain": "elinformador.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados en el aviso legal."
+    },
+    {
+      "domain": "elmon.cat",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como diario digital con web oficial en este dominio."
+    },
+    {
+      "domain": "extremadura7dias.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "infomigrante.es",
+      "status": "revisar",
+      "reason": "Portal SEO de guías y trámites migratorios sin propietario ni redacción identificados."
+    },
+    {
+      "domain": "larioja.com",
+      "status": "aprobado",
+      "reason": "Periódico identificado externamente en Wikidata y Wikipedia; propietario conocido (Nueva Rioja, S.A.) según aviso legal."
+    },
+    {
+      "domain": "melillahoy.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico español desde 1985 con web oficial en melillahoy.es."
+    },
+    {
+      "domain": "miracorredor.tv",
+      "status": "revisar",
+      "reason": "Medio local con secciones y redacción identificadas por el propio medio, pero sin confirmación externa."
+    },
+    {
+      "domain": "mostolesdiario.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados en aviso legal."
+    },
+    {
+      "domain": "noticiasdealmeria.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico digital con web oficial en el dominio."
+    },
+    {
+      "domain": "noticiasurbanas.com.ar",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; sin prueba externa (Wikipedia, Wikidata, verificadores)."
+    },
+    {
+      "domain": "radiocontacto.cl",
+      "status": "revisar",
+      "reason": "Medio se identifica como radio local con propietario (Vaccaro Medios SpA) y equipo editorial visible."
+    },
+    {
+      "domain": "sevillaactualidad.com",
+      "status": "revisar",
+      "reason": "Medio se presenta como diario digital local con estructura editorial amplia."
+    },
+    {
+      "domain": "soydemadrid.com",
+      "status": "vetado",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio."
+    },
+    {
+      "domain": "stecyl.net",
+      "status": "revisar",
+      "reason": "Sin prueba externa que identifique propietario ni redacción; aviso legal vacío."
+    },
+    {
+      "domain": "teleceuta.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (TELECEUTA WEB SL) en aviso legal del propio medio."
+    },
+    {
+      "domain": "telediario.mx",
+      "status": "aprobado",
+      "reason": "Propietario identificado: Multimedios, S.A. de C.V."
+    },
+    {
+      "domain": "teleonuba.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (TDA) y redacción descrita según aviso legal propio."
+    },
+    {
+      "domain": "thediplomatinspain.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (EXPAT EXPRESS, SL) en aviso legal del propio medio."
+    },
+    {
+      "domain": "tiempoar.com.ar",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo clasifican como diario argentino con web oficial en este dominio."
+    },
+    {
+      "domain": "infoautonomos.com",
+      "status": "revisar",
+      "reason": "El sitio se presenta como asesoría/gestoría online, no como medio de comunicación."
+    },
+    {
+      "domain": "elobrero.es",
+      "status": "revisar",
+      "reason": "Propietario truncado en aviso legal; no se puede verificar la identidad completa del editor."
+    },
+    {
+      "domain": "efe.com",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia identifican efe.com como web oficial de la Agencia EFE, agencia de noticias española."
+    },
+    {
+      "domain": "elperiodicoextremadura.com",
+      "status": "revisar",
+      "reason": "Medio con estructura editorial clara de diario regional español, con fecha de registro antigua."
+    },
+    {
+      "domain": "valenciaplaza.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 319,
+      "picked": [
+        {
+          "title": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo exhibe sintonía con Abascal y aprieta para ir a la investidura el 11 de enero",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPelRuWUp6OGZGYmdpSWp4OXpxQUNtU3E5YVFmUzVKczNsYjBUYWJzeWtmTmg0dG1YY0dSZEhtZ2JVa0YwT0pVSEVYU0U5MW1EUGVEYXNHaE02LU05UEQxLUxMUzZUSDVJMjc4ZGZ3c19rajJEOFZZSExoS25uTXdUZTd4ejFDel9RSl9lc0hVazMtYkNUeG1NOFl3NkxnZDNpdWJBbzNvQWs2Z2hQSURrUGNKaF96UzhpWTdTMFMyVnJ3dmMyNnfSAdoBQVVfeXFMUG1rZm5BY3FhYnNIaURWU2FXdHk4d3BuWWVxT3cwTmZSRE43QzVxZ0pQYmtBNDFScHU2eWtDa081aEx1cThtMHA4bUQwY05QRWY1TnBTOUFZWktKWkVsVnJaUVdaaDloeU80TkRGeTBCWmxBUC04MVZlNHNETnR5LThxYWlXNmdqaW04eU9ZV2FLLVFkcE5ZRkpjQ0RHanJzMmN4TlE1d0dDeDJMWkNBNjRFWDR2T0wzb1lpcUdVWml5RTFtdnRhc0pxTmVtTzFCNkt0QW1uRlJoVlE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Feijóo sitúa su investidura la semana del 11 de enero, poco antes del Consejo Europeo en Bruselas",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-situa-investidura-semana-11-enero-poco-antes-consejo-europeo-bruselas-20261223134524.html",
+          "letter": "B"
+        },
+        {
+          "title": "Factura electrónica obligatoria desde el 6 de octubre de 2028: el BOE ya fija el calendario para autónomos y pymes",
+          "outlet": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT3Voci1JTkJhTVBkcmZRVk8yXzR2dl9XWXJVUE1pQ0FzRDc0YnFyNjZkN3BrWGstWHZpbWkxbWFFMW1JRzVjb010Y0hpeWFNajhRaVlUYXdlWXp2bTZaeFlFVDE3R0s5U1pWcGZPaF9qaHdRa05ZSTJtemxvS1Q2XzZzWExMUDRtWkJldg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Abono al transporte 2027: el Congreso aprueba 1.200 millones y Madrid deja el billete sencillo en 1,50 €",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGT0Q5aWJlMl9QQXB4dl9MWnRUbTR4bzdvaVp1cnNLWGlSN3YzYjhLU3Z5U2dfUnA4VE05UWNlWkd6S0xSOUlPdVlaMk96cUs4ekxya1d6V3FlSV93aExqazNULWFIOUhielY5WmhveW1jOGdDenNF?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Felipe VI sondea el 28 y 29 de diciembre la investidura de Feijóo",
+        "bluf": "La Casa del Rey fija las consultas los 28 y 29 de diciembre. Feijóo situó su investidura en la semana del 11 de enero. El BOE fija la factura electrónica para 2028.",
+        "facts": [
+          {
+            "text": "La Casa del Rey informa el 23 de diciembre de 2026 de que el rey Felipe VI recibirá el 28 y 29 de diciembre a los representantes de los grupos políticos del Congreso para las consultas de investidura. El martes acuden Santiago Abascal, de Vox, Francina Armengol, de la gestora del PSOE, y Alberto Núñez Feijóo, del PP.",
+            "quote": "El Rey Felipe VI recibirá los próximos 28 y 29 de diciembre a los representantes de los grupos políticos que participarán en las consultas de investidura",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Merca2.es informa el 23 de diciembre de 2026 de que el BOE fija el calendario de la factura electrónica obligatoria para autónomos y pymes, con inicio el 6 de octubre de 2028.",
+            "quote": "Factura electrónica obligatoria desde el 6 de octubre de 2028: el BOE ya fija el calendario para autónomos y pymes",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Qué.es informa el 23 de diciembre de 2026 de que el Congreso aprueba 1.200 millones para el abono de transporte en 2027 y de que Madrid deja el billete sencillo en 1,50 euros. La fuente no informa de su publicación en el BOE.",
+            "quote": "Abono al transporte 2027: el Congreso aprueba 1.200 millones y Madrid deja el billete sencillo en 1,50 €",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Felipe VI propondrá a Feijóo candidato tras la ronda de consultas del 28 y 29 de diciembre y la sesión de investidura se celebrará en enero de 2027.",
+        "term": "probable",
+        "assumption": "Vox mantiene su apoyo y no aparece otro candidato con más votos en el Congreso.",
+        "answer": {
+          "state": "respondida",
+          "text": "La Casa del Rey fija las consultas del 28 y 29 de diciembre de 2026; Feijóo, candidato del PP, sitúa su investidura y toma de posesión en la semana del 11 de enero de 2027. PP y Vox negocian un acuerdo programático sin plazos. El BOE fija la factura electrónica obligatoria desde el 6 de octubre de 2028; no hay referencia al BOE en el abono de transporte."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Confidencial",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "Ese martes 29, el jefe del Estado recibirá también a la presidenta de la gestora del PSOE, Francina Armengol, y a Abascal como líder de Vox."
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "El martes, Zarzuela ha reservado la mañana para los tres partidos más votados. Comenzará la jornada con Santiago Abascal […] Tras él acudirá Francina Armengol […] Cerrará las consultas, Alberto Núñez Feijóo"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "La ronda de contactos está prevista para el lunes 28 y el martes 29 de diciembre. […] el martes por la mañana será el turno de los líderes de Vox, PSOE y PP."
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "dxtadaptado.com",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Merca2.es",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen afirma que \"Feijóo situó su investidura en la semana del 11 de enero\", dato que no aparece en ninguna de las fuentes; estas solo dicen que la ronda es el 28 y 29 de diciembre y que es \"previsible\" que el candidato sea Feijóo.",
+        "verdict": "mantener",
+        "alternative": "La ronda puede no derivar en propuesta de Feijóo o el debate puede aplazarse a febrero o repetirse (como ya ocurrió tras 2023) si no se cierran abstenciones de otros grupos.",
+        "missing": "Falta una fuente del PP o La Moncloa sobre el calendario previsto de investidura y la distribución de escaños tras el 29-N para ver si hay apoyos suficientes."
+      },
+      "story": {
+        "title": "Felipe VI recibirá a los grupos el 28 y 29 de diciembre",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Europa Press, Felipe VI recibirá el 28 y 29 de diciembre a los grupos políticos para las consultas de investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+                  "text": "El Rey Felipe VI recibirá los próximos 28 y 29 de diciembre a los representantes de los grupos políticos que participarán en las consultas de investidura"
+                }
+              ]
+            },
+            {
+              "text": "El martes recibe primero a Abascal, después a Armengol y por último a Feijóo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+                  "text": "El martes por la mañana Felipe VI recibirá a las 10.00 al líder de Vox, Santiago Abascal."
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+                  "text": "Tras él se desplazará a la Zarzuela la presidenta de la Gestora del PSOE, Francina Armengol"
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html",
+                  "text": "Por último, el Rey recibirá al líder del PP, Alberto Núñez Feijóo"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "elDiario.es informa de que la ronda llega sin un acuerdo por ahora entre PP y Vox.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html",
+                  "text": "sin un acuerdo por ahora entre PP y Vox"
+                }
+              ]
+            },
+            {
+              "text": "Las Provincias informa de que Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                }
+              ]
+            },
+            {
+              "text": "Radio Televisión Canaria informa de que el Gobierno en funciones enviará al PP información adicional sobre los asuntos más urgentes del traspaso.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Radio Televisión Canaria",
+                  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFFUWJ6Y2ZuZVRPczBncG15OXlSa3BIcWJVckRHUXQtcjZNb3JSTkhjUlRmUE1lQVE4RThWNk5TM0F4SFUxaThETWJrNmxxanhOT2V4V1BLZHpHQVR5NjFhRk00N0FZU0FmRDRuWmM5SjVmVjRLZ1Jma0c0UjgtOGlIZ1JIRmdzaFE?oc=5",
+                  "text": "el Gobierno en funciones enviará al PP información adicional sobre los asuntos más urgentes del traspaso"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Felipe VI proponga a Feijóo como candidato y que la investidura se celebre antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Vox mantiene su apoyo y que ningún otro candidato reúne más votos en el Congreso.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "La investidura define el calendario del nuevo Gobierno y el momento en que España negocia el Marco Financiero Plurianual europeo.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que Abascal lo dijo este martes; la cita no atribuye la declaración a él. — Europa Press recoge que Abascal dijo este martes que su partido votaría a favor del político gallego.",
+          "medio no adecuado: Una norma del BOE requiere fuente oficial; Merca2.es es un medio especializado, no el BOE. — Merca2.es informa de que el BOE ya fija el calendario de la factura electrónica para autónomos y pymes, desde el 6 de octubre de 2028."
+        ]
+      },
+      "durations": {
+        "analyse": 199.3,
+        "bodies": 0.7,
+        "contrast": 14.5,
+        "gather": 0.2,
+        "narrate": 54.8,
+        "redteam": 76.2,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 319,
+      "picked": [
+        {
+          "title": "La Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox en el caso Buxadé",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Fiscalía Europea reclama al Supremo investigar al diputado de Vox Alfonso Carreto por el fraude de fondos de la Eurocámara",
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
+          "letter": "B"
+        },
+        {
+          "title": "La Fiscalía Europea eleva al Tribunal Supremo la investigación a un diputado de Vox",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20261223/11715590/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox.html",
+          "letter": "B"
+        },
+        {
+          "title": "Anticorrupción apuntala la red narcoportuaria en València con la \"eficaz\" ayuda de los empresarios detenidos",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZHdtZ0JiWnV6QkRjNzRwV1F3UnFleVAxTnhtdW94MWFwR1d0TEJ0endVNV91ZUFLZzlxaEdfSWtibDZlTkxRclpCSVlQS21sekdqTU5zTkN2QnAxVzgyVEI5VG5LekZoX1daa1dHbFpabmpPUUVCMWc5SEpELWdQdDVvMUFWeTM5T2Fuc3VVNm9QNThTSXpNWkhjdXc0QWI1U3FDMGQ4bGZjWWp6NF9ZZXJvS3czYl9HTU1Gc0tGME1HeW5majc1NkhoalotY3pJbE44RGxGS2JUTWlsRnFObNIB5gFBVV95cUxPYUp1VXo3SGh3VXJQbDZmX3dCQ0g4eGlUbkEzRlhvTnNhQ2h5OW9aRF9JY0FrNzVfcWs4NFBTUTFCbk50VE0tM0xFUzZwaC05TDR5VnVfR05XOFZiMGtYOV9JQ0x4WDl1Tk1RSTNMSXVIUXNrNUsxcGM5NzBaYmk4TDE3cmxQTm1wSUFod0tpS1RTbUxxTjlxMjFZNElsTk1QOXVJdFozQ0JiaWRwaWRmSXhtcW5ObVp6WVR0akJMaDdJd1BhQkp2ZElDSXNTTFNEdEF4S1lqR3Z4WnVwSkNua1dFcm9BZw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra",
+          "outlet": "Noticias de Almería",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYzB5X3UycW9PUGJPRjFUVWJ1UlcwNWQ3QV9OaExUV3FLT0w1MHRhbmR0NEQ0UTdKRjkxWUlvX2xLRkt5ZFJELVd6NlhoWVRkakpuWjZWY3I4Zmt2Unh0aUFybk1OVVNpa2lfLWhjNnItZExvaVFoeW10WG8taDNlYVBjdGlGVlJzdHJNM3RxOUV2YU9fcjBkQm14cjItcmFhdXU5eUVmc0tZa2p0MUJWcGc0OU9PZXdrcmUwZU9qRTVxWm03d2dvQjNhMUxXcXpNZnc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox Alfonso Carreto",
+        "bluf": "La Fiscalía Europea pidió al Supremo un juez de garantías para investigar al diputado de Vox por Cádiz Alfonso Carreto por fraude a fondos europeos. Reclamó además el levantamiento de la inmunidad de Jorge Buxadé.",
+        "facts": [
+          {
+            "text": "El 23 de diciembre de 2026 elDiario.es informa de que la Fiscalía Europea se dirigió al Tribunal Supremo para que la Sala de lo Penal designe un juez de garantías y permita diligencias contra el diputado de Vox por Cádiz Alfonso Carreto.",
+            "quote": "La Fiscalía Europea se ha dirigido al Tribunal Supremo para solicitar que la Sala de lo Penal designe un juez de garantías que le permita acometer diligencias de investigación que afectan a un diputado electo del Vox, Alfonso Carreto.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "20minutos informa el 23 de diciembre de 2026 de que la Fiscalía Europea ve indicios suficientes para investigar por fraude al diputado por Cádiz Alfonso Carreto.",
+            "quote": "la Fiscalía Europea [...] ve indicios suficientes para investigar por fraude al diputado por Cádiz",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Vanguardia informa el 23 de diciembre de 2026 de que la designación del juez de garantías se producirá «en las próximas semanas» y de que, para investigar a Carreto, debería cursarse un suplicatorio al nuevo Congreso, constituido ese miércoles.",
+            "quote": "la Fiscalía Europea ha remitido un oficio a la Sala de lo Penal pidiendo la designación, que se producirá “en las próximas semanas”",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Noticias de Almería informa el 23 de diciembre de 2026 de que Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra. La fuente no informa de qué delito se investiga, ni de los investigados, ni de cargos o partidos afectados.",
+            "quote": "Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Sala de lo Penal del Tribunal Supremo designará un juez de garantías para el caso y la Fiscalía Europea cursará un suplicatorio al Congreso para investigar formalmente a Alfonso Carreto antes del 31 de marzo de 2027.",
+        "term": "probable",
+        "assumption": "Que la Sala de lo Penal siga el protocolo descrito por las fuentes y que el Congreso tramítee el suplicatorio si llega.",
+        "answer": {
+          "state": "respondida",
+          "text": "La Fiscalía Europea investiga a Jorge Buxadé, jefe de la delegación de Vox en el Parlamento Europeo, por fraude en la contratación de asistentes, malversación y falsedad documental, y pidió al Supremo un juez de garantías para el diputado de Vox por Cádiz Alfonso Carreto. Anticorrupción pide que Moreno reinstruya Plus Ultra."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P2' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "La Voz de Galicia",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea eleva al Supremo la investigación a Vox por presunto fraude, con la mira en el diputado Alfonso Carreto"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "la Fiscalía Europea ha pedido a la Sala de lo Penal del Supremo un magistrado para actuar de juez de garantías. Al ser competencia de la Sala Segunda del Alto Tribunal la investigación sobre altos cargos aforados, el organismo comunitario acude al Supremo"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "El organismo ha acudido al Tribunal Supremo para solicitar la designación de un juez de garantías, después de que las pesquisas hayan alcanzado al diputado de la formación Alfonso Carreto"
+        },
+        {
+          "fact": 1,
+          "outlet": "infoLibre",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea ha solicitado al Tribunal Supremo que designe a un juez de garantías en el marco de su investigación sobre presuntas irregularidades en la contratación de asistentes de Vox"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea ha pedido al Tribunal Supremo que designe a un juez de garantías en la investigación sobre las presuntas irregularidades en la contratación de asesores de Vox"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Voz de Galicia",
+          "stance": "confirma",
+          "quote": "La Fiscalía Europea eleva al Supremo la investigación a Vox por presunto fraude, con la mira en el diputado Alfonso Carreto"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "los fiscales designados que investigan delitos de fraude contra el presupuesto general de la Unión Europea […] puedan llevar a cabo diligencias contra un aforado"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "matiza",
+          "quote": "Se trata de la investigación abierta por presuntos delitos de fraude contra el presupuesto general de la Unión Europea"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "delitos de fraude contra el presupuesto general de la Unión Europea, malversación de fondos públicos y falsedad documental. La investigación continúa abierta"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "matiza",
+          "quote": "presuntos delitos de fraude contra los fondos comunitarios, malversación y falsedad documental"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Voz de Galicia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "El siguiente paso lógico será que los fiscales, en caso de hallar indicios de criminalidad, eleven un suplicatorio al Congreso para investigar formalmente al diputado"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "Si la Fiscalía Europea quisiera dirigir formalmente la investigación contra Carreto, sería necesario solicitar previamente el correspondiente suplicatorio al Congreso de los Diputados"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "La Fiscalía Anticorrupción ha solicitado que el juez José Luis Calama deje de instruir el caso de José Luis Rodríguez Zapatero y se lo devuelva al primer magistrado que lo instruyó, Ismael Moreno"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "La Fiscalía Anticorrupción quiere que el juez de la Audiencia Nacional José Luis Calama deje de ser el instructor del caso Plus Ultra o caso Zapatero."
+        },
+        {
+          "fact": 4,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "La Fiscalía Anticorrupción ha reclamado al juez que dirige el caso Zapatero, José Luis Calama, que deje la causa en manos de su compañero del Juzgado Central de Instrucción número 2 de la Audiencia Nacional, Ismael Moreno."
+        },
+        {
+          "fact": 4,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Choque entre la Fiscalía y el juez: Anticorrupción solicita que Calama deje de llevar el 'caso Plus Ultra'"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Español",
+          "stance": "confirma",
+          "quote": "La Fiscalía Anticorrupción pide que el 'caso Zapatero' pase del juez José Luis Calama al magistrado Ismael Moreno, instructor del 'caso Koldo'."
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "El juez de garantías puede restringir las diligencias y descartar el suplicatorio, y sin indicios consolidados (Vox sostiene que los contratos son legales y validados por la Eurocámara) la causa puede no llegar nunca al Congreso.",
+        "missing": "Falta la versión del Tribunal Supremo y de Vox, y datos sobre los plazos internos del protocolo y el calendario real del nuevo Congreso."
+      },
+      "story": {
+        "title": "Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra por competencia",
+        "paragraphs": [
+          [
+            {
+              "text": "20minutos añade que el Supremo deberá remitir un suplicatorio al Congreso si estima que debe investigarse a Carreto.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "20minutos",
+                  "url": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html",
+                  "text": "que deberá remitir un suplicatorio al Congreso en caso de estimar que debe dirigirse la investigación contra Carreto"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que se curse un suplicatorio al Congreso para investigar a Carreto antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la Sala de lo Penal siga el protocolo descrito por las fuentes y que el Congreso tramite el suplicatorio si llega.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Noticias de Almería informa de que Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Noticias de Almería",
+                  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYzB5X3UycW9PUGJPRjFUVWJ1UlcwNWQ3QV9OaExUV3FLT0w1MHRhbmR0NEQ0UTdKRjkxWUlvX2xLRkt5ZFJELVd6NlhoWVRkakpuWjZWY3I4Zmt2Unh0aUFybk1OVVNpa2lfLWhjNnItZExvaVFoeW10WG8taDNlYVBjdGlGVlJzdHJNM3RxOUV2YU9fcjBkQm14cjItcmFhdXU5eUVmc0tZa2p0MUJWcGc0OU9PZXdrcmUwZU9qRTVxWm03d2dvQjNhMUxXcXpNZnc?oc=5",
+                  "text": "Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra"
+                }
+              ]
+            },
+            {
+              "text": "elDiario.es precisa que la petición se basa en una cuestión de competencia.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
+                  "text": "por una cuestión de competencia"
+                }
+              ]
+            },
+            {
+              "text": "Ninguna de las fuentes sobre Plus Ultra informa de qué delito se investiga, ni de los investigados.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: El propósito de investigar a Carreto: la cita solo dice que se pide designar un juez de garantías. — elDiario.es informa de que la Fiscalía Europea pide al Supremo un juez de garantías para investigar al diputado de Vox Alfonso Carreto.",
+          "no responde a la pregunta — 20minutos informa de que la Fiscalía Europea ve indicios suficientes para investigar por fraude al diputado por Cádiz."
+        ]
+      },
+      "durations": {
+        "analyse": 160.5,
+        "bodies": 2.2,
+        "contrast": 110.7,
+        "gather": 0.3,
+        "narrate": 41.3,
+        "redteam": 52.9,
+        "triage": 3.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 319,
+      "picked": [
+        {
+          "title": "Recorte de fondos europeos a España: Bruselas baja 4.000 millones el saldo final",
+          "outlet": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LZmpablBsSllzZ1hoTmFQT0g5NWVZdHdOYnNDV0dKRS1feG9oV1N1aHFkaUNLVnNSTE5GUlNkYlphcmp6MWkxZnZRYUZDQ01ZOEw3YjRSODlXNlRpOFhWZVZLRVFNLU85emJKSXFDakxfbndkMUw3NzJyU1g?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El Congreso elige a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/congreso-elige-cayetana-alvarez-toledo-presidenta_1_13755332.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo prevé ir ya investido al Consejo Europeo del 21 de enero incluso sin acuerdo cerrado con Vox",
+          "outlet": "El Comercio",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0I4OVpOejlqSHZfZGRfa3RGLVh5S2luNG05T2lNckdnQjVGWGJqakNRQU84SE9BMFlfRGk4STg0RVpKNGtMM0J0elpmTzhOYmp4clo1TzdXOFJWWHRxNTlWeHFsVWZrWW1rSWRoMDdINVY2UkJsdVpIZkwtM0FJZjY5N1M3YTFDT1FzZEJvRFo4bWpzaTQ4MURScmlidVBHT2tmS3lMeFpoTUtMTlB3ZzVB?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Congreso elige a Cayetana Álvarez de Toledo con votos de PP y Vox",
+        "bluf": "El Congreso eligió a Cayetana Álvarez de Toledo con PP y Vox. Feijóo prevé acudir investido al Consejo Europeo del 21 de enero. Merca2.es informa de un recorte de 4.000 millones a España.",
+        "facts": [
+          {
+            "text": "Merca2.es informa el 23 de diciembre de 2026 de que Bruselas baja 4.000 millones el saldo final de los fondos europeos a España. La fuente no informa del procedimiento ni de la decisión concreta que lo motiva.",
+            "quote": "Recorte de fondos europeos a España: Bruselas baja 4.000 millones el saldo final",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Congreso constituyó el 23 de diciembre de 2026 a Cayetana Álvarez de Toledo como presidenta con los votos de PP y Vox, según elDiario.es. La Mesa queda con tres puestos para el PP, tres para el PSOE, dos para Vox y uno para ERC; Vox ocupa la Vicepresidencia Primera con Pepa Millán.",
+            "quote": "El PP cede a Vox la Vicepresidencia Primera, que ostentará Pepa Millán, y ambos partidos controlarán la Mesa de la Cámara Baja con cinco de los nueve sillones.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Alberto Núñez Feijóo, líder del PP, prevé acudir investido al Consejo Europeo del 21 y 22 de enero de 2027 incluso sin acuerdo cerrado con Vox, según El Comercio. Ese Consejo debate el Presupuesto plurianual comunitario 2028-2034, aplazado en diciembre a petición de Pedro Sánchez.",
+            "quote": "Feijóo prevé ir ya investido al Consejo Europeo del 21 de enero incluso sin acuerdo cerrado con Vox",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo es investido presidente del Gobierno antes del 21 de enero de 2027 y España asiste con plenos poderes al debate del marco financiero 2028-2034.",
+        "term": "probable",
+        "assumption": "El apoyo de Vox a Feijóo anunciado por Abascal se mantiene y el reparto de Consejos de Ministros no retrasa la investidura.",
+        "answer": {
+          "state": "respondida",
+          "text": "UE: recorte de 4.000 millones al saldo final de fondos a España según Merca2.es; el Consejo Europeo del 21 y 22 de enero debate el marco financiero 2028-2034. España: elecciones del 29-N celebradas, Congreso constituido el 23 de diciembre, investidura pendiente."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Cayetana Álvarez de Toledo, mostrara su disposición a aprovechar al máximo su nuevo cargo institucional, no ejecutivo, como presidenta del Congreso"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Cayetana Álvarez de Toledo ya es presidenta del Congreso y se ha convertido en la tercera autoridad del Estado. Tras ser elegida en la sesión de constitución de las Cortes"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "ha contado con los votos del PP, Vox y Unión del Pueblo Navarro (UPN). De esta forma, ha superado a Francina Armengol"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "matiza",
+          "quote": "PP y Vox llegaron a un acuerdo […] Álvarez de Toledo se ha proclamado presidenta al sumar un total de 186 apoyos en su favor. Se ha impuesto a su predecesora"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Voz de Galicia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "Feijóo que acudirá a la reunión extraordinaria del Consejo Europeo del 21 de enero como presidente del Gobierno"
+        },
+        {
+          "fact": 3,
+          "outlet": "Canal Extremadura",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "Feijóo fija la semana del 11 de enero de 2027 para su investidura y para llegar ya como presidente al Consejo Europeo del día 21"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El PP podría no investir a Feijóo antes del 21 de enero si Vox no respalda en segunda vuelta (el Diario.es advierte que no está claro entre en un Gobierno de coalición), y el debate del MFP podría celebrarse con España en situación de interinidad, sin que ello dependa de la investidura.",
+        "missing": "Falta la confirmación formal de Vox/Abascal sobre el voto de investidura y una fuente institucional (Gobierno o Moncloa) sobre la asistencia a ese Consejo Europeo y sobre el recorte de los fondos."
+      },
+      "story": {
+        "title": "Feijóo prevé acudir investido al Consejo Europeo; debate presupuesto 2028-2034",
+        "paragraphs": [
+          [
+            {
+              "text": "Las Provincias informa de que Feijóo buscaba cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027."
+                }
+              ]
+            },
+            {
+              "text": "Según El Comercio, Feijóo prevé acudir investido al Consejo Europeo del 21 y 22 de enero aunque no haya acuerdo cerrado con Vox.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Comercio",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0I4OVpOejlqSHZfZGRfa3RGLVh5S2luNG05T2lNckdnQjVGWGJqakNRQU84SE9BMFlfRGk4STg0RVpKNGtMM0J0elpmTzhOYmp4clo1TzdXOFJWWHRxNTlWeHFsVWZrWW1rSWRoMDdINVY2UkJsdVpIZkwtM0FJZjY5N1M3YTFDT1FzZEJvRFo4bWpzaTQ4MURScmlidVBHT2tmS3lMeFpoTUtMTlB3ZzVB?oc=5",
+                  "text": "Feijóo prevé, en todo caso, acudir ya investido al Consejo Europeo del 21 y 22 de enero haya cerrado o no la alianza"
+                }
+              ]
+            },
+            {
+              "text": "Ese Consejo debate el Presupuesto plurianual comunitario 2028-2034, aplazado en diciembre a petición de Pedro Sánchez.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Comercio",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0I4OVpOejlqSHZfZGRfa3RGLVh5S2luNG05T2lNckdnQjVGWGJqakNRQU84SE9BMFlfRGk4STg0RVpKNGtMM0J0elpmTzhOYmp4clo1TzdXOFJWWHRxNTlWeHFsVWZrWW1rSWRoMDdINVY2UkJsdVpIZkwtM0FJZjY5N1M3YTFDT1FzZEJvRFo4bWpzaTQ4MURScmlidVBHT2tmS3lMeFpoTUtMTlB3ZzVB?oc=5",
+                  "text": "cuyo eje central es el debate sobre el Presupuesto plurianual comunitario 2028-2034"
+                },
+                {
+                  "outlet": "El Comercio",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0I4OVpOejlqSHZfZGRfa3RGLVh5S2luNG05T2lNckdnQjVGWGJqakNRQU84SE9BMFlfRGk4STg0RVpKNGtMM0J0elpmTzhOYmp4clo1TzdXOFJWWHRxNTlWeHFsVWZrWW1rSWRoMDdINVY2UkJsdVpIZkwtM0FJZjY5N1M3YTFDT1FzZEJvRFo4bWpzaTQ4MURScmlidVBHT2tmS3lMeFpoTUtMTlB3ZzVB?oc=5",
+                  "text": "la deliberación que se pospuso después de que Sánchez pidiera por carta aplazar la cumbre de este diciembre"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Feijóo sea investido presidente antes del 21 de enero de 2027 y España asista con plenos poderes al debate financiero 2028-2034.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el apoyo de Vox a Feijóo anunciado por Abascal se mantiene y que el reparto de ministerios no retrasa la investidura.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Esto importa porque determina si España llega con plenos poderes a la negociación del marco financiero 2028-2034 y cómo queda el saldo de fondos tras el recorte.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según elDiario.es, el Congreso eligió a Cayetana Álvarez de Toledo presidenta con los votos de PP y Vox.",
+          "medio no adecuado: Merca2.es es un medio económico y el dato sobre el saldo de fondos europeos exige una fuente oficial o experta; además es la única fuente. — Merca2.es, única fuente de ese dato, informa de que Bruselas baja 4.000 millones el saldo final de los fondos europeos a España."
+        ]
+      },
+      "durations": {
+        "analyse": 266.5,
+        "bodies": 1.3,
+        "contrast": 36,
+        "gather": 0.2,
+        "narrate": 41.9,
+        "redteam": 45.9,
+        "triage": 5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 319,
+      "picked": [
+        {
+          "title": "La Línea 10 de Metro llegará a Móstoles: la Comunidad de Madrid aprueba 4,5 millones para el proyecto desde Alcorcón",
+          "outlet": "dxtadaptado.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejhBMEtRaklGbXlVWkxTMFVNdDkxRHgzdngzLWFITERLeXFIeFFfaXhNeVZjb0lqRlZ1X1Y4eVFsYXFBRzQ2UEJNa0RnSkVzMkJUSE5QNlZtY0MwYzVDNkdOaGYxRXowY1JZelFGMnNEWVU2ZmVyTVJrWmhlUzQ1QWh1SQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La Comunidad de Madrid elevará a 561,5 millones su aportación a Metro en 2027",
+          "outlet": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkVQcWo5WEx4THBaV0FrWm9WWHpLU1UwUXdHVHBZMGZsOThZMUpoaTV0Ykl6NzdReEZYX3pHUThfWk9mY2xQcnpIQ29Bejg1YWQ1Q2kzLWxNcmNuQ1NMR1pnS0tvRGM2RUhESEVDNE9wRHhuQlY5a0NQYUJCQVVmWnVOUF83X2dZTUM1bTNpWVdrSmx6QlZNclJPS1hfVGI2VzBzYkhhalFpWFBKM3JYeTJwVl9HamZYbnc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los autobuses del sur regresan a Príncipe Pío 23 meses después: \"En Alcorcón, el Metro iba a tope... pero si cogías el interurbano era tedioso bajarte en Cuatro Vientos\"",
+          "outlet": "El Mundo Madrid",
+          "url": "https://www.elmundo.es/madrid/2026/12/24/6b2c169bfc6c83f0108b4572.html",
+          "letter": "B"
+        },
+        {
+          "title": "Desahuciada una familia de Vicálvaro justo antes de Navidad y con la madre cerca de dar a luz",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/desahuciada-familia-vicalvaro-justo-navidad-madre-cerca-dar-luz_1_13755689.html",
+          "letter": "B"
+        },
+        {
+          "title": "A concurso el parking público de Madrid que factura 1,8 millones al año sin pagar canon gracias a una concesión franquista",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "La Comunidad aprueba más de 4,5 millones para la Línea 10 hasta Móstoles",
+        "bluf": "La Comunidad aprueba 4,5 millones para el proyecto de la Línea 10 hasta Móstoles y elevará a 561,5 millones su aportación a Metro en 2027; el Ayuntamiento licita el parking de Las Descalzas.",
+        "facts": [
+          {
+            "text": "El Consejo de Gobierno de la Comunidad de Madrid aprobó el 23 de diciembre de 2026 más de 4,5 millones de euros para redactar el proyecto de la Línea 10 entre Puerta del Sur (Alcorcón) y Manuela Malasaña (Móstoles). Obras previstas entre 2030 y 2034, con 1.050 millones de euros estimados.",
+            "quote": "El Consejo de Gobierno de la Comunidad de Madrid aprobó este miércoles 23 de diciembre una inversión de más de 4,5 millones de euros para redactar el proyecto que prolongará la Línea 10 […] hasta […] Móstoles",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Merca2.es informa el 23 de diciembre de 2026 de que la Comunidad de Madrid elevará a 561,5 millones su aportación a Metro en 2027. La fuente no da más detalle: ni quién lo anunció, ni en qué sede, ni el desglose de la cifra.",
+            "quote": "La Comunidad de Madrid elevará a 561,5 millones su aportación a Metro en 2027",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo informa el 23 de diciembre de 2026 de que 28 líneas de interurbanos de Móstoles, Alcorcón y Arroyomolinos recuperaron el 22 su conexión directa con Príncipe Pío, 23 meses después, tras las obras del soterramiento. José María García, consejero de Transportes de la Comunidad, dice que ahora llegarán antes gracias al carril bus.",
+            "quote": "Los autobuses del sur regresan a Príncipe Pío 23 meses después",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Ayuntamiento de Madrid, encabezado por José Luis Martínez-Almeida como alcalde, abrió en diciembre de 2026 el concurso para explotar el aparcamiento de Las Descalzas, junto a la Puerta del Sol. Lo anunció a mediados de noviembre tras pasar por la Junta de Gobierno; adjudica 25 años, con ofertas hasta enero y canon mínimo de 8,2 millones de euros.",
+            "quote": "El Ayuntamiento de Madrid ha abierto el concurso este mes de diciembre para explotar el aparcamiento público de Las Descalzas",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El gasto en transporte del sur metropolitano concentra las decisiones de la Comunidad de Madrid en la ventana: su aportación a Metro quedará en 561,5 millones en 2027 y el proyecto de la Línea 10 a Móstoles seguirá en redacción, sin decisiones equivalentes de vivienda, sanidad o educación ni por la Comunidad ni por el Ayuntamiento.",
+        "term": "probable",
+        "assumption": "Que la cifra de 561,5 millones de Merca2.es corresponde a la aportación de la Comunidad a Metro para 2027 y no a una ejecución revisada de 2026.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 23 de diciembre el Consejo de Gobierno aprobó 4,5 millones para el proyecto de la Línea 10 a Móstoles; 28 interurbanos vuelven a Príncipe Pío y la aportación a Metro será de 561,5 millones en 2027. El Ayuntamiento licita Las Descalzas."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Merca2.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Comunidad de Madrid",
+          "stance": "confirma",
+          "quote": "La Comunidad de Madrid aprueba una inversión de 4,5 millones de euros para la ampliación de la Línea 10 de Metro"
+        },
+        {
+          "fact": 1,
+          "outlet": "Madrid Actual",
+          "stance": "confirma",
+          "quote": "El Consejo de Gobierno autoriza 4,5 millones para llevar la L10 a Móstoles"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "confirma",
+          "quote": "La Comunidad de Madrid ha aprobado, a través de su Consejo de Gobierno, una inversión de más de 4,5 millones de euros para la redacción del proyecto de ampliación de la línea 10 de Metro desde la estación de Puerta del Sur en Alcorcón hasta la estación de Manuela Malasaña en Móstoles"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "dxtadaptado.com",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Debate",
+          "stance": "confirma",
+          "quote": "El Gobierno de Ayuso eleva un 5,4 % su aportación a Metro, hasta los 561,5 millones de euros"
+        },
+        {
+          "fact": 2,
+          "outlet": "Madrid Actual",
+          "stance": "reproduce",
+          "quote": "La Comunidad aportará 561,5 millones de euros a Metro en 2027"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "La apertura del túnel del Paseo de Extremadura, tramo urbano de la A-5, supone el regreso de 28 líneas de autobuses interurbanos al intercambiador de Príncipe Pío"
+        },
+        {
+          "fact": 3,
+          "outlet": "dxtadaptado.com",
+          "stance": "confirma",
+          "quote": "la reciente apertura del túnel de la A-5 y la vuelta de 28 líneas interurbanas a Príncipe Pío"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "ABC Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "dxtadaptado.com",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la afirmación de que \"no hay decisiones equivalentes de vivienda, sanidad o educación ni por la Comunidad ni por el Ayuntamiento\" sale del silencio de las fuentes, y el hecho 4 (Ayuntamiento) ni siquiera está en la base citada (hechos 1, 2 y 3).",
+        "verdict": "retirar",
+        "alternative": "La concentración de noticias de transporte en la ventana responde al ciclo normal de fin de año (consejos de gobierno y cierre de ejercicio con anuncios de obra y servicios), no a una priorización deliberada del sur metropolitano.",
+        "missing": "Falta la relación de acuerdos del Consejo de Gobierno de diciembre por áreas (vivienda, sanidad, educación) y el documento oficial de presupuestos/aportación a Metro que respalde la cifra de 561,5 millones."
+      },
+      "story": {
+        "title": "Comunidad aprueba 4,5 millones para redactar Línea 10; Ayuntamiento abre concurso Las Descalzas",
+        "paragraphs": [
+          [
+            {
+              "text": "El Español informa de que el Consejo de Gobierno aprueba más de 4,5 millones para redactar el proyecto de la Línea 10 hasta Móstoles.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Español",
+                  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUWYyUVVwLUtPV3VBcE1ONkFTLWFmeGU1NE9YcFd2aVlVQ0twM2hkeGNZQl82dkt3MWlTNUJFTGpxd2tIX2loN2VRaFpHSW1hRTA2YjFvN1U5cVI5U0Rvc1ltUlBpTEVhWHAyc1JQeU5UYXhCWG5HZ0t4azUxQURDbUJEc2NqYnAxYTI3MURFOFhiZnBNa0RMM1lFX3V0M2hScFRSdEFxVDBfX3JOTk4zOHE3dG1qempLalZDUzNDX2ktUHRGQ3YwY3hVMERPbUg3MXBWT2ZaM2N6RFRKc1FTeGNpd9IB6AFBVV95cUxQU3d0bFlTZ0FpQW1xbG1DT2lpUmlmb0xocjBBV1ZDdTlobkZ0QlFZLUlKdzVUYktaVmY3UHl2bngxUWlLZDY3MWgzSjdDOXBCV2tLR25Jb09JVWNZdUJlT0dCSWRSUGhvVWYyeTdQTGJQY2lIRHNXVHYweXRBUS1NWng0TldMa21Gc1ZfNTlRWm9QY2xFSkdfQTl5T0UtYk5yNzVxVnJhMnJtNEM3MV9hc3pFTzFvS0xvMnlvcDlSZ1NOZXVjSVJyNEdJNmN5T0pZX05NNXUySWJ0eW9TUW11X2dxLVBWcm9F?oc=5",
+                  "text": "La Comunidad de Madrid ha aprobado, a través de su Consejo de Gobierno, una inversión de más de 4,5 millones de euros para la redacción del proyecto […] hasta la estación de Manuela Malasaña en Móstoles"
+                }
+              ]
+            },
+            {
+              "text": "Merca2.es informa de que la Comunidad elevará a 561,5 millones su aportación a Metro en 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Merca2.es",
+                  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMkVQcWo5WEx4THBaV0FrWm9WWHpLU1UwUXdHVHBZMGZsOThZMUpoaTV0Ykl6NzdReEZYX3pHUThfWk9mY2xQcnpIQ29Bejg1YWQ1Q2kzLWxNcmNuQ1NMR1pnS0tvRGM2RUhESEVDNE9wRHhuQlY5a0NQYUJCQVVmWnVOUF83X2dZTUM1bTNpWVdrSmx6QlZNclJPS1hfVGI2VzBzYkhhalFpWFBKM3JYeTJwVl9HamZYbnc?oc=5",
+                  "text": "La Comunidad de Madrid elevará a 561,5 millones su aportación a Metro en 2027."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Mundo informa de que los autobuses del sur vuelven a Príncipe Pío 23 meses después.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo Madrid",
+                  "url": "https://www.elmundo.es/madrid/2026/12/24/6b2c169bfc6c83f0108b4572.html",
+                  "text": "Los autobuses del sur regresan a Príncipe Pío 23 meses después"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "elDiario.es informa de que el Ayuntamiento abre el concurso para explotar el aparcamiento público de Las Descalzas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+                  "text": "El Ayuntamiento de Madrid ha abierto el concurso este mes de diciembre para explotar el aparcamiento público de Las Descalzas"
+                }
+              ]
+            },
+            {
+              "text": "Lo anunció a mediados de noviembre, después de que la medida pasara por la Junta de Gobierno.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+                  "text": "Lo anunció a mediados de noviembre después de que la medida pasara por la Junta de Gobierno"
+                }
+              ]
+            },
+            {
+              "text": "La adjudicación durará 25 años, con un canon mínimo de 8,2 millones de euros y ofertas abiertas hasta enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+                  "text": "adjudicará a una empresa todavía desconocida durante los próximos 25 años"
+                },
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+                  "text": "cifrado 8,2 millones de euros como mínimo"
+                },
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/concurso-parking-publico-madrid-factura-1-8-millones-ano-pagar-canon-gracias-concesion-franquista_1_13750725.html",
+                  "text": "Las ofertas están abiertas hasta el mes de enero."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente desglosa los 561,5 millones de la aportación a Metro, y el concurso de Las Descalzas procede solo de elDiario.es.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Debate informa de que el Gobierno de Ayuso eleva un 5,4 % su aportación a Metro, hasta los 561,5 millones de euros.",
+          "las citas no lo dicen: Que García sea quien hace esa afirmación; la cita no se la atribuye a él. — El consejero de Transportes, José María García, dice que los viajeros podrán llegar antes gracias al carril bus."
+        ]
+      },
+      "durations": {
+        "analyse": 298.2,
+        "bodies": 0.6,
+        "contrast": 58,
+        "gather": 0.1,
+        "narrate": 53.5,
+        "redteam": 42.4,
+        "triage": 3.8
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 319,
+      "picked": [
+        {
+          "title": "Nueva concentración por la educación pública en Madrid: fecha, hora y lugar de la protesta",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHZmMjBmU29Vd2htc25ldV9xRWlyUnNVeEZmN21TWngzYlp6RkIyNGMxZm5aRW5Sbllvd2lsVXQwcjBnTG5FMnFzREZSS09JNjZUVXNFZUozT0lWaDB6Qmo4dWp3bUZOTGZuTlp6UTdBWU9BWW1lQmgwa0NxcnNldE0yRHNZS20ySnJmeUlfTWQ5THJiN0HSAZsBQVVfeXFMUC1pRWpXcHNFeXBwWVFkcUhfYnktZDZCOFJiTEtVWFRPenVFRWdvU0MtQUtaUFdaVGZhLW5xSTZXSEo5VjZpRlRGWjdaX0I5Y3ZZQm1Xd1llMXVpc2w4bW1jTzA5cmJRODc5OHF0OTRPZWV4RDhRWXZSdVVUNVBMRU9iMDV3SUtZdHNjMXZjQXFoX19UQzUzSU52OUU?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo",
+          "outlet": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWm1sSmllbWJiQW16VUtxZkY5UllubDBHRlZsVTl5cTV0YkdMa2t3NlBQR1pVY3VlYkUzNVd5UEZlNUJLWEduMjRUWDgtYWVsVldON1lmcFJ2YTk1a0p1WU9KVzc1SEVCdWlSNlp3UGstdkNtRkRKNXJJVnp6UXdMXzNXNElFMEpoY1pKZTNiTzRCTVpGNmFadWRLYjdFQnhyRjBSeg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Unos 4.248 riojanos se sumaron a la huelga general del 11N",
+          "outlet": "La Rioja",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2drWUJWUXVjX2ZlMk9salhwR3VQc25SeWVIbWd1eEw3YlV1Mmh1alV4TVlZLU5lNEZMM1lSelYybmxYN1hacFk5RHJhZ1lIS05NMl9kYUJFUm4zaGZUcTJsT2ZUUmxhWVg2UENieUNZTDVkZ3oyRTUxd0l6OHBScC1lWTlNVmJ5X1Rv0gGQAUFVX3lxTFBMVkVCLXRSSXpxT2J1VEJqSEtTVm9YcUlZbUExZ0dFLVVLMUJ6NnlLallrN0R4M2J1UXRNa2tQcGY5RDlpUnRiRl92aTBlQ3RyWFFaR0FVWW93M0ZvRnNxLUpFbGFSOE1kLWUtN1BBRExnMVBDcEdWQ3VzUklRMElGckJIMUgxMWtxMDZWREEtaw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La huelga general del 11-N deja un 3,24% de seguimiento en España",
+        "bluf": "El Ministerio de Trabajo registra 619.318 participantes en la huelga general del 11 de noviembre, el 3,24%, con Cataluña primero y Madrid segundo. Público convoca otra concentración por la educación pública en Madrid. Sin encuestas en las fuentes.",
+        "facts": [
+          {
+            "text": "La Rioja informa de que 619.318 trabajadores participaron en la huelga general del 11 de noviembre de 2026, el 3,24% de los afiliados asalariados de ese mes, según la estadística de huelgas del Ministerio de Trabajo con datos provisionales actualizados a 7 de diciembre de 2026.",
+            "quote": "un total de 619.318 trabajadores, que suponen el 3,24% de los afiliados asalariados de ese mes, participaron en esa huelga",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Según la estadística de huelgas del Ministerio de Trabajo recogida por La Rioja, Cataluña registró 151.875 participantes en la huelga general del 11 de noviembre, Madrid 106.499 y el País Vasco 98.328.",
+            "quote": "La participación, en cifras absolutas, se concentró especialmente en Cataluña, con 151.875 trabajadores; seguida de Madrid, con 106.499; y el País Vasco, con 98.328.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "RTVE informa de que el 3,2% de los trabajadores secundó la huelga general del 11 de noviembre y de que Euskadi fue la comunidad con más respaldo.",
+            "quote": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Público informa de una nueva concentración por la educación pública en Madrid, convocada con fecha, hora y lugar. No hay información de esos datos en el extracto disponible.",
+            "quote": "Nueva concentración por la educación pública en Madrid: fecha, hora y lugar de la protesta",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La protesta sigue activa sin ganar seguimiento: el ciclo abre con la huelga general del 11-N en el 3,24% y nuevas convocatorias en Madrid por la educación pública, y la participación se mantiene en ese rango antes del 31 de enero de 2027.",
+        "term": "probable",
+        "assumption": "Que la estadística de bajas por huelga del Ministerio de Trabajo refleje el seguimiento real y que las convocatorias de Madrid no sumen participantes fuera de esas cifras."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "RTVE.es",
+          "stance": "matiza",
+          "quote": "Solo el 3,2% de los trabajadores secundaron la huelga general del 11N: Euskadi fue la comunidad con más respaldo"
+        },
+        {
+          "fact": 2,
+          "outlet": "RTVE.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "La Rioja",
+          "stance": "contradice",
+          "quote": "un total de 619.318 trabajadores, que suponen el 3,24% de los afiliados asalariados de ese mes, participaron en esa huelga, con Cataluña con el mayor número de participantes"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El 3,24% puede reflejar sobre todo el método de conteo (bajas por huelga comunicadas a la Seguridad Social, datos provisionales) más que una falta real de apoyos, y el liderazgo por comunidad cambia según se mida en participantes absolutos (Cataluña) o en respaldo relativo (Euskadi).",
+        "missing": "Falta la nota oficial del Ministerio de Trabajo, el cuerpo del artículo de Público (convocantes y si hay nuevas movilizaciones previstas en el plazo) y alguna fuente de centro o derecha para contrastar."
+      },
+      "story": {
+        "title": "Nueva concentración por la educación pública en Madrid",
+        "paragraphs": [
+          [
+            {
+              "text": "Público informa de una nueva concentración por la educación pública en Madrid.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Público",
+                  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNHZmMjBmU29Vd2htc25ldV9xRWlyUnNVeEZmN21TWngzYlp6RkIyNGMxZm5aRW5Sbllvd2lsVXQwcjBnTG5FMnFzREZSS09JNjZUVXNFZUozT0lWaDB6Qmo4dWp3bUZOTGZuTlp6UTdBWU9BWW1lQmgwa0NxcnNldE0yRHNZS20ySnJmeUlfTWQ5THJiN0HSAZsBQVVfeXFMUC1pRWpXcHNFeXBwWVFkcUhfYnktZDZCOFJiTEtVWFRPenVFRWdvU0MtQUtaUFdaVGZhLW5xSTZXSEo5VjZpRlRGWjdaX0I5Y3ZZQm1Xd1llMXVpc2w4bW1jTzA5cmJRODc5OHF0OTRPZWV4RDhRWXZSdVVUNVBMRU9iMDV3SUtZdHNjMXZjQXFoX19UQzUzSU52OUU?oc=5",
+                  "text": "Nueva concentración por la educación pública en Madrid: fecha, hora y lugar de la protesta."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Solo hay tres fuentes, sin documento oficial ni confirmación cruzada; el extracto de Público no da fecha ni lugar de la concentración.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que la huelga fuera el 11N: la cita solo dice «el pasado miércoles». — La Rioja informa de que 619.318 trabajadores, el 3,24 % de los afiliados asalariados de noviembre, participaron en la huelga general del 11N.",
+          "medio no adecuado: Desglose por comunidades de cifras oficiales; un diario regional no es fuente experta. — Por cifras absolutas, Cataluña lidera con 151.875 participantes; Madrid suma 106.499 y el País Vasco 98.328.",
+          "no responde a la pregunta — RTVE informa de que el 3,2 % de los trabajadores secundó la huelga y que Euskadi fue la comunidad con más respaldo."
+        ]
+      },
+      "durations": {
+        "analyse": 117.7,
+        "bodies": 1.3,
+        "contrast": 168.3,
+        "gather": 0.1,
+        "narrate": 32.7,
+        "redteam": 107.7,
+        "triage": 3.7
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 43,
+      "picked": [
+        {
+          "title": "b13681",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+          "letter": "A"
+        },
+        {
+          "title": "b13676",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+          "letter": "A"
+        },
+        {
+          "title": "v2026.52.0",
+          "outlet": "Lemonade releases",
+          "url": "https://github.com/lemonade-sdk/lemonade/releases/tag/v2026.52.0",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp alinea a 16 bytes los arrays de Flash Attention en Vulkan y Lemonade da 8 peticiones paralelas",
+        "bluf": "llama.cpp alinea a 16 bytes los arrays de Flash Attention sin usar en Vulkan. Lemonade 2026.52.0 permite 8 llamadas simultáneas por modelo, reparte contexto entre GPU y da canales a vLLM en ROCm.",
+        "facts": [
+          {
+            "text": "El 23 de diciembre de 2026, Lemonade 2026.52.0 permite hasta 8 llamadas de inferencia simultáneas por modelo cargado en los backends llama.cpp, Gufo y Loom; el auto-dimensionado reparte contexto entre GPU en llama.cpp y activa contexto tensor-parallel en vLLM sobre ROCm, con canales estable y nightly.",
+            "quote": "llama.cpp, Gufo, and Loom backends now support parallel requests, allowing up to 8 simultaneous inference calls per loaded model. […] distributing context across devices for llama.cpp and enabling tensor-parallel context for vLLM on ROCm.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Antes del 31 de marzo de 2027, un Strix Halo con gfx1151 podrá servir varios modelos con peticiones simultáneas y contexto repartido entre GPU desde Lemonade, sobre un backend Vulkan con Flash Attention que ya no deja arrays compartidos desalineados; las fuentes no dan tokens por segundo.",
+        "term": "probable",
+        "assumption": "Que el PR 35717 y el empaquetado de Lemonade 2026.52.0 se usen en builds con gfx1151 y que ese equipo corra el backend Vulkan de llama.cpp."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El titular y el resumen atribuyen a llama.cpp el alineo a 16 bytes de los arrays de Flash Attention en Vulkan, pero la única fuente aportada es la nota de Lemonade y no menciona ese PR ni Vulkan; tampoco consta en el texto la fecha 23 de diciembre de 2026 del hecho 1.",
+        "unsupported": "Falla (b): la base (hecho 1) solo describe Lemonade, multi-GPU y ROCm; no dice nada de Strix Halo/gfx1151 ni del backend Vulkan con Flash Attention, así que el juicio se sostiene íntegramente en la asunción de que el PR se fusione y de que esas builds funcionen en gfx1151.",
+        "verdict": "retirar",
+        "alternative": "El alineo de Flash Attention puede no llegar a fusionarse y el backend Vulkan en gfx1151 puede quedar sin cubrir o sin el reparto de contexto, de modo que el escenario previsto no se materialice aunque Lemonade ya incluya las peticiones paralelas.",
+        "missing": "Faltan las fuentes del PR de llama.cpp (estado de fusión y soporte gfx1151/Vulkan) y pruebas en Strix Halo; aquí solo hay una fuente, la nota de la release de Lemonade."
+      },
+      "story": {
+        "title": "llama.cpp añade bfloat16, Flash Attention FP8 y una ruta mul_mat nueva en Vulkan",
+        "paragraphs": [
+          [
+            {
+              "text": "La versión b13523 de llama.cpp, del 19 de diciembre de 2026, añade bfloat16 al backend Vulkan para MUL_MAT y MUL_MAT_ID.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+                  "text": "La versión b13523 de llama.cpp, del 19 de diciembre de 2026"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+                  "text": "añade en Vulkan bfloat16 para MUL_MAT y MUL_MAT_ID"
+                }
+              ]
+            },
+            {
+              "text": "El 22 de diciembre de 2026, llama.cpp añade a su backend Vulkan Flash Attention con caché KV en FP8 e incluye aceleración nativa de matriz fp8 si el dispositivo la soporta.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+                  "text": "El 22 de diciembre de 2026, llama.cpp añade a su backend Vulkan Flash Attention con caché KV en FP8"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+                  "text": "incluye aceleración nativa de matriz fp8 si el dispositivo la soporta"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El 22 de diciembre de 2026, llama.cpp añade al backend Vulkan una ruta mul_mat para K muy pequeño, limitada a 8 filas de src0 en GCN.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+                  "text": "El 22 de diciembre de 2026, llama.cpp añade al backend Vulkan una ruta mul_mat para K muy pequeño"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+                  "text": "la limita a 8 filas de src0 en GCN"
+                }
+              ]
+            },
+            {
+              "text": "Eddie Zhou, autor de un PR de llama.cpp, sustituye ldexpf por construcción directa de bits en la decodificación UE4M3 y F8_E4M3 a fp32.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+                  "text": "Eddie Zhou, autor de un PR de llama.cpp, sustituye ldexpf por construcción directa de bits en la decodificación UE4M3 y F8_E4M3 a fp32"
+                }
+              ]
+            },
+            {
+              "text": "El mismo PR acelera MUL_MAT en una RX 7800 XT un 11-22% (NVFP4) y un 20-93% (F8_E4M3).",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+                  "text": "acelera MUL_MAT en una RX 7800 XT un 11-22% (NVFP4) y un 20-93% (F8_E4M3)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente menciona gfx1151 ni Strix Halo, y las cifras de velocidad son de una RX 7800 XT; la base son notas de versión sin confirmar por otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 246.5,
+        "bodies": 0.1,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 40.7,
+        "redteam": 58,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 81,
+      "picked": [
+        {
+          "title": "Al Andalus Innovation Venture prepara su regreso en 2027 tras reunir a más de 3.100 asistentes en su última edición",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/al-andalus-innovation-venture-celebrara-su-sexta-edicion-los-dias-28-y-29-de-septiembre-de-2027/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Al Andalus Innovation Venture fija su sexta edición en septiembre de 2027",
+        "bluf": "Al Andalus Innovation Venture anunció el 23 de diciembre de 2026 su sexta edición: 28 y 29 de septiembre de 2027, en Sevilla TechPark. La fuente no informa de aperturas ni cierres de hubs.",
+        "facts": [
+          {
+            "text": "Al Andalus Innovation Venture, foro de startups, scaleups e innovación abierta de Andalucía, celebrará su sexta edición los días 28 y 29 de septiembre de 2027 en el Pabellón de la Navegación, Sevilla TechPark, según informa El Referente el 23 de diciembre de 2026.",
+            "quote": "Al Andalus Innovation Venture, uno de los grandes eventos de emprendimiento e inversión españoles, celebrará su sexta edición los días 28 y 29 de septiembre de 2027.",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La sexta edición se celebrará en Sevilla TechPark en las fechas anunciadas y ningún hub, aceleradora o incubadora española anuncia en la ventana aperturas o cierres.",
+        "term": "probable",
+        "assumption": "El evento mantiene sede y calendario anunciados y la ventana no recoge otros anuncios del sector.",
+        "answer": {
+          "state": "respondida",
+          "text": "Convocatoria nueva: la sexta edición de Al Andalus Innovation Venture, los días 28 y 29 de septiembre de 2027 en Sevilla TechPark, anunciada el 23 de diciembre de 2026. La fuente no informa de aperturas o cierres de hubs ni de aceleradoras en España."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen y el hecho 1 fijan la sexta edición en Sevilla TechPark, pero la fuente atribuye ese recinto (Pabellón de la Navegación) solo a la quinta edición de 2026; para 2027 solo dice \"en Sevilla\".",
+        "unsupported": "Falla (b): el hecho 1 solo trata del evento y no sustenta la segunda parte del juicio; el silencio de la fuente sobre hubs se convierte en un \"no\" sobre el sector.",
+        "verdict": "retirar",
+        "alternative": "El encuentro de 2027 podría mantener fechas pero cambiar de recinto o aún no tener sede confirmada, y que la fuente no hable de hubs no significa que ninguno anuncie aperturas o cierres en la ventana.",
+        "missing": "Comunicado u organización del evento confirmando sede 2027 y, para la parte de hubs, fuentes del ecosistema (aceleradoras e incubadoras) que cubran la ventana."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "El único dato es la fecha de un foro de startups, que no es un hub, aceleradora ni incubadora, y no abre ni cierra ninguna convocatoria de admisión."
+      },
+      "durations": {
+        "analyse": 128.1,
+        "bodies": 0.2,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 4.4,
+        "redteam": 18.2,
+        "triage": 3.4
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 32,
+      "picked": [
+        {
+          "title": "Talleres creativos, teatro y música para disfrutar de la Navidad en Vicálvaro (25-27 de diciembre)",
+          "outlet": "Ayuntamiento de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOS05TzExTG1iTklaYmNMTk9wcXN4aUtHaThGaVowbHp0SUdKbndwS3VlVGp6OGhRMFd1X0RURnk1Vk44ck9jMmlmcWJQcG51Y28tZGlIaktWM1psRXJRckhIcXB5cEJNOC1DQWZtdnljd2VyZzNfcVlqU2hBcDI0TXpNNVFjbldsYWdFYTVpYmFSU0FiaWpEUTRqQzFkaS1Jd2hMcUJ5Y3VDeW5VWUkxR1VUYU1nRDhpY0RYdUY4dkNiWkhUSUhlQXpCMU1zXzhUVkJmdlBOalRWQQ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 37.1,
+        "triage": 2
+      }
+    }
+  ]
+}

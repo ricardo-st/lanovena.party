@@ -1,0 +1,16 @@
+domain: cubadebate.cu
+name: 'Cubadebate'
+status: revisar
+kind: digital
+country: CU
+language: es
+orientation: n/a
+admiralty: E
+reasons:
+  - 'Medio de propaganda del gobierno cubano en un país sin prensa libre.'
+  - 'Titular alarmista que podría vincularse a narratives de desinformación.'
+evidence:
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Cubadebate' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cubadebate.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

@@ -1,0 +1,33 @@
+{
+  "domain": "adndigital.com.py",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que se autodenomina 'el primer diario de distribución gratuita' en Paraguay, y E3 confirma producción editorial propia. Sin embargo, no se dispone de ninguna prueba externa (Wikipedia, Wikidata) que verifique su identidad ni trayectoria como medio. La ausencia de página legal y de RDAP impide confirmar propietario ni datos registrales. E2 no aporta información relevante sobre este medio concreto. Al faltar pruebas externas de validación, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.adndigital.com.py/",
+      "own": true,
+      "text": "título: ADN Digital - ADN Digital; og:site_name: ADN Digital; descripción: El primer diario de distribución gratuita."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22adndigital.com.py%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Hallan Ferrari robado por falso comprador - El informativo.hn (El informativo.hn)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tres imputados por el perjuicio al IPS cumplirán arresto domiciliario"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "domain": "makeuseof.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que MakeUseOf es propiedad de Valnet, una empresa canadiense de medios digitales con sede en Montreal. Wikidata (E4) lo describe como publicación de medios tecnológicos estadounidense, con propietario Valnet y web oficial makeuseof.com. Sin embargo, Valnet es conocido en la industria por operar una red masiva de sitios de contenido SEO (agregador), con cientos de artículos generados o revisados superficialmente; los titulares analizados (E6) son típicos de ese tipo de contenido (listículos, tutoriales genéricos). No hay verificaciones externas (E5) que avalen su fiabilidad periodística. La combinación de modelo de negocio SEO-agregador y falta de redacción identificable lleva a marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/makeuseof.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-07-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.makeuseof.com/",
+      "own": true,
+      "text": "título: MUO - Technology, Simplified.; og:site_name: MakeUseOf; descripción: MUO is your guide to modern tech. Learn how to make use of the tech and gadgets around you, and discover cool stuff on the internet."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Valnet",
+      "own": false,
+      "text": "Valnet. Canadian digital media company. Valnet, Inc. is a Canadian media company established in August 2012 by Hassan and Sam Youssef in Montreal, Quebec. It operates primarily in the entertainment media industry, where it has sought to acquire producers of content in this space. In this way, it has become the parent company of several internet media publications including TheGamer, Collider, Comic Book Resources, MovieWeb, Screen Rant, Game Rant, XDA Developers, GiveMeSport, MakeUseOf, How-To Geek, CarBuzz, HotCars, TopSpeed, and Military.com."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q110454090",
+      "own": false,
+      "text": "MakeUseOf: American technology media publication. Es: sitio web, periodismo tecnológico, medio de comunicación de masas, publicación en línea, negocio. Propietario: Valnet. País: Estados Unidos. Desde: 2007. Web oficial: https://www.makeuseof.com/ (el dominio makeuseof.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22makeuseof.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "I wasted gigabytes downloading AI models before I understood quantization"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

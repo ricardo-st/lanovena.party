@@ -5,11 +5,14 @@ kind: diario
 country: ES
 language: es
 orientation: n/a
-admiralty: F
+admiralty: C
 reasons:
-  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme propietario ni redacción; solo autodescripción.'
+  - 'Medio con estructura editorial clara de diario regional español, con fecha de registro antigua.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen la identidad ni el propietario.'
 evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodicoextremadura.com' }
   - { label: 'Página principal', url: 'https://www.elperiodicoextremadura.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elperiodicoextremadura.com/extremadura/2026/12/22/emocionado-hubiera-tocado-137745819.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodicoextremadura.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-13
+vettedAt: 2026-12-24
 vettedBy: modelo

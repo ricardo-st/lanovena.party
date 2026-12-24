@@ -1,0 +1,19 @@
+domain: teleceuta.com
+name: 'Teleceuta'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'TELECEUTA WEB SL'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (TELECEUTA WEB SL) en aviso legal del propio medio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/teleceuta.com' }
+  - { label: 'Página principal', url: 'https://teleceuta.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://teleceuta.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22teleceuta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

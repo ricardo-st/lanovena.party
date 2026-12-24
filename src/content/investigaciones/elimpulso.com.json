@@ -1,0 +1,53 @@
+{
+  "domain": "elimpulso.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Impulso como periódico y publicación digital de Venezuela con web oficial en elimpulso.com, lo cual confirma su condición de medio establecido. Wikipedia (E3) también lo menciona como diario venezolano de Barquisimeto. No hay resultados negativos en verificadores (E5), aunque su ausencia tampoco prueba fiabilidad. Se trata de un medio venezolano; la prensa libre en Venezuela tiene matices, pero no hay sanciones UE ni señalamiento por desinformación. Pesa más la confirmación externa como periódico consolidado (dominio desde 1997, E1) que las dudas menores sobre contexto periodístico venezolano.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elimpulso.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-11-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elimpulso.com/",
+      "own": true,
+      "text": "título: ▷ El Impulso | Noticias de Lara, Venezuela y el mundo; og:site_name: El Impulso; descripción: Las Noticias de interés de hoy de Lara, Venezuela y el mundo para que estés siempre informado de las últimas tendencias noticiosas."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Impulso",
+      "own": false,
+      "text": "El Impulso. página de desambiguación de Wikimedia. El término El Impulso puede referirse a:El Impulso, diario venezolano de Barquisimeto. El Impulso, extinto periódico cántabro. El impulso, disco de la banda uruguaya La Vela Puerca."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5822174",
+      "own": false,
+      "text": "El Impulso (Venezuela): periódico de Venezuela. Es: periódico, publicación digital. País: Venezuela. Web oficial: http://www.elimpulso.com (el dominio elimpulso.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elimpulso.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta Meganálisis: 81,1% de los venezolanos prioriza elecciones presidenciales y 72,3% votaría por María Corina Machado #23Dic"
+    }
+  ],
+  "failures": [
+    "legal page: HTTP 403"
+  ]
+}

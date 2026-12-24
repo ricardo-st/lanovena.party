@@ -1,0 +1,44 @@
+{
+  "domain": "mostolesdiario.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró el 28 de diciembre de 2023 (E1), lo cual es bastante reciente. El medio se presenta como un diario semanal local de Móstoles (E2), pero la página de aviso legal / quiénes somos no ofrece información identificable sobre propietario ni redacción; solo muestra texto genérico de cookies (E3). No hay resultados en verificadores (E4), pero tampoco hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni ningún tercero que respalde la existencia o seriedad del medio. Sin propietario identificado, sin redacción visible y sin validación externa, las dudas son mayúsculas. Podría tratarse de una granja de contenido local o un blog sin criterio editorial real. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mostolesdiario.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-12-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mostolesdiario.com/",
+      "own": true,
+      "text": "título: Móstoles Diario - Diario de información semanal de Móstoles; og:site_name: Móstoles Diario; descripción: Diario de información semanal de Móstoles"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://mostolesdiario.com/aviso-legal/",
+      "own": true,
+      "text": "Skip to content ACTUALIDAD DEPORTES CULTURA POLÍTICA COMUNIDAD DE MADRID OPINIÓN Hemeroteca Gestionar consentimiento Para ofrecer las mejores experiencias, utilizamos tecnologías como las cookies para almacenar y/o acceder a la información del dispositivo. El consentimiento de estas tecnologías nos permitirá procesar datos como el comportamiento de navegación o las identificaciones únicas en este sitio. No consentir o retirar el consentimiento, puede afectar negativamente a ciertas características y funciones. Funcional Funcional Siempre activo El almacenamiento o acceso técnico es estrictamente necesario para el propósito legítimo de permitir el uso de un servicio específico explícitamente solicitado por el abonado o usuario, o con el único propósito de llevar a cabo la transmisión de una…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mostolesdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad aprueba 4,5 millones para redactar el proyecto que llevará la Línea 10 de Metro hasta Móstoles"
+    }
+  ],
+  "failures": []
+}

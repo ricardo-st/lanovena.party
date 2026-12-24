@@ -1,0 +1,44 @@
+{
+  "domain": "teleceuta.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a TELECEUTA WEB SL como titular, con NIF y datos registrales en Ceuta, lo que satisface el criterio de propietario identificado. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la existencia y fiabilidad del medio; los resultados en verificadores son nulos (E4). El dominio es relativamente reciente (2020, E1) y el contenido parece ser un pequeño digital local centrado en Ceuta. Al faltar confirmación externa, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/teleceuta.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-05-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://teleceuta.com/",
+      "own": true,
+      "text": "título: Teleceuta | Tu Fuente digital de noticias en Ceuta; og:site_name: Teleceuta; descripción: Mantente informado sobre las últimas noticias de Ceuta con Teleceuta, tu medio digital de confianza. ¡Lee, conoce y comparte!"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://teleceuta.com/aviso-legal/",
+      "own": true,
+      "text": "Facebook Instagram Twitter Vimeo Youtube Ceuta Política Nacional Sociedad Deporte Marruecos Internacional Secretitos Más Sucesos Economía Educación Cultura Justicia Sanidad Opiniones Ceuta en el recuerdo Sorteo Cruz Roja Últimas noticias Buscar 14.5 C Ceuta jueves, diciembre 24, 2026 Facebook Twitter Ceuta Política Nacional Sociedad Deporte Marruecos Internacional Secretitos Más Sucesos Economía Educación Cultura Justicia Sanidad Opiniones Ceuta en el recuerdo Sorteo Cruz Roja Últimas noticias MÁS Inicio Aviso legal Aviso legal AVISO LEGAL Y CONDICIONES GENERALES DE USO http://2a03:b0c0:3:f0:0:1:b461:1000/ I. INFORMACIÓN GENERAL En cumplimiento con el deber de información dispuesto en la Ley 34/2002 de Servicios de la Sociedad de la Información y el Comercio Electrónico (LSSI-CE) de 11 de…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22teleceuta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Feijóo fija la investidura para la semana del 11 de enero mientras continúa el diálogo con Vox"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "soydemadrid.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica como titular a S.E.I. EDETRONIK S.A., una empresa registrada en Fuenlabrada, lo que da propietario identificado. Sin embargo, no existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que corrobore la naturaleza ni fiabilidad del medio (E4 sin resultados). El contenido descrito (E2) cubre múltiples municipios con un formato de agregador local y el aviso legal menciona un email genérico de otro dominio (soydefuenla.com), lo cual es consistente con una operación de granja de contenido o SEO local más que con un periódico con redacción identificable. La regla establece que nunca se apruebe solo por lo que el medio dice de sí mismo, y aquí solo hay auto-declaración sin verificación externa alguna. Se opta por vetado dado que las señales apuntan a un portal de agregación/SEO sin criterio editorial real.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/soydemadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-04-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.soydemadrid.com/",
+      "own": true,
+      "text": "título: Todas las noticias de tu ciudad en SoyDe; og:site_name: Soy de Madrid; descripción: Periódico con todas las noticias de Madrid, Alcalá de Henares, Alcobendas, Alcorcón, Boadilla del Monte, Fuenlabrada, Getafe, Humanes de Madrid, Leganés, Moraleja de Enmedio, Móstoles, Pozuelo de Alarcón, San Sebastián de los Reyes, Torrejón de Ardóz, Villaviciosa de Odón"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.soydemadrid.com/topic/aviso-legal-4.aspx",
+      "own": true,
+      "text": "Participa en las encuestas de soydemadrid y danos tu opinión sobre los temás más actuales de tu ciudad. ¿Aún no te has registrado? Haz click aquí para poder participar Aviso legal De conformidad con lo establecido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, se informa a los usuarios que este sitio web es titularidad de: S.E.I. EDETRONIK. S.A NIF: A-82175100 Sitio web : www.SoyDeMadrid.com E-mail : redaccionweb@soydefuenla.com Los usuarios deben dirigir sus peticiones, solicitudes y quejas a través de la dirección anterior CONDICIONES DE USO 1. Titularidad del portal y objeto del contrato El presente aviso legal regula la política de privacidad y el uso de la página web www.SoyDeMadrid.com, de la que es respon…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22soydemadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "NOTICIAS | Paz Serra analiza los presupuestos recién aprobados"
+    }
+  ],
+  "failures": []
+}

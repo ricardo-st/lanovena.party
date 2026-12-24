@@ -1,0 +1,58 @@
+{
+  "domain": "larioja.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) describe larioja.com como periódico español desde 1889 con esta web oficial. Wikipedia (E4) menciona \"La Rioja (periódico), diario de noticias de La Rioja, España\". El aviso legal (E3) identifica al propietario: Nueva Rioja, S.A., con CIF y datos registrales. Los verificadores (E6) no tienen resultados negativos. Cumple la regla de aprobación por descripción externa como periódico con web oficial en el dominio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/larioja.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-06-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.larioja.com/",
+      "own": true,
+      "text": "título: LA RIOJA - Noticias y actualidad de La Rioja, Logroño y comarcas; og:site_name: La Rioja; descripción: Toda la información y noticias sobre La Rioja. Última hora en La Rioja. Noticias de Logroño, Arnedo, Calahorra, Nájera, Alfaro, Santo Domingo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.larioja.com/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Muere Clint Eastwood Constitución del Congreso Quejas vecinales en Toyo Ito Lotería de Navidad La Rioja Logroño Comarcas Calahorra Arnedo Haro Lardero Alfaro Villamediana Nájera Santo Domingo Cervera Vino Esquelas Deportes Fútbol Primera RFEF Segunda RFEF Balonmano Pelota España Mundo Economía Universidad de La Rioja Culturas Aula de Cultura Opinión Galerías Última hora XL Semanal TVR Historias visuales Podcast Newsletters Hemeroteca impresa Servicios Agenda Hemeroteca digital Pasatiempos Eventos elClub Oferplan Cumpleaños Farmacias Cartelera Guiatv Info util Negocios locales De tiendas Pisos Coches Empleo Loterías Síguenos Facebook X LinkedIn Instagram Suscríbete Iniciar sesión Aviso legal Portada Aviso legal La presente página web, con dirección URL www.…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Rioja",
+      "own": false,
+      "text": "La Rioja. página de desambiguación de Wikimedia. La Rioja puede referirse a:La Rioja (Argentina), ciudad de la Argentina; Provincia de La Rioja (Argentina), unidad federal argentina; La Rioja (España), comunidad autónoma española; La Rioja (Cuevas del Almanzora), pedanía de la provincia de Almería, España; La Rioja (periódico), diario de noticias de La Rioja, España."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5965110",
+      "own": false,
+      "text": "La Rioja: periódico. Es: periódico. País: España. Desde: 1889. Web oficial: http://www.larioja.com (el dominio larioja.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22larioja.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Unos 4.248 riojanos se sumaron a la huelga general del 11N"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,17 @@
+domain: larioja.com
+name: 'La Rioja'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Nueva Rioja, S.A.'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Periódico identificado externamente en Wikidata y Wikipedia; propietario conocido (Nueva Rioja, S.A.) según aviso legal.'
+evidence:
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.larioja.com/aviso-legal.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Rioja' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5965110' }
+vettedAt: 2026-12-24
+vettedBy: modelo

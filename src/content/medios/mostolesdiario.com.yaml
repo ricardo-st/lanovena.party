@@ -1,0 +1,18 @@
+domain: mostolesdiario.com
+name: 'Móstoles Diario'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados en aviso legal.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que avale el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mostolesdiario.com' }
+  - { label: 'Página principal', url: 'https://mostolesdiario.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://mostolesdiario.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mostolesdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

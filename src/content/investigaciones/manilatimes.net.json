@@ -1,0 +1,58 @@
+{
+  "domain": "manilatimes.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen The Manila Times como un periódico filipino fundado en 1898, con web oficial en manilatimes.net. La propia cabecera (E2, E3) lo confirma como diario nacional en inglés con secciones editoriales amplias. El dominio está registrado desde 1998 (E1), coherente con su antigüedad. No hay señalamientos en verificadores (E6), aunque su ausencia no prueba fiabilidad por sí sola. Filipinas tiene prensa libre, aunque el medio ha sido criticado por cercanía a intereses políticos; sin pruebas externas sobre orientación política concreta, la marco como n/a. Cumple los criterios de aprobación: periódico identificado por Wikipedia y Wikidata con web oficial coincidente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/manilatimes.net",
+      "own": false,
+      "text": "Dominio registrado el 1998-06-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.manilatimes.net/",
+      "own": true,
+      "text": "título: The Manila Times | News | Opinion | Philippines | Asia | World; og:site_name: The Manila Times; descripción: The Manila Times is a national daily newspaper in the Philippines that delivers trusted, quality content in print and digital editions."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.manilatimes.net/about-us",
+      "own": true,
+      "text": "Sign In New user? Click Here Profile Manage Bookmark Sign Out Subscribe Sign In New user? Click Here Profile Manage Bookmark Sign Out OPINION NEWS REGIONS WORLD BUSINESS SPORTS ENTERTAINMENT LIFESTYLE THE SUNDAY TIMES SPECIAL FEATURES SPECIAL SECTIONS TMT NEWSWIRE Media OutReach Newswire PR Newswire GlobeNewswire Plentisoft FAST TIMES LEGAL ADVICE CAMPUS PRESS VIDEOS EXPATS \u0026 DIPLOMATS PHOTOS BUSINESS FORUM PODCASTS RESOURCES WEATHER MARKET OVERVIEW THE MANILA TIMES 500 TMT DIGITAL EDITION TMT 128TH ANNIVERSARY QUIZZES GAMES more OPINION NEWS REGIONS WORLD BUSINESS SPORTS ENTERTAINMENT LIFESTYLE THE SUNDAY TIMES SPECIAL FEATURES SPECIAL SECTIONS TMT NEWSWIRE Media OutReach Newswire PR Newswire GlobeNewswire Plentisoft FAST TIMES LEGAL ADVICE CAMPUS PRESS VIDEOS EXPATS \u0026 DIPLOMATS PHOTOS BU…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/The_Manila_Times",
+      "own": false,
+      "text": "The Manila Times. The Manila Times es un periódico filipino, editado en lengua inglesa. Tiene su sede en Manila."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1573100",
+      "own": false,
+      "text": "The Manila Times: broadsheet newspaper in the Philippines. Es: publicación periódica, organización. País: Filipinas. Desde: 1898. Web oficial: https://www.manilatimes.net/ (el dominio manilatimes.net)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22manilatimes.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Striding AI's Lento 1.0 Brings Accurate, Split-Second Decision-Making to Robots"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "melillahoy.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Melilla Hoy como un periódico español fundado en 1985, con web oficial en melillahoy.es, lo cual constituye una prueba externa suficiente. La página principal (E1) y el aviso legal (E2) confirman que es un medio activo de actualidad local con secciones editoriales definidas. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. El propietario no consta en ninguna prueba. Al cumplir la regla de Wikidata/Wikipedia describiéndolo como periódico con web oficial en este dominio y sin señalamiento de verificadores, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://melillahoy.es/",
+      "own": true,
+      "text": "título: Melilla Hoy - Actualidad y noticias de Melilla; og:site_name: MelillaHoy - El Periódico de Melilla; descripción: Noticias y actualidad de la ciudad autónoma de Melilla, con información sobre política, economía, cultura, deportes, sucesos y artículos de opinión."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://melillahoy.es/feijoo-reconoce-que-es-ilegal-exigir-la-nacionalidad-para-acceder-a-ayudas-sociales-lo-hemos-estudiado/",
+      "own": true,
+      "text": "Ir al contenido Buscar Local Sociedad Cultura Sanidad Seguridad Ejército Inmigración Esquelas Nacional Opinión Carta del Editor La Semana Editorial Marruecos Deportes Fútbol Fútbol Sala Baloncesto Balonmano Voleibol Polideportivo Política Sucesos Medio Ambiente Educación Economía Empleo Sindicatos Turismo Especiales PREMIUM Local Sociedad Cultura Sanidad Seguridad Ejército Inmigración Esquelas Nacional Opinión Carta del Editor La Semana Editorial Marruecos Deportes Fútbol Fútbol Sala Baloncesto Balonmano Voleibol Polideportivo Política Sucesos Medio Ambiente Educación Economía Empleo Sindicatos Turismo Especiales PREMIUM Nacional , Política Feijóo reconoce que es «ilegal» exigir la nacionalidad para acceder a ayudas sociales: «Lo hemos estudiado» Listen to this Europa Press noviembre 14, 2…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q130624977",
+      "own": false,
+      "text": "Melilla Hoy: periódico. Es: periódico. País: España. Desde: 1985. Web oficial: https://melillahoy.es/ (el dominio melillahoy.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22melillahoy.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno concede a Marlaska la Gran Cruz de la Orden de San Raimundo de Peñafort, máxima distinción jurídica"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

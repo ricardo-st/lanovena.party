@@ -1,0 +1,17 @@
+domain: adndigital.com.py
+name: 'ADN Digital'
+status: revisar
+kind: digital
+country: PY
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se presenta como diario gratuito paraguayo con contenido propio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que lo respalde.'
+  - 'Sin página legal ni datos registrales accesibles; propietario desconocido.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.adndigital.com.py/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22adndigital.com.py%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

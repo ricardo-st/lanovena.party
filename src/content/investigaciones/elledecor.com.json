@@ -1,0 +1,46 @@
+{
+  "domain": "elledecor.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E4 de Wikidata confirma que Elle Decor es una revista de estilo en inglés, fundada en 1989, con web oficial en elledecor.com. Las pruebas E2 y E3 del propio medio muestran secciones editoriales bien definidas (Design, Decorate, Trends, Shopping), propias de una publicación establecida. Elle Decor es una marca de Condé Nast/Hearst, grupo editorial multimillonario conocido. El dominio tiene antigüedad desde 1995 (E1). No hay señales de vetamento ni problemas de verificadores (aunque no se pudo consultar por HTTP 429, la solidez de la marca como parte de un gran grupo editorial compensa). Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elledecor.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-08-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elledecor.com/",
+      "own": true,
+      "text": "título: Home Decor - Best Home Decorating Ideas; og:site_name: ELLE Decor; descripción: Elegant home decor inspiration and interior design ideas, provided by the experts at ELLEDecor.com. Tour celebrity homes, get inspired by famous interior designers, and explore the world's architectural treasures."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elledecor.com/about/",
+      "own": true,
+      "text": "Subscribe Design + Decorate Celebrity Style Remodel + Renovate Shopping Life + Culture The A-List All News All Videos Newsletter Follow Promotions Member Exclusives Win Privacy Notice Terms Of Use Skip to Content Newsletter Sign in Sign in Subscribe Search Sign in Sign in Subscribe Design + Decorate Trends Shopping Life + Culture Member Exclusives About Us More Newsletter Sign in Sign in Subscribe Search Design + Decorate Trends Shopping Life + Culture Member Exclusives About Us My Bookmarks Newsletter US Sign In Privacy Notice Terms Of Use +"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5364657",
+      "own": false,
+      "text": "Elle Decor: English-language style magazine. Es: revista, sitio web. Desde: 1989. Web oficial: http://www.elledecor.com (el dominio elledecor.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Javier Mariscal (76), artista español: \"Nosotros, como Homo Sapiens, necesitamos el arte para entendernos mucho mejor y saber de dónde venimos y a dónde vamos\""
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

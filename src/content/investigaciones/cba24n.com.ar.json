@@ -1,0 +1,39 @@
+{
+  "domain": "cba24n.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "La propia cabecera (E2) identifica a Cba24n como emisora de radio FM 102.3 / AM 580 con presencia digital, lo que sugiere un medio consolidado en Córdoba, Argentina. El dominio tiene más de una década de antigüedad (E1). Sin embargo, no se ha podido confirmar la identidad del propietario ni la línea editorial con ninguna prueba externa: no hay página legal accesible y los verificadores no arrojaron resultados (E3), lo cual no es confirmación de fiabilidad sino ausencia de datos. Al no existir prueba externa que confirme su condición de medio serio ni su titularidad, la evidencia insuficiente obliga a marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cba24n.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2010-08-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cba24n.com.ar/",
+      "own": true,
+      "text": "título: Cba24n; og:site_name: Cba24n; descripción: Cba24n - Noticias en vivo. El clima hoy. Radio en Vivo FM 102.3. AM 580 Universidad. Fotos y videos de actualidad. - Noticias de hoy en Córdoba y Argentina"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cba24n.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Causa ANDIS: Diego Spagnuolo irá a indagatoria para saber si hubo “órdenes externas”"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

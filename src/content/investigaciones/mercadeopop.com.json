@@ -1,0 +1,39 @@
+{
+  "domain": "mercadeopop.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido identificar propietario ni redacción: la página legal no existe (E2). No hay entrada en Wikipedia, Wikidata ni verificadores externos (E3), por lo que no se puede confirmar su condición de medio con criterio editorial. La descripción y los titulares (E2, E4) sugieren un blog o web de contenido musical sin estructura periodística formal. Sin pruebas externas que avalen su fiabilidad ni identidad editorial, la evidencia es insuficiente para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mercadeopop.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-02-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mercadeopop.com/",
+      "own": true,
+      "text": "título: Mercadeo Pop - MERCADEO POP; og:site_name: MERCADEO POP; descripción: Mercadeo Pop es una web con noticias sobre conciertos, festivales, lanzamientos, películas, actualidad y todo lo que suena con buena música."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mercadeopop.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alice Cooper dará seis conciertos en España en 2027: Madrid, Pamplona, Barcelona, Murcia, Marbella y Córdoba"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

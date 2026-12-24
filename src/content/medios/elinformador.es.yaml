@@ -1,0 +1,18 @@
+domain: elinformador.es
+name: 'El Informador'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados en el aviso legal.'
+  - 'Wikipedia no tiene entrada para este medio; solo desambigua otros diarios homónimos.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elinformador.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elinformador.es/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Informador' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elinformador.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

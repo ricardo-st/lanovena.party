@@ -1,0 +1,18 @@
+domain: abcnoticias.mx
+name: 'ABC Noticias'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como periódico mexicano con web oficial en abcnoticias.mx.'
+  - 'El propio sitio confirma ser ABC Noticias, coherente con las fuentes externas.'
+evidence:
+  - { label: 'Página principal', url: 'https://abcnoticias.mx/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Peri%C3%B3dico_ABC' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q78352993' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22abcnoticias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

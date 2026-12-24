@@ -1,0 +1,16 @@
+domain: 101tv.es
+name: '101TV'
+status: revisar
+kind: television
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El propio medio se identifica como cadena de TV regional andaluza, pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores; falta confirmación de fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.101tv.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22101tv.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

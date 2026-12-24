@@ -1,0 +1,20 @@
+domain: noticiasdealmeria.com
+name: 'Noticias de Almería'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Rafael M. Martos'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico digital con web oficial en el dominio.'
+  - 'Propietario (Rafael M. Martos) e ISSN confirmados en aviso legal propio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noticiasdealmeria.com' }
+  - { label: 'Página principal', url: 'https://www.noticiasdealmeria.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.noticiasdealmeria.com/condiciones_uso.asp' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q140995415' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticiasdealmeria.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

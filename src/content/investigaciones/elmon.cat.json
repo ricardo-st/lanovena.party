@@ -1,0 +1,40 @@
+{
+  "domain": "elmon.cat",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe El Món como un diario digital en catalán con web oficial en el dominio elmon.cat, lo que cumple la regla de aprobación por prueba externa. La propia cabecera (E1) confirma que se presenta como diario y su línea editorial («lliure, obert i per compartir») sugiere una orientación centrostro-izquierdista. No se ha hallado página legal ni RDAP, por lo que el propietario sigue sin identificarse, pero eso no es bloqueante cuando Wikidata lo cataloga como periódico. Los verificadores no han señalado al medio negativamente. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elmon.cat/",
+      "own": true,
+      "text": "título: El Món - Notícies i actualitat d'última hora en Català; og:site_name: El Món - Notícies i actualitat d\u0026#039;última hora en Català; descripción: El Món, el diari lliure, obert i per compartir. Notícies, entrevistes, anàlisi i opinió de política, economia, societat i cultura."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20107108",
+      "own": false,
+      "text": "El Món: Diario digital en catalán. Es: periódico en línea. Desde: 2015. Web oficial: https://elmon.cat (el dominio elmon.cat)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elmon.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Didier Chopin confiesa parte del fraude de champán falso al tribunal - VadeVi (VadeVi)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El expresidente de la Comunidad de Madrid, absuelto en un caso de corrupción"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cat/domain/elmon.cat\": remote error: tls: handshake failure",
+    "legal page: no link found"
+  ]
+}

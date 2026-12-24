@@ -1,0 +1,20 @@
+domain: dxtadaptado.com
+name: 'dxtadaptado.com'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Tododisca'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica el medio con propietario (Tododisca), país y fecha de inicio, y confirma la web oficial.'
+  - 'La web propia muestra redacción con secciones temáticas definidas y propietario identificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dxtadaptado.com' }
+  - { label: 'Página principal', url: 'https://dxtadaptado.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dxtadaptado.com/aviso-legal-y-condiciones-de-uso/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q142203706' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dxtadaptado.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

@@ -1,0 +1,58 @@
+{
+  "domain": "change.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia y Wikidata confirman que Change.org es una plataforma estadounidense de peticiones, no un medio de comunicación tradicional (E4, E5). No es un diario, agencia ni revista; es una plataforma participativa donde cualquier usuario puede crear y firmar peticiones. Los resultados de verificadores (E6) no señalan al sitio como fuente de desinformación repetida, sino que tratan sobre contenidos alojados en la plataforma. Sin embargo, al no ser un medio de comunicación con redacción ni criterio editorial propio, no cumple los requisitos para ser aprobado como fuente citable en un informe de inteligencia.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/change.org",
+      "own": false,
+      "text": "Dominio registrado el 1995-01-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.change.org/",
+      "own": true,
+      "text": "título: El cambio comienza aquí · Change.org; og:site_name: Change.org; descripción: Únete a más de 500 millones de personas que están impulsando un cambio real en sus comunidades."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.change.org/about",
+      "own": true,
+      "text": "Ir al contenido principal Buscar Inicia una petición Entrar La plataforma de cambio más grande del mundo Un lugar donde la gente común se enfrenta a las decisiones que afectan sus vidas y consigue cambiarlas. Impulsada por las personas, no por los beneficios Respondemos ante nuestros socios. Ante nadie más. Change.org se financia gracias a sus socios en 196 países, que aportan lo que pueden, poco a poco. No aceptamos dinero de anunciantes, gobiernos ni partidos políticos, y no tenemos accionistas ante los que rendir cuentas. Independiente Propiedad de una organización sin ánimo de lucro, sin una empresa matriz. 196 países Financiada íntegramente por las aportaciones voluntarias de nuestros socios. Sin anuncios No vendemos tu atención a los anunciantes. 592 450 711 firmas en total Más de 12…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Change.org",
+      "own": false,
+      "text": "Change.org. sitio web estadounidense de peticiónes. Change.org PBC es una organización o corporación estadounidense constituida legalmente como persona jurídica cuyo negocio se basa en la venta de publicidad en su propia plataforma, peticiones patrocinadas y micromecenazgo."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3090589",
+      "own": false,
+      "text": "Change.org: sitio web estadounidense de peticiónes. Es: organización, sitio web, organización sin fines de lucro. País: Estados Unidos. Desde: 2007. Web oficial: https://www.change.org/ (el dominio change.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22change.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La IA creada por el líder de Hazte Oír: contenido que homenajea a Franco, desinformación y mensajes xenófobos - EL PAÍS (EL PAÍS) | FACUA alerta de un fallo de seguridad que permitía suplantar identidades para firmar peticiones en Change - FACUA-Consumidores en Acción (FACUA-Consumidores en Acción) | Más de 80.700 argentinos exigen repetir la final con otro árbitro - Euronews.com (Euronews.com) | Maíz verde no es de Oaxaca: Denuncian a licoreras de EU por apropiación cultural y desinformación - El Universal Oaxaca (El Universal Oaxaca) | Los creadores de Stranger Things niegan un extendido rumor de los fans: \"Hay mucha desinformación en Internet\" - IGN España (IGN España)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Firma la petición"
+    }
+  ],
+  "failures": []
+}

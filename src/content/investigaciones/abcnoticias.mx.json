@@ -1,0 +1,47 @@
+{
+  "domain": "abcnoticias.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) y Wikidata (E3) describen ABC Noticias como un periódico mexicano con sede en Monterrey, fundado en 1985, y señalan abcnoticias.mx como su web oficial. La propia cabecera del sitio (E1) confirma la identidad como 'ABC Noticias'. No hay pruebas de que verificadores externos hayan encontrado contenido falso repetido atribuido a este medio; E4 parece referirse a una verificación sobre otro asunto realizada por otro medio. Cumple la regla de aprobación por descripción externa como periódico con dominio confirmado. Falta propietario identificado, pero no es bloqueante para un diario documentado. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://abcnoticias.mx/",
+      "own": true,
+      "text": "título: ABC Noticias; og:site_name: ABC Noticias; descripción: Sitio web de ABC Noticias"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Peri%C3%B3dico_ABC",
+      "own": false,
+      "text": "Periódico ABC. periódico mexicano. ABC Noticias MX es un periódico mexicano con sede en la ciudad de Monterrey, Nuevo León, fundado en 1985."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q78352993",
+      "own": false,
+      "text": "Periódico ABC: periódico mexicano. Es: periódico, sitio web de noticias. País: México. Desde: 1985. Web oficial: https://abcnoticias.mx/ (el dominio abcnoticias.mx)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22abcnoticias.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que se hayan encontrado niños sin órganos en algunos estados de México - Grupo Animal (Grupo Animal)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscal de NL se deslinda de proceso judicial contra Samuel García"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,17 @@
+domain: cba24n.com.ar
+name: 'Cba24n'
+status: revisar
+kind: radio
+country: AR
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se identifica como radio FM/AM con web de noticias en Córdoba, pero sin prueba externa de su solvencia.'
+  - 'Sin resultados en verificadores; la ausencia no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cba24n.com.ar' }
+  - { label: 'Página principal', url: 'https://www.cba24n.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cba24n.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

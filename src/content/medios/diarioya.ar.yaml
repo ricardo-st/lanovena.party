@@ -1,0 +1,17 @@
+domain: diarioya.ar
+name: 'DiarioYA'
+status: vetado
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la existencia ni fiabilidad del medio.'
+  - 'Sin página legal, sin propietario identificable y sin redacción conocida; perfil opaco incompatible con aprobación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diarioya.ar' }
+  - { label: 'Página principal', url: 'https://diarioya.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diarioya.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

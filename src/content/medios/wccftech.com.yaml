@@ -1,0 +1,18 @@
+domain: wccftech.com
+name: 'Wccftech'
+status: aprobado
+kind: digital
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como sitio web de noticias de tecnología y videojuegos con dominio propio desde 2006.'
+  - 'Sin hallazgos negativos en verificadores externos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/wccftech.com' }
+  - { label: 'Página principal', url: 'https://wccftech.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q116823453' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22wccftech.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

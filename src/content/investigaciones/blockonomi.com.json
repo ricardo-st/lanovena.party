@@ -1,0 +1,44 @@
+{
+  "domain": "blockonomi.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El propio medio identifica a su propietario (Kooc Media Ltd, Reino Unido) y a su editor jefe (Oliver Dale) en la página About (E3), lo cual es positivo. Sin embargo, no existe ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni la fiabilidad del medio; los resultados en verificadores son nulos (E4). La ausencia de verificaciones externas no prueba fiabilidad. Además, el contenido de portada incluye referencias a 'AI Analysis' y secciones como memes, NFTs y casino, lo que sugiere un perfil editorial de bajo umbral orientado a SEO cripto. Sin una fuente externa de validación, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/blockonomi.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-08-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://blockonomi.com/",
+      "own": true,
+      "text": "título: Blockonomi: Cryptocurrency News \u0026 Your Guide to The Blockchain Economy; og:site_name: Blockonomi; descripción: AI Analysis Stocks Technology Best Undervalued Stocks 2026: CleanSpark, Uber, Sanofi Analysis Trader EdgeJanuary 6, 2026 Ethereum Ethereum Processes $18.8 Trillion in 2025 as DeFi TVL Reaches $99 Billion Ethereum January 6, 2026 TLDR: Ethereum’s DeFi ecosystem maintained $99 billion TVL, surpassing the next-largest Layer 1 by nine times Layer 2 networks achieved… Analysis Alumis"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://blockonomi.com/about/",
+      "own": true,
+      "text": "Facebook X (Twitter) LinkedIn Telegram About Advertise Submit Press Release Contact Facebook X (Twitter) LinkedIn Telegram Prices All Coins Bitcoin Price Ethereum Price Ripple Price EOS Price Litecoin Price Monero Price Binance Coin Price Bitcoin Cash Price Chainlink Price Cardano Price Stellar Price Tron Price Sections News Agg All Analysis Bitcoin Ethereum Education Trading Buying DeFi NFTs Metaverse Memes Exchanges Brokers Guides Gaming iGaming Collections Reviews Privacy Business Finance Regulation Security 1 BTC + 100 Free Spins! 100% Bonus! Play Now $5 Reg Bonus + 100% Bonus! 70% Rakeback \u0026 10% Cashback Home / Contact / Advertise / Submit Press Release About Blockonomi Blockonomi is an independent cryptocurrency news site, publishing since 2017. We cover Bitcoin, Ethereum and the wid…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22blockonomi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "EthBench Puts AI’s Grasp of Ethereum to the Test"
+    }
+  ],
+  "failures": []
+}

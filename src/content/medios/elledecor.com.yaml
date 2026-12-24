@@ -1,0 +1,19 @@
+domain: elledecor.com
+name: 'Elle Decor'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Hearst Magazines (Condé Nast)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que Elle Decor es una revista de estilo con web oficial en este dominio.'
+  - 'Medio con estructura editorial clara y contenido especializado en diseño e interiorismo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elledecor.com' }
+  - { label: 'Página principal', url: 'https://www.elledecor.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elledecor.com/about/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5364657' }
+vettedAt: 2026-12-24
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "extremadura7dias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registra en 2013 (E1) y el propio medio se presenta como 'diario digital de Extremadura' (E2), pero no hay página legal accesible, por lo que no se identifica propietario ni redacción. No se encuentra en Wikipedia, Wikidata ni ningún verificador externo (E3), y la regla exige al menos una prueba externa para aprobar. Los titulares analizados (E4) parecen noticias locales legítimas, pero sin información editorial verificable no se puede confirmar la fiabilidad del medio. Al faltar datos externos que confirmen su condición de medio y no poder aprobar solo con su autodescripción, el veredicto es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/extremadura7dias.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-10-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.extremadura7dias.com/",
+      "own": true,
+      "text": "título: Extremadura7dias.com - Diario digital de Extremadura; og:site_name: Extremadura 7Dias; descripción: Diario digital de Extremadura"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22extremadura7dias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Badajoz involucrada en estafas mediante falsas ofertas de trabajo en redes sociales"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

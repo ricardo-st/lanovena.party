@@ -1,0 +1,46 @@
+{
+  "domain": "elinformador.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como 'periódico digital independiente' (E1), pero su aviso legal no identifica propietario ni redacción, mostrando solo un menú de categorías genéricas que incluye secciones de bajo valor periodístico como 'Faltas DGT' y 'Festivos' (E2). Wikipedia solo desambigua otros diarios homónimos en Latinoamérica; no hay entrada para este dominio español (E3). No aparece en verificadores (E4), lo cual no es prueba de fiabilidad. La ausencia de propietario identificado, la falta de respaldo externo y el contenido del aviso legal apuntan a una posible granja de contenido o sitio SEO. Sin pruebas suficientes para aprobar ni vetar, se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elinformador.es/",
+      "own": true,
+      "text": "título: El Informador — Periódico Digital Independiente; og:site_name: El Informador; descripción: Última hora, actualidad, economía, tecnología y sociedad. Noticias de España y el mundo con rigor periodístico e independencia editorial."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elinformador.es/aviso-legal",
+      "own": true,
+      "text": "Saltar al contenido principal viernes, 18 de diciembre de 2026 Buscar Economía y Finanzas Tecnología e IA Motor y Movilidad Actualidad y Tendencias Ciencia y Salud Faltas DGT Festivos 2026"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Informador",
+      "own": false,
+      "text": "Informador. página de desambiguación de Wikimedia. El término informador puede hacer referencia, en esta enciclopedia:El Informador, diario colombiano con sede en Santa Marta. El Informador, diario mexicano con sede en Guadalajara. El Informador, diario venezolano con sede en Barquisimeto. El informador, noticiero venezolano de la cadena televisiva Venevisión."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elinformador.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Investigación a Vox por fondos y registro policial en su sede en Madrid"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

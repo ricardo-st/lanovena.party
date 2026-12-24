@@ -1,0 +1,39 @@
+{
+  "domain": "zonamovilidad.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica a Novocuatro Ediciones S.L. como titular con CIF y domicilio en Madrid, lo que resuelve la propiedad. Sin embargo, no hay prueba externa (Wikipedia, Wikidata ni verificadores) que corrobore la identidad del medio: E3 muestra cero resultados en verificadores y no se dispone de entrada enciclopédica. El medio se autodefine como portal de tecnología móvil (E1), pero la regla exige al menos una prueba externa para aprobar. La ausencia de verificaciones negativas tampoco avala su fiabilidad. Se clasifica como 'revisar' por falta de confirmación independiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.zonamovilidad.es/",
+      "own": true,
+      "text": "título: Zonamovilidad.es Moviles, tecnologia, telecomunicaciones, wearables, coches conectados, IoT, Inteligencia artificial, smartphones, 5G, hogar conectado, smartcity, empresas digitales, redes, conectividad; descripción: Zonamovilidad.es es el primer portal de tecnología móvil en España. En la web se publican noticias, novedades y pruebas relativas a empresas de telecomunicaciones y fabricantes de teléfonos móviles, tabletas, 2 en 1, hogar digital, moda tecnológica y coches conectados, entre otros."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.zonamovilidad.es/condiciones_uso.asp",
+      "own": true,
+      "text": "Search --\u003e Novedades Pruebas Noticias Hogar Inteligente Ciberseguridad Aplicaciones Tecnología Zona Empresas Motor Autoconectado Car Design Novedades Pruebas Noticias Deportes y Tecnología Hogar Inteligente Ciberseguridad Medio Ambiente Aplicaciones Tecnología Zona Empresas Motor Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.zonamovilidad.es, en adelante la Web, cuya titularidad corresponde a Novocuatro Ediciones S.L , con domicilio social en Campezo 3, (Enclave Madrid) 28022 Madrid - CIF B85808897. Si desea contactar con Novocuatro Ediciones S.L puede hacerlo por escrito en la dirección facilitada anteriormente, o si lo prefiere, a través nu…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22zonamovilidad.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El CDTI simplifica el acceso de las pymes a la financiación de proyectos de I+D de hasta 350.000 euros"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

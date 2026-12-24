@@ -1,0 +1,33 @@
+{
+  "domain": "101tv.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que 101TV se presenta como un canal de noticias regional andaluz con cobertura en varias provincias. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio de comunicación. No se ha podido acceder a la página legal ni al RDAP, por lo que se desconoce el propietario y la estructura editorial. E2 indica que no hay resultados en verificadores, pero esto no aporta confirmación positiva. Al faltar pruebas externas que avalen su identidad como medio legítimo, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.101tv.es/",
+      "own": true,
+      "text": "título: 101TV · Noticias de Andalucía, Málaga, Sevilla y Granada; og:site_name: 101TV · Noticias de Andalucía, Málaga, Sevilla y Granada; descripción: Noticias 101TV | Andalucía | Málaga | Sevilla | Cádiz | Granada | Córdoba | Antequera | Costa del Sol | Actualidad, deportes, Semana Santa, última hora, sucesos"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22101tv.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

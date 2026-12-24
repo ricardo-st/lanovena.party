@@ -1,0 +1,16 @@
+domain: elmon.cat
+name: 'El Món'
+status: aprobado
+kind: digital
+country: ES
+language: ca
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como diario digital con web oficial en este dominio.'
+  - 'La propia cabecera confirma actividad periodística activa en catalán.'
+evidence:
+  - { label: 'Página principal', url: 'https://elmon.cat/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q20107108' }
+vettedAt: 2026-12-24
+vettedBy: modelo

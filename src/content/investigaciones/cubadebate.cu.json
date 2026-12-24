@@ -1,0 +1,33 @@
+{
+  "domain": "cubadebate.cu",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "E1 confirma que Cubadebate es un sitio de noticias afiliado al gobierno cubano, lo cual indica propaganda estatal. El titular en E3 sobre «pánico en Europa por inminente prohibición de importación de gas ruso» encaja con narrativa desinformativa rusa. E2 muestra resultados de verificadores vinculados a desinformación. Cuba no tiene prensa libre y el medio es claramente instrumento del Estado; sin embargo, la normativa indica que un medio de un Estado sin prensa libre se clasifica como «revisar», no automáticamente vetado. La combinación de propaganda gubernamental, titulares alarmistas con posible eco de narrativas de desinformación y falta de acceso a la web impiden una aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Cubadebate",
+      "own": false,
+      "text": "Cubadebate. Cuban news website. Cubadebate is a Cuban government-affiliated news and opinion website."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cubadebate.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cuba y el guion de la impunidad: soberanía, desinformación y provocación en aguas cubanas - Diario Red (Diario Red) | Venezuela ante el falso humanitarismo gringo (+Video) - Mesa Redonda de la Televisión Cubana (Mesa Redonda de la Televisión Cubana)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pánico en Europa por inminente prohibición de importación de gas ruso"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://cubadebate.cu/\": context deadline exceeded"
+  ]
+}

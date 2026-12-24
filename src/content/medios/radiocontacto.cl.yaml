@@ -1,0 +1,18 @@
+domain: radiocontacto.cl
+name: 'Radio Contacto 90.7 FM'
+status: revisar
+kind: radio
+country: CL
+language: es
+owner: 'Vaccaro Medios SpA'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio se identifica como radio local con propietario (Vaccaro Medios SpA) y equipo editorial visible.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://radiocontacto.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://radiocontacto.cl/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiocontacto.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

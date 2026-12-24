@@ -1,0 +1,39 @@
+{
+  "domain": "infomigrante.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Infomigrante es un portal de contenido SEO enfocado en trámites de extranjería y guías para migrantes. E1 muestra una descripción genérica tipo agregador («Portal de noticias y guías»). E2 revela estructura de sitio orientada a SEO (guías, listas, por país, formularios), no una redacción periodística identificable con propietario o equipo editorial visible. No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad ni identidad editorial; E3 no arrojó resultados en verificadores, lo cual no aporta información positiva. La ausencia de RDAP impide verificar registro del dominio. Sin propietario identificado, sin redacción acreditada y con rasgos claros de granja de contenido SEO, se debe revisar antes de aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://infomigrante.es/",
+      "own": true,
+      "text": "título: Infomigrante: Noticias y trámites para migrantes en España; og:site_name: Infomigrante | Información para migrantes en España y Europa; descripción: Portal de noticias y guías para migrantes en España. Información actualizada sobre trámites de extranjería, residencia y ayudas en Europa."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://infomigrante.es/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido Publicidad Buscar Buscar Inicio Guías Regularización Guía completa Paso a paso Formularios Tasa 790 Informe de vulnerabilidad Lista ONGs Admisiones a trámite Num. Seguridad Social Resoluciones Por país Venezolanos en España Dominicanos en España Todos los países Asilo Homologación Becas Empleo Noticias Verificación Historias Europa y mundo Sentencias Otras noticias Judicial Contacto Inicio Aviso legal En Video Ver en YouTube ‹ › ✕ ' + ' ' + ' ' + ' ' + v.title + ' ' + ' ' + badge + ' ' + ' '; } document.getElementById('imTrack').innerHTML = html; // Dots var dotsHtml = ''; for (var j = 0; j '; } document.getElementById('imDots').innerHTML = dotsHtml; // Click en dots var dotEls = document.querySelectorAll('.im-dot'); for (var d = 0; d = videos.length - 1); } function sl…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infomigrante.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE advierte de que podría exigir visado a los venezolanos para viajar a España y al espacio Schengen"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

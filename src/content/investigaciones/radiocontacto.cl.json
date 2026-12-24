@@ -1,0 +1,39 @@
+{
+  "domain": "radiocontacto.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "La evidencia E1 y E2 identifican claramente a Radio Contacto como una emisora de radio local (90.7 FM) con licencia en Chillán, Chile, y su propietario: Vaccaro Medios SpA. La web incluye secciones editoriales definidas (equipo directivo, técnico, prensa, deportes), estándares editoriales y políticas de uso de IA, lo que indica un mínimo de estructura editorial. Sin embargo, no existe prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio ni su fiabilidad periodística. La regla establece que nunca se aprueba solo por lo que el medio dice de sí mismo; sin al menos una prueba externa que lo describa como radio o medio reconocido, no puedo aprobarlo. La ausencia de verificaciones negativas tampoco es concluyente. Se queda en \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://radiocontacto.cl/",
+      "own": true,
+      "text": "título: Radio Contacto 90.7 FM - Noticias de Chillán y Ñuble | Radio Contacto 90.7 FM; og:site_name: Radio Contacto 90.7 FM; descripción: Radio Contacto 90.7 FM: noticias de Chillán y Ñuble, actualidad, política, policiales, emergencias y transmisión en vivo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://radiocontacto.cl/quienes-somos/",
+      "own": true,
+      "text": "Inicio Chillán Ñuble País Internacional Sobre la Radio ¿Quiénes somos? Equipo Directivo Equipo Técnico Departamento de Prensa y Área Deportiva Señal Online Search for Radio Contacto es una emisora que transmite a través del 90.7 FM (XQC-378). Medios Asociados Contacto Teléfono: ☎ +56 9 4485 7048 Correo electrónico: ◎ publicidad@radiocontacto.cl Mapa de Navegación Inicio Chillán Ñuble País Internacional Sobre la Radio ¿Quiénes somos? Equipo Directivo Equipo Técnico Departamento de Prensa y Área Deportiva Señal Online Desarrollado en Chillán, Chile por Vaccaro Medios SpA © 2026 Estándares editoriales Correcciones Uso de inteligencia artificial Privacidad Términos y condiciones Facebook Back to top button Close Buscar por: Facebook Envía tu noticia o denuncia Close Search for SEÑAL EN VIVO Ra…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22radiocontacto.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Corte Suprema recalifica microtráfico como consumo personal y sustituye condena por multa - Diario Constitucional (Diario Constitucional)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Por un voto: Chadwick queda sin querella del CDE"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "thediplomatinspain.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a EXPAT EXPRESS, SL como empresa titular con CIF y domicilio en Madrid, lo que satisface el requisito de propietario. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio; no se dispone de ninguna. Los fact-checkers no pudieron consultarse (HTTP 429), por lo que tampoco hay señal de vetado. El contenido es de nicho (diplomacia, vida social de embajadas) y la orientación editorial no está clara. Al faltar prueba externa confirmatoria, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/thediplomatinspain.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-09-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://thediplomatinspain.com/",
+      "own": true,
+      "text": "título: Home - thediplomatinspain.com; og:site_name: thediplomatinspain.com; descripción: Diario digital de referencia para diplomáticos y empresas"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://thediplomatinspain.com/aviso-legal-y-propiedad-intelectual/",
+      "own": true,
+      "text": "Login jueves, diciembre 24, 2026 No Result View All Result English Español subscribe Publicaciones Portada Noticias España Mundo El mundo en España Desayunos diplomáticos Diplomacia con historia Valija Diplomática Vida social Análisis Tribuna Tendencias Foros Embajadas Directorio de Embajadas Protocolo Legislación internacional Seguridad y Defensa XXX Cumbre Iberoamericana Tiempo libre Libros Citas culturales Música Cine Niños Espectáculos Teatro Club Diplomático Club VIP Portada Noticias España Mundo El mundo en España Desayunos diplomáticos Diplomacia con historia Valija Diplomática Vida social Análisis Tribuna Tendencias Foros Embajadas Directorio de Embajadas Protocolo Legislación internacional Seguridad y Defensa XXX Cumbre Iberoamericana Tiempo libre Libros Citas culturales Música Ci…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Feijóo cuenta con asistir ya como presidente del Gobierno al Consejo Europeo del 21 de enero, en el que se abordará el MFP"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "domain": "noticiasdealmeria.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-24",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Noticias de Almería como periódico digital con web oficial en este dominio, propietario identificado y actividad desde 2009. El aviso legal (E3) confirma la titularidad de Rafael M. Martos y un registro oficial de medios digitales de Andalucía con ISSN. No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Los titulares (E6) son de contenido convencional. La combinación de Wikidata como prueba externa y datos legales propios es suficiente para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiasdealmeria.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-01-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.noticiasdealmeria.com/",
+      "own": true,
+      "text": "título: Noticias de Almeria Noticias de Almería y provincia: actualidad, cultura y eventos locales |Diario digital; descripción: Noticias de Almería, periódico líder en la provincia de Almería, ofrece la información más actualizada de la provincia. Síguenos para estar informado de todas las novedades."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.noticiasdealmeria.com/condiciones_uso.asp",
+      "own": true,
+      "text": "📄 ISSN 1989-8630 ** Registro Oficial de Medios Digitales de Andalucía SUS91H6OZC PORTADA Agenda Hemeroteca Sucesos Economía Deportes Almería Provincia Andalucía Opinión Más Actualidad Capital Vícar El Ejido Vera Níjar Adra Dalías Huércal de Almería Albox Roquetas de Mar Autoridad Portuaria Universidad de Almería Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.noticiasdealmeria.com, en adelante la Web, cuya titularidad corresponde a Rafael M. Martos El acceso y utilización de la Web le atribuyen la condición de Usuario, lo cual implica la adhesión al presente en adelante Aviso Legal, en la versión publicada en el momento en que se acceda al mism…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q140995415",
+      "own": false,
+      "text": "Noticias de Almeria: periodico digital de Almeria, Andalucia, España dirigido por Rafael M Martos. Es: periódico. País: España. Desde: 2009. Web oficial: https://www.noticiasdealmeria.com (el dominio noticiasdealmeria.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasdealmeria.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Anticorrupción pide que Moreno vuelva a instruir el caso Plus Ultra"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,18 @@
+domain: infoautonomos.com
+name: 'Infoautónomos'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El sitio se presenta como asesoría/gestoría online, no como medio de comunicación.'
+  - 'Sin prueba externa que lo respalde como medio informativo verificable.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/infoautonomos.com' }
+  - { label: 'Página principal', url: 'https://www.infoautonomos.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.infoautonomos.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22infoautonomos.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

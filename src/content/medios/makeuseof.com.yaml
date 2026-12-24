@@ -1,0 +1,20 @@
+domain: makeuseof.com
+name: 'MakeUseOf'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'Valnet, Inc.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propiedad de Valnet, red de medios digitales conocida por operación SEO/agregadora.'
+  - 'Sin verificaciones externas que confirmen fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/makeuseof.com' }
+  - { label: 'Página principal', url: 'https://www.makeuseof.com/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Valnet' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q110454090' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22makeuseof.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

@@ -1,0 +1,15 @@
+domain: proceso.hn
+name: 'Proceso (proceso.hn)'
+status: revisar
+kind: digital
+country: HN
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin pruebas externas suficientes (ni Wikipedia, ni verificadores, ni propietario identificado); la web no es accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/proceso.hn' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22proceso.hn%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo

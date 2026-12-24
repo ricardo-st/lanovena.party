@@ -1,0 +1,19 @@
+domain: blockonomi.com
+name: 'Blockonomi'
+status: revisar
+kind: digital
+country: GB
+language: en
+owner: 'Kooc Media Ltd'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario declarado por el propio medio pero sin confirmación externa (ni Wikipedia, ni Wikidata, ni verificadores).'
+  - 'Perfil editorial con señales de agregación SEO cripto (secciones de memes, casino, precios, AI Analysis), lo que resta credibilidad periodística.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/blockonomi.com' }
+  - { label: 'Página principal', url: 'https://blockonomi.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://blockonomi.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22blockonomi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-24
+vettedBy: modelo
