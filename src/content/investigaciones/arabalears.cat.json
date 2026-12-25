@@ -1,0 +1,39 @@
+{
+  "domain": "arabalears.cat",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Ara Balears se presenta como diario en catalán de les Illes Balears (E1, E2), con sección de opinión y titulares periodísticos coherentes. Es la edición balear del grupo Ara Media, vinculado al periódico ARA de Barcelona, aunque ninguna prueba externa (Wikipedia, Wikidata) lo confirma directamente aquí. Las verificaciones disponibles (E3) son titulares propios que mencionan la palabra 'falso' en contexto de declaraciones, no señalamientos de verificadores externos contra el medio. No hay pruebas externas sólidas que respalden su fiabilidad editorial más allá de su propia declaración. Sin Wikipedia ni Wikidata que corroboren, no puedo aprobarlo; queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.arabalears.cat/",
+      "own": true,
+      "text": "título: Ara Balears - El diari en català de les Illes Balears, amb tota l'actualitat i notícies"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.arabalears.cat/societat/petita-empresa-mapa-lloguer-turistic-legal-mallorca-consell-necessita-combatre-l-oferta-il-legal_1_5952387.html",
+      "own": true,
+      "text": "Portada Última hora Descobreix Edició paper 19/12/2026 Seccions Política Societat Educació Economia Opinió Cultura Internacional Vídeo Illes Balears Mallorca Menorca Eivissa Formentera Especials Història Cuina Excursions Diumenge Llegim Criatures Emprenem Serveis Hemeroteca Newsletters Mots encreuats Revistes digitals La Veu del Lector Bústia d'investigació Edició Idioma Cat Cast Eng De Societat Allotjament Exclusiu subscriptors Una petita empresa fa el mapa del lloguer turístic legal de Mallorca que el Consell necessita per combatre l’oferta il·legal La investigació de Ramon Pons Miralles revela que dos de cada tres habitatges turístics són a menys de cinc quilòmetres de la mar, una franja que concentra prop de 68.000 places 7 min Tot i les evidències, les administracions asseguren que no…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22arabalears.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Raquel Guasch: \"Decir que los inmigrantes nos invaden es falso\" - Ara Balears (Ara Balears) | Pere Joan Pons reivindica el diálogo con posiciones “opuestas” al asumir la Delegación del gobierno español - Ara Balears (Ara Balears) | La invención sexual que Vox rescató para desacreditar a Samantha Hudson - Ara Balears (Ara Balears) | Según la documentación del DORA III, las Baleares pidieron la ampliación de los aeropuertos - Ara Balears (Ara Balears) | Andrés Bernstein: “No tenemos suficiente información para decir que la convocatoria de Blocus sea una operación de falsa bandera” - Ara Balears (Ara Balears)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE publica la extensión del transporte gratuito en las Islas para el 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cat/domain/arabalears.cat\": remote error: tls: handshake failure"
+  ]
+}

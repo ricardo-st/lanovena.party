@@ -1,0 +1,46 @@
+{
+  "domain": "elheraldo.co",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que El Heraldo es un diario/periódico regional colombiano fundado en 1933, con web oficial en el dominio elheraldo.co. La página del propio medio (E2) identifica a EL HERALDO S.A. como empresa editora. Los verificadores no arrojan resultados negativos (E4), aunque la ausencia de resultados tampoco prueba fiabilidad. Al tratarse de un periódico reconocido por Wikidata con propietario identificado y sin señalamientos de verificadores, procede aprobarlo. Se asigna orientación céntrica al ser un diario regional generalista colombiano.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elheraldo.co:443/",
+      "own": true,
+      "text": "título: ELHERALDO.CO; og:site_name: ELHERALDO.CO; descripción: Noticias: Barranquilla, la región Caribe, Colombia y el mundo: Últimas noticias en deportes, junior, fútbol, economía, política y tecnología. Manténgase informado en ELHERALDO.CO"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elheraldo.co:443/legales/",
+      "own": true,
+      "text": "| Inicio Locales Deportes Judicial Opinión Sociedad País Región Economía Otros servicios Contenidos en alianza Clasificados Opens in new window Obituarios Partner inmobiliaria Opens in new window Precio del Dólar hoy $3.387 Ayer $3.451 Multimedia EL EDITORIAL escúchalo en: Opens in new window Fotos Videos Infografías Podcast Síguenos en redes Suscríbete a El Heraldo Otras secciones Rincón Juniorista Política Mundo Wasapea Cultura Entretenimiento Horóscopo Gastronomía Salud Turismo Ciencia Sociales Tecnología Términos y condiciones - Contáctenos Lo Último Familias que perdieron sus hogares durante el frente frío en Córdoba recibieron casas nuevas 11:35 PM Más de 1.000 policías velarán por la seguridad de los monterianos durante esta Navidad 9:49 PM Familias que perdieron sus hogares durante…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3049972",
+      "own": false,
+      "text": "El Heraldo: editorial periodística colombiana. Es: diario, periódico regional. País: Colombia. Desde: 1933. Web oficial: https://www.elheraldo.co (el dominio elheraldo.co)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elheraldo.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Audiencia contra Yahir Acuña y miembros de su gabinete se reanudan el 30 de diciembre"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

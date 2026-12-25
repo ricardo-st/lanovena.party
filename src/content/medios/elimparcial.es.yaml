@@ -5,13 +5,13 @@ kind: diario
 country: ES
 language: es
 orientation: der
-admiralty: B
+admiralty: C
 reasons:
-  - 'Se identifica como diario liberal con redacción y dirección visibles.'
-  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad.'
+  - 'Redacción identificada con nombres propios (editor, presidente, director) según el propio medio.'
+  - 'Sin pruebas externas (RDAP no disponible, sin resultados en verificadores, sin Wikipedia/Wikidata).'
 evidence:
   - { label: 'Página principal', url: 'https://www.elimparcial.es/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.elimparcial.es/condiciones_uso.asp' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elimparcial.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-16
+vettedAt: 2026-12-25
 vettedBy: modelo

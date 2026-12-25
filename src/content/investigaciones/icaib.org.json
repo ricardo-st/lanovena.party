@@ -1,0 +1,51 @@
+{
+  "domain": "icaib.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "E4 confirma en Wikidata que ICAIB es una organización (Colegio Profesional) con web oficial en este dominio, lo que respalda E2 y E3. Como colegio profesional, actúa como organizador e fuente primaria sobre sus propias noticias y servicios. No hay señales negativas en verificadores (E5). El contenido no es periodístico sino institucional gremial. Cumple los criterios de aprobación como organizador.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/icaib.org",
+      "own": false,
+      "text": "Dominio registrado el 2000-05-05."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.icaib.org/",
+      "own": true,
+      "text": "título: ICAIB – Ilustre Colegio Abogados de las Illes Balears; og:site_name: ICAIB; descripción: Ilustre Colegio de Abogados de las Illes Balears Accesos y servicios para los colegiados, y atención a la ciudadanía en toda la comunidad. Área privada del colegiadoPedir cita previa justicia gratuita Accesos"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.icaib.org/nota-legal/",
+      "own": true,
+      "text": "Saltar al contenido Enlaces de interés IMIB Prevención de Blanqueo Probono Revista Jurídica de les Illes Balears GDPR Política de cookies Política de privacidad Nota legal Portal de privacidad Compliance Compliance Boletines Formularios de subscrición © 2026 ICAIB. Todos los derechos reservados. Instagram X Flickr Facebook LinkedIn Page load link Ir a Arriba"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q119964948",
+      "own": false,
+      "text": "Ilustre Colegio Abogados de las Illes Balears. Es: organización. País: España. Web oficial: https://www.icaib.org/ca/ (el dominio icaib.org)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22icaib.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Del 12 al 18 de diciembre 2026 – ICAIB"
+    }
+  ],
+  "failures": []
+}

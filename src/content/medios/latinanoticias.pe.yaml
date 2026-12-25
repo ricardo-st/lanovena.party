@@ -1,0 +1,17 @@
+domain: latinanoticias.pe
+name: 'Latina Noticias'
+status: aprobado
+kind: television
+country: PE
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como canal de televisión de noticias peruano con web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores de desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://latinanoticias.pe/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q140966575' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22latinanoticias.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

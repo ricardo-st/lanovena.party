@@ -1,0 +1,21 @@
+domain: telemundopr.com
+name: 'Telemundo Puerto Rico'
+status: aprobado
+kind: television
+country: PR
+language: es
+owner: 'NBCUniversal (Comcast)'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican el dominio como la web oficial de Telemundo Puerto Rico (WKAQ-TV), cadena de televisión propiedad de NBCUniversal.'
+  - 'El propio sitio referencia WKAQ Public Inspection File y copyright de NBCUniversal Media, LLC, consistente con la información externa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/telemundopr.com' }
+  - { label: 'Página principal', url: 'https://www.telemundopr.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.telemundopr.com/noticias/telenoticias/quienes-somos-conoce-a-telemundo-puerto-rico-sobre-nosotros/2777717/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Telemundo_(Puerto_Rico)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q21003690' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22telemundopr.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

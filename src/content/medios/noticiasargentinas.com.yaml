@@ -1,0 +1,18 @@
+domain: noticiasargentinas.com
+name: 'Noticias Argentinas'
+status: aprobado
+kind: agencia
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como agencia privada de noticias argentina con web oficial en este dominio.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noticiasargentinas.com' }
+  - { label: 'Página principal', url: 'https://noticiasargentinas.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16612423' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticiasargentinas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

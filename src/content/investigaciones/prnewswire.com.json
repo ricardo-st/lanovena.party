@@ -1,0 +1,51 @@
+{
+  "domain": "prnewswire.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "E4 confirma en Wikidata que PR Newswire es una distribuidora de comunicados de prensa estadounidense, fundada en 1954, con web oficial en este dominio. E2 y E3 muestran que se trata de una plataforma de distribución de notas de prensa, no de un medio editorial propio: publica contenido generado por terceros. No hay prueba externa sobre el propietario actual (Cision/CEI), solo lo que dice la propia web. Al ser un agregador/distribuidor de comunicados de empresas, su fiabilidad como fuente informativa depende del emisor original del comunicado, no de PR Newswire. Sin verificadores externos (E5) y sin información independiente sobre propiedad, se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/prnewswire.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-05-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.prnewswire.com/",
+      "own": true,
+      "text": "título: PR Newswire: press release distribution, targeting, monitoring and marketing | PR Newswire; descripción: PR Newswire’s news distribution, targeting, monitoring and marketing solutions help you connect and engage with target audiences across the globe."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.prnewswire.com/about-pr-newswire/",
+      "own": true,
+      "text": "Accessibility Statement Skip Navigation When typing in this field, a list of search results will appear and be automatically updated as you type. Searching for your content... No results found. Please change your search terms and try again. News Releases view all News in Focus Browse News Releases All News Releases All Public Company English-only News Releases Overview Multimedia Gallery All Multimedia All Photos All Videos Multimedia Gallery Overview Trending Topics All Trending Topics Business \u0026 Money Auto \u0026 Transportation Aerospace, Defense Air Freight Airlines \u0026 Aviation Automotive Maritime \u0026 Shipbuilding Railroads and Intermodal Transportation Supply Chain/Logistics Transportation, Trucking \u0026 Railroad Travel Trucking and Road Transportation Auto \u0026 Transportation Overview View All Auto…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q376399",
+      "own": false,
+      "text": "PR Newswire: distribuidora de comunicados de prensa estadounidense. Es: negocio, recurso de información. País: Estados Unidos. Desde: 1954. Web oficial: https://www.prnewswire.com/ (el dominio prnewswire.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22prnewswire.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Actively AI releases ACT-1, the first specialized model for sales and customer-facing work that outperforms frontier models"
+    }
+  ],
+  "failures": []
+}

@@ -1,9 +1,9 @@
 {
   "domain": "miracorredor.tv",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "MiraCorredor se presenta como un diario digital local del Corredor del Henares (E2, E3), con secciones editoriales definidas y redacción propia identificada en los artículos (E3). Sin embargo, no hay prueba externa que confirme su condición de medio: falta una entrada en Wikipedia o Wikidata. Los verificadores no arrojan resultados (E4), lo cual no aporta información positiva ni negativa. El dominio está registrado desde 2014 (E1), pero una fecha de registro antigua por sí sola no aprueba la fiabilidad. La ausencia de propietario identificado externamente y la falta de validación por fuentes externas impiden aprobarlo.",
+  "reasoning": "E2 y E3 muestran que MiraCorredor es un medio digital local centrado en la zona del Corredor del Henares (Alcalá, Torrejón, Coslada…), con secciones editoriales definidas y redacción propia identificada. Sin embargo, no se dispone de ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su condición de medio ni su fiabilidad; E4 confirma que los verificadores no lo cubren, pero una ausencia de resultados no avala la fuente. El propietario no consta en las pruebas disponibles. Al faltar pruebas externas independientes, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.miracorredor.tv/alcala-de-henares/tres-detenidos-alcala-henares-venta-ilegal-medicamentos-drogas-traves-aplicaciones/20261218130235107689.html",
       "own": true,
-      "text": "24 dic 2026 ÚLTIMAS NOTICIAS Lotería de Navidad 2026: resultados El Gordo esquiva Madrid David Bisbal en Alcalá Planes de Navidad Facebook X Instagram TikTok Telegram Whatsapp Google Discover RSS Alcalá de Henares Alcalá de Henares Torrejón de Ardoz Coslada San Fernando de Henares Guadalajara Madrid Buscar Secciones Portada ÚLTIMAS NOTICIAS Alcalá de Henares Torrejón de Ardoz Coslada San Fernando de Henares Guadalajara Alovera Azuqueca de Henares Cabanillas del Campo Madrid Arganda del Rey Rivas Vaciamadrid Mejorada del Campo Paracuellos de Jarama Velilla de San Antonio Villalbilla Meco Loeches Algete Torres de la Alameda Daganzo de Arriba Ajalvir Camarma de Esteruelas Campo Real Nuevo Baztán Morata de Tajuña SUCESOS TRANSPORTE PLANES SOCIEDAD SALUD VIVIENDA EMPRESAS DEPORTES ¿Qué es MiraC…"
+      "text": "25 dic 2026 ÚLTIMAS NOTICIAS Transporte en Nochebuena y Navidad Lotería de Navidad 2026: resultados El Gordo esquiva Madrid Planes de Navidad Facebook X Instagram TikTok Telegram Whatsapp Google Discover RSS Alcalá de Henares Alcalá de Henares Torrejón de Ardoz Coslada San Fernando de Henares Guadalajara Madrid Buscar Secciones Portada ÚLTIMAS NOTICIAS Alcalá de Henares Torrejón de Ardoz Coslada San Fernando de Henares Guadalajara Alovera Azuqueca de Henares Cabanillas del Campo Madrid Arganda del Rey Rivas Vaciamadrid Mejorada del Campo Paracuellos de Jarama Velilla de San Antonio Villalbilla Meco Loeches Algete Torres de la Alameda Daganzo de Arriba Ajalvir Camarma de Esteruelas Campo Real Nuevo Baztán Morata de Tajuña SUCESOS TRANSPORTE PLANES SOCIEDAD SALUD VIVIENDA EMPRESAS DEPORTES ¿…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La Comunidad de Madrid aprueba 8,4 millones para las 295 viviendas del Plan Vive en Loeches"
+      "text": "Ayuso lanza una plataforma con inteligencia artificial para preparar la Selectividad ante la huelga de profesores"
     }
   ],
   "failures": []

@@ -1,0 +1,19 @@
+domain: elnorte.com
+name: 'El Norte'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Grupo Reforma'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico mexicano propiedad de Grupo Reforma con web oficial en este dominio.'
+  - 'Dominio registrado desde 1996 y actividad editorial documentada desde 1938.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elnorte.com' }
+  - { label: 'Página principal', url: 'https://www.elnorte.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5351698' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elnorte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

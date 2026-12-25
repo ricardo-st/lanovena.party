@@ -1,0 +1,18 @@
+domain: mats-sanidad.com
+name: 'mats-sanidad.com'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin entrada en Wikipedia/Wikidata como medio; parece un blog de nicho sobre sanidad pública.'
+  - 'Sin propietario ni redacción identificados; sin página legal accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mats-sanidad.com' }
+  - { label: 'Página principal', url: 'https://mats-sanidad.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Portada' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mats-sanidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

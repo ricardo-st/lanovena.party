@@ -5,14 +5,14 @@ kind: digital
 country: ES
 language: es
 orientation: n/a
-admiralty: D
+admiralty: C
 reasons:
-  - 'Medio local con secciones y redacción identificadas por el propio medio, pero sin confirmación externa.'
-  - 'Sin resultados en verificadores; no se puede confirmar fiabilidad externa.'
+  - 'Medio digital local con secciones y redacción identificadas por el propio medio.'
+  - 'Sin verificación externa: no hay entradas en Wikipedia, Wikidata ni verificadores.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/miracorredor.tv' }
   - { label: 'Página principal', url: 'https://www.miracorredor.tv/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.miracorredor.tv/alcala-de-henares/tres-detenidos-alcala-henares-venta-ilegal-medicamentos-drogas-traves-aplicaciones/20261218130235107689.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22miracorredor.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-24
+vettedAt: 2026-12-25
 vettedBy: modelo

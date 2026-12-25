@@ -1,0 +1,40 @@
+{
+  "domain": "larevista.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E2) confirma que La Revista Peninsular es un semanario de información y análisis político fundado en 1988 en Mérida, Yucatán, con propietario identificado (Eduardo R. Menendez Rodríguez). La propia cabecera (E1) describe el medio como semanario con 4 décadas de trayectoria, coincidiendo con la entrada de Wikipedia. No hay resultados negativos en verificadores (E3), aunque su ausencia tampoco aporta confirmación positiva. Al tratarse de un periódico/semanario descrito en Wikipedia con web oficial en este dominio y sin señalamientos de verificadores, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://larevista.com.mx/",
+      "own": true,
+      "text": "título: La Revista Peninsular: noticias de Yucatán, Campeche y Quintana Roo; og:site_name: La Revista Peninsular; descripción: La Revista Peninsular: semanario de información y análisis político de la Península de Yucatán desde hace 4 décadas. Noticias de Yucatán, Campeche y Quintana Roo — política, deportes, espectáculos y cultura."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Revista_Peninsular",
+      "own": false,
+      "text": "La Revista Peninsular. La Revista Peninsular es un semanario de información y análisis político editado en 1988 por su fundador, Eduardo R. Menendez Rodríguez, en la ciudad de Mérida, Yucatán, México. Hoy su director general es Rodrigo Menéndez Cámara."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22larevista.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Samuel García acumula dos reveses judiciales: reabren cinco carpetas y anulan suspensión de cuentas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

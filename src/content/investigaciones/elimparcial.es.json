@@ -1,9 +1,9 @@
 {
   "domain": "elimparcial.es",
   "status": "revisar",
-  "vettedAt": "2026-12-16",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "El propio medio se identifica como «diario liberal e independiente» (E1), con presidente Luis María Anson y editor José Varela Ortega (E2), lo que indica una cabecera consolidada con redacción visible. Los titulares analizados (E4) corresponden a contenido periodístico convencional sobre instituciones españolas. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de diario ni descarte problemas graves de fiabilidad. La ausencia de resultados en verificadores (E3) no es concluyente. Dado que la regla exige al menos una prueba externa para aprobar, el veredicto es «revisar».",
+  "reasoning": "El propio medio se identifica como «diario liberal e independiente» (E1) y su aviso legal muestra una redacción encabezada por José Varela Ortega como editor, Luis María Anson como presidente y Joaquín Vila como director (E2), lo que indica una estructura editorial real. Sin embargo, no se ha podido confirmar la titularidad de la empresa editora (el aviso legal deja el hueco sin completar). No hay pruebas externas: RDAP no disponible, sin resultados en verificadores (E3), y no se aporta Wikipedia ni Wikidata. La regla exige al menos una prueba externa para aprobar; con dudas, corresponde «revisar». La orientación derechista es coherente con la autodescripción liberal (E1) pero no contrastada externamente.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "En su despedida a Sánchez, el TC admite todos los recursos a las leyes aprobadas por las CCAA del PP - El Imparcial | La Fiscalía Europea contra el Fraude pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé - El Imparcial"
+      "text": "Adelante Andalucía se une a Bildu, Junts, ERC y BNG y no asistirá a las consultas para la investidura de Feijóo - El Imparcial"
     }
   ],
   "failures": [

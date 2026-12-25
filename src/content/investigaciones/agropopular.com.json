@@ -1,9 +1,9 @@
 {
   "domain": "agropopular.com",
   "status": "revisar",
-  "vettedAt": "2026-12-12",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "E2 indica que Agropopular es un programa de radio emitido en COPE, una cadena conocida y verificable. E3 muestra una web con secciones editoriales organizadas y contenido propio (historia, crónicas, consultorías). Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata) que confirme la identidad del medio, y los verificadores (E4) no arrojaron resultados ni positivos ni negativos. El propietario exacto no consta en las pruebas; solo se menciona al presentador César Lumbreras. La asociación con COPE es un indicio sólido pero proviene del propio medio (E2), lo cual no basta para aprobar según las reglas. Al faltar prueba externa confirmatoria, el veredicto prudente es revisar.",
+  "reasoning": "El medio se identifica como programa de radio emitido en COPE (E2, E3), lo que sugiere una conexión con la Cadena COPE, pero no hay prueba externa (Wikipedia, Wikidata) que confirme esta relación ni que describan a agropopular.com como un medio independiente. La página es principalmente el portal web del programa de César Lumbreras, con contenido especializado en mundo rural y agrario (E3). No hay resultados en verificadores (E4), lo cual no aporta información positiva ni negativa. Sin prueba externa que respalde la identidad editorial ni la vinculación con COPE, no se puede aprobar.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.agropopular.com/aviso-legal/",
       "own": true,
-      "text": "Facebook Instagram X Inicio Secciones A la Salud por la Alimentación Crónica de Bruselas Comentario de Mercados Consultorio PAC Consultorio Jurídico Despoblación Fotografías Oyentes Los Viajes de Agropopular Historia Previsión del Tiempo Noticias Agricultura Consumo/Alimentación Desarrollo rural Ganadería Política Agraria Común · PAC Insumos Internacional Maquinaria Medio Ambiente/Agua Normativa Opinión Resumen de Prensa Sanidad Animal/Vegetal Unión Europea Otros Agropopular La historia de AGROPOPULAR Videos Audios Audios Agropopular Entrevista Destacada Contacto Web Ligera Buscar 4.7 C Madrid sábado, 12 diciembre , 2026 Facebook Instagram X Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Aviso Legal Recuperar contra…"
+      "text": "Facebook Instagram X Inicio Secciones A la Salud por la Alimentación Crónica de Bruselas Comentario de Mercados Consultorio PAC Consultorio Jurídico Despoblación Fotografías Oyentes Los Viajes de Agropopular Historia Previsión del Tiempo Noticias Agricultura Consumo/Alimentación Desarrollo rural Ganadería Política Agraria Común · PAC Insumos Internacional Maquinaria Medio Ambiente/Agua Normativa Opinión Resumen de Prensa Sanidad Animal/Vegetal Unión Europea Otros Agropopular La historia de AGROPOPULAR Videos Audios Audios Agropopular Entrevista Destacada Contacto Web Ligera Buscar 5.2 C Madrid viernes, 25 diciembre , 2026 Facebook Instagram X Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Aviso Legal Recuperar contr…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La nueva planificación de las cuencas hidrográficas y el aplazamientode la Cumbre Europea guiarán la próxima emisión de AGROPOPULAR"
+      "text": "El futuro presupuesto europeo y el encarecimiento de la cesta navideña"
     }
   ],
   "failures": []

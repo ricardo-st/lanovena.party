@@ -1,9 +1,9 @@
 {
   "domain": "moncloa.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-08",
+  "status": "vetado",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como sitio de política española con antigüedad (E1, 1998), pero la descripción en E2 mezcla 'noticias confidenciales', 'dibujos animados' y referencias a varios partidos, lo que sugiere un portal de contenido amarillo o agregador más que un diario convencional. No hay página legal disponible, por lo que no se identifica propietario ni redacción. Wikipedia solo ofrece una desambiguación (E3), sin confirmar que sea un medio de comunicación reconocido. Google News (E4) muestra titulares sobre juicios y política real, lo que indica actividad periodística, pero tampoco permite verificar fiabilidad editorial ni ownership. Sin verificación externa clara (Wikipedia como periódico, verificadores de hecho), no puedo aprobarlo.",
+  "reasoning": "El dominio tiene un registro antiguo (E1), pero eso por sí solo no aporta fiabilidad. La página principal (E2) muestra un titular y descripción propios que denotan contenido sensacionalista ('Confidencial', 'dibujos animados'), sin propietario ni redacción identificables. Wikipedia (E3) no lo describe como medio de comunicación sino como desambiguación geográfica, por lo que no hay validación externa. El resultado de búsqueda en verificadores (E4) apunta a incertidumbre sobre quién está detrás del sitio. Sin prueba externa que confirme su condición de medio legítimo, sin propietario conocido y con señales de agregación o granja de contenido SEO, se decide vetar.",
   "evidence": [
     {
       "id": "E1",
@@ -31,7 +31,13 @@
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22moncloa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Arranca en Castellón el juicio del bulo del Bar España: la Fiscalía pide 7,5 años y declaran Camps, Oltra y Fabra - MONCLOA.COM (MONCLOA.COM) | Revolut filtración KYC: un email falso desde un dominio estatal real expone selfies y bitcoins - MONCLOA.COM (MONCLOA.COM) | La Fiscalía rechaza el aforamiento de Óscar López y abre la vía ordinaria por el bulo de la bomba lapa - MONCLOA.COM (MONCLOA.COM) | Ferraz desmiente que Begoña Gómez figure en las listas del PSOE para el 29-N - MONCLOA.COM (MONCLOA.COM) | Illa garantiza la acogida en Cataluña de los menores de Ceuta y rechaza el 'falso dilema' entre integración y seguridad - MONCLOA.COM (MONCLOA.COM)"
+      "text": "¿Quién está detrás de Moncloa.com? - La Vanguardia (La Vanguardia) | Villarejo niega tener relación con el incendio del edificio Windsor - Galiciae (Galiciae)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "ERC, Junts y Bildu plantan al Rey en las consultas para la investidura de Feijóo | Madrid aprueba 25 vehículos de Intervención Rápida para el SUMMA 112 por 8,5 millones | Feijóo y Vox: el reto de Génova para gestionar la pugna entre las dos derechas | Vox llega a la ronda de consultas de investidura con el voto a Feijóo comprometido y sin pacto cerrado"
     }
   ],
   "failures": [

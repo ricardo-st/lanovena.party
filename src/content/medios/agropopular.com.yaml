@@ -5,14 +5,14 @@ kind: radio
 country: ES
 language: es
 orientation: n/a
-admiralty: B
+admiralty: C
 reasons:
-  - 'Se identifica como programa de radio de COPE con web editorial propia, pero sin prueba externa que lo confirme.'
-  - 'Sin resultados en verificadores; esto no avala fiabilidad.'
+  - 'Se presenta como programa de radio de COPE, pero sin prueba externa que confirme la vinculación.'
+  - 'Sin resultados en verificadores ni fuentes externas de referencia.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/agropopular.com' }
   - { label: 'Página principal', url: 'https://www.agropopular.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.agropopular.com/aviso-legal/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agropopular.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-12
+vettedAt: 2026-12-25
 vettedBy: modelo

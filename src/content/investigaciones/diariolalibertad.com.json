@@ -1,9 +1,9 @@
 {
   "domain": "diariolalibertad.com",
   "status": "revisar",
-  "vettedAt": "2026-12-23",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como un diario digital colombiano con sede en Barranquilla (E2, E3), con secciones de crónica judicial, política y economía. Sin embargo, no se ha identificado propietario ni empresa editora en ninguna prueba externa. No hay evidencia de Wikipedia, Wikidata ni verificadores que avalen su fiabilidad (E4 muestra sin resultados). El registro del dominio es de 2018 (E1), pero por sí solo no aporta credibilidad. Al faltar pruebas externas que confirmen identidad editorial y falta de verificaciones positivas, la decisión es 'revisar'.",
+  "reasoning": "El dominio diariolalibertad.com se registró en 2018 (E1) y su página principal se identifica como 'Diario La Libertad' con el lema 'Con La Fuerza De La Verdad' (E2), pero no hay ninguna prueba externa que respalde su fiabilidad: no aparece en Wikipedia ni en Wikidata, y los verificadores no tienen resultados sobre él (E3). No se pudo acceder a la página legal, por lo que se desconoce propietario ni equipo editorial. Los titulares analizados (E4) cubren noticias de fiscalía colombiana, lo que sugiere actividad periodística real, pero sin verificación independiente no puede aprobarse. Al faltar pruebas externas y datos del propietario, corresponde marcarlo para revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -21,24 +21,19 @@
     },
     {
       "id": "E3",
-      "label": "Aviso legal / quiénes somos",
-      "url": "https://diariolalibertad.com/2026/12/22/campesino-murio-tras-ser-arrollado-por-un-vehiculo-en-carreteras-de-sucre/",
-      "own": true,
-      "text": "Facebook Instagram Twitter Inicio Crónica Judicial Nacional Atlantico Magdalena Política Económica Cadena Radial Buscar 27.9 C Barranquilla martes, diciembre 22, 2026 Edictos y Clasificados Cadena radial Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Diario La Libertad. Inicio Crónica Judicial Nacional Atlantico Magdalena Política Económica Cadena Radial Inicio Crónica Judicial Campesino murió tras ser arrollado por un vehículo en carreteras de Sucre Facebook Twitter WhatsApp La víctima era conocida como ‘Caramelo’ y sería oriunda del corregimiento de Sincelejito. El accidente ocurrió en ju…"
-    },
-    {
-      "id": "E4",
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22diariolalibertad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
     },
     {
-      "id": "E5",
+      "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Alfredo Varela y Mauricio Villafañez figuran entre los nombres con mayor preferencia en sondeo para la Gobernación del Atlántico"
+      "text": "Fiscalía imputa a cinco integrantes de la campaña de Iván Cepeda por presunto fraude con gastos de publicidad por $609 millones | Fiscalía pide cárcel para el alcalde de Sincelejo, Yahir Acuña, por presunta corrupción; audiencia clave continúa este jueves"
     }
   ],
-  "failures": []
+  "failures": [
+    "legal page: no link found"
+  ]
 }

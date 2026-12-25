@@ -1,0 +1,38 @@
+{
+  "domain": "hoymadrid.app",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 y E3 describen una plataforma de agenda de ocio y cultura en Madrid donde cualquier usuario puede publicar planes y negocios pueden anunciarse. No hay propietario ni redacción identificados en ninguna prueba externa (solo el propio medio se describe a sí mismo). La prueba E4 confirma que no aparece en verificadores, lo cual no aporta fiabilidad positiva. Sin prueba externa como Wikipedia o Wikidata que lo respalde como medio con criterio editorial, y por su naturaleza de agregador/agenda colaborativa sin redacción identificable, corresponde marcarlo como \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hoymadrid.app",
+      "own": false,
+      "text": "Dominio registrado el 2019-11-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.hoymadrid.app/",
+      "own": true,
+      "text": "título: Hoy Madrid - Agenda de ocio y cultura en Madrid; og:site_name: Hoy Madrid; descripción: Descubre los mejores eventos, conciertos, exposiciones y actividades culturales en Madrid. ¡Tu guía definitiva para el ocio y la cultura!"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.hoymadrid.app/contacto/",
+      "own": true,
+      "text": "Asistente Buscar Menú Contacta con Hoy Madrid ¿Tienes alguna pregunta o sugerencia? Escríbenos y te respondemos lo antes posible. Gestionar cookies Gestionar notificaciones ¿Tienes una duda? Cómo encontrar planes, cómo funcionan el asistente, tu cuenta y Planazos de la semana, cómo anunciarte... Puede que la respuesta ya esté en las preguntas frecuentes. Ver las preguntas frecuentes ¿Hay un dato mal en un plan? Corrígelo desde el propio plan: en su ficha, debajo de la descripción, pulsa «Enviar una corrección». Así nos llega con el plan delante y lo arreglamos antes. Buscar el plan ¿Tienes un plan? No hace falta que nos escribas: publícalo gratis en un par de minutos. Y si ya está en la agenda, destácalo para que salga en las primeras posiciones los días que elijas. Publicar gratis Destaca…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hoymadrid.app%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

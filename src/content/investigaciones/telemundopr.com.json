@@ -1,0 +1,58 @@
+{
+  "domain": "telemundopr.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) confirma que Telemundo Puerto Rico (WKAQ-TV) es una estación de televisión abierta puertorriqueña, propiedad de NBCUniversal dentro de la división de estaciones de Telemundo. Wikidata (E5) corrobora la propiedad de NBCUniversal y señala telemundopr.com como web oficial. El aviso legal del propio medio (E3) menciona Copyright © NBCUniversal Media, LLC y referencias a WKAQ Public Inspection File, lo cual es coherente con una estación de televisión licenciada por la FCC. No hay resultados negativos en verificadores (E6). La evidencia externa de Wikipedia y Wikidata es suficiente para aprobar el medio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/telemundopr.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-08-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.telemundopr.com/",
+      "own": true,
+      "text": "título: Telemundo Puerto Rico—Noticias Locales y Reportes del Tiempo; og:site_name: Telemundo Puerto Rico; descripción: Entérate de las últimas noticias locales de Puerto Rico."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.telemundopr.com/noticias/telenoticias/quienes-somos-conoce-a-telemundo-puerto-rico-sobre-nosotros/2777717/",
+      "own": true,
+      "text": "Saltar al contenido En Vivo Telenoticias Puerto Rico Lo más popular Telemundo Mira aquí nuestra programación en vivo Perú Tragedia en Perú: alud de lodo y rocas deja más de 60 muertos Cuba Trump decidirá \"en las próximas semanas\" si es necesaria una intervención militar en Cuba Papa León XIV León XIV, en la misa de gallo: \"Que la paz de la Navidad se difunda hoy en todo el mundo\" Patillas Identifican a hombre asesinado a tiros en Patillas Facebook Instagram Youtube TELENOTICIAS EL TIEMPO ESTADOS UNIDOS CELEBRIDADES MÚSICA RAYOS X MUNDO DEPORTES Nuestros estándares de noticias Conoce a Telemundo Puerto Rico Términos de Servicio WKAQ Public Inspection File Accesibilidad Empleos Aplicaciones de la FCC Política de Privacidad Your Privacy Choices Aviso de California Opciones de anuncios Envía t…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Telemundo_(Puerto_Rico)",
+      "own": false,
+      "text": "Telemundo (Puerto Rico). canal de televisión abierta puertorriqueño. Telemundo Puerto Rico, también conocido por su código de identificación WKAQ-TV, es una estación de televisión abierta puertorriqueña lanzado por primera vez el 28 de marzo de 1954. Es propiedad de Telemundo y se encuentra dentro de la división de estaciones de televisión propiedad de NBCUniversal (Comcast). Las oficinas del canal están ubicadas en la avenida Roosevelt en San Juan, mientras que su torre transmisora se encuentra en la reserva montañosa del Bosque Estatal de Carite."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q21003690",
+      "own": false,
+      "text": "Telemundo Internacional: canal de televisión por suscripción estadounidense. Es: cadena de televisión, canal de televisión. Propietario: NBCUniversal. País: Estados Unidos. Desde: 2000. Web oficial: http://www.telemundopr.com/ (el dominio telemundopr.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telemundopr.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encarcelan a imputado de agresión sexual e incesto en Patillas"
+    }
+  ],
+  "failures": []
+}

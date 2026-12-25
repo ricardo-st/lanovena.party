@@ -1,0 +1,44 @@
+{
+  "domain": "compactodiario.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en julio de 2023 (E1), lo cual es relativamente reciente. El propio medio se presenta como parte del 'Grupo Compacto' con una radio FM y un canal de TV (E2, E3), pero no se identifica propietario concreto ni redacción. Los artículos muestran firmas genéricas como 'c2331461', lo que sugiere producción anónima o automatizada. No hay resultados en verificadores (E4) ni referencias externas como Wikipedia o Wikidata que avalen su criterio editorial. La combinación de registro reciente, firma anónima y falta de validación externa impide aprobarlo; sin embargo, tampoco hay pruebas claras de granja de contenido o desinformación deliberada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/compactodiario.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2023-07-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://compactodiario.com.ar/",
+      "own": true,
+      "text": "título: Home - Compacto Diario; og:site_name: Compacto Diario - Grupo Compacto; descripción: Últimas entradas Maratón de Lavecchia y NBA: Lo Mejor de la Televisión Deportiva del Viernes River Plate Celebra la Navidad con un Mensaje Especial para sus Hinchas Gabriel Rolón y la Faltacidad: La Nueva Mirada sobre la Felicidad Descubre los 5 Clásicos Navideños Imperdibles en Streaming El Aumento de Entradas en el Fútbol Argentino: Un"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://compactodiario.com.ar/detencion-de-policia-bonaerense-por-comercio-ilegal-de-armas/",
+      "own": true,
+      "text": "Home Locales Espectáculos Policiales Deportes Economía Internacionales Política Salud Sociedad Mas info Turismo Grupo Compacto Compacto Diario Compacto TV Fm Compacto 97.7 Up Radio 89.7 Buscar 20.3 C Mar del Plata 25 diciembre 2026, 12:03 am Facebook Instagram Twitter WhatsApp Home Locales Espectáculos Policiales Deportes Economía Internacionales Política Salud Sociedad Mas info Turismo Grupo Compacto Compacto Diario Compacto TV Fm Compacto 97.7 Up Radio 89.7 Buscar Home Locales Espectáculos Policiales Deportes Economía Internacionales Política Salud Sociedad Mas info Turismo Grupo Compacto Compacto Diario Compacto TV Fm Compacto 97.7 Up Radio 89.7 Buscar Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña Forgot your password? Get help Recuperación de contrase…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22compactodiario.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Fiorentina y Real Madrid evalúan el futuro de Franco Mastantuono"
+    }
+  ],
+  "failures": []
+}

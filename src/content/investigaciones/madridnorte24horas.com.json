@@ -1,0 +1,39 @@
+{
+  "domain": "madridnorte24horas.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2012 (E1), pero no hay prueba externa que confirme su condición de medio: sin Wikipedia, sin Wikidata, sin verificadores (E3). La página principal se presenta como medio de radio y prensa/TV digital (E2), pero no consta propietario ni redacción identificable. No hay página legal accesible. Los titulares analizados son de contenido local menor (E4), lo cual no permite valorar criterio editorial. Sin verificación externa y sin datos de propiedad, no procede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madridnorte24horas.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-01-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.madridnorte24horas.com/",
+      "own": true,
+      "text": "título: Madrid Norte 24 horas | Noticias de actualidad del Norte de Madrid - Líderes en Radio y Prensa/Tv Digital ¡Siempre contigo!; og:site_name: Madrid Norte 24 horas; descripción: Madrid Norte 24 horas | Noticias de actualidad del Norte de Madrid - Líderes en Radio y Prensa/Tv Digital ¡Siempre contigo!"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridnorte24horas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Un iglú en plena Sierra de Madrid: la experiencia teatral para familias que llega a Becerril"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

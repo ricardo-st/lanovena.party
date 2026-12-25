@@ -1,0 +1,39 @@
+{
+  "domain": "elineanoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es muy reciente (febrero 2024, E1) y no se ha encontrado página legal ni información de propietario. No hay resultados en verificadores (E3), pero la ausencia de verificaciones no avala la fiabilidad. El titular analizado (E4) sobre una obra de teatro sugiere contenido de nicho sin criterio editorial claro. Sin prueba externa que confirme identidad, redacción ni propiedad, y con perfil de blog o sitio de bajo esfuerzo, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elineanoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2024-02-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elineanoticias.com/",
+      "own": true,
+      "text": "título: Home - EnLineaNoticias; og:site_name: EnLineaNoticias; descripción: EnLineaNoticias - Bien Informado - Mejor Conectado"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elineanoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dioses confinados cobran vida en Teatro María Guerrero"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "que.madrid",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha encontrado ninguna prueba externa (Wikipedia, Wikidata) que identifique este medio. La página principal (E2) no ofrece información de propietario ni redacción. No hay página legal accesible. E3 muestra verificaciones de otros medios sobre temas relacionados con Madrid, pero no parece haber verificaciones específicas contra Que Madrid. Sin embargo, la ausencia de pruebas externas verificables, combined with the lack of ownership information and no legal page, impide aprobarlo. Los titulares (E4) parecen ser de contenido cultural/local, lo cual es coherente con un blog o web local sin criterio editorial claro. Sin pruebas suficientes para determinar fiabilidad ni identidad editorial, se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/que.madrid",
+      "own": false,
+      "text": "Dominio registrado el 2019-12-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.que.madrid/",
+      "own": true,
+      "text": "título: Home - Que Madrid; og:site_name: Que Madrid"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22que.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Madrid no es la única comunidad que no tiene un piso para el presidente pese a lo que dice Ester Muñoz - Newtral (Newtral) | Cruce de tuits entre Ayuso y García por las ayudas de la Ley ELA: «Pretenden que los pacientes paguen el 40% - Gaceta Médica (Gaceta Médica) | Esto es lo que cobran los profesores de Madrid en huelga: «Es falso que sean los peor pagados de España» - El Debate (El Debate) | Marruecos no ha rechazado ayudar a España en la extinción de los incendios forestales - Infobae (Infobae) | Joaquín Urías deja K.O a Elisa Beni tras un bulo sobre los incendios: “Periodista sectaria” - Elplural.com (Elplural.com)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exposición Carlos Franco Madrid: paisajes oníricos e inéditos que repasan 60 años de creación | Fernando Sánchez Castillo llena el Palacio de Velázquez del Retiro con su estatua ecuestre: entrada gratis"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

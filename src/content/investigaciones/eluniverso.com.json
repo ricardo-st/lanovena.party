@@ -1,0 +1,58 @@
+{
+  "domain": "eluniverso.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que El Universo es un periódico ecuatoriano fundado en 1921 con web oficial en eluniverso.com, lo cual cumple la regla de aprobación por descripción externa como diario. La propia cabecera y aviso legal (E2, E3) identifican una redacción con secciones definidas y código deontológico bajo la Ley Orgánica de Comunicación de Ecuador. Un resultado de verificación externo (E6) muestra actividad de chequeo sobre contenido atribuido al medio sin señalamiento negativo. No consta propietario concreto en las pruebas disponibles, pero la condición de periódico documentado en Wikidata basta para aprobar. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eluniverso.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-07-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.eluniverso.com:443/",
+      "own": true,
+      "text": "título: El Universo | Noticias de Ecuador y del mundo; og:site_name: El Universo; descripción: Lo último de las noticias de Ecuador en El Universo, encuentra noticias del mundo, noticias nacionales, opinión, política, economía, deportes, entretenimiento, Guayaquil, Quito y Cuenca."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eluniverso.com/quienes-somos/",
+      "own": true,
+      "text": "Lo último Política Economía Deportes Entretenimiento Internacional Gran Guayaquil Gran Quito Comunidad Opinión Compañía Trabaja con nosotros Quiénes somos Código deontológico Políticas de privacidad Ayuda / Asistencia Contáctenos Buzon ciudadano Suscripciones Publicidad Nuestras marcas Quiosco Digital El Universo Full Clasificados El Club © 2026 C.A. EL UNIVERSO. Todos los derechos reservados Según el Art. 60 de la Ley Orgánica de Comunicación, los contenidos se identifican y clasifican en: (I), informativos; (O), de opinión; (F), formativos/educativos/culturales; (E), entretenimiento; y (D), deportivos"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Universo",
+      "own": false,
+      "text": "Universo. la totalidad formada por el espacio, el tiempo, la materia y la energía. El universo es el conjunto de todas las entidades físicamente detectables que interactúan entre ellas dentro del espacio-tiempo de acuerdo a las diversas leyes físicas definidas. Sin embargo, el término también se utiliza informalmente en sentidos contextuales ligeramente diferentes y alude a conceptos como cosmos, mundo, naturaleza o realidad. Su estudio, en las mayores escalas, es el objeto de la cosmología, disciplina basada en la astronomía y la física, en la cual se describen todos los aspectos de este universo con sus fenómenos. Las ciencias físicas modelizan el universo como un sistema cerrado que contiene energía y materia adscritas al espacio-tiempo y que se rige fundamentalmente por principios caus…"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q926303",
+      "own": false,
+      "text": "El Universo: periódico ecuatoriano. Es: diario, periódico. País: Ecuador. Desde: 1921. Web oficial: http://eluniverso.com/ (el dominio eluniverso.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eluniverso.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Andrea Bernal no promociona ninguna plataforma de inversión - Ecuador Chequea (Ecuador Chequea)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Volver a España desde Ecuador con comida tiene reglas: la Unión Europea prohíbe la carne y los lácteos, pero deja entrar hasta 20 kilos de camarón"
+    }
+  ],
+  "failures": []
+}

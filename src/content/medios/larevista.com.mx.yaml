@@ -1,0 +1,18 @@
+domain: larevista.com.mx
+name: 'La Revista Peninsular'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Eduardo R. Menendez Rodríguez (fundador)'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo describe como semanario mexicano con fundador y director identificados.'
+  - 'La descripción del propio medio coincide con la entrada de Wikipedia (semanario desde hace ~4 décadas).'
+evidence:
+  - { label: 'Página principal', url: 'https://larevista.com.mx/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Revista_Peninsular' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22larevista.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

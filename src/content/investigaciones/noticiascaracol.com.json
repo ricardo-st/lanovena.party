@@ -1,0 +1,46 @@
+{
+  "domain": "noticiascaracol.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma vía Wikipedia que Noticias Caracol es un noticiero colombiano transmitido por Caracol Televisión, una de las cadenas privadas más importantes de Colombia. E2 muestra la web oficial con cobertura generalista. No se ha encontrado página legal (falta de transparencia en propietario directo), pero la atribución a Caracol Televisión está respaldada externamente. E4 no señala problemas con verificadores, aunque la ausencia de resultados no prueba fiabilidad por sí sola. Al ser un medio descrito como noticiero en Wikipedia con web oficial en este dominio y sin señalamientos de verificadores, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiascaracol.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-11-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.noticiascaracol.com/",
+      "own": true,
+      "text": "título: Noticias Caracol: últimas noticias de Colombia y el mundo hoy; og:site_name: Noticias Caracol; descripción: Últimas noticias de Colombia y el mundo. Encuentra cobertura completa en política, economía, deportes y tecnología. Mantente informado con Noticias Caracol"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Noticias_Caracol",
+      "own": false,
+      "text": "Noticias Caracol. noticiero colombiano. Noticias Caracol es un noticiero colombiano que se transmite por Caracol Televisión, Caracol HD2, Caracol Internacional, como su programa informativo, desde su creación como canal de televisión. Creado en 1995, bajo el nombre de 7:30 Caracol, como noticiero de la programadora Caracol Televisión, con la llegada de la empresa como canal de televisión privada y en julio de 1998, se reformó como Caracol Noticias, hasta 2007, que cambió su nombre al que se maneja actualmente."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiascaracol.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Así fue la despedida del jefe de Gobierno español Pedro Sánchez en el Consejo de la Unión Europea"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "pandaily.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Pandaily se presenta como una empresa mediática con sede en Pekín dedicada a la tecnología china (E3), lo que sugiere un medio establecido. Sin embargo, no hay pruebas externas: Wikipedia o Wikidata no aparecen entre las evidencias, y los verificadores no arrojaron resultados (E4). Al ser un medio con base en China, país sin prensa libre, existe riesgo de sesgo estatal o de línea editorial impuesta. La ausencia de verificación externa y el contexto geopolético impiden aprobarlo con confianza; se necesita más información para determinar su independencia editorial real.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pandaily.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-03-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://pandaily.com/",
+      "own": true,
+      "text": "título: Pandaily - China Tech News, AI \u0026 Electric Vehicle Insights; descripción: Latest technology news, AI breakthroughs, and electric vehicle developments from China's innovative tech landscape"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://pandaily.com/about",
+      "own": true,
+      "text": "Search en Subscribe News AI EV Robotics Business Culture About Pandaily Beijing's premier English-language media company delivering contextual insights on Chinese technology, business, and innovation to the global community. Beijing, China Global Audience Millions Reached Who We Are Pandaily is a Beijing-based media company equipped with a deep understanding of China's technology landscape and the unicorns that drive its innovation. Our mission is to deliver premium content with contextual insights on Chinese technology, business, sports, and culture to the worldwide community. 3 Product Lines Global Reach Weekly Podcast Bi-monthly Events What We Do Pandaily operates three core product lines designed to bridge the gap between China's dynamic tech ecosystem and the global community. Online…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pandaily.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tencent Hunyuan Releases Open-Weight Hy4.1 Flash With 220B Parameters and 1M Context"
+    }
+  ],
+  "failures": []
+}

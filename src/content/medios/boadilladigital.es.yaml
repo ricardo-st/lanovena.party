@@ -1,0 +1,17 @@
+domain: boadilladigital.es
+name: 'Boadilladigital'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local con estructura editorial definida pero sin prueba externa (Wikipedia, Wikidata) que confirme su identidad.'
+  - 'Sin resultados en verificadores; propietario desconocido.'
+evidence:
+  - { label: 'Página principal', url: 'https://boadilladigital.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://boadilladigital.es/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22boadilladigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

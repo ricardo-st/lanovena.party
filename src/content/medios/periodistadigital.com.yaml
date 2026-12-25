@@ -1,0 +1,17 @@
+domain: periodistadigital.com
+name: 'Periodista Digital'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que confirme la naturaleza del medio; solo autoidentificación.'
+  - 'Referencia externa señala vulneración del código deontológico por el medio y su director.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/periodistadigital.com' }
+  - { label: 'Página principal', url: 'https://www.periodistadigital.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22periodistadigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

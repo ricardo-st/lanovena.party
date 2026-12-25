@@ -1,0 +1,46 @@
+{
+  "domain": "canalviax.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) identifica Vía X como canal de televisión chileno desde 1994 con web oficial en este dominio, lo que respalda la identidad del medio. Sin embargo, el contenido actual de la página principal (E2) parece centrado en tecnología y no refleja claramente ser el canal de TV chileno histórico, lo que genera dudas sobre si se trata del mismo medio o una reutilización del dominio. No hay verificadores externos (E4) ni página legal accesible. El titular analizado (E5) sobre Ucrania es geopolíticamente sensible y difícil de verificar independientemente. La discrepancia entre la descripción de Wikidata y el contenido actual impide aprobar con confianza; se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/canalviax.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-05-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://canalviax.com/",
+      "own": true,
+      "text": "título: Canal ViaX - Canal ViaX; og:site_name: Canal ViaX; descripción: Destacado Tecnología Ya no solo lo puedes jugar cuando no tienes conexión a Internet, también está disponible en Google de manera gratuita. Lo Último"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3564439",
+      "own": false,
+      "text": "Vía X: canal de televisión. Es: emisora de televisión. País: Chile. Desde: 1994. Web oficial: http://www.canalviax.com/ (el dominio canalviax.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22canalviax.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Zelenski recibe en Bruselas 2.900 millones de euros y el respaldo de la UE para avanzar en la adhesión de Ucrania"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

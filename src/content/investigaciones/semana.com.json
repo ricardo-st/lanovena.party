@@ -1,0 +1,51 @@
+{
+  "domain": "semana.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Semana es una revista colombiana de actualidad fundada en 1946, con web oficial en semana.com, lo que satisface la regla de aprobación por prueba externa. El RDAP (E1) muestra un dominio registrado desde 1998, coherente con la antigüedad del medio. La búsqueda de verificadores (E5) no arroja señalamientos sobre el medio. No se localiza propietario explícito en las pruebas disponibles, pero la condición de revista establecida y documentada en Wikidata prevalece. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/semana.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.semana.com:443/",
+      "own": true,
+      "text": "título: Semana - Últimas Noticias de Colombia y el Mundo; og:site_name: Semana - Últimas Noticias de Colombia y el Mundo; descripción: Semana - Últimas Noticias de Colombia y el Mundo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.semana.com:443/semana-tv/semana-noticias/articulo/juez-define-si-legaliza-la-captura-de-yahir-acuna/202608/",
+      "own": true,
+      "text": "Menu Viernes, 25 de diciembre de 2026 ISSN 2745-2794 Logo Suscríbete Login Logo Cerrar Últimas noticias Política Nación Dinero Deportes Opinión Impresa Jet Set Foros Semana Mejor Colombia Semana Play Mundo Confidenciales Semana TV Gente Especiales Arcadia Tecnología Turismo Estados Unidos Vehículos Semana Sostenible Finanzas Personales 4 Patas Salud Loterías Educación Contenido en colaboración Semana Rural Mujeres Últimas noticias Política Nación Dinero Deportes Opinión Impresa Jet Set Más Semana | Semana TV | Semana Noticias Juez define si legaliza la captura de Yahir Acuña La Fiscalía solicitó legaliza la captura del alcalde de Sincelejo, Yahir Acuña en la investigación que se adelanta por presuntos hechos de corrupción en el municipio. #SemanaNoticias Logo Nuestras marcas Semana Play Se…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3128936",
+      "own": false,
+      "text": "Semana: revista colombiana. Es: revista, magacín de actualidad. Desde: 1946. Web oficial: https://www.semana.com/ (el dominio semana.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22semana.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Aprehenden a falso médico que realizaba operaciones - Opinión Bolivia (Opinión Bolivia)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Luego de siete horas suspenden audiencia que definirá si Yahir Acuña es enviado o no a prisión"
+    }
+  ],
+  "failures": []
+}

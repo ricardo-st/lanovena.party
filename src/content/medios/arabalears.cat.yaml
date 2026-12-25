@@ -1,0 +1,17 @@
+domain: arabalears.cat
+name: 'Ara Balears'
+status: revisar
+kind: diario
+country: ES
+language: ca
+orientation: cen-izq
+admiralty: C
+reasons:
+  - 'Se identifica como diario en catalán de las Illes Balears con estructura editorial completa.'
+  - 'No se hallaron verificaciones externas negativas ni positivas sobre el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.arabalears.cat/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.arabalears.cat/societat/petita-empresa-mapa-lloguer-turistic-legal-mallorca-consell-necessita-combatre-l-oferta-il-legal_1_5952387.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22arabalears.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

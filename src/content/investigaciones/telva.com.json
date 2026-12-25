@@ -1,0 +1,58 @@
+{
+  "domain": "telva.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe Telva como una revista mensual española de moda, perteneciente al Grupo Unidad Editorial Revistas S.L.U., propiedad de RCS MediaGroup. Wikidata (E5) confirma que es una revista española de moda con web oficial en telva.com, activa desde 1963. Los verificadores no tienen resultados negativos (E6). Se trata de un medio consolidado y reconocible externamente, por lo que se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/telva.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-01-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.telva.com/",
+      "own": true,
+      "text": "título: Telva - Revista de Moda y Belleza; og:site_name: TELVA; descripción: Tu revista de moda y belleza. Toda la actualidad sobre celebrities, pasarelas y tendencias. Consejos, estilo de vida, fitness..."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.telva.com/celebrities/2026/12/23/6b2b88e502136ef5288b45a0.html",
+      "own": true,
+      "text": "async=!0,a.type=\"text/javascript\";var b=\"https:\"==document.location.protocol;a.src=(b?\"https:\":\"http:\")+\"//securepubads.g.doubleclick.net/tag/js/gpt.js\";var c=document.getElementsByTagName(\"script\")[0];c.parentNode.insertBefore(a,c)})()} '; slot.prepend(close_button); setTimeout(function () { slot.setAttribute('style', 'height:auto;'); close_button.classList.remove('hidden'); }.bind(this), 5000); } if (!event.isEmpty \u0026\u0026 event.size \u0026\u0026 event.size.length \u003e 1 \u0026\u0026 (event.size[0] == 300 \u0026\u0026 event.size[1] == 299)) { slot.parentNode.parentNode.classList.add('ue-c-ad--label-hidden'); } slot.setAttribute('data-slot-built', 'true'); } else { // Si está vacío y NO es prebid, aseguramos que esté oculto // slot.setAttribute('style', 'display: none'); } } if (slot) { var interval = setInterval(function() {…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Telva",
+      "own": false,
+      "text": "Telva. revista española de moda. Telva es una revista mensual española orientada al público femenino. Ha estado dirigida por Pilar Salcedo, Covadonga O'Shea, Nieves Fontana y, hoy, Olga Ruiz. La revista pertenece al Grupo Unidad Editorial Revistas S.L.U., a su vez propiedad de RCS MediaGroup."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16638415",
+      "own": false,
+      "text": "Telva: revista española de moda. Es: revista de moda. País: España. Desde: 1963. Web oficial: http://www.telva.com/ (el dominio telva.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telva.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Francesco Carril, de 'Los años nuevos' estrena obra de teatro en Conde Duque: \"Quiero cuidar mi parte personal, ahora que tengo la suerte de poder elegir a veces los proyectos\""
+    }
+  ],
+  "failures": []
+}

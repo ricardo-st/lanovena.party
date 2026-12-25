@@ -1,0 +1,19 @@
+domain: icaib.org
+name: 'ICAIB – Ilustre Colegio de Abogados de las Illes Balears'
+status: aprobado
+kind: organizador
+country: ES
+language: ca
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata confirma que ICAIB es una organización española con web oficial en este dominio.'
+  - 'Es el colegio profesional de abogados de las Illes Balears; fuente primaria sobre sí misma.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/icaib.org' }
+  - { label: 'Página principal', url: 'https://www.icaib.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.icaib.org/nota-legal/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q119964948' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22icaib.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: hoymadrid.app
+name: 'Hoy Madrid'
+status: revisar
+kind: agregador
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Plataforma de agenda colaborativa sin propietario ni redacción identificados externamente.'
+  - 'Sin resultados en verificadores; falta prueba externa que avale su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hoymadrid.app' }
+  - { label: 'Página principal', url: 'https://www.hoymadrid.app/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.hoymadrid.app/contacto/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hoymadrid.app%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

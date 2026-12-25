@@ -1,0 +1,39 @@
+{
+  "domain": "uruguayaldia.com.uy",
+  "status": "vetado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como Uruguay Al Día (E1), pero el aviso legal no ofrece información real sobre propietario ni redacción (E2). El RDAP no está disponible. Los titulares analizados hablan del BOE español (E4), lo cual es incoherente con un medio uruguayo, lo que sugiere un esquema de granja de contenido o SEO que publica indistintamente sobre países sin relación aparente. No hay verificadores externos (E3) y tampoco pruebas en Wikipedia o Wikidata que avalen su existencia como medio legítimo. La combinación de titular sensacionalista («la verdad sin filtros»), falta total de identidad editorial, dominio raro (.com.uy) e incoherencia geográfica en los contenidos apunta a contenido generado masivamente. Veredicto: vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://uruguayaldia.com.uy/",
+      "own": true,
+      "text": "título: Uruguay Al Día – Noticia directa, análisis profundo y la verdad sin filtros que tu país necesita hoy.; og:site_name: Uruguay Al Día; descripción: Noticia directa, análisis profundo y la verdad sin filtros que tu país necesita hoy."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://uruguayaldia.com.uy/aviso-legal/",
+      "own": true,
+      "text": "🔔 Recibí las noticias importantes Activá las notificaciones para enterarte de las últimas noticias. Activar notificaciones Ahora no Saltar al contenido"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22uruguayaldia.com.uy%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE oficializa la aprobación del decreto ley para ampliar el permiso por fallecimiento | El BOE oficializa la aprobación del decreto que prolonga las bonificaciones en el transporte hasta 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

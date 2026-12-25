@@ -1,0 +1,19 @@
+domain: eluniverso.com
+name: 'El Universo'
+status: aprobado
+kind: diario
+country: EC
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como periódico ecuatoriano con web oficial en este dominio.'
+  - 'Redacción identificada con secciones y código deontológico propio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eluniverso.com' }
+  - { label: 'Página principal', url: 'https://www.eluniverso.com:443/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eluniverso.com/quienes-somos/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q926303' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eluniverso.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

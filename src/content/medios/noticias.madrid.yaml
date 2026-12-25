@@ -1,0 +1,19 @@
+domain: noticias.madrid
+name: 'Noticias.madrid'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados en sus propias páginas.'
+  - 'Wikipedia describe un periódico distinto (1864-1866), no valida este medio actual.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noticias.madrid' }
+  - { label: 'Página principal', url: 'https://noticias.madrid/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://noticias.madrid/quienes-somos/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Las_Noticias_(Madrid)' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticias.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

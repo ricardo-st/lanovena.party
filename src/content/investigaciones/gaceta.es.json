@@ -1,33 +1,46 @@
 {
   "domain": "gaceta.es",
   "status": "revisar",
-  "vettedAt": "2026-12-20",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E1 corresponde a 'La Gaceta' de Tucumán (Argentina), un medio completamente distinto al dominio gaceta.es. Los titulares en E3 apuntan a La Gaceta de los Negocios / Gaceta.es, un diario español con línea derechista. En E2 aparece una referencia indirecta a 'la editora del diario de Vox' en lamarea.com, lo que sugiere vinculación editorial con Vox, aunque no se confirma directamente que gaceta.es sea ese diario. No existe prueba externa directa (Wikipedia, Wikidata) que identifique el propietario ni la historia editorial de este dominio concreto. Sin verificadores que lo veten explícitamente, pero tampoco sin una validación externa sólida, la evidencia es insuficiente para aprobarlo.",
+  "reasoning": "E1 y E2 identifican claramente el medio como 'La Gaceta', autodefinido 'periódico de la Iberosfera', con líneas editoriales derechistas explícitas. Sin embargo, la búsqueda en Wikipedia (E3) solo devuelve una página de desambiguación, sin un artículo específico que confirme la identidad del medio en gaceta.es como publicación consolidada. E4 muestra referencias a bulos pero no son verificaciones directas contra este medio concreto; lamarea.com menciona indirectamente 'el diario de Vox' en relación a subvenciones públicas, lo que sugiere vinculación con VOX pero no se confirma propietario. No hay prueba externa suficiente (Wikipedia article dedicado, verificadores señalamiento directo) para aprobarlo con confianza, aunque tampoco pruebas de granja de contenido o propiedad anónima. La falta de RDAP agrava la incertidumbre. Se clasifica como 'revisar'.",
   "evidence": [
     {
       "id": "E1",
-      "label": "Wikipedia (es)",
-      "url": "https://es.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)",
-      "own": false,
-      "text": "La Gaceta (Tucumán). diario de la provincia de Tucumán, Argentina. La Gaceta es el principal diario de la provincia de Tucumán, Argentina, además de ser uno de los periódicos de mayor circulación del interior del país."
+      "label": "Página principal",
+      "url": "https://gaceta.es/",
+      "own": true,
+      "text": "título: LA GACETA; og:site_name: LA GACETA; descripción: La Gaceta. El periódico de la Iberosfera. Comienza a disentir."
     },
     {
       "id": "E2",
-      "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22gaceta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
-      "own": false,
-      "text": "Es falso que una Gaceta Oficial ordenó el cese de la inhabilitación de María Corina Machado - Cotejo.info (Cotejo.info) | La editora del diario de Vox que difundió el bulo racista sobre el asesino de Tirso de Molina recibió 220.000 euros de dinero público entre 2021 y 2022 - lamarea.com (lamarea.com) | El supuesto envío de 300 millones de euros a Marruecos para construir vivienda pública: no hay rastro y la única ayuda para vivienda de 380.000 por el terremoto de 2023 - Maldita.es (Maldita.es) | Fuerzas Armadas sí están bajo el mandato del CNE sin necesidad de publicación en La Gaceta - www.laprensa.hn (www.laprensa.hn)"
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://gaceta.es/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido © LA GACETA, 2026 Aviso Legal Política de Privacidad Contacto Cookies Aviso Legal Política de Privacidad Contacto Cookies Aviso Legal Política de Privacidad Contacto Cookies Aviso Legal Política de Privacidad Contacto Cookies Configuración de cookies © Gaceta de la Iberosfera, 2023 ESPAÑA IBEROSFERA + INTERNACIONAL EUROPA ESTADOS UNIDOS MUNDO + OPINIÓN COLUMNAS TRIBUNAS ECONOMÍA RELIGIÓN DEPORTES ENTREVISTAS IDEAS BIPARTIDISMO COLABORA ESPAÑA IBEROSFERA + INTERNACIONAL EUROPA Estados Unidos MUNDO + OPINIÓN COLUMNAS TRIBUNAS ECONOMÍA RELIGIÓN DEPORTES ENTREVISTAS IDEAS BIPARTIDISMO COLABORA"
     },
     {
       "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Gaceta",
+      "own": false,
+      "text": "La Gaceta. página de desambiguación de Wikimedia. La Gaceta puede hacer referencia a:"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gaceta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que una Gaceta Oficial ordenó el cese de la inhabilitación de María Corina Machado - Cotejo.info (Cotejo.info) | La editora del diario de Vox que difundió el bulo racista sobre el asesino de Tirso de Molina recibió 220.000 euros de dinero público entre 2021 y 2022 - lamarea.com (lamarea.com) | El supuesto envío de 300 millones de euros a Marruecos para construir vivienda pública: no hay rastro y la única ayuda para vivienda de 380.000 por el terremoto de 2023 - Maldita.es (Maldita.es) | Fuerzas Armadas sí están bajo el mandato del CNE sin necesidad de publicación en La Gaceta, pese a lo que dice Kilvett Bertrand - www.laprensa.hn (www.laprensa.hn) | Falsa portada de Gaceta de UNAM que circula en redes - El Siglo de Durango (El Siglo de Durango)"
+    },
+    {
+      "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El futuro de Europa también se juega en las negociaciones entre VOX y PP para el próximo Gobierno de España | El Gobierno en funciones de Pedro Sánchez formaliza el reparto de otros tres millones de euros para \"memoria..."
+      "text": "Hermann Tertsch (VOX) desmonta en la Comisión Europea las políticas de Von der Leyen: «No habla de Marruecos porque tiene comprado a medio hemiciclo» | Más de 200.000 agricultores españoles mayores de 65 años podrían perder las ayudas europeas si Bruselas... | Santiago Abascal garantiza la investidura de Feijoo: «Los votos de VOX van a servir para que Sánchez deje La..."
     }
   ],
   "failures": [
-    "RDAP: HTTP 404",
-    "home page: HTTP 403"
+    "RDAP: HTTP 404"
   ]
 }

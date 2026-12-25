@@ -1,9 +1,9 @@
 {
   "domain": "infomigrante.es",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "Infomigrante es un portal de contenido SEO enfocado en trámites de extranjería y guías para migrantes. E1 muestra una descripción genérica tipo agregador («Portal de noticias y guías»). E2 revela estructura de sitio orientada a SEO (guías, listas, por país, formularios), no una redacción periodística identificable con propietario o equipo editorial visible. No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad ni identidad editorial; E3 no arrojó resultados en verificadores, lo cual no aporta información positiva. La ausencia de RDAP impide verificar registro del dominio. Sin propietario identificado, sin redacción acreditada y con rasgos claros de granja de contenido SEO, se debe revisar antes de aprobar.",
+  "reasoning": "El sitio se presenta como portal de noticias y guías para migrantes en España (E1, E2), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia, Wikidata ni en verificadores (E3). El aviso legal no identifica propietario ni equipo redactor de forma clara. Los titulares observados son informativos sobre extranjería, sin sesgo político evidente. La ausencia de resultados en verificadores no es indicativo de fiabilidad. Sin criterio editorial identificable ni prueba externa, la evidencia es insuficiente para aprobar.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La UE advierte de que podría exigir visado a los venezolanos para viajar a España y al espacio Schengen"
+      "text": "Europa destacó la caída de las solicitudes de asilo de colombianos y peruanos, aunque mantiene su preocupación"
     }
   ],
   "failures": [

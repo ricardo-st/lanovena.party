@@ -1,0 +1,19 @@
+domain: mercopress.com
+name: 'MercoPress'
+status: aprobado
+kind: agencia
+country: UY
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata confirman que MercoPress es una agencia de noticias con sede en Uruguay, operativa desde 1993.'
+  - 'No se hallan señalamientos de verificadores por desinformación del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mercopress.com' }
+  - { label: 'Página principal', url: 'https://en.mercopress.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/MercoPress' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3431351' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mercopress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

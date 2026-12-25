@@ -1,0 +1,46 @@
+{
+  "domain": "elnorte.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe El Norte como periódico mexicano, propiedad de Grupo Reforma, con web oficial en elnorte.com, fundado en 1938. El RDAP (E1) confirma un dominio registrado desde 1996, coherente con la antigüedad del medio. No hay señalamientos en verificadores (E4). Al ser un periódico reconocido y documentado externamente, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elnorte.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-12-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elnorte.com/",
+      "own": true,
+      "text": "título: EL NORTE | Periodismo independiente; descripción: Noticias en tiempo real, contenido multimedia y los mejores editorialistas en la instituci�n informativa con m�s credibilidad y prestigio en Nuevo Le�n, M�xico."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5351698",
+      "own": false,
+      "text": "El Norte: periódico mexicano. Es: periódico, sitio web de noticias. Propietario: Grupo Reforma. País: México. Desde: 1938. Web oficial: http://www.elnorte.com/ (el dominio elnorte.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnorte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Notifican a Congreso reapertura de casos contra Gobernador"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

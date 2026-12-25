@@ -1,0 +1,46 @@
+{
+  "domain": "mats-sanidad.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha encontrado ninguna entrada en Wikipedia ni Wikidata que describa este dominio como medio (E3 solo devuelve una desambiguación genérica de 'portada'). El contenido visible sugiere un blog o sitio de nicho centrado en el Hospital Gregorio Marañón y crítica política (E2, E5), sin página legal accesible. No hay propietario ni redacción identificados. La ausencia de resultados en verificadores (E4) no aporta confianza. Sin criterio editorial claro ni respaldo externo, la fuente es vetada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mats-sanidad.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-06-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mats-sanidad.com/",
+      "own": true,
+      "text": "título: PORTADA -; descripción: Portada Hospital Gregorio Marañón: no son bulos, es prevención Hace casi cinco años el Servicio"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Portada",
+      "own": false,
+      "text": "Portada. página de desambiguación de Wikimedia. El término portada puede referirse a:Portada o portada interior o página de título, en un libro, página donde figuran el nombre del autor, el título y los datos de la editorial. Portada, en un disco, parte delantera del envoltorio o sobre protector del disco. Portada, en arquitectura, elemento que adorna las fachadas principales de los edificios suntuosos."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mats-sanidad.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ayuso le da 390 millones de euros a Quirón antes de que acabe el año -"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

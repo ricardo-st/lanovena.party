@@ -1,19 +1,18 @@
 domain: moncloa.com
 name: 'Moncloa.com'
-status: revisar
+status: vetado
 kind: digital
 country: ES
 language: es
-orientation: cen
-admiralty: D
+orientation: n/a
+admiralty: E
 reasons:
-  - 'Sin página legal ni propietario identificado; Wikipedia solo ofrece una página de desambiguación, no confirma que sea un medio.'
-  - 'La descripción del sitio («noticias confidenciales», «dibujos animados») sugiere contenido de baja calidad editorial o granja de clics.'
-  - 'Aparece en Google News con titulares de política española, pero sin verificación externa de fiabilidad se queda en revisar.'
+  - 'Sin propietario ni redacción identificables; contenido propio de tipo sensacionalista.'
+  - 'Wikipedia no lo reconoce como medio; verificación externa inexistente o negativa.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/moncloa.com' }
   - { label: 'Página principal', url: 'https://www.moncloa.com/' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Moncloa' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22moncloa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-08
+vettedAt: 2026-12-25
 vettedBy: modelo

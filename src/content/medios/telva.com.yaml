@@ -1,0 +1,18 @@
+domain: telva.com
+name: 'Telva'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Grupo Unidad Editorial Revistas S.L.U.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Revista española de moda identificada por Wikipedia y Wikidata, con propietario conocido (Unidad Editorial / RCS MediaGroup).'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Telva' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16638415' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22telva.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

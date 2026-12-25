@@ -1,0 +1,33 @@
+{
+  "domain": "artscendo.de",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (impressum) identifica a la empresa responsable: doc4pets GmbH, con datos registrales concretos (HRB 723100, Amtsgericht Mannheim), lo que descarta anonimato. Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio; E3 muestra que los verificadores no tienen resultados sobre este dominio. La propia descripción en E1 indica que es una plataforma para artistas y fotógrafos, más cercana a un portal comunitario de arte que a un medio periodístico tradicional. Sin criterio editorial claro como medio informativo y sin validación externa, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://artscendo.de/",
+      "own": true,
+      "text": "título: ArtScendo - Deine Kunstplattform; og:site_name: ArtScendo; descripción: ArtScendo ist die Kunstplattform für Künstler:innen und Fotograf:innen jedes Levels: eigenes Portfolio, ehrliches Feedback und der direkte Weg zu Sammler:innen."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://artscendo.de/impressum/",
+      "own": true,
+      "text": "Zum Inhalt springen Entdecken Kunst Künstler:innen Werke Sammeln Hochschulen Galerien Kalender ArtScendo Über ArtScendo Aktuelles Hilfe Mitmachen Kalender Suchen Suchen Hilfe 0 Merkliste Mitmachen Anmelden Anmelden Kostenlos registrieren als Künstler:in als Sammler:in / Kunstfreund:in als Galerie als Museum oder Kunstverein als Hochschule Hilfe Impressum Impressum – Anbieterkennzeichnung Dieses Impressum enthält die gesetzlichen Angaben zur Anbieterin der Plattform ArtScendo und gilt für alle Seiten und Profile auf artscendo.de. Registerdaten lassen sich im Handelsregister prüfen; Informationen zur Datenverarbeitung stehen in der Datenschutzerklärung , allgemeine Anfragen nimmt die Redaktion entgegen. Angaben gemäss § 5 DDG. Betreiberin der Plattform ArtScendo (artscendo.de) ist die doc4pe…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22artscendo.de%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

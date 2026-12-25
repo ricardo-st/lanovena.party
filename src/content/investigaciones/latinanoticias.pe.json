@@ -1,0 +1,40 @@
+{
+  "domain": "latinanoticias.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que Latina Noticias es un canal de televisión de noticias peruano con web oficial en este dominio. El propio medio (E1) se identifica como cadena de noticias vía YouTube. No hay resultados negativos en verificadores (E3), aunque su ausencia tampoco prueba fiabilidad. Se trata de un medio comercial peruano reconocido, sin señalamientos de desinformación. Cumple la regla de aprobación por descripción en Wikidata como canal de televisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://latinanoticias.pe/",
+      "own": true,
+      "text": "título: Latina Noticias | Última hora del Perú y el mundo vía YouTube; og:site_name: Latina Noticias | Última hora del Perú y el mundo vía YouTube; descripción: Noticias de último minuto en vivo, deportes, series, novelas, política y más en tiempo real vía Latina Noticias."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q140966575",
+      "own": false,
+      "text": "Latina Noticias 24/7: canal de televisión de noticias peruano. Es: canal de televisión. Web oficial: https://www.latinanoticias.pe (el dominio latinanoticias.pe)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22latinanoticias.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscalía Anticorrupción allanó las oficinas de la Municipalidad del Callao | VIDEO"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

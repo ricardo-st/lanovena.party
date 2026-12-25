@@ -1,0 +1,19 @@
+domain: semana.com
+name: 'Semana'
+status: aprobado
+kind: digital
+country: CO
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata identifica a Semana como revista colombiana con web oficial en este dominio.'
+  - 'No hay verificaciones negativas que comprometan al medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/semana.com' }
+  - { label: 'Página principal', url: 'https://www.semana.com:443/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.semana.com:443/semana-tv/semana-noticias/articulo/juez-define-si-legaliza-la-captura-de-yahir-acuna/202608/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3128936' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22semana.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

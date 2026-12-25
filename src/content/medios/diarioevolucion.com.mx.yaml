@@ -1,0 +1,16 @@
+domain: diarioevolucion.com.mx
+name: 'Diario Evolución'
+status: vetado
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin página legal ni RDAP; propietario y redacción desconocidos.'
+  - 'Sin resultados en verificadores, lo que no confirma fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.diarioevolucion.com.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diarioevolucion.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

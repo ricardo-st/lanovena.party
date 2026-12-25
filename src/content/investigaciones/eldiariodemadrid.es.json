@@ -1,16 +1,16 @@
 {
   "domain": "eldiariodemadrid.es",
   "status": "revisar",
-  "vettedAt": "2026-12-10",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "Wikipedia (E2) confirma que El Diario de Madrid es un medio digital español fundado en 2024, pero lo describe vagamente como 'medio de comunicación digital' sin clasificarlo explícitamente como periódico o diario. La página principal (E1) se presenta como 'periódico digital', pero no puede aprobarse solo por su autopresentación. No hay página legal ni RDAP que identifique propietario ni redacción. Los verificadores no tienen resultados (E3), lo cual no aporta información positiva. Al ser un proyecto muy reciente (2024), sin propietario identificado y con Wikipedia describiéndolo de forma genérica sin usar los términos que habilitarían la aprobación automática, procede marcarlo para revisión.",
+  "reasoning": "La prueba E2 (Wikipedia) confirma que El Diario de Madrid es un medio de comunicación digital español fundado en 2024, dedicado a la información local de Madrid. Sin embargo, no se identifica propietario ni empresa editora: la página legal no está disponible y RDAP tampoco aporta datos. Los titulares analizados (E4) son de contenido local blando (agenda cultural, comunicados institucionales), sin señales de alerta de desinformación. La ausencia de resultados en verificadores (E3) no aporta información positiva ni negativa. Al faltar datos sobre el propietario y tratarse de un medio muy reciente sin historial editorial consolidado, la evidencia no es suficiente para aprobarlo con confianza.",
   "evidence": [
     {
       "id": "E1",
       "label": "Página principal",
       "url": "https://www.eldiariodemadrid.es/",
       "own": true,
-      "text": "título: El Diario de Madrid | Noticias, actualidad e información de Madrid; og:site_name: El Diario de Madrid; descripción: Noticias de Madrid y la Comunidad de Madrid. Actualidad, economía, política, cultura, sociedad, empresas, tecnología, entrevistas y análisis en el periódico digital de los madrileños."
+      "text": "título: El Diario de Madrid | Noticias, actualidad e información de Madrid; og:site_name: El Diario de Madrid; descripción: Noticias de Madrid y de la Comunidad de Madrid. Actualidad, política, cultura, empresas, tecnología, entrevistas en el periódico digital de los madrileños."
     },
     {
       "id": "E2",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Hasta 3.000 euros para cambiar ventanas: Madrid activa una nueva convocatoria de ayudas | Caso Leire: Pedraz separa la investigación sobre sumarios judiciales de las operaciones con empresas públicas | Indulto a Álvaro García Ortiz: Madrid lo rechaza y el Gobierno deja abierta su posible revisión | La mitad de los envases de medicamentos en España ya incorpora mejoras para reducir su impacto ambiental | Startup OLÉ Miami 2027 reunirá a inversores y emprendedores de Europa, Estados Unidos y Latinoamérica"
+      "text": "Nochebuena en Madrid: Almeida agradece a los servicios de emergencia su labor y la Policía anuncia más controles | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas | Música, flamenco, literatura y exposiciones: los planes culturales del Ateneo de Madrid esta Navidad | Nochebuena en Madrid: Almeida agradece a los servicios de emergencia su labor y la Policía anuncia más controles | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas | Música, flamenco, literatura y exposiciones: los planes culturales del Ateneo de Madrid esta Navidad"
     }
   ],
   "failures": [

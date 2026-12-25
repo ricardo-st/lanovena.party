@@ -1,0 +1,51 @@
+{
+  "domain": "noticias.madrid",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio noticias.madrid se registró en 2019 (E1) y el medio se autodenomina 'diario digital' de Madrid (E2), pero su aviso legal no identifica propietario ni redacción (E3). La entrada de Wikipedia encontrada (E4) corresponde a un periódico histórico distinto (1864-1866), no a este medio, por lo que no aporta validación externa. Los resultados de verificadores (E5) son sobre temas generales de Madrid y no señalan al medio. Sin prueba externa que confirme la identidad, propiedad o fiabilidad del medio, y con la regla de no aprobar solo por lo que el medio dice de sí mismo, la evidencia es insuficiente para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticias.madrid",
+      "own": false,
+      "text": "Dominio registrado el 2019-12-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://noticias.madrid/",
+      "own": true,
+      "text": "título: Noticias de Madrid: última hora y actualidad de la Comunidad de Madrid; og:site_name: Noticias.madrid; descripción: Noticias.Madrid, diario digital de la provincia: actualidad, empresas, educación, deportes, sociedad y cultura de Madrid capital y su Comunidad, al día."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://noticias.madrid/quienes-somos/",
+      "own": true,
+      "text": "Noticias.madrid usa cookies propias y de terceros para medir el uso del sitio (Google Analytics), para mostrar publicidad, en parte elegida a partir de un perfil elaborado con tus hábitos de navegación y para mostrar vídeos y publicaciones de otras plataformas. No se instala ninguna cookie que no sea estrictamente necesaria hasta que decidas: puedes aceptar, rechazar o elegir por finalidad, y cambiar de opinión cuando quieras desde el enlace «Cookies» del pie. Más información en la política de cookies y en la política de privacidad . Sin tu consentimiento, la medición es anónima y sin cookies. Necesarias Siempre activas Imprescindibles para que el sitio funcione: la sesión de quien inicia sesión, tu preferencia de idioma y de modo claro u oscuro, y tu propia elección sobre cookies. No iden…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Las_Noticias_(Madrid)",
+      "own": false,
+      "text": "Las Noticias (Madrid). periódico de Madrid (1864-1866). Las Noticias fue un periódico editado en la ciudad española de Madrid entre 1864 y 1866, en las postrimerías del reinado de Isabel II."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticias.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desalojada puntualmente la Puerta del Sol por un falso aviso de bomba - Telemadrid (Telemadrid) | Ayuso tacha de \"brocha gorda\" culpar del fuego a la emergencia climática y aviva el bulo de la limpieza de montes - elDiario.es (elDiario.es) | El Gobierno de Isabel Díaz Ayuso desmiente que haya copago a los enfermos de ELA en Madrid - Telecinco (Telecinco) | Detenido un 'falso ejecutivo' cuando intentaba estafar 120.000 euros en Madrid - Telemadrid (Telemadrid) | Almeida busca su primera foto electoral en un \"vertedero\" de la Operación Campamento y le acusan de \"bulo\" - elDiario.es (elDiario.es)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid Refuerza el SUMMA 112 con 25 Vehículos de Intervención Rápida para Emergencias Sanitarias"
+    }
+  ],
+  "failures": []
+}

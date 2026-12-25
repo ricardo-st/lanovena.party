@@ -1,0 +1,53 @@
+{
+  "domain": "heraldodiariodesoria.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen Heraldo-Diario de Soria como un periódico español fundado en 1913, con web oficial en heraldodiariodesoria.es, lo que cumple la regla de aprobación por prueba externa. El aviso legal (E2) identifica al propietario: Editora Prensiana Soriana, S.L., sociedad inscrita en el Registro Mercantil de Soria, con datos mercantiles completos. Wikidata (E4) vincula su propiedad a Edigrup Media / Heraldo de Aragón (grupo Henneo). Los verificadores no muestran señalamientos (E5). La distribución conjunta con El Mundo (E3) refuerza su pertenencia a un grupo editorial consolidado. Se trata de un diario local de referencia con más de un siglo de historia; se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.heraldodiariodesoria.es/",
+      "own": true,
+      "text": "título: Heraldo-Diario de Soria | Noticias de Soria y provincia; og:site_name: Heraldo-Diario de Soria; descripción: Noticias de Soria y su provincia. Toda la actualidad de Soria, última hora, sucesos, deportes, fotos, cultura, ocio y turismo en heraldodiariodesoria.es"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.heraldodiariodesoria.es/aviso-legal.html",
+      "own": true,
+      "text": "EDICIONES CyL Diario de Castilla y León Diario de Valladolid El Correo de Burgos Es noticia La cápsula del tiempo Soria ante los ciberataques Fotos de la clásica de Bayubas CD Numancia Síguenos en Discover Mensaje de resistencia para el Hospital Menú Heraldo-Diario de Soria Login SORIA PROVINCIA NUMANCIA DEPORTES CASTILLA Y LEÓN CULTURA Buscar Últimas noticias Soria Abrir Calles de Soria Animaladas El lado oculto Quinta Esquina Fiestas de San Juan Provincia Deportes Abrir Numancia Castilla y León Cultura Sanidad Sucesos La Posada Innovadores Mundo agrario Opinión Fotos Vídeos Portadas edición impresa Aviso Legal A. DATOS IDENTIFICATIVOS Este sitio web es titularidad de EDITORA DE PRENSA SORIANA, S.L. (en adelante LA COMPAÑÍA). Domicilio social: Calle Morales Contreras, nº 2, 42003 Soria (E…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Heraldo-Diario_de_Soria",
+      "own": false,
+      "text": "Heraldo-Diario de Soria. periódico español. Heraldo-Diario de Soria es un periódico español de información general editado en la ciudad de Soria, en la comunidad autónoma de Castilla y León. Fundado el 5 de diciembre de 1913 como El Faro del Hogar, es el decano de la prensa soriana. Adoptó su denominación actual el 21 de septiembre de 2017, como resultado de la fusión de Diario de Soria y Heraldo de Soria (Henneo). Se distribuye conjuntamente con El Mundo y es el único periódico diario en papel de la provincia de Soria."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q140044935",
+      "own": false,
+      "text": "Heraldo-Diario de Soria: periódico español. Es: periódico. Propietario: Edigrup Media, Heraldo de Aragón. País: España. Desde: 1913. Web oficial: https://www.heraldodiariodesoria.es (el dominio heraldodiariodesoria.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22heraldodiariodesoria.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Amador Calvet, del paisaje que habitamos al paisaje que somos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

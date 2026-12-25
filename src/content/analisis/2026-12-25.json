@@ -1,0 +1,1129 @@
+{
+  "day": "2026-12-25",
+  "vetted": [
+    {
+      "domain": "uruguayaldia.com.uy",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; el aviso legal carece de información."
+    },
+    {
+      "domain": "dataconomy.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio ni su propietario."
+    },
+    {
+      "domain": "que.madrid",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que identifique el medio ni propietario conocido."
+    },
+    {
+      "domain": "arabalears.cat",
+      "status": "revisar",
+      "reason": "Se identifica como diario en catalán de las Illes Balears con estructura editorial completa."
+    },
+    {
+      "domain": "pandaily.com",
+      "status": "revisar",
+      "reason": "Medio con sede en Pekín sin verificación externa ni respaldo en Wikipedia/Wikidata."
+    },
+    {
+      "domain": "elineanoticias.com",
+      "status": "revisar",
+      "reason": "Dominio reciente sin página legal, sin propietario identificado y sin prueba externa que respalde su existencia como medio."
+    },
+    {
+      "domain": "boadilladigital.es",
+      "status": "revisar",
+      "reason": "Medio local con estructura editorial definida pero sin prueba externa (Wikipedia, Wikidata) que confirme su identidad."
+    },
+    {
+      "domain": "prnewswire.com",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como distribuidor de comunicados de prensa, no como medio editorial; funciona como agregador de notas de prensa de terceros."
+    },
+    {
+      "domain": "heraldodiariodesoria.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico español con más de un siglo de historia."
+    },
+    {
+      "domain": "canalviax.com",
+      "status": "revisar",
+      "reason": "Wikidata lo describe como canal de TV chileno, pero el contenido actual de la web no coincide claramente con esa identidad."
+    },
+    {
+      "domain": "windowsforum.com",
+      "status": "revisar",
+      "reason": "Dominio antiguo (1999) pero sin pruebas externas (Wikipedia, Wikidata) ni resultados en verificadores; home inaccesible."
+    },
+    {
+      "domain": "madridnorte24horas.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "compactodiario.com.ar",
+      "status": "revisar",
+      "reason": "Registro reciente (2023) y firmas de autor anónimas (c2331461) sin redacción identificable."
+    },
+    {
+      "domain": "periodistadigital.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que confirme la naturaleza del medio; solo autoidentificación."
+    },
+    {
+      "domain": "diarioevolucion.com.mx",
+      "status": "vetado",
+      "reason": "Sin página legal ni RDAP; propietario y redacción desconocidos."
+    },
+    {
+      "domain": "telva.com",
+      "status": "aprobado",
+      "reason": "Revista española de moda identificada por Wikipedia y Wikidata, con propietario conocido (Unidad Editorial / RCS MediaGroup)."
+    },
+    {
+      "domain": "elheraldo.co",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como diario/periódico regional colombiano desde 1933, con web oficial en este dominio."
+    },
+    {
+      "domain": "elnorte.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico mexicano propiedad de Grupo Reforma con web oficial en este dominio."
+    },
+    {
+      "domain": "eluniverso.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico ecuatoriano con web oficial en este dominio."
+    },
+    {
+      "domain": "larevista.com.mx",
+      "status": "aprobado",
+      "reason": "Wikipedia lo describe como semanario mexicano con fundador y director identificados."
+    },
+    {
+      "domain": "latinanoticias.pe",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como canal de televisión de noticias peruano con web oficial en este dominio."
+    },
+    {
+      "domain": "lavoz901.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad."
+    },
+    {
+      "domain": "mapa.gob.es",
+      "status": "aprobado",
+      "reason": "Dominio gob.es de titularidad del Ministerio de Agricultura, Pesca y Alimentación, confirmado por Wikidata y el propio aviso legal."
+    },
+    {
+      "domain": "mats-sanidad.com",
+      "status": "vetado",
+      "reason": "Sin entrada en Wikipedia/Wikidata como medio; parece un blog de nicho sobre sanidad pública."
+    },
+    {
+      "domain": "mercopress.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que MercoPress es una agencia de noticias con sede en Uruguay, operativa desde 1993."
+    },
+    {
+      "domain": "noticias.madrid",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados en sus propias páginas."
+    },
+    {
+      "domain": "noticiasargentinas.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como agencia privada de noticias argentina con web oficial en este dominio."
+    },
+    {
+      "domain": "noticiascaracol.com",
+      "status": "aprobado",
+      "reason": "Wikipedia lo identifica como noticiero de Caracol Televisión, cadena privada colombiana consolidada."
+    },
+    {
+      "domain": "semana.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica a Semana como revista colombiana con web oficial en este dominio."
+    },
+    {
+      "domain": "telemundopr.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican el dominio como la web oficial de Telemundo Puerto Rico (WKAQ-TV), cadena de televisión propiedad de NBCUniversal."
+    },
+    {
+      "domain": "zendalibros.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican Zenda como revista literaria digital española con web oficial en zendalibros.com."
+    },
+    {
+      "domain": "infomigrante.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "gaceta.es",
+      "status": "revisar",
+      "reason": "Medio identificado por sí mismo como periódico de la Iberosfera, con línea derechista clara."
+    },
+    {
+      "domain": "elinformador.es",
+      "status": "revisar",
+      "reason": "Solo se conoce el medio por su propia web; no hay prueba externa de identidad."
+    },
+    {
+      "domain": "miracorredor.tv",
+      "status": "revisar",
+      "reason": "Medio digital local con secciones y redacción identificadas por el propio medio."
+    },
+    {
+      "domain": "agropopular.com",
+      "status": "revisar",
+      "reason": "Se presenta como programa de radio de COPE, pero sin prueba externa que confirme la vinculación."
+    },
+    {
+      "domain": "diariolalibertad.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "aqui.madrid",
+      "status": "revisar",
+      "reason": "Equipo editorial identificado en la web propia, pero sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad."
+    },
+    {
+      "domain": "elimparcial.es",
+      "status": "revisar",
+      "reason": "Redacción identificada con nombres propios (editor, presidente, director) según el propio medio."
+    },
+    {
+      "domain": "moncloa.com",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; contenido propio de tipo sensacionalista."
+    },
+    {
+      "domain": "artscendo.de",
+      "status": "revisar",
+      "reason": "Propietario identificado (doc4pets GmbH) con datos registrales verificables."
+    },
+    {
+      "domain": "cambioslegales.es",
+      "status": "revisar",
+      "reason": "Servicio comercial de agregación legislativa con resúmenes de IA, no un medio periodístico tradicional."
+    },
+    {
+      "domain": "hoymadrid.app",
+      "status": "revisar",
+      "reason": "Plataforma de agenda colaborativa sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "icaib.org",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que ICAIB es una organización española con web oficial en este dominio."
+    },
+    {
+      "domain": "eldiariodemadrid.es",
+      "status": "revisar",
+      "reason": "Wikipedia lo describe como medio digital español fundado en 2024."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 235,
+      "picked": [
+        {
+          "title": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo-20261224124447.html",
+          "letter": "B"
+        },
+        {
+          "title": "Investidura de Feijóo: PP y Vox negocian el pacto y el Rey abre la ronda de consultas",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6bHNGemNyVkRVY0QtTXgwWjNmUEE0dGdhejZtWWVuSW54b1g2TW84aVlaUFpaTXIwb3U5NEhnUUF6bXdEUjRQU2YxY3VsVG14YVczMkNPOE1pcUhBaHZLRGVOM1pzRy1rdUZzMjJGU2JLQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Todo apunta a que la investidura de Feijóo será la semana del 11 de enero",
+          "outlet": "Atlas News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQVRLLTBNLXQycUE5amo5MVhzSEtuWmZpdW40Vm16VmZYMThUQVR0dnUxOEFkSzFVNzc1dXBHZXpwWks2RGpYdm5tZUpkQ0c4UUpHMDc0anoyVEcxMHpXc0NiR3JwSU9Pd2tpYzhvSnhhRlB5Z29zS3hERHg5V29pMGR0ZEFSSVZ1R0tub2p3YW5mYzA?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El Congreso aprueba nuevos permisos por duelo, nacimiento y reducción de jornada: a quién afecta",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kd2ZnYTBud003R182VGR1QnI5Q0NJTnY2YkhRZkVPNUQ4MzlodlZWY2ctYkU3RE1oWWppQ21YR040TVFXN2hRN05QR3RfcXFMQlVwYTE1M3lDbTlMczhVZzlNeHk4ZzI4aDNROXBzTUNHbDZXa0xVUmVEQUZBZFk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Abono transporte 2027: Cercanías sigue a 20 euros y Madrid reordena sus tarifas por zonas",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zUmJkWm4xRFFRX29xb0lIdXZqWVB6LWh6TDg5ZjlfRnNEUUFJTHVrUnFPblg5bUlVOVZwYWRlR012WGdxYjhiTVpuaVotY0hrUzUxZWtOejJsZWFPdFV3eU02VmZRVEFDMDFQRFZrdnk3U2E1bUxFYQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Sumario del BOE núm 313 de Viernes 18 de diciembre de 2026",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-S-2026-313.pdf",
+          "letter": "A"
+        },
+        {
+          "title": "Disposición 26581 del BOE núm. 314 de 2026",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26581.pdf",
+          "letter": "A"
+        }
+      ],
+      "gap": {
+        "query": "BOE 24-25 diciembre 2026 investidura calendario decreto leyes publicadas",
+        "reason": "No hay ningún titular sobre publicación en el BOE de normas o del calendario de investidura; es un hueco crítico para P1",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Cinco formaciones no acudirán a las consultas de investidura del 28 y 29 de diciembre",
+        "bluf": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía no irán a las consultas del Rey del 28 y 29 de diciembre. PP y Vox negocian el pacto para la investidura.",
+        "facts": [
+          {
+            "text": "Qué.es informa el 24 de diciembre de 2026 de que el PP y Vox negocian el pacto para la investidura de Alberto Núñez Feijóo. La fuente no informa del contenido del acuerdo.",
+            "quote": "Investidura de Feijóo: PP y Vox negocian el pacto y el Rey abre la ronda de consultas",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Atlas News apunta el 24 de diciembre de 2026 a la semana del 11 de enero de 2027 para la investidura de Alberto Núñez Feijóo.",
+            "quote": "Todo apunta a que la investidura de Feijóo será la semana del 11 de enero",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El BOE núm. 313, de 18 de diciembre de 2026, publica el Real Decreto 1099/2026, de 16 de diciembre, del Ministerio del Interior, que modifica el Reglamento de Armas aprobado por el Real Decreto 137/1993, de 29 de enero.",
+            "quote": "Núm. 313 Viernes 18 de diciembre de 2026 […] MINISTERIO DEL INTERIOR ##### Armas. Reglamento Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento […] de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Felipe VI propondrá a Alberto Núñez Feijóo como candidato una vez cerrada la ronda del 28 y 29 de diciembre de 2026 y la sesión de investidura se celebrará la semana del 11 de enero de 2027, con el voto de Vox a favor.",
+        "term": "probable",
+        "assumption": "Zarzuela mantiene el calendario de consultas del artículo 99 sin ampliar la ronda y el Congreso fija el debate en la semana del 11 de enero de 2027.",
+        "answer": {
+          "state": "respondida",
+          "text": "Europa Press informa el 24 de diciembre de 2026 de que cinco formaciones no irán a las consultas del Rey del 28 y 29 de diciembre. Qué.es indica que PP y Vox negocian el pacto y Atlas News apunta a la semana del 11 de enero. El BOE del 18 publica el RD 1099/2026 de Armas."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "laSexta",
+          "stance": "confirma",
+          "quote": "las fechas clave para la investidura de un Feijóo que aún negocia con Vox"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "en el PP sí aspiran a que sea en la semana del 11 al 15 de enero"
+        }
+      ],
+      "redteam": {
+        "headline": "Ninguna fuente menciona a ERC, Junts, EH Bildu, BNG ni Adelante Andalucía, ni las consultas del 28 y 29 de diciembre: el título y el resumen convierten un silencio en un \"no acudirán\" y fechan una ronda no documentada en las fuentes.",
+        "verdict": "rebajar",
+        "alternative": "Que la Zarzuela amplíe la ronda más allá del fin de año, o que PP y Vox no cierren el pacto, dejaría la investidura fuera de la semana del 11 de enero y alteraría el voto de Vox.",
+        "missing": "Falta el calendario oficial de la ronda de consultas y las declaraciones de ERC, Junts, EH Bildu, BNG o Adelante Andalucía; tampoco consta el cierre del acuerdo PP-Vox ni fuentes de izquierda o centro."
+      },
+      "story": {
+        "title": "Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena",
+        "paragraphs": [
+          [
+            {
+              "text": "Atlas News apunta a la semana del 11 de enero para la investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Atlas News",
+                  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQVRLLTBNLXQycUE5amo5MVhzSEtuWmZpdW40Vm16VmZYMThUQVR0dnUxOEFkSzFVNzc1dXBHZXpwWks2RGpYdm5tZUpkQ0c4UUpHMDc0anoyVEcxMHpXc0NiR3JwSU9Pd2tpYzhvSnhhRlB5Z29zS3hERHg5V29pMGR0ZEFSSVZ1R0tub2p3YW5mYzA?oc=5",
+                  "text": "Todo apunta a que la investidura de Feijóo será la semana del 11 de enero."
+                }
+              ]
+            },
+            {
+              "text": "Qué.es no informa del contenido del acuerdo, y la base es de confianza media: no hay fuente oficial sobre la negociación.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Las Provincias informa de que Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El BOE núm. 313, de 18 de diciembre de 2026, publica el Real Decreto 1099/2026, que modifica el Reglamento de Armas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-S-2026-313.pdf",
+                  "text": "Sumario del BOE núm 313 de Viernes 18 de diciembre de 2026."
+                },
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-S-2026-313.pdf",
+                  "text": "Real Decreto 1099/2026, de 16 de diciembre, por el que se modifica el Reglamento […] de Armas, aprobado por el Real Decreto 137/1993, de 29 de enero."
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Las citas no dicen que la negociación sea para la investidura de Alberto Núñez Feijóo. — Qué.es informa de que el PP y Vox negocian el pacto para la investidura de Alberto Núñez Feijóo.",
+          "no responde a la pregunta — La Vanguardia recoge una posible investidura en esa misma semana.",
+          "las citas no lo dicen: La cita es de Europa Press; no dice que la fuente sea la Casa del Rey. — La Casa del Rey informa de que Felipe VI recibirá a los grupos del Congreso el 28 y 29 de diciembre."
+        ]
+      },
+      "durations": {
+        "analyse": 342.1,
+        "bodies": 3.7,
+        "contrast": 7.1,
+        "gather": 3.4,
+        "narrate": 42.9,
+        "redteam": 66.1,
+        "triage": 7
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 235,
+      "picked": [
+        {
+          "title": "'Operación BASIT': una red de empresas fantasma y seis tramas para defraudar 21 millones de euros de IVA",
+          "outlet": "Gacetín Madrid",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUjc3UnpianBKakpzS3lRYjh3VGhhQ2d6RTR2QjM1Z1NaSkNINWFpc0ZmXzdGZ3BNRkZ6VENXZGt6Tnk2Z0Z2Vk1mcmdsZ2l6SWtieEQ3bzgtUFFXSFZpR0tQYXdqRUp4c0lvU1htQUJqUm5GcHdVQ0RRYkIzWWxCRTJZaVJmYVM5akRqeGlBc2dCemxiMzlxZmxTNWgtbjBM?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Por qué la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVJxN0MtOFFGdmZBVFhRQ2tpakUtR1F3NEkwTmp5YXg1MXpvYUNVQnpaN05hRlJWcV9VQUxuRlAtdG9ndjVBbnpQcmhrR3BTZTZxNFpMc2pnMlVDYUN6RnZSUTluSkFmbFNJUV8xNmhRSTU5WEp6OXBPcDJycGE3MElEWlpSc2xDWjc4dGxyS2lPVklCOEkwa3hRb2hxQWNheEh5a9IBqgFBVV95cUxPLTFkcEdOMWtYQS1yUFJrMTNMVm1xOWZTemZ1X0lNbktQd1NFalpxN25TckQzamFrbElSNnUxYS02d3h4Z3FsblBPVGJ3WGlYa0F0OHhvT0R6VHBQYnNtXzR5ZVNtRkV2bkdZTXNKQWU1Skd2RzlzRDdDN0NQUGZqNWF4d1BYa2dFM2tGMDhaQU1WWGs2b0hRc291UXdRdnRwM3hhVzRyZDN5dw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra",
+        "bluf": "Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra (Demócrata, 24/12/2026). La Operación BASIT, seis tramas de empresas fantasma de IVA por 21 millones de euros, se informa sin investigados nombrados.",
+        "facts": [
+          {
+            "text": "Demócrata informa el 24 de diciembre de 2026 de que la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra. La fuente no informa del juzgado, del delito Investigado, ni del juez que deja la instrucción.",
+            "quote": "Por qué la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Gacetín Madrid informa el 24 de diciembre de 2026 de la Operación BASIT, una red de empresas fantasma y seis tramas para defraudar 21 millones de euros de IVA. La fuente no informa de los investigados, del juzgado ni de cargos o partidos afectados.",
+            "quote": "«Operación BASIT»: una red de empresas fantasma y seis tramas para defraudar 21 millones de euros de IVA",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La instrucción del caso Plus Ultra queda asignada a un juez distinto del actual durante el primer semestre de 2027.",
+        "term": "probable",
+        "assumption": "El tribunal acepta la petición de Anticorrupción y nombra otro juez de instrucción.",
+        "answer": {
+          "state": "parcial",
+          "text": "Demócrata (24/12/2026) informa de que la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra; no da juzgado ni delito. Gacetín Madrid (24/12/2026) informa de la Operación BASIT, seis tramas de empresas fantasma de IVA por 21 millones de euros, sin investigados ni cargos."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P2' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "matiza",
+          "quote": "las fricciones entre Anticorrupción y el juez por el 'caso Plus Ultra' El magistrado envió dos ramificaciones de la investigación que estaban secretas a otro juzgado y la Fiscalía entiende que ahora ha decaído su competencia"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "El testigo solo describe fricciones y pérdida de competencia de Anticorrupción sobre el caso, sin pretensión formal de apartar al juez; la instrucción podría seguir en el mismo juzgado durante todo 2027.",
+        "missing": "Falta el texto de El País, cualquier escrito o acuerdo de la Fiscalía solicitando el cambio de juez y el dato del juzgado de instrucción."
+      },
+      "story": {
+        "title": "Anticorrupción quiere cambiar al juez que investiga a Zapatero en Plus Ultra",
+        "paragraphs": [
+          [
+            {
+              "text": "Demócrata informa de que la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Demócrata",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVJxN0MtOFFGdmZBVFhRQ2tpakUtR1F3NEkwTmp5YXg1MXpvYUNVQnpaN05hRlJWcV9VQUxuRlAtdG9ndjVBbnpQcmhrR3BTZTZxNFpMc2pnMlVDYUN6RnZSUTluSkFmbFNJUV8xNmhRSTU5WEp6OXBPcDJycGE3MElEWlpSc2xDWjc4dGxyS2lPVklCOEkwa3hRb2hxQWNheEh5a9IBqgFBVV95cUxPLTFkcEdOMWtYQS1yUFJrMTNMVm1xOWZTemZ1X0lNbktQd1NFalpxN25TckQzamFrbElSNnUxYS02d3h4Z3FsblBPVGJ3WGlYa0F0OHhvT0R6VHBQYnNtXzR5ZVNtRkV2bkdZTXNKQWU1Skd2RzlzRDdDN0NQUGZqNWF4d1BYa2dFM2tGMDhaQU1WWGs2b0hRc291UXdRdnRwM3hhVzRyZDN5dw?oc=5",
+                  "text": "Por qué la Fiscalía Anticorrupción quiere cambiar al juez que investiga a Zapatero en el caso Plus Ultra."
+                }
+              ]
+            },
+            {
+              "text": "El País recoge que el magistrado envió dos ramificaciones secretas a otro juzgado y que la Fiscalía entiende que ha decaído su competencia.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "El País",
+                  "url": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html",
+                  "text": "El magistrado envió dos ramificaciones de la investigación que estaban secretas a otro juzgado y la Fiscalía entiende que ahora ha decaído su competencia"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Importa si una instrucción en curso cambia de mano; la base es baja, con dos fuentes sin documento oficial ni confirmación de otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Fraude fiscal que requiere fuente oficial o experta; las dos fuentes no tienen documento oficial ni confirmación de otro medio. — Gacetín Madrid informa de la Operación BASIT, una red de empresas fantasma y seis tramas para defraudar 21 millones de euros de IVA."
+        ]
+      },
+      "durations": {
+        "analyse": 137,
+        "bodies": 0.4,
+        "contrast": 55.3,
+        "gather": 0.1,
+        "narrate": 27.4,
+        "redteam": 140.8,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 235,
+      "picked": [
+        {
+          "title": "Bruselas exigirá retirar las ayudas de la PAC a más de 200.000 agricultores jubilados en España",
+          "outlet": "El Economista",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXlFZmx4UG4zblNsU1doRXM1TkIzUDZ0NGYtajFjb2dfb0NhRDFua1NFLVpkOFdtd0h0dHpXWW5nRWdhZUpkZnhMb1RSVDFNa3dpRkhiMmdmazYzUEJqS0haMU5mSHYtLV9HNXVZNVZXTmVzX2owM3RUM2ZFMF9KdUN5Q21SYVVvRjdCMDhMQkVqOHRxVjAzOFpyTl9FY2R3VDA1Q3BtU3FLMF9tLUhpSlg3Z0tBY0d4ZHplQ203bUt2Ml84SWQ3ZU5rdWlPaGdfekxwRnRxLUhOTVRHbDZiWlpSSTFaRWhvRDZlcnE0N2RxOVlrYU5PY0pR0gHkAUFVX3lxTE9MUTZuQ1VFNXhqTTYzbWMyekFvLUlidHlTRXBRX1czRkdtU25OblFfTWRaZVhONGJnQVJoenQ4YUgxbFNlQ3pvQnJjNE1RQ25CRm9tOE96dDlFc2tUNDl5NFpzX0x5dURCZmVSRk9Gc0lkMFExOFUzbEozeTN6VDFvckFoemxOQ1N4VTQ0R2FwRkxueXY0WTl1YlNEc212alBROTdJQ2pzdzFiSXppbEtYT3ZVRDhGRGwzQzF0c0x1ajZiRmtsaWpRcjNtaGtJdGpFQXRXM1owWmlidWlYOWR6UVNDWg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los ajustes agravan la inestabilidad en la UE",
+          "outlet": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSmpRNmxEXzA2eFlkdzQwaHhOa3M4Rl9zZ1BZSjNKZUhzU0VLYUZiZ244bGVib3FycGtSQUNSZUFnQjFnZzNZZ0NfcG9QWFdHcXJMRGdNUzN5bzZXdWRJbDcwZ0VZR1FvZjhPMXVLWm9RYnlQLTI5M1ZiQTZQdkc1ZUt5YWFnOWV2T0tsZzJ2dTBRTUdi0gGUAUFVX3lxTE93Tmo1dmU1VXE3N3kwd2NsaFZQemltaEs3a2tZM29LSkZ5M3RiWTl2LUdUUGVFLXIySEVGRXUxbmNNbXBWZ2RPSWhMNW5uVzN3dmFTVnZudlVMeGNhbExoUlN0S2xFc0RSZ0JnOS1Ob1g5Y1l0ckxPVGNILThSS3NlRS1KUXBnbFlkZElUd1VLZnVFdFQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los líderes europeos, sin España, dan la bienvenida al alto el fuego en Ucrania: «Es una oportunidad única»",
+          "outlet": "El Debate",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQmZTcTV6MUtDNlhEUTAwRFhTV295UUhTMU01LUFmSlFST1Nkdm00Znd5NDVnaXh0Qzcwckg0V1o4WGdFSmdlMEllcHQ4RkFxWFkwd25neURSQWJwbVRBVTdnZnRMc1Z4NTkyUi04NnhkMFhERmhRUlY0TkhTaTZiLUIxMldFSTh6R1RETmh1aWdZZlhaaUJtM2pYUW1nQWhhRktad3d6T2laam83VFJDTS1UUjJMemNPQjVzQ2FLM3Jtb2ZJdkdLMjZDQ3RlSjdV0gHWAUFVX3lxTFBWNWtJQ09LWmNHd3NMRV9BNmhJWUVvZUhpWDh6M3JSVnNSZTZaN2ZqZE1HRWI2TEU5RjItZjh2T1I5dUQydFp4QUFXcHg3ZEdDdXhUOS1DZ2pDZzh3Wmg3RGNyd0lQOTRuYlBJbzIxMlQ1dkl5S2pfRVRiempKaFJ6ZEdYM21pU1NWa2pZbWp1SmF3WFVkYmdFMWRyQkk3dFdJOE1wZWwtOEx5eHNTRVJTajZoYzRnR2hMRWxTcDZHUkhVQ2tJY3hLRWxjc09QTi1KeHZyUkE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Statement by the Leaders of the European Council, the European Commission, France, Germany, Italy, Poland and the United Kingdom",
+          "outlet": "Consejo de la UE",
+          "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/",
+          "letter": "A"
+        },
+        {
+          "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-psoe-critica-alvarez-toledo-actuar-buena-marquesa-reducir-asignaciones-partidos-congreso-20261224091407.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Bruselas exigirá retirar las ayudas PAC a 200.000 agricultores jubilados españoles",
+        "bluf": "Bruselas exigirá retirar las ayudas PAC a más de 200.000 agricultores jubilados en España. El Consejo Europeo y la Comisión acogen las treguas ucranianas; la lista de firmantes no incluye a España.",
+        "facts": [
+          {
+            "text": "El Economista informa el 24 de diciembre de 2026 de que Bruselas exigirá retirar las ayudas de la PAC a más de 200.000 agricultores jubilados en España. La fuente no informa del calendario ni del procedimiento.",
+            "quote": "Bruselas exigirá retirar las ayudas de la PAC a más de 200.000 agricultores jubilados en España",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Debate informa el 24 de diciembre de 2026 de que los líderes europeos, sin España, dan la bienvenida al alto el fuego en Ucrania y lo califican de «oportunidad única». La fuente no informa del motivo de esa ausencia.",
+            "quote": "Los líderes europeos, sin España, dan la bienvenida al alto el fuego en Ucrania: «Es una oportunidad única»",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Bruselas sostiene la exigencia de retirar las ayudas PAC a 200.000 agricultores jubilados españoles mientras España queda fuera de las iniciativas políticas de sus socios. Antes del 31 de marzo de 2027 el Gobierno planteará el caso en el Consejo Europeo y no recibirá el respaldo de los países firmantes de la declaración del 24 de diciembre.",
+        "term": "probable",
+        "assumption": "que la exigencia de Bruselas sobre las ayudas PAC no se retire antes de esa fecha y que el Gobierno español presente su posición en el Consejo.",
+        "answer": {
+          "state": "parcial",
+          "text": "Bruselas exigirá retirar las ayudas PAC a más de 200.000 agricultores jubilados en España (El Economista, 24/12/2026). El Consejo Europeo y la Comisión acogen las treguas en Ucrania. Ninguna fuente informa de crisis de gobierno ni elecciones."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen atribuye el acogimiento al «Consejo Europeo y la Comisión» y habla de «treguas» en plural y de una «lista de firmantes»; las fuentes solo dicen que «los líderes europeos, sin España» dan la bienvenida al alto el fuego, y no mencionan declaración firmada ni a la Comisión.",
+        "unsupported": "Falla (b): la base (una nota sobre exigencias de la PAC y otra sobre el acogimiento europeo a un alto el fuego en Ucrania) no contiene ningún hecho sobre una iniciativa del Gobierno español en el Consejo ni sobre el apoyo de otros países a esa petición agraria.",
+        "verdict": "retirar",
+        "alternative": "La ausencia de España en la declaración sobre Ucrania responde a su propia coyuntura política y no refleja cómo votarán los demás socios sobre la PAC; el Gobierno puede plantear el caso ante la Comisión o en el Parlamento Europeo sin esperar respaldo de sus socios.",
+        "missing": "El cuerpo del artículo de El Economista (qué exige exactamente Bruselas, con qué procedimiento y a qué agricultores) y la posición declarada del Gobierno español y de otros Estados miembros sobre la PAC."
+      },
+      "story": {
+        "title": "Bruselas exigirá retirar ayudas PAC a más de 200.000 agricultores jubilados en España",
+        "paragraphs": [
+          [
+            {
+              "text": "El Economista informa de que Bruselas exigirá retirar las ayudas de la PAC a más de 200.000 agricultores jubilados en España.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Economista",
+                  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOeXlFZmx4UG4zblNsU1doRXM1TkIzUDZ0NGYtajFjb2dfb0NhRDFua1NFLVpkOFdtd0h0dHpXWW5nRWdhZUpkZnhMb1RSVDFNa3dpRkhiMmdmazYzUEJqS0haMU5mSHYtLV9HNXVZNVZXTmVzX2owM3RUM2ZFMF9KdUN5Q21SYVVvRjdCMDhMQkVqOHRxVjAzOFpyTl9FY2R3VDA1Q3BtU3FLMF9tLUhpSlg3Z0tBY0d4ZHplQ203bUt2Ml84SWQ3ZU5rdWlPaGdfekxwRnRxLUhOTVRHbDZiWlpSSTFaRWhvRDZlcnE0N2RxOVlrYU5PY0pR0gHkAUFVX3lxTE9MUTZuQ1VFNXhqTTYzbWMyekFvLUlidHlTRXBRX1czRkdtU25OblFfTWRaZVhONGJnQVJoenQ4YUgxbFNlQ3pvQnJjNE1RQ25CRm9tOE96dDlFc2tUNDl5NFpzX0x5dURCZmVSRk9Gc0lkMFExOFUzbEozeTN6VDFvckFoemxOQ1N4VTQ0R2FwRkxueXY0WTl1YlNEc212alBROTdJQ2pzdzFiSXppbEtYT3ZVRDhGRGwzQzF0c0x1ajZiRmtsaWpRcjNtaGtJdGpFQXRXM1owWmlidWlYOWR6UVNDWg?oc=5",
+                  "text": "Bruselas exigirá retirar las ayudas de la PAC a más de 200.000 agricultores jubilados en España."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ambas noticias proceden de dos medios, sin documento oficial ni confirmación por otra fuente, por lo que la base es baja.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Debate informa de que los líderes europeos, sin España, dan la bienvenida al alto el fuego en Ucrania y lo califican de «oportunidad única»."
+        ]
+      },
+      "durations": {
+        "analyse": 278.8,
+        "bodies": 2.3,
+        "contrast": 0.7,
+        "gather": 0.1,
+        "narrate": 18.5,
+        "redteam": 91.5,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 235,
+      "picked": [
+        {
+          "title": "La Comunidad de Madrid dota al Summa 112 de 25 nuevos Vehículos de Intervención Rápida",
+          "outlet": "Telemadrid",
+          "url": "https://www.telemadrid.es/noticias/madrid/comunidad-madrid-dota-summa-112_1_2892726.html",
+          "letter": "B"
+        },
+        {
+          "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcUhiVV9iUGNXSVJBMEdWSmNfRERCTkJpZGZweklkcGI0RFdNSERCTWpRRkNlZ3A1RXA1SDFWWlhMckx1bmFncjgwWXlueWY1THQ3MENkVjNwUkZFbmpBZkljYTA1alJNdkt6Mk5ycFByemNuTmNKUlhlM3JLZjNhT3pwem1oaHY2bVV1YkJ5R0w3cEdyQ01VM25IQkR4YnFwbFplb2R3S1o5X1lvS0tpNjFUYVBmbkdFTGNRUHh2YWl1NnAwbG9SUlU1cUFYWFFGWjVGcDVn0gHWAUFVX3lxTE5QQlpPUlB2TWItbnQyMXNkckZWbURFWENNV3RpOEt2RF9waUFzRHNTaHluSHc4T2dOdjZuVFdvMGIycnNFMU1XUGQ4bk5KblhjVFA1SlZWX1ZKS0RhdF9vSEFIb2t3VGp0VEpuSEJpMVdBUGhuQ2VCRWRhS3JVbG1wQ3RKdXV6UnBEQTd4cFdkQ1VNcXlNTG1fbkx0MHR3WjM2VVEtSTk3TVNMR3VwUVRwUk0tdU1LY29NY3g2c2tRaUtNVGZBZVVLN3lWcDlVLS1nbl9SeVE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Qué hay detrás de los 426 millones que Madrid pagará a 5 hospitales privados",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOak1qUEhZV2tfaDhjR0YwMTRhYkFLekRVeVlXVkxqUVBlSUpQeUZSczJkMlh5RzMzS1A0YlZaa2EtMl9YeEtuaHphZFpKekluejNFWGVrbGszX2FMcGFrWHpKNzhNWVlpemVqYUZiYlExSTZ0M1UzUkFUN3pZbGQ0ajZEdk9Kd0JFWHd0bVNJTF9fVnFkUnhJN3F2OW1mbk85LXFOU2hoaUEzcVk3NW5UV0EzMTlTVFJkeVh4Y01vaGVhTU9RSmQ40gHMAUFVX3lxTE1uTU8xWGxZNzdxdkxINURYVV9UaU1QVldwTlM1LVhIVkZPOVJyaDdWMEtiMGdVZGthLWppZEtpZmYtTGtfUHdtTXkxQUVTTWtRcWxwb21ySV9XcmxCdklWRXl6MldLajZFemtJYXJuNVJQMFZMejVfV3FjcndiU25Vejd0MlI2NE56dnh0aDFTNU1TRTZGTFlZVTFqQW9QMHN3VTZ3NjloTi1ONktqay1zaGpPTG5VSU93ZUllN0xra2xrNEpBU2VyWHBYNA?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
+        "bluf": "El Consejo de Gobierno madrileño aprobó 426 millones más para Quirón y Ribera Salud, según Demócrata y laSexta, y 25 vehículos de intervención rápida del Summa 112 por 8,5 millones a cinco años.",
+        "facts": [
+          {
+            "text": "El Consejo de Gobierno de la Comunidad de Madrid aprobó el 24 de diciembre de 2026 el arrendamiento de 25 vehículos de intervención rápida para el Summa 112, por 8,5 millones de euros a cinco años. Telemadrid+Servimedia informa de que en 2027 invertirá más de 26 millones en 56 ambulancias de soporte vital avanzado y 8,2 millones en atención domiciliaria.",
+            "quote": "El Consejo de Gobierno de la Comunidad de Madrid ha dado luz verde al contrato de arrendamiento de 25 vehículos asistenciales de Intervención Rápida (VIR) […] que supone una inversión de 8,5 millones de euros por un periodo de cinco años.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Demócrata y laSexta informan el 24 de diciembre de 2026 de que el Gobierno de Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, aprueba 426 millones de euros más para Quirón y Ribera Salud. La fuente no informa de la fecha de la aprobación, de la sede ni del desglose de la cifra.",
+            "quote": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Mundiario informa el 24 de diciembre de 2026 de que Madrid pagará 426 millones de euros a 5 hospitales privados. La fuente no informa del nombre de los hospitales ni del plazo de pago.",
+            "quote": "Qué hay detrás de los 426 millones que Madrid pagará a 5 hospitales privados",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Consejo de Gobierno de la Comunidad de Madrid elevará en 2027 la financiación pública a hospitales privados de Madrid por encima de la de 2026 y ejecutará la renovación del parque móvil del Summa 112, unos 34,2 millones entre ambulancias y atención domiciliaria.",
+        "term": "probable",
+        "assumption": "Que los 426 millones aprobados correspondan a pagos corrientes de conciertos y no a una operación puntual."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Servimedia",
+          "stance": "reproduce",
+          "quote": "La Comunidad de Madrid dota al Summa 112 de 25 nuevos Vehículos de Intervención Rápida"
+        },
+        {
+          "fact": 1,
+          "outlet": "Demócrata",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Mundiario",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "Demócrata",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Demócrata",
+          "stance": "matiza",
+          "quote": "Los 426 millones de euros aprobados por el Gobierno de Ayuso para Quirón y Ribera Salud"
+        }
+      ],
+      "redteam": {
+        "headline": "Los hechos fijan la aprobación en el 24 de diciembre de 2026, pero la fuente sólo dice \"este jueves\", y la única base de los 426 millones es un titular reproducido, sin cuerpo que confirme quién aprueba, cuándo ni qué se aprueba.",
+        "unsupported": "Falla (b) en su primera parte: ninguna fuente sitúa los 426 millones en 2027 ni da la cifra de 2026 con la que compararla, de modo que un lector que acepte los hechos no ve por qué la financiación subiría; sólo la parte del Summa 112 sale de la base.",
+        "verdict": "retirar",
+        "alternative": "Los 426 millones pueden ser un pago de conciertos ya vigente, una liquidación de atrasos o un anuncio político de fin de año, y el presupuesto sanitario de 2027 podría mantenerse o bajar respecto a 2026.",
+        "missing": "Faltan el cuerpo de Demócrata/laSexta y de Mundiario (sólo hay titulares) y las cifras de ejecución de 2026 y el proyecto de Presupuestos 2027 de Sanidad madrileña."
+      },
+      "story": {
+        "title": "Madrid pagará 426 millones a cinco hospitales privados",
+        "paragraphs": [
+          [
+            {
+              "text": "Mundiario sitúa en 426 millones lo que Madrid pagará a 5 hospitales privados.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Mundiario",
+                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOak1qUEhZV2tfaDhjR0YwMTRhYkFLekRVeVlXVkxqUVBlSUpQeUZSczJkMlh5RzMzS1A0YlZaa2EtMl9YeEtuaHphZFpKekluejNFWGVrbGszX2FMcGFrWHpKNzhNWVlpemVqYUZiYlExSTZ0M1UzUkFUN3pZbGQ0ajZEdk9Kd0JFWHd0bVNJTF9fVnFkUnhJN3F2OW1mbk85LXFOU2hoaUEzcVk3NW5UV0EzMTlTVFJkeVh4Y01vaGVhTU9RSmQ40gHMAUFVX3lxTE1uTU8xWGxZNzdxdkxINURYVV9UaU1QVldwTlM1LVhIVkZPOVJyaDdWMEtiMGdVZGthLWppZEtpZmYtTGtfUHdtTXkxQUVTTWtRcWxwb21ySV9XcmxCdklWRXl6MldLajZFemtJYXJuNVJQMFZMejVfV3FjcndiU25Vejd0MlI2NE56dnh0aDFTNU1TRTZGTFlZVTFqQW9QMHN3VTZ3NjloTi1ONktqay1zaGpPTG5VSU93ZUllN0xra2xrNEpBU2VyWHBYNA?oc=5",
+                  "text": "los 426 millones que Madrid pagará a 5 hospitales privados"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Los conciertos fijan cuánto de la sanidad se paga a empresas, y la flota del Summa 112 incide en los tiempos de respuesta.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que el Consejo de Gobierno sea quien aprueba el arrendamiento y que los vehículos sean para el Summa 112 — Telemadrid informa de que el Consejo de Gobierno ha dado luz verde al arrendamiento de 25 vehículos de Intervención Rápida para el Summa 112 por 8,5 millones de euros.",
+          "las citas no lo dicen: el año 2027 — Según Telemadrid, la Comunidad invertirá más de 26 millones en 2027 en la modernización de sus ambulancias de Soporte Vital Avanzado.",
+          "no responde a la pregunta — laSexta informa de que el Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud."
+        ]
+      },
+      "durations": {
+        "analyse": 55.8,
+        "bodies": 0.5,
+        "contrast": 6,
+        "gather": 0.1,
+        "narrate": 35.2,
+        "redteam": 65.1,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 235,
+      "picked": [
+        {
+          "title": "Multitudinaria manifestación en Madrid en defensa de la educación pública",
+          "outlet": "Atlas News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnU2dldVLXhjTENKZ2w4LV9PNGhXVVdSMzV4cmlXekRCUEVDNFlZMWdaMEpGWmtuN0RyZjNhbXhUeVZxdUlXM2RMSFpRQVVwSFR0Sld1alU4Ynh4ZmNQdlNsSW82SC01U2RrRVRKUFFJaGI4Wmh1cHRGMkU3Rk05Qm1wZHRtS3BLRWRmdDRicDA1cV84aEMzVHZ0eTY4clV1Y00wQXRVc1c?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Los 'riders' van a la huelga por Navidad y Año Nuevo: un convenio actualizado, más seguridad laboral y transparencia algorítmica",
+          "outlet": "Gacetín Madrid",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHZidjNkVlY2Wkgzbkx2RTFjeDAxN2ZFY3d0QVI2cnBfVEhVSW80Z3B6TXVKalh3SXB3OVdwQzZMQTVKdFRIb01fRF9zbDUyNU8xRlJiSG5NMzJpUjVIeU1XQjlEeDJLNnNvZXF4b2lSS0xyc2w1TkdVbS1sYkJjeGF3WHZoWnA0U2dEb1ZHYmxHNWJrYkhTc0t1NWFGRTUyLTlXcQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La huelga de 'riders' en Navidad y Año Nuevo obligará a las familias madrileñas a conformarse con las sobras de la cena",
+          "outlet": "El Periódico de España",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2pNRFNaZUJpbFU4VzNFeWpfTXMtb3k4anJNZmRvWnlnMFM1ZmF1b0hsWmlyby1MZ01XTkp2dXlUbDBOVUFqYmtRRDcyNGthSEhhTlI4RGEtRzRsNTdYeEMzRTNBNUxwX0lkNlBHbGZGenZob2FjMmVSelhnNkJWbTZfVEU0Z9IBhgFBVV95cUxOcy0wUTVPMEtfN25pV1M5OTMxR3ROZjU0R1dCZ2xZeEE0dm1YWVhPd2lMWUVMblVYc3VxZ1FrelBpUTBOX2tNLU05MXNha3RkcEFObmp0SldyNUNkNEhENjRaejhpS2ljdElGUklwUGhNTlRiYjlMQXZVUTdubFpLY01ZYS1pQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Encuestas de las elecciones en Catalunya: así están los sondeos",
+          "outlet": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGxvQUpnejFVUkgwTHlGcnVOQnBFMFdqUkl2bEFUVmp5TzRIMGlpcFEwdW8wLWJua2ctdlNELWhuZnZNOWRHT1R5RTBiX0JzdE9EWXUzU2JsWkczVW5KQVlTVmNrd29fSU92bnhmTWg5ajVkR3F6eEpzcUh4Mk41U0N3aUJIOWNfQjMzTS1Tb2FBR3hOUXpLMW1nblMyeGJMN25zaDNRUFJMdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Riders convocan huelga por Navidad y Año Nuevo; Madrid acoge manifestación por la educación pública",
+        "bluf": "Madrid acoge una manifestación multitudinaria por la educación pública. Los riders convocan huelga en Navidad y Año Nuevo, según Gacetín Madrid y El Periódico de España.",
+        "facts": [
+          {
+            "text": "Gacetín Madrid informa el 24 de diciembre de 2026 de que los riders van a la huelga por Navidad y Año Nuevo y de que reclaman un convenio actualizado, más seguridad laboral y transparencia algorítmica.",
+            "quote": "Los 'riders' van a la huelga por Navidad y Año Nuevo: un convenio actualizado, más seguridad laboral y transparencia algorítmica",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Periódico de España informa el 24 de diciembre de 2026 de que la huelga de riders en Navidad y Año Nuevo obligará a las familias madrileñas a conformarse con las sobras de la cena.",
+            "quote": "La huelga de 'riders' en Navidad y Año Nuevo obligará a las familias madrileñas a conformarse con las sobras de la cena",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La huelga de los riders se mantiene sin desconvocatoria y se produce en las fechas de Navidad y Año Nuevo, de modo que Madrid suma al menos dos movilizaciones en ese periodo, la manifestación por la educación pública y la huelga.",
+        "term": "probable",
+        "assumption": "Que no haya desconvocatoria de la huelga de los riders antes de esas fechas y que la manifestación por la educación pública en Madrid se mantenga registrada."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Periódico de España",
+          "stance": "confirma",
+          "quote": "La huelga de 'riders' en Navidad y Año Nuevo obligará a las familias madrileñas a conformarse con las sobras de la cena"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "los representantes de los trabajadores denuncian que las compañías están aplicando un convenio colectivo \"caducado\" de 2006 y que falta un marco laboral actualizado […] así como la eliminación de sanciones automatizadas por el algoritmo o arbitrarias"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 2,
+          "outlet": "Gacetín Madrid",
+          "stance": "confirma",
+          "quote": "Los 'riders' van a la huelga por Navidad y Año Nuevo: un convenio actualizado, más seguridad laboral y transparencia algorítmica"
+        }
+      ],
+      "redteam": {
+        "headline": "Título y resumen dan por hecha una manifestación 'multitudinaria' por la educación pública en Madrid; ninguna de las dos fuentes la menciona ni aportan cifra de participación, y solo hablan de la huelga de riders y sus reclamaciones.",
+        "unsupported": "Falla (b) y en parte (a): los hechos 1 y 2 solo cubren la huelga de riders, sin ningún hecho ni fuente sobre la manifestación, de modo que 'dos movilizaciones' no se deriva de la base; además 'se produce' trata como hecho cumplido una convocatoria anunciada.",
+        "verdict": "retirar",
+        "alternative": "Los dos episodios podrían ser ajenos entre sí: la huelga es una reivindicación laboral de reparto (convenio, algoritmos) y la manifestación escolar respondería a otro calendario y otros convocantes, sin acumulación real ni dato de adhesión.",
+        "missing": "Fuente o registro oficial de la Delegación del Gobierno que confirme la convocatoria, fecha y participación de la manifestación por la educación pública; y确认 de la fecha exacta y alcance (ciudades"
+      },
+      "story": {
+        "title": "Los riders irán a la huelga por Navidad y Año Nuevo",
+        "paragraphs": [
+          [
+            {
+              "text": "Gacetín Madrid informa de que los 'riders' van a la huelga por Navidad y Año Nuevo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Gacetín Madrid",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHZidjNkVlY2Wkgzbkx2RTFjeDAxN2ZFY3d0QVI2cnBfVEhVSW80Z3B6TXVKalh3SXB3OVdwQzZMQTVKdFRIb01fRF9zbDUyNU8xRlJiSG5NMzJpUjVIeU1XQjlEeDJLNnNvZXF4b2lSS0xyc2w1TkdVbS1sYkJjeGF3WHZoWnA0U2dEb1ZHYmxHNWJrYkhTc0t1NWFGRTUyLTlXcQ?oc=5",
+                  "text": "Los 'riders' van a la huelga por Navidad y Año Nuevo"
+                }
+              ]
+            },
+            {
+              "text": "Telemadrid recoge que los representantes de los trabajadores sostienen que las compañías están aplicando un convenio colectivo de 2006.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/madrid/huelga-trabajadores-reparto-domicilio-navidad_1_2892350.html",
+                  "text": "que las compañías están aplicando un convenio colectivo […] de 2006"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Sirve para ver si la presión social en Madrid crece en dos frentes con capacidad de convocatoria: la educación pública y el reparto a domicilio.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Periódico de España informa de que la huelga obligará a las familias madrileñas a conformarse con las sobras de la cena."
+        ]
+      },
+      "durations": {
+        "analyse": 196.3,
+        "bodies": 0.7,
+        "contrast": 6.4,
+        "gather": 0.1,
+        "narrate": 29.2,
+        "redteam": 47.4,
+        "triage": 4.2
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 84,
+      "picked": [
+        {
+          "title": "Programas específicos de apoyo a emprendedores",
+          "outlet": "Comunidad de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWRqNjgyNkNoRFFUS2J2cm01TXpSUE9GUXBOWGJiaGo3MnlPNW43MnpMazNHeF9nSnBDWVM1MktiTmNMRS03Sm5ZcXVqdmd4THpZY1Bya0R1NkFZeU9pdnlmWXFtQ0ZTa0FKbEdhOTJhMUVSWWdPTU9mZnNFamwzaGZsbw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Comunidad de Madrid mantiene programas de apoyo a emprendedores",
+        "bluf": "La única fuente del día es una página de la Comunidad de Madrid sobre programas específicos de apoyo a emprendedores, fechada el 22 de diciembre de 2026. No informa de rondas de 1 M€ o más, adquisiciones ni cierres de startups.",
+        "facts": [
+          {
+            "text": "La Comunidad de Madrid mantiene, con fecha 22 de diciembre de 2026, una página sobre programas específicos de apoyo a emprendedores. La fuente no informa de rondas de financiación de 1 M€ o más, de adquisiciones ni de cierres de startups de Madrid.",
+            "quote": "Programas específicos de apoyo a emprendedores   Comunidad de Madrid |",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ],
+        "answer": {
+          "state": "parcial",
+          "text": "La fuente del día, un programa de apoyo a emprendedores de la Comunidad de Madrid fechado el 22 de diciembre de 2026, no informa de rondas de 1 M€ o más, adquisiciones ni cierres de startups de Madrid. Faltan importes, empresas y fechas."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Referente",
+          "stance": "matiza",
+          "quote": "La Comunidad de Madrid destinará más de 1,2 millones de euros en 2027 y 2028 a ampliar el servicio gratuito de asesoramiento y mentoría para emprendedores, autónomos y pymes"
+        }
+      ],
+      "redteam": {
+        "headline": "El texto de la fuente solo reproduce el encabezado de la página; no acredita que los programas sigan vigentes ('mantiene') ni la fecha del 22 de diciembre de 2026, y la fuente de contraste describe asesoramiento y mentoría, no una página de programas.",
+        "verdict": "mantener",
+        "alternative": "La página podría ser un archivo o el cierre de una convocatoria ya finalizada, de ahí que solo aparezca su título sin detalle de programas activos ni fecha.",
+        "missing": "Falta el contenido completo y la fecha de publicación de la página madrileña y una fuente independiente sobre rondas, adquisiciones y cierres de startups de Madrid."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Las fuentes no informan de rondas de 1 M€ o más, adquisiciones ni cierres de startups de Madrid; S1 es una página de programas de apoyo y S2 trata de asesoramiento público con 1,2 M€, por lo que la sección no cuenta nada nuevo."
+      },
+      "durations": {
+        "analyse": 53.9,
+        "bodies": 0.4,
+        "contrast": 2.7,
+        "gather": 0.1,
+        "narrate": 3.2,
+        "redteam": 19.3,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 84,
+      "picked": [
+        {
+          "title": "La IX edición de la Business Factory Food selecciona 16 proyectos para impulsar el futuro de la alimentación desde Galicia",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Business Factory Food selecciona 16 proyectos para su IX edición",
+        "bluf": "La aceleradora gallega Business Factory Food seleccionó el 15 de diciembre de 2026 16 proyectos para su IX edición: 10 en aceleración y 6 en consolidación. No hay información de aperturas o cierres de hubs.",
+        "facts": [
+          {
+            "text": "La Business Factory Food (BFFood), aceleradora agroalimentaria promovida por la Xunta de Galicia a través del Igape y XesGalicia y coordinada por el Clúster Alimentario de Galicia (Clusaga), seleccionó el 15 de diciembre de 2026 16 proyectos para su IX edición: 10 en la fase de aceleración y 6 en la de consolidación.",
+            "quote": "ha dado a conocer los 16 proyectos que participarán en las fases de aceleración y consolidación de su IX edición. La selección se produjo el pasado 15 de diciembre, tras la celebración del PitchDay",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Roberto Alonso, director de Clusaga, y María Rosa Méndez Calvo, directora del área de Innovación del Igape, destacaron en el PitchDay la continuidad de la Business Factory Food.",
+            "quote": "Roberto Alonso, director de Clusaga, destacó la oportunidad que representa BFFood [...] María Rosa Méndez Calvo, directora del área de Innovación del Igape, puso en valor la evolución de BFFood",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Business Factory Food mantiene su ciclo anual y abrirá la convocatoria de su X edición con apoyo del Igape y XesGalicia antes del 31 de diciembre de 2027.",
+        "term": "probable",
+        "assumption": "El Igape y XesGalicia siguen financiando el programa en el próximo ejercicio."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 2 dice que Alonso y María Rosa Méndez Calvo (Igape) destacaron en el PitchDay la continuidad del programa, pero la fuente solo menciona a Alonso y no recoge ninguna declaración sobre continuidad ni a esa directora del Igape; título y resumen sí se sostienen.",
+        "unsupported": "Falla (b): la base (hecho 1) solo documenta la selección de 16 proyectos de la IX edición y quiénes promueven el programa; no acredita un ciclo anual ni que Igape y XesGalicia sigan financiando la X edición, premisa que el propio informe traslada a una asunción.",
+        "verdict": "retirar",
+        "alternative": "La Xunta podría no renovar la convocatoria o cambiar su ritmo y financiadores por recorte presupuestario o reorientación del apoyo al sector agroalimentario, sin que ello afecte a la IX edición ya cerrada.",
+        "missing": "Falta fuente oficial (Igape, XesGalicia o Clusaga) sobre continuidad y calendario de la X edición, y el texto de El Referente aparece truncado."
+      },
+      "story": {
+        "title": "La Business Factory Food selecciona 16 proyectos de su IX edición tras un PitchDay",
+        "paragraphs": [
+          [
+            {
+              "text": "El Referente informa de que la Business Factory Food (BFFood) ha dado a conocer los 16 proyectos de su IX edición.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/",
+                  "text": "ha dado a conocer los 16 proyectos que participarán en las fases de aceleración y consolidación de su IX edición"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La selección se produjo el 15 de diciembre, tras un PitchDay en el que 24 proyectos presentaron sus propuestas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/startups/la-ix-edicion-de-la-business-factory-food-selecciona-16-proyectos-para-impulsar-el-futuro-de-la-alimentacion-desde-galicia/",
+                  "text": "La selección se produjo el pasado 15 de diciembre, tras la celebración del PitchDay, en el que 24 proyectos presentaron sus propuestas"
+                }
+              ]
+            },
+            {
+              "text": "La fuente no dice si BFFood abre una convocatoria nueva; saber qué aceleradoras públicas siguen activas cambia las vías de acceso a mentorización, pruebas de concepto e inversores.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que las seis van a la fase de consolidación (la cita solo dice programa de crecimiento comercial) — Diez proyectos pasan a aceleración y seis a consolidación.",
+          "no responde a la pregunta — María Rosa Méndez Calvo, directora del área de Innovación del Igape, destacó la relevancia de la continuidad de BFFood."
+        ]
+      },
+      "durations": {
+        "analyse": 92.4,
+        "bodies": 0.2,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 32.1,
+        "redteam": 70.3,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 31,
+      "picked": [
+        {
+          "title": "Muchas mujeres artistas hasta el verano que viene: la purga silenciosa de Manuel Segade en las paredes del Reina Sofía",
+          "outlet": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeWNTZk96cGEwRkl2Y0c4RXB6TUw1aVRWOF9vSXlDOVV3SGprYlA2Q09Sd0pLQ0xfMlRPRXdWNUV2c1NPMmFESm5CNlVCRTRzRkVxQ2ZGdGN5OVM3VkNLUVdPQmZ2MDAxX1JxRHh4WC0tcTRJRnA2ZGhmVzF0N0hXekprZ3lqN0p0TF9DX01vcTFzNms4c1BNbW9vUzY3QlNIejUwRC15bHlXTzFQLW5MVWV2YzFTMU10bFBN?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Conciertos que no te puedes perder en Madrid en 2027: fechas, artistas y entradas disponibles",
+          "outlet": "Madrid Secreto",
+          "url": "https://madridsecreto.co/conciertos-2027-madrid-entradas/",
+          "letter": "C"
+        },
+        {
+          "title": "Nieva cada tarde en Matadero hasta el 4 de enero: el plan navideño de Madrid con pista de hielo de 600 m² por 6,50 euros, los autómatas históricos del Ayuntamiento y una ludoteca de reciclaje",
+          "outlet": "Madrid Secreto",
+          "url": "https://madridsecreto.co/nieva-matadero-plan-navideno-madrid-pista-hielo-automatas-ludoteca-reciclaje/",
+          "letter": "C"
+        },
+        {
+          "title": "Madrid programa conciertos de Navidad en mercados e iglesias",
+          "outlet": "Madrid Actual",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWmJWOUZael9BVHRGS0FuVzV6enlfRGVtb0hlNjZuUDdkY2w3LWhPczU5V3pzUlNETUdMVDlGeHoyOW5MQnZQVE1kZk1tQkF4STNnbVZzRU9ZZVlELUE0VmszWi10OG1PZXZocE5UVmhWcHlnMm9KSUNfOGFWcjNVNFJiQzRaZ05femg0a1l0NHR5ZUlpNXdrYTBDZXRxenhpZWZrSmFqZ2gyRVZnQ1pFRFNLRElIakE4UmE4WGM3TmlybFhjWk5VS0RHYzE0QQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Francesco Carril, de 'Los años nuevos' estrena obra de teatro en Conde Duque: \"Quiero cuidar mi parte personal, ahora que tengo la suerte de poder elegir a veces los proyectos\"",
+          "outlet": "Telva",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1SzBESkowLTdLanpMd21xQnBhM1FMT3g4MlVZN0trbVc1RmFwTHBkU0xvRmV0U3Y5UVd3elRrRkJmNEx6M1BsY2dLZ2dHeWc3RENEZjZwN0dON2VlSjlQNXVFN3VraUpyY29NR1AybmpmWC1iMjM1NWxB0gF6QVVfeXFMTV9MR29BS0tPZTB1bFRMS0dwaVZEM3p6dER6T2JpYlVQLVNLWnBCVnVJVld4NEhlblNuT19FaTNVTkowWDM1NW5jSkhfX3VzcjM5WXBPM05HOXh0ajBqR2hfR2J5TU9VZjZnR3A5U3lNdjh0WnN2cWRQcVE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Exposiciones en Madrid hoy: propuestas para todos los gustos",
+          "outlet": "Madrid Actual",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNTlWRUVHc3U2cWpJS0lValVvY3dCY1lDbEppdmlqczJGbjdfR2V0YnhOUEZqV2luUWZjYUNaUjBtcVpJdk1hU2hEMEkzTlZfVHBadWZGZnFYMVhzRFd5RU1jdVptb1A4QlByZ0d5dkQ2bVNSYmNvRFNuLWlLYXpfbGhmRThOMTRVVEdBWnhOdVNOM1NReTdYRHVGNWV6cHdoT0lIZGdPbjR2NHJfVko5bDgwX29Yc1JOdmJWR004VUtXeHR4ZXplNnlfMXZKdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "4 planes para elegir, hasta el 16 may 2027",
+        "facts": [
+          {
+            "text": "«Carlos Franco en CentroCentro» en CentroCentro (Palacio de Cibeles) (Centro), del 25 dic 2026 al 16 may 2027, precio no indicado: Exposición de arte contemporáneo del artista Carlos Franco.",
+            "quote": "Centro de arte 17 dic 2026 – 16 may 2027 Carlos Franco",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Miki Leal. La corriente del confort» en Sala Alcalá 31 (Centro), el 25 dic 2026, gratis: Exposición gratuita de arte contemporáneo.",
+            "quote": "en la Sala Alcalá 31 está la exposición gratuita Miki Leal. La corriente del confort. De lo cotidiano a lo heroico",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Villancicos en Sol 2026» en Real Casa de Correos, Puerta del Sol (Centro), el 25 dic 2026, gratis: Concierto gratuito de villancicos en la plaza Mayor.",
+            "quote": "Villancicos en Sol 2026 es un concierto gratis en la Real Casa de Correos",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Cine Club: Andrzej Zulawski, El amor sin límites» en Biblioteca Pública Municipal Iván de Vargas (Centro), el 25 dic 2026, gratis: Sesión de cine de autor dedicada al cineasta polaco Zulawski.",
+            "quote": "la Biblioteca Pública Municipal Iván de Vargas acoge gratis Cine Club: 'Andrzej Zulawski, El amor sin límites'",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 106.2,
+        "triage": 1.9
+      }
+    }
+  ]
+}

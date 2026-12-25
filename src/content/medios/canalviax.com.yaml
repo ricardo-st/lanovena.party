@@ -1,0 +1,18 @@
+domain: canalviax.com
+name: 'Canal ViaX'
+status: revisar
+kind: television
+country: CL
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo describe como canal de TV chileno, pero el contenido actual de la web no coincide claramente con esa identidad.'
+  - 'Sin resultados en verificadores externos; la ausencia no prueba fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/canalviax.com' }
+  - { label: 'Página principal', url: 'https://canalviax.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3564439' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22canalviax.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

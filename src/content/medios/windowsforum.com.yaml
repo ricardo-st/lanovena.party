@@ -1,0 +1,14 @@
+domain: windowsforum.com
+name: 'Windows Forum'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio antiguo (1999) pero sin pruebas externas (Wikipedia, Wikidata) ni resultados en verificadores; home inaccesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/windowsforum.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22windowsforum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

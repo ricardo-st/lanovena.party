@@ -1,0 +1,46 @@
+{
+  "domain": "noticiasargentinas.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que Noticias Argentinas es una agencia privada de noticias argentina, con sede en el dominio consulted, activa desde 1973. El RDAP (E1) respalda una antigüedad del dominio desde 1998. La página principal (E2) se presenta como agencia de periodismo y fotoperiodismo. No hay señalamientos en verificadores (E4), aunque la ausencia de resultados no prueba fiabilidad. Al ser una agencia de noticias reconocida por Wikidata y sin problemas detectados, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiasargentinas.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-05-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://noticiasargentinas.com/",
+      "own": true,
+      "text": "título: Agencia Noticias Argentinas - Periodismo. Fotoperiodismo. Agencia NA. Actualidad. Medios. Dólar. Gobierno.; og:site_name: Agencia Noticias Argentinas; descripción: Periodismo. Fotoperiodismo. Agencia NA. Actualidad. Medios. Dólar. Gobierno."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16612423",
+      "own": false,
+      "text": "Noticias Argentinas: agencia privada de noticias de la República Argentina. Es: agencia de noticias. País: Argentina. Desde: 1973. Web oficial: https://noticiasargentinas.com (el dominio noticiasargentinas.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasargentinas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Fiorentina evaluará con el Real Madrid la continuidad de Mastantuono"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

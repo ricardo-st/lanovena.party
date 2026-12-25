@@ -1,0 +1,16 @@
+domain: elineanoticias.com
+name: 'EnLineaNoticias'
+status: revisar
+kind: blog
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio reciente sin página legal, sin propietario identificado y sin prueba externa que respalde su existencia como medio.'
+  - 'Contenido de nicho (teatro local) sin criterio editorial aparente; perfil de blog.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elineanoticias.com' }
+  - { label: 'Página principal', url: 'https://elineanoticias.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elineanoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

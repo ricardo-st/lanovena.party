@@ -1,0 +1,19 @@
+domain: noticiascaracol.com
+name: 'Noticias Caracol'
+status: aprobado
+kind: digital
+country: CO
+language: es
+owner: 'Caracol Televisión'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como noticiero de Caracol Televisión, cadena privada colombiana consolidada.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/noticiascaracol.com' }
+  - { label: 'Página principal', url: 'https://www.noticiascaracol.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Noticias_Caracol' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticiascaracol.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

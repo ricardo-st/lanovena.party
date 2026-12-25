@@ -1,0 +1,39 @@
+{
+  "domain": "boadilladigital.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran un medio local con estructura editorial clara (secciones de noticias, opinión, cultura, empresas…) centrado en Boadilla del Monte. Sin embargo, no se dispone de prueba externa que lo respalde: no hay entrada en Wikipedia ni Wikidata, y los verificadores (E3) no arrojaron resultados, lo cual no prueba fiabilidad por sí solo. El propietario tampoco consta en ninguna prueba. Al faltar confirmación externa, la regla indica que sin dudas se opta por 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://boadilladigital.es/",
+      "own": true,
+      "text": "título: Periódico digital de Boadilla del Monte y Comunidad de Madrid; og:site_name: Boadilladigital; descripción: Medio de comunicación independiente, centrado la información sobre Boadilla del Monte, Comunidad de Madrid, educación, cultura, empresas, gastronomía, salud o belleza"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://boadilladigital.es/quienes-somos/",
+      "own": true,
+      "text": "Facebook Instagram X Youtube Registrarse Portada BOADILLA DEL MONTE Ayuntamiento Elecciones municipales 2019 Elecciones municipales 2023 En Boadilla Fiestas COMUNIDAD DE MADRID EMPRESAS Noticias Empleo Emprendedores Empresas de la zona Escaparate EDUCACIÓN Y JUVENTUD Colegios Juventud Universidades CULTURA Cine Eventos Teatro EN CLAVE MOTOR SALUD Y BELLEZA DEPORTES GASTRONOMÍA Y OCIO Noticias de ocio Noticias gastronómicas Hosteleros a fondo Recetario PÓDCAST VÍDEOS Reportajes Tecnología clara OPINIÓN Curiosidades, ¿cuánto sabes de…? The Conversation Cuéntanos MASCOTAS Noticias Mi compañero y yo Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar jueves, dici…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22boadilladigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Modo14, la nueva plataforma con inteligencia artificial de la Comunidad de Madrid para preparar la PAU de 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

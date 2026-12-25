@@ -1,9 +1,9 @@
 {
   "domain": "elinformador.es",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2026-12-25",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como 'periódico digital independiente' (E1), pero su aviso legal no identifica propietario ni redacción, mostrando solo un menú de categorías genéricas que incluye secciones de bajo valor periodístico como 'Faltas DGT' y 'Festivos' (E2). Wikipedia solo desambigua otros diarios homónimos en Latinoamérica; no hay entrada para este dominio español (E3). No aparece en verificadores (E4), lo cual no es prueba de fiabilidad. La ausencia de propietario identificado, la falta de respaldo externo y el contenido del aviso legal apuntan a una posible granja de contenido o sitio SEO. Sin pruebas suficientes para aprobar ni vetar, se remite a revisión.",
+  "reasoning": "E1 y E2 son afirmaciones del propio medio que no pueden bastar por sí solas. E3 muestra que Wikipedia solo tiene una página de desambiguación con diarios homónimos en Colombia, México y Venezuela, ninguno vinculado a este dominio .es, por lo que no hay prueba externa de identidad ni trayectoria. E4 confirma que los verificadores no tienen resultados sobre este medio, pero la ausencia de señalamientos no equivale a aval de fiabilidad. No se ha podido obtener RDAP (404), así que tampoco hay datos de registro. Sin propietario identificado, sin redacción conocida, sin confirmación externa y sin historial verificable, las dudas impiden aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Investigación a Vox por fondos y registro policial en su sede en Madrid"
+      "text": "Fiscalía Europea investiga contratos de Vox y pide inmunidad de Buxadé"
     }
   ],
   "failures": [

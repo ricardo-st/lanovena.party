@@ -1,0 +1,20 @@
+domain: prnewswire.com
+name: 'PR Newswire'
+status: revisar
+kind: agregador
+country: US
+language: en
+owner: 'CEI Communications (Cision)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como distribuidor de comunicados de prensa, no como medio editorial; funciona como agregador de notas de prensa de terceros.'
+  - 'Sin verificaciones externas ni confirmación independiente del propietario actual.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/prnewswire.com' }
+  - { label: 'Página principal', url: 'https://www.prnewswire.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.prnewswire.com/about-pr-newswire/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q376399' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22prnewswire.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

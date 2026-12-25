@@ -1,0 +1,20 @@
+domain: zendalibros.com
+name: 'Zenda · Autores, libros & cía'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Zenda como revista literaria digital española con web oficial en zendalibros.com.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/zendalibros.com' }
+  - { label: 'Página principal', url: 'https://www.zendalibros.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.zendalibros.com/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Zenda' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q85879530' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22zendalibros.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

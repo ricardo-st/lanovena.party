@@ -1,0 +1,17 @@
+domain: cambioslegales.es
+name: 'CambiosLegales'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Servicio comercial de agregación legislativa con resúmenes de IA, no un medio periodístico tradicional.'
+  - 'Sin propietario ni redacción identificados; sin prueba externa ni resultados en verificadores.'
+evidence:
+  - { label: 'Página principal', url: 'https://cambioslegales.es/es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cambioslegales.es/es/sobre-nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cambioslegales.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

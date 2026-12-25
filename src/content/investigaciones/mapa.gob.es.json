@@ -1,0 +1,46 @@
+{
+  "domain": "mapa.gob.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio mapa.gob.es pertenece al Ministerio de Agricultura, Pesca y Alimentación, según se confirma en la página oficial (E1) y el aviso legal (E2). Wikidata (E3) corrobora que es un ministerio del Gobierno de España con web oficial en ese dominio. Al ser un organismo gubernamental español (gob.es), es una fuente primaria oficial. No hay señalamientos en verificadores (E4). Cumple los criterios de aprobación como fuente oficial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.mapa.gob.es/es/",
+      "own": true,
+      "text": "título: Ministerio de Agricultura, Pesca y Alimentación; og:site_name: Ministerio de Agricultura, Pesca y Alimentacion; descripción: Propuesta y ejecución de la política del Gobierno en materia de recursos agrícolas, ganaderos y pesqueros, de industria agroalimentaria, de desarrollo rural y de alimentación."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.mapa.gob.es/es/atencion-al-ciudadano/aviso-legal",
+      "own": true,
+      "text": "Castellano English Français Català Galego Euskara Valencià Buscar Buscar Menu de navegacion Menú . Castellano Castellano English Français Català Galego Euskara Valencià Cerrar Ministerio Sala de prensa Áreas de actividad Áreas de actividad › Cerrar X Agricultura Información relativa a las producciones y mercados agrícolas, gestión y aspectos relacionados Ganadería Información relativa a producción y mercados, cabaña ganadera y aspectos relacionados Pesca Información sobre el sector pesquero y acuícola e información relativa a la flota pesquera, recursos y reservas marinas Alimentación Información y datos Desarrollo rural Información relativa a las líneas de actuación para impulsar el desarrollo del medio rural e información relacionada PAC Toda la información sobre la Política Agraria Comú…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3032313",
+      "own": false,
+      "text": "Ministerio de Agricultura, Pesca y Alimentación: Ministerio del Gobierno de España. Es: ministerio de agricultura, ministerio de España, ministerio de alimentación, ministerio de pesquería. País: España. Desde: 1933. Web oficial: https://www.mapa.gob.es/ (el dominio mapa.gob.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mapa.gob.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno en funciones prorroga las ayudas extraordinarias al gasóleo agrario y pesquero hasta el 31 de enero"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

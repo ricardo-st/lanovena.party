@@ -1,0 +1,33 @@
+{
+  "domain": "diarioevolucion.com.mx",
+  "status": "vetado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido obtener la página legal ni datos RDAP del dominio, por lo que no hay información sobre el propietario ni la redacción. La propia página (E1) se presenta como un diario regional del Estado de México, pero sin prueba externa que lo respalde. No existe página legal accesible y no hay resultados en verificadores (E2), lo cual no aporta confianza adicional. Sin propietario identificable, sin redacción visible y sin aval externo, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diarioevolucion.com.mx/",
+      "own": true,
+      "text": "título: Diario Evolución | Las noticias en el momento; og:site_name: Diario Evolución; descripción: En Diario Evolución encontrarás las noticias más importantes del Estado de México en el momento en que suceden."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioevolucion.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Inicia marcha de “Marea Mexicana” en 57 sedes en defensa de la autonomía del INE"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

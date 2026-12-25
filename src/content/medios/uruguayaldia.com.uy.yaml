@@ -1,0 +1,16 @@
+domain: uruguayaldia.com.uy
+name: 'Uruguay Al Día'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificables; el aviso legal carece de información.'
+  - 'Medio supuestamente uruguayo que publica titulares sobre el BOE español, señal clara de granja de contenido SEO.'
+evidence:
+  - { label: 'Página principal', url: 'https://uruguayaldia.com.uy/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://uruguayaldia.com.uy/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22uruguayaldia.com.uy%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo

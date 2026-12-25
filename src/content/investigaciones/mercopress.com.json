@@ -1,0 +1,58 @@
+{
+  "domain": "mercopress.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-25",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) identifican a MercoPress como agencia de noticias con base en Montevideo, Uruguay, activa desde 1993, con web oficial en mercopress.com. La página principal (E2) confirma su perfil editorial centrado en América Latina y Mercosur. Los resultados de verificadores (E6) no señalan al medio por contenidos falsos. Sin embargo, Wikipedia describe la propiedad como \"gobierno británico\", lo cual es una afirmación inusual que no puede confirmarse con las pruebas disponibles y genera dudas sobre la independencia editorial. No hay prueba externa adicional sobre el propietario real ni sobre su orientación. Pesa más la identificación consolidada en dos fuentes externas como agencia legítima, pero la cuestión de la propiedad no está resuelta. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mercopress.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-08-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://en.mercopress.com/",
+      "own": true,
+      "text": "título: News from Latin America and Mercosur — MercoPress; og:site_name: MercoPress; descripción: Read News, Stories and Insight Analysis from Latin America and Mercosur. Politics, Economy, Business and Investments in South America."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://en.mercopress.com/about-mercopress",
+      "own": true,
+      "text": "Current Edition Topics Agriculture Economy Energy \u0026 Oil Entertainment Environment Fisheries Health \u0026 Science Investments Politics Real Estate Tourism Regions Antarctica Argentina Brazil Chile Falkland Islands International Latin America Mercosur Pacific Alliance Paraguay Unasur United States Uruguay Venezuela News Archive MercoPress, en Español Search Login Search Get our news on your inbox! Suscribe x Oops! Wrong login information You must login to vote comments --\u003e Remember me Login Forgot password Login with Facebook Create an account Follow us on Facebook Follow us on Twitter Get our news on your inbox! Suscribe About MercoPress. | Mercosur | --\u003e RSS Feeds | Contact us | Advertise © Copyright 1997 - 2019, MercoPress."
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/MercoPress",
+      "own": false,
+      "text": "MercoPress. Organización. MercoPress es una agencia de noticias propiedad del gobierno británico en línea con base en Montevideo, Uruguay. Opera desde 1993 sobre su área de influencia en el Atlántico Sur, incluidos los territorios insulares y la Antártida. que sirve como acceso de la región al Atlántico Sur y sus vastos recursos."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3431351",
+      "own": false,
+      "text": "MercoPress: Organización. Es: organización, agencia de noticias. País: Uruguay. Desde: 1993. Web oficial: http://en.mercopress.com (el dominio mercopress.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mercopress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Versiones enfrentadas sobre si la inteligencia española advirtió de la entrada masiva en Ceuta - MercoPress (MercoPress) | Por qué las Islas Falkland son británicas - MercoPress (MercoPress) | Trump rechaza los pedidos de regular la IA y apunta contra el CEO de Anthropic - MercoPress (MercoPress) | La Fiscalía de Paraguay imputa a Santiago Peña y pide su prisión preventiva por la caída de Ueno Bank - MercoPress (MercoPress) | Ofrecen dinero falso chileno en redes sociales - MercoPress (MercoPress)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Kicillof y Milei, en empate técnico rumbo a 2027, según una encuesta de Zentrix"
+    }
+  ],
+  "failures": []
+}

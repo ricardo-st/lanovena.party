@@ -1,0 +1,18 @@
+domain: artscendo.de
+name: 'ArtScendo'
+status: revisar
+kind: digital
+country: DE
+language: de
+owner: 'doc4pets GmbH'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (doc4pets GmbH) con datos registrales verificables.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'Página principal', url: 'https://artscendo.de/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://artscendo.de/impressum/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22artscendo.de%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-25
+vettedBy: modelo
