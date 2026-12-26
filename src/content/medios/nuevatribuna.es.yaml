@@ -4,14 +4,14 @@ status: revisar
 kind: digital
 country: ES
 language: es
-orientation: cen-izq
-admiralty: D
+orientation: der
+admiralty: B
 reasons:
-  - 'Wikidata lo identifica como medio de comunicación digital desde 2008, pero un verificador externo lo señala por difundir bulos (E2).'
-  - 'Un verificador externo (''Patriotas del bulo'') documenta contenido falso repetido; no llega a veto total pero sí resta fiabilidad.'
-  - 'No consta propietario ni redacción identificada en las pruebas disponibles.'
+  - 'Wikidata lo identifica como medio digital español desde 2008.'
+  - 'Sin señalamientos en verificadores, pero tampoco confirmación externa adicional.'
+  - 'Propietario y redacción no identificados; falta criterio editorial externo.'
 evidence:
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q121046342' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nuevatribuna.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-09
+vettedAt: 2026-12-26
 vettedBy: modelo

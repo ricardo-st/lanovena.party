@@ -1,0 +1,16 @@
+domain: qpaso.ar
+name: 'qpasó'
+status: vetado
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Agregador de contenidos sin propietario identificable, sin página legal y sin verificación externa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/qpaso.ar' }
+  - { label: 'Página principal', url: 'https://qpaso.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22qpaso.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

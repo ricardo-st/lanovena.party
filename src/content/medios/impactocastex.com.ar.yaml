@@ -1,17 +1,17 @@
 domain: impactocastex.com.ar
 name: 'Impacto Castex'
 status: revisar
-kind: digital
+kind: diario
 country: AR
 language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores); solo autodescripción.'
-  - 'Propietario y redacción no identificados; sin página legal accesible.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad del medio.'
+  - 'No se encontró página legal ni propietario identificado.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/impactocastex.com.ar' }
   - { label: 'Página principal', url: 'https://impactocastex.com.ar/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22impactocastex.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-19
+vettedAt: 2026-12-26
 vettedBy: modelo

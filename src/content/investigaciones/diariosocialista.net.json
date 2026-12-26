@@ -1,9 +1,9 @@
 {
   "domain": "diariosocialista.net",
   "status": "revisar",
-  "vettedAt": "2026-12-16",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "El dominio es muy reciente (octubre 2024, E1) y se presenta como «órgano de expresión» del Movimiento Socialista (E2). Wikidata (E4) confirma que diariosocialista.net es la web oficial de ese movimiento político, lo cual encaja con la categoría de organizador. Sin embargo, no hay prueba externa independiente que valide su fiabilidad periodística: no aparece en Wikipedia como medio, los verificadores no tienen resultados (E5) —lo cual no prueba nada positivo— y el titular analizado (E6) contiene una afirmación extraordinaria difícil de verificar. La falta de propietario individual identificable y la ausencia de redacción acreditada generan dudas razonables sobre su rigor editorial. Con estas incertidumbres, la decisión prudente es «revisar».",
+  "reasoning": "Wikidata (E4) vincula diariosocialista.net como web oficial de 'Movimiento Socialista', descrito como movimiento político y social de ideología comunista, no como un periódico. El propio medio se presenta como 'Órgano de expresión e información del Movimiento Socialista' (E2), lo que indica ser un canal de comunicación de una organización política más que un medio periodístico independiente. No hay prueba externa de redacción identificada ni de propietarios distintos de la organización. El dominio es muy reciente (E1). Al no poder confirmarse con pruebas externas que sea un medio de comunicación reconocido, y tratándose de un órgano de un partido, se clasifica como 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -44,7 +44,7 @@
       "id": "E6",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Condena al exministro Jorge Fernández Díaz: 12 años de cárcel por tapar los papeles de Bárcenas"
+      "text": "Un policía de la Audiencia Nacional, acusado de vender datos reservados a delincuentes civiles"
     }
   ],
   "failures": []

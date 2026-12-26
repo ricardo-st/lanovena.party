@@ -1,0 +1,18 @@
+domain: hosteltur.com
+name: 'Hosteltur'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio especializado en turismo con más de 30 años de actividad y dominio registrado en 1999.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/hosteltur.com' }
+  - { label: 'Página principal', url: 'https://www.hosteltur.com' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.hosteltur.com/dosier' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22hosteltur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

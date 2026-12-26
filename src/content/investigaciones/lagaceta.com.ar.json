@@ -1,0 +1,58 @@
+{
+  "domain": "lagaceta.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) describe La Gaceta como un periódico de la provincia de Tucumán, Argentina, activo desde 1912, con web oficial en el dominio lagaceta.com.ar. Wikipedia (E4) lo menciona en una página de desambiguación, lo que confirma su notoriedad aunque no aporta detalles adicionales. No hay resultados negativos en verificadores (E6). El propio medio se identifica como diario tucumano (E2, E3), y el registro del dominio es antiguo (E1). Según las reglas, si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. Falta confirmar el propietario por prueba externa, pero eso no bloquea la aprobación cuando Wikidata ya lo cataloga como periódico.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lagaceta.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 1996-10-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lagaceta.com.ar/",
+      "own": true,
+      "text": "título: LA GACETA - Noticias y actualidad de Tucumán; og:site_name: La Gaceta; descripción: El diario de Tucumán, noticias 24 horas online - San Miguel de Tucumán - Argentina - Ultimo momento - Ultimas noticias"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lagaceta.com.ar/",
+      "own": true,
+      "text": "Suscribite Ingresar Últimas noticias Notas exclusivas Sociedad Seguridad Más Dólar blue $1.685 / $1.705 Oficial $1.629 / $1.629 Alerta del SMN Tucumán, bajo alerta roja por tormentas fuertes durante la madrugada del sábado El organismo advirtió sobre la posibilidad de lluvias severas, intensa actividad eléctrica, ocasional caída de granizo y ráfagas de viento. Fuga de gas Los vecinos evacuados regresaron a sus casas y se restableció el suministro eléctrico Tras el operativo de seguridad en la zona de las avenidas Colón y Roca, los residentes pudieron volver a sus viviendas luego de que personal especializado verificara que no hubiera riesgos en los inmuebles. REGISTRO DE ACCIDENTES Más de 2.200 personas fueron atendidas en las guardias de los hospitales de Tucumán durante Navidad San Martí…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Gaceta",
+      "own": false,
+      "text": "La Gaceta. página de desambiguación de Wikimedia. La Gaceta puede hacer referencia a:"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4819957",
+      "own": false,
+      "text": "La Gaceta: diario de la provincia de Tucumán, Argentina. Es: periódico. País: Argentina. Desde: 1912. Web oficial: http://www.lagaceta.com.ar/ (el dominio lagaceta.com.ar)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lagaceta.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las otras caras del caso Érika: narcotráfico, violencia y poder detrás del femicidio que conmovió a Tucumán"
+    }
+  ],
+  "failures": []
+}

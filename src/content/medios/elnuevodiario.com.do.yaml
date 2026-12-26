@@ -1,0 +1,17 @@
+domain: elnuevodiario.com.do
+name: 'El Nuevo Diario'
+status: revisar
+kind: diario
+country: DO
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Se identifica como diario dominicano, pero solo según su propia web.'
+  - 'Sin pruebas externas (Wikipedia, verificadores) que corroboren su fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://elnuevodiario.com.do/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elnuevodiario.com.do/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elnuevodiario.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

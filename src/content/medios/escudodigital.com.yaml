@@ -5,14 +5,14 @@ kind: digital
 country: ES
 language: es
 orientation: n/a
-admiralty: D
+admiralty: C
 reasons:
-  - 'Se identifica como diario digital de seguridad y tecnología, pero sin propietario externo confirmado.'
-  - 'Sin resultados en verificadores; no hay prueba externa de fiabilidad.'
+  - 'Medio con actividad editorial consistente sobre ciberseguridad y defensa, pero sin prueba externa que lo respalde.'
+  - 'Sin verificaciones externas ni ficha en Wikipedia/Wikidata.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/escudodigital.com' }
   - { label: 'Página principal', url: 'https://www.escudodigital.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.escudodigital.com/internacional/rusia/en-moscu-viven-tranquilos-mientras-nosotros-ponemos-los-muertos-el-impuesto-de-sangre-que-alimenta-la-guerra-de-putin.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22escudodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-24
+vettedAt: 2026-12-26
 vettedBy: modelo

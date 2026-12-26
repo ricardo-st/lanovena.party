@@ -1,0 +1,21 @@
+domain: financialexpress.com
+name: 'The Financial Express (India)'
+status: aprobado
+kind: diario
+country: IN
+language: en
+owner: 'Indian Express Limited'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que es un diario de negocios indio con propietario identificado (Indian Express Limited).'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/financialexpress.com' }
+  - { label: 'Página principal', url: 'https://www.financialexpress.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.financialexpress.com/about-us/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Financial_Express' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1332561' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22financialexpress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

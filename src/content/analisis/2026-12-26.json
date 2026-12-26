@@ -1,0 +1,1570 @@
+{
+  "day": "2026-12-26",
+  "vetted": [
+    {
+      "domain": "acento.com.do",
+      "status": "revisar",
+      "reason": "Wikipedia menciona 'el periódico dominicano Acento' en una página de desambiguación, confirmando su existencia pero sin detallar propietario ni redacción."
+    },
+    {
+      "domain": "financialexpress.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que es un diario de negocios indio con propietario identificado (Indian Express Limited)."
+    },
+    {
+      "domain": "dominicos.org",
+      "status": "aprobado",
+      "reason": "Wikidata confirma que dominicos.org es la web oficial de la Orden de Predicadores."
+    },
+    {
+      "domain": "agroempresario.com",
+      "status": "revisar",
+      "reason": "Medio con antigüedad (2009) y actividad editorial en el sector agropecuario, pero sin propietario identificado ni prueba externa."
+    },
+    {
+      "domain": "elcotidiano.es",
+      "status": "revisar",
+      "reason": "Propietario no identificado claramente; solo consta 'Editorial Stay Connected' sin más datos."
+    },
+    {
+      "domain": "apnoticias.pe",
+      "status": "vetado",
+      "reason": "Sin prueba externa que confirme identidad; el nombre podría confundirse con Associated Press."
+    },
+    {
+      "domain": "espormadrid.es",
+      "status": "revisar",
+      "reason": "El medio se autodefine como blog, sin estructura editorial profesional identificada."
+    },
+    {
+      "domain": "cmmedia.es",
+      "status": "aprobado",
+      "reason": "Medio público autonómico español (excepción a sanción UE), identificado en Wikidata como emisora de televisión con dominio oficial."
+    },
+    {
+      "domain": "unbuendiaenmadrid.com",
+      "status": "revisar",
+      "reason": "Blog de ocio/planes sin propietario ni redacción identificados."
+    },
+    {
+      "domain": "cronicadelpoder.com",
+      "status": "revisar",
+      "reason": "No se identifica propietario ni equipo editorial en las páginas del propio medio."
+    },
+    {
+      "domain": "elnuevodiario.com.do",
+      "status": "revisar",
+      "reason": "Se identifica como diario dominicano, pero solo según su propia web."
+    },
+    {
+      "domain": "galiciapress.es",
+      "status": "revisar",
+      "reason": "Propietario y redacción identificados en aviso legal (Pomba Press, SL)."
+    },
+    {
+      "domain": "hosteltur.com",
+      "status": "revisar",
+      "reason": "Medio especializado en turismo con más de 30 años de actividad y dominio registrado en 1999."
+    },
+    {
+      "domain": "lagaceta.com.ar",
+      "status": "aprobado",
+      "reason": "Wikidata lo cataloga como periódico argentino con web oficial en este dominio; sin señales negativas en verificadores."
+    },
+    {
+      "domain": "lavoz.com.ar",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata confirman que es un periódico argentino con propietario (Grupo Clarín) y web oficial en este dominio."
+    },
+    {
+      "domain": "lavozdeasturias.es",
+      "status": "aprobado",
+      "reason": "Diario identificado en Wikipedia y Wikidata como periódico de Oviedo, España, desde 1923."
+    },
+    {
+      "domain": "listindiario.com",
+      "status": "revisar",
+      "reason": "Dominio registrado desde 1999 y autodefinido como periódico, pero sin prueba externa (Wikipedia, Wikidata) que lo confirme."
+    },
+    {
+      "domain": "noticiasbierzo.es",
+      "status": "revisar",
+      "reason": "Propietario identificado como Grupo Social Media Comunicación, pero sin verificación externa."
+    },
+    {
+      "domain": "qpaso.ar",
+      "status": "vetado",
+      "reason": "Agregador de contenidos sin propietario identificable, sin página legal y sin verificación externa."
+    },
+    {
+      "domain": "okdiario.com",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como periódico digital español con web oficial en okdiario.com."
+    },
+    {
+      "domain": "escudodigital.com",
+      "status": "revisar",
+      "reason": "Medio con actividad editorial consistente sobre ciberseguridad y defensa, pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "diariosocialista.net",
+      "status": "revisar",
+      "reason": "Es el órgano de expresión de un movimiento político (Movimiento Socialista), no un periódico independiente."
+    },
+    {
+      "domain": "elconstitucional.es",
+      "status": "revisar",
+      "reason": "Medio autodescrito sin prueba externa suficiente; solo E4 vincula vagamente al propietario (Hugo Pereira)."
+    },
+    {
+      "domain": "vivirediciones.es",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal propio (VIVIR EDICIONES, S.L.), pero sin prueba externa que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "gaceta.es",
+      "status": "revisar",
+      "reason": "El medio se identifica como periódico de la Iberosfera con línea derechista, pero no consta propietario externo confirmado."
+    },
+    {
+      "domain": "impactocastex.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad del medio."
+    },
+    {
+      "domain": "eldiariodemadrid.es",
+      "status": "revisar",
+      "reason": "Wikipedia lo describe como 'medio digital' pero no como periódico/diario/agencia, por lo que no aplica la aprobación automática."
+    },
+    {
+      "domain": "aqui.madrid",
+      "status": "revisar",
+      "reason": "Propietario y equipo editorial identificados en su propio aviso legal."
+    },
+    {
+      "domain": "diarioneuquino.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "murciaplaza.com",
+      "status": "revisar",
+      "reason": "Se identifica como periódico digital murciano con dominio desde 2011, pero sin prueba externa (Wikipedia/Wikidata) que lo respalde."
+    },
+    {
+      "domain": "nuevatribuna.es",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como medio digital español desde 2008."
+    },
+    {
+      "domain": "diario-red.com",
+      "status": "revisar",
+      "reason": "Propiedad intelectual identificada (Pablo Iglesias, Nacho Iglesias), pero sin prueba externa que lo corrobore."
+    },
+    {
+      "domain": "lawandtrends.com",
+      "status": "revisar",
+      "reason": "Se identifica como diario jurídico digital español con secciones editoriales definidas."
+    },
+    {
+      "domain": "pasqualepillitteri.it",
+      "status": "revisar",
+      "reason": "Es la web personal de un ingeniero informático, no un medio con redacción identificada."
+    },
+    {
+      "domain": "emergent.sh",
+      "status": "revisar",
+      "reason": "Es la web de una empresa de tecnología (plataforma SaaS de creación de apps con IA), no un medio de comunicación."
+    },
+    {
+      "domain": "shattered.io",
+      "status": "revisar",
+      "reason": "Sin prueba externa que identifique propietario ni redacción; la página About mezcla el proyecto académico SHAttered con un portal de noticias genérico."
+    },
+    {
+      "domain": "opentools.ai",
+      "status": "revisar",
+      "reason": "El medio se autodefine como directorio/agregador de herramientas de IA, no como periódico ni agencia."
+    },
+    {
+      "domain": "felloai.com",
+      "status": "vetado",
+      "reason": "Dominio muy reciente (2024) sin propietario ni redacción identificados; contenido tipo blog SEO con listas y comparativas."
+    },
+    {
+      "domain": "aiweekly.co",
+      "status": "revisar",
+      "reason": "Sin prueba externa de identidad editorial; el propio medio se presenta como agregador de noticias de IA."
+    },
+    {
+      "domain": "box-office.es",
+      "status": "revisar",
+      "reason": "Propietario identificado: Duesse Communication Italia, editorial italiana establecida desde 1992."
+    },
+    {
+      "domain": "estrelladigital.com.co",
+      "status": "vetado",
+      "reason": "Sin propietario identificable, sin página legal y sin verificación externa alguna."
+    },
+    {
+      "domain": "dondego.es",
+      "status": "revisar",
+      "reason": "Wikidata lo cataloga como publicación periódica española desde 2023."
+    },
+    {
+      "domain": "foopsy.com",
+      "status": "vetado",
+      "reason": "Plataforma social/app sin condición de medio informativo; sin propietario ni redacción identificados; sin verificaciones externas."
+    },
+    {
+      "domain": "emprendedores.es",
+      "status": "revisar",
+      "reason": "Web inaccesible (HTTP 403) y sin registro RDAP; no se puede confirmar actividad ni identidad editorial."
+    },
+    {
+      "domain": "financialfood.es",
+      "status": "revisar",
+      "reason": "Sin página legal, sin RDAP, sin propietario ni redacción identificados."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 178,
+      "picked": [
+        {
+          "title": "El BOE confirma que los caseros no podrán subir el precio del alquiler a estos inquilinos hasta el 31 de diciembre de 2027",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQOUdXWE85STNrMnpJTmFaZXBCcFFVN2JMQWk5YVFhZzlpb25NNksxS0dwMVphXzN5QUlMYTVMQTRlTlI0TFZqR3NVOXdsamxndFRBR1FRNVdieHczNUdFWW1fM2k3U0tfbVFhazBzM194SWJEU1hjNGIxWVBENnVkcGY0OGpDVEloWFRKM1lBZUpKcE5sUmZUV0JiUGFub0hGNTE3eU5UVERBZ0xuX1h5NHNUMHNqdEJhNmdHc3VaWmdkSnpxRVR3NER6a2N6bmptOUFaaHhrLUpER3k3Tnd6aUNxN19XVGtkM051RUVMMlZXS2ZD0gH6AUFVX3lxTE0wd1hRQWlUOXlxLVMxYllKSUFuUmk4QTNmR3EyRVU1Y0ZzcUtGLVBtNFNwNWh2WHhXakhra2VQeHNtZ3lGOTRQMXdaRlBQclhsZVAxREJvaFk1UUJsaDU5RzZtVnBnZEFhZ2JPcjZIWVVHRmNFN2hRZ0d0Z3BlTVNOdWpRSEJyWm9vc1NwdFNPNDhBbnJUMUQ3MmRjMVNzVVltR05zWG9SUjZPaXF2dzF6YzQ5bFVqYVJKRnVaUERoamFhZXNxeXVVbmtubGQxSGZYbW5INXNrenpsdE1wcWpTX1pjYkZEVXNrOTItWVVYVmNCNko0bEdCaWc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Confirmada en el BOE la subida del Ingreso Mínimo Vital: así quedará desde el 1 de enero de 2027",
+          "outlet": "Las Provincias",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFlmN09VUEF2RTlRSTIwNHhDVm1FUGtRZVhXZFF0NTZFNm5wdHVmZTRZN01FaXNFMFlZRGR2OF92ZDFPREgxOFNFS2NWMEFsdHVQY1NZMlM1a1NzYWVDM2pUbE9CVjlNLWU3VnNpWEE5a1dTOWdsZlZHcG02OFVrVGJsdjkxbWVZMGlaU01zaE1SZjBScmdodmo4LVQ5TnFSUWgwSVhFemMtcTN2ZXNlUjVrdmR0a09qZDZQa3BB0gHDAUFVX3lxTFBkaEF0a2NrNWdZWGFuYjRRTEhnOGlqdkYwTUczZ1E2STNPWkI3Ym04N3dVS2JLaTNWdm14X29GcnpxUTNITW9QMmNGYmN5YzdINkFPRE16a25JNWpxR3lSQUlhdmc3Y29yUEJjXzRNX3FhdklKYzRocUVGc0tPaFc3U0tuMFlRR1dnaWJnbDFPS0gwbG9XVXZkUXFTWmQyay1nZFFkWHFNY3JYNnBhWGt1MlVldnBVWXhubzZpTmozYklnUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ronda de consultas del Rey: nueve partidos y Feijóo, el último el martes 29",
+          "outlet": "Estrella Digital",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2ZqU1dQZF9zaU1Kc3Q1R3U3dUFlUVZ0bENldE5Qd0Z2N2pRVl9BQlNzUjNRVE5SSlRjUWhabFdxYVVxenJuZVdMT2VhemltX2xTMzcyT1dmWEtDeHlaMnZITEpKYm02WEp3TF8wSlFkTEpnaU0ySkZJVk1nVlcwSVhUcW16bmpsMzNkNHFJUk9xcmRKLXNoSmlnbHM2c0ZSZDRBNDJDeHN0THRkblRtVlhBaWpXWWFscTI5ZTVNcXQ0NElkNnNkcENBY0jSAdIBQVVfeXFMT1RsRElmYlE5UnhZRnIweEh2VEFjN0Q0WUE5TGxIN3BiaUR6cWJfR0xzNTdyRVVuR2NmSHNUMHJXTktkY0xsVlkxUGtQOHIybTNsa0VWMkJJQURRTWJUYklvWlN4amZSMDRjaWQ1QlVNa1FRcHB5YjhGZWd4dElBZGludGZxUkE1NEk4dU4xSXRKbV9UUXhmbjYybUpLNzIyTTZwOVZocTBLazQzZHA3YmdvSUFTTzJTTUlSQnB0UTFUb2tEQjNJbk9RSnp2X1BJRW1B?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El BOE publica la prórroga de las ayudas al transporte público",
+          "outlet": "Castilla-La Mancha Media (CMM)",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmlBWjN3VjB3RnhqbDRyenBpdmFUN1Z1bl96bGRUMGtRR3FTM0NhZzJNNGs3VlZQR3pGcjRVMDFNX0lYYlpXYjBBSFRTaWMyWjV4dkQzX1VXMzRUMGFTZHUwVTkxUEV1VnVfaVYwOTEtbXozZlB5cTNibG1VTmZfQmdwSVhjYUhQM1hEc3dUYmdDd0NNVXJrOHg1cXN2S1ZOdGM0cUIxTQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Cinco partidos no irán a las consultas del Rey sobre Feijóo",
+          "outlet": "Fuentes Informadas",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjZYOHpvV2twTGZxR2xHNzB1U0JGUnZJdHVxTFhHZzZhV1pkbU00TmNMQVFNNXQ3RGZtOUEzS3hNSUtIQzA0M2Q3TEpJdHozcWF0SmREZTc0QU01N3NFR1A3RjFoTG5QdFpGcjBUWWVxMTNsbzZxVEdtb2RNSnVmaEUtY3o4MlBhYmhuMzBfMU1OQ1ZSUV8tc3QxWUpKQlFDYXZCUGVZaC1QLTMyWVJGb1Rn?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "BOE 25 diciembre 2026 normas publicadas",
+        "reason": "Faltan los números completos del BOE de las publicaciones detectadas en titulares (IMV, alquileres, transporte)",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "El rey consulta a nueve partidos y a Feijóo el 29 de diciembre",
+        "bluf": "El rey consulta el 29 de diciembre a nueve partidos y a Feijóo; cinco partidos no acuden. El BOE publica el real decreto-ley del transporte público y la subida del Ingreso Mínimo Vital.",
+        "facts": [
+          {
+            "text": "Estrella Digital informa el 25 de diciembre de 2026 de que la ronda de consultas del rey abarca nueve partidos y a Alberto Núñez Feijóo, presidente del PP, como último, el martes 29 de diciembre.",
+            "quote": "Ronda de consultas del Rey: nueve partidos y Feijóo, el último el martes 29",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Fuentes Informadas informa el 25 de diciembre de 2026 de que cinco partidos no irán a las consultas del rey sobre Alberto Núñez Feijóo. La fuente no informa del nombre de esos partidos.",
+            "quote": "Cinco partidos no irán a las consultas del Rey sobre Feijóo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El BOE publica el real decreto-ley que prorroga para 2027 las bonificaciones de abonos y títulos multiviajes, aprobado por la Diputación Permanente del Congreso el 22 de diciembre de 2026 con 36 votos a favor y 6 en contra de Vox. El PP se negó a votar.",
+            "quote": "Las bonificaciones a los abonos y títulos multiviajes para servicios ferroviarios, autobuses estatales y transportes autonómicos y locales para el año 2027, aprobados por la Diputación Permanente del Congreso el pasado martes 22 de diciembre, ya se han publicado en el Boletín Oficial del Estado (BOE).",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Las Provincias informa el 25 de diciembre de 2026 de que el BOE confirma la subida del Ingreso Mínimo Vital, aplicada desde el 1 de enero de 2027.",
+            "quote": "Confirmada en el BOE la subida del Ingreso Mínimo Vital: así quedará desde el 1 de enero de 2027",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El rey propone a Feijóo como candidato tras cerrar la ronda de consultas el 29 de diciembre de 2026 y la investidura no se celebra en diciembre.",
+        "term": "probable",
+        "assumption": "Que ningún acuerdo entre grupos cambia la propuesta del rey tras la ronda del 29 de diciembre.",
+        "answer": {
+          "state": "respondida",
+          "text": "La ronda de consultas del rey cierra con Feijóo el 29 de diciembre; cinco partidos no acuden. El BOE publica el real decreto-ley de transporte público 2027 y la subida del Ingreso Mínimo Vital desde el 1 de enero. Falta el contenido de los pactos."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Fuentes Informadas",
+          "stance": "matiza",
+          "quote": "Cinco partidos no irán a las consultas del Rey sobre Feijóo"
+        },
+        {
+          "fact": 2,
+          "outlet": "Estrella Digital",
+          "stance": "contradice",
+          "quote": "Ronda de consultas del Rey: nueve partidos y Feijóo, el último el martes 29"
+        },
+        {
+          "fact": 3,
+          "outlet": "Vozpópuli",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Vozpópuli",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "La ronda del 29 podría ser solo una cita informativa y, con cinco partidos ausentes y el PP como anfitrión reacio, el rey podría proponer a otro candidato o repetir convocatoria en enero, moviendo la investidura fuera de diciembre por otra razón.",
+        "missing": "Falta la confirmación oficial de Casa del Rey y el cuerpo (no solo el titular) de Estrella Digital y Fuentes Informadas; ningún texto nombra a los cinco partidos ni explica si hubo elecciones previas."
+      },
+      "story": {
+        "title": "Feijóo cierra consultas el 29 de diciembre; investidura apuntada para enero de 2027",
+        "paragraphs": [
+          [
+            {
+              "text": "Estrella Digital informa de que la ronda de consultas del Rey abarca nueve partidos y termina con Alberto Núñez Feijóo el martes 29 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Estrella Digital",
+                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2ZqU1dQZF9zaU1Kc3Q1R3U3dUFlUVZ0bENldE5Qd0Z2N2pRVl9BQlNzUjNRVE5SSlRjUWhabFdxYVVxenJuZVdMT2VhemltX2xTMzcyT1dmWEtDeHlaMnZITEpKYm02WEp3TF8wSlFkTEpnaU0ySkZJVk1nVlcwSVhUcW16bmpsMzNkNHFJUk9xcmRKLXNoSmlnbHM2c0ZSZDRBNDJDeHN0THRkblRtVlhBaWpXWWFscTI5ZTVNcXQ0NElkNnNkcENBY0jSAdIBQVVfeXFMT1RsRElmYlE5UnhZRnIweEh2VEFjN0Q0WUE5TGxIN3BiaUR6cWJfR0xzNTdyRVVuR2NmSHNUMHJXTktkY0xsVlkxUGtQOHIybTNsa0VWMkJJQURRTWJUYklvWlN4amZSMDRjaWQ1QlVNa1FRcHB5YjhGZWd4dElBZGludGZxUkE1NEk4dU4xSXRKbV9UUXhmbjYybUpLNzIyTTZwOVZocTBLazQzZHA3YmdvSUFTTzJTTUlSQnB0UTFUb2tEQjNJbk9RSnp2X1BJRW1B?oc=5",
+                  "text": "nueve partidos y Feijóo, el último el martes 29"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Las Provincias, Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            },
+            {
+              "text": "Atlas News apunta a la semana del 11 de enero de 2027 para la investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Atlas News",
+                  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQVRLLTBNLXQycUE5amo5MVhzSEtuWmZpdW40Vm16VmZYMThUQVR0dnUxOEFkSzFVNzc1dXBHZXpwWks2RGpYdm5tZUpkQ0c4UUpHMDc0anoyVEcxMHpXc0NiR3JwSU9Pd2tpYzhvSnhhRlB5Z29zS3hERHg5V29pMGR0ZEFSSVZ1R0tub2p3YW5mYzA?oc=5",
+                  "text": "apunta el 24 de diciembre de 2026 a la semana del 11 de enero de 2027 para la investidura"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Importa para saber si Feijóo sale de las consultas como candidato y si el proceso se alarga.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que la fuente no nombra a ninguno de los cinco partidos — Fuentes Informadas dice que cinco partidos no irán a las consultas del Rey sobre Feijóo, sin nombrar a ninguno.",
+          "no responde a la pregunta — Qué.es informa de que el PP y Vox negocian el pacto para la investidura de Alberto Núñez Feijóo.",
+          "medio no adecuado: La publicación de una norma del BOE debe verificarse en el propio BOE, no en un medio regional. — Castilla-La Mancha Media informa de que el BOE publica la prórroga de las ayudas al transporte público.",
+          "las citas no lo dicen: que la prórroga se hace mediante real decreto-ley — Las bonificaciones a los abonos y títulos multiviajes se prorrogan para 2027 mediante un real decreto-ley.",
+          "medio no adecuado: Es un dato parlamentario oficial que un medio regional repite sin fuente experta. — El real decreto-ley recibió 36 votos a favor en la Diputación Permanente y 6 en contra de Vox; el PP se negó a votar.",
+          "medio no adecuado: Es una norma del BOE y debe confirmarse con la fuente oficial, no con un medio regional. — Las Provincias informa de que el BOE confirma la subida del Ingreso Mínimo Vital desde el 1 de enero de 2027."
+        ]
+      },
+      "durations": {
+        "analyse": 273.4,
+        "bodies": 1.1,
+        "contrast": 9.7,
+        "gather": 0.6,
+        "narrate": 41.6,
+        "redteam": 89,
+        "triage": 4.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 178,
+      "picked": [
+        {
+          "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html",
+          "letter": "B"
+        },
+        {
+          "title": "El sustituto de Peinado archiva la causa en España contra el empresario al que Begoña Gómez firmó dos cartas de recomendación",
+          "outlet": "El Norte de Castilla",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZlV1eU1FOEdJTmFFTmcxQkE0bG9TenZ1NFEwNXo1Z25uOXg0MDBCVE1LRDc0elFJV2lpNzUtS195QmlfNEJ5NWVnNUJvaXc5d19Sbml3THdsY3BHeHAtWC1sTFQ0dzBfRjdiT1M1Vy00eHRySjVtQnJUeTBoSFluTm9sTTZIYTZleTRTazBWcTh1QlVJcEtFU1N1YlptUmlfXzF6VDdabEZuaEhDMkhBYTN2bU9NT2plOWVPMjRtTQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El caso Montoro espera a Montoro: con la competencia resuelta, el juez citará a los principales imputados",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+          "letter": "B"
+        },
+        {
+          "title": "La investigación de la Audiencia Nacional sobre la financiación del PSOE complica el futuro del partido",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNldDTExyeDhmUXhiOU9WR21jS2p4RlhoQXRZZzBzMW53bk50eWE0RURhaTNxLVItb0NkSU9ZVFo1d2l6SWRnT3hBM2ZUa1ZFeTRNMVNaRFI5eU1pNVJ3MUZsQWNtei16VUMwOVlZbm1PeHE2UzlKWUVZQzZlZ2xjb2NYU3BKQ25ueFotLTY5UUplcGptOFgtWUdJTTg5Tkh5VFJyRXJTRWdGUTlQOUpyeWZSTUFqaWpQYURzcjE3TDZOQ2tXV0p4SUlQTXhkUzMtTjNNUGtHRXNtS0dFdEHSAeMBQVVfeXFMT1ZjZ29PMEFPYlhBZzJRQVRCTEVHTzFWdmtBVFgteC04cElfME84Q21sX0diMjBxeXJhVngtYV9Jd1pGWTNwSnhtamRnZzNGRE00RjdyWWVSZ3ZZdzdoQ1pPNDI3bTFHMUpNNFV0ZHd2SjU0bHUzQzRwVG5PaUZQZlE1XzltY1V0TW13d2J2RThVN0pjenBrQ0dHajJkTUxsN2pvcElVWjV1SFFCaHdhUjVLYmE2ckRrMlhXTDZSb2NkU3RnV2pCZW94dy0waUhCeXBtU1dvdFdlMzhjSUp1TVNqaWM?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El concejal detenido guardaba un pen sobre obras públicas y copias de informes de la UCO",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Quién es Carlos Valle, el juez que sustituye a Peinado y ha archivado la causa contra Barrabés",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazFldzJQdnNTUE05OFFYaDRBMXdLSm5qNkN1VjhCeV8xTDYyUE9USGNGcVNzR09ZV2U4T0pKWGxKYWx2dlJrelNQajdBWjJrSE9zYU8zbG9zT2Y3N1RuRUZoZ1BOMDB1UklFTWFyUzZEODVBMU15c3NiRUN3RlVDWmI2LXMxLVB3N0VEV0tqOF9LWG5OUUNQTTdpVV8xZWxxNGN0eU9EM2pHUXgxMEhFSjA0R2Qxb0ZtSWxLRUlZM2dodDV5VHlxLUJR0gHPAUFVX3lxTE8wSGxtbWR1YVFwejgwWjRFd3c5TjFSdlMydnlFbmp0b2hjYnpKWmp3TFVUclJpVHJPTWgxOEQ3UlZyZUR3UHE2ZVBlZEY2MDJLbXhVV1RoaG03NGJIM2pQZ0ZSdDhfRWRDQ2FtdzRuU0M0S0tKeVlxMFBFZnhOaThOZUJIVkI0SndSSHUyTmNXS3JxY2VDU1RqZFpESFJremEwMjZqUjNzbU5Nbl9lSG9iUjZFUHNsN3JCbjZkLVU0cmxlQ2Ezbk4xMHd0RlFGMA?oc=5",
+          "letter": "B"
+        }
+      ],
+      "gap": {
+        "query": "auto archivo causa Barrabés caso Begoña Gómez juez sustituto Peinado Tribunal Supremo",
+        "reason": "El auto de archivo es el hecho central del día pero no se ha localizado el texto judicial.",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "El juez archiva la causa contra Barrabés en el caso Begoña Gómez",
+        "bluf": "El juez archiva la causa contra Barrabés en el caso Begoña Gómez. La Audiencia de Tarragona deja el caso Montoro en el juez Rus, con una treintena de imputados, y Forestalia suma registros.",
+        "facts": [
+          {
+            "text": "eldiario.es informa de que la Audiencia Provincial de Tarragona dio al juez Rubén Rus la competencia del caso Montoro. Rus imputó en julio de 2025 a Cristóbal Montoro, exministro de Hacienda, y a una treintena de investigados por cohecho, prevaricación, tráfico de influencias y corrupción en los negocios. El CGT dice que el plazo expira el 26 de enero.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          },
+          {
+            "text": "ABC informa de que los registros del 14 de diciembre del caso Forestalia dejaron en el domicilio del edil de Zaragoza Alfonso Gómez Gámez, ex director general de Energía y Minas del Gobierno de Aragón, un pendrive 'Marcas obra pública' y copias de informes de la UCO. La causa examina prevaricación, cohecho pasivo, blanqueo y organización criminal.",
+            "quote": "Entre los efectos intervenidos en el domicilio de Zaragoza del edil Alfonso Gómez Gámez —ex director general de Energía y Minas del Gobierno de Aragón y concejal en el consistorio zaragozano, ya fuera del grupo socialista tras el arresto— figura un 'pendrive' etiquetado como 'Marcas obra pública'",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Vozpópuli informa el 25 de diciembre de 2026 de una investigación de la Audiencia Nacional sobre la financiación del PSOE. La fuente no informa de imputados, ni de diligencias practicadas, ni de fechas.",
+            "quote": "La investigación de la Audiencia Nacional sobre la financiación del PSOE complica el futuro del partido",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El juez Rubén Rus citará a Cristóbal Montoro y al resto de imputados del caso Montoro, y el caso Forestalia se instruirá en la Audiencia Nacional tras la inhibición del juzgado de Teruel.",
+        "term": "probable",
+        "assumption": "Los autos de la Audiencia Provincial de Tarragona sobre competencia no se revierten y Teruel mantiene su inhibición a favor de la Audiencia Nacional.",
+        "answer": {
+          "state": "respondida",
+          "text": "Cuatro frentes avanzan: archivo contra Barrabés en el caso Begoña Gómez; la Audiencia de Tarragona deja el caso Montoro, con una treintena de imputados, en el juez Rus; registros de Forestalia a un edil de Zaragoza; y la Audiencia Nacional mira la financiación del PSOE."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Onda Cero",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "HuffPost España",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Onda Cero",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "Título y resumen afirman que el juez archiva la causa contra Barrabés en el caso Begoña Gómez; ninguna de las tres fuentes menciona a Barrabés ni a Begoña Gómez: hablan del caso Montoro, del Forestalia y de una investigación sobre la financiación del PSOE.",
+        "unsupported": "(b): el traslado de Forestalia a la Audiencia Nacional por inhibición de Teruel no está en los hechos 1 ni 2 —el hecho 2 sitúa la instrucción aún en el juzgado de Teruel—; la inhibición solo consta como asunción.",
+        "verdict": "retirar",
+        "alternative": "Rus podría fijar solo las declaraciones de los principales investigados y aplazar el resto, y el caso Forestalia podría seguir instruyéndose en Teruel sin inhibición a la Audiencia Nacional.",
+        "missing": "Falta la fuente del archivo de Barrabés y el auto o notificación que acredite la inhibición de Teruel; ninguna de las tres fuentes tiene contraste."
+      },
+      "story": {
+        "title": "Registros en el caso Forestalia, competencia del caso Montoro y financiación del PSOE",
+        "paragraphs": [
+          [
+            {
+              "text": "ABC informa de que los registros del 14 de diciembre en el caso Forestalia hallaron en casa de Alfonso Gómez Gámez un pendrive 'Marcas obra pública' y copias atribuibles a la UCO.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "Los registros practicados el 14 de diciembre en el marco de la causa por el caso Forestalia"
+                },
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "Entre los efectos intervenidos en el domicilio de Zaragoza del edil Alfonso Gómez Gámez"
+                },
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "figura un 'pendrive' etiquetado como 'Marcas obra pública'"
+                },
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "además de copias impresas atribuibles a la Unidad Central Operativa (UCO) de la Guardia Civil"
+                }
+              ]
+            },
+            {
+              "text": "Gómez Gámez fue director general de Energía y Minas de Aragón y es concejal en Zaragoza, ya fuera del grupo socialista tras su arresto.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "ex director general de Energía y Minas del Gobierno de Aragón y concejal en el consistorio zaragozano, ya fuera del grupo socialista tras el arresto"
+                }
+              ]
+            },
+            {
+              "text": "La causa examina presuntos delitos de prevaricación, cohecho pasivo, blanqueo de capitales y pertenencia a organización criminal.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+                  "text": "ya examinan presuntos delitos de prevaricación, cohecho pasivo, blanqueo de capitales y pertenencia a organización criminal"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "elDiario.es informa de que la Audiencia Provincial de Tarragona dio al juez Rubén Rus la competencia del caso Montoro.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+                  "text": "La Audiencia Provincial de Tarragona dictó esta semana varios autos en los que se pronunciaba a favor de que el juez de instrucción Rubén Rus se quedara con el caso Montoro"
+                }
+              ]
+            },
+            {
+              "text": "El juez imputó en julio de 2025 a una treintena de investigados, entre ellos el exministro de Hacienda Cristóbal Montoro.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+                  "text": "en julio de 2025 el juez firmó una resolución en la que detallaba la trama e imputaba a una treintena de investigados"
+                },
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+                  "text": "Montoro imputado por usar Hacienda para favorecer a empresas"
+                }
+              ]
+            },
+            {
+              "text": "Según elDiario.es, Anticorrupción y los Mossos sospechan que Montoro usó un despacho para cobrar por modificar leyes desde el Gobierno.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+                  "text": "Tanto Anticorrupción como los Mossos sospechan que el político se valió de un despacho fundado por él mismo"
+                },
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/caso-montoro-espera-montoro-competencia-resuelta-juez-citara-principales-imputados_1_13756856.html",
+                  "text": "para recibir pagos a cambio de modificar leyes desde el propio Gobierno del que formaba parte"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Vozpópuli informa de una investigación de la Audiencia Nacional sobre la financiación del PSOE.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Vozpópuli",
+                  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNldDTExyeDhmUXhiOU9WR21jS2p4RlhoQXRZZzBzMW53bk50eWE0RURhaTNxLVItb0NkSU9ZVFo1d2l6SWRnT3hBM2ZUa1ZFeTRNMVNaRFI5eU1pNVJ3MUZsQWNtei16VUMwOVlZbm1PeHE2UzlKWUVZQzZlZ2xjb2NYU3BKQ25ueFotLTY5UUplcGptOFgtWUdJTTg5Tkh5VFJyRXJTRWdGUTlQOUpyeWZSTUFqaWpQYURzcjE3TDZOQ2tXV0p4SUlQTXhkUzMtTjNNUGtHRXNtS0dFdEHSAeMBQVVfeXFMT1ZjZ29PMEFPYlhBZzJRQVRCTEVHTzFWdmtBVFgteC04cElfME84Q21sX0diMjBxeXJhVngtYV9Jd1pGWTNwSnhtamRnZzNGRE00RjdyWWVSZ3ZZdzdoQ1pPNDI3bTFHMUpNNFV0ZHd2SjU0bHUzQzRwVG5PaUZQZlE1XzltY1V0TW13d2J2RThVN0pjenBrQ0dHajJkTUxsN2pvcElVWjV1SFFCaHdhUjVLYmE2ckRrMlhXTDZSb2NkU3RnV2pCZW94dy0waUhCeXBtU1dvdFdlMzhjSUp1TVNqaWM?oc=5",
+                  "text": "La investigación de la Audiencia Nacional sobre la financiación del PSOE complica el futuro del partido"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La base es baja: son tres fuentes originales, sin documento oficial, y ningún hecho aparece confirmado por otro medio; la fuente de Vozpópuli no da imputados, diligencias ni fechas.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 276.3,
+        "bodies": 0.8,
+        "contrast": 5.5,
+        "gather": 0.4,
+        "narrate": 48.7,
+        "redteam": 35.2,
+        "triage": 5.9
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 178,
+      "picked": [
+        {
+          "title": "La UE y la OTAN respaldan a Finlandia tras derribar un misil ruso que se dirigía a un arsenal militar",
+          "outlet": "El Cronista",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUjBGMzRHZ21iTkJTdlZjdGxFNGRydkZ6QTRfVElmOGhwUkUzZmota1AyT256VDkyQWx6SlhLejJ1MDg5U2dnQUZvQ2RKcktrRmV3Wjc5RFZLYktZYXVEZHRMU1NoNjVMZFROcGlQdHBpX2E2SmtpSXVvSU5fWVlGa2xTR01XRXFwTFExZVgtTDJzSFRsSmhNTXNkang4cUs5c3VpZVFRYnozQkp6Nmc1M1B3MU80WTFDTnVKNUw4UEM2WGNscGlVbFRvRWgtVDdjMjRHLVJ5VmpJem1LX0ZINHNn0gH8AUFVX3lxTFBfUUVIYkl2eURvbUVhVE5iNmJ6VkY2YXNvcmc2MjB2RXlVNk0yM0lmVDFsbjNOSUl1WUdvUWhDN1dDZm01WE1FcVd5cVJIekVnUHlGU3FzZ2hXY0J5alZZNGtWRnRGWGozZGtwZ0lvX1pMYkNQVDJMWlowRm5nV0tXS2kzc0dSdGhXYlU1TkNDUmdfWUpObEhfbll6X3liNkx4NmcwRjAtZ2ZEeDZESTdQYVdiVmVuOGtiTjhpQ05VUHlLY083dlNGMndZMmdXMVk5cU5CTHVfT0RXUk5aWFg2OUd0YjNiQmdqYmNKVkR0ZDJRZVcwOXZvZlN0bw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Cartera digital europea: venció el plazo para el DNI y el carné en el móvil",
+          "outlet": "Estrella Digital",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdThDZWJnX3NadnVsNzM1VHU0RkxCRGJxaHNwZnNYcEVZdVJVc1lMUE1taFZ1Q28xaWsxdjlGOTJOcW5uZ2lpYTMwU3ZBRUVqTHh3MlRmWGpBM2tCOVNEQTROMnh5dmJVZTZKREtzRUxiQ3NKSURXdU1rRm4tZFB2Yjh2T1VpcGJCZDdhc0FQOENKamdqUmZUaEtfdkE1VW9KMlo4NF9rM3dhLUtvZGlqSDhTM2xqV0pUb01adFdlY1RTeFYxQ1VDcEtRWdIB0AFBVV95cUxOMU1qVjhEeF9xT0F4WFJBN3hyanlEc2M0dXRub09DSVl1eklFdDE4NnJmYTY4NG93cWRoTVZjdE5rVmM0T3ZfREg0dk0zbzU3cmNQc2pfYjdpYVFVcWRlNno2UTBNNi1pVHpsdmZscURVdHVOT09xdTQ4Z1laY1RvbzM3RnNiMHNoNkFPWlZ4QzVVX1ZOZUlTOUdRWkozQTl6dzExeWdZc2QtSktHR1BVWm0wWkZPVm1XaUdzVWVZQ1BLMXBZa0w0b0RnZVhnbVVn?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Vence el plazo de la cartera digital europea para el DNI en el móvil",
+        "bluf": "Venció el plazo de la cartera digital europea para el DNI y el carné en el móvil, dice Estrella Digital. UE y OTAN respaldan a Finlandia. Ninguna fuente informa de crisis de gobierno ni elecciones.",
+        "facts": [
+          {
+            "text": "El Cronista informa el 25 de diciembre de 2026 de que la UE y la OTAN respaldan a Finlandia tras derribar un misil ruso que se dirigía a un arsenal militar. La fuente no informa de medidas concretas ni de efectos sobre España.",
+            "quote": "La UE y la OTAN respaldan a Finlandia tras derribar un misil ruso que se dirigía a un arsenal militar",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Estrella Digital informa el 25 de diciembre de 2026 de que venció el plazo de la cartera digital europea para el DNI y el carné en el móvil. La fuente no informa del calendario interno de España ni de sanciones.",
+            "quote": "Cartera digital europea: venció el plazo para el DNI y el carné en el móvil",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "España activa la versión móvil del DNI y del carné encajada en la cartera digital europea tras vencer el plazo; si no lo hace, queda expuesta a un procedimiento de infracción de la UE.",
+        "term": "probable",
+        "assumption": "El plazo vencido de la cartera digital europea es una obligación para los Estados miembros y no solo una fecha de calendario informativo.",
+        "answer": {
+          "state": "parcial",
+          "text": "Las fuentes informan del respaldo de la UE y la OTAN a Finlandia y del vencimiento, el 25 de diciembre de 2026, del plazo de la cartera digital europea. No informan de efectos sobre España ni de crisis o elecciones en un Estado mayor."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "confirma",
+          "quote": "La OTAN y la Unión Europea expresaron su plena solidaridad con Finlandia, mientras el Ministerio de Asuntos Exteriores finlandés citó al embajador ruso para exigir explicaciones."
+        },
+        {
+          "fact": 1,
+          "outlet": "The Objective",
+          "stance": "matiza",
+          "quote": "lo derribaron «en una zona donde no suponía ningún peligro para las personas que se encontraban en las inmediaciones» […] «La OTAN se solidariza plenamente con nuestro aliado, Finlandia. Seguiremos reforzando nuestras defensas a lo largo del flanco oriental»"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la base solo dice que venció el plazo y añade que la fuente no informa del calendario interno ni de sanciones de España; de ahí no se sigue que España active la versión móvil, y la advertencia sobre un procedimiento de infracción tampoco consta en la base ni en las fuentes.",
+        "verdict": "retirar",
+        "alternative": "El vencimiento del plazo puede indicar justamente que España aún no desplegó la versión móvil y se retrasa en el cumplimiento, con riesgo de infracción pero sin activación inminente.",
+        "missing": "Falta el texto íntegro de la nota de Estrella Digital (estado de implementación y obligaciones de España) y una fuente oficial sobre el calendario y sanciones del repositorio europeo de identidad digital."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "ningún hecho pasa la verificación",
+        "dropped": [
+          "medio no adecuado: Fuente única de Estrella Digital, sin documento oficial, sobre una norma europea que pide fuente experta u oficial. — Estrella Digital informa de que venció el plazo de la cartera digital europea para el DNI y el carné en el móvil."
+        ]
+      },
+      "durations": {
+        "analyse": 68.3,
+        "bodies": 0.5,
+        "contrast": 64.2,
+        "gather": 0.2,
+        "narrate": 19.7,
+        "redteam": 79.8,
+        "triage": 2.2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 178,
+      "picked": [
+        {
+          "title": "Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero: una vulneración del derecho a huelga, según los docentes",
+          "outlet": "Infobae",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmpndjZuT1hsTjBvbXU3QjF3YThwNWp0RHVEVy11NmlQRFBZZGZnSDBYU0lnTEo1dzN0dGJ3X2dkUXJ2ODFQRkhMWEZnR1ZqRjMybEt2VUpPQmc0LS00bjAzZkIyZHAtSTFIUDlDVk1PUDczdG5OcDBoMEpYSGZadEtnZFN5b1g2WVpMNlQ5OW93cEw2QVJvZWtHc3JTbmM1ZXhjbENPbUNIWGRnWTdjWmdBYU9xYXY1NWp6ejBFQXbSAdsBQVVfeXFMTXVQalhkdll2SEFGZk9WOXJ4R3R1dnoyRTl2OUJLUkpJdk9qam1PUzMwSl9wR0V5SzZtTmRhSVVGazJnTVdZZjhEX3BYd25YSHRKWVZCMDFiakY1aEg1QUFtOHRoaWZqSWR2Rm5ST2h0Z2FGYUxsWHVQOUY0OU5BMjRGMktDaVdyTnRoSzM5MTNDemROcFBqdzRqVDktbElwRjJ4emJCcU1ENjcyODZXT0l2WkhtYXNsdlNXUXJKVXJraGlzUnQwdzZ3MDJHUXFTVlBaTGh4UFVnV25F?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Almeida dispara el gasto social en un 63% respecto a la etapa de Manuela Carmena como alcaldesa",
+          "outlet": "Vozpópuli",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGF0aTVzWkFzWmlLVFN1ZFhrTFE2M0lWMkFFQmloUjBCVWs4LTlzVW9MRDlkVkMzbmswX3BaN2JtamExNFdrbjV3bVFKVE5WemVha1lLaXpRbmxObFEwV293TDVHT0h3aFlydldlVE9INXlBcVZPVEZpTlo0MGVmZkFoOGlhN3hNLXdJQWE1N25fLXJCWjBEamNWNXVmZnpVenJ2alAwTnlVYXZhdU84cGJZZXJfeXZRNW10eFR1SS1KcVVmZmxCR3A3bjdLWFowQWRJR1d30gHbAUFVX3lxTFBqelNyRjR2NldqcHpoVF9sWU9LaF9xWGZvVUhuMDcyNlNXRUYyQ1ZibENYM1dQRDhSSGs0OXNYU0t5cjluSlktMFd6cjdhR0gyN3VlUzZrWHB5Wmk2bTdNTGNRS0JMR0dWS3ZmVTBMcnF5Y3JRekpVbTlkZ1Fqc2hwRm5DSnl2ZVM1bG0xRGdXazQ0NjVsNzd1bklZZDNyd1l0aldnWHZubU8ycDZNb1JhSzR4Zmg1QmxObXVXel8wcHhQWGhuZ1EzMHYxakV2UUZKVEdHZGotWmtzdw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid obliga al profesorado en huelga a publicar las notas antes del 12 de enero",
+        "bluf": "Madrid exige al profesorado en huelga publicar las notas antes del 12 de enero, según Infobae; una vulneración del derecho a huelga, según los docentes. El gasto social de Almeida crece un 63% sobre Carmena.",
+        "facts": [
+          {
+            "text": "Infobae informa el 25 de diciembre de 2026 de que la Comunidad de Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero. Los docentes afirman que se trata de una vulneración del derecho a huelga. La fuente no informa del organismo que dicta la orden ni de las consecuencias del incumplimiento.",
+            "quote": "Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero: una vulneración del derecho a huelga, según los docentes",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Vozpópuli informa el 25 de diciembre de 2026 de que el gasto social del Ayuntamiento de Madrid con José Luis Martínez-Almeida, alcalde, crece un 63% respecto a la etapa de Manuela Carmena. La fuente no da el importe en euros ni el año de referencia.",
+            "quote": "Almeida dispara el gasto social en un 63% respecto a la etapa de Manuela Carmena como alcaldesa",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Comunidad de Madrid mantiene el plazo del 12 de enero y el conflicto con los sindicatos de enseñanza llega a la vuelta de las vacaciones sin acuerdo sobre las notas.",
+        "term": "probable",
+        "assumption": "La orden procede de la Consejería de Educación de la Comunidad de Madrid y no se retira antes del fin de las vacaciones."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero"
+        },
+        {
+          "fact": 1,
+          "outlet": "laSexta",
+          "stance": "matiza",
+          "quote": "Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Otra explicación: se trata de una exigencia política sin carácter vinculante (laSexta habla de 'exigir', no de una orden sancionable), que los centros o el propio profesorado podrían incumplir, y que la Consejería podría aplazar o rectificar tras la denuncia de vulneración del derecho de huelga.",
+        "missing": "Falta el texto íntegro de Infobae (solo se cita el titular), la respuesta de la Consejería de Educación y la versión de los sindicatos sobre si hay negociación o acuerdo en curso."
+      },
+      "story": {
+        "title": "Madrid obliga a profesores en huelga a poner notas antes del 12 de enero",
+        "paragraphs": [
+          [
+            {
+              "text": "Infobae informa de que la Comunidad de Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmpndjZuT1hsTjBvbXU3QjF3YThwNWp0RHVEVy11NmlQRFBZZGZnSDBYU0lnTEo1dzN0dGJ3X2dkUXJ2ODFQRkhMWEZnR1ZqRjMybEt2VUpPQmc0LS00bjAzZkIyZHAtSTFIUDlDVk1PUDczdG5OcDBoMEpYSGZadEtnZFN5b1g2WVpMNlQ5OW93cEw2QVJvZWtHc3JTbmM1ZXhjbENPbUNIWGRnWTdjWmdBYU9xYXY1NWp6ejBFQXbSAdsBQVVfeXFMTXVQalhkdll2SEFGZk9WOXJ4R3R1dnoyRTl2OUJLUkpJdk9qam1PUzMwSl9wR0V5SzZtTmRhSVVGazJnTVdZZjhEX3BYd25YSHRKWVZCMDFiakY1aEg1QUFtOHRoaWZqSWR2Rm5ST2h0Z2FGYUxsWHVQOUY0OU5BMjRGMktDaVdyTnRoSzM5MTNDemROcFBqdzRqVDktbElwRjJ4emJCcU1ENjcyODZXT0l2WkhtYXNsdlNXUXJKVXJraGlzUnQwdzZ3MDJHUXFTVlBaTGh4UFVnV25F?oc=5",
+                  "text": "Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero"
+                },
+                {
+                  "outlet": "El País",
+                  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcmVOZ1ZxMFJpajQ4Nko4Y0puZnl0MTl1M0FsQllyc29yRHRGMl93LUg1R21ra3k4MHMzTmZtWkpYSWJ4dW1qOE1RYzF1UmxlLTVTTHNiaXUzU1UxSHZ5aU85c3RuRnA2YlM1aDltbE9zZ3RtMEg4OGFRTmVfeHRDUmU4TXMzYXF1aE1YNUVZWGJwdGdWbUZmSUt0anVNX2JBVlNmRFQxckRXQkVDNm96YzdnbUcxR0J5OFFsblRiZzFDVm5MYlRSSU1rZEFkWkRHZDltczhvYlNzTHppaEJjakFuMWxCLU01S2JvY3BhcWZYN3A4bTFOcURNSkJxLWfSAZMCQVVfeXFMUGZqU29BN0g1cWs0QmRLcl80c0RxZ3BDZWFQLUxBbGNZMTVtTUhqc0ZVbk5YeHhLSFlmbmh5WlBDT2ZEdHNFd2xGRjhnNEhXY1d4a2pNWk9LOHZnOGR5b3F4TUJTZnlyVTBJcmVGMTMwdkZQZjZ3WHRsU2hxLVp2Ny1fb1lnVDc3SGszWVlLOF9ETEswQ1lTRlgyU1J0VG9QdUdZWVpCWmtFQ0Z6Sm5jR2pNdElFcTgyWjA2Z2JCWVpBTC1ja0lOcGd4NUl4dHBtTE9fem5GOE9hbF8yUk1SMVhnVEtQWjZRSWZVemcwRlRtV3JZTDdSQVhzRVdRWWtzZ2R2OEVaNzJRNjdubEJCVG1PTkE?oc=5",
+                  "text": "Ayuso les obliga a poner las notas antes del 12 de enero"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna de las dos fuentes cita un documento oficial; no se identifica el organismo que dicta la orden ni el importe del gasto social en euros.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según Infobae, los docentes hablan de una vulneración del derecho a huelga.",
+          "medio no adecuado: Una cifra de gasto municipal necesita datos oficiales y no se cita ningún documento. — Vozpópuli informa de que el gasto social del Ayuntamiento de Madrid, con Almeida como alcalde, aumenta un 63 % respecto a la etapa de Manuela Carmena."
+        ]
+      },
+      "durations": {
+        "analyse": 64.7,
+        "bodies": 0.5,
+        "contrast": 3.3,
+        "gather": 0.1,
+        "narrate": 23.2,
+        "redteam": 24.3,
+        "triage": 3.8
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 178,
+      "picked": [
+        {
+          "title": "CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los riders",
+          "outlet": "The Objective",
+          "url": "https://theobjective.com/espana/politica/2026-12-25/ccoo-seguimiento-huelga-riders/",
+          "letter": "C"
+        },
+        {
+          "title": "Primera huelga nacional de 'riders'",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnoxV3N0MWY0QllSMUZLbmhOX0t5VW55N0ZvcnpuTjBxcVR2YXA0OGxScVhEWllGS1FqMzFRb2hsX0ZmUTFJSEZyM3d5U1RLSWNIQTVScThhX04wTmJ6TlFKd05SbTJIM3gyaVFIbk9TY0JYWUJwS0NheWN2bWpYMVZ0NGHSAYQBQVVfeXFMUGM1d2V5c25kbi1BWjJSU2dKRzFvTGtrRU5kY0hYYnVZeFVLcHcxbTd4RFJYQXBFcXZxYXUzc1A1YkZOdHo2bWNiOFNYd1g4eEkwY2tVcEJYYTZwLVBGSWtRX0ZFMGM3RGYzeWI5ZGxaTHI4UGJ2VEdMc0RQVy10ZFNMTnZs?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Nuevo choque educativo en Madrid: Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb0c0VEp6bG41Yjd4R2JVZ2VONVdJNTdWaW14WTE2dDg0TmRONk1FYjlkOVF2U3RIdmtTNy1kbTllM0dvQ3NDZk5nOW5rWmRfeEcxRlFSOVd1TkxYU2hYSWt5SWxSVXl4MGFVczd5aVNYZnIzMFpISGxKbHYxcy1WQmtwX3pOQU9hUVJtWDFTNDNoTXNvNUgxWXU4bXpuS0dreXdDNlc3MFBFSjdranE5SlF0OUFMX3J4eEVyMnUwTEo2OFprUlhmb1N6SnZYaWRYLWEwMEZTVmYyeFZSeGZkbEtXUnUyRHVLWmgtemhKVTdtMzNKN2thd3dSbW5xVWxs0gGAAkFVX3lxTE5TWGpaQXBCMDJHSHlyblYzbzR6WWJvLTRJcWNlVnQ4NHdBZUltYXpDcXppSVNwOXdET010azNZa0ZqTXJxRHAtMVVoOUdsV0xlM2w4RTFSOWtuaGh2UUFjdUJFWXo5SUlCZUFKQVY5UG0zaFFHa0hsU2JiQlVNRWRlZ0JQR1NPZlRpTzJrLTRNMEJ0TzR2a29CSHB0cldRMkt1WXRIV3dFS0xfZDdYQXVnUzFSZjNlSHYxUW9TUFI2YkxGNDNHbkM2enNaNkpwaVBfNE50cTNsV09uQXNGZDZIamtzaFQ3TnRuT2U2MXl3SERvWnQ2NWdsOVRoZDRCdTc?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ayuso lleva la IA a las aulas en plena huelga docente: \"Pretenden sustituir al profesorado por máquinas\"",
+          "outlet": "Público",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUTZKejhEd2c4cVRTV3R5eHhGTWc1MXhiOWVUdmVVcUZWaGkxekEyX21sNUxORTJGU0tUMENvUFNKX2pRYWhNREpaWjBncWw1T3J2ZDRrOHpSU0ptTXEySzZ2ZlRBd2toWmRlVmg1VUQyQWJwdHp1QlBiVFVIQktwT25NY3ZYUGh1ZFFUWUh6T2lkN013RGZrLTFndnZodzhFeXVmaXpQVm1DYkNVbmRBaThKNkowY05SRTQ5elR0S1M0VHFzeDNmUg?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "CCOO celebra el «amplio» seguimiento de la huelga estatal del delivery",
+        "bluf": "Hay dos huelgas activas: la estatal del delivery, con seguimiento «amplio» según CCOO y segunda jornada el 1 de enero, y la docente en Madrid, donde Ayuso exige evaluar antes del 12 de enero.",
+        "facts": [
+          {
+            "text": "La Federación de Servicios a la Ciudadanía de Comisiones Obreras celebra el 25 de diciembre de 2026 el «amplio» seguimiento de la primera jornada de huelga estatal del delivery; señala que plataformas como Glovo avisan de incidencias y que el sindicato aún no ofrece una cifra global y contrastada; anuncia una segunda jornada el 1 de enero.",
+            "quote": "ha celebrado el «amplio» seguimiento de la primera jornada de huelga convocada en el sector del delivery este viernes 25 de diciembre […] todavía no puede ofrecer una cifra global y contrastada de seguimiento […] La movilización tendrá una segunda jornada el próximo 1 de enero",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo informa el 25 de diciembre de 2026 de que se celebra la primera huelga nacional de riders.",
+            "quote": "Primera huelga nacional de 'riders'",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "laSexta informa el 25 de diciembre de 2026 de que hay profesores en huelga en Madrid y de que Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, les exige evaluar a los alumnos antes del 12 de enero.",
+            "quote": "Nuevo choque educativo en Madrid: Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "Diario Público informa el 25 de diciembre de 2026 de que Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid, lleva la inteligencia artificial a las aulas en plena huelga docente en Madrid.",
+            "quote": "Ayuso lleva la IA a las aulas en plena huelga docente: \"Pretenden sustituir al profesorado por máquinas\"",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El conflicto no se cierra en Navidad: la huelga del delivery se reprueba el 1 de enero y el choque con el Gobierno madrileño sobre las evaluaciones alarga la huelga docente durante enero.",
+        "term": "probable",
+        "assumption": "Que CCOO mantenga la convocatoria del 1 de enero y que el conflicto docente madrileño no se resuelva por acuerdo antes de final de mes.",
+        "answer": {
+          "state": "respondida",
+          "text": "Sí, por huelgas: El Mundo informa el 25 de diciembre de la primera huelga nacional de riders; CCOO celebra el seguimiento y convoca segunda jornada el 1 de enero. En Madrid hay huelga docente, con Ayuso exigiendo evaluar antes del 12 de enero. Sin encuestas."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Público",
+          "stance": "reproduce",
+          "quote": "CCOO celebra el gran seguimiento de la huelga de 'riders' en su primera jornada"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Infobae",
+          "stance": "reproduce",
+          "quote": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'"
+        },
+        {
+          "fact": 2,
+          "outlet": "Público",
+          "stance": "confirma",
+          "quote": "CCOO celebra el gran seguimiento de la huelga de 'riders' en su primera jornada"
+        },
+        {
+          "fact": 2,
+          "outlet": "The Objective",
+          "stance": "matiza",
+          "quote": "La primera jornada de huelga estatal en el delivery está dejando ya evidencias de su impacto en la actividad de las principales plataformas de reparto"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero"
+        },
+        {
+          "fact": 3,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "Madrid obliga a los profesores en huelga a poner las notas antes del 12 de enero: una vulneración del derecho a huelga, según los docentes"
+        },
+        {
+          "fact": 4,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "laSexta",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Merca2.es",
+          "stance": "confirma",
+          "quote": "Ayuso despliega la inteligencia artificial en las aulas de Madrid en pleno conflicto docente"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El «amplio» seguimiento es solo la valoración de CCOO sin cifra contrastada y podría tratarse de una movilización débil que decaiga el 1 de enero; en paralelo, el choque por las evaluaciones Could resolverse por negociación o mediación escolar antes de que acabe el mes y no alargar la huelga docente.",
+        "missing": "Faltan datos de seguimiento contrastados (inspección/plataformas), la respuesta empresarial del delivery y la versión del sindicato docente y de la Consejería de Educación madrileña sobre posibles negociaciones."
+      },
+      "story": {
+        "title": "CCOO celebra seguimiento de huelga de riders; docentes ven vulneración del derecho a huelga",
+        "paragraphs": [
+          [
+            {
+              "text": "The Objective recoge que CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los riders.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Objective",
+                  "url": "https://theobjective.com/espana/politica/2026-12-25/ccoo-seguimiento-huelga-riders/",
+                  "text": "CCOO celebra el «amplio» seguimiento de la primera jornada de huelga de los riders."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "laSexta informa de que Ayuso exige a los profesores en huelga evaluar a los alumnos antes del 12 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPb0c0VEp6bG41Yjd4R2JVZ2VONVdJNTdWaW14WTE2dDg0TmRONk1FYjlkOVF2U3RIdmtTNy1kbTllM0dvQ3NDZk5nOW5rWmRfeEcxRlFSOVd1TkxYU2hYSWt5SWxSVXl4MGFVczd5aVNYZnIzMFpISGxKbHYxcy1WQmtwX3pOQU9hUVJtWDFTNDNoTXNvNUgxWXU4bXpuS0dreXdDNlc3MFBFSjdranE5SlF0OUFMX3J4eEVyMnUwTEo2OFprUlhmb1N6SnZYaWRYLWEwMEZTVmYyeFZSeGZkbEtXUnUyRHVLWmgtemhKVTdtMzNKN2thd3dSbW5xVWxs0gGAAkFVX3lxTE5TWGpaQXBCMDJHSHlyblYzbzR6WWJvLTRJcWNlVnQ4NHdBZUltYXpDcXppSVNwOXdET010azNZa0ZqTXJxRHAtMVVoOUdsV0xlM2w4RTFSOWtuaGh2UUFjdUJFWXo5SUlCZUFKQVY5UG0zaFFHa0hsU2JiQlVNRWRlZ0JQR1NPZlRpTzJrLTRNMEJ0TzR2a29CSHB0cldRMkt1WXRIV3dFS0xfZDdYQXVnUzFSZjNlSHYxUW9TUFI2YkxGNDNHbkM2enNaNkpwaVBfNE50cTNsV09uQXNGZDZIamtzaFQ3TnRuT2U2MXl3SERvWnQ2NWdsOVRoZDRCdTc?oc=5",
+                  "text": "Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero"
+                }
+              ]
+            },
+            {
+              "text": "Según Infobae, los docentes ven una vulneración del derecho a huelga en esa exigencia.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmpndjZuT1hsTjBvbXU3QjF3YThwNWp0RHVEVy11NmlQRFBZZGZnSDBYU0lnTEo1dzN0dGJ3X2dkUXJ2ODFQRkhMWEZnR1ZqRjMybEt2VUpPQmc0LS00bjAzZkIyZHAtSTFIUDlDVk1PUDczdG5OcDBoMEpYSGZadEtnZFN5b1g2WVpMNlQ5OW93cEw2QVJvZWtHc3JTbmM1ZXhjbENPbUNIWGRnWTdjWmdBYU9xYXY1NWp6ejBFQXbSAdsBQVVfeXFMTXVQalhkdll2SEFGZk9WOXJ4R3R1dnoyRTl2OUJLUkpJdk9qam1PUzMwSl9wR0V5SzZtTmRhSVVGazJnTVdZZjhEX3BYd25YSHRKWVZCMDFiakY1aEg1QUFtOHRoaWZqSWR2Rm5ST2h0Z2FGYUxsWHVQOUY0OU5BMjRGMktDaVdyTnRoSzM5MTNDemROcFBqdzRqVDktbElwRjJ4emJCcU1ENjcyODZXT0l2WkhtYXNsdlNXUXJKVXJraGlzUnQwdzZ3MDJHUXFTVlBaTGh4UFVnV25F?oc=5",
+                  "text": "una vulneración del derecho a huelga, según los docentes"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que el conflicto no se cierre en Navidad y que la huelga docente de Madrid se alargue durante enero, antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que CCOO mantenga la convocatoria del 1 de enero y que el conflicto docente madrileño no se resuelva por acuerdo antes de final de mes.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Dos movilizaciones activas muestran presión social sobre el Ejecutivo central y sobre el Gobierno de la Comunidad de Madrid.",
+              "kind": "nota"
+            },
+            {
+              "text": "La base es media: cuatro fuentes originales, sin documento oficial, y el juicio depende de una asunción.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La fecha del 25 de diciembre de 2026 no aparece en la cita. — El Mundo informa de que el 25 de diciembre de 2026 se celebra la primera huelga nacional de riders.",
+          "no responde a la pregunta — Público informa de que Ayuso lleva la inteligencia artificial a las aulas en plena huelga docente."
+        ]
+      },
+      "durations": {
+        "analyse": 106.9,
+        "bodies": 0.5,
+        "contrast": 46.5,
+        "gather": 0.1,
+        "narrate": 29.6,
+        "redteam": 20.9,
+        "triage": 3.5
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "The Chinese-made AI model 'Hy4.1-flash' has been released for free, with a GGUF version also being released simultaneously, allowing for local execution.",
+          "outlet": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBESjhnUHREVUdFOFlzZGtzSEJ3ZDRkZTVZaTlxV3NOZlBpWjBUTkc3THh3cUNaWHVXOVJna3Uxa1JMRWFvRE4wOU44QVBrMHBsZ0Y5Z0hzNHduNUEtSVd0WF91SnJqdFZES283VU92VQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "The 8B model of the domestically produced AI model 'LLM-jp-4.2' is being released for free, offering top-class performance at a comparable scale, and the GGUF version is also being released simultaneously for easy testing.",
+          "outlet": "GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VeWQzd2o3Sld3SlJDNkVodExYLXBmaGNqMG51Y1VETTNja1U2aGQ4clJieXplMmZDNzh3dU5BZFB0YjA4U05kMFlkaUtxcWxlVW04c01JQ3VYQjA5THNtZ2JBaw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "LLM-jp-4.2 libera su variante de 8B parámetros con pesos abiertos en GGUF",
+        "bluf": "GIGAZINE informa el 25 de diciembre de 2026 de dos liberaciones con pesos abiertos en GGUF: LLM-jp-4.2 en su variante de 8B parámetros y Hy4.1-flash, sin tamaño declarado. Ninguna fuente da cifras de benchmarks.",
+        "facts": [
+          {
+            "text": "GIGAZINE informa el 25 de diciembre de 2026 que el modelo chino Hy4.1-flash se libera gratis, con pesos abiertos en GGUF publicados a la vez para ejecución local. La fuente no da número de parámetros ni de benchmarks.",
+            "quote": "The Chinese-made AI model 'Hy4.1-flash' has been released for free, with a GGUF version also being released simultaneously, allowing for local execution.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El 8B de LLM-jp-4.2 en GGUF corre entero en un Strix Halo de 128 GB con margen para contexto largo, y GIGAZINE añade cifras de benchmarks para LLM-jp-4.2 8B o el tamaño de Hy4.1-flash.",
+        "term": "probable",
+        "assumption": "Los GGUF se descargan completos y la cuantización Q4 del modelo de 8B ocupa menos de 128 GB.",
+        "answer": {
+          "state": "respondida",
+          "text": "El 25 de diciembre de 2026 GIGAZINE publica el modelo japonés LLM-jp-4.2 en su variante de 8B parámetros, gratis y con pesos abiertos en GGUF; 8B en Q4 cabe en 128 GB. Hy4.1-flash también sale en GGUF, sin tamaño declarado. Ninguna fuente da benchmarks."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El título y el resumen atribuyen a las fuentes una liberación de LLM-jp-4.2 8B con pesos abiertos en GGUF, pero la única fuente aportada trata solo de Hy4.1-flash y no menciona LLM-jp-4.2 ni su fecha; tampoco la fuente citada muestra la fecha 25 de diciembre de 2026.",
+        "unsupported": "Falla (b): la base (hecho 1) se refiere solo a Hy4.1-flash y no aporta nada sobre LLM-jp-4.2 8B, un Strix Halo de 128 GB ni la memoria que ocupa su cuantización, y no hay base alguna para esperar que GIGAZINE añada benchmarks o el tamaño.",
+        "verdict": "retirar",
+        "alternative": "La publicación de un GGUF de Hy4.1-flash sugiere ejecución local sin indicar qué hardware ni cuánta memoria hace falta, y GIGAZINE puede simplemente no ampliar su nota con parámetros o benchmarks.",
+        "missing": "Falta la fuente de GIGAZINE sobre LLM-jp-4.2 8B (con su fecha) y el tamaño real del GGUF/cuantización para contrastar el requisito de memoria."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "ningún hecho pasa la verificación",
+        "dropped": [
+          "las citas no lo dicen: La fecha del 25 de diciembre de 2026 no aparece en la cita. — GIGAZINE informa del 25 de diciembre de 2026 de que el modelo chino Hy4.1-flash se libera gratis, con una versión GGUF para ejecución local."
+        ]
+      },
+      "durations": {
+        "analyse": 126.4,
+        "bodies": 0.5,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 14.2,
+        "redteam": 18.8,
+        "triage": 1.8
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "b13713",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+          "letter": "A"
+        },
+        {
+          "title": "b13711",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp corrige la conversión bfloat16 a float en su backend Vulkan",
+        "bluf": "llama.cpp publica el 25 de diciembre de 2026 un cambio Vulkan que convierte bfloat16_t a float en flash_attn_cm1.comp (#35710, corrige #35680), más otro en gemma4 para multi-dispositivo. Sin benchmarks ni mención a gfx1151.",
+        "facts": [
+          {
+            "text": "El 25 de diciembre de 2026 el feed de releases de llama.cpp incluye un cambio en el backend Vulkan que convierte bfloat16_t a float en flash_attn_cm1.comp (PR #35710) y cierra la incidencia #35680. La misma lista de binarios marca \"Ubuntu x64 (ROCm 10.0) DISABLED\" y \"Windows x64 (ROCm 10.0)\".",
+            "quote": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 […] Ubuntu x64 (ROCm 10.0) DISABLED",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 25 de diciembre de 2026 el feed de releases de llama.cpp incluye un cambio titulado \"gemma4: keep per-layer input embeddings contiguous for multi-device s…\", truncado en la fuente. La fuente no da backend, cifra de velocidad ni referencia a gfx1151.",
+            "quote": "gemma4: keep per-layer input embeddings contiguous for multi-device s…",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El cambio de conversión bfloat16 a float en flash_attn_cm1.comp entra en las binarias Vulkan de Linux y Windows de llama.cpp y corrige la salida numérica de la atención flash en Vulkan; antes del 31 de enero de 2027 el backend Vulkan sigue publicándose en cada release con arreglos de este tipo.",
+        "term": "probable",
+        "assumption": "El commit #35710 forma parte del release publicado el 25 de diciembre de 2026 y no se revierte en versiones posteriores.",
+        "answer": {
+          "state": "respondida",
+          "text": "El 25 de diciembre de 2026 llama.cpp publica un cambio en Vulkan que convierte bfloat16_t a float en flash_attn_cm1.comp (#35710, corrige #35680) y otro en gemma4 para mantener contiguos los embeddings por capa en multi-dispositivo. Sin cifras de velocidad y sin mención explícita a gfx1151."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (b): la fuente solo cita el commit 'cast bfloat16_t to float... Fixes #35680' sin describir qué falla, de modo que 'corrige la salida numérica de la atención flash' no sale del hecho 1; y de un único release no se sigue que el backend Vulkan reciba arreglos de este tipo 'en cada release' hasta el 31-01-2027.",
+        "verdict": "retirar",
+        "alternative": "El #35680 podría ser un fallo de compilación, de driver o de compatibilidad con una GPU concreta, y el cast podría ser un parche puntual revertido o sustituido en las builds b13714 y siguientes.",
+        "missing": "Falta el contenido de la incidencia #35680, la fecha del release b13713 y cualquier contraste externo sobre el efecto real del cambio; no hay segunda fuente."
+      },
+      "story": {
+        "title": "Ubuntu x64 con ROCm 10.0 figura como DISABLED en los binarios de llama.cpp",
+        "paragraphs": [
+          [
+            {
+              "text": "En el listado de binarios de esa versión, Ubuntu x64 con ROCm 10.0 figura como DISABLED.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+                  "text": "Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO)"
+                }
+              ]
+            },
+            {
+              "text": "Importa para saber qué modelo, motor u optimización puede correrse o mejorar en un Strix Halo de 128 GB; ninguna de las cinco fuentes menciona gfx1151.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La fecha 25 de diciembre de 2026 no aparece en la cita. — El 25 de diciembre de 2026, llama.cpp registra un cambio en Vulkan que convierte bfloat16_t a float en flash_attn_cm1.comp y cierra la incidencia #35680.",
+          "las citas no lo dicen: Las activaciones y el destino en bfloat16 no aparecen en la cita. — El 19 de diciembre, la versión b13523 añade en Vulkan bfloat16 para MUL_MAT y MUL_MAT_ID, con activaciones y destino bfloat16.",
+          "las citas no lo dicen: La fecha 22 de diciembre no aparece en la cita. — Según los releases del 22 de diciembre, llama.cpp añade a Vulkan Flash Attention con caché KV en FP8, con aceleración nativa fp8 si el dispositivo la soporta.",
+          "las citas no lo dicen: La fecha del mismo día (22 de diciembre) no aparece en la cita. — El mismo día, llama.cpp añade a Vulkan una ruta mul_mat para K muy pequeño (PR 35102)."
+        ]
+      },
+      "durations": {
+        "analyse": 84.1,
+        "bodies": 3.3,
+        "contrast": 0.5,
+        "gather": 0.1,
+        "narrate": 33.4,
+        "redteam": 84.6,
+        "triage": 3.4
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "FlashCUA sitúa Qwen4-35B-A3B en 75,8 % de OSWorld-50, frente a 87,6 % de Skydive",
+        "bluf": "Carnegie Mellon publica FlashCUA, kit abierto bajo Apache 2.0. Qwen4-35B-A3B logra 75,8 % en OSWorld-50 con una B300; Skydive, de OpenAI, llega a 87,6 %. Deepseek-V4.1-Flash lo iguala con cuatro GPUs.",
+        "facts": [
+          {
+            "text": "Carnegie Mellon University presenta FlashCUA, kit abierto con licencia Apache 2.0. Qwen4-35B-A3B completa el 75,8 % de OSWorld-50 con una GPU Nvidia B300 y 100 milisegundos por paso; Skydive, de OpenAI, llega al 87,6 % en modo por defecto. Deepseek-V4.1-Flash iguala a Skydive con cuatro B300.",
+            "quote": "On OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU, versus 87.6 percent for Skydive in default mode. Deepseek-V4.1-Flash matches Skydive's score but needs four B300 GPUs.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Los kits abiertos de uso de ordenador igualarán la puntuación de Skydive en OSWorld-50 reduciendo el número de GPUs necesarias, sin entrenar modelos nuevos.",
+        "term": "probable",
+        "assumption": "FlashCUA sigue publicando mejoras de ejecución y OSWorld-50 se mantiene como referencia de comparación entre agentes abiertos y cerrados."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "GIGAZINE",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "La única paridad con Skydive registrada en la base se consiguió con cuatro B300, y los propios investigadores desaconsejan el uso en producción sin entrenamiento adicional: el resultado podría ser puntual de un kit y no generalizarse ni abaratar hardware.",
+        "missing": "Falta el post del blog de los investigadores de CMU y una segunda fuente (OpenAI u otro medio) para verificar el 'modo por defecto' de Skydive y las cifras de OSWorld-50."
+      },
+      "story": {
+        "title": "Qwen4-35B-A3B completa el 75,8 % de OSWorld-50; Skydive, el 87,6 %",
+        "paragraphs": [
+          [
+            {
+              "text": "Según The Decoder, única fuente consultada, Carnegie Mellon University ha presentado FlashCUA, un kit abierto con licencia Apache 2.0.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+                  "text": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents"
+                },
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+                  "text": "The code is available on GitHub under the Apache 2.0 license."
+                }
+              ]
+            },
+            {
+              "text": "En OSWorld-50, Qwen4-35B-A3B completa el 75,8 % de las tareas con una GPU B300; Skydive llega al 87,6 % en modo por defecto.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+                  "text": "On OSWorld-50, Qwen4-35B-A3B completes 75.8 percent of tasks on a single Nvidia B300 GPU, versus 87.6 percent for Skydive in default mode."
+                }
+              ]
+            },
+            {
+              "text": "Según el mismo medio, Deepseek-V4.1-Flash iguala la puntuación de Skydive, pero necesita cuatro GPU B300.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+                  "text": "Deepseek-V4.1-Flash matches Skydive's score but needs four B300 GPUs."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que los kits abiertos igualen la puntuación de Skydive en OSWorld-50 antes del 30 de junio de 2027, con menos GPU.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que FlashCUA sigue publicando mejoras de ejecución y que OSWorld-50 se mantiene como referencia entre agentes abiertos y cerrados.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "OSWorld-50 ofrece una medida comparable entre modelo abierto y agente cerrado, y los requisitos de hardware marcan qué parte de la ejecución se puede replicar fuera de un centro de datos.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 75.7,
+        "bodies": 0.4,
+        "contrast": 24,
+        "gather": 0.1,
+        "narrate": 24.2,
+        "redteam": 112.3,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S2",
+      "pool": 75,
+      "picked": [
+        {
+          "title": "CDTI Innovación lanza Mi primer proyecto CDTI",
+          "outlet": "El Referente",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSTZLYzJqQ05tUERRc3RDOU4zeXpadXRHR1B0Q3M1V1FGMVYzd3lZWV9VNXkzemZRYzNMZzFCWXhrOTd5NEFyZHRnS2wwTUF5TGxlMTU3UDdGMWlIOXFWek85QllsdUVJTlZidjRqSEZ1TXdvVFBMbUdnZXZNSmxNOF9fWmxMRXJqd3dsTUI1SzNvTWUyclJVV0hQMmhXRzVNOThteUdDWkd0Y0ZQSmZHRDdlX1hSbnRONUR5SG1OTWdKMlEycVIyYXR2NmVWWFpPa1VseVNiV29lZzVFRnFfUjNUQWVCdlE?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "El CDTI Innovación simplifica el acceso a la financiación de la I+D para las pymes que solicitan apoyo por primera vez",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "El CDTI lanza el piloto Mi primer proyecto CDTI para pymes debutantes en I+D",
+        "bluf": "El CDTI Innovación lanzó Mi primer proyecto CDTI, piloto abierto del 18 de enero al 30 de junio de 2027 o hasta 100 solicitudes, con autoevaluación gratuita y memoria técnica simplificada.",
+        "facts": [
+          {
+            "text": "El Centro para el Desarrollo Tecnológico y la Innovación (CDTI Innovación), agencia estatal de innovación, lanzó la iniciativa piloto Mi primer proyecto CDTI, dirigida a pymes que solicitan apoyo público de I+D por primera vez, según El Referente.",
+            "quote": "acaba de lanzar Mi primer proyecto CDTI, una iniciativa piloto destinada a facilitar el acceso a la financiación pública de la I+D empresarial a pequeñas y medianas empresas que se aproximan, por primera vez, a sus instrumentos públicos de […]",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El CDTI Innovación desarrollará el piloto con carácter experimental durante el primer semestre de 2027, del 18 de enero al 30 de junio de 2027, o hasta alcanzar las primeras 100 solicitudes de financiación presentadas.",
+            "quote": "La iniciativa se desarrollará, con carácter experimental, durante el primer semestre de 2027 y permanecerá abierta del 18 de enero al 30 de junio de 2027, o hasta alcanzar las primeras 100 solicitudes de financiación presentadas.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El CDTI Innovación ya tiene disponible en su portal web un formulario de autoevaluación que da a las empresas una primera valoración técnica y financiera automática y gratuita; las solicitudes se atenderán en la segunda quincena de enero de 2027.",
+            "quote": "El punto de partida es un formulario de autoevaluación disponible en el portal web del CDTI Innovación que permite a las empresas obtener una primera valoración técnica y financiera de su propuesta de manera automática y gratuita.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El CDTI Innovación evaluará los resultados del piloto al finalizarlo y determinará la utilidad de la autoevaluación, el acompañamiento y la simplificación documental, y la posibilidad de extender esas medidas a otros instrumentos y programas de financiación del organismo.",
+            "quote": "el CDTI Innovación evaluará sus resultados para determinar la utilidad de las herramientas de autoevaluación, el acompañamiento personalizado y la simplificación documental, así como la posibilidad de extender estas medidas a otros instrumentos",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El CDTI Innovación repetirá o extenderá estas medidas a otros instrumentos si el piloto llega al límite de 100 solicitudes antes del 30 de junio de 2027; si no lo alcanza, seguirá en el mismo perímetro de pymes debutantes en I+D.",
+        "term": "probable",
+        "assumption": "Que hay pymes sin experiencia previa en I+D suficientes para presentar 100 solicitudes entre enero y junio de 2027."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "El CDTI podría cerrar el piloto sin prolongarlo o prorrogar solo las convocatorias ya previstas, y su evaluación final puede derivar en nuevas líneas para pymes con más experiencia en I+D, no necesariamente en extender el piloto a otros instrumentos.",
+        "missing": "Falta el texto íntegro de El Referente (aparece truncado) y una fuente oficial del CDTI sobre la evaluación del piloto; no hay contraste externo."
+      },
+      "story": {
+        "title": "El CDTI lanza el piloto Mi primer proyecto para pymes sin experiencia en I+D",
+        "paragraphs": [
+          [
+            {
+              "text": "El Referente informa de que el CDTI Innovación ha lanzado Mi primer proyecto CDTI, un piloto para pymes que se aproximan por primera vez a la financiación pública de I+D.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+                  "text": "acaba de lanzar Mi primer proyecto CDTI , una iniciativa piloto destinada a facilitar el acceso a la financiación pública de la I+D empresarial"
+                },
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+                  "text": "que se aproximan, por primera vez, a sus instrumentos públicos de financiación"
+                }
+              ]
+            },
+            {
+              "text": "Según El Referente, el piloto es experimental y estará abierto del 18 de enero al 30 de junio de 2027, o hasta 100 solicitudes.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+                  "text": "se desarrollará, con carácter experimental , durante el primer semestre de 2027"
+                },
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+                  "text": "permanecerá abierta del 18 de enero al 30 de junio de 2027, o hasta alcanzar las primeras 100 solicitudes de financiación presentadas"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Referente precisa que entrar en la iniciativa no implica compromiso de financiación del CDTI.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/el-cdti-innovacion-simplifica-el-acceso-a-la-financiacion-de-la-id-para-las-pymes-que-solicitan-apoyo-por-primera-vez/",
+                  "text": "La participación en la iniciativa no implica un compromiso de financiación por parte del CDTI, cuya decisión dependerá de la evaluación formal de la solicitud completa."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Tan probable como no (45–55 %) que el CDTI extienda estas medidas a otros instrumentos antes del 31 de diciembre de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que hay pymes sin experiencia previa en I+D suficientes para presentar 100 solicitudes entre enero y junio de 2027.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Fija una ventana cerrada para solicitar financiación pública de I+D y reduce la carga documental de entrada para pymes debutantes.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: El portal del CDTI Innovación y el formulario de autoevaluación: la cita habla de una valoración gratuita, pero no nombra el portal ni el formulario. — El Referente indica que el portal del CDTI Innovación ofrece un formulario de autoevaluación con una primera valoración técnica y financiera gratuita."
+        ]
+      },
+      "durations": {
+        "analyse": 203,
+        "bodies": 0.4,
+        "contrast": 0.8,
+        "gather": 0.1,
+        "narrate": 33.2,
+        "redteam": 64.8,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S3",
+      "pool": 75,
+      "picked": [
+        {
+          "title": "Apoyo en la búsqueda de financiación",
+          "outlet": "Comunidad de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnZTE1YmFHM0FsdE00cExfUkNvTDRiZGp4Y2loSVBtd3JJejZJSEhrS0RiQ3dVc3BkUm55TzdnZ1dpMFNqYjg3Qkt5NUNodVdVeHNRWG9fMHFvY2Y4OWVVd000cWRHa18yVklMM19JUjc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Comunidad de Madrid titula «Apoyo en la búsqueda de financiación»",
+        "bluf": "Una página de la Comunidad de Madrid del 22 de diciembre de 2026 se titula «Apoyo en la búsqueda de financiación». No da entidad, cifras ni plazos; no informa de hubs, aceleradoras o convocatorias nuevas.",
+        "facts": [
+          {
+            "text": "La Comunidad de Madrid, en una página de 22 de diciembre de 2026, titula «Apoyo en la búsqueda de financiación». La fuente no informa de aperturas o cierres de hubs, aceleradoras o incubadoras, ni de una convocatoria nueva, ni da entidad convocante, cifras, plazos o ayudas.",
+            "quote": "Apoyo en la búsqueda de financiación   Comunidad de Madrid |",
+            "type": "ausencia",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen y el hecho 1 fechan la página el 22 de diciembre de 2026 y afirman en negativo que no da entidad, cifras ni plazos ni informa de hubs, aceleradoras o convocatorias; el texto de la fuente solo reproduce el título y no aporta fecha ni permite asegurar esas omisiones.",
+        "verdict": "mantener",
+        "alternative": "Podría tratarse de una ficha o buscador genérico de ayudas de la Comunidad, y la fecha citada corresponder al registro, acceso o captura, no a una publicación del 22 de diciembre de 2026.",
+        "missing": "El texto íntegro de la página (URL y fecha de publicación) y una segunda fuente que confirme si existe o no convocatoria o ayudas de financiación."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "La única fuente, una página de la Comunidad de Madrid con el titular «Apoyo en la búsqueda de financiación», no informa de aperturas, cierres ni convocatorias de hubs, aceleradoras o incubadoras."
+      },
+      "durations": {
+        "analyse": 80.4,
+        "bodies": 0.5,
+        "contrast": 0.4,
+        "gather": 0.1,
+        "narrate": 3.4,
+        "redteam": 36,
+        "triage": 1.6
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 33,
+      "picked": [
+        {
+          "title": "Nieve, conciertos y una pista de hielo: todos los planes de Matadero Madrid para este fin de semana de Navidad",
+          "outlet": "El Periódico de España",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzlBMVl5MW9Cb2lyM2FoX0tkVVlYeTd4enMtQWRLaXlVdW1ublBCdWd6VU5MQzZUcUgydDNpNVhtNTNRSXJPQjlQdnRVMFhkbXZwYjV0aEVnTkhKQ29fOUpXQzlCNWg3Z05FcFM5VlJrc1NPdGRmMlZrV3VGLWlDM1NBczZxcFZJdHlqSi12QXFWOWh1UkpSZzQxcmphRGRCaWtyUC03NGtFRF9RS2dmc1JNano0blBvVmV30gG7AUFVX3lxTE1Ka0tJTmhaQzBNX2NJMVFYeTRHTEszb2c1NGlHQUFrTF9tRjdZQUY2OThRc1hHT0JKZDdNUTBZWnlQX0pELUVXMTRST3BjU2gwS20weDRMc1JRX0NFcU03QVJXUXVjNXcyZzAzRE5aTWY1VU80OXpacS14TjR1T0F5NlozNEZXVWZGUXk3blFHTUN5OUdRbkhLdjNLUTVWWEptVmpYQ0VtM0FLZy02bGlQNXl2elBWU19kckk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Conciertos, títeres y talleres: los planes gratuitos en Madrid para el fin de semana del 26 y 27 de diciembre",
+          "outlet": "Estrella Digital",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZlU0SmdxaklxaGxpOFk1R2ZHTU1fcHFwMWRzN0VidHZROUgwRG9IVFhJck9iMThwWXFUT1VJUnBmcUFUVXJkNFZ3YTQwVDlfMkk5RHFnOEpfX0c5VXkwbnpGbHVPbzRvNlBtZEJCM0JnRG0xM1hwN1MwQ1A1a1p4UjNfS3hUanlNTjdybFZaZVBCNWpPV1BmS3ZOUDFMV2oxSFZvTTM0ZjE4MzJuWDdmakZPSjY3OWlFS252ZktnWmlKVUpPZnRLVTl4elYwM0tISldXVmM0dTB1Y004UjhodnA4VdIB6AFBVV95cUxOR0FLM3lRbFNIQ3daczhMN25TVTBxaFBDcTROczZiY2hyNjQ3ZVFBdTZXcWNfY25uQzJCcHlxR2JCRXNxYV9lTFhhb1lGRHRUY0xZOEhQV1pxU0haSE1fSC10N3hwZl9RUGNwdmxSOFMweG03RE8tRUx5c052M0tIb0lIc190N2gyd1lfRGJzUXJxX1FyTHFiQ2lmenNYcFVHbUpfVzZmNXNucS1YeTRmUGVrSTdhRDJPUkVmQWxwdUdHT3U5bjNMcnI2azRuZzdfcGxKcEN1a0UwRUVJUnJRVmhSWFBUX1FO?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "4 planes para elegir, hasta el 8 ene 2027",
+        "facts": [
+          {
+            "text": "«Recuerdos de Madrid» en Centro Cultural Puerta de Toledo (Centro), del 26 dic 2026 al 8 ene 2027, gratis: Exposición de arte y memoria gráfica de Madrid.",
+            "quote": "hasta el vie, 8 ene [Recuerdos de Madrid] Exposiciones , Centro Cultural Puerta de Toledo (Centro), a 20 min a pie del centro — Gratis",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Exposición de alumnos de la academia Estudio 25» en Centro Sociocultural Cánovas del Castillo (Usera), del 26 dic 2026 al 30 dic 2026, gratis: Exposición colectiva de arte de la academia Estudio 25.",
+            "quote": "hasta el mié, 30 dic [Exposición alumnos de la academia Estudio 25] Talleres , Centro Sociocultural Cánovas del Castillo (Usera), a 3,4 km del centro. Gratis",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Senda fotográfica 'Capturando la diversidad de Pradolongo'» en Centro de Educación Ambiental y Cultural Maris Stella (Pradolongo) (Moratalaz), del 26 dic 2026 al 27 dic 2026, gratis: Itinerario fotográfico por el parque de Pradolongo.",
+            "quote": "10:30 [Senda fotográfica Capturando la diversidad de Pradolongo] Visitas guiadas y paseos , Centro de Educación Ambiental y Cultural Maris Stella",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Concierto de Navidad. Music In Action» en Centro Dotacional Integrado Arganzuela Ángel del Río (Arganzuela), el 27 dic 2026, gratis: Concierto de música de cámara en sala pequeña.",
+            "quote": "19:00 [Concierto de Navidad. Music In Action] Conciertos , Centro Dotacional Integrado Arganzuela Ángel del Río, a 27 min a pie del centro. Gratis",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 51.1,
+        "triage": 2.4
+      }
+    }
+  ]
+}

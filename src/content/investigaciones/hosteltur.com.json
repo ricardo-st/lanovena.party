@@ -1,0 +1,44 @@
+{
+  "domain": "hosteltur.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Hosteltur se presenta como un medio especializado en turismo con más de 30 años de actividad (E3), y el dominio está registrado desde 1999 (E1). Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su condición de medio periodístico. Los verificadores no tienen resultados sobre este medio (E4), lo cual no aporta información positiva ni negativa. El propietario no queda identificado en ninguna prueba. Al faltar pruebas externas que corroboren la identidad editorial, no se puede aprobar; se deriva a revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/hosteltur.com",
+      "own": false,
+      "text": "Dominio registrado el 1999-10-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.hosteltur.com",
+      "own": true,
+      "text": "título: Noticias de turismo para profesionales y empresas turísticas | Hosteltur; og:site_name: Hosteltur.com, noticias de turismo; descripción: Información y noticias para profesionales del turismo. Novedades en hoteles, aerolíneas, agencias de viaje, tendencias de turismo, marketing turístico, cruceros, economía y últimas noticias de las empresas del sector turístico."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.hosteltur.com/dosier",
+      "own": true,
+      "text": "Personalidad turística · Fitur · ranking hosteltur · navidad · HUELGAS · AGENCIAS DE VIAJES · Festivos · APERTURA HOTEL · transporte última hora · TURISMO SOSTENIBLE · booking · IMSERSO VIAJES · vuelos cancelados · TURISMO SOCIAL · viajes imserso última hora · próximas huelgas · huelga aviones · Tarifas y productos para potenciar estrategias digitales Hosteltur llega a más de 400.000 profesionales del sector turístico a través de múltiples plataformas, combinando información especializada y soluciones de marketing innovadoras Ver tarifas y dosier Hosteltur lleva más de 30 años ofreciendo periodismo especializado, veraz y contrastado, elaborado por periodistas expertos en turismo Conoce a nuestro equipo Hosteltur Noticias de turismo para profesionales. Actualidad sobre hoteles, economía, ag…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22hosteltur.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "FlixBus lanza una ruta entre Ámsterdam y Sevilla que permite por primera vez el cabotaje entre ciudades españolas"
+    }
+  ],
+  "failures": []
+}

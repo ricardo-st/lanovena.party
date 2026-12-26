@@ -1,0 +1,18 @@
+domain: lavozdeasturias.es
+name: 'La Voz de Asturias'
+status: aprobado
+kind: diario
+country: ES
+language: es
+owner: 'Ediciones Periódicas del Noroeste, S.L.U.'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Diario identificado en Wikipedia y Wikidata como periódico de Oviedo, España, desde 1923.'
+  - 'Propietario y redacción identificados en el aviso legal: Ediciones Periódicas del Noroeste, S.L.U., parte del grupo La Voz de Galicia.'
+evidence:
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lavozdeasturias.es/docs/aviso_legal.htm' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Voz_de_Asturias' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2472456' }
+vettedAt: 2026-12-26
+vettedBy: modelo

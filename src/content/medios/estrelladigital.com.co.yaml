@@ -1,0 +1,15 @@
+domain: estrelladigital.com.co
+name: 'Estrella Digital Colombia'
+status: vetado
+kind: digital
+country: CO
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario identificable, sin página legal y sin verificación externa alguna.'
+evidence:
+  - { label: 'Página principal', url: 'https://estrelladigital.com.co/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22estrelladigital.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

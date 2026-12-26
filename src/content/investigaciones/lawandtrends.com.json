@@ -1,9 +1,9 @@
 {
   "domain": "lawandtrends.com",
   "status": "revisar",
-  "vettedAt": "2026-12-20",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "Law \u0026 Trends se presenta como un 'diario jurídico' (E2), pero no hay ninguna prueba externa que lo respalde: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan (E4). El aviso legal (E3) no identifica propietario ni equipo editorial concreto. La fecha de registro del dominio (E1) es antigua pero no basta para aprobar. Sin pruebas externas y sin propietario identificado, la evidencia no permite una decisión firme.",
+  "reasoning": "Law\u0026Trends se presenta como un diario jurídico español (E2, E3), con secciones temáticas bien definidas y contenido propio. Sin embargo, no hay ninguna prueba externa que lo respalde: Wikipedia o Wikidata no lo describen, y los verificadores no arrojan resultados (E4). El propietario tampoco consta en las pruebas disponibles. La fecha de registro (2015) es antigua pero por sí sola no aprueba (E1). Al faltar prueba externa confirmatoria, la decisión prudente es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.lawandtrends.com/pages/sobre-nosotros.html",
       "own": true,
-      "text": "SUSCRÍBETE A LA NEWSLETTER CADA DÍA EN TU CORREO LA SELECCIÓN DE NOTICIAS Y ARTÍCULOS MÁS COMPLETA Subscríbete Domingo, 20 de Diciembre de 2026, actualizado a las 04:05 horas Contacto Newsletter Directorio Toggle navigation Actualidad Despachos Abogacía Woman Content Justicia Áreas Administrativo Civil Laboral Mercantil Penal Tributario UE-Internacional CiberDerecho Especialidades Tráfico -Seguridad vial Propiedad Horizontal MASC/Justicia Restaurativa Marketing juridico legaltech Familia Empresa Derecho Animal Consumidores Concursal Compliance Arrendamientos Inicio Sobre Nosotros"
+      "text": "SUSCRÍBETE A LA NEWSLETTER CADA DÍA EN TU CORREO LA SELECCIÓN DE NOTICIAS Y ARTÍCULOS MÁS COMPLETA Subscríbete Sábado, 26 de Diciembre de 2026, actualizado a las 04:06 horas Contacto Newsletter Directorio Toggle navigation Actualidad Despachos Abogacía Woman Content Justicia Áreas Administrativo Civil Laboral Mercantil Penal Tributario UE-Internacional CiberDerecho Especialidades Tráfico -Seguridad vial Propiedad Horizontal MASC/Justicia Restaurativa Marketing juridico legaltech Familia Empresa Derecho Animal Consumidores Concursal Compliance Arrendamientos Inicio Sobre Nosotros"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La orden de alejamiento que es penal en España, civil en Alemania y papel mojado en Europa"
+      "text": "Condenado en España, preso en su país: lo que nadie explica del traslado de condenados en la Unión Europea"
     }
   ],
   "failures": []

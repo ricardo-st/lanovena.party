@@ -7,10 +7,10 @@ language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Sin página legal ni RDAP accesible; propietario y redacción no identificados.'
-  - 'Sin resultados en verificadores, lo que no aporta confirmación de fiabilidad.'
+  - 'Sin página legal, sin RDAP, sin propietario ni redacción identificados.'
+  - 'Sin presencia en Wikipedia, Wikidata ni verificadores externos.'
 evidence:
   - { label: 'Página principal', url: 'https://financialfood.es/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22financialfood.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-24
+vettedAt: 2026-12-26
 vettedBy: modelo

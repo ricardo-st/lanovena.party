@@ -4,12 +4,13 @@ status: revisar
 kind: empresa
 language: en
 orientation: n/a
-admiralty: F
+admiralty: C
 reasons:
-  - 'El sitio es una empresa de herramientas SaaS de IA, no un medio de comunicación identificable.'
-  - 'Publica titulares técnicos pero sin redacción ni equipo editorial identificable.'
+  - 'Es la web de una empresa de tecnología (plataforma SaaS de creación de apps con IA), no un medio de comunicación.'
+  - 'El titular publicado no parece una noticia corporativa propia sino un artículo técnico, lo que genera dudas sobre su función editorial.'
 evidence:
   - { label: 'Página principal', url: 'https://emergent.sh/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://emergent.sh/about-us' }
-vettedAt: 2026-12-23
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22emergent.sh%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
 vettedBy: modelo

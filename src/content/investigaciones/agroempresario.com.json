@@ -1,0 +1,39 @@
+{
+  "domain": "agroempresario.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2009 (E1), lo que indica trayectoria, pero esa fecha sola no prueba fiabilidad. La página principal y el aviso legal (E2, E3) describen una empresa de medios especializada en agropecuaria con radio, podcast y congresos, aunque sin identificar propietario ni redactores concretos. No se ha podido consultar verificadores externos por error HTTP 429, por lo que no hay confirmación externa positiva ni negativa. Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la fiabilidad del medio, y según las reglas no puedo aprobar solo con lo que el medio dice de sí mismo. Se clasifica como 'revisar' hasta contar con verificación independiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/agroempresario.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-11-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://agroempresario.com/",
+      "own": true,
+      "text": "título: Agroempresario | Política, Economía y Negocios del Campo; og:site_name: agroempresario.com; descripción: Información estratégica para el productor. El impacto de la política, tendencias de mercado y tecnología que definen la rentabilidad de tu campo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://agroempresario.com/co-creamos.php?co=3",
+      "own": true,
+      "text": "Menú Categorías Suscribite Suscriptor Buscar --\u003e × ¡Co-CREAMOS JUNTOS! NOSOTROS Somos una empresa de medios de comunicación y capacitación, que, mediante la búsqueda, producción y distribución ordenada de contenidos gráficos y audiovisuales, sumado a la oferta de beneficios exclusivos para sus asociados, busca la formación de los protagonistas en una visión integral de los ecosistemas agropecuarios y la puesta en valor social de los hombres y mujeres que, de una u otra manera, se vinculan e interactúan en los procesos de la bioeconomía. Defendemos los derechos de aquellos que buscan crecer creando empresas y dando trabajo a partir de todas las actividades que se originan en el campo y terminan entregando productos y servicios elaborados, con alto valor agregado en origen , a toda la comuni…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Senasa: el Gobierno redefine sus funciones y deja de fiscalizar la calidad comercial"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

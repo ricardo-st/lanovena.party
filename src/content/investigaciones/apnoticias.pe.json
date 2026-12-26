@@ -1,0 +1,33 @@
+{
+  "domain": "apnoticias.pe",
+  "status": "vetado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio apnoticias.pe usa un nombre que recuerda a Associated Press, pero no hay ninguna prueba externa (Wikipedia, Wikidata) que lo vincule con dicha agencia. No se encontró página legal ni registro RDAP, por lo que el propietario y la redacción son desconocidos. No hay resultados en verificadores, pero su ausencia tampoco avala la fiabilidad. Sin propietario identificable, sin prueba externa y con un nombre potencialmente confusorio, la fuente no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.apnoticias.pe/",
+      "own": true,
+      "text": "título: AP Noticias | Últimas noticias del Perú y el mundo; og:site_name: Noticias del Perú y del mundo - AP Noticias; descripción: Cobertura en tiempo real con noticias de política, economía, deportes y actualidad del Perú y el mundo en AP Noticias."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22apnoticias.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Allanamiento en Municipalidad del Callao por presunta corrupción: Casi S/300 mil en la mira"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

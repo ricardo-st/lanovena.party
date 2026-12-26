@@ -1,0 +1,33 @@
+{
+  "domain": "foopsy.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Foopsy se presenta como una plataforma de planes locales y social networking (E2), no como un medio de comunicación. El dominio es muy reciente (E1). No hay verificadores que lo cubran (E3) ni página legal accesible. Sin propietario identificado, sin redacción conocida y sin prueba externa (Wikipedia, Wikidata) que respalde su condición de medio informativo. Al ser una plataforma/app y no un medio periodístico con criterio editorial identificable, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/foopsy.com",
+      "own": false,
+      "text": "Dominio registrado el 2026-12-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://foopsy.com/",
+      "own": true,
+      "text": "título: Qué hacer esta noche cerca de ti | Foopsy: alguien cerca de ti lo sabe; og:site_name: Foopsy; descripción: Mira qué hay esta noche cerca de ti: conciertos, teatro, mercados y planes gratis. O pregunta, y te responden las personas que tienes más cerca. Gratis, sin número de teléfono y sin foto."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22foopsy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

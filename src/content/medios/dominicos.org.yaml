@@ -1,0 +1,20 @@
+domain: dominicos.org
+name: 'dominicos.org'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Orden de Predicadores (Dominicos) en España'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata confirma que dominicos.org es la web oficial de la Orden de Predicadores.'
+  - 'Es un portal institucional-religioso, no un medio de comunicación periodístico.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dominicos.org' }
+  - { label: 'Página principal', url: 'https://www.dominicos.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.dominicos.org/aviso-legal/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q131479' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dominicos.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

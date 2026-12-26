@@ -1,0 +1,39 @@
+{
+  "domain": "noticiasbierzo.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "E2 revela que el propietario es 'Grupo Social Media Comunicación', un nombre genérico sin más información. E3 muestra una búsqueda en verificadores (Maldita.es) sobre bulos virales, pero no confirma si Noticias Bierzo aparece como fuente vetada o simplemente como resultado de búsqueda. No hay prueba externa (Wikipedia, Wikidata) que confirme la identidad ni fiabilidad del medio. El contenido descrito (E4) parece de prensa local sin verificación editorial clara. Sin datos suficientes para aprobarlo, se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.noticiasbierzo.es/",
+      "own": true,
+      "text": "título: Inicio - Noticias Bierzo; og:site_name: Noticias Bierzo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.noticiasbierzo.es/legal/",
+      "own": true,
+      "text": "Ir al contenido Facebook Twitter Instagram Youtube Contacto ¿Quieres contactar con nosotros? ¿Tienes una nota de prensa? ¿ Quieres informar de algún suceso? ¿Ofreces un trabajo? Mandanos un email a redaccion@noticiasbierzo.es AVISO LEGAL * COOKIES * PRIVACIDAD - PROTECCIÓN DE DATOS Facebook Twitter Instagram Youtube Grupo Social Media Comunicación © Todos los derechos reservados"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasbierzo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Qué sabemos de la furgoneta blanca de la que se dice que roba por media España? - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cinco partidos plantan al Rey en las consultas para Feijóo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

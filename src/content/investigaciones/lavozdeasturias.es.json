@@ -1,0 +1,53 @@
+{
+  "domain": "lavozdeasturias.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen La Voz de Asturias como un diario digital de Oviedo editado por Ediciones Periódicas del Noroeste, perteneciente al grupo La Voz de Galicia. El aviso legal (E2) confirma que la sociedad titular es Ediciones Periódicas del Noroeste, S.L.U., con propietario indirecto en la Fundación Santiago Rey Fernández-Latorre, vinculada al grupo Prisa/La Voz de Galicia. Se trata de un periódico establecido desde 1923 con redacción identificada y datos societarios completos. No hay señalamientos de verificadores ni sanciones de la UE. Cumple los criterios para ser aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lavozdeasturias.es:443/",
+      "own": true,
+      "text": "título: �ltimas noticias sobre Portada. La Voz de Asturias; og:site_name: La Voz de Asturias; descripción: La Voz de Asturias: todas las noticias de Asturias en la red. Toda la informaci�n de las principales ciudades: Avil�s, Gij�n, Oviedo y las noticias de las Cuencas y Comarcas."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lavozdeasturias.es/docs/aviso_legal.htm",
+      "own": true,
+      "text": "AVISO LEGAL | LA VOZ DE ASTURIAS Información general de la titular de la Página Web Conforme a lo establecido en el artículo 6 del Reglamento Europeo 2024/1083 sobre la Libertad de los Medios de Comunicación (EMFA) y lo dispuesto en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, se detalla la información relativa a LA VOZ DE ASTURIAS. EDICIONES PERIÓDICAS DEL NOROESTE, S.L.U. es una sociedad con domicilio social en Calle Santiago de Compostela, 14-2º C, 33012 Oviedo (Asturias), inscrita en el Registro Mercantil de Asturias, folio electrónico, IRUS 1000236818770, hoja nº AS-45.949, y provista de N.I.F. número B-52.512.464. EDICIONES PERIÓDICAS DEL NOROESTE, S.L.U. es la titular del nombre de dominio y la página web…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Voz_de_Asturias",
+      "own": false,
+      "text": "La Voz de Asturias. periódico de Oviedo. La Voz de Asturias es un diario digital de la comunidad autónoma de Asturias (España) redactado principalmente en castellano aunque en algunas de sus secciones y artículos se emplea el asturiano. Tiene su sede en Oviedo y está editado por Ediciones Periódicas del Noroeste empresa perteneciente a la corporación La Voz de Galicia."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2472456",
+      "own": false,
+      "text": "La Voz de Asturias: periódico de Oviedo. Es: diario. País: España. Desde: 1923. Web oficial: https://www.lavozdeasturias.es/ (el dominio lavozdeasturias.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavozdeasturias.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Una prueba del sistema de emergencias de Estados Unidos desata el bulo de un apagón a nivel mundial - La Voz de Galicia (La Voz de Galicia) | El PP dice que el beso de Sánchez con Begoña Gómez «es más falso que Judas» - La Voz de Galicia (La Voz de Galicia) | Cárcel para el creador de un falso anfiteatro romano en Italia - La Voz de Galicia (La Voz de Galicia)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

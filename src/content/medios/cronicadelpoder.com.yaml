@@ -1,0 +1,18 @@
+domain: cronicadelpoder.com
+name: 'Crónica del Poder'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'No se identifica propietario ni equipo editorial en las páginas del propio medio.'
+  - 'Sin resultados en verificadores ni fuentes externas de validación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cronicadelpoder.com' }
+  - { label: 'Página principal', url: 'https://cronicadelpoder.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cronicadelpoder.com/2015/05/21/el-conjuro-legalidad-responsabilidad-y-participacion/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cronicadelpoder.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

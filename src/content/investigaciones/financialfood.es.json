@@ -1,9 +1,9 @@
 {
   "domain": "financialfood.es",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "No se ha podido acceder a la página legal ni al registro RDAP del dominio, por lo que no se puede identificar propietario ni responsable editorial. E1 y E3 muestran contenido propio (titulares sobre distribución comercial y gastronomía), pero sin prueba externa alguna. No hay resultados en verificadores (E2), lo cual no confirma fiabilidad. Al no poder verificar propietario ni redacción, y no existir prueba externa de identidad editorial, corresponde marcar 'revisar'.",
+  "reasoning": "No se ha podido obtener la página legal ni el RDAP (404), por lo que no se identifica propietario ni redacción. No hay entrada en Wikipedia, Wikidata ni verificadores externos que corroboren la existencia del medio como periódico o revista reconocida (E2). El contenido visible (E1, E3) parece de nicho sobre alimentación y retail financiero, pero sin prueba externa que respalde su criterio editorial ni su identidad corporativa. La ausencia de resultados en verificadores no es indicativo de fiabilidad. Sin datos suficientes para aprobarlo ni pruebas claras para vetarlo, corresponde marcarlo para revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La startup A Bateeira muestra a los Reyes el potencial del emprendimiento y la innovación gastronómica en España -"
+      "text": "La startup A Bateeira muestra a los Reyes el potencial del emprendimiento y la innovación gastronómica en España - | La startup A Bateeira muestra a los Reyes el potencial del emprendimiento y la innovación gastronómica en España -"
     }
   ],
   "failures": [

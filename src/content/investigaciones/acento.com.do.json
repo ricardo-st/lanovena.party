@@ -1,0 +1,34 @@
+{
+  "domain": "acento.com.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (Wikipedia) es una página de desambiguación que menciona brevemente 'el periódico dominicano Acento', lo que confirma la existencia del medio pero no ofrece detalles suficientes sobre propietario, redacción ni trayectoria. La prueba E1 muestra que el sitio funciona como portal de noticias digitales con foco en República Dominicana. No se pudo consultar RDAP ni verificadores externos, y no hay una entrada de Wikipedia específica para este periódico que detalle su historia, línea editorial o propietarios. Sin embargo, la mención en Wikipedia como 'periódico dominicano' junto con la actividad editorial visible (E3) dan un indicio razonable de que se trata de un medio real. La falta de verificación externa completa impide otorgar un aprobado con confianza; se decide 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://acento.com.do/",
+      "own": true,
+      "text": "título: Acento | Últimas noticias de Santo Domingo, República Dominicana y el mundo; og:site_name: Acento; descripción: Últimas noticias de Santo Domingo, República Dominicana y el mundo"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Acento",
+      "own": false,
+      "text": "Acento. página de desambiguación de Wikimedia. El término acento o acentuación puede referirse a los siguientes artículos:Escrituraal acento gráfico, un signo de escritura que se coloca sobre las vocales; al acento diacrítico, utilizado en algunas palabras para diferenciar distintos significados; a las reglas de acentuación en la lengua española, según las cuales algunas palabras deben marcarse con una tilde para indicar la presencia de un acento léxico;Lenguasal acento prosódico, característica fonológica suprasegmental; al acento léxico, la articulación de la voz para destacar una sílaba respecto a las demás y las variables; al acento tonal, un tipo de acento léxico en el relieve tonal de una sílaba, fonológicamente relevante; al acento oracional, la prominencia según la entonación de un…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Corrupción Administrativa: 2026 cierra con condenas, mientras seis procesos judiciales quedan pendientes para 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

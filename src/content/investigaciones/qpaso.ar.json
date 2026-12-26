@@ -1,0 +1,39 @@
+{
+  "domain": "qpaso.ar",
+  "status": "vetado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio qpaso.ar es un portal de noticias argentino registrado en 2022 (E1). La página principal se describe como agregador de contenidos variados: cotización del dólar, inflación, fútbol, cartelera y quiniela (E2), lo que apunta a una granja de contenido o agregador. No hay página legal accesible, no se identifica propietario ni redacción, y no existe presencia en verificadores ni en Wikipedia/Wikidata (E3). Sin prueba externa alguna que respalde su fiabilidad, y con características propias de un agregador SEO sin criterio editorial claro, se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/qpaso.ar",
+      "own": false,
+      "text": "Dominio registrado el 2022-02-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://qpaso.ar/",
+      "own": true,
+      "text": "título: qpasó - Toda la Argentina en una sola página; og:site_name: qpasó; descripción: Noticias de Argentina, cotización del dólar, inflación, fútbol, cartelera de cine y resultados de quiniela."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22qpaso.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

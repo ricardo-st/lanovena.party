@@ -1,0 +1,58 @@
+{
+  "domain": "financialexpress.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) describe The Financial Express como un periódico de negocios indio propiedad de Indian Express Limited, con web oficial en este dominio. Wikipedia (E4) confirma que se trata de un diario financiero indio. Los verificadores (E6) no muestran señalamientos negativos. El propietario está identificado y la prueba externa es sólida. Se trata de un medio establecido desde 1961 dentro del grupo Indian Express, uno de los conglomerados periodísticos más grandes de India. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/financialexpress.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.financialexpress.com/",
+      "own": true,
+      "text": "título: Business News Today, Latest Finance News, India News, Share Market, Sensex, Nifty, IPO News | The Financial Express; og:site_name: The Financial Express; descripción: Business News: Get the latest business and finance news today, India News, share market updates, Sensex, Nifty, IPO news, mutual funds, personal finance, economy, companies and global market updates on Financial Express."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.financialexpress.com/about-us/",
+      "own": true,
+      "text": "\");padding-right:1.25rem}.ie-city-dropdown:focus{outline:none;border-color:#777}.js-opinion-style{background-color:#e9e9e9;padding:.9375rem 1.25rem;margin:0 -1.25rem 1.5625rem}.margin-top-panch-0{margin-top:0}.webstories-widget ul.wp-block-navigation__container{margin-bottom:0;padding-bottom:0}.wp-block-group.js-opinion-style{margin-top:-.625rem}.ie-stories.is-style-borders article:last-of-type:not(:first-of-type){margin-bottom:0}body .js-photogallery .is-style-with-border{margin-bottom:.3125rem}.wp-block-group.ie-audio-block{margin-top:0;margin-bottom:1.875rem}.ie-network-fe .wp-site-blocks .sticky-site-naviation{margin:0 -1.25rem}.js-photogallery .wp-block-column,.js-photogallery .wp-block-columns .wp-block-column{margin-bottom:0}.ie-stories.m-image-alignbehind.ie-stories.ts-5 .post-has-…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Financial_Express",
+      "own": false,
+      "text": "Financial Express. Topics referred to by the same term. Financial Express may refer to:The Financial Express (Bangladesh), an English daily newspaper in Bangladesh The Financial Express (India), an English daily business newspaper in India"
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1332561",
+      "own": false,
+      "text": "The Financial Express: Indian English-language business newspaper. Es: business newspaper. Propietario: Indian Express Limited. País: India. Desde: 1961. Web oficial: http://www.financialexpress.com/ (el dominio financialexpress.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22financialexpress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tech this week: The AI, gadget, and flagship stories that closed 2026"
+    }
+  ],
+  "failures": []
+}

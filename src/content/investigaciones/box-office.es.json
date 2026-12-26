@@ -1,9 +1,9 @@
 {
   "domain": "box-office.es",
   "status": "revisar",
-  "vettedAt": "2026-12-23",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2, aunque es autodeclaración del propio medio, identifica con detalle al propietario (Duesse Communication Italia, editorial italiana con sede en Milán) y su historial desde 1992 con nueve revistas especializadas. La prueba E3 confirma que Box Office es un sello conocido dentro de ese grupo editorial italiano. Sin embargo, la regla exige al menos una prueba externa independiente (Wikipedia o verificadores) para aprobar; E3 se refiere a Box Office Mojo, un sitio distinto, no a box-office.es. No hay resultados en verificadores (E4), lo cual no constituye aval de fiabilidad. Al faltar confirmación externa directa de este dominio concreto, procedo a marcar «revisar».",
+  "reasoning": "La prueba E2 revela que box-office.es pertenece a Duesse Communication Italia, editorial italiana con sede en Milán fundada en 1992, lo que da propietario identificado. Sin embargo, la versión italiana es una revista de cine y entretenimiento; esta edición española parece ser una operación digital posterior sin estructura editorial clara visible. La prueba E3 sobre Wikipedia corresponde a Box Office Mojo (EE.UU.), un sitio completamente distinto, por lo que no hay verificación externa independiente para este dominio concreto. No se hallaron resultados en verificadores (E4), lo cual no confirma fiabilidad. Falta una prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad editorial de esta edición española. Se opta por revisar.",
   "evidence": [
     {
       "id": "E1",

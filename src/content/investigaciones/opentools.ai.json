@@ -1,9 +1,9 @@
 {
   "domain": "opentools.ai",
   "status": "revisar",
-  "vettedAt": "2026-12-11",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "E3 identifica a Jacob Farrow como responsable de un equipo pequeño en Toronto, lo que descarta el anonimato. Sin embargo, E2 y E3 describen claramente un directorio de herramientas con newsletter y servicio de publicidad para que empresas se den a conocer ('Get Found', 'Advertise'), lo que encaja con agregador/SEO más que con un medio periodístico con criterio editorial. No hay pruebas externas (Wikipedia, Wikidata) que lo respalden como medio de comunicación (E4 sin resultados en verificadores). La combinación de directorio comercial + newsletter + modelo de negocio basado en visibilidad de terceros apunta a fuente no fiable para inteligencia.",
+  "reasoning": "E3 muestra que OpenTools se define como un directorio independiente de herramientas de IA y newsletter, no como un medio periodístico. E2 confirma que su función principal es listar y comparar más de 2.500 herramientas de IA. No hay pruebas externas (Wikipedia, Wikidata) que lo respalden como medio de comunicación (E4 solo indica ausencia de resultados en verificadores). Se trata de un agregador/directorio con contenido generado parcialmente por SEO, sin redacción periodística identificable más allá de un managing partner. La falta de verificaciones externas no aporta fiabilidad. Se califica como 'revisar' porque, aunque el propietario es identificable, el medio no tiene vocación informativa ni criterio editorial periodístico.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://opentools.ai/about",
       "own": true,
-      "text": "Tools Experts Newsletter Launch my Tool/MCP Knowledge Hub Industry Hub Advertise Get Found Get started About About OpenTools OpenTools is an independent AI tools directory and daily newsletter. We help people find the right AI tool for the job, and we help the people building those tools get found. 2,500+ AI tools listed 30%+ newsletter open rate, Nov 2026 240,000+ monthly visits, Nov 2026 2023 year founded In the MCP directory GitHub Upwork Cloudflare Who we write for Founders Developers Marketers Why we started Great tools were launching every day. They were hard to find. In 2023, builders were launching AI products faster than people could keep track of them. A small team could build exactly the tool someone needed and still struggle to reach that person. We started OpenTools so people…"
+      "text": "Find a tool All tools Top tools Categories By role Experts Build with AI AI models Model hosting MCP servers Muse connectors AI companies Learn The AI Edge Tool reviews Video summaries Transcripts Newsletter Launch my Tool Launch my MCP Advertise Get Found Compare News Guides Search tools, models, topics… / Saved Sign in About About OpenTools OpenTools is an independent AI tools directory and daily newsletter. We help people find the right AI tool for the job, and we help the people building those tools get found. 2,500+ AI tools listed 30%+ newsletter open rate, Nov 2026 240,000+ monthly visits, Nov 2026 2023 year founded In the MCP directory GitHub Cloudflare Who we write for Founders Developers Marketers Why we started Great tools were launching every day. They were hard to find. In 202…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Tether's QVAC TranscribePsy2 is open speech recognition for 25 European languages. Accuracy claims, GGUF sizes and the research-only license wording"
+      "text": "Neutrino-2 puts 26B reasoning in 4.8 GB"
     }
   ],
   "failures": []

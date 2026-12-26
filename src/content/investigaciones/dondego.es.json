@@ -1,0 +1,40 @@
+{
+  "domain": "dondego.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe DondeGo como una publicación periódica digital con sede en España, centrada en Barcelona y Madrid, lo que respalda su condición de medio. Sin embargo, la página principal (E1) muestra un enfoque claramente orientado a planes de ocio y vida urbana, más cercano a un agregador o plataforma de contenido local que a un diario tradicional. El aviso legal (E2) apenas aporta información identificativa. La descripción de Wikidata menciona 'events platform', lo que sugiere un carácter no estrictamente periodístico. No hay verificaciones negativas (E4), pero tampoco confirmaciones externas sólidas. La ausencia de propietario identificado y el tono más comercial/agregador que editorial hacen que no pueda aprobarse con confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://dondego.es/",
+      "own": true,
+      "text": "título: Barcelona y Madrid | DondeGo; og:site_name: DondeGo; descripción: DondeGo en español: Barcelona y Madrid, distrito a distrito y barrio a barrio."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dondego.es/pages/legal-notice/",
+      "own": true,
+      "text": "Saltar al contenido Publicidad"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138666893",
+      "own": false,
+      "text": "DondeGo: DondeGo is a Spain-based local digital media and events platform covering news, culture, leisure plans, and city life in Barcelona and Madrid.. Es: publicación periódica. País: España. Desde: 2023. Web oficial: https://dondego.es/ (el dominio dondego.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dondego.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

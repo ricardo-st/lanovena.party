@@ -1,9 +1,9 @@
 {
   "domain": "emergent.sh",
   "status": "revisar",
-  "vettedAt": "2026-12-23",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "La evidencia E1 y E2 muestran que emergent.sh es una plataforma SaaS de creación de aplicaciones web y móviles con IA, no un medio de comunicación. Sin embargo, E3 revela que publica titulares de contenido técnico (papers, noticias de IA), lo cual genera confusión sobre su naturaleza editorial. No se ha podido consultar RDAP ni verificadores externos para confirmar identidad corporativa o fiabilidad. Al no tratarse de un medio informativo convencional sino de una herramienta tecnológica que ocasionalmente publica contenido, y sin pruebas externas que confirmen estructura editorial seria, la fuente no puede aprobarse.",
+  "reasoning": "La prueba E1 y E2 muestran que emergent.sh es la web oficial de una empresa de tecnología (plataforma de creación de apps con IA), no un medio de comunicación. El contenido analizado en E2 parece ser sobre sus productos y servicios, no sobre noticias periodísticas. Al tratarse de una fuente primaria sobre sí misma (tipo 'empresa'), podría aprobarse si publicara sobre sus propias noticias. Sin embargo, el titular en E4 ('RSIBench Finds Seven Frontier Agents Gain by Editing Harnesses') parece más bien un artículo técnico o de investigación, lo cual genera cierta ambigüedad sobre su naturaleza editorial. No hay verificaciones externas (E3) ni datos de registro (RDAP falló). Dado que la evidencia apunta a ser una empresa tecnológica y no un medio informativo, pero el contenido del titular no encaja claramente como noticia corporativa propia, se opta por 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -21,13 +21,19 @@
     },
     {
       "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22emergent.sh%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Paper Says AsyncRUA Lets Robots Move While VLM Thinks | Liquid AI DFlash2 Speeds LFM3 Edge Decoding Up to 4.5x"
+      "text": "RSIBench Finds Seven Frontier Agents Gain by Editing Harnesses"
     }
   ],
   "failures": [
-    "RDAP: HTTP 404",
-    "fact checks: HTTP 429"
+    "RDAP: HTTP 404"
   ]
 }

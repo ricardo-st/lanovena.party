@@ -1,0 +1,19 @@
+domain: lagaceta.com.ar
+name: 'La Gaceta (Tucumán)'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata lo cataloga como periódico argentino con web oficial en este dominio; sin señales negativas en verificadores.'
+  - 'El medio se identifica como diario de Tucumán con redacción activa y cobertura local.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lagaceta.com.ar' }
+  - { label: 'Página principal', url: 'https://www.lagaceta.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Gaceta' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q4819957' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lagaceta.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

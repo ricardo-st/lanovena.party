@@ -1,9 +1,9 @@
 {
   "domain": "aqui.madrid",
   "status": "revisar",
-  "vettedAt": "2026-12-25",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E3 muestra un equipo editorial identificado con nombres y roles (Rafael Jiménez como editor y director, varios periodistas), lo cual es positivo. Sin embargo, no hay ninguna prueba externa que respalde la fiabilidad del medio: Wikipedia o Wikidata no lo mencionan (no se aportan pruebas al respecto), y los verificadores no tienen resultados sobre él (E4). La regla establece que nunca se puede aprobar solo por lo que el medio dice de sí mismo; se necesita al menos una prueba externa. El dominio es reciente (2019, E1) y el medio se define como independiente (E2), pero sin más contexto externo. Al no poder aprobar sin prueba externa y tampoco haber señales de vetado, la decisión es revisar.",
+  "reasoning": "El medio se presenta como un diario digital independiente centrado en la Comunidad de Madrid (E2). El aviso legal identifica propietario y redacción: Rafael Jiménez como editor y director, más varios periodistas (E3), lo cual es positivo. Sin embargo, no existe ninguna prueba externa que corrobore la identidad del medio: no hay entrada en Wikipedia ni Wikidata (E4 solo cubre verificadores, sin resultados). La regla exige al menos una prueba externa para aprobar; con dudas, el veredicto es \"revisar\".",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://aqui.madrid/quienes-somos/",
       "own": true,
-      "text": "Facebook Instagram RSS X Youtube Registrarse Madrid España Mundo Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 6 C Madrid viernes, diciembre 25, 2026 Registrarse / Unirse Quiénes somos Política editorial Contacto Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Madrid España Mundo Opinión Facebook Instagram RSS X Youtube Aquí Madrid Quiénes somos Conoce a los fundadores y al equipo de colaboradores. Raf…"
+      "text": "Facebook Instagram RSS X Youtube Registrarse Madrid España Mundo Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 12 C Madrid viernes, diciembre 25, 2026 Registrarse / Unirse Quiénes somos Política editorial Contacto Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Madrid España Mundo Opinión Facebook Instagram RSS X Youtube Aquí Madrid Quiénes somos Conoce a los fundadores y al equipo de colaboradores. Ra…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La huelga de repartidores de Navidad llega a la Inspección de Trabajo"
+      "text": "La neutralidad docente llega a los tribunales: qué se impugna y qué sigue vigente"
     }
   ],
   "failures": []

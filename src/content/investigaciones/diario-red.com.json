@@ -1,9 +1,9 @@
 {
   "domain": "diario-red.com",
   "status": "revisar",
-  "vettedAt": "2026-12-22",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "E3 muestra una estructura editorial completa con presidente (Pablo Iglesias), director, consejo editorial extenso y secciones definidas. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio; E4 no aporta resultados positivos de verificadores pero tampoco negativos. La ausencia de verificación externa es el punto débil principal. Por otro lado, el medio se vincula claramente a Sumar/Podemos (Pablo Iglesias como presidente, Pablo Echenique en el consejo editorial), lo que sugiere una operación editorial real más allá de una granja de contenido. Al faltar la prueba externa obligatoria, la decisión prudente es 'revisar'.",
+  "reasoning": "E3 (propia del medio) identifica propietario intelectual claro: Pablo Iglesias como presidente, Nacho Ramos como director, con consejo editorial extenso y vinculación a Sumar/Canal Red. E2 confirma línea editorial de izquierdas en España y América Latina. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y solo dispongo de E4 (sin resultados en verificadores, lo cual no prueba fiabilidad). El dominio es relativamente reciente (E1, 2023). Aunque el perfil editorial es transparente y los nombres son públicos y verificables, la ausencia de corroboración externa impide marcarlo como aprobado; queda en revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Si Feijóo impone recortes sociales será para beneficiar a los más ricos y seguir comprando armas, no porque deba controlar el déficit"
+      "text": "La primera huelga nacional de riders en Navidad desnuda los límites de la Ley Rider"
     }
   ],
   "failures": []

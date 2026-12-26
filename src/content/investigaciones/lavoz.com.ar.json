@@ -1,0 +1,53 @@
+{
+  "domain": "lavoz.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen La Voz del Interior como un periódico argentino fundado en 1904, con propietario identificado como Grupo Clarín y web oficial en lavoz.com.ar. El dominio tiene registro desde 2007 (E1), coherente con una operación digital establecida. No hay señalamientos de verificadores (E5). Se trata de un diario consolidado, con más de un siglo de historia, propiedad de un grupo mediático conocido. Los criterios se cumplen: prueba externa que lo identifica como periódico, propietario identificado, sin vetos. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lavoz.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2007-10-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lavoz.com.ar/",
+      "own": true,
+      "text": "título: La Voz del Interior; og:site_name: La Voz del Interior; descripción: Noticias de Córdoba, la Argentina y el mundo. Información actualizada al instante."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Voz_del_Interior",
+      "own": false,
+      "text": "La Voz del Interior. periódico de la ciudad de Córdoba, Argentina. La Voz del Interior es un diario editado en la ciudad de Córdoba, Argentina, fundado por Silvestre Rafael Remonda y Juan Dionisio Naso el 15 de marzo de 1904."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q924518",
+      "own": false,
+      "text": "La Voz del Interior: periódico de la ciudad de Córdoba, Argentina. Es: periódico. Propietario: Grupo Clarín. País: Argentina. Desde: 1904. Web oficial: https://www.lavoz.com.ar/ (el dominio lavoz.com.ar)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavoz.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El caso del “topo” que frenaba el cobro de multas de la Caminera y se quedaba con el dinero de descargos"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

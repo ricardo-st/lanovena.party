@@ -1,9 +1,9 @@
 {
   "domain": "vivirediciones.es",
   "status": "revisar",
-  "vettedAt": "2026-12-10",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "E2 identifica una empresa registrada (VIVIR EDICIONES, S.L., con NIF y datos mercantiles) en Fuenlabrada, dedicada a prensa digital y escrita. E1 muestra que se autodenomina 'periódico gratuito independiente'. Los titulares en E4 son notas informativas sobre la Junta de Andalucía y otras administraciones, sin contenido de opinión marcada. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio: E3 no arroja resultados. Los criterios exigen al menos una prueba externa para aprobar. La falta de verificaciones no es negativa per se, pero tampoco sustituye la validación externa requerida. Se queda en 'revisar' por insuficiencia de pruebas externas.",
+  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica a la empresa VIVIR EDICIONES, S.L., con NIF y domicilio en Fuenlabrada, lo que satisface el requisito de propietario. Sin embargo, no se dispone de ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni fiabilidad del medio; la ausencia de resultados en verificadores (E3) no es concluyente. Los titulares observados (E4) parecen notas de prensa sobre convocatorias públicas, sin señales alarmantes evidentes, pero tampoco pruebas externas que confirmen su rigor editorial. Al faltar una prueba externa independiente, no puedo aprobarlo según las reglas establecidas.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Junta de Andalucía aprueba plan de investigación e innovación en salud pública | Junta de Andalucía aprueba decreto contra agresiones a sanitarios | Junta aprueba colegio profesional de guías de turismo con colegiación voluntaria | Junta aprueba ley para impulsar la ciencia y la tecnología | Andalucía mejorará la financiación de escuelas infantiles sin coste en 2027 | Generalitat destina 7,7 millones a emprendedores valencianos"
+      "text": "Madrid destina 9 millones formación empleo 90000 alumnos profesionales | Madrid refuerza investigación científica cuántica astrofísica energías renovables 2026"
     }
   ],
   "failures": [

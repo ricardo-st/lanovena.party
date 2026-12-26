@@ -1,0 +1,51 @@
+{
+  "domain": "dominicos.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que dominicos.org es la web oficial de la Orden de Predicadores, una orden religiosa católica. La propia web (E2, E3) muestra que se trata de un portal de recursos religiosos y espirituales, no un medio de comunicación periodístico. El contenido observado (E6) es informativo-cultural sobre exposiciones. No hay verificaciones negativas (E5), pero tampoco positivas externas más allá de Wikidata. Al ser la web oficial de una organización (similar a 'organizador' o 'oficial'), y con respaldo en Wikidata, puede aprobarse, aunque su función no es periodística sino institucional-religiosa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dominicos.org",
+      "own": false,
+      "text": "Dominio registrado el 1997-12-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.dominicos.org/",
+      "own": true,
+      "text": "título: dominicos; og:site_name: dominicos.org; descripción: Orden de Predicadores o Dominicos en España. Ofrecemos recursos de predicación y espiritualidad, formación y reflexión, actividades, instituciones y blogs"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.dominicos.org/aviso-legal/",
+      "own": true,
+      "text": "Configuración de Cookies Usamos cookies para mejorar su experiencia de navegación, analizar nuestro tráfico y mostrarle anuncios o contenidos personalizados. Al hacer clic en “Aceptar todo” usted da su consentimiento a nuestro uso de las cookies. Más información en nuestra Política de Cookies . Rechazar todo Personalizar Aceptar todo Selecciona las cookies que quieres permitir. Las marcadas como (Requerido) no pueden desactivarse. Cookies técnicas (Requeridas) Son necesarias para las funciones básicas del sitio web y no almacenan ningún dato de identificación personal. Cookies de análisis Se utilizan para comprender cómo interactúan los visitantes con el sitio web y nos ayudan a conocer información sobre el número de visitantes, las páginas visitadas, etc. Cookies de publicidad Se utilizan…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q131479",
+      "own": false,
+      "text": "Orden de Predicadores: orden religiosa de la Iglesia católica. Es: orden mendicante, primera orden, organización. País: Italia. Desde: 1215. Web oficial: https://www.dominicos.org/ (el dominio dominicos.org)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dominicos.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exposición pictórica ‘El umbral ingrávido’ de Jerónimo Maya"
+    }
+  ],
+  "failures": []
+}

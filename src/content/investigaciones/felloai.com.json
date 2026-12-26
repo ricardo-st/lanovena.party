@@ -1,9 +1,9 @@
 {
   "domain": "felloai.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-10",
+  "status": "vetado",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "E1 muestra un dominio registrado en enero de 2024, lo cual es bastante reciente. E2 y E3 revelan que felloai.com es a la vez la web de una empresa (app que agrupa modelos de IA) y un blog con contenido SEO sobre inteligencia artificial (guías, comparativas, listas). No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad periodística. E4 no arroja resultados en verificadores, lo que no aporta confianza. La mezcla de producto propio y granja de contenido SEO tipo blog sin propietario identificable ni redacción conocida encaja mejor como blog/agregador de nicho. Sin pruebas externas concluyentes, se deriva a revisar.",
+  "reasoning": "El dominio se registró el 10 de enero de 2024 (E1), lo cual es muy reciente. La web se presenta como una app agregadora de modelos de IA con un blog SEO lleno de listas, comparativas y guías 'how-to' (E3, E5), patrón típico de granja de contenido o sitio SEO. No hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores (E4 no arroja resultados). El propietario es desconocido y no se identifica redacción alguna. Sin prueba externa que respalde su fiabilidad y con claras señales de contenido SEO/agregador, la fuente no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://felloai.com/all-about-ai/",
       "own": true,
-      "text": "Skip to content Fello AI All About AI Best AI Models Getting Started FAQs Newsletter Download Home › All About AI Fello AI Blog All About AI All you need to know about AI tools like ChatGPT, Claude, Gemini, Grok and DeepSeek. Get the latest news, model comparisons, and practical tips on how to use them efficiently across Mac, iPhone, and iPad. All AI Basics and How-To Guides AI News AI Technical Insights Tips for Mac Prompt Engineering Fello AI Updates People of AI Frequently Asked Questions AI Basics and How-To Guides Gemini Minis: What Google’s New Workspace Agents Do and How to Get One Gemini minis are specialized AI agents inside Google’s Gemini agent for Workspace, launched in preview on 9 December 2026. Personal minis work privately for you… AI Basics and How-To Guides Canva Cora: Wh…"
+      "text": "Skip to content Fello AI All About AI Best AI Models Getting Started FAQs Newsletter Download Home › All About AI Fello AI Blog All About AI All you need to know about AI tools like ChatGPT, Claude, Gemini, Grok and DeepSeek. Get the latest news, model comparisons, and practical tips on how to use them efficiently across Mac, iPhone, and iPad. All AI Basics and How-To Guides AI News AI Technical Insights Tips for Mac Prompt Engineering Fello AI Updates People of AI Frequently Asked Questions AI News Hy4.1 Flash: Is Tencent's Free Open Model Good, and Can Your Mac Run It? Hy4.1 flash is Tencent’s new low-cost open model. It is free in WorkBuddy until 31 January 2027 and close to Tencent’s flagship on coding, but tasks cost more than… AI Basics and How-To Guides Gemini Alternatives: 10 AI Ap…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "How Much Does AI Cost in 2026? The Complete Pricing Comparison"
+      "text": "How Much Does AI Cost in 2026? The Complete Pricing Comparison | Best Open Source AI Models in 2026, Ranked and Compared | Best Free AI Models 2026: What's Free and Where to Use It"
     }
   ],
   "failures": []

@@ -1,9 +1,9 @@
 {
   "domain": "murciaplaza.com",
   "status": "revisar",
-  "vettedAt": "2026-12-16",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "Murcia Plaza se presenta como periódico digital de la Región de Murcia (E2) y el dominio tiene antigüedad razonable, registrado en 2011 (E1). Sin embargo, no se ha podido acceder a la página legal, por lo que no se identifica propietario ni equipo redactor. No hay resultados en verificadores (E3), pero la ausencia de hallazgos no prueba fiabilidad. Tampoco se ha encontrado una entrada en Wikipedia o Wikidata que confirme su condición de medio establecido. Los titulares analizados parecen ser de contenido local normal (E4), sin señales de alarma, pero la falta de prueba externa impide aprobarlo con confianza. Se clasifica como 'revisar' hasta contar con al menos una fuente externa que respalde su identidad editorial.",
+  "reasoning": "Murcia Plaza se presenta como periódico digital de la Región de Murcia (E2) y el dominio tiene antigüedad razonable desde 2011 (E1). Sin embargo, no se ha podido acceder a la página legal ni identificar propietario ni redacción. No hay resultados en verificadores (E3), pero la ausencia de resultados no prueba fiabilidad. Tampoco se ha encontrado una entrada en Wikipedia o Wikidata que confirme su condición de medio establecido. Sin prueba externa que respalde la identidad del medio ni datos de propiedad, no puede aprobarse; se envía a revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El Hub Audiovisual de Murcia estrena nueva temporada: realidad virtual, exposiciones y un videojuego de Madina Mursiya"
+      "text": "La UE deja pasar 2026 sin pacto presupuestario, a la espera de Feijóo y mirando a Francia"
     }
   ],
   "failures": [

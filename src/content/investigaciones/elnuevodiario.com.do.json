@@ -1,0 +1,39 @@
+{
+  "domain": "elnuevodiario.com.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico dominicano (E1, E2), pero no se dispone de ninguna prueba externa que lo respalde: no hay entrada en Wikipedia ni Wikidata, los verificadores no muestran resultados (E3) y el RDAP falla. El aviso legal (E2) muestra una estructura editorial con secciones variadas pero también menciona 'Editora El Nuevo Diario' sin confirmar propietario real. Sin verificación independiente y sin prueba externa alguna, no puedo aprobarlo. La ausencia de resultados en verificadores no es indicio de fiabilidad. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elnuevodiario.com.do/",
+      "own": true,
+      "text": "título: El Nuevo Diario (República Dominicana); og:site_name: El Nuevo Diario (República Dominicana); descripción: Descubre las últimas noticias con El Nuevo Diario, tu fuente confiable para informarte sobre los acontecimientos más relevantes. Desde noticias locales hasta cobertura internacional, nuestro periódico te mantiene actualizado."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elnuevodiario.com.do/quienes-somos/",
+      "own": true,
+      "text": "ENVÍA TU DENUNCIA 829-917-7231 / 809-866-3480 Contáctos Impreso Quienes Somos Santo Domingo 23 / 31 Soleado Suscríbete Acceder ENVÍA TUS DENUNCIAS 829-917-7231 / 809-866-3480 23 de diciembre 2026 Noticias Editorial Nacionales Denuncias Opinión Toga Buenas Noticias Política Sostenibilidad Economía Deportes Novedades Mundo Otaku Internacionales Salud Viral Sociales Medio Ambiente Sabores New York END TV Santiago TV PodCast Documentales Edición Impresa Noticias Editorial Nacionales Denuncias Opinión Toga Buenas Noticias Política Sostenibilidad Economía Deportes Novedades Mundo Otaku Internacionales Salud Viral Sociales Medio Ambiente Sabores New York END TV Santiago TV PodCast Documentales Edición Impresa SECCIONES Editorial Nacionales Toga Buenas Noticias Denuncias Política Economía Novedade…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elnuevodiario.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Conocen este sábado hábeas corpus para procurar libertad de imputada en caso SeNaSa 2.0-A"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

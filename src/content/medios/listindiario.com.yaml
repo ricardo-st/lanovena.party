@@ -1,0 +1,17 @@
+domain: listindiario.com
+name: 'Listín Diario'
+status: revisar
+kind: diario
+country: DO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Dominio registrado desde 1999 y autodefinido como periódico, pero sin prueba externa (Wikipedia, Wikidata) que lo confirme.'
+  - 'Sin hallazgos negativos en verificadores, aunque tampoco hay validación positiva.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/listindiario.com' }
+  - { label: 'Página principal', url: 'https://listindiario.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22listindiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

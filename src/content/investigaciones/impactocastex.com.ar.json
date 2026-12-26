@@ -1,9 +1,9 @@
 {
   "domain": "impactocastex.com.ar",
   "status": "revisar",
-  "vettedAt": "2026-12-19",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como un diario digital local de Eduardo Castex, La Pampa (E2), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia, Wikidata ni en verificadores (E3). No se encontró página legal con información del propietario o la redacción. La fecha de registro (2016) sola no aporta credibilidad (E1). Sin criterio editorial verificable y sin propietario identificado, las dudas impiden aprobarlo.",
+  "reasoning": "El dominio impactocastex.com.ar se registró en 2016 (E1) y se autodescribe como un diario digital local de Eduardo Castex, La Pampa (E2). Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad. No hay página legal accesible, lo que impide identificar propietario ni equipo redactor. La ausencia de resultados en verificadores (E3) no aporta información positiva. Al no poder aprobar solo con la autodescripción del medio y faltar pruebas externas, corresponde marcar para revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "$LIBRA: la Cámara Federal rechazó revisar los sobreseimientos | $LIBRA: la Cámara Federal rechazó revisar los sobreseimientos"
+      "text": "Encuesta bonaerense 2027: Kicillof lidera y Santilli se impone"
     }
   ],
   "failures": [

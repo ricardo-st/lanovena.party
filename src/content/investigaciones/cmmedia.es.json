@@ -1,0 +1,46 @@
+{
+  "domain": "cmmedia.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica al titular del dominio como el Ente Público de Radio-Televisión de Castilla-La Mancha, creado por ley autonómica. Wikidata (E3) confirma que CMM TV es una emisora de televisión con web oficial en cmmedia.es desde 2001. Al ser un medio público-financiado con la denominación «televisión» y no «canal estatal», se aplica la excepción para medios públicos regionales: se aprueba aunque no conste propietario externo adicional. No hay resultados negativos en verificadores (E4). La orientación política no consta en las pruebas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.cmmedia.es/",
+      "own": true,
+      "text": "título: CMM | Noticias, Televisión y Radio de Castilla-La Mancha; og:site_name: cmmedia.es; descripción: CMM es el medio de comunicación público de Castilla-La Mancha: noticias, televisión y radio en directo, y toda la actualidad regional en un mismo sitio."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cmmedia.es/aviso-legal",
+      "own": true,
+      "text": "; move it above the header. show: function () { var banner = document.querySelector('.smartbanner'); if (banner \u0026\u0026 banner !== document.body.firstElementChild) { document.body.insertBefore(banner, document.body.firstChild); } var close = banner \u0026\u0026 banner.querySelector('.smartbanner-close'); if (close) { close.setAttribute('role', 'button'); close.setAttribute('aria-label', 'Cerrar'); } } }); }); Noticias Castilla-La Mancha Albacete Ciudad Real Cuenca Guadalajara Toledo Comarcas Cultura El tiempo España Mundo Programación Televisión Radio Televisión Informativos Deportes Programas PlayToros Audio Informativos Boletines Deportes Programas PlayPódcast Equipo Presentadores Información corporativa ¿Quiénes somos? Sintonízanos Contáctanos Sala de prensa Participa Portal de transparencia Financiac…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3749937",
+      "own": false,
+      "text": "CMM TV: televisión autonómica de Castilla-La Mancha. Es: emisora de televisión. Propietario: Castilla-La Mancha Media. País: España. Desde: 2001. Web oficial: http://www.cmmedia.es/ (el dominio cmmedia.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cmmedia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El BOE publica la prórroga de las ayudas al transporte público"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

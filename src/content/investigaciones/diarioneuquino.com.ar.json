@@ -1,9 +1,9 @@
 {
   "domain": "diarioneuquino.com.ar",
   "status": "revisar",
-  "vettedAt": "2026-12-21",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "El dominio diarioneuquino.com.ar se registró en 2020 (E1) y la página principal se presenta como un diario regional con secciones de Neuquén, Río Negro, nacionales e internacionales (E2). Sin embargo, no hay ninguna prueba externa que confirme su identidad: no consta página legal, ni entrada en Wikipedia o Wikidata, ni resultado en verificadores (E3). La ausencia de resultados en verificadores no avala la fiabilidad. Al faltar pruebas externas que confirmen propietario, redacción o trayectoria editorial, no puedo aprobarlo.",
+  "reasoning": "El dominio diarioneuquino.com.ar se presenta como 'Diario Neuquino', un medio con secciones de sociedad, deportes, turismo y editoriales (E2), lo que sugiere un diario digital local argentino. Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata) que confirme su existencia como medio reconocido. No hay página legal accesible (no se encontró link), lo cual impide identificar propietario ni redacción. Los verificadores no tienen resultados sobre este medio (E3), pero la ausencia de resultados en verificadores no prueba fiabilidad. La fecha de registro 2020 (E1) sola no aprueba. Sin prueba externa que respalde la identidad del medio, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Se define qué juzgado investigará a Manuel Adorni por evasión, tras el cierre de la causa por enriquecimiento ilícito"
+      "text": "La dirigencia política cierra 2026 con altos niveles de rechazo: una encuesta nacional evaluó a 20 referentes del oficialismo y la oposición"
     }
   ],
   "failures": [

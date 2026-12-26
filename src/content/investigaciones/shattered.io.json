@@ -1,9 +1,9 @@
 {
   "domain": "shattered.io",
   "status": "revisar",
-  "vettedAt": "2026-12-12",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "La página de 'About' (E2) vincula el dominio con la investigación SHAttered sobre colisiones SHA-1 de Google Research y CWI Amsterdam, lo que sugiere un origen académico o de seguridad. Sin embargo, el contenido actual (E1, E5) es una mezcla amplia de gaming, cripto, IA, hardware… sin propietario ni redacción claramente identificados. Wikipedia (E3) no tiene entrada sobre este medio; solo desambiguación. No hay resultados en verificadores (E4), pero su ausencia tampoco avala fiabilidad. RDAP falló, así que no se puede confirmar antigüedad del registro. Sin prueba externa que confirme propiedad, equipo editorial o estatus como medio reconocible, y con dudas razonables sobre si se trata de un sitio legítimo o generado con IA para SEO, la decisión es 'revisar'.",
+  "reasoning": "La prueba E2 (página 'About' del propio medio) afirma que shattered.io es el sitio donde se publicó la colisión SHA-1 de 2017 (SHAttered), un trabajo de Google Research y CWI Amsterdam. Sin embargo, el contenido actual descrito en E1 y E5 abarca gaming, cripto, IA, hardware, etc., lo cual no guarda relación con esa investigación académica. No hay ninguna prueba externa (Wikipedia E3 solo ofrece una desambiguación sin entrada para este medio; verificadores E4 sin resultados) que confirme quién opera el sitio ni su criterio editorial. La confusión entre el proyecto SHAttered original y el medio actual genera dudas sobre la identidad real del sitio. Sin propietario identificado, sin redacción verificable y sin validación externa, el veredicto es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -17,7 +17,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://shattered.io/about/",
       "own": true,
-      "text": "TERED ☰ Search shattered.io Search Latest news Munich Re Slowly Recovers From Cyberattack, 3 Units Named 9 min ago Samsung Automation Reaches Android 8.0+ Phones, Free 11 min ago iPhone Ultra Leak: 7.8-Inch Fold, $2,399, 0 Confirmed 15 min ago Home Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Contact Language English Deutsch Deutsch (AT) Français Italiano Dansk Svenska Suomi Norsk Português Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Home About shattered.io About shattered.io shattered.io is the home of SHAttered, the r…"
+      "text": "TERED ☰ Search shattered.io Search Latest news Verne Plans Berlin Robotaxi Tests: 3 Districts, Early 2027 3 min ago Chip Export Bill Sets 150-Day Clock for Allied Tools 18 min ago Disco Elysium Drops to $3.99: 90% Off Until Jan. 4 22 min ago Home Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Contact Language English Deutsch Deutsch (AT) Français Italiano Dansk Svenska Suomi Norsk Português Hardware \u0026 Chips AI \u0026 Machine Learning Gaming Cybersecurity Coding \u0026 Dev Tools Cloud Computing Cryptocurrency Esports Cryptography Gacha Odds Privacy Trading Fintech Crypto Gambling Home About shattered.io About shattered.io shattered.io is the home of SHAttered, the res…"
     },
     {
       "id": "E3",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "LLM vs SLM: 5x Cheaper Tokens and When Small Wins"
+      "text": "Claude Opus 5.6 Scores 92.1% on DualEntry Accounting AI"
     }
   ],
   "failures": [

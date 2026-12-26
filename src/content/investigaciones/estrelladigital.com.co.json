@@ -1,0 +1,33 @@
+{
+  "domain": "estrelladigital.com.co",
+  "status": "vetado",
+  "vettedAt": "2026-12-26",
+  "vettedBy": "modelo",
+  "reasoning": "No se ha podido identificar al propietario ni la empresa editora (E1 muestra solo el og:site_name 'CONGRESODIARIO', sin relación clara con el nombre del medio). No hay página legal accesible ni registro RDAP disponible. No existe información externa verificable como Wikipedia, Wikidata o verificadores (E2 confirma ausencia de resultados). Sin ninguna prueba externa que respalde la identidad editorial ni la fiabilidad del medio, y sin posibilidad de verificar procedencia, no es posible aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://estrelladigital.com.co/",
+      "own": true,
+      "text": "título: Home - Estrella Digital Colombia; og:site_name: CONGRESODIARIO"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22estrelladigital.com.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Amaury García Burgos es nombrado embajador en Uruguay | Feliz Navidad y felices fiestas a los lectores de Estrella Digital: gracias por acompañarnos cada día | Temperaturas extremas en Colombia superan los 36 grados | Violencia en la Navidad del Caribe: cinco asesinados | Ocho quemados con pólvora en Navidad en Antioquia | De La Espriella prohíbe lobistas y anuncia cárcel | Amenazan de muerte a Ingrid Aguirre en Santa Marta | Navidad en Cali: bajan homicidios y riñas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

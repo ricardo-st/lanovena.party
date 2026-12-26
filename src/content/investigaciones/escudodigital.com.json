@@ -1,9 +1,9 @@
 {
   "domain": "escudodigital.com",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "El dominio se registró en 2019 (E1) y el medio se presenta como un diario online de seguridad y tecnología (E2, E3), con secciones amplias y contenido variado que incluye ciberseguridad, defensa y temas generales. Sin embargo, no se ha podido identificar al propietario ni a la redacción mediante pruebas externas. La búsqueda en verificadores no arrojó resultados negativos (E4), pero tampoco hay ninguna prueba externa (Wikipedia, Wikidata u otro verificador) que confirme la identidad del medio. Los titulares son coherentes con un medio especializado (E5). Al faltar pruebas externas que respalden la fiabilidad y la identidad editorial, no se puede aprobar.",
+  "reasoning": "El dominio se registró en 2019 (E1) y el medio se presenta como un diario online de seguridad y tecnología con secciones bien definidas, titulares propios con entrevistas a fuentes oficiales y cobertura editorial extensa (E2, E3, E5). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad; los verificadores no arrojan resultados, pero la ausencia de resultados tampoco avala la fuente (E4). El propietario no está identificado en ninguna prueba. La calidad editorial aparente es buena, pero sin al menos una prueba externa que corrobore la información del propio medio, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Moisés Martín Carretero (CDTI): \"Estamos al servicio de la política de innovación del ministerio de Defensa\""
+      "text": "El nuevo ministro de Defensa heredará el S-82 sin entregar y el antidrón sin firmar mientras el Gobierno apura contratos | Moisés Martín Carretero (CDTI): \"Estamos al servicio de la política de innovación del ministerio de Defensa\" | Martín Carretero: “Los proyectos de seguridad los tratamos con la Guardia Civil o la Policía Nacional, no con Interior”"
     }
   ],
   "failures": []

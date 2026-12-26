@@ -1,0 +1,20 @@
+domain: lavoz.com.ar
+name: 'La Voz del Interior'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Grupo Clarín'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata confirman que es un periódico argentino con propietario (Grupo Clarín) y web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lavoz.com.ar' }
+  - { label: 'Página principal', url: 'https://www.lavoz.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Voz_del_Interior' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q924518' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavoz.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

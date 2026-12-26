@@ -1,9 +1,9 @@
 {
   "domain": "eldiariodemadrid.es",
   "status": "revisar",
-  "vettedAt": "2026-12-25",
+  "vettedAt": "2026-12-26",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2 (Wikipedia) confirma que El Diario de Madrid es un medio de comunicación digital español fundado en 2024, dedicado a la información local de Madrid. Sin embargo, no se identifica propietario ni empresa editora: la página legal no está disponible y RDAP tampoco aporta datos. Los titulares analizados (E4) son de contenido local blando (agenda cultural, comunicados institucionales), sin señales de alerta de desinformación. La ausencia de resultados en verificadores (E3) no aporta información positiva ni negativa. Al faltar datos sobre el propietario y tratarse de un medio muy reciente sin historial editorial consolidado, la evidencia no es suficiente para aprobarlo con confianza.",
+  "reasoning": "La prueba E2 (Wikipedia) describe El Diario de Madrid como un medio digital español fundado en 2024, pero no lo califica como periódico, diario, agencia ni revista; solo dice 'medio de comunicación digital'. No se cumple el criterio automático de aprobación por Wikipedia. La prueba E1 muestra la auto-presentación del medio, que no basta sin confirmación externa adicional. No hay propietario identificado (sin página legal, sin RDAP). Los verificadores (E3) no tienen resultados, lo cual no aporta fiabilidad positiva. Sin embargo, los titulares (E4) parecen notas locales ordinarias y no hay señales de vetación. Al faltar propietario, redacción identificable y una clasificación clara en Wikipedia como periódico o diario, la evidencia no es suficiente para aprobar.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Nochebuena en Madrid: Almeida agradece a los servicios de emergencia su labor y la Policía anuncia más controles | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas | Música, flamenco, literatura y exposiciones: los planes culturales del Ateneo de Madrid esta Navidad | Nochebuena en Madrid: Almeida agradece a los servicios de emergencia su labor y la Policía anuncia más controles | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas | Música, flamenco, literatura y exposiciones: los planes culturales del Ateneo de Madrid esta Navidad"
+      "text": "Almeida felicita por radio la Navidad a la Policía Municipal de Madrid | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas"
     }
   ],
   "failures": [

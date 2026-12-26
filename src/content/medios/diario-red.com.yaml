@@ -7,12 +7,12 @@ language: es
 orientation: izq
 admiralty: C
 reasons:
-  - 'Estructura editorial identificable con president, director y consejo, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad.'
-  - 'Titulares fuertemente orientados (izquierda), coherentes con la línea declarada pero que no permiten valorar rigor periodístico.'
+  - 'Propiedad intelectual identificada (Pablo Iglesias, Nacho Iglesias), pero sin prueba externa que lo corrobore.'
+  - 'Sin resultados en verificadores; falta confirmación independiente.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/diario-red.com' }
   - { label: 'Página principal', url: 'https://www.diario-red.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.diario-red.com/estaticas/quienes-somos.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diario-red.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-22
+vettedAt: 2026-12-26
 vettedBy: modelo

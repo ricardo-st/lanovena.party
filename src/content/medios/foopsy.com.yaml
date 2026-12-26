@@ -1,0 +1,15 @@
+domain: foopsy.com
+name: 'Foopsy'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Plataforma social/app sin condición de medio informativo; sin propietario ni redacción identificados; sin verificaciones externas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/foopsy.com' }
+  - { label: 'Página principal', url: 'https://foopsy.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22foopsy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-26
+vettedBy: modelo

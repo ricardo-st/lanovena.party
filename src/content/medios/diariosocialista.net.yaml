@@ -7,13 +7,13 @@ language: es
 orientation: izq
 admiralty: D
 reasons:
-  - 'Dominio reciente (2024-10) sin trayectoria ni validación externa; solo se identifica como órgano de un movimiento político.'
-  - 'Sin verificaciones externas y con titulares extraordinarios que no pueden contrastarse con fuentes independientes.'
+  - 'Es el órgano de expresión de un movimiento político (Movimiento Socialista), no un periódico independiente.'
+  - 'Wikidata lo cataloga como web oficial de una organización política, no como medio de comunicación.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/diariosocialista.net' }
   - { label: 'Página principal', url: 'https://diariosocialista.net/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://diariosocialista.net/legal/' }
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q109658282' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariosocialista.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-16
+vettedAt: 2026-12-26
 vettedBy: modelo

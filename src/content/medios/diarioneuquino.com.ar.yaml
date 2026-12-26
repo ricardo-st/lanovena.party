@@ -1,17 +1,17 @@
 domain: diarioneuquino.com.ar
 name: 'Diario Neuquino'
 status: revisar
-kind: digital
+kind: diario
 country: AR
 language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio.'
-  - 'Registro reciente del dominio (2020) sin historial verificable.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio.'
+  - 'No se encontró página legal ni información de propietario.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/diarioneuquino.com.ar' }
   - { label: 'Página principal', url: 'https://diarioneuquino.com.ar/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diarioneuquino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-21
+vettedAt: 2026-12-26
 vettedBy: modelo

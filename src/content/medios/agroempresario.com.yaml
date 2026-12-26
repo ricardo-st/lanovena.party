@@ -1,0 +1,16 @@
+domain: agroempresario.com
+name: 'Agroempresario.com'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio con antigüedad (2009) y actividad editorial en el sector agropecuario, pero sin propietario identificado ni prueba externa.'
+  - 'No se pudo verificar mediante verificadores externos ni fuentes independientes; falta evidencia para aprobar.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/agroempresario.com' }
+  - { label: 'Página principal', url: 'https://agroempresario.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://agroempresario.com/co-creamos.php?co=3' }
+vettedAt: 2026-12-26
+vettedBy: modelo
