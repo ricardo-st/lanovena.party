@@ -1,0 +1,46 @@
+{
+  "domain": "elseis.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como Canal 6, señal abierta de televisión dominicana operada por Grupo MEC (E1, E2), con redacción propia, dirección en Santo Domingo y política editorial declarada. Sin embargo, Wikipedia no tiene artículo sobre este canal; la entrada encontrada corresponde a un instrumento musical boliviano (E3). No hay verificaciones externas disponibles (E4) ni resultados de RDAP. Al no existir prueba externa que confirme su condición de medio de comunicación, no puedo aprobarlo según las reglas, aunque tampoco hay señales de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elseis.do/",
+      "own": true,
+      "text": "título: El Seis - Canal 6 | Siempre contigo; og:site_name: El Seis; descripción: Canal 6, señal abierta de República Dominicana. Noticias, señal en vivo, programación y loterías."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elseis.do/nosotros",
+      "own": true,
+      "text": "Saltar al contenido principal Noticias Loterías Denuncias Programación Quiénes somos Canal 6 — El Seis es un canal de televisión dominicano de señal abierta digital, operado por Grupo MEC (Medios Educativos y Comunicaciones) y disponible en todo el territorio de la República Dominicana, tanto por aire como a través de redes de cable e IPTV. elseis.do es el sitio oficial del canal. Aquí publicamos noticias nacionales e internacionales de interés dominicano, la transmisión en vivo , la programación , clips de nuestros programas y servicios de información diaria: resultados de las loterías , tasa del dólar y precios de los combustibles . Nuestra redacción Las noticias del sitio las produce la Redacción El Seis , que combina trabajo periodístico con herramientas de recopilación y verificación.…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Seis",
+      "own": false,
+      "text": "El Seis. Instrumento musical. El Seis es un instrumento de cuerda creado por el ejecutante de instrumentos de cuerda y compositor boliviano Randolf Berrios, en La Paz, Bolivia."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elseis.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Procuraduría deposita libertad de imputada en caso SeNaSa 2.0-A y cesa hábeas corpus - El Seis"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

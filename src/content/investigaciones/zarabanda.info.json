@@ -1,0 +1,44 @@
+{
+  "domain": "zarabanda.info",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2006 (E1) y la cabecera identifica una empresa editora concreta, Zarabanda Ediciones-Publicidad S.L, con dirección física en Rivas Vaciamadrid (E3). El contenido es claramente local: política municipal, sanidad, educación, entrevistas a empresas del término (E2, E3). Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad; los verificadores no tienen resultados (E4), lo cual no prueba nada por sí solo. Se trata de un medio digital local muy pequeño, posiblemente de cercanía editorial con el ayuntamiento o grupos locales. La ausencia de verificación externa impide aprobarlo con confianza; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/zarabanda.info",
+      "own": false,
+      "text": "Dominio registrado el 2006-08-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://zarabanda.info/",
+      "own": true,
+      "text": "título: Zarabanda - Ultimas noticias en Rivas Vaciamadrid; og:site_name: zarabanda; descripción: Si quieres conocer las últimas noticias de Rivas Vaciamadrid, en Zarabanda te lo contamos. ¡Visita nuestra web y no te pierdas nada!"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://zarabanda.info/quienes-somos/",
+      "own": true,
+      "text": "Ir al contenido Buscar LA WEB PORTADA RIVAS MADRID Y MÁS OCIO Y CULTURA OPINIÓN AGENDA CONÓCENOS PORTADA RIVAS MADRID Y MÁS OCIO Y CULTURA OPINIÓN AGENDA CONÓCENOS SECCIONES Política Sanidad Educación Entrevistas Empresas Medio Ambiente Política Sanidad Educación Entrevistas Empresas Medio Ambiente CONTACTO ZARABANDA Ediciones-Publicidad S.L Plaza del Moro Almanzor 9, Local. 28523 Rivas Vaciamadrid (Madrid) +34 660 36 62 96 editorial@zarabanda.info Facebook Instagram Twitter Youtube SUSCRÍBETE Buscar Buscar PORTADA RIVAS Política Sanidad Entrevistas Educación Empresas Medio Ambiente MADRID Y MÁS Comunidad de Madrid Nacional Internacional OPINIÓN Comunicados Editorial Opinión Secciones Bailando con lobos Desde mi Kabila Asesoría jurídica Rivas al Dato Lo k pasa tronko Por un poco de coco El…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22zarabanda.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PP rechaza las enmiendas del PSOE de Rivas a las cuentas en la Asamblea de Madrid"
+    }
+  ],
+  "failures": []
+}

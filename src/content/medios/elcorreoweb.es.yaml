@@ -1,0 +1,17 @@
+domain: elcorreoweb.es
+name: 'El Correo de Andalucía'
+status: aprobado
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo describe como periódico español (diario) con web oficial en el dominio.'
+  - 'Sin señalamientos en verificadores de fact-checking.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elcorreoweb.es/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5821585' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elcorreoweb.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

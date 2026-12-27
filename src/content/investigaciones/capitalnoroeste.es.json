@@ -1,0 +1,33 @@
+{
+  "domain": "capitalnoroeste.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 confirma que el sitio existe y se presenta como 'Capital Noroeste', pero no aporta información sobre propietario ni redacción. No hay página legal accesible ni registro RDAP disponible. El titular de E3 parece ser una nota institucional (Comunidad de Madrid), lo que podría indicar contenido de notas de prensa, aunque tampoco descarta un agregador. La ausencia de resultados en verificadores (E2) no es concluyente. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que permita identificar la naturaleza del medio ni su fiabilidad editorial. Sin datos suficientes para aprobarlo ni para vetarlo, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.capitalnoroeste.es/",
+      "own": true,
+      "text": "título: Capital Noroeste - Capital Noroeste; og:site_name: Capital Noroeste; descripción: Capital Noroeste"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22capitalnoroeste.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid invita a celebrar la Navidad en sus pueblos a través de belenes vivientes, mercados y planes para toda la familia"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no text"
+  ]
+}

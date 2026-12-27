@@ -1,0 +1,16 @@
+domain: clm24.es
+name: 'CLM24'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la existencia y fiabilidad del medio.'
+  - 'Propietario y redacción no identificados; sin página legal ni RDAP accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.clm24.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clm24.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

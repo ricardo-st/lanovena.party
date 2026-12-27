@@ -1,0 +1,39 @@
+{
+  "domain": "sitioandino.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario digital argentino (E2) con dominio registrado desde 2011 (E1), lo que indica cierta trayectoria. Sin embargo, no se ha encontrado ninguna página legal ni información sobre propietario o redacción. Tampoco hay resultados en verificadores (E3), lo cual no prueba fiabilidad pero tampoco la desmiente. No se dispone de pruebas externas como Wikipedia o Wikidata que confirmen su condición de medio establecido. La ausencia de datos editoriales y de verificación externa impide aprobarlo con confianza; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/sitioandino.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2011-07-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.sitioandino.com.ar/",
+      "own": true,
+      "text": "título: SITIO ANDINO - TU DIARIO DIGITAL; og:site_name: Sitio Andino; descripción: Sitio Andino. Tu diario digital. Te informa de una manera facil, limpia y sin suscripciones ni pasos previos de todo lo que está ocurriendo en tu provincia, en el país y en el mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22sitioandino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Una encuesta midió a Petri por fuera de Cambia Mendoza y el resultado entusiasma al cornejismo"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

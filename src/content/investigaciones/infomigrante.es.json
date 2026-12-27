@@ -1,9 +1,9 @@
 {
   "domain": "infomigrante.es",
   "status": "revisar",
-  "vettedAt": "2026-12-25",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "El sitio se presenta como portal de noticias y guías para migrantes en España (E1, E2), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia, Wikidata ni en verificadores (E3). El aviso legal no identifica propietario ni equipo redactor de forma clara. Los titulares observados son informativos sobre extranjería, sin sesgo político evidente. La ausencia de resultados en verificadores no es indicativo de fiabilidad. Sin criterio editorial identificable ni prueba externa, la evidencia es insuficiente para aprobar.",
+  "reasoning": "El medio se presenta como un portal de noticias y guías para migrantes en España (E1), con secciones de noticias, guías de extranjería y contenido por país. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad o identidad editorial. El aviso legal (E2) muestra una estructura web funcional pero no identifica propietario ni redacción de forma clara. La búsqueda en verificadores no arrojó resultados (E3), lo cual no es positivo ni negativo per se. No hay RDAP disponible. Al no existir prueba externa alguna y tratarse de un portal temático de nicho sin información verificable sobre su equipo editorial, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Europa destacó la caída de las solicitudes de asilo de colombianos y peruanos, aunque mantiene su preocupación"
+      "text": "¿En riesgo la sanidad universal en España? Vox propone limitar el acceso de los migrantes a la atención sanitaria"
     }
   ],
   "failures": [

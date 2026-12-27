@@ -1,0 +1,20 @@
+domain: clarin.com
+name: 'Clarín'
+status: aprobado
+kind: diario
+country: AR
+language: es
+owner: 'Grupo Clarín'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico argentino con propietario conocido (Grupo Clarín).'
+  - 'El sitio muestra una redacción extensa y estructura editorial consolidada.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/clarin.com' }
+  - { label: 'Página principal', url: 'https://www.clarin.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.clarin.com/legales' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q878108' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clarin.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

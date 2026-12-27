@@ -1,0 +1,51 @@
+{
+  "domain": "cronica.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Crónica TV es un canal de televisión argentino desde 1994, con web oficial en cronica.com.ar. La página principal (E2) y el aviso legal (E3) son coherentes con un medio activo de noticias con programación en vivo. E5 muestra que Chequeado (verificador argentino) participa en alianzas contra la desinformación pero no señala a este medio como fuente de bulos; sin embargo, la ausencia de señalamientos no prueba fiabilidad plena. El propietario no consta explícitamente en las pruebas disponibles. Al ser un canal de televisión reconocido por Wikidata con dominio verificado y sin vetos de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cronica.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2009-05-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cronica.com.ar/",
+      "own": true,
+      "text": "título: Cr�nica - Firme junto al pueblo; descripción: Informaci�n al instante. El diario argentino m�s actualizado. Siempre firme junto al pueblo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.cronica.com.ar/cronicahd/navidad-en-cronica-pasala-con-nosotros-y-segui-la-transmision-en-vivo/",
+      "own": true,
+      "text": "cronicahd \" id=page\u003e Men� Policiales Pol�tica Mundo Paranormal Salud Tecnolog�a Opini�n Sociedad Cine y Series N�meros y Destino Cocina Cosa de Locos Viajes y Escapadas Seguinos! en vivo Cr�nica HD Videos Hor�scopo Santoral Efem�rides Loter�as y Quiniela Seguinos en vivo Sábado, 26 de diciembre de 2026 Firme junto al pueblo Cr�nica - Firme junto al pueblo Cr�nica HD Navidad �ARRIBA LAS COPAS! Jueves, 24 de diciembre de 2026 20:00 Navidad en Cr�nica: pasala con nosotros y segu� la transmisi�n en vivo En casa, en el trabajo o en la ruta, la pantalla de siempre te acompa�a desde la Nochebuena y durante todo el 25. Agreg� Cr�nica - Firme junto al pueblo en Facebook 0 X 0 LinkedIn 0 e-Mail 0 WhatsApp 0 M�s Hay mesas largas y mesas chicas, familias que se juntan despu�s de meses y gente a la que…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1142564",
+      "own": false,
+      "text": "Crónica TV: Canal de noticias de Argentina. Es: emisora de televisión, canal de televisión temático. País: Argentina. Desde: 1994. Web oficial: http://www.cronica.com.ar/ (el dominio cronica.com.ar)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cronica.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Reverso 2025: vuelve la alianza cívico-periodística contra la desinformación electoral en Argentina - Chequeado (Chequeado) | Se hizo la cola con falso cirujano y le quedó \"como el traste\" - Diario Uno Santa Fe (Diario Uno Santa Fe)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Elecciones en Mendoza: Suárez saca ventaja en una encuesta por sobre Stevanato y Petri, que disputan el segund"
+    }
+  ],
+  "failures": []
+}

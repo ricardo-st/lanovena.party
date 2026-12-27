@@ -1,0 +1,17 @@
+domain: sitioandino.com.ar
+name: 'Sitio Andino'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como diario digital pero sin propietario ni redacción confirmados por fuentes externas.'
+  - 'Sin resultados en verificadores, lo que no aporta garantía adicional.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/sitioandino.com.ar' }
+  - { label: 'Página principal', url: 'https://www.sitioandino.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22sitioandino.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

@@ -1,0 +1,16 @@
+domain: capitalnoroeste.es
+name: 'Capital Noroeste'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'No se ha identificado propietario ni redacción; sin página legal ni RDAP.'
+  - 'Sin resultados en verificadores, lo cual no confirma fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.capitalnoroeste.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22capitalnoroeste.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

@@ -1,0 +1,20 @@
+domain: primicias.ec
+name: 'Primicias'
+status: revisar
+kind: digital
+country: EC
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata lo describe como medio digital ecuatoriano legítimo con web oficial en este dominio.'
+  - 'Los hallazgos de verificadores son sobre suplantaciones del medio, no sobre falsedad editorial propia.'
+  - 'No hay artículo de Wikipedia específico del medio ni prueba externa adicional de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/primicias.ec' }
+  - { label: 'Página principal', url: 'https://www.primicias.ec/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Primicias' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q63986901' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22primicias.ec%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "dongqiudi.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma en Wikidata que Dongqiudi es un sitio web de deportes chino activo desde 2013, con el dominio dongqiudi.com como web oficial. E3 muestra titulares reales sobre fútbol internacional, lo que indica contenido editorial existente. Sin embargo, no se pudo acceder a la home page (HTTP 567), no se identifica propietario ni redacción, y aunque los verificadores no lo señalan negativamente, tampoco hay una prueba externa sólida más allá de Wikidata. Al ser un medio chino sin información suficiente sobre su estructura editorial y propietario, y con dudas razonables, se clasifica como \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dongqiudi.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-10-19."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q97351206",
+      "own": false,
+      "text": "Dongqiudi: Chinese sports website. Es: sitio web de deportes. País: República Popular China. Desde: 2013. Web oficial: https://dongqiudi.com/ (el dominio dongqiudi.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dongqiudi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "San Antonio Bulo Bulo vs Bolívar: hora, dónde verlo, forma, cara a cara y lesiones - 懂球帝 (懂球帝) | Napoli, a juicio por falso en balance: caso incluye fichajes de Manolas y Osimhen - 懂球帝 (懂球帝) | Vanessinha, primera goleadora histórica de Cruzeiro Femenil, se va a Grêmio - 懂球帝 (懂球帝) | Luis Vazquez y su entrada como suplente dan confianza a Chris Davies en el Birmingham City - 懂球帝 (懂球帝) | Anderlecht Women vs KAA Gent Ladies en vivo - 懂球帝 (懂球帝)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Premier League: Policía refuerza seguridad en Old Trafford antes de protestas de aficionados del Man United"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 567"
+  ]
+}

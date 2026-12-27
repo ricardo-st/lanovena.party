@@ -1,18 +1,18 @@
 domain: vivirediciones.es
 name: 'vivirEdiciones'
-status: revisar
+status: vetado
 kind: digital
 country: ES
 language: es
 owner: 'VIVIR EDICIONES, S.L.'
 orientation: n/a
-admiralty: D
+admiralty: F
 reasons:
-  - 'Propietario identificado en aviso legal propio (VIVIR EDICIONES, S.L.), pero sin prueba externa que confirme la fiabilidad del medio.'
-  - 'Sin resultados en verificadores; la ausencia no prueba fiabilidad.'
+  - 'Titular incoherente (Madrid no patrocina vuelos internacionales de Iberia), indicio de contenido fabricado.'
+  - 'Sin resultados en verificadores; falta de validación externa.'
 evidence:
   - { label: 'Página principal', url: 'https://vivirediciones.es/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://vivirediciones.es/aviso-legal/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22vivirediciones.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-26
+vettedAt: 2026-12-27
 vettedBy: modelo

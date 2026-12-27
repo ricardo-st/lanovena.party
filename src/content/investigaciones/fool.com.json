@@ -1,0 +1,58 @@
+{
+  "domain": "fool.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que The Motley Fool es una empresa privada estadounidense de asesoramiento financiero con sede en Alexandria, Virginia, fundada en 1993. El dominio fool.com está registrado desde 1995 (E1), lo que es coherente. La página principal y el aviso legal (E2, E3) muestran una redacción extensa con secciones editoriales sobre mercados, inversiones y finanzas personales. No hay resultados negativos en verificadores (E6). Sin embargo, no es un medio de comunicación tradicional sino una empresa de servicios financieros que publica contenido editorial propio; su función principal es comercial (recomendaciones de inversión, suscripciones). Al ser una empresa que publica sobre sí misma y sobre su sector, podría tratarse como fuente primaria 'empresa', pero su contenido editorial de mercado tiene un carácter más periodístico. Pesa a favor la validación externa de Wikipedia y Wikidata. Veredicto: aprobado como digital.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/fool.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-06-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.fool.com/",
+      "own": true,
+      "text": "título: Stock Market News \u0026 Investing Research | The Motley Fool; og:site_name: The Motley Fool; descripción: The Motley Fool has been providing investing insights and personal finance to millions of people for over 25 years. Learn how we make the world Smarter, Happier \u0026 Richer."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.fool.com/about/",
+      "own": true,
+      "text": "Accessibility Help ▲ S\u0026P 500 + ---% | ▲ Stock Advisor + ---% Join The Motley Fool Search for a company Search for a company Member Login Top 10 Stocks to Buy Now › Top 10 Stocks to Buy Now › Our Services Stock Market News How to Invest Retirement Personal Finance About Us More Accessibility Help Our Services All Services Stock Advisor Epic Epic Plus Fool Portfolios Fool One Compare All Podcasts Hidden Gems Investing Podcast Rule Breaker Investing Podcast Fool Community Foundation Stock Market News Trending News Stock Market News Market Movers Tech Stock News Market Trends Crypto News Stock Market Indexes Today Most Active Stocks Today Today's Biggest Stock Gainers Today's Biggest Stock Losers Stock Quotes by Exchange Market Research 📨 Breakfast News Top Stocks to Buy Now Best ETFs to Buy B…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/The_Motley_Fool",
+      "own": false,
+      "text": "The Motley Fool. American financial and investing advice company. The Motley Fool is a private financial and investing advice company based in Alexandria, Virginia. It was founded in July 1993 by co-chairmen and brothers David Gardner and Tom Gardner, and Todd Etter and Erik Rydholm. The company employs over 300 people worldwide."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7752442",
+      "own": false,
+      "text": "The Motley Fool: multimedia financial services company that provides financial advice. Es: empresa punto com. País: Estados Unidos. Desde: 1993. Web oficial: http://www.fool.com/ (el dominio fool.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22fool.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Down 25% and 50%, Quantum Computing Leaders Quantinuum and IonQ Could Be Worth This Much by Year-End 2027"
+    }
+  ],
+  "failures": []
+}

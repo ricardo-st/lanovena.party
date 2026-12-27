@@ -1,0 +1,16 @@
+domain: theoptimist.news
+name: 'The Optimist News'
+status: vetado
+kind: agregador
+language: en
+orientation: n/a
+admiralty: E
+reasons:
+  - 'Registro muy reciente, sin propietario ni redacción identificables, sin prueba externa.'
+  - 'Contenido mezclado y titulares que sugieren generación automática o agregación con IA.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/theoptimist.news' }
+  - { label: 'Página principal', url: 'https://theoptimist.news/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://theoptimist.news/about/' }
+vettedAt: 2026-12-27
+vettedBy: modelo

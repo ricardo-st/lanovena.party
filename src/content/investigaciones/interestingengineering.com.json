@@ -1,0 +1,51 @@
+{
+  "domain": "interestingengineering.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Interesting Engineering es una revista online estadounidense con este dominio como web oficial, lo que satisface la prueba externa requerida. El aviso legal (E3) identifica a IE Media, Inc. como entidad editora. No hay resultados negativos en verificadores (E5), pero tampoco hay confirmación positiva de fiabilidad editorial más allá de Wikidata. Se trata de un medio digital de divulgación científica y tecnológica con estructura editorial reconocible (secciones, newsletter, suscripción premium), aunque su modelo de negocio (contenido SEO/agregado sobre ingeniería) genera cierta cautela sobre la calidad periodística. La combinación de prueba externa (Wikidata) y propietario identificado permite aprobarlo, aunque con fiabilidad moderada dado el carácter de contenido agregado/divulgativo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/interestingengineering.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-11-04."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://interestingengineering.com/",
+      "own": true,
+      "text": "título: Interesting Engineering | Engineering, Tech and Science News; og:site_name: Interesting Engineering; descripción: Explore Interesting Engineering for cutting-edge articles, news, and insights on technology, innovation, and the future of engineering worldwide."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://interestingengineering.com/about-us",
+      "own": true,
+      "text": "Skip to content Subscribe Sign In Energy Science Military Health Transportation Space Innovation Culture AI \u0026 Robotics News Videos Podcasts Photo Stories Webinars Quiz Newsletters Pick the engineering stories that matter and get them in your inbox. Future of Flight Presented by A three-part series on how General Atomics is building uncrewed aircraft that see, think, and act as part of one connected force. Access expert insights, exclusive content, and a deeper dive into engineering and innovation all with a completely Ad-Free experience. Columns Case Studies Research Interviews Engineers Directory About Us Advertise Contact FAQ All Rights Reserved, IE Media, Inc. Follow Us On NEWS AI \u0026 ROBOTICS ENERGY SPACE INNOVATION MILITARY Tools Daily Brief CES 2027 Future of Flight Search CES 2027 Fut…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111949240",
+      "own": false,
+      "text": "Interesting Engineering: American online magazine. Es: sitio web. Web oficial: https://interestingengineering.com/ (el dominio interestingengineering.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22interestingengineering.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Physicists prepare bosonic codes in one cycle instead of thousands"
+    }
+  ],
+  "failures": []
+}

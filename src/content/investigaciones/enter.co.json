@@ -1,0 +1,39 @@
+{
+  "domain": "enter.co",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E1 muestra que enter.co se presenta como un medio digital de noticias de tecnología y negocios digitales, con cobertura en Colombia, México y Latinoamérica. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del propietario, la redacción ni la fiabilidad editorial. La prueba E2 (aviso legal) es prácticamente inútil: solo repite el nombre del medio y pide añadirlo a favoritos, sin identificar propietarios ni equipo editorial. No se obtuvo RDAP. Al faltar pruebas externas que respalden la existencia y seriedad del medio, y con dudas razonables sobre su calidad editorial, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.enter.co/",
+      "own": true,
+      "text": "título: ENTER.CO: noticias de tecnología y negocios digitales; og:site_name: ENTER.CO; descripción: Noticias de tecnología, inteligencia artificial, smartphones, fintech y startups en Colombia, México, Estados Unidos y Latinoamérica."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.enter.co/colaboradores/",
+      "own": true,
+      "text": "Global Colombia México EE.UU. España Argentina ★ Agregue ENTER.CO a sus favoritos en Google ★ Agregue ENTER.CO a sus favoritos en Google"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22enter.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Cómo identificar un SMS falso? Señales para reconocer un smishing y qué hacer - Novedades de Campeche (Novedades de Campeche)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España se quedó sin ley de IA, pero no sin reglas | La ley de IA del Senado tropieza primero con la Constitución | Chile discute una ley de IA sin permisos previos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

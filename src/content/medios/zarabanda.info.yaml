@@ -1,0 +1,19 @@
+domain: zarabanda.info
+name: 'Zarabanda'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Zarabanda Ediciones-Publicidad S.L'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (Zarabanda Ediciones-Publicidad S.L) y dominio activo desde 2006.'
+  - 'Sin prueba externa (Wikipedia, Wikidata ni verificadores) que confirme fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/zarabanda.info' }
+  - { label: 'Página principal', url: 'https://zarabanda.info/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://zarabanda.info/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22zarabanda.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

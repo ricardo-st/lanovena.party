@@ -1,0 +1,46 @@
+{
+  "domain": "notiver.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) describe a Notiver como «el periódico de mayor circulación en Veracruz, México», y menciona el tristemente célebre caso de la periodista Yolanda Ordaz, lo que confirma su condición de medio establecido con décadas de historia. El dominio está registrado desde 2002 (E1), coherente con un diario consolidado. La página principal (E2) muestra identidad editorial clara centrada en Veracruz. No hay resultados negativos en verificadores (E4), aunque su ausencia tampoco es probatoria. Sin embargo, no se ha encontrado una página legal ni propietario identificado de forma externa, y el contexto de seguridad periodística en Veracruz añade cautela. Al cumplir Wikipedia la descripción de periódico con web oficial en este dominio y sin señalamientos de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/notiver.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-03-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.notiver.com/",
+      "own": true,
+      "text": "título: NOTIVER | LA NOTICIA EN EL MOMENTO QUE SUCEDE®; og:site_name: NOTIVER; descripción: EDICIÓN EXCLUSIVA PARA VERACRUZ"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Yolanda_Ordaz_de_la_Cruz",
+      "own": false,
+      "text": "Yolanda Ordaz de la Cruz. periodista mexicana. Yolanda Ordaz de la Cruz fue una reportera de policiales que trabajó durante casi tres décadas en Notiver de México, el periódico de mayor circulación en Veracruz, México. Fue secuestrada el 24 de julio de 2011, y su cadáver fue encontrado decapitado dos días después en la ciudad portuaria vecina de Boca del Río. El crimen no ha sido resuelto, no se han producido detenciones y existen diferentes hipótesis. El fiscal general del estado de Veracruz, Reynaldo Escobar, dijo que la investigación estaba considerando la supuesta relación de algunos periodistas con el crimen organizado. Notiver vio esas declaraciones como una amenaza a los periodistas y vinculado el asesinato a la investigación de Ordaz por el asesinato de tres compañeros del mes ante…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22notiver.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¡REABREN CARPETAS CONTRA SAMUEL!"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

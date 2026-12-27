@@ -1,0 +1,51 @@
+{
+  "domain": "clarin.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe a Clarín como un periódico argentino, diario/tabloid, propiedad de Grupo Clarín, con web oficial en clarin.com y fundado en 1945. El propio medio (E2, E3) confirma que es un diario generalista con amplia redacción y secciones variadas. No hay resultados negativos en verificadores (E5). La prueba externa de Wikidata junto con la coherencia editorial son suficientes para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/clarin.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-08-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.clarin.com/",
+      "own": true,
+      "text": "título: Noticias. Últimas noticias de Argentina y el Mundo | Clarín; og:site_name: Clarin.com; descripción: Las noticias más importantes de Argentina. Leé las Noticias de Hoy en Clarín. Conocé las Últimas noticias de Argentina y del mundo, información actualizada las 24 horas y en español"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.clarin.com/legales",
+      "own": true,
+      "text": "Modo Día/Noche Secciones Home Newsletters Debates Juegos Juegos Quiz Claringrilla Los 8 errores Test Actualidad Lexi reto Letras Baldosas Sudoku Palagrama Tienda Clarín Último Momento Política Economía y Rural Economía Rural Energía y Minería Propiedades Dolár, divisas, acciones y bonos Calculadora de Ganancias Calculadora de aguinaldo Calculadora de monotributo Calculadora de alquileres Sociedad Sociedad Ciudades Policiales Historias Servicios Mundo Mundo Estados Unidos NYT International Report Opinión Opinión Cartas al País Deportes Deportes Agenda Deportiva Estadísticas Cultura y Espectáculos Cultura Revista Ñ Espectáculos Fama Estilo Viva Tecnología Buena Vida Relaciones Arq Recetas Autos Astrología Gourmet Viajes Familias De una Internacional Legales Servicios Clima Horóscopo Loterías…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q878108",
+      "own": false,
+      "text": "Clarín: periódico argentino. Es: diario, tabloid media. Propietario: Grupo Clarín. País: Argentina. Desde: 1945. Web oficial: https://www.clarin.com/ (el dominio clarin.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22clarin.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Nueva encuesta: cómo está la pelea para gobernador en una de las provincias más anti K del país"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "primerapagina.info",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2014 (E1), pero no se ha podido acceder a la página legal, lo que impide identificar propietario ni redacción. El propio medio se presenta como 'Primera Página' (E2) y publica titulares de política española e internacional (E4), pero no hay prueba externa independiente —ni Wikipedia, ni Wikidata, ni verificadores— que confirme su condición de medio establecido. La búsqueda en Google News (E3) arrojó un resultado que parece referirse a otro medio distinto ('Visión Política'), sin relación clara con primerapagina.info. Sin propietario identificado, sin página legal accesible y sin verificación externa, las pruebas no son suficientes para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/primerapagina.info",
+      "own": false,
+      "text": "Dominio registrado el 2014-02-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://primerapagina.info/",
+      "own": true,
+      "text": "título: Primera Página; og:site_name: Primera Página"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22primerapagina.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Mariel Fernández recorre el mundo con la plata de los vecinos de Moreno - Visión Política (Visión Política)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cayetana Álvarez de Toledo: la «ñoña republicana» que incomoda a Milei llegó al poder"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

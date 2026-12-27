@@ -1,9 +1,9 @@
 {
   "domain": "vivirediciones.es",
-  "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "status": "vetado",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica a la empresa VIVIR EDICIONES, S.L., con NIF y domicilio en Fuenlabrada, lo que satisface el requisito de propietario. Sin embargo, no se dispone de ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni fiabilidad del medio; la ausencia de resultados en verificadores (E3) no es concluyente. Los titulares observados (E4) parecen notas de prensa sobre convocatorias públicas, sin señales alarmantes evidentes, pero tampoco pruebas externas que confirmen su rigor editorial. Al faltar una prueba externa independiente, no puedo aprobarlo según las reglas establecidas.",
+  "reasoning": "E2 permite identificar la razón social (VIVIR EDICIONES, S.L.) y un domicilio en Fuenlabrada, pero no hay prueba externa (Wikipedia, Wikidata) que confirme la existencia ni trayectoria del medio. E3 muestra ausencia de resultados en verificadores, lo cual no avala fiabilidad. El titular en E4 («Madrid patrocina vuelos Iberia Estados Unidos Brasil 2027») es incoherente: ninguna comunidad autónoma puede patrocinar vuelos internacionales de Iberia, lo que apunta a contenido fabricado o clickbait generado con IA. La combinación de falta de validación externa, titular sin sentido lógico y ausencia de presencia en verificadores lleva a vetar el medio como probable granja de contenido.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Madrid destina 9 millones formación empleo 90000 alumnos profesionales | Madrid refuerza investigación científica cuántica astrofísica energías renovables 2026"
+      "text": "Madrid patrocina vuelos Iberia Estados Unidos Brasil 2027"
     }
   ],
   "failures": [

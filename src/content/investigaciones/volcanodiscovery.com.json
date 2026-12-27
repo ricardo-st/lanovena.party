@@ -1,0 +1,39 @@
+{
+  "domain": "volcanodiscovery.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1), pero no se ha podido acceder a la página legal (HTTP 403), por lo que no se conoce el propietario ni la redacción. La página principal (E2) muestra un sitio temático sobre volcanes y terremotos que también ofrece tours, lo que sugiere una mezcla de contenido informativo y comercial. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen su fiabilidad editorial. El contenido es especializado en vulcanología sísmica, pero sin criterio editorial claro identificable. Sin pruebas suficientes para aprobarlo ni para vetarlo, se clasifica como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/volcanodiscovery.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-01-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.volcanodiscovery.com/",
+      "own": true,
+      "text": "título: VolcanoDiscovery: Volcanoes Worldwide - News, Information, Photos, and Tours to Volcanoes and Volcanic Areas, as Well as Earthquake Information.; descripción: Overview of our website: 1) Info about all active volcanoes in the world; 2) Volcano photos; 3) Earthquake information; 4) Tours and expeditions to active volcanoes, walking and study holidays in volcanic areas"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22volcanodiscovery.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "¿Es falso? Esto sabemos sobre el video viral sobre la explosión del volcán Anak Krakatoa https://mile.io/3SSUALQ - Facebook (Facebook)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Terremoto de magnitud 2.8 cerca de Granada (Andalucía)"
+    }
+  ],
+  "failures": [
+    "legal page: HTTP 403"
+  ]
+}

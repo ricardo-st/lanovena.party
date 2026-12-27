@@ -1,0 +1,15 @@
+domain: aviacionline.com
+name: 'Aviacionline'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; sin verificaciones externas ni entrada enciclopédica que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/aviacionline.com' }
+  - { label: 'Página principal', url: 'https://www.aviacionline.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aviacionline.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

@@ -1,9 +1,9 @@
 {
   "domain": "identidadcorrentina.com.ar",
-  "status": "revisar",
-  "vettedAt": "2026-12-19",
+  "status": "vetado",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "El medio no tiene página legal accesible (E2), por lo que no se puede identificar propietario ni redacción. La descripción del sitio incluye 'Newspaper \u0026 Magazine HTML Template', lo que sugiere que podría estar construido sobre una plantilla genérica sin contenido editorial real (E2). No hay entradas en Wikipedia, Wikidata ni verificadores externos (E3) que respalden su existencia como medio legítimo. Un registro RDAP antiguo (E1) por sí solo no aporta fiabilidad. Sin propietario identificable, sin prueba externa y con indicios de ser una web de bajo esfuerzo editorial, corresponde enviar a revisión.",
+  "reasoning": "La descripción de la página principal (E2) revela que se trata de una plantilla HTML ('Newspaper \u0026 Magazine HTML Template'), lo que indica fuertemente un sitio web construido con una plantilla genérica, posiblemente sin contenido editorial real. No existe página legal ni información de propietario (E2). No hay resultados en verificadores (E3), pero esto no aporta fiabilidad. La fecha de registro (E1) es insuficiente para avalar la fuente. Sin prueba externa que confirme que es un medio legítimo y con criterio editorial, y con indicios claros de ser una plantilla vacía o granja de contenido, se veta.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Vox endurece su discurso migratorio y habla de 10,43 millones | Vox endurece su discurso migratorio y habla de 10,43 millones"
+      "text": "Causa Libra: la Cámara Federal rechazó intervenir a la PIA"
     }
   ],
   "failures": [

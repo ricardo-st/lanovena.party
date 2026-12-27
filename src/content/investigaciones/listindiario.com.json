@@ -1,9 +1,9 @@
 {
   "domain": "listindiario.com",
   "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "El dominio tiene un registro muy antiguo (E1, 1999), lo cual es indicativo de una publicación establecida. La propia cabecera se identifica como periódico (E2) y los titulares son de contenido noticioso convencional (E4). Sin embargo, no se ha podido obtener la página legal ni información sobre el propietario a través de ninguna prueba externa. Tampoco hay entradas en Wikipedia o Wikidata que confirmen su condición de diario con independencia del propio medio. Los verificadores no muestran señalamientos negativos (E3), pero la ausencia de resultados no avala la fiabilidad. Al no contar con prueba externa que verifique su identidad editorial ni su propietario, no procede aprobarlo; se remite a revisión.",
+  "reasoning": "El dominio listindiario.com corresponde a Listín Diario, uno de los periódicos más antiguos del Caribe (registro desde 1999 según E1). La página principal (E2) lo identifica como diario dominicano con sede en Santo Domingo. Sin embargo, no se ha podido obtener la página legal ni una prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme su identidad editorial y propiedad. Los verificadores no arrojan resultados negativos (E3), pero la ausencia de hallazgos no constituye prueba de fiabilidad. Dado que falta al menos una prueba externa que respalde la información, no puedo aprobarlo sin reservas.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Fijan para este sábado audiencia de hábeas corpus en favor de imputada en caso SeNaSa 2.0-A"
+      "text": "España despide otro año más sin haber solucionado el problema de la vivienda"
     }
   ],
   "failures": [

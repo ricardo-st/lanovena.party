@@ -1,9 +1,9 @@
 {
   "domain": "eldiariodemadrid.es",
   "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2 (Wikipedia) describe El Diario de Madrid como un medio digital español fundado en 2024, pero no lo califica como periódico, diario, agencia ni revista; solo dice 'medio de comunicación digital'. No se cumple el criterio automático de aprobación por Wikipedia. La prueba E1 muestra la auto-presentación del medio, que no basta sin confirmación externa adicional. No hay propietario identificado (sin página legal, sin RDAP). Los verificadores (E3) no tienen resultados, lo cual no aporta fiabilidad positiva. Sin embargo, los titulares (E4) parecen notas locales ordinarias y no hay señales de vetación. Al faltar propietario, redacción identificable y una clasificación clara en Wikipedia como periódico o diario, la evidencia no es suficiente para aprobar.",
+  "reasoning": "La prueba E2 (Wikipedia) describe El Diario de Madrid como un medio digital español fundado en 2024, pero no lo califica explícitamente como periódico, diario, agencia ni revista; lo denomina 'medio de comunicación digital', lo que no activa la regla de aprobación automática. No se ha identificado propietario ni redacción (sin página legal, sin RDAP). Los verificadores no tienen resultados (E3), lo cual no aporta información positiva. La web parece tener titulares de contenido local convencional (E4), pero la falta de datos sobre propiedad y redacción, sumada a su reciente creación, impide aprobarlo con confianza. Se decide revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Almeida felicita por radio la Navidad a la Policía Municipal de Madrid | Qué hacer en Madrid del 24 al 27 de diciembre: teatro, exposiciones y actividades navideñas"
+      "text": "El tiempo en Madrid hoy: lluvia por la mañana, claros por la tarde y viento fuerte en la Sierra | Autobuses gratuitos de EMT por el corte de la Línea 6 de Metro: recorrido y horarios hasta el 4 de enero | El buen sindicato"
     }
   ],
   "failures": [

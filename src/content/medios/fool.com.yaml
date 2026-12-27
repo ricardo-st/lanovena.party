@@ -1,0 +1,21 @@
+domain: fool.com
+name: 'The Motley Fool'
+status: aprobado
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican The Motley Fool como empresa financiera estadounidense con web oficial en fool.com.'
+  - 'La web muestra redacción activa con secciones editoriales de mercados e inversiones.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/fool.com' }
+  - { label: 'Página principal', url: 'https://www.fool.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.fool.com/about/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/The_Motley_Fool' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q7752442' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22fool.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

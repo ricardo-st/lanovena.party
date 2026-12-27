@@ -1,0 +1,17 @@
+domain: afp.com
+name: 'AFP (Agence France-Presse)'
+status: aprobado
+kind: agencia
+country: FR
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata identifica afp.com como web oficial de Agence France-Presse, agencia de noticias desde 1835.'
+  - 'Los resultados de verificadores son del servicio AFP Factual (verificaciones de la propia AFP), no señalamientos contra el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/afp.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q40464' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22afp.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

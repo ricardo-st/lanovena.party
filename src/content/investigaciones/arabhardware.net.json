@@ -1,0 +1,51 @@
+{
+  "domain": "arabhardware.net",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "E4 confirma en Wikidata que ArabHardware es un sitio web de noticias y reseñas tecnológicas en árabe, con dominio oficial coincidente. E3 describe una trayectoria editorial extensa (desde 2002, laboratorio de pruebas, equipo identificable) pero procede del propio medio. No hay prueba externa independiente (Wikipedia, verificadores) que respalde su fiabilidad periodística; E5 no arroja resultados. Se trata de un portal especializado en hardware y tecnología, no un diario con redacción periodística formal ni propietario corporativo claro. Sin embargo, la entrada en Wikidata como medio digital con web oficial cumple parcialmente el criterio externo mínimo. La falta de verificaciones negativas no es concluyente. Dado que la única prueba externa (Wikidata) lo describe como sitio web sin más detalle editorial, y no hay confirmación adicional de estándar periodístico, se aprueba con Admiralty C por tratarse de un medio establecido y especializado aunque sin validación externa profunda.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/arabhardware.net",
+      "own": false,
+      "text": "Dominio registrado el 2001-05-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://arabhardware.net/",
+      "own": true,
+      "text": "título: عرب هاردوير: أخبار التقنية والألعاب; og:site_name: عرب هاردوير; descripción: عرب هاردوير: أخبار التقنية ومراجعات الهاردوير والألعاب، ومقالات وشروحات وأدلة شراء باللغة العربية."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://arabhardware.net/pages/about-us",
+      "own": true,
+      "text": "أهلاً بيك في موقع Arabhardware الجديد، خد جولة! أخبار مقالات مراجعات الدليل مجتمع عرب هاردوير جديد قريبًا جديد بحث Ctrl K EN تسجيل الدخول ابدأ مجانًا عن عرب هاردوير عرب هاردوير أحد أكبر المجتمعات التقنية في الوطن العربي، بدأ في عام 2002. يهتم الموقع بإثراء المحتوى التقني العربي في مجالات الهاردوير والسوفتوير والهواتف والشهادات العلمية وألعاب الفيديو. لدى عرب هاردوير موقع إلكتروني بطبعتين عربية وإنجليزية، ومعمل اختبارات ونشرات بريدية وقناة يوتيوب وقنوات إعلامية أخرى، وكذلك متجر إلكتروني لبيع قطع الحاسب هو AHW Store. ويدير عرب هاردوير عملياته من أبوظبي بالإمارات العربية المتحدة. رحلتنا في البداية كان عرب هاردوير موجهًا بشكل أساسي لمجتمع اللاعبين والمهتمين بالهاردوير؛ ولأننا مهووسون بالتكنولوجيا، أنشأنا منتدانا في عام 2002 ليكون مجتمعًا تقنيًا متكاملًا لكل المهتمين بهذه المواضيع في الشرق الأو…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20384982",
+      "own": false,
+      "text": "ArabHardware: Arabic-language technology news and reviews website. Es: sitio web. Desde: 2002. Web oficial: https://arabhardware.net/ (el dominio arabhardware.net)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22arabhardware.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ant Group releases open-weight Ling-3.3-flash with 1M-token context"
+    }
+  ],
+  "failures": []
+}

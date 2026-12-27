@@ -1,0 +1,19 @@
+domain: mundotoro.com
+name: 'MundoToro'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'TAUROCOM S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (TAUROCOM S.L.) en aviso legal y dominio con antigüedad desde 2000.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad editorial del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mundotoro.com' }
+  - { label: 'Página principal', url: 'https://www.mundotoro.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.mundotoro.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mundotoro.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

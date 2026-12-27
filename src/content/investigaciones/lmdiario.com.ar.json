@@ -1,9 +1,9 @@
 {
   "domain": "lmdiario.com.ar",
   "status": "revisar",
-  "vettedAt": "2026-12-20",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "El dominio lmdiario.com.ar está registrado desde 2016 (E1), pero la home page devuelve HTTP 403, lo que impide verificar propietario, redacción ni línea editorial. No se encontró ninguna entrada en Wikipedia, Wikidata ni verificadores de hecho (E2). El nombre del medio y su titular (E3) sugieren un diario argentino, pero sin una prueba externa que confirme esa condición no es posible aprobarlo. La imposibilidad de acceder al contenido y la ausencia total de validación externa obligan a marcarlo como 'revisar'.",
+  "reasoning": "El dominio está registrado desde 2016 (E1), pero eso por sí solo no aporta nada. No se encontró ninguna entrada en Wikipedia, Wikidata ni verificadores (E2). La home page devuelve HTTP 403, lo que impide identificar propietario, redacción ni línea editorial. El único titular disponible (E3) es del propio medio y no permite verificar fiabilidad. Sin prueba externa alguna que confirme la naturaleza ni calidad del medio, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El juez Lijo resolvió que Adorni ya no sea investigado por enriquecimiento ilícito"
+      "text": "Encuesta ubicó al peronismo al frente de la intención de voto presidencial para 2027"
     }
   ],
   "failures": [

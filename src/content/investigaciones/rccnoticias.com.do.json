@@ -1,0 +1,33 @@
+{
+  "domain": "rccnoticias.com.do",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una red dominicana de cincuenta estaciones de radio (E1), lo que sugiere una operación considerable. Sin embargo, no hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores respaldan su existencia o fiabilidad. No se encontró página legal ni datos RDAP. La única mención externa (E2) aparece en Google News pero es un contenido redistribuido vía Instagram sin vinculación clara con RCC como fuente verificada. Sin propietario identificado y sin ninguna validación independiente, las pruebas no permiten aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://rccnoticias.com.do/",
+      "own": true,
+      "text": "título: RCC Noticias – Medio de comunicación; descripción: Somos una red Dominicana de cincuenta (50) estaciones de radio nacionales, somos uno de los principales grupos de medios de comunicación del país , por la calidad de nuestro contenidos."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rccnoticias.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El presidente del Senado, Ricardo de los Santos, aseguró este miércoles que el Código Penal Dominicano no será revisado antes de su entrada en vigor, prevista para el próximo 3 de agosto, pese a los reclamos de distintos sectores que han solicitado modi - Instagram (Instagram)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Procuraduría emite orden de excarcelación para imputada en caso SeNaSa 2.0-A"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

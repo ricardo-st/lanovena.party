@@ -1,0 +1,18 @@
+domain: notiver.com
+name: 'Notiver'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia identifica a Notiver como periódico de mayor circulación en Veracruz.'
+  - 'Sin hallazgos negativos en verificadores de datos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/notiver.com' }
+  - { label: 'Página principal', url: 'https://www.notiver.com/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Yolanda_Ordaz_de_la_Cruz' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22notiver.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

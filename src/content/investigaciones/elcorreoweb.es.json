@@ -1,0 +1,40 @@
+{
+  "domain": "elcorreoweb.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica El Correo de Andalucía como un periódico español, tipo diario, con sede en España desde 1899 y web oficial en el dominio elcorreoweb.es. La página principal (E1) confirma que se trata de un medio informativo con cobertura de Sevilla y Andalucía. No hay resultados negativos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. Según las reglas, si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, es aprobado aunque no conste el propietario. Se trata de un diario histórico de referencia regional con orientación centrada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elcorreoweb.es/",
+      "own": true,
+      "text": "título: El Correo de Andalucía - Noticias de Sevilla, Andalucía y España.; descripción: Noticias de Sevilla y Andalucía. Toda la actualidad de Sevilla, Andalucía, Sucesos en Sevilla, última hora de Betis y Sevilla, Semana Santa , Feria de Abril, Salud, Información Local y ocio de Sevilla"
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5821585",
+      "own": false,
+      "text": "El Correo de Andalucía: periódico español. Es: diario. País: España. Desde: 1899. Web oficial: https://elcorreoweb.es/ (el dominio elcorreoweb.es)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elcorreoweb.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los andaluces mayores de 30 años podrán cobrar hasta 837 euros al mes del IMV: estos son los requisitos que recoge el BOE"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

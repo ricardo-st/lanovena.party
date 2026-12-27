@@ -1,0 +1,53 @@
+{
+  "domain": "aplausos.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) describe Aplausos como una revista española de información taurina, fundada en 1976 y considerada el decano de la prensa taurina especializada. Wikidata (E4) confirma que es una revista especializada con web oficial en aplausos.es. El aviso legal del propio medio (E2) identifica a la empresa editora: Aplausos Comunicación S.L., con domicilio social en Sagunto (Valencia). No hay resultados negativos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Cumple los criterios de aprobación: medio identificado en Wikipedia y Wikidata como revista/diario especializado, propietario conocido, sin señalamientos de verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.aplausos.es/",
+      "own": true,
+      "text": "título: Aplausos.es - Revista de toros y portal taurino con información actualizada y noticias de tauromaquia, toreros, corridas, ganaderías, rejoneadores, novilleros, etc.; og:site_name: Aplausos.es; descripción: Revista de toros y portal taurino con información actualizada y noticias de tauromaquia, toreros, corridas, ganaderías, rejoneadores, novilleros, etc."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.aplausos.es/aviso-legales/",
+      "own": true,
+      "text": "Opinión AL COMPÁS Al hilo de la ausencia de Roca Rey Pedro Toledano EL PALCO Mano a mano deseado en la Maestranza Rafael Comino Delgado LA OPINIÓN DEL DIRECTOR El vacío de Roca Rey Jorge Casals Buscar Buscar: Síguenos! Revista Aplausos Aplausos Comunicación S.L. C.C. Epicentre. Avenida Fausto Caruana, 37. Oficina 3020 46520. Sagunto (Valencia) Teléfono: 617 368 772 e-mail: [email protected] Seguir Seguir Seguir Seguir Seguir Contacto | Política de privacidad y cookies | Aviso Legal"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Aplausos_(revista)",
+      "own": false,
+      "text": "Aplausos (revista). revista española de información taurina. Aplausos es una revista española de contenidos especializados que aporta información y reportajes relacionados con la tauromaquia, tanto de España como de otros lugares del mundo donde existe tradición taurina. El semanario, fundado en 1976 por Salvador Pascual, está considerado como \"decano de la prensa taurina especializada actual\" y como uno de los referentes informativos en este tema junto a 6 TOROS 6 y Cuadernos de Tauromaquia."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q93952283",
+      "own": false,
+      "text": "Aplausos: revista española de información taurina. Es: revista especializada, revista cultural. Desde: 1976. Web oficial: https://www.aplausos.es (el dominio aplausos.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aplausos.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Certamen de Invierno de Escuelas Taurinas de la Comunidad de Madrid 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

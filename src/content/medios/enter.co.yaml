@@ -1,0 +1,17 @@
+domain: enter.co
+name: 'ENTER.CO'
+status: revisar
+kind: digital
+country: CO
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'El propio medio se identifica como fuente de noticias tecnológicas, pero el aviso legal no revela propietario ni redacción.'
+  - 'No se encontraron pruebas externas (Wikipedia, Wikidata, verificadores) que avalen la fiabilidad del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.enter.co/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.enter.co/colaboradores/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22enter.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

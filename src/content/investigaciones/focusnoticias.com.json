@@ -1,0 +1,44 @@
+{
+  "domain": "focusnoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "No se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio. El aviso legal (E3) no muestra propietario ni redacción identificada. Los verificadores no tienen resultados sobre este medio (E4), lo cual no aporta fiabilidad. La fecha de registro en RDAP (E1) es de 2021 pero sola no avala nada. Sin propietario identificado y sin corroboración externa alguna, no se puede aprobar; se envía a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/focusnoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2021-06-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://focusnoticias.com/",
+      "own": true,
+      "text": "título: Focus Noticias | Noticias Judiciales y Políticas de Colombia; og:site_name: Focus Noticias; descripción: Canal colombiano especializado en noticias judiciales, audiencias en vivo y debates políticos de Colombia. Información verificada las 24h"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://focusnoticias.com/paute-con-nosotros/",
+      "own": true,
+      "text": "26 de diciembre de 2026 Escríbenos"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22focusnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Irá a la cárcel Yahir Acuña? Continúa audiencia de medida de aseguramiento contra el alcalde de Sincelejo."
+    }
+  ],
+  "failures": []
+}

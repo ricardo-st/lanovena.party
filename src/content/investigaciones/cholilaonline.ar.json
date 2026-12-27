@@ -1,0 +1,39 @@
+{
+  "domain": "cholilaonline.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El RDAP (E1) sitúa el registro en 2020, pero una fecha de registro sola no aporta credibilidad. La página principal (E2) se presenta como «portal de noticias» con lema sensacionalista («La Verdad Sin Vueltas», «Periodismo real!»), sin que conste propietario ni redacción identificada, y no hay página legal accesible. No existe entrada en Wikipedia, Wikidata ni verificadores (E3), por lo que no se puede confirmar su condición de medio establecido ni descartar granja de contenido o agregador. Al faltar pruebas externas decisivas, la duda impide aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cholilaonline.ar",
+      "own": false,
+      "text": "Dominio registrado el 2020-10-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cholilaonline.ar/",
+      "own": true,
+      "text": "título: » Cholila Online; og:site_name: Cholila Online; descripción: Portal de noticias de Chubut. Desde Cholila Online te informamos con \"La Verdad Sin Vueltas\". Periodismo real!."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cholilaonline.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Milei descartó regular la IA de forma preventiva, pero hay reglas"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

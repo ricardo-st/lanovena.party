@@ -1,18 +1,16 @@
 domain: gaceta.es
 name: 'La Gaceta (gaceta.es)'
 status: revisar
-kind: digital
+kind: diario
 country: ES
 language: es
-orientation: der
+orientation: cen-der
 admiralty: D
 reasons:
-  - 'El medio se identifica como periódico de la Iberosfera con línea derechista, pero no consta propietario externo confirmado.'
-  - 'No hay entrada clara en Wikipedia para este dominio concreto ni verificaciones concluyentes; las pruebas son insuficientes para aprobar.'
+  - 'No existe prueba externa (Wikipedia/Wikidata) que identifique este dominio concreto; E1 corresponde a otro medio homónimo argentino.'
+  - 'Los titulares propios (E3) sugieren un diario español de línea conservadora, pero no bastan sin corroboración independiente.'
 evidence:
-  - { label: 'Página principal', url: 'https://gaceta.es/' }
-  - { label: 'Aviso legal / quiénes somos', url: 'https://gaceta.es/aviso-legal/' }
-  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Gaceta' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gaceta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-26
+vettedAt: 2026-12-27
 vettedBy: modelo

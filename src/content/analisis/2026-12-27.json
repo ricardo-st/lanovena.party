@@ -1,0 +1,1272 @@
+{
+  "day": "2026-12-27",
+  "vetted": [
+    {
+      "domain": "jornada.com.pe",
+      "status": "revisar",
+      "reason": "Medio local peruano de nicho judicial sin prueba externa que confirme su fiabilidad."
+    },
+    {
+      "domain": "theoptimist.news",
+      "status": "vetado",
+      "reason": "Registro muy reciente, sin propietario ni redacción identificables, sin prueba externa."
+    },
+    {
+      "domain": "enter.co",
+      "status": "revisar",
+      "reason": "El propio medio se identifica como fuente de noticias tecnológicas, pero el aviso legal no revela propietario ni redacción."
+    },
+    {
+      "domain": "codalario.com",
+      "status": "revisar",
+      "reason": "Titular es persona física, no empresa ni redacción identificada."
+    },
+    {
+      "domain": "leonoticias.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico digital con web oficial en este dominio."
+    },
+    {
+      "domain": "arabhardware.net",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como sitio web de noticias tecnológicas en árabe con dominio oficial."
+    },
+    {
+      "domain": "cholilaonline.ar",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; solo se conoce lo que el propio medio dice de sí mismo."
+    },
+    {
+      "domain": "aviacionline.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; sin verificaciones externas ni entrada enciclopédica que respalde su fiabilidad."
+    },
+    {
+      "domain": "businessupturn.com",
+      "status": "revisar",
+      "reason": "Sin propietario identificado y sin verificaciones externas que respalden la fuente."
+    },
+    {
+      "domain": "diariodeteruel.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (Prensa de Teruel S.L.) y depósito legal desde 1961."
+    },
+    {
+      "domain": "clarin.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico argentino con propietario conocido (Grupo Clarín)."
+    },
+    {
+      "domain": "fool.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican The Motley Fool como empresa financiera estadounidense con web oficial en fool.com."
+    },
+    {
+      "domain": "clm24.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la existencia y fiabilidad del medio."
+    },
+    {
+      "domain": "interestingengineering.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como revista online estadounidense con web oficial en este dominio."
+    },
+    {
+      "domain": "cronica.com.ar",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como canal de televisión argentino con web oficial en este dominio."
+    },
+    {
+      "domain": "dongqiudi.com",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como sitio web de deportes chino con web oficial en este dominio."
+    },
+    {
+      "domain": "elcorreoweb.es",
+      "status": "aprobado",
+      "reason": "Wikidata lo describe como periódico español (diario) con web oficial en el dominio."
+    },
+    {
+      "domain": "elestrechodigital.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad del medio; solo autopresentación."
+    },
+    {
+      "domain": "elseis.do",
+      "status": "revisar",
+      "reason": "Se presenta como canal de TV dominicano con propietario e identidad claros."
+    },
+    {
+      "domain": "focusnoticias.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa que identifique propietario ni redacción; los verificadores no tienen registros."
+    },
+    {
+      "domain": "holasalta.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio."
+    },
+    {
+      "domain": "notiver.com",
+      "status": "aprobado",
+      "reason": "Wikipedia identifica a Notiver como periódico de mayor circulación en Veracruz."
+    },
+    {
+      "domain": "primerapagina.info",
+      "status": "revisar",
+      "reason": "Sin página legal accesible; propietario y redacción no identificados."
+    },
+    {
+      "domain": "primicias.ec",
+      "status": "revisar",
+      "reason": "Wikidata lo describe como medio digital ecuatoriano legítimo con web oficial en este dominio."
+    },
+    {
+      "domain": "rccnoticias.com.do",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "sitioandino.com.ar",
+      "status": "revisar",
+      "reason": "Se identifica como diario digital pero sin propietario ni redacción confirmados por fuentes externas."
+    },
+    {
+      "domain": "solyucatan.mx",
+      "status": "vetado",
+      "reason": "Sin acceso al sitio ni datos registrales; solo se tienen titulares propios sin verificación externa."
+    },
+    {
+      "domain": "volcanodiscovery.com",
+      "status": "revisar",
+      "reason": "Dominio con antigüedad pero sin información de propietario accesible."
+    },
+    {
+      "domain": "zarabanda.info",
+      "status": "revisar",
+      "reason": "Propietario identificado (Zarabanda Ediciones-Publicidad S.L) y dominio activo desde 2006."
+    },
+    {
+      "domain": "eldiariodemadrid.es",
+      "status": "revisar",
+      "reason": "Wikipedia lo describe como medio digital pero no como periódico/diario/agencia/revista, por lo que no aplica la regla de aprobación automática."
+    },
+    {
+      "domain": "infomigrante.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "lavozmadrid.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "vivirediciones.es",
+      "status": "vetado",
+      "reason": "Titular incoherente (Madrid no patrocina vuelos internacionales de Iberia), indicio de contenido fabricado."
+    },
+    {
+      "domain": "listindiario.com",
+      "status": "revisar",
+      "reason": "Periódico dominicano con registro antiguo y presencia web establecida."
+    },
+    {
+      "domain": "identidadcorrentina.com.ar",
+      "status": "vetado",
+      "reason": "La descripción del sitio es 'Newspaper \u0026 Magazine HTML Template', lo que indica una plantilla genérica sin redacción identificable."
+    },
+    {
+      "domain": "gaceta.es",
+      "status": "revisar",
+      "reason": "No existe prueba externa (Wikipedia/Wikidata) que identifique este dominio concreto; E1 corresponde a otro medio homónimo argentino."
+    },
+    {
+      "domain": "diarioelnorte.com.ar",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (Wikipedia, Wikidata, verificadores) que identifiquen al medio ni avalen su fiabilidad."
+    },
+    {
+      "domain": "lmdiario.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio."
+    },
+    {
+      "domain": "acento.com.do",
+      "status": "revisar",
+      "reason": "Wikipedia lo menciona como 'periódico dominicano' pero sin artículo dedicado ni ficha."
+    },
+    {
+      "domain": "mundotoro.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (TAUROCOM S.L.) en aviso legal y dominio con antigüedad desde 2000."
+    },
+    {
+      "domain": "afp.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica afp.com como web oficial de Agence France-Presse, agencia de noticias desde 1835."
+    },
+    {
+      "domain": "aplausos.es",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como revista española de información taurina con web oficial en este dominio."
+    },
+    {
+      "domain": "arageek.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico en línea con web oficial en este dominio."
+    },
+    {
+      "domain": "capitalnoroeste.es",
+      "status": "revisar",
+      "reason": "No se ha identificado propietario ni redacción; sin página legal ni RDAP."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 185,
+      "picked": [
+        {
+          "title": "PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo",
+          "outlet": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFpVSUF1NDhLYzZFaTJza3dNQW14clJCVkQ4bEJNQVZBV0hGZnIya3RZZkNoLVk4VzhjZnhzaXpmRU1JSzFyWXBTMjZXd0g3ZGo1TmV3eXdZOWJSbmo4SnF1Z3Vla0lQdGhDWnd0OW85Si11Zzg1cE1HempLcDdNemZQMmxSNWtIVDloaGdVSXVTbldNLWpkWG5HWDFhY0nSAaQBQVVfeXFMTWlVZW1rc2ZRQTZkb0o2ZC1udVRENG9PblpSc0VQSGtUNkVCRXZiblpYS2ZQWmNDMHJYVDVmSkhIVzFBTDlzakNfU3FEbV85N3lDYlE1QzA5V0Z1R0N4Z0tKdzVKbzFBdjM2eVJzUGpidW1PSFZLUUNnLWcwTUt4d2ZndXE5ZjVGb3dlX3JuT0dQVEtWbXkwa2lsQUdIMnlFSTRnYzk?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "Feijóo acelera su llegada a Moncloa y fija enero como fecha clave para cerrar el pacto con Vox",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUG13ZVNlZU1rbzhqbEJyeVpEQU9DMTRCSnhKR21CTFFSaXNrdldRbEJYbERBNU1KQlhxRWFrc21vTFVVTFktMklveV95S1JkMlZYRkVmbHRMNU1KcWZtTGNROVo1NDROekpINjU2Ty1NNVE3LVdPTl95SUZ4M1NEQVlRanVLdlJWaVBfVk1LQkRIV3c3QnY2YzRVV0FBMl8zZlB1ZmJTelhrdTc1RlVOT05qOTMzeC02di1TbTh6U0VpSHcyZGo3VlFKTFhvZVRKbHfSAdcBQVVfeXFMUEdhWE5vRXo0aEpnbmZVSjlvUTZLdGJqT2VGenNsQ1RlcWdjZkUzY2FlNFZzSTN2RldyekNfb3dPU2tOeHNuU0N4a2F0RmpTNlhjZXJoeFpyQ0pDYUROb2dJaHprcy0tNFFnOFkzNTZZd1REVTB5ZkgwdThkOHRvTUVqc3hqbE4tUExZRk9NM0g2dHVORENZSThlU2lsbjZTZWFyZy1vVUs2RV9GMndtSEsxZ3RmbE1kc0c0RUM0Q2JQZWVBZ3dmQTZkZDR4TjZCUmh0SmprMjg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La presión de Feijóo a Vox para llegar al Consejo Europeo del día 21 investido presidente del Gobierno",
+          "outlet": "El Independiente",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFFqdENQQXZ0ZkJZc01nMmFtLVBnalV1aWxYdWtkamN3SHNpLXN6VXFOVzhINXlLSzJ6S3N0UEpnT2JyUDdFV0hyOUpkZkVUZV9UWmExMXFDbEw4aGh4eTByOGo0bWJGQTdsZGQyQ2t6V0xENTdOMUFmLW5TVUtldXV6bWUta2M0R3I4eVhBaEJKZWo3YjBZZXlQWUNmX2thVWFSdnhibnJnUldZT0d3cjI4MUVQanlFVlhuY1dVdEFvSE16QUtTbXNZclJNZ3I3U2VWaDY3bElrZDRWN1AtbWFhWXNteTEt?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El Constitucional desmonta en seis sentencias el blindaje parlamentario de Ayuso",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaF9fRUU5YW1WdlhjMFRrUjR3NlJGNV9rVkNhWXJzWG9IdjJOdmFBbmN6bkZIWmtOVndGNUJuM3pDaHVUR0JsbDA5enI3SVR0N3FCMVp6OUMwd1liY1JRMm12b2lDb2lOOHhrSWtlM1ZIMUZQQjFESmhiVUhqekFleHRlNXpWWjJWYm83YThhREF1OHZrLXFHUnIwNGlUcGZYaTcyWHU1NmhINC1HcmxRUG5BenZwQdIBuwFBVV95cUxOU0lZZWNrcFREdFp5aWI0SzY3R3BpdGRpVjM0eHR0TWk4ZFMySUhQLURXb2hnb1MxWTZXYTgtNVhGZVgxWlktLVc3NGNBOEt0LVg1S3p5VGVkVFhiUWVzWmYyblZKb29XZ2ZCZE1ScHBkSnJ0ejVMREFPcGpWdkRYWXNIN2hqZnd1ODRQY1E1QnlDaVpLNEpndEREQmVaUEhleVNTTHFBcVh5VTd6NmxPT2JEaWhMRDBjNjZz?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Los autónomos con largas carreras de cotización podrán obtener a una pensión máxima en 2027: el BOE recoge esta cuantía",
+          "outlet": "Business Insider España",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZHNfbXczdHF3M0hESzNseDM4bmFxY3M4amR1WUNiaXAwVEgtS01BMVpscnhyQWtPOGo1ZXE1OWZPOGJtaUQweU5fNFRVbFZvVVdNN2hVN3JHYTZhWS1NZFZUVllUbjVMTTFqZUNNdFV4Qzdsb1pPQ2xQLTBhRWdsMGlMVW5BVjVnZ2ZrOVFFenlLZnVBeUg4Z2Z6dDdyZzBrQkc4cGE2dTk2aEV1U09feDFTaDdsZlBOajRv0gHAAUFVX3lxTE1LbXdmVXV6YXBhQ2FsTVVNblVIcUIxcTF4UVhVdHNjeXI5UzF0RlhoTkk3X3VIV0Y3QkpPOE1kUUJsbUdRQmhQYU5CSnltNXVxQ29jVDhXVE5PN2hpb1pXNGtTdnFJMU41cnQ0b2ZoUUNob045cHpGa3JvNFFnSjBFMnp6LUdwdVVSa2lLb25sVjFpZWxKV2RDUlVxVXpoNll4aFZfNTJBemtKci1OUm9OakFINjFlVG5EOS1wbkpodw?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo",
+        "bluf": "PP y Vox retrasan el pacto antes de la investidura, informa El Español. Mundiario sitúa el cierre en enero; El Independiente, antes del 11 de enero. El BOE recoge la pensión máxima 2027 de autónomos.",
+        "facts": [
+          {
+            "text": "El Español informa el 27 de diciembre de 2026 de que el PP y Vox retrasan el pacto de Gobierno antes de la investidura de Alberto Núñez Feijóo, presidente del PP.",
+            "quote": "PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Mundiario informa el 27 de diciembre de 2026 de que Feijóo acelera su llegada a La Moncloa y fija enero como fecha clave para cerrar el pacto con Vox.",
+            "quote": "Feijóo acelera su llegada a Moncloa y fija enero como fecha clave para cerrar el pacto con Vox",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Independiente informa el 26 de diciembre de 2026 de que el equipo de Feijóo cree que la sesión de investidura no puede ir más allá de la semana del 11 de enero de 2027, y afirma que el acuerdo con Vox avanza.",
+            "quote": "creen que la sesión de investidura no puede ir más allá de la semana del 11 de enero",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Business Insider España informa el 26 de diciembre de 2026 de que el BOE recoge la cuantía de la pensión máxima de 2027 para los autónomos con carreras largas de cotización. La fuente no da la cifra.",
+            "quote": "Los autónomos con largas carreras de cotización podrán obtener a una pensión máxima en 2027: el BOE recoge esta cuantía",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo es investido presidente del Gobierno antes del 22 de enero de 2027, fecha del Consejo Europeo extraordinario, y el pacto de Gobierno con Vox se firma después de esa votación o se queda en pacto de legislatura.",
+        "term": "probable",
+        "assumption": "La sesión de investidura se celebra en enero de 2027 y Vox mantiene los votos de apoyo que anunció Santiago Abascal, presidente de Vox.",
+        "answer": {
+          "state": "respondida",
+          "text": "PP y Vox retrasan el pacto de Gobierno (El Español, 27 de diciembre); Feijóo fija enero para cerrarlo (Mundiario). El Independiente sitúa la investidura antes de la semana del 11 de enero. El BOE recoge la pensión máxima 2027 de autónomos, sin cifra."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Independiente",
+          "stance": "matiza",
+          "quote": "hay una que obliga a PP y a Vox a no demorar un acuerdo postelectoral"
+        },
+        {
+          "fact": 1,
+          "outlet": "Mundiario",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "matiza",
+          "quote": "tener la llave para el desembarco de Feijóo en Moncloa"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Español",
+          "stance": "contradice",
+          "quote": "PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "con la posibilidad de entrar en el futuro Gobierno de Alberto Núñez Feijóo al alcance de su mano"
+        },
+        {
+          "fact": 3,
+          "outlet": "Qué!",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "contradice",
+          "quote": "PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo"
+        },
+        {
+          "fact": 3,
+          "outlet": "Mundiario",
+          "stance": "confirma",
+          "quote": "Feijóo acelera su llegada a Moncloa y fija enero como fecha clave para cerrar el pacto con Vox"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Correo de Andalucía",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Las fechas de enero responden a la agenda del Consejo Europeo y a la necesidad comunicativa de ambas partes, no a un acuerdo cerrado: PP y Vox podrían firmar solo un convenio de legislatura y la investidura aplazarse a febrero.",
+        "missing": "Falta el texto completo de El Español y Mundiario (solo titular), la convocatoria oficial de la sesión de investidura y el número real de apoyos que Vox ofrece."
+      },
+      "story": {
+        "title": "Feijóo acelera su llegada a Moncloa y fija enero como fecha clave",
+        "paragraphs": [
+          [
+            {
+              "text": "Mundiario informa de que Feijóo acelera su llegada a Moncloa y fija enero como fecha clave para cerrar el pacto con Vox.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Mundiario",
+                  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUG13ZVNlZU1rbzhqbEJyeVpEQU9DMTRCSnhKR21CTFFSaXNrdldRbEJYbERBNU1KQlhxRWFrc21vTFVVTFktMklveV95S1JkMlZYRkVmbHRMNU1KcWZtTGNROVo1NDROekpINjU2Ty1NNVE3LVdPTl95SUZ4M1NEQVlRanVLdlJWaVBfVk1LQkRIV3c3QnY2YzRVV0FBMl8zZlB1ZmJTelhrdTc1RlVOT05qOTMzeC02di1TbTh6U0VpSHcyZGo3VlFKTFhvZVRKbHfSAdcBQVVfeXFMUEdhWE5vRXo0aEpnbmZVSjlvUTZLdGJqT2VGenNsQ1RlcWdjZkUzY2FlNFZzSTN2RldyekNfb3dPU2tOeHNuU0N4a2F0RmpTNlhjZXJoeFpyQ0pDYUROb2dJaHprcy0tNFFnOFkzNTZZd1REVTB5ZkgwdThkOHRvTUVqc3hqbE4tUExZRk9NM0g2dHVORENZSThlU2lsbjZTZWFyZy1vVUs2RV9GMndtSEsxZ3RmbE1kc0c0RUM0Q2JQZWVBZ3dmQTZkZDR4TjZCUmh0SmprMjg?oc=5",
+                  "text": "Feijóo acelera su llegada a Moncloa y fija enero como fecha clave para cerrar el pacto con Vox."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Independiente informa de la presión de Feijóo a Vox para llegar investido al Consejo Europeo del día 21.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Independiente",
+                  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRFFqdENQQXZ0ZkJZc01nMmFtLVBnalV1aWxYdWtkamN3SHNpLXN6VXFOVzhINXlLSzJ6S3N0UEpnT2JyUDdFV0hyOUpkZkVUZV9UWmExMXFDbEw4aGh4eTByOGo0bWJGQTdsZGQyQ2t6V0xENTdOMUFmLW5TVUtldXV6bWUta2M0R3I4eVhBaEJKZWo3YjBZZXlQWUNmX2thVWFSdnhibnJnUldZT0d3cjI4MUVQanlFVlhuY1dVdEFvSE16QUtTbXNZclJNZ3I3U2VWaDY3bElrZDRWN1AtbWFhWXNteTEt?oc=5",
+                  "text": "La presión de Feijóo a Vox para llegar al Consejo Europeo del día 21 investido presidente del Gobierno."
+                }
+              ]
+            },
+            {
+              "text": "Según Las Provincias, Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            },
+            {
+              "text": "Estrella Digital informa de que la ronda de consultas del rey abarca nueve partidos y termina con Feijóo el martes 29 de diciembre.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Estrella Digital",
+                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2ZqU1dQZF9zaU1Kc3Q1R3U3dUFlUVZ0bENldE5Qd0Z2N2pRVl9BQlNzUjNRVE5SSlRjUWhabFdxYVVxenJuZVdMT2VhemltX2xTMzcyT1dmWEtDeHlaMnZITEpKYm02WEp3TF8wSlFkTEpnaU0ySkZJVk1nVlcwSVhUcW16bmpsMzNkNHFJUk9xcmRKLXNoSmlnbHM2c0ZSZDRBNDJDeHN0THRkblRtVlhBaWpXWWFscTI5ZTVNcXQ0NElkNnNkcENBY0jSAdIBQVVfeXFMT1RsRElmYlE5UnhZRnIweEh2VEFjN0Q0WUE5TGxIN3BiaUR6cWJfR0xzNTdyRVVuR2NmSHNUMHJXTktkY0xsVlkxUGtQOHIybTNsa0VWMkJJQURRTWJUYklvWlN4amZSMDRjaWQ1QlVNa1FRcHB5YjhGZWd4dElBZGludGZxUkE1NEk4dU4xSXRKbV9UUXhmbjYybUpLNzIyTTZwOVZocTBLazQzZHA3YmdvSUFTTzJTTUlSQnB0UTFUb2tEQjNJbk9RSnp2X1BJRW1B?oc=5",
+                  "text": "la ronda de consultas del rey abarca nueve partidos y a Alberto Núñez Feijóo, presidente del PP, como último, el martes 29 de diciembre"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Feijóo sea investido presidente del Gobierno antes del 22 de enero de 2027, fecha del Consejo Europeo extraordinario.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la sesión de investidura se celebra en enero de 2027 y que Vox mantiene los votos de apoyo que anunció Santiago Abascal.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "La base es baja: cuatro fuentes sin documento oficial, dos hechos contradichos y ninguna cifra del BOE en las fuentes.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El Español informa de que PP y Vox retrasan el pacto de Gobierno antes de la investidura de Feijóo.",
+          "medio no adecuado: Una norma del BOE requiere la fuente oficial, y Business Insider no aporta el documento ni la cifra. — Business Insider España informa de que el BOE recoge la pensión máxima de 2027 para autónomos con largas carreras de cotización."
+        ]
+      },
+      "durations": {
+        "analyse": 101.7,
+        "bodies": 2.3,
+        "contrast": 207,
+        "gather": 0.2,
+        "narrate": 37.1,
+        "redteam": 100.2,
+        "triage": 3.5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 185,
+      "picked": [
+        {
+          "title": "300 días del «falso de toda falsedad»: el caso Zapatero se agranda más allá del rescate de Plus Ultra",
+          "outlet": "Leonoticias",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmxhZjhIYUlRdkZvc2xwWFQ5RC1NbkVoanI3RHN2aktnaDBxS1VFNy05MGFrLWEwcXhMSlpUOEhmc01TTkJOYVpTa3l6bU5FcHNCdkp2VDJYbzdJclpKYk1JNGF4eENwMTFqakZMLW9rVXRMSkZYYWc1WDBjV2twSVhKaFBrUEJzSzFMZEFUNUhSWV9NYWxWMVU1VVlQWHQ1VVU3ZlpjZko5ZG8?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El frente que le queda al empresario de Benasque Juan Carlos Barrabés: la Fiscalía Europea mantiene abierta la investigación por tres contratos de Red.es",
+          "outlet": "Hoy Aragón",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMFZVdU5WcDg0THNYX1daUGNfVlFfMWI2VjFwVk0tT0NvYXNmUC1Wd1gtQVhCdWZOcTE0ZzBPQWR6RC1vZG1SVlhmTUtyZDVBd3FrLWFEam0tR2o4dTduVTNCZnNfb0hfN3hjbUJBRW05ZmZkRTgxWjdqbXo4c2tUenZkRXVCXzJ0bjh3cUo3My1RYzJ5QWNkd3FhbGkzQkpMTlE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Por qué el juez ha archivado la investigación contra Juan Carlos Barrabés",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNW9TY3NpcDFWSWlmWHNFeEFoM182QXItSEFtMnFEamxYVGpLc203YllpYmFVelljclpyVHY2dkxkMmoyM2xIa0xtbmNuQy1ucG9UcE1nQmQwZEo4NDI3SWRNemVxTzgwa0tib2J0c3V2bl9xdUd5MjEtVnlUQ0k3Q2ZNQzQ4SElzSkg5Wmc0dHFOcGptLTNKX0dEYWNVVldaV2ZpSERpRXNfQU11VHpHdnZKQWxSbVFS0gG-AUFVX3lxTFA0a1B3NDhnbnhMMEpOUzJqYkowVFItdzBncEtEVC1FMFBQdk85WG5mNjFJaUhqZ3JHaEMwYlktcWluTUxlTzdCQXB5Sld2c25oTXhDakxuTlJybms0QU1qSXFWZF9CaVpzRjBiOHBHMWY2NTBGaUVlYjEzR2E0MmNpY3h0NzVENm1INHZVQlotcXYzeDRJdl9UcGZxQlVDQ1J6aTZCNGtPYm0xbEhtMGQ2QWE0UEpwYmxYMmw2QVE?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Ignacio González, absuelto: su familia obtuvo beneficios del Canal, pero no se prueba que él lo supiera",
+          "outlet": "Mundiario",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGFTRzRkQnFwaHlDazRFaWhkQXhUMDEtYUVGOHJrbXVUdEZLSzB2TDJ1QmtxOGdaMG9KaHhBVWxIRVNsVW5tNnlKSmNsREY5VkhOVlN5UmFQM2ludU9vUWk2aXFlMXFBS3lKcWtMVko1YUVES19nTTVPT0x2N29lMFZ5X001NzlUQlNDLTB4TllJakh2M1hTVXEyOUl5UEtBYklkMWpvajFyN3Q4YVNwVDJfNXJyVW5JYjIwNDZ4VU5vaFRINkdTRzZWY0UwbzVvSWNN0gHYAUFVX3lxTFBHMW5QbXlNXzhUdnJFTTRoU2JQLVJpX0tVS0RNZDJ6UHppOHhaaTJjcDRBRWhublNqVjZKV3FQaDlMLXVqTlI5cUM1d1BiTWxPYnRKS21tMWh2SXBMQTdLUGpWOEp4VG9kbkRDTXdRRkJmYTBhNGNTSC1uSllFd3dhVDBXZkc0MWJ0WGtVRC05YmFTWms2WVRfaXNud1NjeVVNSzJUOGhnVnpZLTMwS0NldWVXbnJYcnRzVk1TS1MxNWk3UjdnYVpLd2pJT3JzWm1xVlcwaGs0Zg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La UDEF destroza a Zapatero: las joyas ocultas no proceden de Arabia, mentira destapada",
+          "outlet": "Libertad Digital",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWFhldmszS1hnck85ZnpTUFpyT3QwdXJrbUNsUUhTRjVPeV9td2RkUWl6a29qcGFtcHpWWXhHYzVqbTVNdk9iM1g1cHhtYkRfdGIzV1NWal9nZ0lnaW94WXdVTmVRejg2RUVpRkN3dEhqcGkwVkEyc3hkaVZSNlIteEF0N2pvMU95bjdpaFBXNTZINDkxZm85blhKVzNITWJCd2NkQXBaVlRLOHVxU0dDNEM5aXRKSzZiVzJ6SlJTZTJVX1FaUGhUbWlwMUpVVERzNldvdF9QSjhzQXpRN1BlV1BUMThnOTRU?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Zapatero encara una segunda pieza de tráfico de influencias y citación el 26 de febrero",
+        "bluf": "Zapatero suma un segundo episodio de tráfico de influencias y dos citaciones ante Calama el 26 de febrero. La Fiscalía Europea mantiene abierta la investigación a Barrabés por Red.es; un juez la archiva.",
+        "facts": [
+          {
+            "text": "Leonoticias informa el 26 de diciembre de 2026 de que José Luis Rodríguez Zapatero, expresidente del Gobierno, está imputado en la Audiencia Nacional por tráfico de influencias en el rescate de Plus Ultra y encara un segundo episodio por el mismo delito; el juez José Luis Calama lo cita el 26 de febrero. Anticorrupción pide imputarle malversación.",
+            "quote": "Zapatero tiene a sus dos hijas imputadas […] a dos antiguos directivos de Plus Ultra que han confesado cómo pagaron la supuesta comisión del rescate y a la Policía detrás de sus negocios en Latinoamérica por los indicios de un segundo episodio de tráfico de influencias.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Mundiario informa el 26 de diciembre de 2026 de que Ignacio González, expresidente de la Comunidad de Madrid, ha sido absuelto: su familia obtuvo beneficios del Canal, pero no se prueba que él lo supiera. La fuente no informa de tribunal ni de fecha de la sentencia.",
+            "quote": "Ignacio González, absuelto: su familia obtuvo beneficios del Canal, pero no se prueba que él lo supiera",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La causa de Zapatero sigue abierta y suma un segundo frente por tráfico de influencias; comparecerá ante el juez Calama el 26 de febrero de 2027 y Anticorrupción no ha obtenido todavía imputación por malversación.",
+        "term": "probable",
+        "assumption": "La citación fijada para el 26 de febrero se celebra y el instructor no archiva ninguna de las dos piezas."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Las Provincias",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen añade que la Fiscalía Europea mantiene abierta la investigación a Barrabés por Red.es y que un juez la archiva: ninguna fuente menciona a Barrabés, Red.es ni la Fiscalía Europea (el hecho 2 versa sobre Ignacio González), y además las dos afirmaciones se contradicen entre sí.",
+        "verdict": "mantener",
+        "alternative": "La frase sobre Barrabés/Red.es parece arrastrada de otro informe (error de maquetación, no afirmación falsa), y el 'segundo episodio' de tráfico de influencias podría limitarse a indicios policiales sin imputación aún dictada.",
+        "missing": "Contraste independiente del segundo episodio y de la citación del 26 de febrero, y la fuente que respalde la frase de Barrabés/Red.es aparecida en el resumen."
+      },
+      "story": {
+        "title": "Zapatero, imputado por tráfico de influencias; Ignacio González, absuelto",
+        "paragraphs": [
+          [
+            {
+              "text": "Leonoticias informa de que Zapatero está imputado por tráfico de influencias en la Audiencia Nacional.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Leonoticias",
+                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmxhZjhIYUlRdkZvc2xwWFQ5RC1NbkVoanI3RHN2aktnaDBxS1VFNy05MGFrLWEwcXhMSlpUOEhmc01TTkJOYVpTa3l6bU5FcHNCdkp2VDJYbzdJclpKYk1JNGF4eENwMTFqakZMLW9rVXRMSkZYYWc1WDBjV2twSVhKaFBrUEJzSzFMZEFUNUhSWV9NYWxWMVU1VVlQWHQ1VVU3ZlpjZko5ZG8?oc=5",
+                  "text": "Cuando el 18 de mayo Calama decidió imputar a Zapatero como presunto cabecilla de una organización criminal dedicada al tráfico de influencias"
+                }
+              ]
+            },
+            {
+              "text": "Según Leonoticias, el juez José Luis Calama le interrogará el 26 de febrero por 200.000 euros de una consultora peruana.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Leonoticias",
+                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmxhZjhIYUlRdkZvc2xwWFQ5RC1NbkVoanI3RHN2aktnaDBxS1VFNy05MGFrLWEwcXhMSlpUOEhmc01TTkJOYVpTa3l6bU5FcHNCdkp2VDJYbzdJclpKYk1JNGF4eENwMTFqakZMLW9rVXRMSkZYYWc1WDBjV2twSVhKaFBrUEJzSzFMZEFUNUhSWV9NYWxWMVU1VVlQWHQ1VVU3ZlpjZko5ZG8?oc=5",
+                  "text": "El próximo 26 de febrero, a las diez y media de la mañana, el juez de la Audiencia Nacional José Luis Calama le interrogará"
+                },
+                {
+                  "outlet": "Leonoticias",
+                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmxhZjhIYUlRdkZvc2xwWFQ5RC1NbkVoanI3RHN2aktnaDBxS1VFNy05MGFrLWEwcXhMSlpUOEhmc01TTkJOYVpTa3l6bU5FcHNCdkp2VDJYbzdJclpKYk1JNGF4eENwMTFqakZMLW9rVXRMSkZYYWc1WDBjV2twSVhKaFBrUEJzSzFMZEFUNUhSWV9NYWxWMVU1VVlQWHQ1VVU3ZlpjZko5ZG8?oc=5",
+                  "text": "por los 200.000 euros que recibió de una consultora peruana"
+                }
+              ]
+            },
+            {
+              "text": "Según Leonoticias, la Fiscalía Anticorrupción quiere que se le impute también malversación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Leonoticias",
+                  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmxhZjhIYUlRdkZvc2xwWFQ5RC1NbkVoanI3RHN2aktnaDBxS1VFNy05MGFrLWEwcXhMSlpUOEhmc01TTkJOYVpTa3l6bU5FcHNCdkp2VDJYbzdJclpKYk1JNGF4eENwMTFqakZMLW9rVXRMSkZYYWc1WDBjV2twSVhKaFBrUEJzSzFMZEFUNUhSWV9NYWxWMVU1VVlQWHQ1VVU3ZlpjZko5ZG8?oc=5",
+                  "text": "la Fiscalía Anticorrupción empeñada en que se le impute además un delito de malversación"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Mundiario informa de que Ignacio González ha sido absuelto: su familia obtuvo beneficios del Canal, pero no se prueba que él lo supiera.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Mundiario",
+                  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGFTRzRkQnFwaHlDazRFaWhkQXhUMDEtYUVGOHJrbXVUdEZLSzB2TDJ1QmtxOGdaMG9KaHhBVWxIRVNsVW5tNnlKSmNsREY5VkhOVlN5UmFQM2ludU9vUWk2aXFlMXFBS3lKcWtMVko1YUVES19nTTVPT0x2N29lMFZ5X001NzlUQlNDLTB4TllJakh2M1hTVXEyOUl5UEtBYklkMWpvajFyN3Q4YVNwVDJfNXJyVW5JYjIwNDZ4VU5vaFRINkdTRzZWY0UwbzVvSWNN0gHYAUFVX3lxTFBHMW5QbXlNXzhUdnJFTTRoU2JQLVJpX0tVS0RNZDJ6UHppOHhaaTJjcDRBRWhublNqVjZKV3FQaDlMLXVqTlI5cUM1d1BiTWxPYnRKS21tMWh2SXBMQTdLUGpWOEp4VG9kbkRDTXdRRkJmYTBhNGNTSC1uSllFd3dhVDBXZkc0MWJ0WGtVRC05YmFTWms2WVRfaXNud1NjeVVNSzJUOGhnVnpZLTMwS0NldWVXbnJYcnRzVk1TS1MxNWk3UjdnYVpLd2pJT3JzWm1xVlcwaGs0Zg?oc=5",
+                  "text": "Ignacio González, absuelto: su familia obtuvo beneficios del Canal, pero no se prueba que él lo supiera"
+                }
+              ]
+            },
+            {
+              "text": "Cada hecho procede de una sola fuente, sin documento oficial ni confirmación de otro medio, y Mundiario no da tribunal ni fecha de la sentencia.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 302.8,
+        "bodies": 1.3,
+        "contrast": 7.4,
+        "gather": 0.3,
+        "narrate": 31.3,
+        "redteam": 63,
+        "triage": 2.3
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 185,
+      "picked": [
+        {
+          "title": "España cerrará los fondos europeos con 98.900 millones",
+          "outlet": "La Región",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXAwaDByVjBab3BwLTVtb0NkNE1hTlEwVE5tdC1XX3ZEdjNCZERVUkRicV9neEpNSTl4ZGVvcnpyUWJVaF9xUlU1d3BjeHJOaDg2OFpoV01yT21WY1ota0VselhUV3NuRC1SNXl6NHk4c3FMbWhpbmg0anVCdFpIS2dVajRKbG1xZ3FJSUNXV0VZNFNjeFg2NUd1dU9zcG9ydkFVTUFn?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El PP acusa al Gobierno de Sánchez de dejar “vendido” a Feijóo en el Consejo Europeo que decidirá un presupuesto de 2 billones de euros: “Es un ajuste de cuentas” - Infobae",
+          "outlet": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/22/el-pp-acusa-al-gobierno-de-sanchez-de-dejar-vendido-a-feijoo-en-el-consejo-europeo-que-decidira-un-presupuesto-de-2-billones-de-euros-es-un-ajuste-de-cuentas",
+          "letter": "B"
+        },
+        {
+          "title": "Vox revienta el calendario a Feijóo y aleja el acuerdo a la primera quincena de enero | España | EL PAÍS",
+          "outlet": "El País",
+          "url": "https://elpais.com/espana/2026-12-23/vox-revienta-el-calendario-a-feijoo-y-aleja-el-acuerdo-a-la-primera-quincena-de-enero.html",
+          "letter": "B"
+        },
+        {
+          "title": "Council of the European Union",
+          "outlet": "Consejo de la UE",
+          "url": "https://data.consilium.europa.eu/doc/document/ST-16254-2026-INIT/en/pdf",
+          "letter": "A"
+        },
+        {
+          "title": "El calendario de Vox rompe la imagen de buen gestor que Feijóo prometió en campaña",
+          "outlet": "El Plural",
+          "url": "https://www.elplural.com/politica/espana/calendario-vox-rompe-imagen-buen-gestor-feijoo-prometio-campana_808081102",
+          "letter": "B"
+        }
+      ],
+      "gap": {
+        "query": "Consejo Europeo enero 2026 agenda España decisiones UE",
+        "reason": "P3 pregunta qué decisiones UE afectan a España; solo hay referencia indirecta (t1) sin detalle de agenda ni impacto. Fal",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Vox retrasa el pacto con el PP a la primera quincena de enero",
+        "bluf": "Vox confirma su apoyo a la investidura de Feijóo y sitúa el pacto en la primera quincena de enero. El PP afirma que el traspaso le reduce a 24 páginas antes del Consejo Europeo de enero.",
+        "facts": [
+          {
+            "text": "La Región informa el 26 de diciembre de 2026 de que España cerrará los fondos europeos con 98.900 millones. La fuente no informa del periodo ni del desglose de esa cifra.",
+            "quote": "España cerrará los fondos europeos con 98.900 millones",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Partido Popular afirma el 22 de diciembre de 2026 que el Gobierno en funciones de Pedro Sánchez sabotea la entrega de información para preparar la posición de España ante el Consejo Europeo de enero, que decidirá un presupuesto de 2 billones de euros para 2028-2034. El PP sitúa la investidura de Alberto Núñez Feijóo en torno al 10 de enero.",
+            "quote": "El Partido Popular insiste en que el Gobierno está saboteando la entrega de información para que Feijóo pueda preparar la posición de España ante el Consejo Europeo de enero",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Plural informa el 24 de diciembre de 2026 de que la reunión extraordinaria del Consejo Europeo sobre el Marco Financiero Plurianual 2028-2034 está prevista en la segunda mitad de enero y afecta a partidas como la Política Agraria Común. Alberto Núñez Feijóo aspira a que el nuevo Gobierno participe en esa discusión.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          }
+        ],
+        "judgment": "España llegará a la cumbre del 21 y 22 de enero con el Gobierno formado entre el 10 y el 22 de enero, con equipo ministerial en funciones de arranque y sin acuerdo programático cerrado sobre reparto de carteras.",
+        "term": "probable",
+        "assumption": "El Consejo Europeo extraordinario se celebra en la segunda mitad de enero de 2027 y la negociación PP-Vox no se rompe."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "criticó que no está recibiendo \"colaboración\" por parte del Ejecutivo de Sánchez, \"sino más bien obstrucción\", pese a que se han celebrado ya varias reuniones para el traspaso de poderes"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Independiente",
+          "stance": "matiza",
+          "quote": "Por eso creen que la sesión de investidura no puede ir más allá de la semana del 11 de enero. […] Todo lo que sé me lo ha pasado Antonio Costa, la Comisión Europea y el gabinete de Von der Leyen"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Independiente",
+          "stance": "matiza",
+          "quote": "Se trata del Consejo Europeo extraordinario de los días 21 y 22, donde debe aprobarse el marco financiero de la Unión para el periodo comprendido entre 2028 y 2034. […] tienen un importante papel que jugar el de Agricultura por la Política Agraria Común"
+        },
+        {
+          "fact": 3,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "el Consejo Europeo de enero, una cita clave en la que deberá defender las prioridades de nuestro país en el presupuesto de 2 billones de euros de cara al periodo 2028-2034"
+        }
+      ],
+      "redteam": {
+        "headline": "El título y el resumen dan por hecho que Vox apoya a Feijóo y retrasa el pacto a la primera quincena de enero; ninguna de las tres fuentes menciona a Vox ni un acuerdo PP-Vox. El hecho 3 atribuye a 'El Plural' una cumbre en la segunda mitad de enero y la PAC, y la fuente aportada (Consejo de la UE) no lo dice.",
+        "verdict": "mantener",
+        "alternative": "El retraso podría explicarse por el propio calendario del PP (investidura solo tras las vacaciones, hacia el 10 de enero, según Infobae) y no por una negociación con Vox, que las fuentes no recogen.",
+        "missing": "Falta cualquier fuente sobre Vox (apoyo a Feijóo y fecha del pacto PP-Vox) y la nota de 'El Plural' citada en el hecho 3."
+      },
+      "story": {
+        "title": "El PP acusa al Gobierno de sabotear la información para el Consejo Europeo",
+        "paragraphs": [
+          [
+            {
+              "text": "Según Infobae, el PP sostiene que el Gobierno sabotea la entrega de información para preparar la posición de España ante el Consejo Europeo de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/espana/2026/12/22/el-pp-acusa-al-gobierno-de-sanchez-de-dejar-vendido-a-feijoo-en-el-consejo-europeo-que-decidira-un-presupuesto-de-2-billones-de-euros-es-un-ajuste-de-cuentas",
+                  "text": "El Partido Popular insiste en que el Gobierno está saboteando la entrega de información para que Feijóo pueda preparar la posición de España ante el Consejo Europeo de enero"
+                }
+              ]
+            },
+            {
+              "text": "Según Infobae, el PP sitúa la investidura de Feijóo alrededor del 10 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Infobae",
+                  "url": "https://www.infobae.com/espana/2026/12/22/el-pp-acusa-al-gobierno-de-sanchez-de-dejar-vendido-a-feijoo-en-el-consejo-europeo-que-decidira-un-presupuesto-de-2-billones-de-euros-es-un-ajuste-de-cuentas",
+                  "text": "la fecha más próxima que barajan los populares es alrededor del 10 de enero"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Las Provincias, Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                }
+              ]
+            },
+            {
+              "text": "Estrella Digital informa de que la ronda de consultas del rey abarca nueve partidos, y Feijóo es el último.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Estrella Digital",
+                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2ZqU1dQZF9zaU1Kc3Q1R3U3dUFlUVZ0bENldE5Qd0Z2N2pRVl9BQlNzUjNRVE5SSlRjUWhabFdxYVVxenJuZVdMT2VhemltX2xTMzcyT1dmWEtDeHlaMnZITEpKYm02WEp3TF8wSlFkTEpnaU0ySkZJVk1nVlcwSVhUcW16bmpsMzNkNHFJUk9xcmRKLXNoSmlnbHM2c0ZSZDRBNDJDeHN0THRkblRtVlhBaWpXWWFscTI5ZTVNcXQ0NElkNnNkcENBY0jSAdIBQVVfeXFMT1RsRElmYlE5UnhZRnIweEh2VEFjN0Q0WUE5TGxIN3BiaUR6cWJfR0xzNTdyRVVuR2NmSHNUMHJXTktkY0xsVlkxUGtQOHIybTNsa0VWMkJJQURRTWJUYklvWlN4amZSMDRjaWQ1QlVNa1FRcHB5YjhGZWd4dElBZGludGZxUkE1NEk4dU4xSXRKbV9UUXhmbjYybUpLNzIyTTZwOVZocTBLazQzZHA3YmdvSUFTTzJTTUlSQnB0UTFUb2tEQjNJbk9RSnp2X1BJRW1B?oc=5",
+                  "text": "la ronda de consultas del rey abarca nueve partidos y a Alberto Núñez Feijóo, presidente del PP, como último"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que el Gobierno esté formado para la cumbre del 21 y 22 de enero, antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el Consejo Europeo extraordinario se celebra en la segunda mitad de enero de 2027 y que la negociación PP-Vox no se rompe.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Importa porque define con qué Gobierno y con qué información negocia España el presupuesto europeo 2028-2034 y su margen en la PAC.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que el Consejo Europeo que decidirá el presupuesto sea el de enero — Infobae sitúa en el Consejo Europeo de enero la decisión sobre un presupuesto de 2 billones de euros para 2028-2034."
+        ]
+      },
+      "durations": {
+        "analyse": 329.1,
+        "bodies": 8,
+        "contrast": 46.9,
+        "gather": 1.2,
+        "narrate": 52.9,
+        "redteam": 64.2,
+        "triage": 7.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 185,
+      "picked": [
+        {
+          "title": "La Comunidad de Madrid aumenta casi un 68% la inversión en las unidades móviles del Servicio de Emergencia Social",
+          "outlet": "Comunidad de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEk1MHRRRy1UNHZNd3hsZkFzSHpoNzVFbEdCcmE3MGctVnZ2NzBjV2Z6a09rUTdlUEFzYU9mdGpfR3ZhN1o4eU5YcldTbC04b2lyanZjdXB2X0VvUVM4SXk5YzN1dlhNUkg4S2Z4VmhfX241aXIxLWdGdGRsSHBFb2hmRFNXREJaYWs0NTUwcWlySGpaRHRGMkpUemtjellwcXdHVGZEVW42aFRQbXE3Nm9jUERXdW5OMDJTR0t5UUk5MWlOdXNHTXNKX2hkLVJp?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Comunidad de Madrid anuncia casi un 68% más en unidades móviles de emergencia social",
+        "bluf": "La Comunidad de Madrid anuncia el 26 de diciembre de 2026 un aumento de casi un 68% en la inversión en unidades móviles del Servicio de Emergencia Social. La fuente no da importe ni periodo.",
+        "facts": [
+          {
+            "text": "La Comunidad de Madrid informa el 26 de diciembre de 2026 de que la inversión en las unidades móviles del Servicio de Emergencia Social crece casi un 68%. La fuente no da el importe en euros, el periodo de referencia ni el número de unidades.",
+            "quote": "La Comunidad de Madrid aumenta casi un 68% la inversión en las unidades móviles del Servicio de Emergencia Social",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "La Comunidad de Madrid presenta el gasto en servicios sociales como dato de gestión antes del debate de los presupuestos regionales de 2027.",
+        "term": "probable",
+        "assumption": "Que la cifra publicada responde a la comunicación de gestión de la propia Comunidad y a una contabilidad ya ejecutada.",
+        "answer": {
+          "state": "parcial",
+          "text": "La Comunidad de Madrid informa el 26 de diciembre de 2026 de un aumento de casi un 68% en la inversión de las unidades móviles del Servicio de Emergencia Social, sin importe en euros ni periodo. La fuente no informa de decisiones del Ayuntamiento ni de presupuestos, vivienda, transporte, sanidad o educación."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P4' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Periódico de España",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Razón",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen fecha el anuncio el 26 de diciembre de 2026, pero el texto de la fuente no da fecha alguna; y el título ('68% más en unidades móviles') corre el '68% más de inversión' de la fuente, que no cifra unidades.",
+        "unsupported": "Falla (b): la base solo dice que la Comunidad informa de un aumento del 68% en inversión, sin importe, periodo ni mención a los presupuestos de 2027; el motivo ('dato de gestión') y el plazo ('antes del debate') no se desprenden de esos hechos.",
+        "verdict": "retirar",
+        "alternative": "El anuncio puede ser una comunicación navideña o de arranque de campaña del propio servicio, sin relación con el ciclo presupuestario regional.",
+        "missing": "La nota íntegra de la Comunidad (fecha, importe y periodo) y el calendario del debate de los presupuestos de 2027 en la Asamblea de Madrid."
+      },
+      "story": {
+        "title": "La Comunidad de Madrid aumenta casi un 68 % la inversión en unidades móviles",
+        "paragraphs": [
+          [
+            {
+              "text": "La Comunidad de Madrid informa de que aumenta casi un 68 % la inversión en las unidades móviles del Servicio de Emergencia Social.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Comunidad de Madrid",
+                  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEk1MHRRRy1UNHZNd3hsZkFzSHpoNzVFbEdCcmE3MGctVnZ2NzBjV2Z6a09rUTdlUEFzYU9mdGpfR3ZhN1o4eU5YcldTbC04b2lyanZjdXB2X0VvUVM4SXk5YzN1dlhNUkg4S2Z4VmhfX241aXIxLWdGdGRsSHBFb2hmRFNXREJaYWs0NTUwcWlySGpaRHRGMkpUemtjellwcXdHVGZEVW42aFRQbXE3Nm9jUERXdW5OMDJTR0t5UUk5MWlOdXNHTXNKX2hkLVJp?oc=5",
+                  "text": "La Comunidad de Madrid aumenta casi un 68% la inversión en las unidades móviles del Servicio de Emergencia Social"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "No da el importe en euros, el periodo de referencia ni el número de unidades, y la base es una sola fuente sin documento oficial ni confirmación de otro medio.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 90,
+        "bodies": 0.6,
+        "contrast": 1.9,
+        "gather": 0.1,
+        "narrate": 18.2,
+        "redteam": 124.7,
+        "triage": 2.7
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+          "letter": "C"
+        },
+        {
+          "title": "Ant Group releases open-weight Ling-3.3-flash with 1M-token context",
+          "outlet": "ArabHardware (عرب هاردوير)",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kcGtnRGh3VXZKZmczVE9NLVRUWElqYV9HU3FUSnIzT1pMLXdxVndkTGRfaVJNV0JOZ3ZSYlVhTUV0VHFkNlFnT2dpeDNzVG5vMTF0MFoxQ2ZSdmdkcFNZeDhmRmV6d19v?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Tencent y Ant liberan los modelos abiertos Hy4.1 Flash (220B) y Ling-3.3-flash (560B)",
+        "bluf": "Tencent libera Hy4.1 Flash: 220B, 12B activos, pesos en Hugging Face, 74,9% en OSWorld 2.1. Ant Group libera Ling-3.3-flash: 560B, 25B activos, MIT, 61,1% en Terminal-Bench 4.1. Sin dato de encaje en 128 GB.",
+        "facts": [
+          {
+            "text": "The Decoder informa el 26 de diciembre de 2026 de que Tencent ha liberado Hy4.1 Flash, modelo de pesos abiertos para trabajo de oficina y uso del ordenador, con 220B de parámetros totales y unos 12B activos por token y un millón de tokens de contexto. Los pesos están en Hugging Face bajo licencia Tencent Hy.",
+            "quote": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. […] activates only about 12 billion of its 220 billion parameters per token.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "The Decoder informa de que Hy4.1 Flash completa el 74,9% de las tareas de OSWorld 2.1, 6,8 puntos por encima de Hy4 Flash, frente al 83,3% que Deepseek informa para su modelo. En WorkIndex 2.0, el benchmark interno de Tencent, queda detrás de Deepseek V4.1-Flash-1214 y de Hy4; en Agent Arena ocupa el puesto 39 de 82.",
+            "quote": "Hy4.1 Flash completes 74.9 percent of tasks on the OSWorld 2.1 benchmark, up 6.8 percentage points from Hy4 Flash. Deepseek reports 83.3 percent for its model.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ArabHardware informa de que Ant Group, operador de Alipay, liberó Ling-3.3-flash el 26 de diciembre de 2026 con licencia MIT y pesos descargables en Hugging Face y ModelScope: expertos mixtos de 560B de parámetros totales y 25B activos por token, un millón de tokens de contexto y entrada de texto, imágenes y vídeo.",
+            "quote": "The model uses a mixture-of-experts design with 560 billion parameters, of which only 25 billion are active for each token. […] The weights can also be downloaded from Hugging Face or ModelScope.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ArabHardware informa de que Ling-3.3-flash marcó 61,1% en Terminal-Bench 4.1, frente al 60,1% de GPT 6.2 Sol y al 59,1% de Claude Opus 5.5. La ficha del modelo recomienda ocho GPUs de 141 GB de clase H200, o un nodo Blackwell de cuatro GPUs, para ejecutarlo con un millón de tokens de contexto vía vLLM.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          }
+        ],
+        "judgment": "Sale antes del 30 de abril de 2027 un modelo de pesos abiertos con menos de 120B de parámetros totales, descargable en Hugging Face o en GGUF, con cifras de OSWorld o Terminal-Bench publicadas por su fabricante.",
+        "term": "probable",
+        "assumption": "Los fabricantes chinos mantienen el ciclo de liberación de sus series flash con pesos abiertos y publican variantes de menor tamaño total.",
+        "answer": {
+          "state": "parcial",
+          "text": "El 26 de diciembre de 2026 salen dos modelos abiertos de tamaño conocido: Hy4.1 Flash (220B, 12B activos) y Ling-3.3-flash (560B, 25B activos), con OSWorld 2.1 74,9% y Terminal-Bench 4.1 61,1%. Ninguna fuente dice si caben en 128 GB."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ArabHardware (عرب هاردوير)",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "ArabHardware (عرب هاردوير)",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 1 data la nota de The Decoder el 26 de diciembre de 2026 y esa fecha no consta en el texto de esa fuente (solo ArabHardware la fecha para Ant); título y resumen, en cambio, se sostienen.",
+        "verdict": "rebajar",
+        "alternative": "Los fabricantes chinos pueden seguir manteniendo el tamaño total entre versiones de su serie flash (como Ling-3.3-flash, igual de 560B que Ling-3.2-flash) y reservar los pesos abiertos por debajo de 120B para otros;line no de esa serie.",
+        "missing": "Falta fuente o dato sobre variantes abiertas por debajo de 120B y su cadencia de liberación, y contraste externo para las cifras y la fecha de The Decoder."
+      },
+      "story": {
+        "title": "Tencent libera Hy4.1 Flash, modelo de pesos abiertos con 74,9 % en OSWorld 2.1",
+        "paragraphs": [
+          [
+            {
+              "text": "Tencent ha liberado Hy4.1 Flash, modelo de pesos abiertos para trabajo de oficina y uso del ordenador, según The Decoder.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+                  "text": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use."
+                }
+              ]
+            },
+            {
+              "text": "The Decoder informa de que el modelo tiene 220.000 millones de parámetros, de los que unos 12.000 millones están activos por token.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+                  "text": "activates only about 12 billion of its 220 billion parameters per token"
+                }
+              ]
+            },
+            {
+              "text": "Según The Decoder, Hy4.1 Flash completa el 74,9 % de las tareas de OSWorld 2.1.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+                  "text": "Hy4.1 Flash completes 74.9 percent of tasks on the OSWorld 2.1 benchmark"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Los pesos están disponibles en Hugging Face bajo la licencia Tencent Hy.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+                  "text": "The weights are available on Hugging Face under the Tencent Hy License"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La base es baja: una sola fuente da cifras de este modelo, sin documento oficial ni confirmación por otro medio.",
+              "kind": "nota"
+            },
+            {
+              "text": "Es tan probable como no (45–55 %) que antes del 30 de abril de 2027 salga modelo abierto de menos de 120.000 millones de parámetros con cifras de OSWorld o Terminal-Bench.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que los fabricantes chinos mantienen el ciclo de liberación de sus series flash con pesos abiertos y publican variantes de menor tamaño.",
+              "kind": "asuncion"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — The Decoder recoge que Deepseek informa de un 83,3 % para su propio modelo.",
+          "no responde a la pregunta — GIGAZINE informó el 25 de diciembre de 2026 de que Hy4.1-flash se libera con pesos abiertos en GGUF para ejecución local."
+        ]
+      },
+      "durations": {
+        "analyse": 109.7,
+        "bodies": 1,
+        "contrast": 69.3,
+        "gather": 0.1,
+        "narrate": 33.2,
+        "redteam": 54.3,
+        "triage": 3
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "b13725",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+          "letter": "A"
+        },
+        {
+          "title": "b13723",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "Llama.cpp acelera el shader Vulkan GATED_DELTA_NET de 150 a 90 us en RTX 5090",
+        "bluf": "Llama.cpp b13723 (26/12/2026) fusiona las dos sumas de GATED_DELTA_NET en una reducción por token: prefill KDA de 150 a 90 us en RTX 5090 y 183 a 167 us en RTX 4070. b13725 corrige --moe-cache-fit.",
+        "facts": [
+          {
+            "text": "El 26 de diciembre de 2026 llama.cpp publica en Vulkan (PR #35618) una reducción de subgroup por token en GATED_DELTA_NET, que fusiona las dos sumas en una reducción vec3. En prefill KDA: 150 -\u003e 90 us y 591 -\u003e 348 us en RTX 5090; 183 -\u003e 167 us y 581 -\u003e 450 us en RTX 4070.",
+            "quote": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) […] KDA prefill, op time before -\u003e after: RTX 5090, 16 heads, 256 tokens: 150 -\u003e 90 us […] RTX 4070, 4 heads, 1024 tokens: 581 -\u003e 450 us",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 27 de diciembre de 2026 llama.cpp publica la corrección de --moe-cache-fit, que abandonaba pronto (PR #35961). Esa lista de binarios incluye Ubuntu x64 (Vulkan) y Windows x64 (Vulkan), y marca Ubuntu x64 (ROCm 10.0) DISABLED. La fuente no informa de gfx1151 ni de cifras en esa GPU.",
+            "quote": "common : fix --moe-cache-fit giving up early ( #35961 ) […] Ubuntu x64 (ROCm 10.0) DISABLED […] Windows x64 (Vulkan)",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El cambio de shader #35618 entra en los binarios Vulkan de Linux y Windows ya publicados, así que las builds siguientes de llama.cpp recortan el prefill KDA también en Strix Halo; la fuente no da cifra para gfx1151.",
+        "term": "probable",
+        "assumption": "gfx1151 ejecuta el shader de subgroup de GATED_DELTA_NET y no la ruta coopmat, que la fuente indica que no cambia."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "La mejora medida podría deberse en buena parte al esquive de un problema del compilador de NVIDIA que cita la propia fuente, de modo que en Strix Halo el cambio puede ser neutro o no medible.",
+        "missing": "Faltan mediciones en AMD/Strix Halo (gfx1151) y una segunda fuente que confirme el shader usado en esa GPU."
+      },
+      "story": {
+        "title": "llama.cpp baja el prefill KDA de 591 a 348 us en RTX 5090",
+        "paragraphs": [
+          [
+            {
+              "text": "Según llama.cpp, el prefill KDA baja de 591 a 348 us en una RTX 5090 con 4 heads y 1024 tokens.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+                  "text": "KDA prefill, op time before -\u003e after"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+                  "text": "RTX 5090, 4 heads, 1024 tokens: 591 -\u003e 348 us"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que las builds siguientes de llama.cpp recorten también el prefill KDA en Strix Halo, antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que gfx1151 ejecuta el shader de subgroup de GATED_DELTA_NET y no la ruta coopmat.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "El backend Vulkan es la vía de gfx1151 en Strix Halo, pero ninguna fuente da cifra para esa GPU; las cifras son de NVIDIA.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "El 19 de diciembre de 2026, la versión b13523 añade en Vulkan bfloat16 para MUL_MAT y MUL_MAT_ID.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+                  "text": "La versión b13523 de llama.cpp, del 19 de diciembre de 2026"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+                  "text": "añade en Vulkan bfloat16 para MUL_MAT y MUL_MAT_ID"
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La fecha 26 de diciembre de 2026; la cita no la incluye. — El 26 de diciembre de 2026 llama.cpp publica en Vulkan el PR #35618 sobre el shader GATED_DELTA_NET.",
+          "las citas no lo dicen: La fecha 25 de diciembre de 2026 y la lista de binarios; la cita solo muestra la etiqueta DISABLED. — llama.cpp marca en su lista de binarios del 25 de diciembre de 2026 Ubuntu x64 (ROCm 10.0) como DISABLED.",
+          "las citas no lo dicen: La fecha 25 de diciembre de 2026; la cita no la incluye. — El 25 de diciembre de 2026 llama.cpp incluye un cambio en Vulkan que convierte bfloat16_t a float en flash_attn_cm1.comp (PR #35710)."
+        ]
+      },
+      "durations": {
+        "analyse": 197,
+        "bodies": 0.1,
+        "contrast": 0.5,
+        "gather": 0.2,
+        "narrate": 41.2,
+        "redteam": 60.4,
+        "triage": 2
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T5",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "Physicists prepare bosonic codes in one cycle instead of thousands",
+          "outlet": "Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUxyckpPblBGNGtyV01Kc1RwRG1uZVoyR3g0T1VScVhhY0diUFpqV3hpcExuZ2NxdEpjRlEwUG1ZS3VvZUxQZnNza0duNXg5YVBrWjFLSGdtd25RWVlvQ2NvN0x6M0ROTjdtNF9Yb0kzZ1l0dmd4MWdSR3pKOVc1NVlERUlrQVFTT0d5OXp3?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Físicos preparan códigos bosónicos en un ciclo en lugar de miles",
+        "bluf": "Interesting Engineering informa el 26 de diciembre de 2026 de una preparación de códigos bosónicos en un ciclo, frente a miles. La fuente no da qubits lógicos, tasa de error ni distancia de código.",
+        "facts": [
+          {
+            "text": "Investigadores preparan códigos bosónicos en un ciclo en lugar de miles, informa Interesting Engineering el 26 de diciembre de 2026. La fuente no informa de qubits lógicos, tasa de error, distancia de código ni del grupo o revista del trabajo.",
+            "quote": "Physicists prepare bosonic codes in one cycle instead of thousands",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La preparación de códigos bosónicos en un solo ciclo se usará como bloque dentro de un código corrector con qubits lógicos, y ese experimento publicará cifras de tasa de error antes de fin de 2027.",
+        "term": "tan probable como no",
+        "assumption": "El titular procede de un trabajo arbitrado y los grupos de códigos bosónicos replican el procedimiento de un ciclo."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "Falla (b): la base es un solo titular sin datos; no contiene nada sobre el uso del paso como bloque de un código corrector ni sobre la publicación de tasas de error.",
+        "verdict": "retirar",
+        "alternative": "El 'un ciclo' puede referirse a una única ronda del protocolo de codificación bosónica en un experimento puntual, sin hoja de ruta hacia códigos correctores con qubits lógicos ni compromiso de publicar tasas de error.",
+        "missing": "Falta el artículo original (grupo y revista) y una segunda fuente independiente que documente el resultado y su plan de corrección de errores."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Una sola fuente (Interesting Engineering) solo titula que se preparan códigos bosónicos en un ciclo, sin datos de qubits lógicos, tasa de error ni grupo, así que no responde a la pregunta."
+      },
+      "durations": {
+        "analyse": 92.5,
+        "bodies": 0.6,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 3.6,
+        "redteam": 44.9,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T6",
+      "pool": 18,
+      "picked": [
+        {
+          "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "El récord de Google de 2024 no tuvo aplicaciones reales conocidas, según Google",
+        "bluf": "La fuente informa de que IBM y Google siguen anunciando récords de computación cuántica, en pruebas elegidas por ser muy difíciles para supercomputadoras y, según Google, sin aplicaciones reales conocidas en el caso de 2024. Scott Pakin, del Laboratorio Nacional de Los Álamos, afirma que la cuántica no va por delante.",
+        "facts": [],
+        "assumption": "Los anuncios de IBM y Google mantienen el formato de problema de prueba elegido por su dificultad para supercomputadoras, con datos de escala pero sin medición de fidelidad."
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "analyse": 131.3,
+        "bodies": 0.1,
+        "contrast": 0.1,
+        "gather": 0.1,
+        "triage": 2
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 36,
+      "picked": [
+        {
+          "title": "Reina Sofía: 40 obras que renuevan el canon del arte contemporáneo en Madrid",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MQWFUSGtnVGR2QWlvQWlJcVo2Vzhrd09qU1pzdEVuWlo5WjBzcVhoVTd0MkJZSFFsZjlqY1VzRk5IU0gwd1VVMzF6YkNWUXpHQWVjMEdRVjY5RGVvdGRuczQ2Q2lFMER1SUJZ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Solidarity Xmas Tree cambia sus árboles de Navidad por una subasta solidaria de fotografía con 21 obras",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Fb1Z0LUZVczFTSERVVHZYaUR0aF8yLW9oWk4zd0VNUnI1ME9fV2FjUHBfV2lMWlFXMjZHbXVjdGVxcGhXemtjV2RWQTdnblBpMU5BY3lldTZEeGN2SVJrNTNKOHB2cXRGcXJN?oc=5",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "La Casa Encendida Matadero exposiciones enero 2027 Madrid arte contemporáneo programa",
+        "reason": "V1 alta prioridad: sin titulares sobre estos venues clave; hace falta corroborar su programación.",
+        "kind": "corroborar"
+      },
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 52.5,
+        "triage": 2.4
+      }
+    }
+  ]
+}

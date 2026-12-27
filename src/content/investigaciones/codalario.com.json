@@ -1,0 +1,44 @@
+{
+  "domain": "codalario.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "E3 identifica al titular como persona física (Aurelio Martínez Seco, con NIF y dirección en Oviedo), lo que indica una publicación individual de nicho sobre música clásica. E2 confirma que se presenta como revista de música clásica con contenido extenso (críticas desde 2009). Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que respalde su condición de medio establecido, y E4 muestra ausencia total de resultados en verificadores, lo cual no aporta confianza adicional. La antigüedad del dominio (E1, 2008) y la continuidad editorial son positivas, pero al ser un proyecto personal sin redacción identificable más allá del titular y sin validación externa, no alcanza el nivel de aprobación. Se clasifica como 'revisar' por falta de prueba externa corroborante.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/codalario.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-10-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.codalario.com/noticias/codalario/portada_2_1_ap.html",
+      "own": true,
+      "text": "título: CODALARIO | La revista de m�sica cl�sica. Noticias m�sica; og:site_name: https://www.codalario.com; descripción: CODALARIO es una revista de m�sica cl�sica y �pera, cr�tica musical, noticias, entrevistas, art�culos, zarzuela, libros, discos y reportajes."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.codalario.com/codalario/aviso-legal/aviso-legal_8370_7_25877_0_1_in.html",
+      "own": true,
+      "text": "EN 中文 En portada Cr�ticas Cr�ticas 2025 Cr�ticas 2024 Cr�ticas 2023 Cr�ticas 2022 Cr�ticas 2021 Cr�ticas 2020 Cr�ticas 2019 Cr�ticas 2018 Cr�ticas 2017 Cr�ticas 2016 Cr�ticas 2015 Cr�ticas 2014 Cr�ticas 2013 Cr�ticas 2012 Cr�ticas 2011 Cr�ticas 2010 Cr�ticas 2009 Noticias Noticias 2025 Noticias 2024 Noticias 2023 Noticias 2022 Noticias 2021 Noticias 2020 Noticias 2019 Noticias 2018 Noticias 2017 Noticias 2016 Noticias 2015 Noticias 2014 Noticias 2013 Noticias 2012 Noticias 2011 Noticias 2010 Noticias 2009 Opini�n Entrevistas Grabaciones Libros Premios Codalario Art�culos #OrgulloBarroco Por compositor ��pera! Indispensables en la discoteca Historia y �pera M�sica en la Historia Podcast Acerca de Codalario Colaboradores Est� viendo: Aviso Legal Aviso Legal Autor: Codalario 1. INFORMACIÓN GE…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22codalario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Philharmonia Orchestra visita Ibermúsica con Esa-Pekka Salonen, Leif Ove Andsnes y Leila Josefowicz"
+    }
+  ],
+  "failures": []
+}

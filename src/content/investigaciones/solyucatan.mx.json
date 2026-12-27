@@ -1,0 +1,26 @@
+{
+  "domain": "solyucatan.mx",
+  "status": "vetado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "No se pudo acceder a la home page (HTTP 403) ni obtener datos RDAP (HTTP 404), por lo que no hay información sobre propietario, redacción ni historial del dominio. Las únicas pruebas disponibles son titulares propios (E2) y una búsqueda en verificadores sin resultados (E1). La ausencia de resultados en verificadores no avala la fiabilidad del medio. Sin posibilidad de verificar identidad editorial ni propiedad, y con acceso bloqueado al sitio, el veredicto es vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22solyucatan.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Justicia bajo sospecha"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

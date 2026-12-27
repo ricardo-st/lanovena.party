@@ -1,0 +1,39 @@
+{
+  "domain": "diariodeteruel.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El Diario de Teruel es un periódico local con propietario identificado (Prensa de Teruel S.L., E2) y depósito legal antiguo (TE-2-1961), lo que indica una trayectoria editorial amplia. Sin embargo, no se dispone de prueba externa como Wikipedia o Wikidata que corrobore su condición de medio establecido. No hay resultados en verificadores (E3), pero la ausencia tampoco es concluyente. La información disponible proviene casi exclusivamente del propio medio (E1, E2). Pesa a favor el propietario concreto y el depósito legal de 1961; pesa en contra la falta de verificación externa independiente. Con estas dudas, el veredicto prudente es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodeteruel.es/",
+      "own": true,
+      "text": "título: Diario de Teruel | Noticias de Teruel y provincia; descripción: Toda la actualidad de Teruel, Alcañiz, Andorra y el resto de la provincia. Lee las últimas noticias de última hora, cultura, sociedad y deportes en tu diario"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diariodeteruel.es/aviso-legal",
+      "own": true,
+      "text": "Teruel Bajo Aragón Comarcas Cultura Deportes Pinilla tuvo que ser En la última Opinión Suplementos El espejo de tinta Edición Digital Hemeroteca Branded Cartografía en la sombra TAUROMAQUIA El Galleo CONCURSO FOTOGRAFÍA Elecciones 29N Sociedad Síguenos Búsqueda avanzada Consíguelo en el App Store Disponible en Google Play Contacto Hemeroteca Aviso legal Protección de Datos Cartografía en la sombra ¡Suscríbete a la Newsletter! Edita: Prensa de Teruel S.L. - Depósito legal: TE-2-1961 × ¡Suscríbete a nuestra Newsletter! Apúntate y recibe la información en tu correo electrónico. Conocer las últimas noticias es ahora más fácil que nunca He leído y entiendo la Política de Privacidad y acepto recibir comunicaciones comerciales personalizadas de Prensa de Teruel S.L. a través de email. Suscribirme…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodeteruel.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "SeaX AI diseña con ayuda del CDTI un robot autónomo que detecta intrusos en recintos"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

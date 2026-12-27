@@ -1,0 +1,39 @@
+{
+  "domain": "afp.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que afp.com es el sitio web oficial de Agence France-Presse, agencia de noticias internacional francesa fundada en 1835. El RDAP (E1) muestra un registro antiguo del dominio. Los resultados de verificadores (E3) corresponden a AFP Factual, el servicio de verificación de la propia agencia, no a señalamientos contra ella. No hay pruebas de contenido falso repetido ni de sanciones de la UE. Se trata de una de las agencias de noticias más antiguas y reconocidas del mundo, con estatus aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/afp.com",
+      "own": false,
+      "text": "Dominio registrado el 1991-08-07."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q40464",
+      "own": false,
+      "text": "Agence France-Presse: agencia de noticias internacional francesa. Es: agencia de noticias, organización de verificación de datos, sitio web. País: Francia. Desde: 1835. Web oficial: https://www.afp.com (el dominio afp.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22afp.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que la hija de Maradona dijo que Messi “no es tan bueno”; las citas surgieron de cuentas parodia - AFP Factual (AFP Factual) | Mensaje atribuido a Vivian Morales sobre recorte educativo en Colombia es falso y fue hecho con IA - AFP Factual (AFP Factual) | Es falso que Gustavo Petro sea el nuevo presidente de la ONU tras dejar su cargo en Colombia - AFP Factual (AFP Factual) | Falso que un video de la selección argentina en WhatsApp puede infectar y destruir un celular - AFP Factual (AFP Factual) | Es falso que la ONU anunció la “liberación inmediata” del expresidente peruano Pedro Castillo - AFP Factual (AFP Factual)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ant Group Open-Sources Ling-3.3-flash with Major Agentic Gains and Up to 2.75x Throughput at the Same Model Scale"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://afp.com/\": dial tcp: lookup afp.com: no such host"
+  ]
+}

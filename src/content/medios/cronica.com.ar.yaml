@@ -1,0 +1,19 @@
+domain: cronica.com.ar
+name: 'Crónica TV'
+status: aprobado
+kind: television
+country: AR
+language: es
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como canal de televisión argentino con web oficial en este dominio.'
+  - 'El contenido del propio medio es coherente con un diario/televisión activo con secciones editoriales amplias.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cronica.com.ar' }
+  - { label: 'Página principal', url: 'https://www.cronica.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.cronica.com.ar/cronicahd/navidad-en-cronica-pasala-con-nosotros-y-segui-la-transmision-en-vivo/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1142564' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cronica.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

@@ -1,0 +1,19 @@
+domain: arabhardware.net
+name: 'ArabHardware (عرب هاردوير)'
+status: aprobado
+kind: digital
+country: AE
+language: ar
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como sitio web de noticias tecnológicas en árabe con dominio oficial.'
+  - 'Trayectoria desde 2002 con presencia establecida, aunque solo según autodescripción.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/arabhardware.net' }
+  - { label: 'Página principal', url: 'https://arabhardware.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://arabhardware.net/pages/about-us' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q20384982' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22arabhardware.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

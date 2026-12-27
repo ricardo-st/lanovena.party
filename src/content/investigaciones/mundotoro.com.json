@@ -1,0 +1,44 @@
+{
+  "domain": "mundotoro.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a TAUROCOM S.L. como entidad propietaria de mundotoro.com, lo que satisface el criterio de propietario identificado. El dominio tiene una antigüedad considerable desde 2000 (E1), y los titulares (E5) corresponden a contenido especializado taurino con redacción propia. Sin embargo, no se dispone de prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme la naturaleza editorial del medio; E4 solo indica ausencia de resultados en Google News, lo cual no es positivo ni negativo por sí mismo. La regla establece que nunca se apruebe solo por lo que el medio dice de sí mismo y que hace falta al menos una prueba externa. Pesa a favor la identificación societaria clara y la coherencia editorial, pero falta la validación externa. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mundotoro.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-02-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.mundotoro.com/",
+      "own": true,
+      "text": "título: Noticias de toros, actualidad taurina | mundotoro.com; og:site_name: mundotoro.com; descripción: Todas las noticias de la actualidad del mundo del toro, escalafón taurino, carteles y plazas de toros. Entérate de todo y de primera mano en el portar líder."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.mundotoro.com/aviso-legal",
+      "own": true,
+      "text": "26 diciembre, sábado, 2026 Toroshopping Sin Resultado Ver todos los resultados Inicio Ecologismo – Mundo Rural Noticias El Toreo al desnudo Centenario Joselito «El Gallo» Camadas Los Toros del Pueblo Mascotismo Editorial Entrevistas Reportajes En voz baja Crónicas Busca la crónica taurina Carteles ESCALAFÓN Resultados Estadisticas Plazas Ganaderias Toreros Inicio Ecologismo – Mundo Rural Noticias El Toreo al desnudo Centenario Joselito «El Gallo» Camadas Los Toros del Pueblo Mascotismo Editorial Entrevistas Reportajes En voz baja Crónicas Busca la crónica taurina Carteles ESCALAFÓN Resultados Estadisticas Plazas Ganaderias Toreros Sin Resultado Ver todos los resultados Sin Resultado Ver todos los resultados Aviso Legal, Política de Privacidad y Protección de Datos Share on Facebook Share o…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mundotoro.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Venta del Batán acoge el V Certamen de Invierno de Escuelas Taurinas de Madrid | Luis Izaguirre se alza con el V Certamen de Invierno de las Escuelas Taurinas de Madrid"
+    }
+  ],
+  "failures": []
+}

@@ -4,13 +4,14 @@ status: revisar
 kind: digital
 country: DO
 language: es
-orientation: n/a
-admiralty: C
+orientation: cen
+admiralty: B
 reasons:
-  - 'Wikipedia menciona ''el periódico dominicano Acento'' en una página de desambiguación, confirmando su existencia pero sin detallar propietario ni redacción.'
-  - 'El sitio opera como portal de noticias activo sobre República Dominicana, aunque no se pudo verificar externamente su fiabilidad.'
+  - 'Wikipedia lo menciona como ''periódico dominicano'' pero sin artículo dedicado ni ficha.'
+  - 'El medio publica noticias activas sobre RD, pero no consta propietario ni redacción identificada.'
 evidence:
   - { label: 'Página principal', url: 'https://acento.com.do/' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Acento' }
-vettedAt: 2026-12-26
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22acento.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
 vettedBy: modelo

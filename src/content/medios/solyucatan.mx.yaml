@@ -1,0 +1,13 @@
+domain: solyucatan.mx
+name: 'Sol Yucatán'
+status: vetado
+kind: digital
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin acceso al sitio ni datos registrales; solo se tienen titulares propios sin verificación externa.'
+  - 'Los verificadores no arrojaron resultados, pero su ausencia no prueba fiabilidad.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22solyucatan.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

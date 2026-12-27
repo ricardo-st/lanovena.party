@@ -1,0 +1,16 @@
+domain: jornada.com.pe
+name: 'Diario Jornada'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local peruano de nicho judicial sin prueba externa que confirme su fiabilidad.'
+  - 'No hay verificadores ni fuentes independientes (Wikipedia, Wikidata) que avalen al medio; los fact checks no pudieron consultarse.'
+evidence:
+  - { label: 'Página principal', url: 'https://jornada.com.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://jornada.com.pe/cobros-ilegales-y-venta-de-vacantes-las-investigaciones-por-corrupcion-que-involucran-a-policias-en-ayacucho/' }
+vettedAt: 2026-12-27
+vettedBy: modelo

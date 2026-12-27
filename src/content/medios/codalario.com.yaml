@@ -1,0 +1,19 @@
+domain: codalario.com
+name: 'Codalario'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Aurelio Martínez Seco'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Titular es persona física, no empresa ni redacción identificada.'
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que corrobore su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/codalario.com' }
+  - { label: 'Página principal', url: 'https://www.codalario.com/noticias/codalario/portada_2_1_ap.html' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.codalario.com/codalario/aviso-legal/aviso-legal_8370_7_25877_0_1_in.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22codalario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

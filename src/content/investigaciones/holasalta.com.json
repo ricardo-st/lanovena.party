@@ -1,0 +1,44 @@
+{
+  "domain": "holasalta.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2016 (E1), pero no hay prueba externa que valide al medio: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E4). La propia web menciona a 'Romina Luna' como responsable de dirección (E3), pero no se identifica empresa editora ni estructura editorial sólida. Los titulares incluyen contenidos de relleno SEO como 'Fechas de cobro ANSES', 'Cortes de luz y agua' y 'Trámites y turnos' (E3), lo que es característico de agregadores o granjas de contenido orientadas a tráfico. Sin embargo, tampoco hay señales claras de ser una granja de contenido confirmada por verificadores. La ausencia de veredicto externo impide aprobar; la falta de pruebas sólidas en ambas direcciones lleva a 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/holasalta.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-04-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://holasalta.com/",
+      "own": true,
+      "text": "título: HolaSalta Noticias - Actualidad de Salta; og:site_name: HolaSalta Noticias; descripción: Noticias de Salta, actualidad, policiales, sociedad, deportes y espectáculos."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://holasalta.com/quienes-somos/",
+      "own": true,
+      "text": "Skip to content Secciones Buscar noticias × Secciones Salta Policiales Nacionales Deportes Espectáculos Internacionales ¿Sabías que? Columnas Clima en Salta Feriados Fechas de cobro ANSES Cortes de luz y agua Trámites y turnos Lo último La Municipalidad de Salta intimó a los dueños del ex Carrefour por las filtraciones del techo Salta 26 diciembre, 2026 Peronismo: Kicillof y Máximo Kirchner se reunieron para definir la estrategia electoral hacia 2027 Nacionales 26 diciembre, 2026 Corrientes: la emotiva carta de una nena de 11 años a Messi por las inundaciones Nacionales 26 diciembre, 2026 Francia: un hombre mató a una beba y dejó grave a otra tras arrojarlas de un tercer piso Internacionales 26 diciembre, 2026 Inicio Quiénes somos Institucional Quiénes somos Contacto Publicidad Política ed…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22holasalta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta nacional: el peronismo lidera la intención de voto para 2027 frente a La Libertad Avanza"
+    }
+  ],
+  "failures": []
+}

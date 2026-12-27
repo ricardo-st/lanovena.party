@@ -1,9 +1,9 @@
 {
   "domain": "lavozmadrid.es",
   "status": "revisar",
-  "vettedAt": "2026-12-16",
+  "vettedAt": "2026-12-27",
   "vettedBy": "modelo",
-  "reasoning": "La página principal (E1) se presenta como un diario digital independiente de Madrid, pero no hay ninguna prueba externa que lo respalde. No existe entrada en Wikipedia ni Wikidata para este medio, y los verificadores no tienen resultados al respecto (E2), lo cual no aporta información fiable. La ausencia de página legal, la falta de RDAP y la imposibilidad de identificar propietario o equipo editorial son señales graves. Sin al menos una prueba externa (Wikipedia, verificadores, registro mercantil), no es posible aprobarlo.",
+  "reasoning": "La Voz de Madrid se presenta como un diario digital independiente sobre noticias de Madrid (E1), pero no hay ninguna prueba externa que confirme su existencia ni fiabilidad: RDAP devuelve 404, no hay página legal accesible y los verificadores no tienen resultados al respecto (E2). Sin propietario identificado, sin redacción visible y sin registro en Wikipedia o Wikidata, el medio carece de cualquier validación externa. La ausencia de resultados en verificadores no es indicativo de fiabilidad. Con las dudas existentes, la decisión prudente es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "CentroCentro inaugura una exposición monográfica del pintor Carlos Franco"
+      "text": "La Comunidad de Madrid invertirá más de un millón de euros en vuelos de Iberia a EE.UU. y Brasil"
     }
   ],
   "failures": [

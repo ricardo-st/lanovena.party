@@ -1,0 +1,33 @@
+{
+  "domain": "clm24.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico regional de Castilla-La Mancha (E1), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia, Wikidata ni en verificadores (E2). No se ha podido consultar el RDAP ni encontrar página legal, por lo que se desconoce propietario y redacción. El titular analizado (E3) es un hecho local verificable, pero eso no aporta credibilidad institucional. Sin verificación externa alguna y sin datos de propiedad, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.clm24.es/",
+      "own": true,
+      "text": "título: CLM24 | Periódico de Castilla-La Mancha - Noticias; og:site_name: Castilla-La Mancha 24; descripción: CLM24 | Periódico de Castilla-La Mancha - Noticias"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22clm24.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Calvo Sotelo: 500 euros de multa por los insultos sexistas"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

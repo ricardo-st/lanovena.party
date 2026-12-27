@@ -1,0 +1,18 @@
+domain: dongqiudi.com
+name: 'Dongqiudi (懂球帝)'
+status: revisar
+kind: digital
+country: CN
+language: zh
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como sitio web de deportes chino con web oficial en este dominio.'
+  - 'Titulares reales en Google News confirman actividad editorial.'
+  - 'No se pudo acceder a la home page; falta verificación de propietario y redacción.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dongqiudi.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q97351206' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dongqiudi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

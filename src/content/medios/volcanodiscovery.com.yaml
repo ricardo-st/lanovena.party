@@ -1,0 +1,16 @@
+domain: volcanodiscovery.com
+name: 'VolcanoDiscovery'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio con antigüedad pero sin información de propietario accesible.'
+  - 'Sin prueba externa (Wikipedia, verificadores) que confirme fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/volcanodiscovery.com' }
+  - { label: 'Página principal', url: 'https://www.volcanodiscovery.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22volcanodiscovery.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

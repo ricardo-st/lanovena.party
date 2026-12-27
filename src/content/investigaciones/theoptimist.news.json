@@ -1,0 +1,39 @@
+{
+  "domain": "theoptimist.news",
+  "status": "vetado",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 2026-08-03 (E1), extremadamente reciente. La página principal (E2) describe una mezcla de temas (AI, tech, gaming, mercados, guías prácticas) sin identidad editorial clara. El aviso legal / quiénes somos (E3) no aporta información sobre propietario ni redacción: solo se extraen categorías genéricas. Los titulares (E4) parecen agregados o generados con IA sobre temas de moda. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio. La combinación de registro reciente, ausencia de propietario identificado, contenido que parece generado por IA y falta de verificación externa apunta a una granja de contenido o agregador.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/theoptimist.news",
+      "own": false,
+      "text": "Dominio registrado el 2026-08-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://theoptimist.news/",
+      "own": true,
+      "text": "título: The Optimist News - AI, Tech, Gaming, Markets \u0026 Practical Guides; og:site_name: theoptimist.news; descripción: The Optimist News covers breaking AI launches, tech hardware, gaming guides, global markets, and practical how-to comparisons."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://theoptimist.news/about/",
+      "own": true,
+      "text": "Skip to content Tech and AI Markets and Business Gaming Entertainment Guides"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Science Study: AI Chatbots Drop Safe Medical Advice Under Pushback (96% to 17%) | Jensen Huang Says Nvidia Will Be a Frontier AI Model Company: The 5 Families, Nemotron 4 Gap \u0026 NVDA Stakes"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

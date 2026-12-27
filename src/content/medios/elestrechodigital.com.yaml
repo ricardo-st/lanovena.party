@@ -1,0 +1,17 @@
+domain: elestrechodigital.com
+name: 'El Estrecho Digital'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que respalde la identidad del medio; solo autopresentación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elestrechodigital.com' }
+  - { label: 'Página principal', url: 'https://www.elestrechodigital.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elestrechodigital.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elestrechodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

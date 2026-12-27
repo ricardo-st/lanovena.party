@@ -1,0 +1,19 @@
+domain: elseis.do
+name: 'El Seis (Canal 6)'
+status: revisar
+kind: television
+country: DO
+language: es
+owner: 'Grupo MEC (Medios Educativos y Comunicaciones)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se presenta como canal de TV dominicano con propietario e identidad claros.'
+  - 'Sin prueba externa (Wikipedia, verificadores) que respalde su condición de medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://elseis.do/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elseis.do/nosotros' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Seis' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elseis.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-27
+vettedBy: modelo

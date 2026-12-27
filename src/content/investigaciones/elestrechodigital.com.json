@@ -1,0 +1,44 @@
+{
+  "domain": "elestrechodigital.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-27",
+  "vettedBy": "modelo",
+  "reasoning": "El Estrecho Digital se presenta como un diario especializado en el sector portuario y marítimo (E2, E3), con un registro de dominio desde 2015 (E1). Sin embargo, no se ha encontrado ninguna prueba externa que confirme su identidad editorial: no hay entrada en Wikipedia ni Wikidata, ni resultado en verificadores (E4). La página de aviso legal (E3) describe la estructura editorial pero no identifica propietario ni equipo redactor de forma clara. Al no contar con al menos una prueba externa (Wikipedia, Wikidata o verificadores), no puedo aprobarlo según las reglas establecidas. Se trata probablemente de un medio legítimo de nicho, pero la falta de verificación externa impide otorgar un veredicto positivo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elestrechodigital.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-05-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elestrechodigital.com/",
+      "own": true,
+      "text": "título: El Estrecho Digital | Diario del sector portuario y marítimo; og:site_name: El Estrecho Digital; descripción: Noticias de última hora sobre puertos, logística y tráfico marítimo: mercancías, pasajeros, servicios, instituciones, pesca y comunidad portuaria."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elestrechodigital.com/aviso-legal",
+      "own": true,
+      "text": "Edición Mercancías Pasajeros Servicios Instituciones Pesca Ocio Sostenibilidad Comunidad Portuaria Puertos Terminales EED Data EED Data Portada de datos y análisis Indicadores PortStats Mercados Ferrocarril Comercio Exterior Conectividad Eficiencia Portuaria Puertos de Europa Ranking de Navieras Carburante Profesional Radar OEA Radar Marítimo Comercio y Transporte Actividad Logística Radar de Licitaciones Transporte por Carretera Red Transeuropea Autopista Ferroviaria Observatorio Laboral Mercancías Pasajeros Servicios Instituciones Pesca Ocio Sostenibilidad Comunidad Portuaria Puertos Terminales EED Data PRÓXIMO ECLIPSE SOLAR TOTAL 2 de Agosto de 2027 La totalidad cruza de nuevo el Estrecho de Gibraltar La sombra de la Luna barrerá el sur peninsular con más de 4 minutos de oscuridad total…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elestrechodigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las navieras de la línea Algeciras-Ceuta podrán acogerse a la prórroga de las ayudas al transporte marítimo"
+    }
+  ],
+  "failures": []
+}
