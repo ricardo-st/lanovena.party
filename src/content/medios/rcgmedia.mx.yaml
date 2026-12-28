@@ -1,0 +1,17 @@
+domain: rcgmedia.mx
+name: 'RCG Media'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'La única mención externa (Wikipedia) se refiere a una LLC de radio en Alabama, no necesariamente a este sitio digital en español.'
+  - 'El propio sitio apenas ofrece información editorial; el aviso legal muestra código sin procesar.'
+evidence:
+  - { label: 'Página principal', url: 'https://rcgmedia.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://rcgmedia.mx/quienes-somos/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/WBFA' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rcgmedia.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

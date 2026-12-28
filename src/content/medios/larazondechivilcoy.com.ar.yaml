@@ -1,0 +1,18 @@
+domain: larazondechivilcoy.com.ar
+name: 'La Razón de Chivilcoy'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo describe como un diario argentino tradicional publicado desde 1910.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/larazondechivilcoy.com.ar' }
+  - { label: 'Página principal', url: 'https://www.larazondechivilcoy.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Razon_de_Chivilcoy' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22larazondechivilcoy.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

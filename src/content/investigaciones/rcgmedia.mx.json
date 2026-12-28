@@ -1,0 +1,46 @@
+{
+  "domain": "rcgmedia.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "La única prueba externa (E3) de Wikipedia describe a RCG Media, LLC como una empresa dueña de una emisora de radio en Alabama (EE. UU.), no como un medio de comunicación en español. El contenido propio del sitio (E1, E2) es extremadamente escaso y técnicamente defectuoso: el aviso legal muestra código JavaScript sin renderizar, lo que sugiere una web en construcción o plantillas mal implementadas. No se ha encontrado información verificable sobre propietario, redacción ni sede editorial. La ausencia de resultados en verificadores (E4) no aporta confianza. Sin pruebas externas suficientes para identificar la naturaleza del medio, se decide revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://rcgmedia.mx/",
+      "own": true,
+      "text": "título: Página principal - RCG Media; og:site_name: RCG Media"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://rcgmedia.mx/quienes-somos/",
+      "own": true,
+      "text": "'+ ' '+e.nombre+' '+e.dial+' '+ ' ' ); w.document.close(); audio.pause(); }); cerrar.addEventListener('click', function(){ audio.pause(); try{ sessionStorage.setItem(LLAVE, JSON.stringify({cerrada:true})); }catch(e){} bar.remove(); barra.remove(); document.body.style.paddingBottom='0'; }); var AREA = '#main-content'; var cargando = false; function progreso(p){ barra.style.width = p+'%'; if(p\u003e=100){ setTimeout(function(){ barra.style.width='0'; },350); } } var temporizadores = []; function repartirColumnas(){ document.querySelectorAll('.posts-blog-feed-module .paginated_page').forEach(function(pag){ if(pag.querySelector('.column')) return; var arts = [].slice.call(pag.querySelectorAll('article.post')); if(!arts.length) return; var n = window.innerWidth \u003e= 981 ? 2 : 1; var cols = []; for(var…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/WBFA",
+      "own": false,
+      "text": "WBFA. Radio station in Fort Mitchell, Alabama, United States. WBFA is a radio station broadcasting an mainstream urban format. Licensed to Fort Mitchell, Alabama, the station is owned by J. Christopher Martin, through licensee RCG Media, LLC, and features programming from Westwood One and Premiere Radio Networks. Its studios are in Columbus, the second largest city in Georgia. The station is east of downtown, and its transmitter is outside Fort Mitchell, Alabama."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rcgmedia.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Sale bisonte americano del peligro de extinción en México"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

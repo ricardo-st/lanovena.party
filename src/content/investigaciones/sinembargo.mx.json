@@ -1,0 +1,33 @@
+{
+  "domain": "sinembargo.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) confirma que SinEmbargo es un medio de comunicación digital mexicano con web oficial en este dominio y activo desde 2011. No hay señales de vetación: E2 parece ser una verificación externa sobre declaraciones, no sobre el medio. Sin embargo, la home page devolvió HTTP 403 y no se pudo obtener RDAP, lo que impide verificar directamente su actividad actual ni su estructura editorial. Los titulares (E3) muestran cobertura activa de temas internacionales. Al tratarse de un medio digital descrito como tal por Wikidata, sin señalamientos de verificadores y con contenido visible, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q137860664",
+      "own": false,
+      "text": "SinEmbargo: medio de comunicación digital mexicano. Desde: 2011. Web oficial: https://www.sinembargo.mx (el dominio sinembargo.mx)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22sinembargo.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Margarita Zavala asegura que es falso que su hijo Felipe haya sido detenido; está conmigo, dice - Noroeste (Noroeste)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Protestas alentadas por Netanyahu dejan 67 heridos; Eisenkot exige responsabilidad"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

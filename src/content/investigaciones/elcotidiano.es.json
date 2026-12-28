@@ -1,9 +1,9 @@
 {
   "domain": "elcotidiano.es",
-  "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E1 muestra que se presenta como medio de 'periodismo interpretativo' y E2 revela un aviso legal con el nombre 'Editorial Stay Connected', pero sin identificar a personas físicas ni razón social clara. No hay ninguna prueba externa (Wikipedia, Wikidata) que confirme la identidad del medio ni su propietario real. La ausencia de resultados en verificadores (E3) no aporta información positiva ni negativa. El contenido visible en E2 parece legítimo (noticias de deportes, ciencia, política internacional), pero la falta de propietario identificable y de validación externa impide aprobarlo. Sin RDAP tampoco se puede verificar antigüedad del dominio. Se queda en 'revisar' por insuficiencia de pruebas.",
+  "reasoning": "La prueba E1 muestra una cabecera genérica ('Periodismo interpretativo') sin más datos. La prueba E2 revela que el 'aviso legal' no identifica propietarios ni equipo editorial: solo aparece un email y el nombre ambiguo 'Editorial Stay Connected'. Los comentarios recientes (E2) enlazan a sitios como 'Alianza Futurista', 'World Today News' y 'نبض 24', lo que indica interacción con granjas de contenido o spam, típico de blogs sin criterio editorial. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio (E3 no arroja resultados). Sin propietario identificable, sin redacción visible y con señales de bajo calidad editorial, se trata de un blog de nicho sin criterio editorial.",
   "evidence": [
     {
       "id": "E1",
@@ -17,7 +17,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://elcotidiano.es/quienes-somos/",
       "own": true,
-      "text": "Quiénes Somos info@elcotidiano.es Editorial Stay Connected Entradas recientes Un acceso no autorizado a una red sanitaria de Singapur afecta a 1,1 millones de personas La NASA aplaza al 27 de diciembre la siguiente reparación exterior de la Estación Espacial Internacional Perú enviará a Galarreta a la reunión de líderes convocada por Trump mientras Fujimori atiende la emergencia de El Niño Japón eleva a 1,66 billones de yenes su aportación a las fuerzas de EE.UU. entre 2027 y 2031 La ONU registra en Cisjordania el mayor número de ataques de colonos en dos décadas Wembanyama firma 41 puntos y los Spurs baten a los Knicks (93-91) en Navidad Cómo aprovechar las sobras de Navidad sin poner en riesgo la seguridad alimentaria El Aston Villa de Emery abre el Boxing Day ante el Leeds con doce jorn…"
+      "text": "Quiénes Somos info@elcotidiano.es Editorial Stay Connected Entradas recientes China concluye dos investigaciones sobre barreras comerciales de EEUU sin revelar sus resultados Los astronautas sustituyen la bomba averiada de la Estación Espacial Internacional La Comunidad del Caribe ofrece mediar entre Estados Unidos y Cuba para evitar un conflicto militar Saičić lidera el escrutinio presidencial de Serbia con más del 80 % de los votos contabilizados Las familias numerosas con cuatro hijos pasarán a la categoría especial el 1 de enero El Obradoiro vence al UCAM Murcia (84-80) y se mete en la pelea por la Copa Tenerife exhibe una réplica de la Copa del Mundo de fútbol hasta el 28 de diciembre Felipe VI abre el 28 de diciembre las consultas de investidura con nueve representantes Lucinda Brand…"
     },
     {
       "id": "E3",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Matadero Madrid: conciertos de Navidad del 26 al 30 de diciembre"
+      "text": "La UE fija para el 21 y 22 de enero la cumbre pendiente del presupuesto hasta 2034"
     }
   ],
   "failures": [

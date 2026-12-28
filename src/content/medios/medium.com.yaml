@@ -1,15 +1,15 @@
 domain: medium.com
 name: 'Medium'
-status: revisar
-kind: digital
+status: vetado
+kind: agregador
 country: US
 language: en
 owner: 'Evan Williams'
 orientation: n/a
-admiralty: D
+admiralty: F
 reasons:
-  - 'Plataforma de blogs abierta, no un medio con redacción propia.'
-  - 'Cualquier usuario publica sin control editorial; los artículos no representan una línea editorial verificable.'
+  - 'Plataforma de autopublicación abierta sin redacción ni control editorial; cualquiera publica.'
+  - 'Los contenidos son de usuarios individuales, no de una línea editorial propia.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/medium.com' }
   - { label: 'Página principal', url: 'https://medium.com/' }
@@ -17,5 +17,5 @@ evidence:
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/M%C3%A9dium_(desambiguaci%C3%B3n)' }
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16186120' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22medium.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-21
+vettedAt: 2026-12-28
 vettedBy: modelo

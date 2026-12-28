@@ -2,15 +2,16 @@ domain: primerapagina.info
 name: 'Primera Página'
 status: revisar
 kind: digital
+country: AR
 language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Sin página legal accesible; propietario y redacción no identificados.'
-  - 'No existe prueba externa (Wikipedia, Wikidata o verificadores) que respalde la fiabilidad del medio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio.'
+  - 'No se pudo acceder a página legal; propietario y redacción no identificados.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/primerapagina.info' }
   - { label: 'Página principal', url: 'https://primerapagina.info/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22primerapagina.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-27
+vettedAt: 2026-12-28
 vettedBy: modelo

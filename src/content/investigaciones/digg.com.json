@@ -1,53 +1,58 @@
 {
   "domain": "digg.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-13",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Digg es un sitio web de agregación de noticias y redes sociales, propiedad de Betaworks, con sede en EE. UU. desde 2004. Sin embargo, no es un medio periodístico tradicional sino un agregador: su contenido actual (E2, E6) parece curado/agregado a partir de fuentes externas como X/Twitter, lo cual encaja más con una granja de contenido o agregador que con una redacción propia. No hay resultados en verificadores (E5), pero tampoco titulares de bulos detectados. La ausencia de redacción identificable y la naturaleza agregada del sitio generan dudas razonables sobre su fiabilidad como fuente citable en un informe de inteligencia.",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que Digg es un sitio web de agregación de noticias y medios sociales, no un medio editorial tradicional. La propia descripción del sitio (E2, E3) indica que recopila contenido de otras fuentes mediante seguimiento de lo que la gente comparte, con resúmenes y enlaces a las fuentes originales; se describe como un agregador curado por una IA llamada 'Basic Intelligence'. Los titulares observados en E7 parecen ser títulos generados o reformulados, lo que refuerza la impresión de contenido procesado automáticamente. Wikidata (E5) atribuye la propiedad anterior a Betaworks, mientras que el aviso legal actual (E3) menciona Basic Intelligence y Digg Inc., lo que sugiere un cambio reciente. No hay resultados en verificadores (E6), pero eso no aporta fiabilidad positiva. Al ser esencialmente un agregador con curación algorítmica/IA sin redacción periodística identificable, no cumple los criterios para ser aprobado como fuente citable.",
   "evidence": [
     {
       "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/digg.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-02-20."
+    },
+    {
+      "id": "E2",
       "label": "Página principal",
       "url": "https://digg.com/",
       "own": true,
       "text": "título: Digg - News, before it trends; og:site_name: Digg; descripción: See what's next in AI before it trends. Digg watches the people who move first."
     },
     {
-      "id": "E2",
+      "id": "E3",
       "label": "Aviso legal / quiénes somos",
-      "url": "https://digg.com/ai/otqbmwjb",
+      "url": "https://digg.com/about",
       "own": true,
-      "text": "Digg Toggle Sidebar Home Technology Gaming Entertainment World \u0026 Business Science Sports AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World \u0026 Business World \u0026 Business Science Science Sports Sports AI AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World \u0026 Business World \u0026 Business Science Science Sports Sports AI AI @willdepue says recovered logs place Nvidia Blackwell GPUs in mainland China · Digg AI digg it 90 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 WD DE KR 11 Sources , , TLDR In a checkpoint-forensics update, @willdepue says recovered logs locate Blackwell GPUs at eight mainland Chinese organizations, including Alibaba and Peking University. The update reports 121 unique GPU identifiers and model-weight fingerprints across s…"
+      "text": "Digg Toggle Sidebar About Digg Digg helps you keep up with the news without reading hundreds of timelines. We cover tech, AI, gaming, entertainment, world and business, science, and sports. Each post includes a short summary, links to its sources, and what people are saying about it. How Digg works Who’s paying attention helps us find news worth reading. We follow what people are sharing and discussing, then collect related coverage so you can check the sources without piecing everything together yourself. The feed is free. You don’t need an account to read it. Sign in to add your own Diggs and take part. Who builds Digg Digg is built by Basic Intelligence and operated by Digg Inc., a Delaware corporation with offices in California. Follow @basic_in_ for updates or contact us . Build with…"
     },
     {
-      "id": "E3",
+      "id": "E4",
       "label": "Wikipedia (es)",
       "url": "https://es.wikipedia.org/wiki/Digg",
       "own": false,
       "text": "Digg. Digg es un sitio web 2.0 principalmente sobre noticias de ciencia y tecnología. Combina marcadores sociales, blogging y sindicación con una organización sin jerarquías, con control editorial democrático, lo cual permite que se publiquen artículos sobre una gran variedad de géneros."
     },
     {
-      "id": "E4",
+      "id": "E5",
       "label": "Wikidata",
       "url": "https://www.wikidata.org/wiki/Q270478",
       "own": false,
       "text": "Digg: social media website. Es: sitio web, news aggregation website, social news website. Propietario: Betaworks. País: Estados Unidos. Desde: 2004. Web oficial: https://digg.com/ (el dominio digg.com)."
     },
     {
-      "id": "E5",
+      "id": "E6",
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22digg.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
     },
     {
-      "id": "E6",
+      "id": "E7",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Artificial Analysis: Inkling 2 Mini matches Qwen3.8 27B’s score, runs 1.6× faster in DGX Spark NVFP4 test | Intel’s 4970K BFC leak brings 144 MB of cache, not a gaming crown"
+      "text": "Ant Ling announces Ling-3.3-flash—and a hefty GPU shopping list | Salesforce study: More AI coders don’t automatically make a team | Ant Ling announces Ling-3.3-flash—and a hefty GPU shopping list | Salesforce study: More AI coders don’t automatically make a team"
     }
   ],
-  "failures": [
-    "RDAP: Get \"https://rdap.org/domain/digg.com\": context deadline exceeded"
-  ]
+  "failures": []
 }

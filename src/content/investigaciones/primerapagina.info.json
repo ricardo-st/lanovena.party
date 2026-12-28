@@ -1,9 +1,9 @@
 {
   "domain": "primerapagina.info",
   "status": "revisar",
-  "vettedAt": "2026-12-27",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El dominio está registrado desde 2014 (E1), pero no se ha podido acceder a la página legal, lo que impide identificar propietario ni redacción. El propio medio se presenta como 'Primera Página' (E2) y publica titulares de política española e internacional (E4), pero no hay prueba externa independiente —ni Wikipedia, ni Wikidata, ni verificadores— que confirme su condición de medio establecido. La búsqueda en Google News (E3) arrojó un resultado que parece referirse a otro medio distinto ('Visión Política'), sin relación clara con primerapagina.info. Sin propietario identificado, sin página legal accesible y sin verificación externa, las pruebas no son suficientes para aprobar.",
+  "reasoning": "El medio se identifica como 'Primera Página' en su propia página (E2) y el dominio tiene registro desde 2014 (E1), lo que indica cierta trayectoria. Sin embargo, no se ha encontrado página legal ni información sobre propietario o equipo editorial. No hay prueba externa de Wikipedia, Wikidata ni verificadores que confirmen su fiabilidad periodística. Los titulares analizados (E3, E4) tratan sobre política argentina pero no aportan datos de credibilidad institucional. Sin al menos una prueba externa que respalde la identidad y solidez del medio, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Cayetana Álvarez de Toledo: la «ñoña republicana» que incomoda a Milei llegó al poder"
+      "text": "El negocio de llegar a Milei: denuncias de hasta US$90.000 y una causa que buscan cerrar"
     }
   ],
   "failures": [

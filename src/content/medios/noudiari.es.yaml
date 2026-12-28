@@ -1,0 +1,15 @@
+domain: noudiari.es
+name: 'Noudiari.es'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital local de Ibiza sin propietario identificado ni página legal accesible.'
+  - 'Sin prueba externa que confirme su fiabilidad periodística; verificadores no consultables.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.noudiari.es/' }
+vettedAt: 2026-12-28
+vettedBy: modelo

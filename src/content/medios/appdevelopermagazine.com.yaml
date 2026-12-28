@@ -1,0 +1,17 @@
+domain: appdevelopermagazine.com
+name: 'App Developer Magazine'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata) que respalde su condición de publicación.'
+  - 'Equipo reducido con mezcla de roles editoriales y de marketing; perfil cercano a blog técnico.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/appdevelopermagazine.com' }
+  - { label: 'Página principal', url: 'https://appdevelopermagazine.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://appdevelopermagazine.com/about' }
+vettedAt: 2026-12-28
+vettedBy: modelo

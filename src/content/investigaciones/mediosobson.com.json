@@ -1,0 +1,39 @@
+{
+  "domain": "mediosobson.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "La página principal (E2) muestra una descripción injertada con texto turco promocional de apuestas Mostbet, lo que indica hackeo o spam SEO. No hay página legal disponible. No existe información externa verificable: sin Wikipedia, sin verificadores (E3), sin propietario identificable. El registro antiguo del dominio (E1) no aporta fiabilidad al contenido actual. La combinación de contenido secueñado por spam de apuestas y la ausencia total de redacción o propietario identificable lleva al veredicto de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mediosobson.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-10-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mediosobson.com/",
+      "own": true,
+      "text": "título: Medios OBSON - Medios OBSON; og:site_name: Medios OBSON; descripción: Array Mostbet bahisMostbet bahis ilk ziyaretinizde en belirgin konumda bulunan “Giriş” düğmesini kullanmanız gerekir."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mediosobson.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Investigan presuntas irregularidades vinculadas a Mariana Rodríguez"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

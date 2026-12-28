@@ -1,0 +1,44 @@
+{
+  "domain": "lalunadelhenares.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a CAES PRODUCCIONES S.L. como empresa responsable, pero se describe como productora audiovisual y organizadora de eventos culturales, no como medio de comunicación. No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su condición de medio periodístico (E4). El contenido es local (Alcalá de Henares, Torrejón, Guadalajara) y parece un portal digital con actividad editorial regular. Sin embargo, al no contar con verificación externa ni evidencia clara de ser un medio constituido como prensa, no puede aprobarse. Se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lalunadelhenares.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-11-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lalunadelhenares.com/",
+      "own": true,
+      "text": "título: Inicio - Noticias de Alcalá de Henares y del Corredor- La Luna del Henares; og:site_name: Noticias de Alcalá de Henares y del Corredor- La Luna del Henares"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lalunadelhenares.com/aviso-legal/",
+      "own": true,
+      "text": "TITULARES ¿Merece la pena aprender un idioma si traduce la IA? / Por María Nieves Leal Silva Materiales para que la IA crezca con salud / Por José Manuel Torralba La Universidad de Alcalá aprueba sus presupuestos para 2027: más de 226 millones de euros Todos los domingos, exhibición de patinaje artístico sobre hielo, en Mágicas Navidades de Torrejón La Comparsa de Gigantes lleva la Navidad un año más a las calles y barrios de Alcalá de Henares Ganadores del Concurso de Escaparates Navideños 2026 en Guadalajara Este domingo, 27 de diciembre, vuelve a Torrejón la segunda edición de la Milla Mágica El Ayuntamiento de Alcalá recuerda la importancia de la tenencia responsable de animales En marcha las obras de restauración del Arco de San Bernardo en Alcalá Más de 50 participantes en el Concurs…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lalunadelhenares.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Universidad de Alcalá aprueba sus presupuestos para 2027: más de 226 millones de euros"
+    }
+  ],
+  "failures": []
+}

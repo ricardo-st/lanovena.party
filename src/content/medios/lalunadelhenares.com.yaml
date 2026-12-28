@@ -1,0 +1,19 @@
+domain: lalunadelhenares.com
+name: 'La Luna del Henares'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'CAES PRODUCCIONES S.L.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (CAES PRODUCCIONES S.L.) pero descrito como productora audiovisual, no como medio.'
+  - 'Sin verificación externa (Wikipedia, Wikidata o verificadores) que respalde su condición de medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lalunadelhenares.com' }
+  - { label: 'Página principal', url: 'https://lalunadelhenares.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://lalunadelhenares.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lalunadelhenares.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

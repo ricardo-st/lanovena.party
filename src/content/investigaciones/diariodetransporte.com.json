@@ -1,9 +1,9 @@
 {
   "domain": "diariodetransporte.com",
   "status": "revisar",
-  "vettedAt": "2026-12-22",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El aviso legal (E3) identifica propietario (Ediciones Hifra, S.L.), domicilio social en León y CIF, lo cual es información verificable. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; E4 no aporta resultados positivos ni negativos de verificadores, y no se ha encontrado entrada en Wikipedia ni Wikidata. El medio se presenta como diario digital especializado en transporte (E2), con secciones bien definidas y titulares noticiosos reales (E5). Al faltar la prueba externa obligatoria, no puedo aprobarlo sin más.",
+  "reasoning": "El aviso legal (E3) identifica claramente al propietario: Ediciones Hifra, S.L., con domicilio en León, España y CIF B-24713752. La cabecera (E2) describe un diario digital especializado en transporte. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio; el registro RDAP (E1) por sí solo no basta para aprobar. Los verificadores no arrojan resultados negativos (E4), pero tampoco positivos. Al tratarse de una publicación sectorial con propietario identificado y contenido profesional, aunque sin validación externa independiente, se opta por 'revisar' hasta contar con al menos una fuente externa que confirme su actividad editorial.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Nuevo mapa concesional de transporte en autobuses estatales: el Gobierno aprueba los 31 corredores pendientes"
+      "text": "Las noticias más leídas de 2026: Los sindicatos convocan huelga indefinida de conductores profesionales en enero"
     }
   ],
   "failures": []

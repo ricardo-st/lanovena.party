@@ -1,0 +1,17 @@
+domain: metroecuador.com.ec
+name: 'Metro Ecuador'
+status: revisar
+kind: digital
+country: EC
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Dominio antiguo y autoidentificación como medio ecuatoriano con redacción amplia.'
+  - 'Sin página legal accesible ni prueba externa (Wikipedia, verificadores) que confirme su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/metroecuador.com.ec' }
+  - { label: 'Página principal', url: 'https://www.metroecuador.com.ec:443/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22metroecuador.com.ec%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

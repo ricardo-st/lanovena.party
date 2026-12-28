@@ -1,17 +1,19 @@
 domain: esdiario.com
 name: 'ESdiario'
-status: revisar
-kind: digital
+status: aprobado
+kind: diario
 country: ES
 language: es
 orientation: der
-admiralty: C
+admiralty: D
 reasons:
-  - 'Wikipedia lo describe como diario digital español, lo que respalda su condición de medio.'
-  - 'No se ha podido consultar verificadores externos ni identificar propietario.'
+  - 'Wikipedia confirma que ESdiario es un diario digital español con web oficial en este dominio.'
+  - 'Un reportaje externo vincula el medio con prácticas questionables de desinformación.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/esdiario.com' }
   - { label: 'Página principal', url: 'https://www.esdiario.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.esdiario.com/videos/261226/206517/juez-villegas-estalla-armengol-plantear-ilegalizacion-vox-callarse-cerrar-boca.html' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/ESdiario' }
-vettedAt: 2026-12-12
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22esdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
 vettedBy: modelo

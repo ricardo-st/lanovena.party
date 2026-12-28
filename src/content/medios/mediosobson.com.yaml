@@ -1,0 +1,16 @@
+domain: mediosobson.com
+name: 'Medios OBSON'
+status: vetado
+kind: blog
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'La descripción del sitio contiene texto promocional de apuestas (Mostbet), indicio de hackeo o granja de contenido SEO.'
+  - 'Sin presencia en verificadores ni en ninguna fuente externa que respalde su legitimidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mediosobson.com' }
+  - { label: 'Página principal', url: 'https://mediosobson.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mediosobson.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

@@ -1,0 +1,46 @@
+{
+  "domain": "cubainformacion.tv",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikidata que Cubainformación es un periódico con sede en España y web oficial en este dominio, lo que cumpliría el criterio de aprobación por Wikipedia/Wikidata. Sin embargo, E2 muestra una descripción claramente partidista («bloqueo», «revolución») y E5 titula «Solidaridad con Cuba», consistente con un medio de propaganda gubernamental cubana. No se ha identificado propietario ni redacción (página legal inaccesible). Aunque no hay señalamiento de verificadores (E4), la naturaleza propagandística del medio, su posible vinculación con el Estado cubano —un país sin prensa libre— y la falta de propietario identificable impiden aprobarlo. Se aplica la regla de que un medio de un Estado sin prensa libre pasa a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cubainformacion.tv",
+      "own": false,
+      "text": "Dominio registrado el 2006-11-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.cubainformacion.tv/",
+      "own": true,
+      "text": "título: Cubainformación - Noticias y videos sobre Cuba y el mundo; og:site_name: cubainformación.tv; descripción: Noticias y videos de última hora la actualidad en Cuba y el mundo: política, economía, solidaridad, bloqueo, revolución"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q30339599",
+      "own": false,
+      "text": ": newspaper in Spain. Es: periódico. País: España. Desde: 2007. Web oficial: http://www.cubainformacion.tv/ (el dominio cubainformacion.tv)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cubainformacion.tv%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Solidaridad con Cuba"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

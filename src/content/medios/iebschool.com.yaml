@@ -1,0 +1,18 @@
+domain: iebschool.com
+name: 'IEBS School'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Es una escuela de negocios, no un medio de comunicación convencional.'
+  - 'Publica titulares editoriales pero sin redacción identificable como medio informativo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/iebschool.com' }
+  - { label: 'Página principal', url: 'https://www.iebschool.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.iebschool.com/terminos/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q51791105' }
+vettedAt: 2026-12-28
+vettedBy: modelo

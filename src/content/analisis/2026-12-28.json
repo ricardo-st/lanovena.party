@@ -1,0 +1,1167 @@
+{
+  "day": "2026-12-28",
+  "vetted": [
+    {
+      "domain": "cubainformacion.tv",
+      "status": "revisar",
+      "reason": "Wikidata lo cataloga como periódico español con web oficial en este dominio."
+    },
+    {
+      "domain": "appdevelopermagazine.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que respalde su condición de publicación."
+    },
+    {
+      "domain": "iebschool.com",
+      "status": "revisar",
+      "reason": "Es una escuela de negocios, no un medio de comunicación convencional."
+    },
+    {
+      "domain": "masescena.es",
+      "status": "revisar",
+      "reason": "Medio digital especializado en artes escénicas con estructura editorial visible."
+    },
+    {
+      "domain": "elperiodicodeceuta.es",
+      "status": "revisar",
+      "reason": "Medio digital local de Ceuta con estructura editorial visible pero sin propietario identificado."
+    },
+    {
+      "domain": "dev.ua",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni la fiabilidad del medio."
+    },
+    {
+      "domain": "agencia6.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa de fiabilidad; verificadores sin resultados y mezcla editorial de crónica rosa con política sugiere posible granja de contenido."
+    },
+    {
+      "domain": "freepressinfo.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni la fiabilidad del medio."
+    },
+    {
+      "domain": "ffnews.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio ni su propietario."
+    },
+    {
+      "domain": "grupormultimedio.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa que confirme identidad ni fiabilidad; solo autodescrito."
+    },
+    {
+      "domain": "goal.com",
+      "status": "revisar",
+      "reason": "La página de aviso legal está dominada por enlaces a casas de apuestas y códigos promocionales, señal de posible agregador SEO."
+    },
+    {
+      "domain": "marktechpost.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "periodicofiltracion.es",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados en el aviso legal."
+    },
+    {
+      "domain": "lalunadelhenares.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (CAES PRODUCCIONES S.L.) pero descrito como productora audiovisual, no como medio."
+    },
+    {
+      "domain": "techspot.com",
+      "status": "revisar",
+      "reason": "Wikidata lo clasifica como 'sitio web', no como periódico ni revista, por lo que no aplica la aprobación automática."
+    },
+    {
+      "domain": "laprovincia.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario canario con titular propio claro."
+    },
+    {
+      "domain": "larazondechivilcoy.com.ar",
+      "status": "aprobado",
+      "reason": "Wikipedia lo describe como un diario argentino tradicional publicado desde 1910."
+    },
+    {
+      "domain": "mediosobson.com",
+      "status": "vetado",
+      "reason": "La descripción del sitio contiene texto promocional de apuestas (Mostbet), indicio de hackeo o granja de contenido SEO."
+    },
+    {
+      "domain": "metroecuador.com.ec",
+      "status": "revisar",
+      "reason": "Dominio antiguo y autoidentificación como medio ecuatoriano con redacción amplia."
+    },
+    {
+      "domain": "notigram.com",
+      "status": "revisar",
+      "reason": "Wikipedia asocia «Notigram Tv» con una estación social en Durango (MX), pero no se confirma que notigram.com sea su web oficial."
+    },
+    {
+      "domain": "noudiari.es",
+      "status": "revisar",
+      "reason": "Medio digital local de Ibiza sin propietario identificado ni página legal accesible."
+    },
+    {
+      "domain": "rcgmedia.mx",
+      "status": "revisar",
+      "reason": "La única mención externa (Wikipedia) se refiere a una LLC de radio en Alabama, no necesariamente a este sitio digital en español."
+    },
+    {
+      "domain": "sinembargo.mx",
+      "status": "aprobado",
+      "reason": "Wikidata describe SinEmbargo como medio de comunicación digital mexicano con web oficial en este dominio."
+    },
+    {
+      "domain": "testcoches.es",
+      "status": "revisar",
+      "reason": "Blog/nicho de un solo editor sin redacción identificable ni prueba externa."
+    },
+    {
+      "domain": "tribunasalamanca.com",
+      "status": "revisar",
+      "reason": "Propietario y redacción identificados en el aviso legal del propio medio."
+    },
+    {
+      "domain": "esdiario.com",
+      "status": "aprobado",
+      "reason": "Wikipedia confirma que ESdiario es un diario digital español con web oficial en este dominio."
+    },
+    {
+      "domain": "diariodesanse.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio; solo autodeclaraciones."
+    },
+    {
+      "domain": "notimerica.com",
+      "status": "revisar",
+      "reason": "Propietario identificado como Agencia Europa Press, S.A. con datos mercantiles completos."
+    },
+    {
+      "domain": "nuevaradio.org",
+      "status": "vetado",
+      "reason": "Sitio web comprometido (hackeado) y sin propietario ni redacción identificables."
+    },
+    {
+      "domain": "primerapagina.info",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni fiabilidad del medio."
+    },
+    {
+      "domain": "aqui.madrid",
+      "status": "revisar",
+      "reason": "Equipo editorial con nombres identificables según el propio medio, pero sin confirmación externa."
+    },
+    {
+      "domain": "elcotidiano.es",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; los comentarios enlazan a granjas de contenido."
+    },
+    {
+      "domain": "t.co",
+      "status": "vetado",
+      "reason": "t.co es un acortador de URL de X (Twitter), no un medio de comunicación."
+    },
+    {
+      "domain": "columnadigital.com",
+      "status": "revisar",
+      "reason": "Propietario declarado por el propio medio (Grupo Editorial Guíaaaa), sin confirmación externa."
+    },
+    {
+      "domain": "diariodetransporte.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (Ediciones Hifra, S.L.) en aviso legal."
+    },
+    {
+      "domain": "rankia.com",
+      "status": "revisar",
+      "reason": "Se presenta como comunidad financiera con foros y blogs, no como medio periodístico convencional."
+    },
+    {
+      "domain": "acento.com.do",
+      "status": "revisar",
+      "reason": "Wikipedia lo menciona como 'periódico dominicano', pero sin ficha detallada ni propietario."
+    },
+    {
+      "domain": "okdiario.com",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como periódico digital español con web oficial en okdiario.com."
+    },
+    {
+      "domain": "pressdigital.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (ORNA COMUNICACIÓN, SL) pero sin prueba externa de fiabilidad."
+    },
+    {
+      "domain": "elcorreodepozuelo.com",
+      "status": "vetado",
+      "reason": "Blog personal de nicho sin redacción identificable, dirigido por una sola persona con seudónimo; los titulares carecen de estilo periodístico y son ataques personales."
+    },
+    {
+      "domain": "boletinbien.com",
+      "status": "revisar",
+      "reason": "Dominio recién registrado (abril 2026) sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "elchorrillero.com",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (Wikipedia, verificadores) que confirmen identidad ni fiabilidad."
+    },
+    {
+      "domain": "quantumzeitgeist.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio."
+    },
+    {
+      "domain": "medium.com",
+      "status": "vetado",
+      "reason": "Plataforma de autopublicación abierta sin redacción ni control editorial; cualquiera publica."
+    },
+    {
+      "domain": "digg.com",
+      "status": "vetado",
+      "reason": "Digg es un agregador de noticias impulsado por IA, no un medio con redacción editorial propia."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 216,
+      "picked": [
+        {
+          "title": "Felipe VI inicia su undécima ronda de consultas para encarrilar la investidura de Feijóo",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1NHclV1UW1EdURSRnRzUFQ2amd4NHFRTjItY1BVSmZfZHVOSk5iRnhncEpxeGRFM0xtWkgzTl9pQzdEdl9FcU9mWDE4a1FjeWVVZkRmeU1OeVNmREFsdkhPWTl1Qk1RbllNQ3VFNlV6RnpuVGxtS05objZGT2Q2MXl2VnNSNktJODRqVXVEZ2tQMnhROWw1cFRfN2J6cEVRVVJLaWF6UldzdG55UU1Z0gG0AUFVX3lxTE5XejBrdEVkX3p4REd6YzB5d0FQRG9fMW5DUkh0U2tpVmpXQ3lGQ0cyUXRKdEZiVTM1S0EyRlZHNFU5aUlrUVdtcjkwdWhsaG9wVV9QNi1Tc2pFamlCazcxM004dmJrNWlNQmlqYzA2bDZxQnQyNnZGTG5XMEw2MktCWWl4SlVmRE5ib0htdjlNQXprbzlVeW8yUEE2RFJHR2hIbkJzZ2Zhd2JKLUFGblZRQVNXVA?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "El dilema de Feijóo: fijar ya la fecha de su investidura sin tener cerrado el pacto con Vox",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU3lFckdkbE1qQWNwaUE4S1VEZFhNSjNNV0YwWGQwMFByQlBsdG52LVAzb0VnbVV5OEhQcFZ4aHpsWFRQUjl5NFpzM2JaRENKZWFGS2c5dmotb3dncUJUTVM1aTFzam0yWHpMQ1N2TVFLSkFsdFo2Nm54dGVxWHVwR1R4Q2poeHFJS0h6OTJhd2wxUDhQLUh2M19hVkdEZFUxQXJkY0pkMnNOMTJBMGJmWUEtLVFKOTlMTGFET0RHd0RNbXJmOEw2RtIB3AFBVV95cUxONnYyQUlJOE9abENDb0V5WklaeUpOVGNna0tCeU1NaTRLaF9uNWdrYk1MdXhIYjFmcnhvRUJINTQ4eDhoYUxxWXVtdXZmb2ZtcHU4amk1UVp5cHVRVWRiSG1LNEQ0SktKWnRnYlZWdHBjb1A0SldBYlM3azhGZnVUdjdTZG0zTm53VVZROGZVOFZRcmZUTkVuanRjUHE0OGRDNFBwOXdwLVBzcms3THJyaENmMDhvYVh1eU5CRVhpNVBsd0F2aVFKMFM5Mml1Zk1jbVdHc1lRYUloQXRR?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La ronda del Rey arranca hoy sin suspense: Feijóo será el elegido mientras Vox dilucida si se sentará en el Consejo de Ministros",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html",
+          "letter": "B"
+        },
+        {
+          "title": "Las dudas finales de Abascal sobre si entrar o no en el Gobierno",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/dudas-finales-abascal-sobre-entrar-gobierno-20261228023224-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Es oficial en el BOE: el motivo por el que la nómina de millones de españoles se volverá a reducir a partir del 1 de enero de 2027",
+          "outlet": "HuffPost España",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1BGdEVBcUxhY282Qkxoa1A1RDVGN1FHS3c4UUtZZ0ZMWm1Tb18tMHBnS1VkV3ZTa0lzZmZnUkd1OUhZSFlOOG5SYklPNnN5SDhsbi0xVU9yOE5WRVRzTHliVUF2TnBLMnFTWjZiY3pGR0dQczBsWTlYVnlCbDFUdHNua0l5MTgwNmcxZGJqZE9sNDBXQzNIXzZ5TDZjNDc4Nnh1eEt1Um5qRU9fQlFBX1JqeHdzQ0NkQTVDQkJudGxlbXhuSC04QTFmLVB2SThT0gHkAUFVX3lxTE16MFNURHhqTzlpMDBYNFZuM2ktNDU3dno2bWFRQnd4VUMyc2VwYmY1ZlJzMlRzSmVtV2dwZzRVOE5NRVpVRXVnOVY4bGxEOGQ5R0Y0U2k2RTdpQi0tOVowcGUyS1d2ME9iUFNvS0ZzZVZIUkxEN3dZRVkzQjN6NUZqdzJELTFUQWotRnpiaWtIWWVyU3o2TWJQVjZEWDFFRWVBREN4bUJUdlpTR2pGWkxPYmF0cUF1OWt5Q0x0Q2NybkRnRV9RYTdLemItQmMtemZzMHh3dDFUR0x1ZVh4R2tJbWlBbg?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Mundo sitúa la investidura de Feijóo el 12 de enero con Vox sin decidir",
+        "bluf": "El Rey abrió el 28 de diciembre la ronda de consultas; la investidura de Feijóo se sitúa el 12 de enero de 2027. Vox votará a favor, pero no ha decidido entrar en el Gobierno.",
+        "facts": [
+          {
+            "text": "El Mundo informa el 28 de diciembre de 2026 de que Felipe VI abre ese día la ronda de consultas del artículo 99.1 de la Constitución y de que Zarzuela ha reservado fechas para que Alberto Núñez Feijóo, líder del PP, salga investido el 12 de enero de 2027, a más tardar el 13 de enero de 2027. La fuente da 186 votos de PP, Vox y UPN.",
+            "quote": "Felipe VI arranca hoy la preceptiva ronda de consultas […] Feijóo saldrá del Congreso el próximo 12 de enero -a más tardar, el 13- […] investido como nuevo jefe del Ejecutivo.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo es investido el 12 o 13 de enero de 2027 con los votos de PP y Vox, y el Consejo de Ministros se anuncia en enero de 2027, después de que PP y Vox cierren y publiquen el programa de Gobierno.",
+        "term": "probable",
+        "assumption": "Vox mantiene el apoyo a la investidura que ha confirmado y no cambia de escenario antes del 13 de enero de 2027.",
+        "answer": {
+          "state": "respondida",
+          "text": "Investidura de Feijóo el 12 de enero de 2027, a más tardar el 13, según El Mundo. Ronda de consultas desde el 28 de diciembre. Vox votará a favor y decidirá su entrada tras cerrar el programa. La fuente del BOE no identifica la norma."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Felipe VI inicia su undécima ronda de consultas para encarrilar la investidura de Feijóo"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "El rey será informado de que Feijóo tiene atada la mayoría absoluta para ser investido presidente del Gobierno con los votos del PP y de Vox"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "el lunes serán recibidos seis representantes, entre ellos UPN, Coalición Canaria y PNV, y el martes lo harán Santiago Abascal, Francina Armengol y Feijóo"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Independiente",
+          "stance": "confirma",
+          "quote": "Nueve consultas con Felipe VI (y cinco ausencias) que inician la cuenta atrás para la investidura de Feijóo"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "matiza",
+          "quote": "Feijóo, ha situado su investidura y toma de posesión la semana que arranca el lunes 11 de enero"
+        }
+      ],
+      "redteam": {
+        "unsupported": "(b) falla en la segunda parte: la base (hecho 1) no menciona el cierre ni la publicación de un programa de Gobierno, y la fuente deja abierto si habrá coalición o solo pacto de legislatura; un lector de hecho 1 no llega a esa condición.",
+        "verdict": "retirar",
+        "alternative": "Las fechas 12-13 de enero pueden ser solo la lectura de Zarzuela que publica El Mundo: si el pacto con Vox no se cierra o este exige Gobierno compartido, la investidura se aplaza y el Consejo de Ministros no se anuncia en enero.",
+        "missing": "Falta contraste independiente de las fechas de investidura y de los 186 votos (Europa Press y Telemadrid no las confirman) y una fuente de izquierda o centro."
+      },
+      "story": {
+        "title": "Felipe VI inicia la ronda de consultas; Feijóo llega sin acuerdo con Vox",
+        "paragraphs": [
+          [
+            {
+              "text": "El Mundo informa de que Felipe VI arranca la ronda de consultas para designar al candidato a la investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html",
+                  "text": "Felipe VI arranca hoy la preceptiva ronda de consultas con los representantes de las formaciones que se sientan en el Congreso para designar al candidato a la investidura"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "elDiario.es informa de que Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/feijoo-llega-ronda-consultas-acuerdo-vox-ofrecer-rey_1_13758203.html",
+                  "text": "Feijóo llega a la ronda de consultas sin un acuerdo con Vox que ofrecer al rey"
+                }
+              ]
+            },
+            {
+              "text": "Las Provincias informa de que Alberto Núñez Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                }
+              ]
+            },
+            {
+              "text": "El Mundo sitúa la duda en si habrá coalición o sólo pacto de legislatura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/2026/12/28/6b3155ee21efa0dc578b45a3.html",
+                  "text": "La duda, por tanto, es si habrá coalición o sólo pacto de legislatura"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Determina si Feijóo gobierna en solitario o con ministros de Vox, y qué pactos fijan la acción legislativa de la legislatura.",
+              "kind": "nota"
+            },
+            {
+              "text": "La fecha de investidura procede de una sola fuente original, sin documento oficial, y las normas del BOE no aparecen en las fuentes.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: el año 2027 — El Mundo informa de que Zarzuela ha reservado fechas para investir a Alberto Núñez Feijóo el 12 de enero de 2027, a más tardar el 13.",
+          "las citas no lo dicen: la condición «salvo sorpresa mayúscula», que la cita incluye y la frase omite — Vox ha confirmado que votará a favor de Feijóo, y El Mundo cifra en al menos 186 los votos de PP, Vox y UPN."
+        ]
+      },
+      "durations": {
+        "analyse": 325.5,
+        "bodies": 0.7,
+        "contrast": 68.7,
+        "gather": 0.3,
+        "narrate": 35,
+        "redteam": 59.4,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 216,
+      "picked": [
+        {
+          "title": "Caso Zapatero: declaración el 26 de febrero, joyas y cambio de juez",
+          "outlet": "Estrella Digital",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblhCck1RenhVZkZDYXllSlFwb0piUnFGNmJOYzFYVjFPR2tGV3NPX29ielVYVVk1b1ppR2Jvc1ZaRk0wbGg3aHBCNTVoSS1FczdCekVQMS0wZjkzamxCNkstQ1JoaERGd3ZDeHB4aGJWNHdSdkZnWHRSZWI1UUo1ZkN3Y3d5dWx0OWZKTG83NTc5d0E2TjlvN3VPOE1QbmticXU5YjdrYzNOMklkbDVneDJFTUVJazZDUWJabE1MZzlkZDFwSUU5cEJkSTM3aXVBV1FDdDBKUkpfREN5eUHSAeMBQVVfeXFMUDUtaUxrMVFzNDB1WFVsWURoSVgwd21YbzNPazdGZEpnSEZoRGFLczhGMUE5T3V0OFZiaDBFRDNxck1ndTNCZGJIanQwYk0zU0VOLTVuZHdGWUhVYVdyT0UyRkpXdlNXc1lJOHdTQ2JvS0swYU4tOEpiUEVNcG9wa1ZJMXEtNjZSTlJfZ2RmdFRVTHE2bWJyM0NGWVJ2NDdMUzVRQm5JTFpDbFlfR0x0MUpfRTc3azZHOURQbExKRExmVEE3aEhfQzZPRTk2d09mNWVoN2tmZUhLeXd6UU0zeThZOTg?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Javier de Paz rompió su «relación laboral» con Aldesa al día siguiente de la imputación de Zapatero",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/javier-paz-rompio-relacion-laboral-aldesa-dia-20261228022548-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Fiscalía quintuplicó su petición de cárcel al novio de Ayuso tras ser imputado García Ortiz",
+          "outlet": "ESdiario",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVnFQNEI0cmJEVVVNa01Oc3htVmtCaFpaaEtHWVRfVjhlWFpMSmJzXzVHMHM5c05uZ1FyNTBpMnNfY1RqOVNaTWp4S3FWamxCLTgzRUFWTXVJQXY0TDZZcFB2bW1qZlZ2cm5yb21HWU1INENuM2taR3d0OXJpbzBZZGlDOHR2V21zOGMydzdkZUY3eTE5TUtqWk9zd2oxQ1lTUG1aeklfUjlidUl6VFpwOG9NenRGNmpBMGFYZjhfNVHSAcYBQVVfeXFMTmtvdnd2LXpLTE5QUzJQMHBkMlprZ3lMY3l0SU1oWVBGejVGbjNQMHhIZTQ1eGg2OVppeTM4eEg0SFZVVGNBamNvS3k1WTVkeTFjS3pjOEJQcExfNXJRWlgxUzEtR0gydkxOOU52TjFucGEzWnZlVlJzbGoyN2lkblVEUE1DMTc0MGhDLXlNMEN2d0tJTjhIM3RRLWEteFdJcXVCdDFaUG1DcTJmQkktR1BIMGU1Y0daTldmeEhmVlZTWlhKTTJ3?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Todos los personajes del cobro de “sobrecitos” en el audio de Correa y Villarejo: \"Él era el que recibía realmente\"",
+          "outlet": "El Plural",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHBGMFByZjFSSzZzbFM3ZkdfVk42N3NyWm9CaGtYdlRreHpyN3F3ZWZPZkx2LVpsdVp0NmItT3Y3ajhsU1I0YkFrZGw1Y1ZlQk9ycVg5NV9CYVViZ2lGMGtKSWd5bURadXlUZkpQQi0xOTJUYnVwMlZaY1JVeGNQWWdGNVY4MDlGMXl5RzIxMW51dzN0SWxpMHRPMGJ0ZEh4OWUyX2htY1ZRNnNpNG12d21zemVEdWhNeTA4a1pxTlJ3VDlyVkEwb1MwY2Mtd9IB0wFBVV95cUxPSTFpVUhsUWxQOW5fRVozYk8xWERGSUlFTll1d0E0NHo2X1U3SklrM0lnTnE4d0U1WERCVzQwMGtrTG85TENRNkxubkUxNWFkSUxpZGRUYk91WHVNeTlYQUFRdzA4ZEpValZPLWJWNWJqY1ZlTV9heUdiTWhBcDhBUzZsRXAyampRdmxlbzdnQmprSWxuUnBweV9paEl3ckM3NUVKTzRXdF9Td2xocmJQMkVaRzc4MjM5UjFHUEZtNHVOUGJ1bnpmcEU4eVB0TWFRS0pn?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Puente arremete contra la investigación de Begoña Gómez tras el archivo de Barrabés",
+          "outlet": "ESdiario",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnBSTHhIb2JzUHhValFRRkZoeEpDOVJRRWJLbEFGczR5b2I3SnA0UWtSQ0tsSlZ3djF4aGt5XzNVM0RNaDR4QkhQQjBiMnRIbDZUSFJVNVMyVThXSjktRDhPZGN2OXZOYXoxbE1UNGpDVUExMTh6M1ZhX3NGdU9Oemo4dU9FZnZIdDdJbjBYdHlvUGRFbXpOb1Q1azM5LVNFd1ZSX01fQ2FfN19ERU9FR2pn0gG3AUFVX3lxTE13UnZVaTFzQ0NwcmZqYWRic18wX2dhdXkxVkc2ZW9ZanBoQUlQbXExa29td3hiVU5ObmxLRG1kVHlMUWNQZldYMlg1SzNPUi00aHFxa2gxMlp5cVVqVHlwOVlqbk5LX0dfRE55Ni1vNG50X2ZfNWRSd1c2c0Z0RkFBcEdaTHlqSTZRa3JNMlpVV2ZONXhvQUJwOFpydTltdGxJSWJnZTBIZGZLOHRIQ09lY0VuZTgzRQ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Estrella Digital informa de un cambio de juez en la causa de Zapatero",
+        "bluf": "La causa de Zapatero cambia de juez y mantiene la declaración del 26 de febrero, según Estrella Digital. ABC detalla la incautación de joyas por 1,3 millones y la dimisión de Javier de Paz en Aldesa tras el auto de imputación.",
+        "facts": [
+          {
+            "text": "ABC informa de que el juez José Luis Calama, del juzgado central número 4 de la Audiencia Nacional, firmó el 18 de mayo de 2026 el auto de imputación de José Luis Rodríguez Zapatero, expresidente del Gobierno, por presuntos delitos de tráfico de influencias y blanqueo de capitales. La UDEF incautó en su despacho un centenar de joyas de 1,3 millones de euros.",
+            "quote": "cita no verificada",
+            "type": "afirmado",
+            "unverified": true
+          },
+          {
+            "text": "Estrella Digital titula el 27 de diciembre de 2026 que hay cambio de juez en la causa de José Luis Rodríguez Zapatero y que este declara el 26 de febrero. La fuente no informa del nombre del nuevo juez ni del motivo del relevo.",
+            "quote": "Caso Zapatero: declaración el 26 de febrero, joyas y cambio de juez",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ESdiario titula el 27 de diciembre de 2026 que la Fiscalía quintuplicó su petición de cárcel para el novio de Ayuso, presidenta de la Comunidad de Madrid, después de la imputación de García Ortiz. La fuente no da el número de años pedido ni el tribunal.",
+            "quote": "Fiscalía quintuplicó su petición de cárcel al novio de Ayuso tras ser imputado García Ortiz",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ESdiario informa el 27 de diciembre de 2026 de que Puente ataca la investigación de Begoña Gómez tras el archivo de Barrabés. La fuente no informa de juzgado, fecha ni motivo del archivo.",
+            "quote": "Puente arremete contra la investigación de Begoña Gómez tras el archivo de Barrabés",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El relevo de instructor no detiene la causa de Zapatero: la declaración del 26 de febrero se celebra y el caso sigue con piezas nuevas (joyas incautadas, pagos de Aldesa).",
+        "term": "probable",
+        "assumption": "El titular de Estrella Digital describe un cambio real de instructor y no un traspaso interno de turno.",
+        "answer": {
+          "state": "respondida",
+          "text": "Zapatero: imputado por tráfico de influencias y blanqueo por el juzgado central número 4 de la Audiencia Nacional, auto del 18 de mayo de 2026, joyas de 1,3 millones incautadas, cambio de juez y declaración el 26 de febrero. ESdiario dice que la Fiscalía quintuplicó su petición de cárcel al novio de Ayuso."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P2' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Estrella Digital",
+          "stance": "matiza",
+          "quote": "Caso Zapatero: declaración el 26 de febrero, joyas y cambio de juez"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen dice que la causa \"mantiene\" la declaración del 26 de febrero; Estrella Digital solo enuncia en su titular la fecha y el cambio de juez, sin afirmar que la declaración se celebre pese al relevo. El resto (joyas de 1,3 millones, dimisión de De Paz tras el auto) sí consta en ABC.",
+        "verdict": "rebajar",
+        "alternative": "El relevo puede ser un mero traspaso o reparto interno de turno en la Audiencia Nacional y, sin instructor nuevo confirmado, la declaración del 26 de febrero podría aplazarse o celebrarse igual con otro juez, sin que ello signifique impulso del caso.",
+        "missing": "Falta el cuerpo de la nota de Estrella Digital (solo hay titular), una segunda fuente que confirme el relevo y la fecha, y el nombre y motivo del cambio de juez."
+      },
+      "story": {
+        "title": "Zapatero imputado; cambio de juez y declaración el 26 de febrero",
+        "paragraphs": [
+          [
+            {
+              "text": "ABC informa de que el juez José Luis Calama firmó el 18 de mayo el auto de imputación de Zapatero por presuntos delitos de tráfico de influencias y blanqueo de capitales.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/javier-paz-rompio-relacion-laboral-aldesa-dia-20261228022548-nt.html",
+                  "text": "El auto de imputación de Zapatero, firmado por el juez José Luis Calama el 18 de mayo"
+                },
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/javier-paz-rompio-relacion-laboral-aldesa-dia-20261228022548-nt.html",
+                  "text": "imputó a Zapatero por presuntos delitos de tráfico de influencias y blanqueo de capitales"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Estrella Digital, la causa de Zapatero cambia de juez y Zapatero declara el 26 de febrero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Estrella Digital",
+                  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblhCck1RenhVZkZDYXllSlFwb0piUnFGNmJOYzFYVjFPR2tGV3NPX29ielVYVVk1b1ppR2Jvc1ZaRk0wbGg3aHBCNTVoSS1FczdCekVQMS0wZjkzamxCNkstQ1JoaERGd3ZDeHB4aGJWNHdSdkZnWHRSZWI1UUo1ZkN3Y3d5dWx0OWZKTG83NTc5d0E2TjlvN3VPOE1QbmticXU5YjdrYzNOMklkbDVneDJFTUVJazZDUWJabE1MZzlkZDFwSUU5cEJkSTM3aXVBV1FDdDBKUkpfREN5eUHSAeMBQVVfeXFMUDUtaUxrMVFzNDB1WFVsWURoSVgwd21YbzNPazdGZEpnSEZoRGFLczhGMUE5T3V0OFZiaDBFRDNxck1ndTNCZGJIanQwYk0zU0VOLTVuZHdGWUhVYVdyT0UyRkpXdlNXc1lJOHdTQ2JvS0swYU4tOEpiUEVNcG9wa1ZJMXEtNjZSTlJfZ2RmdFRVTHE2bWJyM0NGWVJ2NDdMUzVRQm5JTFpDbFlfR0x0MUpfRTc3azZHOURQbExKRExmVEE3aEhfQzZPRTk2d09mNWVoN2tmZUhLeXd6UU0zeThZOTg?oc=5",
+                  "text": "Caso Zapatero: declaración el 26 de febrero, joyas y cambio de juez"
+                }
+              ]
+            },
+            {
+              "text": "Tan probable como no (45–55 %) que el relevo de instructor no detenga la causa de Zapatero, antes del 26 de febrero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el cambio de instructor es real y no un traspaso interno de turno.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Ningún hecho está confirmado por otro medio ni hay documento oficial; la base es baja.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: UDEF como cuerpo que hizo la incautación — Según ABC, agentes de la UDEF incautaron en el despacho de Zapatero un centenar de joyas por valor de 1,3 millones de euros.",
+          "no responde a la pregunta — ESdiario informa de que la Fiscalía quintuplicó su petición de cárcel al novio de Ayuso tras ser imputado García Ortiz.",
+          "no responde a la pregunta — Puente cuestiona, según ESdiario, la investigación de Begoña Gómez tras el archivo de Barrabés."
+        ]
+      },
+      "durations": {
+        "analyse": 182.7,
+        "bodies": 1.6,
+        "contrast": 98.8,
+        "gather": 0.2,
+        "narrate": 46.1,
+        "redteam": 104.7,
+        "triage": 5.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 216,
+      "picked": [
+        {
+          "title": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal",
+          "outlet": "El Mundo",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jMDBUZmdVMFc1d2FQNGdwZ21ReEJTMUJxTkp6Vi1IOE5LZ3NpWndzcU1WZ2tkQnZjNmo1V2ZCUU1rQjdyLXpRaGN0ME5GbXBfR0p2aVNoSUdkQkloa2taTk9oNDhCUXg0Um5kRk40NE51aUkxUGRUYVJQR0jSAXxBVV95cUxOU05oSThzMHpaSEN4ZGpuVEJVMXdKNUEweWdiUTdoUk5xMmFiR1dkc0FCRWJQdGEtMXdPZV9kMWRjdkpkeEt3UXFkOTk4TEwyYWlHMEFiNUQtTjFVQUtrQlZhcFNhdHBQNnhKNDEzMDBrWkdlZDFDa3NkNzYx?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo: \"Nos jugamos mucho dinero\"",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+          "letter": "B"
+        },
+        {
+          "title": "El calendario aprieta a un Feijóo que podría no ir al Consejo Europeo mientras Vox no tiene prisa en cerrar un acuerdo",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3QwNjR2T055aUtmUVBhX0FNWlZYSzNoUFh6SjJrd1JmNDBiZ0YtVnZ0XzBsWkJadVZIUVNTOEdzN3U2WmhEME15Q19GQXc1d05UVnZVYzJKNjZBcWpCSGxuQkJDMTlHMjlsRW5iVG1GdTl3LWNoSmUydWlERWtYSWNfdVlCNW1UYWlSNDZuS2VqMFdjaXZKcGRoblJJLWRlb3NBQnB1UEEtVXJ6Ym1BZ1lwMWZEWXdsM1FuTDhRdVlXZlVSQkRXbkF6aWJDYkpjMDNtZFdtYkpIbnQzbmJPU1ZkODNmVEFHNUtma29jQ2ZMT3Y3MVN4ZTJpSEI1QW5zYnfSAYICQVVfeXFMTmozNEZSUl9GblIwWHVoRDRSOE1MS0tsRnB3V0x2NDZUc21YeVdTRDcwSlV5eFZjMEtYM0VtNzE3YnVDMXA4bExzTHU5SmJQMm5lYlNwa193UGRTNU5NS0h0MHpWb1hOd2swd0t3OFQ2ODlLWnBPM3J5ZzZOWGY3Um92NWhOVzE5dlZpLUVPVGxaX0VfRVZ2Q1FlQWxOYXNnNUYxZ3N0NlRRWnBSblVuNktSOE9vbGhlVjdyc09iak9aaEcwVUxiWl9YT2JSSUdDdmJqSjNwZ2FFVGRFMnRLaTF0aHNaZXVYWFFaUmxZVmpDczYzU25ic21QQVJrSVFWdWNn?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Bruselas prepara el fin de las jaulas de maternidad en el porcino: así afecta a España",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3gzQkVRcjJCZHNhT0NBT0pTZWtSODhQR0l4WWZzclFsQlUzUnNlemFyTVZQd050N1pZWXc1MTR5YmtxV0lfNG1WOHl3c2lUVVJQVXlseUN6SnM0bEl3TFFmUlRNLWRLNXhEbzZFY2ZQLTV4YXBRRDBMTDgxcjgwQ2pibW5IOGcyTWZNUlR6aGtTbm_SAZgBQVVfeXFMTTRNZUJpX2kxV2pna21jRllyNUZPalFpSV9ieE4yMTlIQl9kd3JsQndmNG92dXJ5ZHVQcTZNNFdxR1BYTGJaOElCeGo3YXJDSEIzaEd4dGpnRHNTbG9YcnYyYjVtNDJDdEJzdlhnNWNHekZ6dU80RkVMMjI0WDdGN3ZWVms2MThhMmVrdFQ2eXgxblRFQlRmQzc?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El PP afirma que el Gobierno en funciones oculta información del presupuesto europeo",
+        "bluf": "El PP afirma el 27 de diciembre que Sánchez oculta información del presupuesto 2028-2034. El Consejo Europeo extraordinario es el 21 de enero. LaSexta dice que Vox no tiene prisa en cerrar un acuerdo.",
+        "facts": [
+          {
+            "text": "El Mundo informa el 28 de diciembre de 2026 de que el peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal. La fuente no da cifra.",
+            "quote": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Europa Press informa el 27 de diciembre de 2026 de que el PP afirma que el Gobierno en funciones de Pedro Sánchez oculta información del presupuesto europeo 2028-2034. Antonio Costa, presidente del Consejo Europeo, fijó la reunión para el 21 de enero; Alberto Núñez Feijóo acude como nuevo jefe del Ejecutivo.",
+            "quote": "El PP considera que el Gobierno en funciones de Pedro Sánchez está ocultando información clave ante la negociación del presupuesto europeo 2028-2034 […]",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "LaSexta indica el 27 de diciembre de 2026 que Vox no tiene prisa en cerrar un acuerdo y que el calendario aprieta a Alberto Núñez Feijóo de cara al Consejo Europeo. La fuente no dice de qué acuerdo se trata.",
+            "quote": "El calendario aprieta a un Feijóo que podría no ir al Consejo Europeo mientras Vox no tiene prisa en cerrar un acuerdo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Demócrata informa el 27 de diciembre de 2026 de que Bruselas prepara el fin de las jaulas de maternidad en el porcino y de que esa medida afecta a España. La fuente no da fecha de entrada en vigor.",
+            "quote": "Bruselas prepara el fin de las jaulas de maternidad en el porcino: así afecta a España",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Consejo Europeo del 21 y 22 de enero de 2027 no cierra el Marco Financiero Plurianual 2028-2034 y la negociación se prolonga, con España entrando sin posición común de traspaso cerrada.",
+        "term": "probable",
+        "assumption": "Antonio Costa mantiene la fecha del 21 de enero y el acuerdo exige unanimidad de los 27 sin fecha límite de aprobación.",
+        "answer": {
+          "state": "respondida",
+          "text": "En el Consejo Europeo del 21 y 22 de enero se debate el Marco Financiero 2028-2034, con unanimidad de los 27 y sin fecha límite; Bruselas prepara el fin de las jaulas de maternidad porcino. España: Feijóo gobierna tras las generales del 29 de noviembre."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "20minutos",
+          "stance": "reproduce",
+          "quote": "El PP considera que el Gobierno en funciones de Pedro Sánchez está ocultando información clave ante la negociación del presupuesto europeo 2028-2034 que los 27 deberán debatir en el Consejo Europeo extraordinario que se celebra en Bruselas los próximo 21 y 22 de enero, el primero al que acudirá Alberto Núñez Feijóo"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Nacional.cat",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "The Objective",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Infobae",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "laSexta",
+          "stance": "contradice",
+          "quote": "Feijóo que podría no ir al Consejo Europeo mientras Vox no tiene prisa en cerrar un acuerdo"
+        },
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "confirma",
+          "quote": "El 21 de enero se celebrará el Consejo Europeo en el que los jefes de gobierno de los países comunitarios debatirán y, en su caso, aprobarán el nuevo marco presupuestario de la UE para los próximos siete años. […] Pero Vox no tiene prisa."
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo",
+          "stance": "matiza",
+          "quote": "Feijóo y Abascal han ido alargando los plazos. El límite para su negociación, que en un principio se fijaba para antes de la fecha de constitución de las Cortes -el pasado día 23-, se ha prolongado con la vista puesta en el final de año"
+        },
+        {
+          "fact": 3,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Alberto Núñez Feijóo quiere acelerar para llegar cuanto antes a La Moncloa. Santiago Abascal, consciente de que el tiempo juega a su favor, prefiere levantar el pie del acelerador."
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 2 afirma que Feijóo \"acude\" al Consejo Europeo como hecho cumplido, cuando la fuente solo lo presenta como previsto y laSexta dice que podría no asistir; el resumen fija el Consejo \"el 21\" cuando la fuente dice 21 y 22 de enero.",
+        "verdict": "mantener",
+        "alternative": "La denuncia del PP puede ser presión política interna sobre el traspaso, y el acuerdo de los 27 puede cerrarse en enero con España adaptándose sobre la marcha aunque llegue sin posición preparada.",
+        "missing": "Falta la versión del Gobierno en funciones/Moncloa sobre la colaboración en el traspaso y la de La Moncloa o la Comisión sobre los plazos reales de cierre del MFP."
+      },
+      "story": {
+        "title": "Costa fija el 21 de enero el Consejo Europeo; Feijóo acudirá como nuevo jefe",
+        "paragraphs": [
+          [
+            {
+              "text": "Europa Press informa de que el PP acusa a Sánchez de ocultar información sobre el presupuesto europeo 2028-2034.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+                  "text": "El PP acusa a Sánchez de ocultar información ante la negociación del presupuesto europeo"
+                },
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+                  "text": "negociación del presupuesto europeo 2028-2034 que los 27 deberán debatir"
+                }
+              ]
+            },
+            {
+              "text": "Antonio Costa, presidente del Consejo Europeo, ha fijado la cita para el 21 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+                  "text": "el presidente del Consejo Europeo, Antonio Costa, ha fijado para el 21 de enero"
+                }
+              ]
+            },
+            {
+              "text": "Según la misma fuente, esa cita será la primera a la que acudirá Feijóo como nuevo jefe del Ejecutivo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+                  "text": "el primero al que acudirá Alberto Núñez Feijóo como nuevo jefe del Ejecutivo"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que el Consejo Europeo de enero no cierre el Marco Financiero Plurianual 2028-2034, antes del 30 de junio de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Costa mantiene la fecha del 21 de enero y que el acuerdo exige unanimidad de los 27 sin fecha límite de aprobación.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Según Europa Press, el PP teme que España vea reducidas partidas de la PAC o de los fondos de cohesión.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-pp-acusa-sanchez-ocultar-informacion-negociacion-presupuesto-europeo-nos-jugamos-mucho-dinero-20261227114457.html",
+                  "text": "El PP teme que en esa negociación España pueda ver reducidas determinadas partidas sobre Política Agraria Común (PAC) o fondos de cohesión"
+                }
+              ]
+            },
+            {
+              "text": "Esa negociación fija durante siete años el reparto de fondos como la PAC y la cohesión, y el traspaso de poderes determina si el nuevo Gobierno llega con posición propia.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "LaSexta informa de que el calendario aprieta a Feijóo y que Vox no tiene prisa en cerrar un acuerdo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPR3QwNjR2T055aUtmUVBhX0FNWlZYSzNoUFh6SjJrd1JmNDBiZ0YtVnZ0XzBsWkJadVZIUVNTOEdzN3U2WmhEME15Q19GQXc1d05UVnZVYzJKNjZBcWpCSGxuQkJDMTlHMjlsRW5iVG1GdTl3LWNoSmUydWlERWtYSWNfdVlCNW1UYWlSNDZuS2VqMFdjaXZKcGRoblJJLWRlb3NBQnB1UEEtVXJ6Ym1BZ1lwMWZEWXdsM1FuTDhRdVlXZlVSQkRXbkF6aWJDYkpjMDNtZFdtYkpIbnQzbmJPU1ZkODNmVEFHNUtma29jQ2ZMT3Y3MVN4ZTJpSEI1QW5zYnfSAYICQVVfeXFMTmozNEZSUl9GblIwWHVoRDRSOE1MS0tsRnB3V0x2NDZUc21YeVdTRDcwSlV5eFZjMEtYM0VtNzE3YnVDMXA4bExzTHU5SmJQMm5lYlNwa193UGRTNU5NS0h0MHpWb1hOd2swd0t3OFQ2ODlLWnBPM3J5ZzZOWGY3Um92NWhOVzE5dlZpLUVPVGxaX0VfRVZ2Q1FlQWxOYXNnNUYxZ3N0NlRRWnBSblVuNktSOE9vbGhlVjdyc09iak9aaEcwVUxiWl9YT2JSSUdDdmJqSjNwZ2FFVGRFMnRLaTF0aHNaZXVYWFFaUmxZVmpDczYzU25ic21QQVJrSVFWdWNn?oc=5",
+                  "text": "El calendario aprieta a un Feijóo que podría no ir al Consejo Europeo mientras Vox no tiene prisa en cerrar un acuerdo"
+                }
+              ]
+            },
+            {
+              "text": "Las Provincias informa de que Feijóo buscaba cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                }
+              ]
+            },
+            {
+              "text": "El Mundo informa de que el peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jMDBUZmdVMFc1d2FQNGdwZ21ReEJTMUJxTkp6Vi1IOE5LZ3NpWndzcU1WZ2tkQnZjNmo1V2ZCUU1rQjdyLXpRaGN0ME5GbXBfR0p2aVNoSUdkQkloa2taTk9oNDhCUXg0Um5kRk40NE51aUkxUGRUYVJQR0jSAXxBVV95cUxOU05oSThzMHpaSEN4ZGpuVEJVMXdKNUEweWdiUTdoUk5xMmFiR1dkc0FCRWJQdGEtMXdPZV9kMWRjdkpkeEt3UXFkOTk4TEwyYWlHMEFiNUQtTjFVQUtrQlZhcFNhdHBQNnhKNDEzMDBrWkdlZDFDa3NkNzYx?oc=5",
+                  "text": "El peligro de perder miles de millones en la negociación europea tensa el traspaso de poderes entre Carlos Cuerpo y Alberto Nadal"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La base es escasa: siete fuentes sin documento oficial, y laSexta cuestiona que Feijóo acuda al Consejo Europeo.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Una medida normativa de bienestar animal sin documento oficial ni fuente experta, según la nota de escasa base. — Demócrata informa de que Bruselas prepara el fin de las jaulas de maternidad en el porcino, medida que afecta a España."
+        ]
+      },
+      "durations": {
+        "analyse": 275.2,
+        "bodies": 0.8,
+        "contrast": 10.6,
+        "gather": 0.2,
+        "narrate": 46.4,
+        "redteam": 114.4,
+        "triage": 2.8
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 216,
+      "picked": [
+        {
+          "title": "La Comunidad de Madrid destina 24 millones de euros para la atención de casi 1.000 personas mayores dependientes en residencias municipales",
+          "outlet": "Comunidad de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNF9hTXlmVkdjSHlTN1hlSjRiQXBJTXl0MVZjUXduZjRpSXVFTHJ5X09GR1pDV2hXNlVHTXQ2Y0NRX1UtdkVCcGxULXBiWXVKN09PWlBQT043NFotUXM0TGVXY1BHaHJ5MTdTZ2V2VlVyRkJ1WTEwaVlfa1VMVldselVQMzc2YnZ4cExPTnhKVjZ3WEVaTTJxX3ppc2pSV05tWGprOWd5T3lFS3NJZGZFbWtyZ3FiOENoR3FHMUx6U1JaZWpldjlYdXB4UnhNb3JvdWFXeWd1SG9ud2phZlhUUGlJNUN1NkM5bDNTcmZZc2puNmZQdWRF?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdE9WT1dMbGNmVkpNN2NkaXFGUThzMl9jcU9HNHN6YTdGdmxBSlJQNUxTNUdBMUZZeE8yalVFQ3JyLXRoTUJNUEdIN2gyUVNxbGVTaENvdFdaXzJhT0JJcDNPVE9ZX0EyS3Etajkxb0E0MjBzdXFOZ3NzdGVYbUQ2cktlN0F0TFdIZkhHT1I0UlYyRW5qM1JlX0NwMVpsMVRDdnU0TEtWVnI5Yk02RVpkRdIBtgFBVV95cUxQNDBjUjNSeW1kdDBIaUdYS2k0NXp2cDBSMEczLTNLUFlYcl9ibDlBLUNnLW5tLTk2QktybkQtTE01YzROSWo5WWd3WGcydHlzdXhvV3J2VkoyelgzZ2NHQjVwXzMtSXc5REhnMi0wYTdIT2xxYTRKbDNsWlAtczJpSkE5YnlxZ3psZTJ4OWx4clhZaFFmUW9SSGVjME9mdmRJWl9QZ0ZScElEbm1VYVg1cXBrY2l5Zw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid destina 9,6 millones a reducir la siniestralidad laboral",
+          "outlet": "Madrid Actual",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFczQ3RlSVZ5ZGgxQUFpQzdlelpnMEs0ZDVxcVJiTlRqcFhTNm4xS2JNN1E3aE5uMENzNmJjbFFMODVDdWwtbzdRUkVMSUp4Q3lxWHZRM096Z3ZNbVByZ21nanZxc0FwbllEbm5NODlNczlwTWo1NnVxbi13S0l1MnBMcTUweXZ3cEVoZjFWdE9pM213aHV4bTJFUXJKc0hwcElRZnBKdzhwZjAxdHd1dl9yNmRtekRNWERoZ3E5QkZFeGVpd0s0VGJRbzdMOTk1cjhqTEtBQUluUQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Almeida pisa el acelerador en las grandes obras que cambiarán Madrid",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNem1zc1c5eWVmelhsSVR2d2VJN19md09NM1Nrbk5mRW5WNG1MVU9EUkI2cGRfYUwwdUd2NUdaeFFMM3JCSDViMllFbm1uamgySlBJZEpsMk9PVUIxV1N1Wkt0anNpaDRrdUM4SkpUdm1KYmF1cnhZS2VNMElTMzVrV25za3VCdFFWMUlSbFltb184dnd0UUgtdDBtNnJBRVRpYUlMM20xY3U2bDZzZXB0V1N4ejVvbGRkZG9QQ1Zub25iYk5v0gHYAUFVX3lxTE9VM2pRMGY0NV9SMmY1QVZYSDJ4cFRJWER1bXRubVg0cE8tZVlkeDNjWGU3bXZ0eHRqNWNHQkVIRlNBdlJodU9uSk5zMGVzaFl0RDFBekN0dkVpTm1Pb1lzeWhFMk1VQVlkQkx3RlJqdVR2T3NRUnZ4UmlyZ1daam5RX1lfV0JqeDlGWXA3LVJHdEFjNTRVMDlwUnlBMGxOWXM4OG1HNFhVMDdwUGdzTFNXUVhnWWZPMDFmS18zNFU5UG1XQVljTS1CMVFkR2FHZDh0RldMME13eA?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "La Comunidad de Madrid destina 24 millones a residencias de mayores dependientes",
+        "bluf": "La Comunidad de Madrid anuncia 24 millones para casi 1.000 personas mayores dependientes en residencias municipales y 9,6 millones contra la siniestralidad laboral. Un informe de su Gobierno indica que Madrid invierte menos por alumno.",
+        "facts": [
+          {
+            "text": "La Comunidad de Madrid destina 24 millones de euros a la atención de casi 1.000 personas mayores dependientes en residencias municipales, según informa la propia Comunidad el 27 de diciembre de 2026. La fuente no detalla el reparto por residencia ni el plazo.",
+            "quote": "La Comunidad de Madrid destina 24 millones de euros para la atención de casi 1.000 personas mayores dependientes en residencias municipales",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Un informe del Gobierno de la Comunidad de Madrid, presidida por Isabel Díaz Ayuso, reconoce que Madrid es la comunidad que menos invierte por alumno, según elDiario.es, 27 de diciembre de 2026. La fuente no da la cifra de gasto por alumno ni el periodo del informe.",
+            "quote": "Un informe del Gobierno de Ayuso reconoce que Madrid es la comunidad que menos invierte por alumno",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Madrid destina 9,6 millones de euros a reducir la siniestralidad laboral, según Madrid Actual, 27 de diciembre de 2026. La fuente no indica el órgano que financia ni el reparto del importe.",
+            "quote": "Madrid destina 9,6 millones a reducir la siniestralidad laboral",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Alberto Almeida, alcalde de Madrid, acelera las obras urbanísticas en la ciudad, según La Razón, 27 de diciembre de 2026. La fuente no da el listado de obras, su importe ni su fecha de entrega.",
+            "quote": "Almeida pisa el acelerador en las grandes obras que cambiarán Madrid",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Gobierno madrileño encadena sus anuncios de los próximos meses en gasto social y de dependencia y no publica cifras de inversión educativa antes del 30 de abril de 2027.",
+        "term": "probable",
+        "assumption": "El dato sobre inversión por alumno procede del propio Gobierno madrileño y no se rectifica ni se debate en la Asamblea de Madrid antes de esa fecha."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Madrid Actual",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Comunidad de Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Periódico de España",
+          "stance": "confirma",
+          "quote": "Madrid destina 9,6 millones de euros a mejorar la seguridad en el trabajo: visitas a empresas, formación e investigación de accidentes"
+        }
+      ],
+      "redteam": {
+        "unsupported": "(b) falla: la base solo aporta un anuncio de gasto social (hecho 1) y un informe sobre inversión por alumno (hecho 2); de ahí no se sigue ni un encadenamiento de anuncios sucesivos ni que el Gobierno deje de publicar cifras educativas.",
+        "verdict": "retirar",
+        "alternative": "El anuncio de los 24 millones responde a un calendario normal de ayudas a residencias y el informe sobre inversión por alumno puede proceder de datos ya públicos o de transparencia, sin que implique que el Gobierno ocultará cifras educativas.",
+        "missing": "Faltan datos históricos de publicación (o falta de publicación) de cifras de gasto educativo del Gobierno madrileño y un segundo anuncio social que sostenga el encadenamiento."
+      },
+      "story": {
+        "title": "Madrid destina 9,6 millones a reducir la siniestralidad laboral y 24 millones a dependientes",
+        "paragraphs": [
+          [
+            {
+              "text": "Madrid Actual informa de que Madrid destina 9,6 millones de euros a reducir la siniestralidad laboral.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Madrid Actual",
+                  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZFczQ3RlSVZ5ZGgxQUFpQzdlelpnMEs0ZDVxcVJiTlRqcFhTNm4xS2JNN1E3aE5uMENzNmJjbFFMODVDdWwtbzdRUkVMSUp4Q3lxWHZRM096Z3ZNbVByZ21nanZxc0FwbllEbm5NODlNczlwTWo1NnVxbi13S0l1MnBMcTUweXZ3cEVoZjFWdE9pM213aHV4bTJFUXJKc0hwcElRZnBKdzhwZjAxdHd1dl9yNmRtekRNWERoZ3E5QkZFeGVpd0s0VGJRbzdMOTk1cjhqTEtBQUluUQ?oc=5",
+                  "text": "Madrid destina 9,6 millones a reducir la siniestralidad laboral."
+                }
+              ]
+            },
+            {
+              "text": "La Comunidad de Madrid informa de que destina 24 millones de euros a la atención de casi 1.000 personas mayores dependientes en residencias municipales.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Comunidad de Madrid",
+                  "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNF9hTXlmVkdjSHlTN1hlSjRiQXBJTXl0MVZjUXduZjRpSXVFTHJ5X09GR1pDV2hXNlVHTXQ2Y0NRX1UtdkVCcGxULXBiWXVKN09PWlBQT043NFotUXM0TGVXY1BHaHJ5MTdTZ2V2VlVyRkJ1WTEwaVlfa1VMVldselVQMzc2YnZ4cExPTnhKVjZ3WEVaTTJxX3ppc2pSV05tWGprOWd5T3lFS3NJZGZFbWtyZ3FiOENoR3FHMUx6U1JaZWpldjlYdXB4UnhNb3JvdWFXeWd1SG9ud2phZlhUUGlJNUN1NkM5bDNTcmZZc2puNmZQdWRF?oc=5",
+                  "text": "La Comunidad de Madrid destina 24 millones de euros para la atención de casi 1.000 personas mayores dependientes en residencias municipales."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Ayuntamiento no aporta aún ninguna decisión con cifras, y las fuentes no incluyen documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: la cita dice 'reconoce' y la frase dice 'sostiene'; el informe no se presenta como admisión — Según elDiario.es, un informe del Gobierno de Ayuso sostiene que Madrid es la comunidad que menos invierte por alumno.",
+          "no responde a la pregunta — La Razón informa de que Almeida pisa el acelerador en las grandes obras que cambiarán Madrid."
+        ]
+      },
+      "durations": {
+        "analyse": 120.2,
+        "bodies": 0.8,
+        "contrast": 5.8,
+        "gather": 0.1,
+        "narrate": 28.1,
+        "redteam": 38.2,
+        "triage": 2.8
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 216,
+      "picked": [
+        {
+          "title": "75 días de huelga educativa en Madrid sin descanso ni en Navidad: los profesores mantienen el pulso ante el silencio de Ayuso",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMWxNeS1QZXhNZDl1X29FVkh1aXFWTmp3ZC1hcGREc0JTZnlUS1pKOG1TWUpZY2poYnRJdl9TbnNSVlJnVjYzaHlYRHFsWjhFMk1TOWRJVExUNHdpczhKT3J2eU55VFM0T1lkekZqemkxc2VDV1R6cDFqSXhZMmdfb0ExTUQ3RXo4M19TRDF0WS1wVmsyU1ZBOGtKTVR6Ql9hZkN5YzhMTFlOTm9kVWlrZ0h3ZnJraVFSaVIyMk9RTUdtXzRFNGQ1WGNOdU1EMHpma0JsUndYZUJRQ0NSejREZTdRVG14RlFJdzdjUWtUV1JLNjRhQm1uakJ1ZERyeHfSAf8BQVVfeXFMUDEwRTBqejh0RGgtNExKNzJmUFRmMmEtSTI2YllNbnRVOFYzSDhNT0NnRzlCZ1UzeDdlREFRSHpkTDJFTk5vNkVSb3JobkkyXzR5UXNjdXJCdlVSSWhVU2RyWktIR09RUEhsRDdLX2UwSURmQUk3OW5DMmR4QS1peV9BRU41aUtkX0dxTHNtT010YUkxZm1SeDVPOTdzbE9faUtxaVE5a3BuWUVvajlvYmpjS0h2bDU2TnRwY1lhR2dqaVhzQk1yUEp0eGJFVHNkNFRCN1c1c0NhbEFEVy15eURKMDZ6TFNYOVdkQmh5MlNTV3hoWVd0b1ZETG1Cdi1V?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "LaSexta informa de 75 días de huelga educativa en Madrid",
+        "bluf": "LaSexta informa de 75 días de huelga educativa en Madrid, sin descanso navideño, y del silencio de la presidenta de la Comunidad frente al conflicto. No hay encuestas ni cifras de participación en la fuente.",
+        "facts": [
+          {
+            "text": "LaSexta informa, el 27 de diciembre de 2026, de 75 días de huelga en los centros educativos de Madrid, sin descanso en Navidad, con los profesores manteniendo el pulso ante el silencio de Isabel Díaz Ayuso, presidenta de la Comunidad de Madrid. La fuente no da cifras de participación ni encuestas.",
+            "quote": "75 días de huelga educativa en Madrid sin descanso ni en Navidad: los profesores mantienen el pulso ante el silencio de Ayuso",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La huelga educativa sigue convocada en los centros de Madrid durante enero de 2027 y la Comunidad de Madrid no cierra un acuerdo público con los sindicatos convocantes.",
+        "term": "probable",
+        "assumption": "La convocatoria que laSexta da por activa el 27 de diciembre de 2026 continúa y no hay mediación cerrada."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "El titular puede referirse a días de curso afectados o acumulados y no a una huelga en curso indefinida, y el 'silencio' de Ayuso podría ser un encuadre editorial de laSexta mientras se negocia un acuerdo que se haría público solo al cerrarse.",
+        "missing": "Falta la convocatoria oficial de los sindicatos, la versión de la Consejería de Educación y al menos una segunda fuente que corrobore el pulso docente y el 'no acuerdo'."
+      },
+      "story": {
+        "title": "LaSexta informa de 75 días de huelga educativa en Madrid sin descanso en Navidad",
+        "paragraphs": [
+          [
+            {
+              "text": "LaSexta informa de 75 días de huelga educativa en Madrid, sin descanso ni en Navidad.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMWxNeS1QZXhNZDl1X29FVkh1aXFWTmp3ZC1hcGREc0JTZnlUS1pKOG1TWUpZY2poYnRJdl9TbnNSVlJnVjYzaHlYRHFsWjhFMk1TOWRJVExUNHdpczhKT3J2eU55VFM0T1lkekZqemkxc2VDV1R6cDFqSXhZMmdfb0ExTUQ3RXo4M19TRDF0WS1wVmsyU1ZBOGtKTVR6Ql9hZkN5YzhMTFlOTm9kVWlrZ0h3ZnJraVFSaVIyMk9RTUdtXzRFNGQ1WGNOdU1EMHpma0JsUndYZUJRQ0NSejREZTdRVG14RlFJdzdjUWtUV1JLNjRhQm1uakJ1ZERyeHfSAf8BQVVfeXFMUDEwRTBqejh0RGgtNExKNzJmUFRmMmEtSTI2YllNbnRVOFYzSDhNT0NnRzlCZ1UzeDdlREFRSHpkTDJFTk5vNkVSb3JobkkyXzR5UXNjdXJCdlVSSWhVU2RyWktIR09RUEhsRDdLX2UwSURmQUk3OW5DMmR4QS1peV9BRU41aUtkX0dxTHNtT010YUkxZm1SeDVPOTdzbE9faUtxaVE5a3BuWUVvajlvYmpjS0h2bDU2TnRwY1lhR2dqaVhzQk1yUEp0eGJFVHNkNFRCN1c1c0NhbEFEVy15eURKMDZ6TFNYOVdkQmh5MlNTV3hoWVd0b1ZETG1Cdi1V?oc=5",
+                  "text": "75 días de huelga educativa en Madrid sin descanso ni en Navidad"
+                }
+              ]
+            },
+            {
+              "text": "Los profesores mantienen el pulso ante el silencio de Ayuso, recoge laSexta.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "laSexta",
+                  "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMWxNeS1QZXhNZDl1X29FVkh1aXFWTmp3ZC1hcGREc0JTZnlUS1pKOG1TWUpZY2poYnRJdl9TbnNSVlJnVjYzaHlYRHFsWjhFMk1TOWRJVExUNHdpczhKT3J2eU55VFM0T1lkekZqemkxc2VDV1R6cDFqSXhZMmdfb0ExTUQ3RXo4M19TRDF0WS1wVmsyU1ZBOGtKTVR6Ql9hZkN5YzhMTFlOTm9kVWlrZ0h3ZnJraVFSaVIyMk9RTUdtXzRFNGQ1WGNOdU1EMHpma0JsUndYZUJRQ0NSejREZTdRVG14RlFJdzdjUWtUV1JLNjRhQm1uakJ1ZERyeHfSAf8BQVVfeXFMUDEwRTBqejh0RGgtNExKNzJmUFRmMmEtSTI2YllNbnRVOFYzSDhNT0NnRzlCZ1UzeDdlREFRSHpkTDJFTk5vNkVSb3JobkkyXzR5UXNjdXJCdlVSSWhVU2RyWktIR09RUEhsRDdLX2UwSURmQUk3OW5DMmR4QS1peV9BRU41aUtkX0dxTHNtT010YUkxZm1SeDVPOTdzbE9faUtxaVE5a3BuWUVvajlvYmpjS0h2bDU2TnRwY1lhR2dqaVhzQk1yUEp0eGJFVHNkNFRCN1c1c0NhbEFEVy15eURKMDZ6TFNYOVdkQmh5MlNTV3hoWVd0b1ZETG1Cdi1V?oc=5",
+                  "text": "los profesores mantienen el pulso ante el silencio de Ayuso"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Un conflicto abierto afecta a la Consejería de Educación y sirve de termómetro de movilización, aunque la base es una sola fuente sin cifras de participación.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 35.7,
+        "bodies": 0.4,
+        "contrast": 4.5,
+        "gather": 0.1,
+        "narrate": 16.5,
+        "redteam": 44.3,
+        "triage": 4.7
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T3",
+      "pool": 13,
+      "picked": [
+        {
+          "title": "b13735",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+          "letter": "A"
+        },
+        {
+          "title": "b13733",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+          "letter": "A"
+        },
+        {
+          "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+          "outlet": "Phoronix",
+          "url": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Llama.cpp mide 105 µs por posición en el muestreo top-k de los logits",
+        "bluf": "El release b13735 de llama.cpp toma los candidatos top-k de los logits y mide 105 µs por posición en gemma-3-270m, frente a 486 µs y a 283 µs sin la vía rápida. El b13733 añade activaciones BF16 opt-in para qwen35, qwen35moe y qwen4exp, con la cabeza MTP en F32.",
+        "facts": [
+          {
+            "text": "Llama.cpp, en el release b13733 del 27 de diciembre de 2026, añade activaciones BF16 opt-in (--act-type bf16) para qwen35, qwen35moe y qwen4exp, con la red delta gateada y las puertas en F32, y la cabeza MTP de qwen35 en F32 con d2t. La fuente no informa de cifras medidas.",
+            "quote": "llama : opt-in BF16 activations ( --act-type bf16 ) ( #33975 ) […] llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 […] llama : qwen35 MTP head in F32 with d2t, BF16 + F32 expert sum in qwen35moe",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El siguiente release de llama.cpp publica una medición por posición para las activaciones BF16 en qwen35moe, del mismo tipo que la del muestreo top-k.",
+        "term": "probable",
+        "assumption": "Llama.cpp acompaña cada optimización nueva de una medida de latencia en las notas del release, como hizo con la vía rápida top-k."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "Título y resumen atribuyen a b13735 una medición de 105 µs por posición en gemma-3-270m frente a 486 y 283 µs; la única fuente aportada (notas de b13733) no menciona b13735 ni contiene ninguna cifra medida.",
+        "unsupported": "Falla (b): la base (hecho 1) es la lista de commits de b13733, sin cifras y sin ninguna referencia a mediciones por posición ni a la vía rápida top-k de la que se saca la comparación.",
+        "verdict": "retirar",
+        "alternative": "Las notas de llama.cpp son listas de commits sin métricas: el próximo release puede no publicar cifra alguna y los benchmarks de activaciones BF16 llegar después en un PR o issue aparte.",
+        "missing": "Falta el texto del release b13735 y la fuente de las cifras 105/486/283 µs, y algún precedente de mediciones por posición en las notas de release."
+      },
+      "story": {
+        "title": "Llama.cpp b13733 añade activaciones BF16 opt-in y cabeza MTP de qwen35 en F32",
+        "paragraphs": [
+          [
+            {
+              "text": "Llama.cpp, en el release b13733, añade activaciones BF16 opt-in y la cabeza MTP de qwen35 en F32.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+                  "text": "b13733. llama : opt-in BF16 activations ( --act-type bf16 ) ( #33975 )"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+                  "text": "llama : qwen35 MTP head in F32 with d2t, BF16 + F32 expert sum in qwen35moe"
+                }
+              ]
+            },
+            {
+              "text": "Las activaciones BF16 cubren qwen35, qwen35moe y qwen4exp, con la red delta gateada en F32.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+                  "text": "llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+                  "text": "llama : BF16 activations for qwen4exp, with the gated delta net, the QSA selection and PLE in F32"
+                }
+              ]
+            },
+            {
+              "text": "Ninguna de estas optimizaciones nuevas tiene cifra medida de latencia o rendimiento en las fuentes.",
+              "kind": "nota"
+            }
+          ],
+          [
+            {
+              "text": "Para un Strix Halo de 128 GB, las activaciones BF16 y la cabeza MTP llegan como bandera, sin dato medido con el que elegir.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 121.3,
+        "bodies": 1.1,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 19.9,
+        "redteam": 25.4,
+        "triage": 1.5
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 32,
+      "picked": [],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 77.9,
+        "triage": 1.3
+      }
+    }
+  ]
+}

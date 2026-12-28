@@ -1,9 +1,9 @@
 {
   "domain": "diariodesanse.com",
   "status": "revisar",
-  "vettedAt": "2026-12-22",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como periódico digital local de San Sebastián de los Reyes (E2), pero no hay prueba externa que lo respalde: no consta en Wikipedia ni en Wikidata, y los verificadores no tienen resultados sobre él (E4). El aviso legal (E3) es genérico y menciona jurisdicción en Aranda de Duero (Burgos), lo cual genera dudas sobre la identidad real del propietario. No se identifica propietario ni empresa editora con ninguna prueba externa. Sin verificación independiente ni prueba externa que confirme su existencia como medio legítimo, no puedo aprobarlo.",
+  "reasoning": "El medio se presenta como periódico digital local de San Sebastián de los Reyes (E2), pero el aviso legal (E3) menciona una jurisdicción en Aranda de Duero (Burgos), lo que genera dudas sobre la coherencia editorial. No se ha encontrado información externa (Wikipedia, Wikidata) que confirme su identidad ni propietario. Los verificadores no tienen resultados al respecto (E4), pero la ausencia de hallazgos no avala su fiabilidad. El dominio es relativamente reciente (2019, E1). Sin prueba externa que respalde su condición de medio establecido y con incoherencias en el aviso legal, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.diariodesanse.com/aviso-legal/",
       "own": true,
-      "text": "Facebook Instagram Linkedin Telegram TikTok X WhatsApp Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Search lunes, diciembre 21, 2026 Facebook Instagram Linkedin Telegram TikTok X WhatsApp Sign in Welcome! Log into your account your username your password Forgot your password? Get help Política de privacidad Password recovery Recover your password your email A password will be e-mailed to you. diariodesanse.com PUBLICIDAD Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Home Aviso legal Aviso legal En resumen todo nuestro sit…"
+      "text": "Facebook Instagram Linkedin Telegram TikTok X WhatsApp Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Search domingo, diciembre 27, 2026 Facebook Instagram Linkedin Telegram TikTok X WhatsApp Sign in Welcome! Log into your account your username your password Forgot your password? Get help Política de privacidad Password recovery Recover your password your email A password will be e-mailed to you. diariodesanse.com PUBLICIDAD Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Home Aviso legal Aviso legal En resumen todo nuestro s…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La Comunidad de Madrid tumba 11 propuestas de Más Madrid para Sanse en los presupuestos de 2027"
+      "text": "La vivienda solo protagonizó 2 de las 64 mociones debatidas en el Pleno de Sanse en 2026"
     }
   ],
   "failures": []

@@ -1,0 +1,16 @@
+domain: sinembargo.mx
+name: 'SinEmbargo'
+status: aprobado
+kind: digital
+country: MX
+language: es
+orientation: cen-izq
+admiralty: B
+reasons:
+  - 'Wikidata describe SinEmbargo como medio de comunicación digital mexicano con web oficial en este dominio.'
+  - 'No hay evidencias de vetación por verificadores externos.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q137860664' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22sinembargo.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

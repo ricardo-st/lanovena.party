@@ -1,20 +1,21 @@
 domain: digg.com
 name: 'Digg'
-status: revisar
+status: vetado
 kind: agregador
 country: US
 language: en
-owner: 'Betaworks'
+owner: 'Basic Intelligence / Digg Inc.'
 orientation: n/a
-admiralty: C
+admiralty: D
 reasons:
-  - 'Wikipedia y Wikidata lo describen como agregador/social news website, no como medio periodístico.'
-  - 'El contenido visible es agregado de fuentes externas sin redacción propia identificable.'
+  - 'Digg es un agregador de noticias impulsado por IA, no un medio con redacción editorial propia.'
+  - 'No se identifica una redacción periodística; el contenido se genera siguiendo tendencias en redes sociales.'
 evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/digg.com' }
   - { label: 'Página principal', url: 'https://digg.com/' }
-  - { label: 'Aviso legal / quiénes somos', url: 'https://digg.com/ai/otqbmwjb' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://digg.com/about' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Digg' }
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q270478' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22digg.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-13
+vettedAt: 2026-12-28
 vettedBy: modelo

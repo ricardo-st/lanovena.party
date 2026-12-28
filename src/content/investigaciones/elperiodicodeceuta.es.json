@@ -1,0 +1,39 @@
+{
+  "domain": "elperiodicodeceuta.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio elperiodicodeceuta.es presenta una web de noticias local sobre Ceuta con secciones editoriales definidas (política, sucesos, deportes, etc.) según E1 y E2. Sin embargo, no se dispone de prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores lo respaldan (E3 sin resultados). El aviso legal en E2 está truncado y no identifica propietario ni equipo redactor. RDAP tampoco disponible. Sin al menos una prueba externa que confirme la identidad y seriedad del medio, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elperiodicodeceuta.es/",
+      "own": true,
+      "text": "título: El Periódico de Ceuta | Noticias de Ceuta hoy y última hora; og:site_name: El Periódico de Ceuta; descripción: Noticias de Ceuta hoy: última hora, política, sucesos, AD Ceuta y frontera. Farmacias de guardia, ferry, luz y el tiempo, al momento."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elperiodicodeceuta.es/aviso-legal/",
+      "own": true,
+      "text": "Cartelera Sorteo Cruz Roja Horóscopo de hoy Helicóptero Ferrys Lotería de Navidad Loterías Boletín lunes, 28 diciembre de 2026 10 °c Ceuta 14 ° Mar 13 ° Mié Sin resultados Ver todos los resultados Última Hora Ceuta Agenda Cultural Política Nacional Economía Internacional Marruecos Sucesos Ciencia Sociedad Sociedad Sanidad Educación Tecnología Cultura Televisión La Promesa Sueños de Libertad Valle Salvaje Deportes AD Ceuta Loterías Lotería de Navidad Lotería Nacional La Primitiva Euromillones Bonoloto Servicios El Tiempo Horóscopo Farmacias Cartelera Ferry Vuelos BOCCE Declaración de la Renta Esquelas Festivos Gasolineras Precio de la luz Autobuses Santoral Religiones Más Opinión Encuestas Semana Santa Ramadán Última Hora Ceuta Agenda Cultural Política Nacional Economía Internacional Marrue…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodicodeceuta.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Huelga de repartidores: nuevo paro en enero"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

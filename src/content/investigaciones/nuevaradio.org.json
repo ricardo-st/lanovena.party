@@ -1,9 +1,9 @@
 {
   "domain": "nuevaradio.org",
-  "status": "revisar",
-  "vettedAt": "2026-12-11",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El registro RDAP (E1) es de 2000 pero no aporta información sobre el medio. La página principal (E2) describe un portal genérico de contenidos ('noticias, cultura, salud, cocina y más') sin identificar redacción ni propietario concreto. El aviso legal (E3) da una dirección en Villargordo del Cabriel (pueblo de 300 habitantes en Valencia) con un número de teléfono móvil, lo cual sugiere una operación muy pequeña o personal. Los titulares (E5) parecen análisis políticos originales, no simples agregaciones. No hay verificaciones externas (E4) y tampoco pruebas externas como Wikipedia o Wikidata que avalen la fiabilidad del medio. Sin propietario identificado, sin redacción verificable y con indicios de ser un blog/agregador de bajo coste editorial, las dudas son suficientes para no aprobarlo.",
+  "reasoning": "La página principal está hackeada (E2: 'Hacked by Simsimi'), lo que indica un sitio abandonado o comprometido. El aviso legal (E3) no identifica propietario ni redacción, solo una dirección en un pueblo de Valencia y un teléfono móvil. No hay pruebas externas de fiabilidad (ni Wikipedia, ni verificadores con resultados positivos, E4). Los titulares (E5) parecen de contenido agregado genérico. Sin redacción identificable, sin propietario claro y con la web comprometida, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -17,7 +17,7 @@
       "label": "Página principal",
       "url": "https://www.nuevaradio.org/",
       "own": true,
-      "text": "título: Nuevaradio - Últimas Noticias y Tendencias de Hoy; og:site_name: Nuevaradio; descripción: Noticias, cultura, salud, cocina y más: todo lo que necesitas saber hoy, en un solo portal actualizado al instante."
+      "text": "título: Hacked by Simsimi; og:site_name: Nuevaradio; descripción: Hacked by CoupDeGrace"
     },
     {
       "id": "E3",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La mayoría de afiliados de Vox, un 92%, respaldan la incorporación de Abascal al Gobierno con Feijóo | Moncloa rechaza las demandas \"ilegales\" del PP y confirma que el traspaso de poderes será posterior a la investidura."
+      "text": "Anticorrupción critica al juez Calama por archivar dos piezas secretas de Plus Ultra y cuestiona su competencia para investigar a Zapatero"
     }
   ],
   "failures": []

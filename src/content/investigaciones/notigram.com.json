@@ -1,0 +1,46 @@
+{
+  "domain": "notigram.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E3 (Wikipedia) describe XHFGL-TDT como una estación de televisión social en Durango, México, propiedad de la Fundación Garza Limón, AC, asociada con Grupo Garza Limón, y que lleva el nombre «Notigram Tv». Sin embargo, no hay certeza absoluta de que notigram.com sea el dominio oficial de esa estación; la página principal (E2) solo ofrece un eslogan genérico sin vinculación explícita con la fundación ni con el canal 15 de Durango. No se encontró aviso legal (falta de transparencia sobre propietario y redacción). La ausencia de resultados en verificadores (E4) no aporta confianza adicional. Dado que no se puede confirmar externamente la relación entre el dominio y la estación de Wikipedia, y que falta información editorial verificable, el veredicto es «revisar».",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/notigram.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-01-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://notigram.com/",
+      "own": true,
+      "text": "título: Notigram | Te explicamos el mundo, te explicamos las noticias.; og:site_name: Notigram; descripción: Notigram | Te explicamos el mundo, te explicamos las noticias."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/XHFGL-TDT",
+      "own": false,
+      "text": "XHFGL-TDT. Estación de televisión en Durango, México. XHFGL-TDT es una estación de televisión en el canal 15 virtual en Victoria de Durango, Durango, México. Es una estación social propiedad y operada por la Fundación Garza Limón, AC, asociada con la emisora regional Grupo Garza Limón, y tiene el nombre de Notigram Tv. El transmisor de la estación está ubicado en Cerro de los Remedios."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22notigram.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mariana Rodríguez, bajo investigación por presuntas irregularidades en Nuevo León"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

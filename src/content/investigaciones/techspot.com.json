@@ -1,0 +1,51 @@
+{
+  "domain": "techspot.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable desde 1997 (E1) y Wikidata lo describe como un sitio web sobre tecnología y computación en Estados Unidos, activo desde 1998 (E4). Sin embargo, Wikidata no lo cataloga como periódico, diario, revista ni agencia de noticias, sino simplemente como 'sitio web', por lo que la excepción automática no aplica. El medio se presenta como fuente independiente de noticias tecnológicas (E2, E3), pero no se identifica propietario ni empresa editora en ninguna prueba externa. La búsqueda de verificadores (E5) no devuelve resultados negativos específicos contra TechSpot, pero tampoco confirma fiabilidad. Al no haber prueba externa que confirme su condición editorial formal ni propietario conocido, y con dudas razonables, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/techspot.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-01-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.techspot.com/",
+      "own": true,
+      "text": "título: TechSpot - Tech Enthusiasts, Power Users, Gamers; og:site_name: TechSpot; descripción: TechSpot delivers independent tech news, in-depth hardware reviews, benchmarks, original features, and buying advice for tech enthusiasts, power users, and gamers."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+      "own": true,
+      "text": "Login Trending AI Jensen Huang Decompilation GTA 6 (Bad) GPU Prices VMware Anatomy of a CPU Features Tech Culture Must Reads Explainers Legends of Tech Hardware Software Gaming Reviews Outstanding CPU Graphics Monitors PC Buying Guide Software Benchmarks Downloads Software Essentials Popular Apps DOTW Chrome VMWare Minecraft Drivers PS3 Firmware The Best Best CPUs Best GPUs Best Monitors Best Phones Best iPads Best Mouse Best SSD Best PC Games Tech DB CPU Bench Database Graphics Bench Database Product Finder Search Forums Join TechSpot Elite New Forum Posts Add TechSpot Serving tech enthusiasts for over 25 years. TechSpot means tech analysis and advice you can trust . Looking ahead: Starting next month, robots built by British startup Humanoid will begin working at two German plants owned…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q63089461",
+      "own": false,
+      "text": "TechSpot: sitio web sobre tecnología y computación. Es: sitio web. País: Estados Unidos. Desde: 1998. Web oficial: https://www.techspot.com/ (el dominio techspot.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22techspot.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Phishing en Google Calendar: el ajuste que lo frena - El Ecosistema Startup (El Ecosistema Startup) | Un presunto Ryzen 9 9950X3D2 falso apunta a un fraude de devoluciones en Amazon con CPU abiertas - Hardware Premium (Hardware Premium) | Zen 6 seguirá en AM5: AMD lo confirma en su documentación - WikiVersus (WikiVersus)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Nvidia's Jensen Huang says the company will be a \"frontier AI model company\""
+    }
+  ],
+  "failures": []
+}

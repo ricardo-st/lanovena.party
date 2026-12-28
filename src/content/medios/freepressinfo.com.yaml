@@ -1,0 +1,16 @@
+domain: freepressinfo.com
+name: 'Free Press Info'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni la fiabilidad del medio.'
+  - 'Maldita.es desmiente narrativas vinculadas a la línea editorial que difunde este tipo de medios.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/freepressinfo.com' }
+  - { label: 'Página principal', url: 'https://freepressinfo.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22freepressinfo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

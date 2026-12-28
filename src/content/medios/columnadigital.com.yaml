@@ -6,14 +6,14 @@ country: MX
 language: es
 owner: 'Grupo Editorial Guíaaaa'
 orientation: n/a
-admiralty: C
+admiralty: D
 reasons:
-  - 'El propio medio declara pertenecer a Grupo Editorial Guíaaaa (fundado en 1988), pero no hay prueba externa que lo confirme.'
-  - 'Sin resultados en verificadores; la ausencia no equivale a aval de fiabilidad.'
+  - 'Propietario declarado por el propio medio (Grupo Editorial Guíaaaa), sin confirmación externa.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que respalden la fuente.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/columnadigital.com' }
   - { label: 'Página principal', url: 'https://columnadigital.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://columnadigital.com/sobre-nosotros/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22columnadigital.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-11
+vettedAt: 2026-12-28
 vettedBy: modelo

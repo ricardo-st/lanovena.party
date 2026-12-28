@@ -1,9 +1,9 @@
 {
   "domain": "acento.com.do",
   "status": "revisar",
-  "vettedAt": "2026-12-27",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2 (Wikipedia) menciona brevemente a 'el periódico dominicano Acento' en una página de desambiguación, lo que confirma su existencia como medio, pero no es un artículo dedicado con ficha detallada. La prueba E1 muestra que el propio medio se presenta como fuente de noticias de Santo Domingo y República Dominicana, con contenido editorial activo (E4). No hay resultados negativos en verificadores (E3), pero tampoco hay una prueba externa robusta como un artículo completo de Wikipedia o Wikidata. El propietario no consta en ninguna prueba. Dado que la mención en Wikipedia es tangencial y no hay verificación independiente suficiente, se opta por 'revisar'.",
+  "reasoning": "La prueba E1 confirma que acento.com.do es un medio digital con noticias de Santo Domingo y República Dominicana. La prueba E2 (Wikipedia) menciona brevemente 'el periódico dominicano Acento' en una página de desambiguación, lo que confirma su existencia como periódico pero no ofrece detalles sobre propietario ni redacción. No se encontró página legal ni RDAP, por lo que el propietario y la estructura editorial siguen sin identificarse. Los verificadores (E3) no arrojan resultados negativos, pero tampoco positivos. Sin embargo, la mención en Wikipedia como 'periódico dominicano' cumple parcialmente el criterio de prueba externa que describe al medio como periódico. Aun así, la falta de propietario identificado y la escasa información externa llevan a marcarlo como 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Participación Ciudadana advierte que caso Senasa comprometió derechos fundamentales de más de 7.6 millones de afiliados"
+      "text": "Ramón Tolentino pide disculpas al juez Raymundo Mejía tras críticas por decisión en caso Senasa"
     }
   ],
   "failures": [

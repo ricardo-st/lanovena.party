@@ -1,9 +1,9 @@
 {
   "domain": "rankia.com",
   "status": "revisar",
-  "vettedAt": "2026-12-23",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "Rankia se presenta como comunidad financiera con foros, blogs y comparadores (E2, E3), no como un medio de comunicación tradicional. No consta propietario ni redacción periodística identificada en ninguna prueba externa. Los titulares analizados (E5) son informativos sobre pensiones y autónomos, pero el formato general es de portal comunitario/afiliado con contenido generado por usuarios y comparadores de productos financieros. No hay pruebas de verificadores (E4) ni referencias externas como Wikipedia o Wikidata que confirmen su condición de medio. Sin criterio editorial claro como medio informativo, la fuente queda en duda.",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y el propio medio se describe como comunidad financiera con foros, blogs y comparadores (E2, E3), lo que apunta a un portal comunitario más que a un redactado periodístico tradicional. No se ha encontrado ninguna entrada en Wikipedia, Wikidata ni verificadores externos (E4), por lo que no hay prueba independiente de su fiabilidad editorial ni de su estructura periodística. El contenido publicado parece informativo-financiero (E5), pero la naturaleza de comunidad con usuarios registrados genera dudas sobre si cumple criterios editoriales rigurosos. Sin pruebas externas que confirmen propietario, equipo redactor ni trayectoria verificable, no es posible aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.rankia.com/rankia/aviso-legal",
       "own": true,
-      "text": "Todo Foros Blogs Entidades Productos Expertos Usuarios Formación Vídeos Inicia sesión Crea tu cuenta Acceder Participa en la comunidad financiera de habla hispana con más de un millón de usuarios registrados. Foros Blogs Ranking de usuarios Lo último publicado Nueva herramienta de simulación de carteras Descubre MyPortfolio Simula tu cartera de inversión hoy, optimiza tus inversiones y compártela con la comunidad. Ir a MyPortfolio Todo sobre Bolsa Cómo invertir en Bolsa Mejores brókers Comparador de brókers Bitcoin ¿Qué operar? Futuros Opciones Cotizaciones Acciones Índices bursátiles Criptomonedas Materias Primas Forex ETFs Lo mejor de bolsa Lectura recomendada ¿Cuáles son los MEJORES BROKERS ONLINE para invertir en ESPAÑA? | En este artículo te exponemos los diferentes brókers adaptados…"
+      "text": "España Comunidad Foros Blogs Ranking de usuarios Lo último publicado Participa en la comunidad financiera de habla hispana con más de un millón de usuarios registrados. Herramienta nueva Descubre MyPortfolio myportfolio.rankia.com Bolsa Bolsa Bolsa Todo sobre bolsa Cómo invertir en Bolsa Mejores brókers Comparador de brókers Bitcoin ¿Qué operar? ¿Qué operar? Todo sobre qué operar Futuros Opciones Cotizaciones Cotizaciones Todo sobre cotizaciones Acciones Índices bursátiles Criptomonedas Materias Primas Forex ETFs Ranking ¿Cuáles son los mejores brokers online para invertir en España? Edición 2026 Fondos Fondos de Inversión Fondos de Inversión Todo sobre fondos de inversión Comparador de Fondos de Inversión ETFs ETFs Todo sobre ETFs Screener de ETFs Mejores ETFs Gestión Indexada Gestión Ind…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Cuota de autónomos 2027: el BOE prorroga la tabla, con mínimos de 206,53 a 609,28 euros al mes y el MEI al 1 % | Pensión mínima 2027, cuantías según edad y situación familiar | Revalorización de las pensiones 2027: cuánto suben y cómo se calcula"
+      "text": "Subida de las pensiones 2027: tabla de revalorización, cuantías y cuándo se cobra"
     }
   ],
   "failures": []

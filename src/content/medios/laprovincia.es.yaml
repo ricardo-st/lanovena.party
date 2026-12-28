@@ -1,0 +1,16 @@
+domain: laprovincia.es
+name: 'La Provincia'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Se identifica como diario canario con titular propio claro.'
+  - 'Sin resultados en verificadores, pero tampoco se halló prueba externa (Wikipedia/Wikidata) que confirme su condición de medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.laprovincia.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laprovincia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

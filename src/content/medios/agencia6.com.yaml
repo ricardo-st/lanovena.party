@@ -1,0 +1,18 @@
+domain: agencia6.com
+name: 'Agencia6'
+status: revisar
+kind: digital
+country: US
+language: es
+owner: 'Agencia 6 Noticias LLC'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa de fiabilidad; verificadores sin resultados y mezcla editorial de crónica rosa con política sugiere posible granja de contenido.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/agencia6.com' }
+  - { label: 'Página principal', url: 'https://agencia6.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://agencia6.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agencia6.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

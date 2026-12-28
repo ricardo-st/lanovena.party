@@ -1,9 +1,9 @@
 {
   "domain": "elchorrillero.com",
   "status": "revisar",
-  "vettedAt": "2026-12-18",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no se ha podido verificar la identidad del medio, su propietario ni su equipo redactor. No hay pruebas externas como Wikipedia o Wikidata que describan el medio. Los fact checks no pudieron consultarse (HTTP 429). El registro RDAP de 2016 (E1) es antiguo pero no basta para aprobar. Sin información verificable suficiente, corresponde marcar como 'revisar'.",
+  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no hay información sobre propietario ni redacción. No existe entrada en Wikipedia, Wikidata ni verificadores externos (E2). Los titulares (E3) parecen ser de cobertura judicial local en Argentina, pero sin ninguna prueba externa que respalde la identidad ni fiabilidad del medio. Un dominio registrado desde 2016 (E1) no basta para aprobarlo. Sin verificación externa alguna y sin posibilidad de comprobar su estructura editorial, el veredicto es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -14,13 +14,19 @@
     },
     {
       "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elchorrillero.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Corrupción en el Molino Fénix: el fiscal sustentó la acusación contra los ex diputados Lucero y Beltrán con pedidos de penas de 14 y 13 años de prisión"
+      "text": "Prorrogaron las medidas de coerción contra una ex intendenta y el ex director de Vialidad investigados por presunta corrupción | Sobre el cierre del año se realizará la audiencia clave de la causa en la que están imputados los ex ministros Luciano Anastasi, Claudio Latini y “Pipi” Alí de fraude al Estado | Prorrogaron las medidas de coerción contra una ex intendenta y el ex director de Vialidad investigados por presunta corrupción | Sobre el cierre del año se realizará la audiencia clave de la causa en la que están imputados los ex ministros Luciano Anastasi, Claudio Latini y “Pipi” Alí de fraude al Estado"
     }
   ],
   "failures": [
-    "home page: HTTP 403",
-    "fact checks: HTTP 429"
+    "home page: HTTP 403"
   ]
 }

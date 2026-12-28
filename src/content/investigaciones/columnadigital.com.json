@@ -1,9 +1,9 @@
 {
   "domain": "columnadigital.com",
   "status": "revisar",
-  "vettedAt": "2026-12-11",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E3 (aviso legal del propio medio) identifica al propietario como Grupo Editorial Guíaaaa, fundado en 1988, lo cual es positivo. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio, y no se dispone de ninguna: E4 confirma que los verificadores no tienen resultados sobre Columna Digital, pero la ausencia de hallazgos no certifica fiabilidad. El nombre del grupo editorial \"Guíaaaa\" resulta inusual y no puede corroborarse con fuentes externas. Además, el contenido analizado (E5) parece centrado en política española, lo que contrasta con su descripción de medio mexicano. Al faltar pruebas externas que confirmen identidad y solvencia periodística, corresponde marcar \"revisar\".",
+  "reasoning": "La prueba E3 (aviso legal del propio medio) identifica al propietario como Grupo Editorial Guíaaaa, fundado en 1988, lo cual es positivo. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; no se ha aportado ninguna. La búsqueda en verificadores (E4) arrojó resultados negativos, pero eso no prueba fiabilidad. El nombre 'Grupo Editorial Guíaaaa' con cuatro letras 'a' consecutivas resulta sospechoso y podría indicar una granja de contenido o un error tipográfico deliberado que dificulta la verificación. Sin pruebas externas que corroboren la identidad ni trayectoria del medio, no puedo aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El PP exige 93 condiciones para el traspaso; el Gobierno rechaza limitar sus funciones | El PP exige 93 condiciones para el traspaso; el Gobierno rechaza limitar sus funciones"
+      "text": "Cabos ganan en tribunales el derecho a cobrar sueldo de mando tras cubrir vacantes"
     }
   ],
   "failures": []

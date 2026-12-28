@@ -4,14 +4,14 @@ status: revisar
 kind: digital
 country: DO
 language: es
-orientation: cen
-admiralty: B
+orientation: n/a
+admiralty: C
 reasons:
-  - 'Wikipedia lo menciona como ''periódico dominicano'' pero sin artículo dedicado ni ficha.'
-  - 'El medio publica noticias activas sobre RD, pero no consta propietario ni redacción identificada.'
+  - 'Wikipedia lo menciona como ''periódico dominicano'', pero sin ficha detallada ni propietario.'
+  - 'Sin resultados en verificadores; no hay señal negativa pero tampoco confirmación de fiabilidad.'
 evidence:
   - { label: 'Página principal', url: 'https://acento.com.do/' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Acento' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22acento.com.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-27
+vettedAt: 2026-12-28
 vettedBy: modelo

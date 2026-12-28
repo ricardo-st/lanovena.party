@@ -1,0 +1,16 @@
+domain: marktechpost.com
+name: 'MarkTechPost'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la fiabilidad del medio.'
+  - 'No se ha identificado propietario ni equipo editorial; la página legal no es accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/marktechpost.com' }
+  - { label: 'Página principal', url: 'https://www.marktechpost.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22marktechpost.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

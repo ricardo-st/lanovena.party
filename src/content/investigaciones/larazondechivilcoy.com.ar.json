@@ -1,0 +1,46 @@
+{
+  "domain": "larazondechivilcoy.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikipedia (prueba externa) que La Razón de Chivilcoy es un diario argentino tradicional, publicado desde 1910, con sede en la ciudad de Chivilcoy. E2 corrobora que se trata de un medio local con cobertura regional. No hay resultados negativos en verificadores (E4), aunque su ausencia no prueba fiabilidad por sí sola. El propietario no consta en las pruebas disponibles. Al tratarse de un diario descrito como tal en una fuente externa y sin señalamientos negativos, procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/larazondechivilcoy.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2014-05-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.larazondechivilcoy.com.ar/",
+      "own": true,
+      "text": "título: La Razon de Chivilcoy - Buenos Aires; og:site_name: La Razon de Chivilcoy; descripción: Diario La Razón de Chivilcoy: noticias de Chivilcoy y la región, locales, regionales, deportes, cultura, rurales y opinión."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Razon_de_Chivilcoy",
+      "own": false,
+      "text": "La Razon de Chivilcoy. Diario. La Razón de Chivilcoy es un tradicional diario argentino, de la ciudad de Chivilcoy, publicado por primera vez el 16 de noviembre de 1910."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22larazondechivilcoy.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Prisión preventiva para deudor alimentario, un fallo histórico"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

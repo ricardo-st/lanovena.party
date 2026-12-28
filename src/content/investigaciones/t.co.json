@@ -1,9 +1,9 @@
 {
   "domain": "t.co",
-  "status": "revisar",
-  "vettedAt": "2026-12-10",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El dominio t.co es un acortador de URL propiedad de X (Twitter), no un medio de comunicación. E1 confirma que la página redirige a X. E2 es irrelevante (artículo sobre biología). E3 no menciona este dominio como medio. E4 muestra titulares que no corresponden a contenido periodístico propio del medio, sino posiblemente a contenido enlazado vía acortador. No hay propietario identificable como medio editorial, ni redacción, ni línea editorial. Al ser una herramienta de acortamiento sin identidad periodística, no puede aprobarse ni vetarse como medio; se marca 'revisar' con fiabilidad F.",
+  "reasoning": "El dominio t.co es el acortador de enlaces de X (Twitter), no un medio de comunicación. La prueba E1 muestra que la página principal corresponde a X/Twitter, y E2 confirma que la búsqueda en Wikipedia sobre este término devuelve resultados completamente ajenos (biología celular). Las verificaciones en E3 no están vinculadas a este dominio como medio. La prueba E4 parece ser un titular extraído a través del acortador, sin atribución a ningún medio identificable. Sin propietario editorial identificable como medio, sin redacción, sin página legal y siendo una herramienta de acortamiento de URLs, no puede citarse como fuente periodística.",
   "evidence": [
     {
       "id": "E1",
@@ -24,13 +24,13 @@
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22t.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Milei tildó de falso un video del acto en Rosario, pero el autor y nuevas pruebas desmintieron al Presidente - BorderPeriodismo (BorderPeriodismo) | “¡Con razón les dicen Falso Histórico!”: funcionaria, con oficina en la Casa de Nariño, arremetió contra el petrismo - Revista Semana (Revista Semana) | \"Vivimos en el mundo del bulo\": Puente tacha de \"ridículo\" las informaciones falsas que se difundieron sobre Sánchez y el eclipse - El Constitucional (El Constitucional) | Denuncian falso positivo en el asalto al Éxito de Cartagena - Colombia Informa (Colombia Informa) | Denuncian nuevo caso de título falso que involucra a la congresista Claudia Romero Nader del Pacto Histórico - ELHERALDO.CO (ELHERALDO.CO)"
+      "text": "No, la persona que aparece en esta fotografía no es Nicolás Maduro: es un montaje - Maldita.es (Maldita.es) | Orriols difunde el bulo de que una familia marroquí recibe 4.000 euros al mes de ayudas en Navarra sin trabajar - Noticias de Navarra (Noticias de Navarra) | El PP insiste en agitar el bulo del pucherazo en el voto por correo: \"Dudamos de los directivos elegidos por Sánchez” - RTVE.es (RTVE.es) | “¡Con razón les dicen Falso Histórico!”: funcionaria, con oficina en la Casa de Nariño, arremetió contra el petrismo - Revista Semana (Revista Semana) | \"Vivimos en el mundo del bulo\": Puente tacha de \"ridículo\" las informaciones falsas que se difundieron sobre Sánchez y el eclipse - El Constitucional (El Constitucional)"
     },
     {
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Abliteration vs Guardrails: Hardening Self-Hosted Uncensored Models Like Qwen 4 Without Compromising Security + Video | Open-Weights AI Models Reach Frontier Cyber Exploitation Parity as Multi-Agent Enterprise Ecosystems Open Up + Video"
+      "text": "Las vacaciones en Tánger de uno de los ministros más influyentes de Sánchez suscitan polémica en España"
     }
   ],
   "failures": [

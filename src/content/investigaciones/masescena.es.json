@@ -1,0 +1,39 @@
+{
+  "domain": "masescena.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Masescena se presenta como una plataforma digital sobre artes escénicas (E1, E2), con contenido de noticias, entrevistas y reportajes teatrales. No hay prueba externa que confirme su fiabilidad: no aparece en Wikipedia ni Wikidata, y los verificadores no arrojaron resultados (E3). El RDAP tampoco está disponible. La naturaleza del sitio parece legítima —cobertura especializada de teatro y danza— pero sin propietario identificado ni validación externa independiente, no puedo aprobarlo. Los criterios editoriales parecen existir (secciones definidas, entrevistas, reportajes), lo que descarta granja de contenido, pero la ausencia total de prueba externa impide otorgar un veredicto positivo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.masescena.es/",
+      "own": true,
+      "text": "título: Masescena; og:site_name: Masescena; descripción: Plataforma Digital Multifuncional dedicada a las artes escénicas (teatro, danza y circo), con información general, noticias nacionales e internacionales"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.masescena.es/otras-disciplinas/christian-robinson-llega-de-eeuu-para-convertirse-en-la-voz-e-imagen-de-michael-jackson-en-forever-the-best-show-about-the-king-of-pop/",
+      "own": true,
+      "text": "Ir al contenido Últimas noticias Regresa 10 años después \"Mi última noche con Sara Montiel\" Doctor, ¡Tenemos un problema! Toc Toc, la nueva producción de la comedia número uno del mundo llega al Teatro Rialto de Madrid Regresa \"La Rosa 14\" al Gran Teatro Pavón de Madrid ‘Teoría y Práctica sobre los principios mecánicos del sexo’ regresa al Teatro Lara de Madrid La Compañía Nacional de Danza invita al público a comenzar el año con danza Sara Baras, tras arrasar en la Bienal de Sevilla, llegará en febrero de 2027 al Teatro Gran Vía de Madrid con \"Infinita\" Etérea lleva a Londres su propuesta internacional de ballet para adultos y consolida una comunidad que traspasa fronteras Facebook X-twitter Instagram Youtube Spotify Buscar Inicio Entrevistas Roomies: una generación que busca su sitio ent…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22masescena.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Miriam Díaz Aroca viaja por el éxito y el fracaso de la tragicomedia de \"Las Cunetas de la Gloria\", escrita y dirigida por Santiago Escalante | ‘Teoría y Práctica sobre los principios mecánicos del sexo’ regresa al Teatro Lara de Madrid | Regresa «La Rosa 14» al Gran Teatro Pavón de Madrid | CentroCentro presenta su programación para 2027 con siete monográficas, residencias artísticas y una cátedra de investigación con la UCM"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

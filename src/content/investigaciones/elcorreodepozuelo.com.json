@@ -1,9 +1,9 @@
 {
   "domain": "elcorreodepozuelo.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-08",
+  "status": "vetado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "E2 muestra que el medio se presenta como un periódico digital local de Pozuelo de Alarcón, dirigido por una sola persona (Anacleto Rodríguez) bajo un seudónimo. No hay prueba externa (Wikipedia, Wikidata ni verificadores) que confirme su identidad editorial ni fiabilidad; E3 confirma ausencia total de resultados en verificadores. La falta de página legal agrava la opacidad sobre el propietario y la estructura editorial. Sin embargo, tampoco hay indicios claros de granja de contenido o desinformación deliberada. Al faltar pruebas externas que sostengan la aprobación, el veredicto es revisar.",
+  "reasoning": "El medio se presenta como periódico digital local sobre Pozuelo de Alarcón (E2), pero no hay ninguna prueba externa que lo respalde: ni Wikipedia, ni Wikidata, ni verificadores (E3). No se ha podido acceder a la página legal. El propio medio declara un único director con seudónimo («Capitán Possuelo»), lo cual apunta a un blog personal más que a una redacción profesional. Los titulares analizados tienen un tono panfletario y de ataque personal (E4), sin estructura editorial verificable. Sin propietario identificable, sin verificaciones externas y con indicios de ser un blog de nicho sin criterio editorial profesional, se emite veredicto de vetado.",
   "evidence": [
     {
       "id": "E1",
@@ -22,9 +22,15 @@
     {
       "id": "E3",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22elcorreodepozuelo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22elcorreodepozuelo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La alcaldesa Tejero pasará por Pozuelo como un simple trámite: Prefiere vender chuminadas que la solución de la vetusta depuradora de Húmera en la que va a invertir más de 5,6 millones"
     }
   ],
   "failures": [

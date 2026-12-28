@@ -1,0 +1,19 @@
+domain: techspot.com
+name: 'TechSpot'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo clasifica como ''sitio web'', no como periódico ni revista, por lo que no aplica la aprobación automática.'
+  - 'No se identifica propietario ni empresa editora en pruebas externas; solo el propio medio describe su actividad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/techspot.com' }
+  - { label: 'Página principal', url: 'https://www.techspot.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q63089461' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22techspot.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

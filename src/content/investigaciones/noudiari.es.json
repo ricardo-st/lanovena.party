@@ -1,0 +1,27 @@
+{
+  "domain": "noudiari.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas (E1, E2) muestran un medio digital con contenido local de Ibiza en español, pero no se ha podido verificar su propietario ni su equipo editorial. No hay página legal accesible ni datos RDAP. Tampoco se han podido consultar verificadores externos (HTTP 429), por lo que no se puede confirmar si ha sido señalado por desinformación. Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad como medio periodístico establecido, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.noudiari.es/",
+      "own": true,
+      "text": "título: Portada - Noudiari.es; og:site_name: Noudiari.es; descripción: edit post Local Sabrina Dengra, la fisioterapeuta de suelo pélvico de Ibiza que rompe tabúes sobre dolor íntimo e incontinencia by Laura Ferrer 1 abril 2026 edit post Local Ibiza alerta: la falta de guardias civiles en plena temporada turística pone en riesgo la seguridad 31 marzo 2026 edit post Local Suspendida una procesión de […]"
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Corrupción, incendios, vivienda y fútbol: las claves informativas de 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

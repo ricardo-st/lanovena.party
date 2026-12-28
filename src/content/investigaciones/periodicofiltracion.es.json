@@ -1,0 +1,39 @@
+{
+  "domain": "periodicofiltracion.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "No se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad ni fiabilidad del medio. El aviso legal (E2) no muestra propietario ni equipo redactor identificable. Los titulares recientes (E4) son de contenido local menor (eventos culturales, deportes locales), lo cual es consistente con una operación de bajo coste o granja de contenidos SEO local. RDAP devolvió 404, sin datos de registro. Sin verificación externa alguna y sin propietario identificable, no se puede aprobar; las dudas llevan a 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.periodicofiltracion.es/",
+      "own": true,
+      "text": "título: Filtración.es - Tus primicias de Cantabria; og:site_name: Filtr@ción.es; descripción: Filtración.es - Periódico digital de información general de Cantabria"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.periodicofiltracion.es/estaticas/condiciones-de-uso.html",
+      "own": true,
+      "text": "Buscar Síguenos Cantabria Política Sanidad Educación Turismo Santander Torrelavega Región Oriental Asón-Agüera Trasmiera Pas-Pisueña Miera Bahía Occidental Saja-Nansa Besaya Liébana Campoo Deportes Cultura Economía Ocio Hemeroteca Hemeroteca Buscar Cantabria Política Sanidad Educación Turismo Santander Torrelavega Región Oriental Asón-Agüera Trasmiera Pas-Pisueña Miera Bahía Occidental Saja-Nansa Besaya Liébana Campoo Deportes Cultura Economía Ocio Noticias de hoy 1 Santoña acogerá el Torneo de Fútbol 11 Femenino ‘Anchoa Cup’ el día 3 de enero 2 Los atletas David Criado y Natalia González ganaron la San Silvestre Solidaria de Astillero 3 Papá Noel en bicicleta recorrió los pueblos de Santa María de Cayón 4 La exposición colectiva de 13 artistas en la Biblioteca Central y de Teresa Moro en…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22periodicofiltracion.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La exposición colectiva de 13 artistas en la Biblioteca Central y de Teresa Moro en la Galería Siboney y Enma Meruelo en el Mas, nuevas citas culturales"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "appdevelopermagazine.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como una revista especializada en desarrollo de software con ISSN registrado ante la Library of Congress (E3), lo cual le da algún peso institucional. Sin embargo, no existe prueba externa (Wikipedia, Wikidata) que confirme su condición de publicación reconocida. La página de equipo muestra personal reducido y mezcla roles editoriales con de marketing (E3), lo que sugiere una operación pequeña más cercana a un blog técnico que a una redacción periodística establecida. Los verificadores no pudieron consultarse (HTTP 429), por lo que no hay confirmación ni de fiabilidad ni de problemas. Sin prueba externa y con dudas sobre su criterio editorial, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/appdevelopermagazine.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-08-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://appdevelopermagazine.com/",
+      "own": true,
+      "text": "título: App Developer Magazine: AI, Apps and Coding News for Developers; og:site_name: App Developer Magazine; descripción: News and analysis for people who build software: AI models, agentic tools, coding, enterprise dev, and Apple, Android and Windows apps. 10,000+ articles."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://appdevelopermagazine.com/about",
+      "own": true,
+      "text": "Skip to content Sign in Subscribe Home About Since 2012 About App Developer Magazine News and analysis for the people who build software, from a team that has been doing it for a long time. 10,000+ articles ISSN 2572-3421 Springfield, MO App Developer Magazine is a US Library of Congress registered publication (ISSN 2572-3421) covering the software people build and the tools they build it with: AI models and agentic tools, programming, enterprise development, and apps for Apple, Android and Windows. Since 2012 we have published more than 10,000 stories, bylines and editorials, plus a monthly magazine. Our readers are developers, engineering leaders, founders and the teams around them. We cover the platform changes, releases and ideas that affect how software gets made, and we try to explai…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "On Device Reasoning Model Neutrino"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

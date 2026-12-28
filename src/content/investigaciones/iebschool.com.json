@@ -1,0 +1,46 @@
+{
+  "domain": "iebschool.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que IEBS es una escuela de negocios con presencia en varios países hispanohablantes y web oficial en este dominio, lo cual respalda su identidad. Sin embargo, no es un medio de comunicación sino una escuela de negocios que publica contenido editorial (E2, E3, E5), por lo que no encaja claramente en ninguna categoría de medio informativo tradicional. No se pudo consultar verificadores (HTTP 429), lo que impide descartar problemas. Al ser una entidad educativa, no empresarial ni periodística, la mejor clasificación es 'revisar' hasta determinar si su contenido editorial tiene criterio periodístico reconocible.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/iebschool.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-12-23."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.iebschool.com/",
+      "own": true,
+      "text": "título: IEBS - La Escuela de Negocios de la Innovación y los Emprendedores; descripción: escuela de negocios, escuela de emprendedores, business school, ranking, mejores"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.iebschool.com/terminos/",
+      "own": true,
+      "text": "--\u003e Abrir menú principal Cerrar menú FORMACIÓN isMobile = window.innerWidth { if (typeKeys.includes(value)) { desktopCat = 0; desktopSub = 0; } else { desktopCat = null; desktopSub = null; } }); \" class=\"dropdown-content fixed left-1/2 -translate-x-1/2 z-50 w-full px-6\" role=\"menu\" aria-label=\"Menú de formación académica IEBS\"\u003e ¿Qué quieres aprender? No se encontraron resultados. Según tu especialidad MBA's Emprendedores Inteligencia Artificial Big Data \u0026 Data Analytics Marketing Digital Agile \u0026 Scrum Recursos Humanos Finanzas Tecnología VER MÁS MÁSTERS Ver todos Inteligencia Artificial Ver todos Máster en Inteligencia Artificial Máster en Agentes de IA y Automatización Máster en IA Generativa Audiovisual Data Analytics Ver todos Máster en Data Science, Big Data e IA Máster en Fintech, Blo…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q51791105",
+      "own": false,
+      "text": "IEBS: escuela de negocios de la innovación y los emprendedores. Es: escuela de negocios. País: España, Uruguay, México, Brasil, Perú, Colombia. Desde: 2009. Web oficial: https://www.iebschool.com (el dominio iebschool.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Banco de España revisará en marzo las cifras de comercio exterior desde 2020"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

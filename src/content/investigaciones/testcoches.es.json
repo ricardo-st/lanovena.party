@@ -1,0 +1,39 @@
+{
+  "domain": "testcoches.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Según E1 y E2, el medio es un sitio de nicho sobre coches eléctricos, editado por una sola persona (Carlos González), con secciones temáticas y herramientas tipo calculadoras. No hay prueba externa que lo respalde: E3 muestra cero resultados en verificadores y no hay entrada en Wikipedia ni Wikidata. El ISSN que menciona E2 (3101-2639) no ha podido comprobarse independientemente. La estructura del sitio (calculadoras, guías SEO, contenido programático) recuerda a una granja de contenido o blog de nicho sin criterio editorial sólido. Sin pruebas externas que confirmen periodicidad, tirada o equipo redaccional, la evidencia no permite aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://testcoches.es/",
+      "own": true,
+      "text": "título: TestCoches.es | Noticias de coches eléctricos en español; og:site_name: TestCoches; descripción: Noticias de coches eléctricos, pruebas en viaje con autonomía real, fichas técnicas, ventas en España y calculadoras de carga, ahorro y ayudas. Por Carlos González."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://testcoches.es/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido Buscar Menú Noticias Pruebas Modelos Autonomía real Marcas Más vendidos Herramientas Plan Auto+ Tiempo de carga Tarifas de carga rápida Ahorro frente a gasolina Todas las calculadoras Guías Buscar Fichas de modelos Autonomía real Calculadora del Plan Auto+ Tiempo de carga Tarifas de carga rápida Ahora Hyundai IONIQ P Zeekr 001 Tesla FSD BYD Flash Charging Nivel 4 Audi Jaguar I-Pace Baterías Renault Tesla Model Y carlos.gonzalez@testcoches.es Secciones Noticias Pruebas Modelos Marcas Más vendidos Guías Herramientas Autonomía real Plan Auto+ Tiempo de carga Tarifas de carga rápida Ahorro frente a gasolina TestCoches Publicidad Contacto Quiénes somos Legal Política de Privacidad Política de Cookies Cambiar mis cookies Política Editorial Aviso legal © 2026 TESTCOCHES | Todos lo…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22testcoches.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Alemania autoriza el FSD de Tesla sin esperar a Bruselas. Con matrícula española no funciona ni cruzando la frontera"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

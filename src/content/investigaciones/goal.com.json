@@ -1,0 +1,44 @@
+{
+  "domain": "goal.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-28",
+  "vettedBy": "modelo",
+  "reasoning": "Goal.com es un sitio internacional de noticias deportivas con dominio registrado desde 1995 (E1), pero la prueba E3 muestra que su página de aviso legal está fuertemente orientada a apuestas y códigos promocionales de casas de apuestas, lo cual es característico de agregadores o sitios SEO. No hay prueba externa (Wikipedia, Wikidata) que confirme su estatus editorial ni propietario. La aparición en Chequeado (E4) sobre un bulo descontextualizado no indica que el medio sea fiable. Sin prueba externa verificable y con señales de contenido tipo SEO/apuestas, corresponde revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/goal.com",
+      "own": false,
+      "text": "Dominio registrado el 1995-04-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.goal.com/es",
+      "own": true,
+      "text": "título: Noticias de fútbol, marcadores en directo, resultados y fichajes | Goal.com Espana; descripción: Las últimas noticias de fútbol, marcadores en directo, resultados, rumores, fichajes, partidos, clasificaciones y perfiles de jugadores de todo el mundo, incluyendo Primera División."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.goal.com/es/legal/goal-e",
+      "own": true,
+      "text": "En directo €50 Resultados en directo Últimas noticias Fichajes TORNEOS Ligas La Liga Premier League Serie A Ligue 1 Bundesliga Eredivisie Primeira Liga Equipos Barcelona Real Madrid Atlético Madrid Manchester City Liverpool Arsenal Milan Juventus Inter Milán TRANSMISIÓN Apuestas deportivas Apuestas deportivas Apuestas deportivas Análisis y Tendencias Pronósticos Principios editoriales Apuesta Responsable Guías de Apuestas Mejores casas de apuestas Mejores apps Mejores bonos de bienvenida Códigos Promocionales Código Bonificación bet365 Código Promocional Sportium Código Promocional Luckia Código Promocional 1xbet Código Promocional Winamax Código Promocional Codere Código Promocional Gran Madrid Código Promocional Bwin Código Promocional Retabet Código Promocional Kirolbet Reseñas bet365 o…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22goal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que el festejo “siu” de Cristiano Ronaldo está prohibido en la Argentina - Chequeado (Chequeado)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Manchester United cambia DRÁSTICAMENTE sus horarios ante el temor a protestas en Old Trafford contra el Nottingham Forest"
+    }
+  ],
+  "failures": []
+}

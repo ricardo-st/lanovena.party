@@ -1,9 +1,9 @@
 {
   "domain": "notimerica.com",
   "status": "revisar",
-  "vettedAt": "2026-12-20",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El aviso legal (E3) identifica claramente a Agencia Europa Press, S.A. como titular del sitio web, con datos mercantiles completos y estructura accionarial detallada. Europa Press es una de las agencias de noticias privadas más grandes de España, lo que aporta credibilidad institucional. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; E4 solo indica ausencia de resultados en verificadores, pero no hay entrada en Wikipedia ni Wikidata entre las pruebas aportadas. La ausencia de verificaciones negativas es neutra, pero tampoco sustituye la prueba externa requerida. El contenido de los titulares (E5) tiene sesgo político claro en la formulación. Pesa más la falta de prueba externa que la solidez del propietario; con dudas, el veredicto es revisar.",
+  "reasoning": "El aviso legal (E3) identifica a Europa Press como titular del sitio web, con datos mercantiles completos y estructura accionarial transparente. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio, y solo dispongo de RDAP (E1), autodescripción (E2, E3) y ausencia de resultados en verificadores (E4). Europa Press es una agencia reconocida y Notimérica es su producto digital sobre Iberoamérica, pero sin confirmación externa independiente no puedo aprobarlo. Los titulares analizados (E5) son de contenido normal sin indicios de desinformación. Queda en revisar hasta contar con una fuente externa que confirme la identidad del medio.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Al menos seis agentes heridos en altercados durante las manifestaciones contra Eisenkot alentadas por Netanyahu"
+      "text": "La FELGTBI+ resume 2026 entre avances históricos y leyes encalladas y pide a las nuevas Cortes un Pacto contra el odio | El menos 11 muertos en un bombardeo saudí sobre un mercado en Taiz, según los hutíes"
     }
   ],
   "failures": []

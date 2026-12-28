@@ -1,9 +1,9 @@
 {
   "domain": "boletinbien.com",
   "status": "revisar",
-  "vettedAt": "2026-12-17",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "El dominio es extremadamente reciente (abril 2026, E1) y no existe prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan (E4). El aviso legal (E3) no identifica propietario ni redacción; solo muestra la estructura de navegación por provincias. Los titulares (E5) parecen ser resúmenes automatizados de boletines oficiales, lo que sugiere un proyecto generado o asistido por IA sin equipo editorial identificable. Sin al menos una prueba externa que respalde su existencia como medio legítimo, no puedo aprobarlo.",
+  "reasoning": "El dominio está registrado desde abril de 2026 (E1), lo cual es extremadamente reciente. La página se presenta como un agregador de boletines oficiales (subvenciones, oposiciones, contratos) en lenguaje claro (E2, E3), sin identificar propietario ni redacción en ninguna prueba externa. No hay resultados en verificadores (E4), pero la ausencia de verificaciones no avala la fiabilidad. El contenido parece generado o curado a partir de BOE y boletines autonómicos, con rasgos de herramienta SEO/agregador más que de medio periodístico con criterio editorial propio. Sin prueba externa que confirme identidad del responsable editorial ni trayectoria, y con registro tan reciente, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://boletinbien.com/aviso-legal",
       "own": true,
-      "text": "Saltar al contenido Buscar Boletines Boletines · 57 Actualizado hoy 04:20 Busca tu territorio Andalucía Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Aragón Huesca Teruel Zaragoza Asturias Canarias Cantabria Castilla y León Ávila Burgos León Salamanca Segovia Soria Valladolid Zamora Castilla-La Mancha Albacete Ciudad Real Cuenca Guadalajara Cataluña Barcelona Girona Lleida Tarragona Ceuta Comunidad Valenciana Alicante Castellón Valencia Extremadura Badajoz Cáceres Galicia A Coruña Lugo Ourense Pontevedra Illes Balears La Rioja Madrid Melilla Murcia Navarra País Vasco Álava Bizkaia Gipuzkoa Iniciar sesión Última actualización: Actualizado hoy a las 04:20 hoy 04:20 . Ver las últimas actualizaciones Últimas actualizaciones hora de Madrid Burgos hoy 04:20 Bizkaia hoy 04:18 Málaga hoy 03:01…"
+      "text": "Saltar al contenido Buscar Boletines Boletines · 57 Actualizado hoy 01:57 Busca tu territorio Andalucía Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Aragón Huesca Teruel Zaragoza Asturias Canarias Cantabria Castilla y León Ávila Burgos León Salamanca Segovia Soria Valladolid Zamora Castilla-La Mancha Albacete Ciudad Real Cuenca Guadalajara Cataluña Barcelona Girona Lleida Tarragona Ceuta Comunidad Valenciana Alicante Castellón Valencia Extremadura Badajoz Cáceres Galicia A Coruña Lugo Ourense Pontevedra Illes Balears La Rioja Madrid Melilla Murcia Navarra País Vasco Álava Bizkaia Gipuzkoa Entrar Última actualización: Actualizado hoy a las 01:57 hoy 01:57 . Ver las últimas actualizaciones Últimas actualizaciones hora de Madrid Granada hoy 01:57 Huesca hoy 01:55 Sevilla hoy 01:51 Jaén ho…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Cuatro colegios de Madrid reciben 66.591 € para el programa PROA+ | El Colegio de Doctores y Licenciados cambia su nombre oficial | Campo Real aprueba su oferta de empleo público para 2026"
+      "text": "Huelga de limpieza en Badalona: los servicios mínimos de FCC | Huelga de limpieza en Badalona: los servicios mínimos de FCC"
     }
   ],
   "failures": []

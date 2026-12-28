@@ -1,0 +1,19 @@
+domain: goal.com
+name: 'Goal.com España'
+status: revisar
+kind: digital
+country: US
+language: es
+owner: 'Livesport/Getir Group'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'La página de aviso legal está dominada por enlaces a casas de apuestas y códigos promocionales, señal de posible agregador SEO.'
+  - 'No hay prueba externa (Wikipedia, Wikidata) que confirme identidad editorial ni propietario.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/goal.com' }
+  - { label: 'Página principal', url: 'https://www.goal.com/es' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.goal.com/es/legal/goal-e' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22goal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-28
+vettedBy: modelo

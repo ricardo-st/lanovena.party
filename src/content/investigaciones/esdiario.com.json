@@ -1,9 +1,9 @@
 {
   "domain": "esdiario.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-12",
+  "status": "aprobado",
+  "vettedAt": "2026-12-28",
   "vettedBy": "modelo",
-  "reasoning": "Wikipedia (E3) confirma que ESdiario es un diario digital español fundado en 2015, lo que satisface la regla de aprobación por Wikipedia. Sin embargo, no se ha podido consultar verificadores (HTTP 429), por lo que no puedo confirmar que no tengan señalamientos. El propietario no consta en ninguna prueba externa. Los titulares analizados (E4) sugieren una orientación derechista pero no comprometen fiabilidad. Pesa a favor la existencia en Wikipedia como medio reconocido; pesa en contra la imposibilidad de verificar con servicios externos y la falta de propietario identificado. Con estas dudas, el veredicto es 'revisar'.",
+  "reasoning": "Wikipedia (E4) describe ESdiario como un diario digital español fundado en 2015, lo que cumple el criterio de aprobación por descripción enciclopédica externa. Sin embargo, E5 señala al medio junto a OkDiario en un reportaje sobre financiación de la desinformación, lo que genera dudas sobre su fiabilidad editorial. No se ha identificado propietario con pruebas externas fiables. La orientación es claramente derecha por la línea editorial visible en los titulares (E3, E6). Se aprueba como diario con fiabilidad limitada.",
   "evidence": [
     {
       "id": "E1",
@@ -21,20 +21,31 @@
     },
     {
       "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.esdiario.com/videos/261226/206517/juez-villegas-estalla-armengol-plantear-ilegalizacion-vox-callarse-cerrar-boca.html",
+      "own": true,
+      "text": "Login Menú ESdiario Buscar Última hora España Economía Mundo Sucesos Opinión Chismógrafo Abrir EStendencia Medios Estilo Recetas Andalucía Comunidad Valenciana Abrir Alicante Castellón Valencia Castilla y León Castilla-La Mancha Galicia Salud Viajes Motor Sostenibilidad Deportes ESdiario TV Fotos Especial 25 Aniversario ESdiario TV ES DE LEY ⚖️ El juez Jesús Villegas carga con contundencia contra Francina Armengol tras sus polémicas declaraciones sobre la posibilidad de ilegalizar a Vox, estableciendo un paralelismo con la formación alemana AfD. ¿Se puede ilegalizar al partido de Santiago Abascal? ¿Vulneran sus propuestas sobre inmigración la Constitución española? El magistrado analiza la Ley de Partidos y advierte del peligro que supone abrir semejante puerta. ¿Sería el Partido Popular e…"
+    },
+    {
+      "id": "E4",
       "label": "Wikipedia (es)",
       "url": "https://es.wikipedia.org/wiki/ESdiario",
       "own": false,
       "text": "ESdiario. diario digital español. ESdiario (ESD) es un diario digital español de información de noticias de actualidad política, económicas fundado en 2015 tras una renovación de El Semanal Digital, creado en 1999. El lema del diario es «Información para que tú decidas»."
     },
     {
-      "id": "E4",
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22esdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Así se financia la desinformación en Murcia: ‘OkDiario’ y ‘EsDiario’, los favoritos de López Miras - El Salto (El Salto)"
+    },
+    {
+      "id": "E6",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Ábalos suma otro revés: el juez desmonta sus argumentos contra el registro de su vivienda y la detención de su expareja | Pedraz matiza su ultimátum al PSOE pero deja a Ferraz ante una delicada decisión y una pregunta difícil de contestar"
+      "text": "Fiscalía quintuplicó su petición de cárcel al novio de Ayuso tras ser imputado García Ortiz | Puente arremete contra la investigación de Begoña Gómez tras el archivo de Barrabés"
     }
   ],
-  "failures": [
-    "legal page: no link found",
-    "fact checks: HTTP 429"
-  ]
+  "failures": []
 }
