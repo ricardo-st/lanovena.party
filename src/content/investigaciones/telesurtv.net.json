@@ -1,0 +1,53 @@
+{
+  "domain": "telesurtv.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que telesurtv.net es la web oficial de teleSUR, un canal de televisión multiestatal latinoamericano con sede en Caracas, Venezuela. Sin embargo, E3 detalla que fue fundado bajo la jurisdicción del Ministerio del Poder Popular para la Comunicación y la Información de Venezuela, lo que indica un fuerte control estatal venezolano. La regla establece que un medio de un Estado sin prensa libre (agencia o televisión estatal) pasa a 'revisar'. No hay resultados en verificadores (E5), pero su ausencia tampoco aporta información positiva. El titular de E6 ('contra agresión estadounidense a Cuba') refuerza una línea editorial fuertemente alineada con gobiernos de izquierda latinoamericanos. Pesa más la condición de medio estatal bajo control gubernamental venezolano que la simple condición de cadena de TV; el veredicto es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/telesurtv.net",
+      "own": false,
+      "text": "Dominio registrado el 2005-04-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.telesurtv.net/",
+      "own": true,
+      "text": "título: Inicio - teleSUR; og:site_name: teleSUR; descripción: teleSUR"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Telesur",
+      "own": false,
+      "text": "Telesur. canal de televisión multiestatal latinoamericano. Telesur es un canal de televisión abierta multiestatal de noticias, con sede central en la ciudad de Caracas, Venezuela. Opera bajo el nombre legal de La Nueva Televisión del Sur C.A. Fue fundada en enero de 2005 bajo la jurisdicción del Ministerio del Poder Popular para la Comunicación y la Información de Venezuela, inició sus transmisiones el 24 de julio de 2005 desde el Teatro Teresa Carreño de Caracas, capital de Venezuela."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q310659",
+      "own": false,
+      "text": "TeleSUR: canal de televisión multiestatal latinoamericano. Es: canal de televisión temático, emisora de televisión. País: Venezuela. Desde: 2005. Web oficial: http://www.telesurtv.net (el dominio telesurtv.net)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22telesurtv.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España se moviliza en 60 localidades contra agresión estadounidense a Cuba"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

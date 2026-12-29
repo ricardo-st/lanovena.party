@@ -1,0 +1,17 @@
+domain: rosarionoticias.gob.ar
+name: 'Rosario Noticias'
+status: aprobado
+kind: oficial
+country: AR
+language: es
+owner: 'Municipalidad de Rosario'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Dominio bajo .gob.ar (gobierno local argentino); contenido consistente con comunicación oficial municipal.'
+  - 'Sin resultados en verificadores; no hay señales negativas pero tampoco confirmación externa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rosarionoticias.gob.ar' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rosarionoticias.gob.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

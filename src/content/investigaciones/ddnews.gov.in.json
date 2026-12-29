@@ -1,0 +1,46 @@
+{
+  "domain": "ddnews.gov.in",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que DD News es una cadena de televisión gubernamental india, dependiente del público Prasar Bharati/Doordarshan, con dominio oficial ddnews.gov.in. La evidencia propia (E2, E3) describe un canal de noticias estatal indio con alcance nacional. Sin embargo, India no figura en los índices de libertad de prensa como un país con prensa plenamente libre; se trata de un medio estatal bajo control gubernamental. La regla establece que un medio de un Estado sin prensa libre (agencia o televisión estatal) es 'revisar'. No hay verificaciones disponibles (HTTP 429), lo que impide confirmar fiabilidad adicional. Se califica como 'revisar' por tratarse de televisión estatal.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ddnews.gov.in",
+      "own": false,
+      "text": "Dominio registrado el 2005-03-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ddnews.gov.in/",
+      "own": true,
+      "text": "título: मुखपृष्ठ | डीडी न्यूज़"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://ddnews.gov.in/about-us/",
+      "own": true,
+      "text": "डीडीन्यूज़लाइव डीडीन्यूज़लाइव द्वारा ट्वीट होम हमारे बारे में हमारे बारे में डीडी न्यूज देश का एकमात्र स्थलीय सह उपग्रह समाचार चैनल है। भारत के लोक सेवा प्रसारक का समाचार चैनल बिना सनसनीखेज़ के साथ-साथ विभिन्न प्रकार की राय लेकर संतुलित, निष्पक्ष और सटीक समाचार देने की अपनी ज़िम्मेदारी का सफलतापूर्वक निर्वहन कर रहा है। डीडी-न्यूज़ चैनल को 3 नवंबर 2003 को डीडी-मेट्रो को 24 घंटे के समाचार चैनल में परिवर्तित करके लॉन्च किया गया था। इसका सैटेलाइट फ़ुटप्रिंट पूरे देश में उपलब्ध है। डीडी न्यूज की स्थलीय पहुंच देश की आबादी के हिसाब से 49% और क्षेत्रफल के हिसाब से 25% है। डीडी न्यूज वर्तमान में हिंदी, अंग्रेजी, उर्दू और संस्कृत भाषाओं में समाचार सामग्री तैयार कर रहा है। 17 घंटे से अधिक के लाइव प्रसारण में इन भाषाओं में 30 से अधिक समाचार बुलेटिनों का प्रसारण शामिल है। इसके अलावा डीडी न्यूज की 14 क्…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q349806",
+      "own": false,
+      "text": "DD News: Indian Government News Channel. Es: emisora de televisión, programa de noticias. País: India. Desde: 2003. Web oficial: https://ddnews.gov.in/ (el dominio ddnews.gov.in)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "France’s Mistral launches AI model it says outperforms some Chinese rivals"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

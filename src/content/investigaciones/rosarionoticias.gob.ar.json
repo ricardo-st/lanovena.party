@@ -1,0 +1,32 @@
+{
+  "domain": "rosarionoticias.gob.ar",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está bajo .gob.ar (E1), lo que indica una web oficial del gobierno local, en este caso la Municipalidad de Rosario. El titular citado (E3) es coherente con comunicación institucional municipal sobre obras y cortes de calle. Sin embargo, no se pudo acceder a la home page para confirmar la identidad editorial ni el propietario explícitamente. No hay verificaciones disponibles (E2). Al tratarse de un dominio gubernamental local (.gob.ar) cuya función es comunicar actividades oficiales del municipio, se puede aceptar como fuente primaria/organizador, aunque la imposibilidad de cargar la web resta confirmación directa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/rosarionoticias.gob.ar",
+      "own": false,
+      "text": "Dominio registrado el 2012-08-22."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22rosarionoticias.gob.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Municipalidad anuncia los cortes de calle por obras en el centro para hoy"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://rosarionoticias.gob.ar/\": context deadline exceeded"
+  ]
+}

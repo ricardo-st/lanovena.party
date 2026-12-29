@@ -1,0 +1,17 @@
+domain: reporteconfidencial.info
+name: 'Reporte Confidencial'
+status: revisar
+kind: digital
+country: VE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin página legal ni propietario identificable; el propio medio declara ser ''red social informativa'' con lema cuestionable.'
+  - 'No aparece en Wikipedia, Wikidata ni verificadores externos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/reporteconfidencial.info' }
+  - { label: 'Página principal', url: 'https://reporteconfidencial.info/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22reporteconfidencial.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

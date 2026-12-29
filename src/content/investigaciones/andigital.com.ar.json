@@ -1,0 +1,44 @@
+{
+  "domain": "andigital.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "ANDigital se presenta como una agencia de noticias digital argentina (E2, E3), con contenido periodístico variado (política, economía, gremiales, municipios) y edición numerada (Nº4665), lo que indica actividad editorial sostenida desde al menos 2014 (E1). Sin embargo, no hay pruebas externas: no aparece en verificadores (E4), ni se aporta Wikipedia o Wikidata que confirmen su naturaleza. El titular sobre encuestas (E5) sugiere cobertura noticiosa real. La ausencia de propietario identificado y la falta de validación externa impiden aprobarlo; se requiere revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/andigital.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2014-08-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://andigital.com.ar/",
+      "own": true,
+      "text": "título: ANDigital; og:site_name: ANDigital; descripción: Agencia de Noticias Digital"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://andigital.com.ar/nota/145833/seis-anos-de-aborto-legal-en-argentina-demoras-para-conseguir-turnos-y-falta-de-medicamentos/",
+      "own": true,
+      "text": "--\u003e martes 29 de diciembre de 2026 - Edición Nº4665 Inicio Política Economía Gremiales Municipios Deportes Interés general Campo Espectáculos Policiales y Judiciales Inicio Política Economía Gremiales Municipios Deportes Interés general Campo Espectáculos Policiales y Judiciales --\u003e 29/12/26 Inicio Política Economía Gremiales Municipios Deportes Interés general Campo Espectáculos Policiales y Judiciales Política | 28 dic 2026 Salud Seis años de aborto legal en Argentina: demoras para conseguir turnos y falta de medicamentos Desde 2024, el Gobierno de Javier Milei no compra ni distribuye fármacos esenciales y la cantidad de mujeres cubiertas con anticonceptivos cayó un 93 %. Según un relevamiento de Amnistía Internacional, las desigualdades entre provincias se profundizan. Retiro del Estado…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22andigital.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta: La Libertad Avanza lidera, pero Milei empata con Kicillof en un balotaje"
+    }
+  ],
+  "failures": []
+}

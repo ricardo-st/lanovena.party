@@ -1,0 +1,47 @@
+{
+  "domain": "elobservador.com.uy",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que elobservador.com.uy es la web oficial del diario uruguayo El Observador, fundado en 1991. Wikipedia (E2) es una página de desambiguación que lista varios medios con ese nombre pero no vincula directamente este dominio con ninguno de ellos. Sin embargo, la regla establece que si Wikidata describe el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba. E4 no señala al medio. No hay prueba externa de propietario ni de redacción identificada. Se aprueba por ser un diario conocido según Wikidata, pero con fiabilidad reducida por falta de información sobre propiedad y equipo editorial.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elobservador.com.uy/espana",
+      "own": true,
+      "text": "título: El Observador: Noticias de España y del mundo; og:site_name: El Observador; descripción: Mantente informado con las últimas noticias de España en El Observador. Actualidad, política, sociedad y más desde España."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Observador",
+      "own": false,
+      "text": "El Observador. página de desambiguación de Wikimedia. El Observador puede referirse a:El Observador (1991), diario uruguayo. El Observador (1970), diario chileno; El Observador (1980), un periódico estadounidense. El Observador' (1953-2012), noticiario venezolano; El Observador (1899), periódico español; El Observador(1916-1934), semanario español; El Observador (1848-1853), periódico español; El Observador, revista española; El Observador de la Actualidad (1990-1993), diario catalán; El Observador (1981-1984), diario peruano."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q892935",
+      "own": false,
+      "text": "El Observador: periódico de Uruguay. Es: diario. País: Uruguay. Desde: 1991. Web oficial: https://www.elobservador.com.uy/ (el dominio elobservador.com.uy)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elobservador.com.uy%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "BROU advierte por intentos de estafa con mail falso que pide datos de cuentas de clientes - subrayado.com.uy (subrayado.com.uy)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Evacuaron un tren de alta velocidad que cubría la ruta Barcelona-Madrid tras chocar contra dos jabalíes"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

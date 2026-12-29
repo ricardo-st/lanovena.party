@@ -1,0 +1,44 @@
+{
+  "domain": "lamiradanorte.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "La Mirada Norte se presenta como medio digital local de Alcobendas, San Sebastián de los Reyes y zona norte de Madrid (E2, E3). Sin embargo, no se ha identificado propietario ni empresa editora en ninguna prueba externa. No hay resultados en verificadores (E4), pero la ausencia de señalamientos tampoco avala su fiabilidad. Tampoco se encuentra entrada en Wikipedia o Wikidata que respalde su condición de medio establecido. La fecha de registro del dominio es de 2019 (E1), lo cual es un dato aislado que no basta para aprobar. Sin prueba externa que confirme identidad editorial ni trayectoria, corresponde enviar a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lamiradanorte.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-11-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.lamiradanorte.com/",
+      "own": true,
+      "text": "título: La Mirada Norte - La Mirada Norte | Noticias y Actualidad de Alcobendas, Sanse y Zona Norte de Madrid; og:site_name: La Mirada Norte; descripción: La Mirada Norte | Noticias y Actualidad de Alcobendas, Sanse y Zona Norte de Madrid"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lamiradanorte.com/quienes-somos",
+      "own": true,
+      "text": "Saltar al contenido Actualidad Elecciones 29N Opinión Economía y empresas Educación Deporte y vida sana Movilidad y motor Más… Moda y Tendencias Mundo Animal Cultura y entretenimiento Zonas La Moraleja El Soto El Encinar Valdebebas Las Tablas Sanchinarro Suscríbete La Mirada Norte es un medio de comunicación del Norte de Madrid. Nuestro objetivo es informar de los acontecimientos de manera veraz y con una óptica objetiva. El formato local hace que el posicionamiento de la empresa en una zona concreta sea más cercano al cliente y por lo tanto más efectivo, y que sea un medio de información periodística, también hace que el lector llegue a visualizar ese impacto publicitario en un porcentaje mayor que de otras formas de publicidad directa. Puedes contactar con nosotros en info@lamiradanorte.…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lamiradanorte.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Conciertos, belenes y exposiciones para despedir y dar la bienvenida a 2027 en el norte de Madrid"
+    }
+  ],
+  "failures": []
+}

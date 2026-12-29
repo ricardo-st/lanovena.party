@@ -1,0 +1,44 @@
+{
+  "domain": "algecirasalminuto.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a Marte Comunicacion como titular del dominio, con domicilio en Algeciras (Cádiz), lo que satisface el criterio de propietario identificado. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar, y no existe ninguna: E4 confirma que los verificadores no tienen resultados sobre este medio, pero la ausencia de hallazgos no equivale a aval. No se dispone de Wikipedia ni Wikidata que corroboren su condición de medio periodístico. El contenido de los titulares (E5) parece local y verosímil, pero sin confirmación externa no puedo aprobarlo. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/algecirasalminuto.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-09-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://algecirasalminuto.com/",
+      "own": true,
+      "text": "título: Algeciras AlMinuto | Noticias de Algeciras; og:site_name: Algeciras al Minuto; descripción: Algeciras al minuto - Tu portal de noticias online al minuto, Diario de Algeciras. Toda la actualidad del Campo de Gibraltar al minuto"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://algecirasalminuto.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido MENU MENU Diario Digital | 29 de diciembre de 2026 05:02 Search Inicio Opinión Sucesos Actualidad Ocio/Cultura Comarca Deportes Economia CNE Salud Inicio Opinión Sucesos Actualidad Ocio/Cultura Comarca Deportes Economia CNE Salud Aviso Legal Redacción 20/03/2022 12:02 TÉRMINOS Y CONDICIONES EN LA UTILIZACIÓN DE LA PAGINA WEB Información general La página www.algecirasalminuto.com es un dominio en Internet, que contiene un portal o página Web, cuya titularidad es de Marte Comunicacion (en adelante La Empresa), con domicilio social Algeciras, Cádiz La página Web tiene por objeto facilitar al usuario y clientes información relativa a las actividades y servicios de la organización. Con esta pagina Web, se pretende prestar un servicio útil, por lo que las sugerencias de los usua…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22algecirasalminuto.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Jacinto Muñoz reivindica la unión de los doce concejales del PP a los dos meses de la moción de censura en Algeciras"
+    }
+  ],
+  "failures": []
+}

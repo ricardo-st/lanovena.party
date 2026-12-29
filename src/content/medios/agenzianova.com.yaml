@@ -1,0 +1,16 @@
+domain: agenzianova.com
+name: 'Agenzia Nova'
+status: aprobado
+kind: agencia
+country: IT
+language: it
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata la describe como agencia de noticias italiana con web oficial en este dominio; sin señalamientos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/agenzianova.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q141917655' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agenzianova.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

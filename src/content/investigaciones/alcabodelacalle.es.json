@@ -1,16 +1,16 @@
 {
   "domain": "alcabodelacalle.es",
   "status": "revisar",
-  "vettedAt": "2026-12-17",
+  "vettedAt": "2026-12-29",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como periódico digital (E1), pero no hay prueba externa que lo respalde: RDAP no disponible, sin página legal accesible y sin propietario identificable. No aparece en verificadores (E2), aunque la ausencia de resultados no es confirmación de fiabilidad. Los titulares disponibles (E3) no permiten valorar sesgo ni calidad editorial. Sin Wikipedia, Wikidata ni ninguna fuente externa que confirme identidad, propiedad o trayectoria, no se puede aprobar.",
+  "reasoning": "El propio medio se identifica como periódico local del sur de Madrid (E1), pero no hay prueba externa que lo respalde: no consta página legal, ni RDAP, ni resultado en verificadores (E2). Sin Wikipedia, Wikidata ni ninguna fuente independiente que confirme su existencia como medio establecido, y sin propietario ni redacción identificables, las pruebas son insuficientes para aprobarlo. Podría ser un medio legítimo de proximidad o una operación SEO sin criterio editorial claro; la ausencia de resultados en verificadores no es concluyente en ningún sentido. Con estas dudas, corresponde marcarlo para revisión.",
   "evidence": [
     {
       "id": "E1",
       "label": "Página principal",
       "url": "https://alcabodelacalle.es/",
       "own": true,
-      "text": "título: Inicio - Periodico Al Cabo de la Calle; og:site_name: Periodico Al Cabo de la Calle"
+      "text": "título: Noticias del sur de Madrid: Getafe, Leganés, Alcorcón - Al Cabo de la Calle; og:site_name: Al Cabo de la Calle; descripción: Periódico del sur de Madrid. Noticias locales y última hora de Getafe, Leganés, Alcorcón, Fuenlabrada, Pinto, Valdemoro, Humanes y Arroyomolinos."
     },
     {
       "id": "E2",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Un juzgado de Madrid abre una investigación a Tezanos tras la denuncia de Manos Limpias por la presunta manipulación de las encuestas del CIS"
+      "text": "La Comunidad invierte 2,4 millones de euros en el mantenimiento y mejora de Bosquesur"
     }
   ],
   "failures": [

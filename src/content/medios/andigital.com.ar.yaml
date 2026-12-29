@@ -1,0 +1,18 @@
+domain: andigital.com.ar
+name: 'ANDigital'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Medio con antigüedad y volumen editorial considerable, pero sin prueba externa que confirme fiabilidad.'
+  - 'Sin resultados en verificadores ni referencias externas independientes.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/andigital.com.ar' }
+  - { label: 'Página principal', url: 'https://andigital.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://andigital.com.ar/nota/145833/seis-anos-de-aborto-legal-en-argentina-demoras-para-conseguir-turnos-y-falta-de-medicamentos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22andigital.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

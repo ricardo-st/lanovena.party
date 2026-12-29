@@ -1,9 +1,9 @@
 {
   "domain": "eldiariodemadrid.es",
   "status": "revisar",
-  "vettedAt": "2026-12-27",
+  "vettedAt": "2026-12-29",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E2 (Wikipedia) describe El Diario de Madrid como un medio digital español fundado en 2024, pero no lo califica explícitamente como periódico, diario, agencia ni revista; lo denomina 'medio de comunicación digital', lo que no activa la regla de aprobación automática. No se ha identificado propietario ni redacción (sin página legal, sin RDAP). Los verificadores no tienen resultados (E3), lo cual no aporta información positiva. La web parece tener titulares de contenido local convencional (E4), pero la falta de datos sobre propiedad y redacción, sumada a su reciente creación, impide aprobarlo con confianza. Se decide revisar.",
+  "reasoning": "E2 (Wikipedia) confirma que El Diario de Madrid es un medio digital español fundado en 2024, dedicado a información local de Madrid. Sin embargo, la propia Wikipedia no identifica propietario ni empresa editora. No hay página legal accesible (no se encontró enlace), y RDAP devolvió 404, por lo que no puede confirmarse quién está detrás del proyecto. E3 muestra que los verificadores no tienen señalamientos, pero una ausencia de resultados no prueba fiabilidad. Al ser un medio muy reciente (2024), sin propietario identificado y sin redacción visible, no se cumplen los requisitos para aprobarlo; se deriva a revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El tiempo en Madrid hoy: lluvia por la mañana, claros por la tarde y viento fuerte en la Sierra | Autobuses gratuitos de EMT por el corte de la Línea 6 de Metro: recorrido y horarios hasta el 4 de enero | El buen sindicato"
+      "text": "Bosquesur recibirá 2,4 millones de euros para renovar sus caminos, zonas verdes y áreas de ocio | Madrid destina 4,5 millones de euros a un centro para conectar startups, grandes empresas e inversores"
     }
   ],
   "failures": [

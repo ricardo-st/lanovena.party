@@ -1,0 +1,15 @@
+domain: agentspulse.github.io
+name: 'AgentsPulse'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sitio en GitHub Pages sin propietario ni redacción identificados por fuentes externas.'
+  - 'No consta en Wikipedia, Wikidata ni verificadores; las pruebas son solo autodeclarativas.'
+evidence:
+  - { label: 'Página principal', url: 'https://agentspulse.github.io/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://agentspulse.github.io/about/' }
+vettedAt: 2026-12-29
+vettedBy: modelo

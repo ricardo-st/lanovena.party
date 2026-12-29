@@ -1,0 +1,19 @@
+domain: plenainclusionmadrid.org
+name: 'Plena Inclusión Madrid'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia confirman que es una ONG reconocida en España vinculada al movimiento de discapacidad intelectual.'
+  - 'Publica sobre sus propias actividades, encaja como fuente primaria tipo ''organizador''.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/plenainclusionmadrid.org' }
+  - { label: 'Página principal', url: 'https://plenainclusionmadrid.org/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Mar%C3%ADa_Luisa_de_Ram%C3%B3n-Laca_Blanco' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q111201252' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22plenainclusionmadrid.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

@@ -1,0 +1,40 @@
+{
+  "domain": "tvperu.gob.pe",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que TV Perú es una emisora de televisión peruana con web oficial en tvperu.gob.pe, lo cual cumple el criterio de aprobación por prueba externa. El dominio .gob.pe indica que es un organismo estatal. Sin embargo, no se ha verificado la situación de libertad de prensa en Perú ni el grado de independencia editorial respecto al gobierno. Los verificadores no arrojan resultados negativos (E3), pero tampoco hay pruebas externas sobre su propietario o línea editorial. Al tratarse de televisión estatal y no poder confirmar independencia editorial plena, se opta por 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://tvperu.gob.pe/",
+      "own": true,
+      "text": "título: Portada TVPerú | tvperu.gob.pe; og:site_name: tvperu.gob.pe | #NosUne; descripción: El canal de todos los peruanos, con la mayor cobertura informativa del país, brindando educación y entretenimiento en su programación, a través de sus diversas producciones, que buscan integrar al Perú en torno a su cultura, costumbres y tradiciones, en todas sus expresiones."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q104413622",
+      "own": false,
+      "text": "TV Perú 7.2: canal de televisión radial peruano. Es: emisora de televisión. Web oficial: https://www.tvperu.gob.pe/ (el dominio tvperu.gob.pe)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tvperu.gob.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dictan prisión preventiva para policías investigados por presunta coima a surcoreano"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

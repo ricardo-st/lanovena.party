@@ -1,0 +1,18 @@
+domain: mostoleshoy.com
+name: 'MostolesHoy'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio local de Móstoles con actividad editorial extensa, pero toda la información es autodeclarada.'
+  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mostoleshoy.com' }
+  - { label: 'Página principal', url: 'https://mostoleshoy.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://mostoleshoy.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mostoleshoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

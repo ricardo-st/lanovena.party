@@ -1,0 +1,44 @@
+{
+  "domain": "radiohoy.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Según E2 y E3, Radio Hoy se presenta como una radio digital de Santa Marta (Colombia) con sección noticiosa amplia (política, judicial, deportes, etc.). Sin embargo, no hay ninguna prueba externa que respalde su fiabilidad: no consta en Wikipedia ni Wikidata, y no se ha encontrado verificación independiente. La única mención en verificadores (E4) parece referirse a un hecho citado por otro medio, no a una verificación directa de Radio Hoy. El propietario no está identificado en ninguna prueba. Al faltar pruebas externas que confirmen su trayectoria editorial y no poder aprobar solo con la información del propio medio, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/radiohoy.com",
+      "own": false,
+      "text": "Dominio registrado el 2010-04-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.radiohoy.com/",
+      "own": true,
+      "text": "título: RADIO HOY - La radio digital de Santa Marta; og:site_name: RadioHoy; descripción: RADIO HOY la Radio Digital que identifica a Santa Marta ante el mundo. Programación Noticiosa, Deportiva, Musical y de Entretenimiento"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.radiohoy.com/2026/12/28/juan-manuel-santos-califica-como-ilegal-la-operacion-militar-de-ee-uu-en-cuba/843853/",
+      "own": true,
+      "text": "HOME ACTUALIDAD NOTICIOSA EL CARTEL DEPORTIVO CIUDAD LOCALES JUDICIAL MAGDALENA JUDICIAL NACIONAL ENTRETENIMIENTO REGIONAL POLÍTICA INTERNACIONAL ACTUALIDAD DEPORTES ECONOMÍA COLUMNISTAS CONTACTO NACIÓN Buscar RADIO HOY RADIO HOY lunes, diciembre 28, 2026 Facebook Instagram Telegram X Youtube ﻿ HOME ACTUALIDAD NOTICIOSA EL CARTEL DEPORTIVO CIUDAD LOCALES JUDICIAL MAGDALENA JUDICIAL NACIONAL ENTRETENIMIENTO REGIONAL POLÍTICA INTERNACIONAL ACTUALIDAD DEPORTES ECONOMÍA COLUMNISTAS CONTACTO NACIÓN VER MÁS Buscar INICIO ACTUALIDAD NOTICIOSA EL CARTEL DEPORTIVO LOCALES NACIÓN INTERNACIONAL POLITICA JUDICIAL DEPORTES JUDICIAL NACIONAL VER MÁS Buscar Inicio Política Política Juan Manuel Santos califica como “ilegal” la operación militar de EE.UU. en Cuba diciembre 28, 2026 0 Facebook X WhatsApp Co…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22radiohoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "‘Todo es falso, lo usaron para campaña política’: Cr. Gélvez - MiPutumayo Noticias (MiPutumayo Noticias)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mataron a ‘El Niño Cabezón’ entre Ciénaga y Puebloviejo | Crev abrió curso para socorrista voluntario"
+    }
+  ],
+  "failures": []
+}

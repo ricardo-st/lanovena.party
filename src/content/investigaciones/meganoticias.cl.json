@@ -1,0 +1,40 @@
+{
+  "domain": "meganoticias.cl",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe Meganoticias como un noticiero chileno emitido por Mega, clasificado como programa de televisión, con web oficial en meganoticias.cl. La regla establece que si Wikidata o Wikipedia describen el medio como periódico, diario, cadena de televisión o radio, agencia o revista, con la web oficial en este dominio y sin señalamiento de verificadores, se aprueba aunque no conste el propietario. No hay resultados en verificadores (E3), lo cual no prueba fiabilidad pero tampoco genera veto. El medio pertenece a Mega, canal de televisión chileno, lo que le da trazibilidad institucional. Se aprueba como medio televisivo chileno.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.meganoticias.cl/",
+      "own": true,
+      "text": "título: Meganoticias - Principales noticias de Chile y el mundo - Meganoticias; og:site_name: meganoticias.cl; descripción: Encuentre en Meganoticias, las noticias de Chile y el mundo. Todas las noticias de último minuto, deportes, tendencias, dato útil en todo momento con Meganoticias."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6009126",
+      "own": false,
+      "text": "Meganoticias: noticiero chileno emitido por Mega. Es: programa de televisión. Web oficial: https://www.meganoticias.cl/ (el dominio meganoticias.cl)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22meganoticias.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Suprema abre debate sobre privacidad: avala que la Fiscalía use el rostro de imputados para desbloquear sus celulares"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "mostoleshoy.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio mostoleshoy.com está registrado desde 2014 (E1) y se presenta como medio de noticias local de Móstoles con amplia actividad editorial: fiestas, deportes, vivienda, comercios, colegios, podcasts (E3). Sin embargo, no se ha encontrado ninguna prueba externa que lo respalde: no hay entrada en Wikipedia ni Wikidata, y los verificadores no arrojaron resultados (E4). La información disponible proviene exclusivamente del propio medio (E2, E3), lo cual no basta para aprobarlo según las reglas. Podría tratarse de un medio digital local legítimo, pero sin confirmación externa la duda persiste. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/mostoleshoy.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-10-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://mostoleshoy.com/",
+      "own": true,
+      "text": "título: mostoleshoy | mostoleshoy.com - Tus noticias de Móstoles; og:site_name: mostoleshoy.com; descripción: Todas las noticias de Móstoles en mostoleshoy.com. Mantente informado de toda la actualidad, noticias, eventos, ocio y deportes de tu ciudad. ¡Síguenos!"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://mostoleshoy.com/aviso-legal",
+      "own": true,
+      "text": "Facebook Instagram Linkedin RSS Telegram TikTok X WhatsApp Youtube mostoleshoy Actualidad Noticias Fiestas 2026 Programa Fiestas de Navidad Móstoles 2026 Programa Fiestas de Móstoles 2026 Programa de Fiestas del 2 de mayo Móstoles 2026 Programa Fiestas de Semana Santa Móstoles 2026 2025 Programa Fiestas de Navidad Móstoles 2025 Programa Fiestas de Móstoles 2025 Programa Fiestas del Orgullo Móstoles 2025 Programa de Fiestas del 2 de mayo Móstoles 2025 Programa Fiestas de Semana Santa Móstoles 2025 2024 Programa Fiestas de Navidad Móstoles 2024 Programa Fiestas de Móstoles 2024 Programa Conciertos Fiestas de Móstoles 2024 Programa de Fiestas del 2 de mayo Móstoles 2024 2023 Programa Fiestas de Móstoles 2023 Programa de Fiestas del 2 de mayo Móstoles 2023 2022 Programa Fiestas de Navidad Móst…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mostoleshoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Móstoles da un nuevo paso para llevar la Línea 10 de Metro hasta la ciudad"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,15 @@
+domain: robledodechavela.es
+name: 'Ayuntamiento de Robledo de Chavela'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'El propio medio identifica al Ayuntamiento de Robledo de Chavela como autor, funcionando como web oficial municipal.'
+  - 'Sin resultados en verificadores; sin señales de desinformación.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22robledodechavela.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

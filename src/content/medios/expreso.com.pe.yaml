@@ -1,0 +1,19 @@
+domain: expreso.com.pe
+name: 'Diario Expreso'
+status: aprobado
+kind: diario
+country: PE
+language: es
+orientation: der
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia lo identifican como periódico peruano con web oficial en este dominio.'
+  - 'No se hallan señalamientos de verificadores por contenido falso.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.expreso.com.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.expreso.com.pe/sobre-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Diario_Expreso' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q66371861' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22expreso.com.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

@@ -1,0 +1,53 @@
+{
+  "domain": "wsws.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El WSWS es el sitio web del Comité Internacional de la Cuarta Internacional, según Wikidata (E5) y su propio aviso legal (E3). Wikipedia lo menciona como centro de noticias e información en línea (E4), aunque no tiene un artículo propio como periódico con revisión independiente. Se identifica claramente como publicación trotskista marxista (E2, E3), con propietario y redacción identificados. No se pudieron consultar verificadores (HTTP 429), por lo que no hay confirmación externa sobre fiabilidad editorial. Su orientación política extremada (izquierda trotskista) y su carácter de órgano sectario ideológico, más que de medio informativo generalista, generan dudas sobre su fiabilidad periodística objetiva. Sin verificación externa disponible y dado su perfil ideológico marcado, se decide revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/wsws.org",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.wsws.org/en?redirect=true",
+      "own": true,
+      "text": "título: World Socialist Web Site - Marxist analysis, international working class struggles \u0026 the fight for socialism; og:site_name: World Socialist Web Site; descripción: Marxist analysis, international working class struggles \u0026 the fight for socialism"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.wsws.org/en/special/pages/icfi/wsws.html",
+      "own": true,
+      "text": "International Committee of the Fourth International About the ICFI History of the Fourth International Socialist Equality Party About the WSWS IYSSE Contact About the World Socialist Web Site The WSWS is the online publication of the world Trotskyist movement, the International Committee of the Fourth International, and its affiliated sections in the Socialist Equality Parties around the world. It launched publication in February 1998, and has been publishing continuously for the past 25 years. The WSWS aims to meet the need, felt widely today, for an intelligent appraisal of the problems of contemporary society. It addresses itself to the masses of people who are dissatisfied with the present state of social life, as well as its cynical and reactionary treatment by the establishment media…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Bill_van_Auken",
+      "own": false,
+      "text": "Bill van Auken. político estadounidense. Bill Van Auken es un político, reportero, escritor y activista del Socialist Equality Party. Actualmente, reside en la ciudad de Nueva York y es reportero a tiempo completo del World Socialist Web Site, centro en línea de noticias e información del Comité Internacional de la Cuarta Internacional (CICI), centrándose en América Latina. Para este, edita y escribe sobre el movimiento trostkista en Latinoamérica y sobre las operaciones imperialistas de Estados Unidos."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1377139",
+      "own": false,
+      "text": "World Socialist Web Site: website of the International Committee of the Fourth International (ICFI), which describes itself as an \"online newspaper of the international Trotskyist movement\". Es: sitio web. País: Estados Unidos. Desde: 1998. Web oficial: http://www.wsws.org (el dominio wsws.org)."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El rey de España hace un llamado a la «paz social» mientras la clase dominante prepara un gobierno de extrema derecha formado por el PP y Vox"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

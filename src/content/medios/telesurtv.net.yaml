@@ -1,0 +1,19 @@
+domain: telesurtv.net
+name: 'teleSUR'
+status: revisar
+kind: television
+country: VE
+language: es
+orientation: izq
+admiralty: D
+reasons:
+  - 'Canal de televisión multiestatal fundado bajo jurisdicción del Ministerio de Comunicación de Venezuela.'
+  - 'Venezuela no cuenta con prensa libre; se aplica la regla de ''revisar'' para medios estatales.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/telesurtv.net' }
+  - { label: 'Página principal', url: 'https://www.telesurtv.net/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Telesur' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q310659' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22telesurtv.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

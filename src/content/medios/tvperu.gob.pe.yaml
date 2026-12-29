@@ -1,0 +1,17 @@
+domain: tvperu.gob.pe
+name: 'TV Perú'
+status: revisar
+kind: television
+country: PE
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata confirma que es emisora de televisión peruana con este dominio como web oficial.'
+  - 'Es un medio estatal (dominio .gob.pe); sin pruebas suficientes sobre independencia editorial.'
+evidence:
+  - { label: 'Página principal', url: 'https://tvperu.gob.pe/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q104413622' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tvperu.gob.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

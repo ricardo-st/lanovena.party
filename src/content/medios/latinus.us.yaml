@@ -1,0 +1,20 @@
+domain: latinus.us
+name: 'LatinUS'
+status: aprobado
+kind: digital
+country: US
+language: es
+owner: 'Latinus Media Group LLC'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata lo identifican como portal de noticias con web oficial en latinus.us.'
+  - 'Propietario identificado: Latinus Media Group LLC.'
+evidence:
+  - { label: 'Página principal', url: 'https://latinus.us/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://latinus.us/p/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/LatinUS_(portal_de_noticias)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q112157557' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22latinus.us%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

@@ -1,0 +1,18 @@
+domain: diariodelamancha.com
+name: 'Diario de La Mancha'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide la identidad ni la fiabilidad del medio.'
+  - 'Propietario y redacción no identificados en el aviso legal.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/diariodelamancha.com' }
+  - { label: 'Página principal', url: 'https://diariodelamancha.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://diariodelamancha.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariodelamancha.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

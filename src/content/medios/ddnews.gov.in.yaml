@@ -1,0 +1,19 @@
+domain: ddnews.gov.in
+name: 'DD News'
+status: revisar
+kind: television
+country: IN
+language: hi
+owner: 'Prasar Bharati (Doordarshan)'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Cadena de televisión estatal india según Wikidata y su propio aviso legal.'
+  - 'Medio estatal de un país sin plena libertad de prensa: criterio de revisión.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ddnews.gov.in' }
+  - { label: 'Página principal', url: 'https://ddnews.gov.in/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://ddnews.gov.in/about-us/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q349806' }
+vettedAt: 2026-12-29
+vettedBy: modelo

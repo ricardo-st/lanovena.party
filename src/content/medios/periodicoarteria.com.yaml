@@ -1,0 +1,19 @@
+domain: periodicoarteria.com
+name: 'Periódico Arteria'
+status: revisar
+kind: digital
+country: CO
+language: es
+owner: 'Fundación Arteria (Nelly Peñaranda)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se identifica propietario (Fundación Arteria) y redacción, pero solo según el propio medio.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su condición de medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/periodicoarteria.com' }
+  - { label: 'Página principal', url: 'https://www.periodicoarteria.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.periodicoarteria.com/nelly-pe%C3%B1aranda' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22periodicoarteria.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

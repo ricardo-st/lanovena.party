@@ -1,0 +1,33 @@
+{
+  "domain": "enpozuelo.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 identifica a la titular (Paula López Cochero) con domicilio en Pozuelo de Alarcón, lo que permite identificar al propietario. E1 y E3 muestran una estructura editorial con secciones definidas y titulares de actualidad local. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio ni su fiabilidad. Se trata de un digital local de pequeño alcance, con una sola persona como titular, sin equipo redactor identificable más allá de la propietaria. La ausencia de verificaciones externas impide aprobarlo con confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.enpozuelo.es/",
+      "own": true,
+      "text": "título: En Pozuelo Toda la información sobre Pozuelo de Alarcón en Internet.; descripción: El medio de comunicación digital de Pozuelo de Alarcón, con el que podrás informarte de todo lo que hay y lo que pasa en el municipio."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.enpozuelo.es/condiciones_uso.asp",
+      "own": true,
+      "text": "Actualidad Pozuelo Política Sociedad Educación Cultura Deportes Lifestyle Elecciones Municipales Actualidad Aravaca Política Sociedad Educación Cultura Deportes Mujer Empoderada Gastronomía Motor Vivienda A fondo Pozuelo en Blanco y Negro Directorio Empresas Anunciarse en Enpozuelo.es Contacto I Quienes somos I BUSCAR Suscripción al Newsletter Inicio Actualidad Política Sociedad Noticias Comunidad Gastronomía LifeStyle Belleza Moda Salud Tiempo Libre Tecnología Educación Cultura Deportes Mujer Empoderada Enaravaca.es TRANSPORTE PÚBLICO ViVIENDA MOTOR EMPRESAS TUS GESTIONES CONTACTO Aviso legal y condiciones de uso El presente Aviso Legal y Condiciones Generales de Acceso y Utilización, en adelante en adelante \"Aviso Legal\", regulan el acceso, navegación y uso de la web, www.enpozuelo.es, e…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vuelos Iberia: Madrid aprueba 1.045.440 euros | Navidad cultural en Madrid: teatro y Chema Madoz"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

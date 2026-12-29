@@ -1,0 +1,17 @@
+domain: dib.com.ar
+name: 'Agencia DIB (Diarios Bonaerenses)'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad y fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dib.com.ar' }
+  - { label: 'Página principal', url: 'https://dib.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dib.com.ar/sociedad/la-provincia-creo-un-programa-contra-las-apuestas-ilegales-y-delitos-conexos-n58293' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dib.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

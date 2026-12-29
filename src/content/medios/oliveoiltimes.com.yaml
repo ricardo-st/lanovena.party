@@ -1,0 +1,19 @@
+domain: oliveoiltimes.com
+name: 'Olive Oil Times'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'Curtis Cord'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como publicación independiente del sector del aceite de oliva, fundado por Curtis Cord.'
+  - 'Sin señalamientos en verificadores de hecho.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/oliveoiltimes.com' }
+  - { label: 'Página principal', url: 'https://www.oliveoiltimes.com/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Olive_Oil_Times' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22oliveoiltimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

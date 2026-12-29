@@ -1,0 +1,26 @@
+{
+  "domain": "robledodechavela.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El titular en E2 atribuye el contenido al 'Ayto Robledo de Chavela', lo que indica que se trata de la web oficial del ayuntamiento (organizador público). Sin embargo, no se pudo acceder a la home page ni obtener datos RDAP, por lo que no hay confirmación externa. No aparece en verificadores (E1), pero tampoco hay señales negativas. Al tratarse de una fuente oficial municipal sobre sus propias noticias y con un solo titular como prueba, se aprueba con fiabilidad moderada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22robledodechavela.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ayudas de la Comunidad de Madrid para sustituir setos de arizónicas y prevenir incendios forestales | Ayto Robledo de Chavela"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://robledodechavela.es/\": context deadline exceeded"
+  ]
+}

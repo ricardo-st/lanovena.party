@@ -1,0 +1,18 @@
+domain: technosports.co.in
+name: 'TechnoSports Media Group'
+status: revisar
+kind: digital
+country: IN
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio.'
+  - 'El aviso legal no identifica propietario ni equipo editorial de forma clara.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/technosports.co.in' }
+  - { label: 'Página principal', url: 'https://technosports.co.in/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://technosports.co.in/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22technosports.co.in%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

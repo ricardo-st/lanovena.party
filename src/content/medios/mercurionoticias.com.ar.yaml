@@ -1,0 +1,19 @@
+domain: mercurionoticias.com.ar
+name: 'Mercurio Noticias'
+status: revisar
+kind: digital
+country: AR
+language: es
+owner: 'Mercurio Producciones'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la fiabilidad del medio.'
+  - 'Propietario y redacción identificados solo por el propio medio, sin verificación independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/mercurionoticias.com.ar' }
+  - { label: 'Página principal', url: 'https://www.mercurionoticias.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.mercurionoticias.com.ar/institucional/nosotros.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mercurionoticias.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

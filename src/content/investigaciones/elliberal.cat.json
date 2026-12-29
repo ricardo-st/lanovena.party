@@ -1,0 +1,46 @@
+{
+  "domain": "elliberal.cat",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se identifica como diario digital independiente de corte liberal (E1) y su aviso legal señala a VJM Economía y Finanzas On Line SL como titular, con datos registrales concretos (E2). Sin embargo, la entrada de Wikipedia (E3) es una simple página de desambiguación que no vincula este dominio con ningún artículo, por lo que no hay confirmación externa de que sea un periódico reconocido. No aparecen resultados en verificadores (E4), pero la ausencia de señalamientos tampoco avala la fiabilidad. La empresa titular tiene nombre genérico y el correo de contacto es un Gmail, lo que sugiere una operación pequeña o recién creada. Al faltar prueba externa que respalde la identidad periodística del medio, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.elliberal.cat/",
+      "own": true,
+      "text": "título: El Liberal - Diario independiente sobre Cataluña; og:site_name: El Liberal; descripción: El diario digital independiente y liberal, con las últimas noticias de actualidad sobre empresas, economía, política, ciencia y cultura en España."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elliberal.cat/aviso-legal/",
+      "own": true,
+      "text": "Facebook X Política Economía Sociedad Sucesos Defensa y Seguridad Deportes Opinión Entrevistas Buscar Buscar Facebook X Política Economía Sociedad Sucesos Defensa y Seguridad Deportes Opinión Entrevistas Aviso Legal 1.DATOS DE IDENTIFICACIÓN Web www.ellliberal.cat Titular: VJM Economía y Finanzas On Line SL Domiciliada en Sant Antoni Maria Clared, 24 1 derecha Barcelona 08037 Teléfono: 606985895 EMAIL: direccion.economiayfinanzas@gmail.com NIF B67495945 Inscrita Registro Mercantil de Barcelona TOMO 47084 Folio 178 Hoja 540598, inscripción 1. 2.ACEPTACIÓN DEL USUARIO Este Aviso Legal regula el acceso y utilización de la página web www.elliberal.cat (en adelante la “Web”) que LA COMPAÑÍA pone a disposición de los usuarios de Internet. Se entiende por usuario la persona que acceda, navegue, u…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Liberal",
+      "own": false,
+      "text": "El Liberal. página de desambiguación de Wikimedia. El Liberal puede referirse a:"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elliberal.cat%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Feijóo pedirá aplazar el Consejo Europeo al 28 de enero por la falta de información de Sánchez"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.cat/domain/elliberal.cat\": remote error: tls: handshake failure"
+  ]
+}

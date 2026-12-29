@@ -1,0 +1,33 @@
+{
+  "domain": "agentspulse.github.io",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "AgentsPulse es un sitio en GitHub Pages (agentspulse.github.io) que se presenta como una publicación de divulgación sobre investigación en agentes de IA (E1, E2). No hay prueba externa alguna: no aparece en Wikipedia, Wikidata ni en verificadores. El dominio gratuito de GitHub Pages y la ausencia total de propietario identificado o redacción conocida impiden verificar su fiabilidad editorial. Los fact checks no pudieron consultarse (HTTP 429), lo cual no aporta información. Sin embargo, el contenido descrito parece legítimo y enfocado en reseñas de papers técnicos. La falta de cualquier prueba externa y la naturaleza efímera de un subdominio gratuito obligan a marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://agentspulse.github.io/",
+      "own": true,
+      "text": "título: AI Agent Research, Papers \u0026 Surveys | AgentsPulse; og:site_name: AgentsPulse; descripción: Explore AI agent research through clear paper reviews, surveys, and practical explainers on agent evolution, architectures, tool use, evaluation, and safety."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://agentspulse.github.io/about/",
+      "own": true,
+      "text": "AgentsPulse AI Agent Research Digest Paper About @AgentsPulse Skip to content About AgentsPulse AI agent research, read clearly. For people building and studying agents: understand the mechanism, inspect the evidence, and decide what is worth testing next. Explore the self-evolution survey → A framework from our review of self-evolving agents. What AgentsPulse is AgentsPulse is a research publication for people building and studying AI agents. We turn papers, open-source projects, and engineering accounts into clear explanations of how systems work and where their limits lie. For researchers, that means a map of methods and open questions. For engineers, it means architectural trade-offs worth investigating before implementation. The goal is to help you choose what to read deeply and what…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "JEPA World Model: Inside ORIGIN-0's 1B Architecture and Multi-Domain Benchmarks"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

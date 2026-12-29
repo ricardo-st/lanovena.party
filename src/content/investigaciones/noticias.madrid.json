@@ -1,9 +1,9 @@
 {
   "domain": "noticias.madrid",
   "status": "revisar",
-  "vettedAt": "2026-12-25",
+  "vettedAt": "2026-12-29",
   "vettedBy": "modelo",
-  "reasoning": "El dominio noticias.madrid se registró en 2019 (E1) y el medio se autodenomina 'diario digital' de Madrid (E2), pero su aviso legal no identifica propietario ni redacción (E3). La entrada de Wikipedia encontrada (E4) corresponde a un periódico histórico distinto (1864-1866), no a este medio, por lo que no aporta validación externa. Los resultados de verificadores (E5) son sobre temas generales de Madrid y no señalan al medio. Sin prueba externa que confirme la identidad, propiedad o fiabilidad del medio, y con la regla de no aprobar solo por lo que el medio dice de sí mismo, la evidencia es insuficiente para aprobar.",
+  "reasoning": "El dominio noticias.madrid se registró en 2019 (E1) y se presenta como un 'diario digital' de actualidad madrileña (E2), pero el aviso legal (E3) no identifica propietario, empresa editora ni equipo redactor: solo hay política de cookies. La entrada de Wikipedia (E4) corresponde a un periódico homónimo de 1864-1866, sin relación con este sitio. No se pudo consultar verificadores (HTTP 429), por lo que no hay confirmación externa alguna. Los titulares (E5) son genéricos y sin autoría visible. Sin propietario identificado, sin prueba externa de fiabilidad y sin verificación posible, la regla exige 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -35,17 +35,12 @@
     },
     {
       "id": "E5",
-      "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22noticias.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
-      "own": false,
-      "text": "Desalojada puntualmente la Puerta del Sol por un falso aviso de bomba - Telemadrid (Telemadrid) | Ayuso tacha de \"brocha gorda\" culpar del fuego a la emergencia climática y aviva el bulo de la limpieza de montes - elDiario.es (elDiario.es) | El Gobierno de Isabel Díaz Ayuso desmiente que haya copago a los enfermos de ELA en Madrid - Telecinco (Telecinco) | Detenido un 'falso ejecutivo' cuando intentaba estafar 120.000 euros en Madrid - Telemadrid (Telemadrid) | Almeida busca su primera foto electoral en un \"vertedero\" de la Operación Campamento y le acusan de \"bulo\" - elDiario.es (elDiario.es)"
-    },
-    {
-      "id": "E6",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La Comunidad de Madrid Refuerza el SUMMA 112 con 25 Vehículos de Intervención Rápida para Emergencias Sanitarias"
+      "text": "Calefacción de gas en Madrid: cuánto subirá en enero de 2027"
     }
   ],
-  "failures": []
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
 }

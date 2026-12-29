@@ -1,0 +1,53 @@
+{
+  "domain": "expreso.com.pe",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Diario Expreso es un periódico peruano fundado en 1961 con web oficial en expreso.com.pe. Wikipedia (E3) lo describe como diario peruano conservador, lo que sitúa su orientación política a la derecha. El aviso legal (E2) identifica director (Antonio Ramírez Pando), redacción y oficina en Lima, aunque el texto contiene placeholders de Lorem ipsum. Los verificadores no han señalado al medio por difusión de bulos (E5). Con dos pruebas externas (Wikipedia y Wikidata) que lo describen como periódico, se cumple la regla de aprobación sin propietario corporativo identificado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.expreso.com.pe/",
+      "own": true,
+      "text": "título: Diario Expreso - Últimas noticias del Perú y el mundo; og:site_name: Diario Expreso; descripción: Últimas noticias del Perú y el mundo: política, economía, actualidad, judiciales, deportes, cultura, entretenimiento, salud y opinión en Diario Expreso."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.expreso.com.pe/sobre-nosotros/",
+      "own": true,
+      "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est? Odio fugiat dicta quod commodi quibusdam! --\u003e Contáctanos: Central telefónica: (511) 612-4000 Soporte: (511) 612-4000 – anexo 218 WhatsApp: 998258042 Términos y condiciones de uso: Políticas de privacidad --\u003e Redacción: redaccion.web@expreso.com.pe Publicidad: publicidad.web@expreso.com.pe Suscripciones: suscripciones@expreso.com.pe Oficina: Calle Luis Carranza 2280, Cercado (Lima, Perú) Director: Antonio Ramírez Pando Change privacy settings © Todos los derechos reservados para Expreso 2026"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Expreso",
+      "own": false,
+      "text": "Diario Expreso. página de desambiguación de Wikimedia. Diario Expreso puede referirse a:Diario Expreso (Ecuador), diario ecuatoriano fundado en 1973. Diario Expreso (Perú), diario peruano conservador, fundado en 1961."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q66371861",
+      "own": false,
+      "text": "Diario Expreso: diario peruano. Es: periódico. Desde: 1961. Web oficial: https://www.expreso.com.pe/ (el dominio expreso.com.pe)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22expreso.com.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "🔵⚪ Alfonso López-Chau informó que Ahora Nación evalúa solicitar la interpelación del ministro del Interior, César Astudillo, por su comportamiento y la falta de avances en la reforma policial. El senador señaló que su bancada reconsidera el respaldo que le - Instagram (Instagram) | 🗞️ ¡Aquí la portada del Diario Expreso para este jueves 1 de octubre de 2026! 📲 Visita nuestra web: https://www.expreso.com.pe/ - Instagram (Instagram) | 🔵⚪ Hernán Araníbar habría cobrado hasta S/15.000 por ofrecer empleos en el Congreso utilizando el nombre del diputado Harvey Colchado, quien negó cualquier vínculo con el denunciado. 📸 Foto: Difusión 📲 Visita nuestra página web: https://www.expreso. - Instagram (Instagram) | 🔴 Usó IA para falsificar un Yape de más de S/ 100 y fue condenado: ¿cuántos años de pri…"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso youtuber surcoreano: envían a prisión preventiva a dos policías investigados por cobrar coima"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

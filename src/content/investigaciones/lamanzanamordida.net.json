@@ -1,0 +1,51 @@
+{
+  "domain": "lamanzanamordida.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un portal especializado en Apple (E2), pero no hay prueba externa que confirme su identidad editorial ni su propietario. La única mención en Wikipedia (E4) corresponde a una revista de poesía peruana homónima, sin relación con este dominio. No se han encontrado verificaciones del medio (E5), lo cual no es positivo ni negativo por sí solo. El aviso legal (E3) no aporta datos del propietario ni del equipo redactor. Al faltar pruebas externas que identifiquen al medio como publicación establecida con redacción y propietario conocidos, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/lamanzanamordida.net",
+      "own": false,
+      "text": "Dominio registrado el 2018-10-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://lamanzanamordida.net/",
+      "own": true,
+      "text": "título: La Manzana Mordida - Portal sobre Apple con noticias y tutoriales sobre iPhone, iPad, Mac ...; og:site_name: La Manzana Mordida; descripción: Todo sobre Apple: actualidad, consejos, tutoriales y mucho más. Tu portal de referencia sobre iPhone, iPad, Mac, Apple Watch y sobre todo lo que rodea a la compañía de La Manzana Mordida"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://lamanzanamordida.net/estaticas/aviso-legal/",
+      "own": true,
+      "text": "X Navega gratis con cookies… Navegar por lamanzanamordida.net con publicidad personalizada, seguimiento y cookies de forma gratuita. i Para ello, nosotros y nuestros socios i necesitamos tu consentimiento i para el tratamiento de datos personales i para los siguientes fines: Almacenar la información en un dispositivo y/o acceder a ella Las cookies, los identificadores de dispositivos o los identificadores online de similares características (p. ej., los identificadores basados en inicio de sesión, los identificadores asignados aleatoriamente, los identificadores basados en la red), junto con otra información (p. ej., la información y el tipo del navegador, el idioma, el tamaño de la pantalla, las tecnologías compatibles, etc.), pueden almacenarse o leerse en tu dispositivo a fin de reconoc…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Carlos_Z%C3%BA%C3%B1iga_Segura",
+      "own": false,
+      "text": "Carlos Zúñiga Segura. escritor peruano. Carlos Zúñiga Segura fue un poeta y escritor peruano. Miembro de la Generación del 70, se destacó por su poesía andina de raíces míticas. Fue además, fundador de la revista de poesía La Manzana Mordida, y del sello editorial “Capulí”."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lamanzanamordida.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid activó Modo14 EducaMadrid: la IA gratuita para 30.000 alumnos"
+    }
+  ],
+  "failures": []
+}

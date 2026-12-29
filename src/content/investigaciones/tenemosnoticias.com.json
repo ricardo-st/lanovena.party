@@ -1,0 +1,44 @@
+{
+  "domain": "tenemosnoticias.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro desde 2015 (E1), pero esa fecha por sí sola no aporta credibilidad. El propio medio se presenta como portal de noticias de Latinoamérica y el Mundo (E2, E3), sin que se identifique propietario ni redacción en ninguna prueba externa. No hay entrada en Wikipedia, Wikidata ni verificadores (E4). Los titulares incluyen contenido de relleno SEO sobre cuernos de reno para coches con fecha futura absurda (diciembre 2026) (E3), lo cual es señal de granja de contenido o agregador generado con IA. Además, un titular cita como fuente europapress.es (E5), lo que sugiere que copian o agregan contenido ajeno. Sin pruebas externas que avalen su fiabilidad y con indicios claros de agregación/SEO, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tenemosnoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-06-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://tenemosnoticias.com/",
+      "own": true,
+      "text": "título: Últimas noticias de Latinoamérica y el Mundo | Tenemos Noticias; og:site_name: Tenemos Noticias de Latinoamérica y el Mundo; descripción: Infórmate con las últimas noticias de Venezuela, Latinoamérica y el Mundo en nuestro portal. Fuentes confiables y actualizadas - Tenemos Noticias de Hoy"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://tenemosnoticias.com/deportes/clasificadas-tenemosnoticias-com/son-legales-los-cuernos-de-reno-en-el-coche-la-razon-por-la-que-te-pueden-acarrear-una-multa-de-200-euros/",
+      "own": true,
+      "text": "Ir al contenido Ir al contenido Buscar Apóyanos Buscar: Nacionales Política Internacionales Economía Sucesos Deportes Entretenimiento Más Salud Tecnología Ciencia Cultura Opinión Gastronomía Viajes Videojuegos Blogs Última hora DEA confirma traslado a EE UU de Walid El Hage por presunto lavado ligado a esquemas de soborno del gobierno venezolano → Tenemos Noticias Nacionales Política Internacionales Economía Sucesos Deportes Entretenimiento Más Salud Tecnología Ciencia Cultura Opinión Gastronomía Viajes Videojuegos Blogs Apóyanos ¿Son legales los cuernos de reno en el coche? La razón por la que te pueden acarrear una multa de 200 euros Inicio › Deportes › ¿Son legales los cuernos de reno en el coche? La razón por la que te pueden acarrear una multa de 200 euros Deportes ¿Son legales los cu…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tenemosnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La UE evita condenar el ataque de EEUU a Cuba en un comunicado sin la firma de Eslovaquia | europapress.es"
+    }
+  ],
+  "failures": []
+}

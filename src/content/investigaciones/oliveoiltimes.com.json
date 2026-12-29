@@ -1,0 +1,46 @@
+{
+  "domain": "oliveoiltimes.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) confirma que Olive Oil Times es una publicación independiente del sector del aceite de oliva, fundada por Curtis Cord en 2010 con base en Newport, Rhode Island. Es un medio especializado de nicho con propietario y fundación identificados externamente. No hay resultados en verificadores (E4), lo cual no prueba fiabilidad pero tampoco genera señales negativas. El contenido es informativo sobre industria, salud y negocio, sin sesgo político aparente. Al ser una publicación identificada en Wikipedia con propietario concreto y enfoque editorial claro, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/oliveoiltimes.com",
+      "own": false,
+      "text": "Dominio registrado el 2009-11-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.oliveoiltimes.com/",
+      "own": true,
+      "text": "título: Olive Oil Times; og:site_name: Olive Oil Times; descripción: Olive oil news and information for consumers and industry professionals, covering health, production, business and culture."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Olive_Oil_Times",
+      "own": false,
+      "text": "Olive Oil Times. Independent industry publication based in Newport, Rhode Island, US. Olive Oil Times is an independent industry publication based in Newport, Rhode Island with offices in New York founded by Curtis Cord in 2010. It is the most-read source of information about olive oil."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22oliveoiltimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los precios del aceite de oliva virgen croata se disparan un 63,8 %"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

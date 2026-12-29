@@ -1,9 +1,9 @@
 {
   "domain": "elconstitucional.es",
   "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "vettedAt": "2026-12-29",
   "vettedBy": "modelo",
-  "reasoning": "E1 y E2 muestran una web con estructura de periódico digital con múltiples secciones, pero todo es autodescrito. E3 (Wikipedia) describe un periódico histórico homónimo (1837-1843), no el medio actual. E4 menciona a Hugo Pereira como lanzador del proyecto en ElPlural.com, lo que sugiere propietario identificable, pero no hay confirmación externa directa ni verificadores que avalen la fiabilidad del medio. No se ha encontrado entrada en Wikipedia para este medio concreto, ni resultado de verificadores. Sin prueba externa suficiente que confirme identidad editorial completa y fiabilidad, corresponde revisar.",
+  "reasoning": "La página principal (E1) se presenta como un periódico digital español, y el aviso legal (E2) muestra una estructura editorial extensa con múltiples secciones. Sin embargo, la entrada de Wikipedia (E3) corresponde a un periódico histórico完全不同 (Barcelona, 1837-1843), no al medio actual, por lo que no sirve como validación externa. No se ha podido consultar RDAP ni verificadores externos. El propio medio declara ser «contra la desinformación», pero esa autodescripción no es verificable sin pruebas externas. Los titulares en E4 parecen convencionales. Al faltar prueba externa que confirme la identidad del medio y su propietario, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -28,19 +28,13 @@
     },
     {
       "id": "E4",
-      "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22elconstitucional.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
-      "own": false,
-      "text": "Hugo Pereira lanzará ‘ElConstitucional.es’, que “no hará competencia a ‘The Objective’ o ‘El Debate’” - Elplural.com (Elplural.com) | Los españoles resisten la inflación en Navidad: el 69% gastará igual o más pese al deterioro de su economía - Howl.link (Howl.link) | Rufián advierte que desobedecerá si el Congreso elimina los 'pinganillos' - Howl.link (Howl.link)"
-    },
-    {
-      "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Las fechas que quedan hasta que Feijóo sea presidente pasan por el 28 de diciembre, el 7 de enero y la semana del 11"
+      "text": "Bruselas pide máxima moderación tras el ataque de Trump contra Cuba: exige respetar el derecho internacional y proteger a los civiles | Bruselas pide máxima moderación tras el ataque de Trump contra Cuba: exige respetar el derecho internacional y proteger a los civiles"
     }
   ],
   "failures": [
-    "RDAP: HTTP 404"
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
   ]
 }

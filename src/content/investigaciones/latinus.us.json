@@ -1,0 +1,53 @@
+{
+  "domain": "latinus.us",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen LatinUS como un portal de noticias mexicano con sede en Estados Unidos, activo desde 2020, con web oficial en este dominio. El aviso legal (E2) identifica a Latinus Media Group LLC como propietario. No hay resultados negativos en verificadores (E5), aunque su ausencia tampoco es confirmación positiva. Cumple la regla de aprobación por Wikipedia/Wikidata como medio de noticias con web oficial en el dominio. La orientación política no está clara por las pruebas, se marca n/a.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://latinus.us/",
+      "own": true,
+      "text": "título: LatinUS; og:site_name: LatinUS; descripción: Sitio web de LatinUS"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://latinus.us/p/aviso-legal",
+      "own": true,
+      "text": "Download our app EU México LATAM Mundo Economía Deportes Futbol Internacional Futbol Mexicano NFL Otros deportes Béisbol Boxeo Tenis Automovilismo Entretenimiento Cine Música Espectáculos TV Estilo de vida y cultura EU · México · LATAM · Mundo · Economía · Deportes · Entretenimiento · Estilo de vida y cultura Acerca de Aviso Legal Términos y Condiciones Aviso de privacidad Política Electoral Copyright © 2026 Latinus Media Group LLC. Todos los Derechos Reservados."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/LatinUS_(portal_de_noticias)",
+      "own": false,
+      "text": "LatinUS (portal de noticias). portal de noticias. Latinus es un portal de noticias mexicano con sede en Estados Unidos, fundado el 5 de diciembre de 2019 y activo desde el 7 de enero de 2020."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q112157557",
+      "own": false,
+      "text": "LatinUS: portal de noticias. Es: sitio web de noticias. País: Estados Unidos. Desde: 2019. Web oficial: https://latinus.us/ (el dominio latinus.us)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22latinus.us%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Estados Unidos emite alerta de viaje para CDMX, Guadalajara y Monterrey por protestas en rechazo al ataque en Cuba"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

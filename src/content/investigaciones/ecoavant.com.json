@@ -1,0 +1,44 @@
+{
+  "domain": "ecoavant.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a ECOAVANT FP como responsable, con NIF y domicilio en Barcelona, pero se trata de una empresa individual ('FP' sugiere formación profesional o similar), no de una redacción periodística. No hay prueba externa (Wikipedia, Wikidata) que respalde su condición de medio (regla: nunca aprobar solo por lo que el medio dice de sí mismo). Los verificadores no tienen resultados sobre este dominio (E4), lo cual tampoco aporta fiabilidad. El titular de E5 menciona un año lejano (2026), lo que podría indicar contenido generado automáticamente o especulativo. Sin criterio editorial identificable ni equipo redactor, el sitio encaja como blog o granja de contenido sin estructura periodística. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ecoavant.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-03-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ecoavant.com/",
+      "own": true,
+      "text": "título: Noticias sobre medio ambiente | EcoAvant.com; og:site_name: EcoAvant.com; descripción: Consulta toda la información y noticias sobre medio ambiente en EcoAvant.com, ecología, cambio climático, energías renovables y muchas otras"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ecoavant.com/aviso-legal.html",
+      "own": true,
+      "text": "Home Aviso legal AVISO LEGAL LEY DE LOS SERVICIOS DE LA SOCIEDAD DE LA INFORMACIÓN (LSSI) ECOAVANT FP, responsable del sitio web, en adelante RESPONSABLE, pone a disposición de los usuarios el presente documento, con el que pretende dar cumplimiento a las obligaciones dispuestas en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSICE), BOE N º 166, así como informar a todos los usuarios del sitio web respecto a cuáles son las condiciones de uso. Toda persona que acceda a este sitio web asume el papel de usuario, comprometiéndose a la observancia y cumplimiento riguroso de las disposiciones aquí dispuestas, así como a cualquier otra disposición legal que fuera de aplicación. ECOAVANT FP se reserva el derecho de modificar cualquier t…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ecoavant.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026"
+    }
+  ],
+  "failures": []
+}

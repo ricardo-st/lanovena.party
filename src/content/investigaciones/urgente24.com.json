@@ -1,0 +1,44 @@
+{
+  "domain": "urgente24.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "E2 y E3 identifican Urgente24 como un diario digital argentino con más de 28 años de trayectoria, pero solo según su propia información. No se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad ni su condición de medio establecido. El contenido de E3 muestra titulares con fuerte seslope editorial hacia la derecha argentina. Sin una prueba externa que respalde la verificación del medio, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/urgente24.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-10-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://urgente24.com/",
+      "own": true,
+      "text": "título: Urgente24 | Últimas noticias de Argentina y el mundo; og:site_name: Urgente24 - primer diario online con las últimas noticias de Argentina y el mundo en tiempo real; descripción: Últimas noticias de Argentina, actualidad, economía y deportes en tiempo real. El diario digital argentino con más de 28 años de trayectoria."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://urgente24.com/mundo/atencion-donald-trump-no-consigue-consenso-el-sueno-marco-rubio-cuba-n639350",
+      "own": true,
+      "text": "Últimas noticias Actualidad Argentina El Bonaerense El Porteño Justicia Política Policiales Sociedad Análisis Claves Confidencial Debate Documentos Investigación Opinión Ocio Cartelera Música Show Tendencias Sexus Dinero Agrobusiness Capital Economía Mercados Foco Bio24 Conspiraciones Entrevista Memoria Obituario Omni CAPITAL SOCIAL Ciencia Salud Tecno Golazo24 Al Hueso La Previa El Caldero El Metaverso Leyendas El VAR Termoscopio Juntos Bien Alimentarse Equilibrios Vida Sana Viajes Check in Destinos Experiencias Medios Exclusivo 24 Internet Periodismo Radio y TV Mundo Global Latinoamérica Panorama Capital Social Zona $ Data Gestión Monitor Negocios EL CLIMA EN Buenos Aires 25° 72 % HUM Buenos Aires lunes, 28/12/2026 lunes 28 de diciembre de 2026 - Buenos Aires 25° 33° Máxima 22° Mínima Hu…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22urgente24.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Redes sociales: Publicás algo falso y podrán obligarte a borrarlo y rectificarlo - Corrientes Hoy (Corrientes Hoy)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Llegó encuesta a San José 1111 con buenas noticias... para Milei | Chubut: César Treffinger lidera la intención de voto, según encuesta"
+    }
+  ],
+  "failures": []
+}

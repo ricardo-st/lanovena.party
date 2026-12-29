@@ -1,0 +1,20 @@
+domain: wsws.org
+name: 'World Socialist Web Site'
+status: revisar
+kind: digital
+country: US
+language: en
+owner: 'International Committee of the Fourth International (ICFI)'
+orientation: izq
+admiralty: D
+reasons:
+  - 'Propietario identificado (ICFI) y redacción conocida; tipo digital.'
+  - 'Medio sectario con marcada orientación trotskista; sin verificación externa disponible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/wsws.org' }
+  - { label: 'Página principal', url: 'https://www.wsws.org/en?redirect=true' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.wsws.org/en/special/pages/icfi/wsws.html' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Bill_van_Auken' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1377139' }
+vettedAt: 2026-12-29
+vettedBy: modelo

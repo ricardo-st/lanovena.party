@@ -1,0 +1,18 @@
+domain: actualidad21.net
+name: 'Actualidad21'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados por fuentes externas; los titulares reproducen notas de prensa institucionales.'
+  - 'Ausencia de resultados en verificadores, lo cual no confirma fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/actualidad21.net' }
+  - { label: 'Página principal', url: 'https://www.actualidad21.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.actualidad21.net/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22actualidad21.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

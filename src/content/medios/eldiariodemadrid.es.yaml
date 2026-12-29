@@ -5,13 +5,13 @@ kind: digital
 country: ES
 language: es
 orientation: n/a
-admiralty: D
+admiralty: C
 reasons:
-  - 'Wikipedia lo describe como medio digital pero no como periódico/diario/agencia/revista, por lo que no aplica la regla de aprobación automática.'
-  - 'No se ha identificado propietario ni equipo editorial.'
+  - 'Wikipedia lo describe como medio digital español fundado en 2024, pero sin identificar propietario.'
+  - 'No se ha podido confirmar propietario ni equipo editorial mediante ninguna fuente externa.'
 evidence:
   - { label: 'Página principal', url: 'https://www.eldiariodemadrid.es/' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Diario_de_Madrid' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldiariodemadrid.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-27
+vettedAt: 2026-12-29
 vettedBy: modelo

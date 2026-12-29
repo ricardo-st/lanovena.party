@@ -1,0 +1,17 @@
+domain: elobservador.com.uy
+name: 'El Observador'
+status: aprobado
+kind: digital
+country: UY
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Wikidata identifica elobservador.com.uy como web oficial del diario uruguayo El Observador (desde 1991).'
+  - 'Wikipedia solo ofrece desambiguación; no confirma propietario ni redacción.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.elobservador.com.uy/espana' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Observador' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q892935' }
+vettedAt: 2026-12-29
+vettedBy: modelo

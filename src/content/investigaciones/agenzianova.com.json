@@ -1,0 +1,39 @@
+{
+  "domain": "agenzianova.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica Agenzia Nova como agencia de noticias italiana, con web oficial en este dominio y actividad desde 2001. El RDAP (E1) confirma un registro antiguo del dominio. No hay señalamientos en verificadores (E3). La regla establece que si Wikidata o Wikipedia describen el medio como agencia de noticias con la web oficial en este dominio y los verificadores no lo señalan, es aprobado aunque no conste el propietario. Se trata de una agencia de prensa reconocida de Italia, país con prensa libre. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/agenzianova.com",
+      "own": false,
+      "text": "Dominio registrado el 2008-11-13."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q141917655",
+      "own": false,
+      "text": "Agenzia Nova: Italian news agency. Es: empresa, negocio. País: Italia. Desde: 2001. Web oficial: https://www.agenzianova.com/ (el dominio agenzianova.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22agenzianova.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "NRRP: La Comisión Europea desembolsa el último plazo de 28,4 millones de euros a Italia."
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

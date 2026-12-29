@@ -1,0 +1,53 @@
+{
+  "domain": "plenainclusionmadrid.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que Plena Inclusión Madrid es una ONG española sin fines de lucro, fundada en 1978, con este dominio como web oficial. Wikipedia (E3) la vincula al movimiento asociativo de discapacidad intelectual, lo que respalda su identidad institucional. No se ha encontrado página legal (sección 'no link found'), por lo que no se identifica propietario ni estructura editorial con certeza. Sin embargo, al tratarse de una organización de la sociedad civil que publica sobre sus propias actividades (E6), encaja en la categoría de 'organizador', donde la fuente es primaria sobre sí misma. Los verificadores no arrojan resultados negativos (E5). Se aprueba como organizador.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/plenainclusionmadrid.org",
+      "own": false,
+      "text": "Dominio registrado el 2015-09-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://plenainclusionmadrid.org/",
+      "own": true,
+      "text": "título: Plena Inclusión Madrid"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Luisa_de_Ram%C3%B3n-Laca_Blanco",
+      "own": false,
+      "text": "María Luisa de Ramón-Laca Blanco. María Luisa de Ramón-Laca Blanco es Licenciada en Psicología, trabajadora social y experta en discapacidad intelectual. Por su vinculación con el movimiento asociativo, fue secretaria de la Confederación Plena inclusión, vicepresidenta de Inclusion International, presidenta del CERMI-Madrid y presidenta de Plena inclusión Madrid."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q111201252",
+      "own": false,
+      "text": "Plena inclusión Madrid: ONG. Es: organización sin fines de lucro. País: España. Desde: 1978. Web oficial: https://www.plenainclusionmadrid.org (el dominio plenainclusionmadrid.org)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22plenainclusionmadrid.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Arte y naturaleza al alcance de todas las personas gracias a la lectura fácil en el Museo Nacional de Ciencias Naturales"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

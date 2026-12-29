@@ -1,0 +1,44 @@
+{
+  "domain": "dib.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio dib.com.ar se registró en 2006 (E1), lo que indica antigüedad, pero esa fecha por sí sola no avala la fiabilidad. El medio se identifica como «Agencia DIB» o «Diarios Bonaerenses» (E2) y publica contenido periodístico local bonaerense (E3), con secciones variadas. Sin embargo, no existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su condición de medio establecido; los verificadores no arrojan resultados (E4), lo cual tampoco es positivo ni negativo por sí solo. Al no poder aprobar sin una prueba externa mínima, y ante la falta de datos sobre propietario y redacción identificables, corresponde enviarlo a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dib.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2006-01-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://dib.com.ar/",
+      "own": true,
+      "text": "título: Agencia DIB; og:site_name: Diarios Bonaerenses; descripción: La voz de los bonaerenses que informa al país"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dib.com.ar/sociedad/la-provincia-creo-un-programa-contra-las-apuestas-ilegales-y-delitos-conexos-n58293",
+      "own": true,
+      "text": "You are using an outdated browser. Please upgrade your browser to improve your experience. Buscar Últimas Noticias Política Economía Opinión Sociedad Policiales ADN Bonaerense Estilo de vida Medios Empresas Deportes Diario Extra Vida y Salud hoy Mundo Motor Tranquera Historia Seguinos en: Últimas Noticias Política Economía Opinión Sociedad Policiales ADN Bonaerense Estilo de vida Deportes Historia Medios Por Agencia DIB Para compartir: El ministro de Seguridad, Javier Alonso, habla junto a Axel Kicillof. El Ministerio de Seguridad bonaerense creó un programa integral para abordar los delitos y mercados ilegales vinculados con las apuestas clandestinas , con especial atención al juego en línea sin autorización, las redes de intermediarios conocidos como “cajeros” y la participación de adole…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dib.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Según una encuesta nacional, el desencanto con Milei aumenta las chances del peronismo"
+    }
+  ],
+  "failures": []
+}

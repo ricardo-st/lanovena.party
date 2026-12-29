@@ -1,0 +1,53 @@
+{
+  "domain": "diariodemocracia.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Diario Democracia como periódico de Junín, provincia de Buenos Aires, Argentina, con web oficial en diariodemocracia.com. Wikipedia (E3) confirma que es un diario fundado en 1931 con presencia en 40 localidades del noroeste bonaerense. Los verificadores no tienen resultados negativos (E5). La prueba externa de Wikidata y Wikipedia respalda su condición de medio periodístico establecido, aunque el propietario exacto no consta en las pruebas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diariodemocracia.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-02-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diariodemocracia.com/",
+      "own": true,
+      "text": "título: Diario Democracia • Noticias de Argentina, Buenos Aires, Junín; og:site_name: Diario Democracia; descripción: Últimas noticias del día, noticias internacionales de hoy y noticias de último momento. El diario más importante del noroeste de la provincia de Buenos Aires, Argentina"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_Democracia",
+      "own": false,
+      "text": "Diario Democracia. Democracia es un diario de la ciudad de Junín, provincia de Buenos Aires, Argentina, cuyo primer ejemplar se editó el 17 de octubre de 1931. Llega a 40 localidades del noroeste bonaerense tiene on rotativas offset desde 1981 e imprime a todo color y mantiene una línea coherente con los principios democráticos que dieron lugar a su nacimiento."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1209142",
+      "own": false,
+      "text": "Diario Democracia: Newspaper from Junin, Buenos Aires Province. Es: periódico. País: Argentina. Desde: 1931. Web oficial: http://www.diariodemocracia.com/index.asp (el dominio diariodemocracia.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodemocracia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Protestas en ciudades de decenas de países contra el ataque de EEUU a Cuba"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "domain": "actualidad21.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un portal de información local y regional de la Comunidad de Madrid (E2, E3), pero no se identifica propietario ni redacción en ninguna prueba externa. Los titulares analizados (E5) reproducen literalmente comunicados de prensa de la Comunidad de Madrid, lo que sugiere un perfil de agregador o granja de contenido SEO sin criterio editorial propio. No hay resultados en verificadores (E4), pero su ausencia tampoco avala la fiabilidad. Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme identidad editorial ni propietarios, y con indicios de ser un portal de relleno SEO, la evidencia es insuficiente para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/actualidad21.net",
+      "own": false,
+      "text": "Dominio registrado el 2014-09-16."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.actualidad21.net/",
+      "own": true,
+      "text": "título: Actualidad21 | Comunidad de Madrid | Tu información local en internet; og:site_name: Actualidad21; descripción: Toda la información local y regional más relevantes y actualizada de los municipios de la Comunidad de Madrid."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.actualidad21.net/quienes-somos/",
+      "own": true,
+      "text": "Inicio Municipios Sur Alcorcón Aranjuez Arroyomolinos Ciempozuelos Fuenlabrada Getafe Humanes de Madrid Leganés Móstoles Navalcarnero Parla Pinto Sevilla La Nueva Valdemoro Villaviciosa de Odón Otros Sur Este Alcalá de Henares Arganda del Rey Coslada Chinchón Mejorada del Campo Rivas-Vaciamadrid Paracuellos De Jarama San Fernando de Henares San Martín de la Vega Torrejón de Ardoz Otros Este Oeste Boadilla del Monte Collado Villalba El Escorial Galapagar Hoyo de Manzanares Las Rozas Majadahonda Navacerrada Pozuelo de Alarcón San Lorenzo de El Escorial Torrelodones Valdemorillo Villanueva de la Cañada Villanueva del Pardillo Otros Oeste Norte Alcobendas Algete Cobeña Colmenar Viejo Manzanares El Real San Agustín de Guadalix San Sebastián de los Reyes Soto del Real Tres Cantos Otros Norte Cen…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22actualidad21.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La Comunidad de Madrid dota al SUMMA 112 de 25 nuevos Vehículos de Intervención Rápida para asistencia sanitaria de emergencias y urgencias | La Comunidad de Madrid aprueba una inversión de 4,5 millones de euros para la ampliación de la Línea 10 de Metro | La Comunidad de Madrid aprueba el calendario laboral de 2027 con 12 festivos y dos que fijarán los ayuntamientos"
+    }
+  ],
+  "failures": []
+}

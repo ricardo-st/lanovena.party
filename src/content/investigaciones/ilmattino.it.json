@@ -1,0 +1,53 @@
+{
+  "domain": "ilmattino.it",
+  "status": "aprobado",
+  "vettedAt": "2026-12-29",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) describen Il Mattino como un diario napolitano fundado en 1892, con propietario identificado (Caltagirone Editore) y web oficial coincidente con el dominio. La página principal (E1) confirma la identidad del medio. No hay señalamientos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Cumple los criterios de aprobación: periódico externo verificado con propietario y redacción identificados.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.ilmattino.it/",
+      "own": true,
+      "text": "título: Il Mattino; og:site_name: Il Mattino; descripción: Il Mattino"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ilmattino.it/napoli/area_metropolitana/pozzuoli_800_chili_fuochi_d_artificio_illegali_blitz_polizia-9975309.html",
+      "own": true,
+      "text": "Discover Condividi Facebook Whatsapp Telegram X Email Copia URL Salva Salvata × Whatsapp Telegram Copia URL Pozzuoli . Ottocento chili di fuochi d'artificio nascosti in un box auto trasformato in deposito clandestino. È quanto hanno scoperto i poliziotti del commissariato di Pozzuoli - diretti dal vicequestore Raffaele Esposito - all'interno di un condominio in via Annecchino, nella frazione di Arco Felice. La scoperta è arrivata al termine di un’articolata attività investigativa: nel dettaglio, nel locale che sorge al piano terra accanto a un supermercato, sono stati rinvenuti oltre 100 chili di polvere nera , per un quantitativo complessivo superiore agli 800 chili di materiale esplodente. APPROFONDIMENTI Afragola, ancora una stesa nel rione Salicelle. Colpite le finestre degli alloggi d…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Il_Mattino",
+      "own": false,
+      "text": "Il Mattino. periódico napolitano. Il Mattino es un periódico italiano fundado en Nápoles en marzo de 1892 por Edoardo Scarfoglio y Matilde Serao. A lo largo de los años, ha mantenido la primacía del primer periódico en el sur de Italia en términos de número de copias y circulación entre los lectores."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q605734",
+      "own": false,
+      "text": "Il Mattino: periódico napolitano. Es: diario, publicación periódica. Propietario: Caltagirone Editore. País: Italia. Desde: 1892. Web oficial: https://www.ilmattino.it (el dominio ilmattino.it)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ilmattino.it%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Procesos clave y polémica en Avellino: corrupción y homicidio sin cierre"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,19 @@
+domain: lamanzanamordida.net
+name: 'La Manzana Mordida'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa que identifique propietario ni redacción; la única referencia en Wikipedia corresponde a otro medio homónimo.'
+  - 'No aparece en verificadores, lo que impide confirmar fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lamanzanamordida.net' }
+  - { label: 'Página principal', url: 'https://lamanzanamordida.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://lamanzanamordida.net/estaticas/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Carlos_Z%C3%BA%C3%B1iga_Segura' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lamanzanamordida.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

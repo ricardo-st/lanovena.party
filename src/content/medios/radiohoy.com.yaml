@@ -1,0 +1,18 @@
+domain: radiohoy.com
+name: 'Radio Hoy'
+status: revisar
+kind: digital
+country: CO
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio local colombiano (Santa Marta) sin propietario identificado en pruebas.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que confirme su fiabilidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/radiohoy.com' }
+  - { label: 'Página principal', url: 'https://www.radiohoy.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.radiohoy.com/2026/12/28/juan-manuel-santos-califica-como-ilegal-la-operacion-militar-de-ee-uu-en-cuba/843853/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiohoy.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo

@@ -1,0 +1,17 @@
+domain: tenemosnoticias.com
+name: 'Tenemos Noticias'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; solo se conoce lo que el medio dice de sí mismo.'
+  - 'Contenido tipo SEO con fechas absurdas y ausencia total de resultados en verificadores o bases de datos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tenemosnoticias.com' }
+  - { label: 'Página principal', url: 'https://tenemosnoticias.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://tenemosnoticias.com/deportes/clasificadas-tenemosnoticias-com/son-legales-los-cuernos-de-reno-en-el-coche-la-razon-por-la-que-te-pueden-acarrear-una-multa-de-200-euros/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tenemosnoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-29
+vettedBy: modelo
