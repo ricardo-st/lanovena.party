@@ -1,0 +1,47 @@
+{
+  "domain": "elnuevodia.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que El Nuevo Día es un periódico puertorriqueño fundado en 1909 con web oficial en elnuevodia.com. Wikipedia (E3) lo lista entre los diarios homónimos, incluyendo uno editado en San Juan, Puerto Rico. La página principal (E2) muestra coherencia con esa identidad como diario líder de la isla. No se encontraron señalamientos de verificadores ni pruebas de contenido falso. Se trata de un periódico consolidado con más de un siglo de historia y respaldo externo suficiente para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elnuevodia.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-01-28."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elnuevodia.com:443/",
+      "own": true,
+      "text": "título: Noticias de Puerto Rico hoy | Última hora, análisis y opinión en El Nuevo Día; og:site_name: El Nuevo Día; descripción: Infórmate con las últimas noticias de Puerto Rico hoy. Política, seguridad, deportes, entretenimiento y más en El Nuevo Día, el periódico líder de la isla."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Nuevo_D%C3%ADa",
+      "own": false,
+      "text": "El Nuevo Día. página de desambiguación de Wikimedia. El Nuevo Día puede referirse a los siguientes periódicos:El Nuevo Día, diario boliviano editado en Santa Cruz de la Sierra. El Nuevo Día, diario colombiano editado en Ibagué. El Nuevo Día, extinto diario estadounidense editado en Orlando. El Nuevo Día, diario puertorriqueño editado en San Juan. El Nuevo Día, diario venezolano editado en Barcelona o Diario Nuevo Día editado en Coro."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3050130",
+      "own": false,
+      "text": "El Nuevo Día: periódico puertorriqueño. Es: periódico, sitio web. País: Estados Unidos. Desde: 1909. Web oficial: http://www.elnuevodia.com/ (el dominio elnuevodia.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Puerto Rico presente en la Bienal Iberoamericana de Diseño en Madrid"
+    }
+  ],
+  "failures": [
+    "legal page: no link found",
+    "fact checks: HTTP 429"
+  ]
+}

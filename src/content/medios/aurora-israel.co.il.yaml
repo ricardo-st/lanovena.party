@@ -1,0 +1,17 @@
+domain: aurora-israel.co.il
+name: 'Aurora Israel'
+status: revisar
+kind: digital
+country: IL
+language: es
+orientation: der
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio.'
+  - 'Propietario y redacción no identificados en el aviso legal.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.aurora-israel.co.il/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.aurora-israel.co.il/cinco-detenidos-disturbios-demolicion-judea-y-samaria/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aurora-israel.co.il%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

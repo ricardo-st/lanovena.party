@@ -1,0 +1,18 @@
+domain: elnuevodia.com
+name: 'El Nuevo Día'
+status: aprobado
+kind: diario
+country: PR
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico puertorriqueño desde 1909 con web oficial en este dominio.'
+  - 'Wikipedia confirma su existencia como diario editado en San Juan, Puerto Rico.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elnuevodia.com' }
+  - { label: 'Página principal', url: 'https://www.elnuevodia.com:443/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Nuevo_D%C3%ADa' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3050130' }
+vettedAt: 2026-12-30
+vettedBy: modelo

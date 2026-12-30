@@ -1,0 +1,53 @@
+{
+  "domain": "noticiasrcn.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) identifican Noticias RCN como un programa informativo de televisión colombiano emitido por Canal RCN, con web oficial en noticiasrcn.com. La propia cabecera (E2) confirma que es el sitio de noticias del canal. No hay señalamientos en verificadores (E5). Al ser un noticiero de televisión ampliamente reconocido, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/noticiasrcn.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-12-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.noticiasrcn.com/",
+      "own": true,
+      "text": "título: Noticias RCN | Últimas Noticias de Colombia y el Mundo; og:site_name: Noticias RCN; descripción: Encuentra las Últimas Noticias de Colombia y el mundo, vídeos, análisis y especiales sobre los temas más importantes. Con actualizaciones minuto a minuto."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Noticias_RCN",
+      "own": false,
+      "text": "Noticias RCN. programa informativo de Colombia. Noticias RCN es un noticiero colombiano. Se emite por Canal RCN, RCN HD2 y RCN Nuestra Tele Internacional. Sale al aire, tiene cuatro emisiones al día de lunes a viernes y dos los fines de semana. Su actual director es José Manuel Acevedo y su subdirector es Gustavo Nieto Huertas."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6045673",
+      "own": false,
+      "text": "Noticias RCN: programa informativo de Colombia. Es: programa de televisión. Web oficial: http://www.noticiasrcn.com (el dominio noticiasrcn.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiasrcn.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Exparamilitar habría recibido dinero para retractarse del testimonio contra el alcalde Yahir Acuña"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

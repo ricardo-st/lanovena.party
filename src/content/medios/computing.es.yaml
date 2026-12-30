@@ -1,0 +1,19 @@
+domain: computing.es
+name: 'Computing'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'BPS (Business Publications Spain), parte de Digital360 Iberia'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado por el propio medio (BPS/Digital360 Iberia), pero sin prueba externa que lo respalde.'
+  - 'Sin entrada en Wikipedia ni Wikidata sobre el medio; verificadores sin resultados.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.computing.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.computing.es/about/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Soft_computing' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22computing.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

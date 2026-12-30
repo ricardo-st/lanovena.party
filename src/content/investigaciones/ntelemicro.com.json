@@ -1,0 +1,44 @@
+{
+  "domain": "ntelemicro.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio ntelemicro.com corresponde a un portal de noticias dominicano que se identifica como parte del grupo Telemicro, cadena de televisión conocida en República Dominicana (E2). Sin embargo, la prueba externa más relevante (Wikipedia o Wikidata) no está disponible en las pruebas aportadas. El aviso legal (E3) no ofrece datos identificativos claros del propietario. No hay resultados en verificadores (E4), lo cual no aporta información positiva ni negativa. La fecha de registro RDAP (E1) es de 2017, pero una fecha sola no aprueba. Al faltar pruebas externas que confirmen la identidad del medio y su propietario, no se puede aprobar; se remite a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ntelemicro.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-02-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://ntelemicro.com/",
+      "own": true,
+      "text": "título: Noticias Telemicro | actualidad de República Dominicana; og:site_name: Noticias Telemicro; descripción: Noticias de última hora sobre la actualidad en República Dominicana y Latinoamérica: Política, economía, Deportes, Cultura, Ciencia y Tecnología."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://ntelemicro.com/aviso-legal/",
+      "own": true,
+      "text": "navidad Nochebuena dominicanos donald trump COE Cuba vuelos petroleo Texas DNCD Buscar Portada Nacionales Internacionales Espectáculo Tecnología Economía Deportes Salud Have an existing account? Sign In Follow US Inicio Quienes Somos Aviso Legal Política de Cookies Políticas de Privacidad Contacto Aviso Legal LEY DE LOS SERVICIOS DE LA SOCIEDAD DE LA INFORMACIÓN (LSSI) Esta web responsable del sitio web, en adelante RESPONSABLE, pone a disposición de los usuarios el presente documento, con el que pretende dar cumplimiento a las obligaciones dispuestas en la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y del Comercio Electrónico (LSSICE), así como informar a todos los usuarios del sitio web respecto a cuáles son las condiciones de uso. Toda persona que acceda a…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ntelemicro.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "MP presenta acusación formal contra Santiago Hazim y red señalada por supuesto desfalco al SeNaSa"
+    }
+  ],
+  "failures": []
+}

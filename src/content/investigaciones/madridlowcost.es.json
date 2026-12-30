@@ -1,0 +1,39 @@
+{
+  "domain": "madridlowcost.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Madridlowcost.es es una guía de ocio y actividades en Madrid (E1, E2). No se identifica propietario ni redacción en ninguna prueba externa. No hay resultados en verificadores (E3), pero tampoco hay Wikipedia, Wikidata ni ninguna otra fuente externa que confirme su fiabilidad editorial. El contenido parece ser de tipo agregador/SEO sobre planes baratos en Madrid. Sin pruebas externas suficientes para aprobarlo, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.madridlowcost.es/",
+      "own": true,
+      "text": "título: ¿Qué hacer en Madrid? Planes y Actividades al mejor precio!; og:site_name: ¿Qué hacer en Madrid? Planes, Ocio y Actividades al mejor precio; descripción: Guía de lugares y consejos para visitar Madrid y sacarle provecho a tu viaje ✈️ 🚗 🛵 🚲"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madridlowcost.es/aviso-legal-imprint/",
+      "own": true,
+      "text": "Home ¿Quiénes Somos? Guía Madrid Low Cost Anúnciate Viaje a Turquia en Semana Santa con Estambul y Capadocia 📰 Noticias ‘The Island of Neverland’: una experiencia inmersiva 360º de teatro, aventura y acrobacia para toda la familia Circuito por China y los mundos de Avatar Seis recetas gourmet fáciles de preparar para estas fiestas 🚗 Escapadas Circuito por China y los mundos de Avatar Viaje a Uzbekistán en la Ruta de la Seda Circuito de naturaleza y aventura por Laponia 2027 🥘 Gastro Seis recetas gourmet fáciles de preparar para estas fiestas Las Fiestas de la Verdura de Tudela se presentan en Madrid Salvador Bachiller el clásico ideal para la Navidad 🎵 Música Jazz\u0026Classical en la Escuela Superior de Música Reina Sofía Madrid organiza más de 80 conciertos por la Hispanidad 2023 Veranos de l…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madridlowcost.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Vuelve a Madrid ‘Prima Facie’ con Silma López en el Teatro Infanta Isabel"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

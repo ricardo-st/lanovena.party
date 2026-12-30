@@ -1,0 +1,39 @@
+{
+  "domain": "damenoticias.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio damenoticias.com se registró en 2015 (E1), pero no hay ninguna prueba externa que confirme su existencia como medio: sin Wikipedia, sin Wikidata, sin verificadores. La página principal se autodenomina 'Diario de San Juan' (E2) pero carece de página legal y de propietario identificable. No hay resultados en verificadores (E3), lo cual no avala su fiabilidad. El contenido analizado parece ser una nota de prensa o comunicado sin tratamiento periodístico propio (E4). Al no poder verificar la identidad del editor ni su criterio editorial, y ante la ausencia total de pruebas externas, el veredicto es vetado por falta de redacción e identidad verificable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/damenoticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-12-15."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.damenoticias.com/",
+      "own": true,
+      "text": "título: DameNoticias - Diario de San Juan; descripción: Todas las notas y novedades de Sanjuan"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22damenoticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Rechazaron un pedido anticorrupción para reabrir la causa $LIBRA contra el Presidente y su hermana"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

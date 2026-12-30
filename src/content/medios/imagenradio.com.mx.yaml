@@ -1,0 +1,16 @@
+domain: imagenradio.com.mx
+name: 'Imagen Radio 90.5'
+status: revisar
+kind: radio
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Solo autodescripción; sin prueba externa (Wikipedia, Wikidata) ni verificadores.'
+  - 'No se identifica propietario ni página legal.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.imagenradio.com.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22imagenradio.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

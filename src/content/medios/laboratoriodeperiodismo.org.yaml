@@ -1,0 +1,19 @@
+domain: laboratoriodeperiodismo.org
+name: 'Laboratorio de Periodismo Luca de Tena'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Fundación Luca de Tena'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado (Fundación Luca de Tena) pero sin prueba externa que confirme fiabilidad.'
+  - 'Sin resultados en verificadores; la ausencia no avala la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/laboratoriodeperiodismo.org' }
+  - { label: 'Página principal', url: 'https://laboratoriodeperiodismo.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://laboratoriodeperiodismo.org/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laboratoriodeperiodismo.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

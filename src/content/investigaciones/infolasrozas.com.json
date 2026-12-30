@@ -1,0 +1,44 @@
+{
+  "domain": "infolasrozas.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1), pero eso por sí solo no avala su fiabilidad. La descripción y el aviso legal (E2, E3) revelan que se trata de un portal comunitario local con tablón de anuncios, directorio de empresas, cupones y clasificados, más que un medio periodístico con redacción profesional. No hay pruebas externas como Wikipedia o Wikidata que lo describan como periódico o revista. Los verificadores no tienen resultados sobre él (E4), lo cual no es prueba de fiabilidad. Parte de su contenido parece ser autopromocionación comercial o notas de prensa sin trabajo editorial identificable. Sin propietario claro ni equipo redaccional documentado, la fuente no supera el listón para ser aprobada.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/infolasrozas.com",
+      "own": false,
+      "text": "Dominio registrado el 2001-12-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://infolasrozas.com/",
+      "own": true,
+      "text": "título: InfoLasRozas.com; descripción: La mayor comunidad de vecinos de Las Rozas: Noticias, Agenda, Descuentos y Cupones, Planes entre vecinos, Tiendas y Restaurantes, Empleo, Foro de Opinión, Inmobiliaria, Tablón de Anuncios y mucho más!! ¿Qué necesitas?"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://infolasrozas.com/faqs/aviso_legal",
+      "own": true,
+      "text": "ACEPTAR Espere por favor... Aceptar Cancelar ÁREA DE REGISTRADOS NOTICIAS OPINIÓN DIRECTORIO DE EMPRESAS OFERTAS Y CATÁLOGO DÍAS DE LLUVIA PLANES ENTRE VECINOS TABLÓN DE ANUNCIOS TABLÓN INMOBILIARIO AGENDA SORTEOS DIRECTORIO more_horiz Publica tu empresa Alojamiento Bares y restaurantes Deporte Educación Industria Inmobiliarias Motor Obras y Reformas Ocio Reparaciones Salud y Estética Servicios Tiendas Zona: Európolis Las Rozas Zona: Soho de Las Rozas Consultas y presupuestos Buscador Ver Todas SERVICIOS more_horiz Agenda Cultural ¿Qué Necesitas? INFOMUNICIPIOS more_horiz InfoBoadilla InfoLasRozas InfoMajadahonda InfoPozuelo InfoVillanueva ANÚNCIATE content_copy Guías de ayuda chat_bubble_outline Información corporativa perm_identity Aviso legal perm_identity Política de cookies Tablón de…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infolasrozas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "TEATRO. 'La venganza de Don Mendo'. 14 de Enero en Majadahonda"
+    }
+  ],
+  "failures": []
+}

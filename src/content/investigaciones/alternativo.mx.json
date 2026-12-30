@@ -1,0 +1,46 @@
+{
+  "domain": "alternativo.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un portal de noticias digital mexicano con sede en Querétaro, fundado en 2007 (E2), pero solo consta información autopromocional. La búsqueda en Wikipedia (E3) arrojó resultados sobre el género musical 'rock alternativo', no sobre este medio, por lo que no existe artículo enciclopédico externo que lo respalde. La prueba E4 es ambigua y no confirma fiabilidad ni problemas concretos del medio. No se encontraron verificadores externos que avalen o señalen el sitio, y sin propietario claramente identificado ni respaldo externo, las dudas impiden aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://alternativo.mx/",
+      "own": true,
+      "text": "título: Alternativo — Noticias de Querétaro, el Bajío, México y el Mundo; og:site_name: Alternativo; descripción: Noticias de Querétaro, el Bajío, nacionales e internacionales en Alternativo: política, economía, deportes, espectáculos, salud, tecnología y más. Información responsable."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://alternativo.mx/sobre-nosotros/",
+      "own": true,
+      "text": "× Saltar al contenido martes, 29 de diciembre de 2026 · CDMX En vivo ☾ Oscuro Información Responsable Inicio Temas Agronomía Clústers Construcción Deportes Economía Entretenimiento Gastronomía Golf Vida Tecnologia Salud Cultura Música Cine Turismo Ciencia Negocios Inteligencia artificial Nacional Querétaro Guanajuato CDMX Política Corregidora Trámites Internacional América Latina Argentina Colombia Venezuela Perú Chile Guatemala Estados Unidos España Contacto Directorio Agencias de Publicidad Campos de golf Contadores Clústers Dentistas Escuelas Funerarias Gimnasios Hoteles Hospitales Iglesias Medicos Notarias Restaurantes Servicios Talleres Mecánicos Universidades Mundial 2026 Revista digital Influyentes 2027 2027 Podcast Conócenos Media Kit Publicidad Exterior Colaboradores Grupo Anuncia…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Rock_alternativo",
+      "own": false,
+      "text": "Rock alternativo. subgénero del rock. El rock alternativo es un género musical que nació a finales de los años 1980 y que muchas veces utiliza música compuesta por sonidos y elementos musicales no tradicionales, apegándose a la llamada cultura underground. Alcanzó sus mayores cuotas de madurez y popularidad en los años 1990, así como todos los subgéneros que han surgido a partir de él desde entonces."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22alternativo.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Pedro Lobo, diputado de Sinaloa acusa amenazas de muerte y difamación - DEBATE (DEBATE)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Fiscal Anticorrupción ya no lo propondría el Poder Ejecutivo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

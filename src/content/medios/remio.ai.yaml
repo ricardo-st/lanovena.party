@@ -1,0 +1,17 @@
+domain: remio.ai
+name: 'remio.ai'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio reciente sin página legal ni propietario identificable.'
+  - 'Wikipedia no describe este dominio como medio; la entrada es un personaje romano homónimo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/remio.ai' }
+  - { label: 'Página principal', url: 'https://www.remio.ai/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Remio_Palem%C3%B3n' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22remio.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

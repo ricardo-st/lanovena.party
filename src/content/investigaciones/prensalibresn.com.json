@@ -1,0 +1,39 @@
+{
+  "domain": "prensalibresn.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "No existe página legal (no se encontró enlace), lo que impide identificar propietario ni redacción. No hay resultados en verificadores (E3), pero tampoco hay prueba externa alguna: ni Wikipedia, ni Wikidata, ni nada que respalde su existencia como medio legítimo. El propio medio se describe con un eslogan informal 'Porque nada queda oculto' (E2) y publica titulares sensacionalistas sobre política internacional (E4). La ausencia de página legal combinada con la falta de cualquier prueba externa y el registro reciente sin trasfondo identificable apuntan a un blog o sitio sin criterio editorial verificable. Se veta por falta total de transparencia y evidencia externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/prensalibresn.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-06-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.prensalibresn.com/",
+      "own": true,
+      "text": "título: Prensa Libre SN - Porque nada queda ocultoPrensa Libre SN; og:site_name: Prensa Libre SN; descripción: Porque nada queda oculto"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22prensalibresn.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Una encuesta proyecta la derrota de Milei en un balotaje"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

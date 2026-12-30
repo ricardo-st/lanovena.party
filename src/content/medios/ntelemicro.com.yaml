@@ -1,0 +1,18 @@
+domain: ntelemicro.com
+name: 'Noticias Telemicro'
+status: revisar
+kind: digital
+country: DO
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio ni su propietario.'
+  - 'La fecha de registro RDAP por sí sola no basta para aprobar.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ntelemicro.com' }
+  - { label: 'Página principal', url: 'https://ntelemicro.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://ntelemicro.com/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ntelemicro.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

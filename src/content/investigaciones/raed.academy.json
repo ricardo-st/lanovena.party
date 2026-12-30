@@ -1,0 +1,58 @@
+{
+  "domain": "raed.academy",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "La RAED es una corporación académica española con sede en Barcelona, confirmada tanto por Wikipedia (E4) como por Wikidata (E5), que además vincula el dominio raed.academy como su web oficial. Su naturaleza es de academia de investigación y difusión del conocimiento, no de medio de comunicación convencional. No se encontraron señalamientos en verificadores (E6). Al ser una institución académica reconocida con presencia enciclopédica verificable, cabe aprobarla como fuente primaria sobre sus propias actividades y publicaciones.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/raed.academy",
+      "own": false,
+      "text": "Dominio registrado el 2016-09-26."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://raed.academy/",
+      "own": true,
+      "text": "título: Real Academia Europea de Doctores · RAED; og:site_name: Real Academia Europea de Doctores; descripción: Corporación de derecho público de carácter científico, técnico y artístico, que tiene por objeto la investigación, el estudio, el fomento y la extensión del conocimiento en su sentido más amplio, y de forma especial, en el ámbito de la lengua catalana."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://raed.academy/textos-legales/",
+      "own": true,
+      "text": "Utilizamos cookies propias y de terceros para garantizar el funcionamiento de la web, medir su uso y mejorar nuestros servicios. Puede aceptar todas las cookies, rechazar las no necesarias o configurar sus preferencias. Política de cookies Aceptar todo Rechazar Configurar Configurar cookies cerrar Necesarias Necesarias para que la web funcione correctamente. No se pueden desactivar desde este panel. Analíticas Ayudan a medir el uso del sitio y mejorar sus contenidos. Marketing Permiten publicidad, medición de campañas o personalización de anuncios. Personalización Guardan preferencias o permiten contenido externo no necesario. Guardar configuración Cookies"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Real_Academia_Europea_de_Doctores",
+      "own": false,
+      "text": "Real Academia Europea de Doctores. corporación española con sede en Barcelona. La Real Academia Europea de Doctores (RAED) nace en Barcelona en 1914 como Agrupación de Doctores matriculados en Cataluña, después se denominó Academia de Doctores del Distrito Universitario de Cataluña, que en 1989 recibió el título de «Real» y en 2016 adoptó su denominación actual al incorporar el término «Europea». Está dedicada a la investigación y la difusión del conocimiento, con el objetivo de contribuir al desarrollo cultural, científico, económico y social de España y de la Unión Europea. Desde 2012 su presidente es el catedrático de Contabilidad de la Universidad de Barcelona Alfredo Rocafort. La RAED desde 2014 publica la revista científica \"RAD Tribuna Plural\"."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q24289603",
+      "own": false,
+      "text": "Real Academia Europea de Doctores: corporación española con sede en Barcelona. Es: academia. País: España. Desde: 1914. Web oficial: http://raed.academy/ (el dominio raed.academy)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22raed.academy%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "De la Diputación Permanente al mensaje del Rey"
+    }
+  ],
+  "failures": []
+}

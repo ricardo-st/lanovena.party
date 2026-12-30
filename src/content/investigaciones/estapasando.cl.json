@@ -1,0 +1,40 @@
+{
+  "domain": "estapasando.cl",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "La web se presenta como medio de noticias de Chile y el mundo (E1), pero no hay página legal ni datos de registro (RDAP falla). Wikipedia solo describe un programa de televisión español homónimo, sin relación con este dominio (E2). El verificador chileno Fast Check CL marcó como falso un contenido vinculado a este espacio (E3), lo que genera dudas sobre sus estándares. Sin propietario identificable, sin redacción visible y con un desmentido de verificador externo, las pruebas no permiten aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://estapasando.cl/",
+      "own": true,
+      "text": "título: Inicio - Está Pasando; og:site_name: Está pasando; descripción: Este es el inicio de Está Pasando, aquí encontrarás las noticias de Chile y el mundo a solo un click de distancia."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Est%C3%A1_pasando",
+      "own": false,
+      "text": "Está pasando. Programa de televisión español emitido por Telecinco entre 2007 y 2009. Está pasando fue un magacín de televisión, centrado en la actualidad y la crónica social, producido por Mandarina y emitido en Telecinco entre el 9 de julio de 2007 y 27 de marzo de 2009. Los presentadores que iniciaron el programa fueron Emilio Pineda y Lucía Riaño, los cuales fueron reemplazados el 16 de enero de 2009 por Daniel Domenjó y Marisa Martín Blázquez."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22estapasando.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "“Kast propone eliminar PGU y aumentar edad de jubilación”: #Falso - Fast Check CL (Fast Check CL)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Felipe VI encarga a Feijóo formar gobierno en España"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

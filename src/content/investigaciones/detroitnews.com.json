@@ -1,0 +1,39 @@
+{
+  "domain": "detroitnews.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que The Detroit News es un periódico de Detroit, Michigan, con fundación en 1873 y propietario identificado como Digital First Media, y señala detroitnews.com como su web oficial. El dominio tiene registro desde 1997 (E1), lo que es coherente con un medio histórico. No hay señalamientos en verificadores (E3). La regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, se aprueba aunque no conste propietario por otras vías; aquí además sí consta propietario. Se trata de un diario estadounidense de orientación centroderecha conocido. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/detroitnews.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-10-17."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2703792",
+      "own": false,
+      "text": "The Detroit News: major newspaper of the Detroit, Michigan area. Es: periódico, diario, sitio web. Propietario: Digital First Media. Desde: 1873. Web oficial: https://detroitnews.com/ (el dominio detroitnews.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22detroitnews.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Experts from Alice \u0026 Bob Issue Quantum Industry Predictions for 2027"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

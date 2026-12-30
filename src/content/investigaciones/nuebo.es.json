@@ -1,0 +1,39 @@
+{
+  "domain": "nuebo.es",
+  "status": "vetado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un sitio de cultura pop (música, cine, TV, gaming) según E1. El aviso legal (E2) no aporta información sobre propietario ni redacción, solo muestra elementos vacíos de redes sociales. No hay resultados en verificadores (E3), lo cual no avala su fiabilidad. Los titulares (E4) son del propio medio y no demuestran criterio editorial riguroso. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la identidad ni fiabilidad del medio, el RDAP tampoco está disponible. Sin propietario identificable, sin redacción confirmada y sin validación externa, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://nuebo.es/",
+      "own": true,
+      "text": "título: INICIO - Nuebo; og:site_name: Nuebo - Música, Cine, TV, Gaming y Cultura Pop"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://nuebo.es/aviso-legal/",
+      "own": true,
+      "text": "Share This Facebook Twitter"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22nuebo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "THE FLAMING LIPS ANUNCIAN DOS CONCIERTOS EN BARCELONA Y MADRID"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

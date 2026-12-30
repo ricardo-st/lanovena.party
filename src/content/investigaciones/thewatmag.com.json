@@ -1,0 +1,44 @@
+{
+  "domain": "thewatmag.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica a Webedia como empresa propietaria y muestra un equipo editorial con nombres y correos, lo que descarta anonimato. Sin embargo, no hay prueba externa (Wikipedia, Wikidata ni verificadores) que confirme la fiabilidad del medio; los verificadores no arrojan resultados (E4), pero una ausencia de resultados no avala nada. El tono informal de la sección «quiénes somos» (E3: «locoooo», «Cutre profesional y banana triste») sugiere un medio de nicho orientado a cultura digital y YouTube más que un periódico convencional, aunque pertenece a un grupo reconocible (Webedia). Al faltar corroboración externa independiente, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/thewatmag.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-11-22."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.thewatmag.com/",
+      "own": true,
+      "text": "título: WATmag - Actualidad y cultura digital; descripción: WATmag es el medio de comunicación digital especializado en actualidad y cultura digital. Nacemos para descifrar el impacto de internet en la sociedad, ofreciendo cobertura diaria sobre las últimas tendencias tecnológicas, el ecosistema de las redes"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.thewatmag.com/quienes-somos",
+      "own": true,
+      "text": "Webedia WATmag Menú Nuevo Buscar Facebook Twitter Instagram Youtube Mundo Política Descubrimientos Quiénes somos Esto es WATMag, locoooo. Contacta con nosotros Editores Colaboradores ↓ WATMag Redacción. En WATmag desde Internet watmag@watmag.com 619 publicaciones de WATMag Alesya MO Editor Senior. En WATmag desde Cutre profesional y banana triste en la vida real alesya@weblogssl.com 26 publicaciones de Alesya MO Isaac F. Corrales Editor Senior. En WATmag desde isaacfcorrales@gmail.com 14 publicaciones de Isaac F. Corrales IvArt Editor. En WATmag desde Aunque muchos me llamen loco, he convertido mis \"dibujitos\" en un trabajo (¡incluso consigo que me paguen!). Si eres un poco sensible mejor no mires mis ilustraciones porque están plagadas de tetas y penes. ivanpinlaj@gmail.com 12 publicacion…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22thewatmag.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La rebaja del gasóleo y el bono social reforzado caducan el 31 de enero, pero el Congreso aún tiene que votar el decreto | La rebaja del gasóleo y el bono social reforzado caducan el 31 de enero, pero el Congreso aún tiene que votar el decreto"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,46 @@
+{
+  "domain": "remio.ai",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es muy reciente (septiembre 2024, E1) y se registró sin página legal ni información de propietario o redacción (E2). La entrada de Wikipedia (E3) corresponde a un personaje romano homónimo, no al medio digital. No hay verificaciones externas (E4) y el contenido del titular (E5) parece técnico pero no permite identificar una redacción periodística. Sin prueba externa que confirme que es un medio con criterio editorial, y ante la ausencia total de datos verificables sobre su propiedad y equipo, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/remio.ai",
+      "own": false,
+      "text": "Dominio registrado el 2024-09-09."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.remio.ai/",
+      "own": true,
+      "text": "título: remio | AI Agent for Knowledge Work, Built on Your Context; og:site_name: remio; descripción: remio is a personal AI assistant that understands your work. It captures web pages, meetings, emails, and files, then turns them into searchable knowledge and context-aware AI answers."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Remio_Palem%C3%B3n",
+      "own": false,
+      "text": "Remio Palemón. maestro y gramático romano del siglo I. Quinto Remio Palemón fue un pedagogo y gramático romano del siglo I nacido en Vicenza."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22remio.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LEND Speculative Decoding Borrows Long Context"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

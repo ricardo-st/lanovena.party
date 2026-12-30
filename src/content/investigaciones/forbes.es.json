@@ -1,0 +1,53 @@
+{
+  "domain": "forbes.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que forbes.es es la edición española de la revista Forbes, con sede en Madrid y activa desde 2013. Wikipedia (E3) describe Forbes como una revista estadounidense de negocios y finanzas fundada en 1917, lo que avala su trayectoria editorial. Las verificaciones encontradas en E5 son desmentidos a suplantaciones del nombre Forbes por terceros (timos de criptomonedas, imágenes falsas), no a contenido publicado por la propia revista, por lo que no penalizan al medio. El titular de muestra (E6) es coherente con una publicación financiera seria. La marca Forbes es un periódico/revista reconocida internacionalmente; aunque no se identifica el propietario concreto de la edición española, la prueba externa de Wikidata y Wikipedia es suficiente para aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://forbes.es/",
+      "own": true,
+      "text": "título: Forbes España: Nada personal, solo negocios - Forbes España; og:site_name: Forbes España"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://forbes.es/aviso-legal/",
+      "own": true,
+      "text": "Saltar al contenido × Listas Economía Empresas Funds Women Travel Health Summit Baleares Tienda Último número Listas Economía Empresas Funds Women Travel Health Summit Baleares Tienda Buscar: --\u003e © 2026 Forbes España. Todos los derechos reservados. - Aviso legal Política de privacidad Términos y condiciones para el registro y uso del sitio web Política de cookies Cerrar"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Forbes",
+      "own": false,
+      "text": "Forbes. revista estadounidense de negocios y finanzas. Forbes es una revista especializada en el mundo de los negocios y las finanzas, publicada en Estados Unidos. Fundada en 1917 por B. C. Forbes, cada año publica listas que despiertan gran interés en el ámbito de los negocios como Forbes 500. Su sede central se encuentra en la Quinta Avenida de Nueva York. Desde 1986, cada año, Forbes publica su lista de las personas más ricas del mundo."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q108523161",
+      "own": false,
+      "text": "Forbes España: edición española de la revista Forbes en Madrid, España. Es: revista. País: España. Desde: 2013. Web oficial: https://forbes.es/ (el dominio forbes.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22forbes.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cuidado con este contenido que suplanta a 'Forbes' y recomienda invertir en la criptomoneda YuanPay Group respaldada supuestamente por el Gobierno chino: es un timo - Maldita.es (Maldita.es) | El Banco Central Europeo no ha “puesto a la venta” la criptomoneda EuroCoin - Newtral (Newtral) | No, la revista 'Forbes' no ha publicado que China ha lanzado una criptomoneda oficial que sólo se puede comprar a través de YuanPay Group: es un timo - Maldita.es (Maldita.es) | Forbes no publicó una portada con Lavinia Valbonesi y Annabella Azín: la imagen viral es falsa - Ecuador Chequea (Ecuador Chequea) | Miss Universo, tan falso como la Tía Anne - El 19 Digital (El 19 Digital)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Pimco ve a Francia como el «eslabón más débil» del euro, pero descarta un riesgo sistémico"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "domain": "imagenradio.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "E1 muestra que se trata de una emisora de radio mexicana (Imagen Radio 90.5), con un eslogan identificable. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su identidad como medio establecido; solo la autodescripción del propio sitio. No se encontró página legal ni datos RDAP, por lo que el propietario y la estructura editorial son desconocidos. E2 indica que los verificadores no tienen resultados sobre este medio, lo cual no aporta fiabilidad positiva. Al faltar pruebas externas que confirmen la naturaleza del medio como estación de radio legítima y no constar propietario, corresponde marcar \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.imagenradio.com.mx/",
+      "own": true,
+      "text": "título: Imagen Radio 90.5 | Poniendo a México en la misma sintonía; og:site_name: Imagen Radio 90.5; descripción: Poniendo a México en la misma sintonía"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22imagenradio.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Rey de España encarga a Feijóo formar gobierno tras conseguir el respaldo de Vox | ¿Por qué Feijóo aún no es presidente del Gobierno de España si el rey ya le encargó formar gobierno?"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

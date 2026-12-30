@@ -1,0 +1,18 @@
+domain: mural.com.mx
+name: 'Mural'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Grupo Reforma'
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo vincula a Grupo Reforma, empresa de prensa mexicana desde 1922.'
+  - 'Diario regional de Jalisco con propietario externo identificado.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.mural.com.mx/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3209285' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mural.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

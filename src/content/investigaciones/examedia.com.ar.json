@@ -1,0 +1,44 @@
+{
+  "domain": "examedia.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Examedia se presenta como un servicio de monitoreo de medios y redes sociales, no como un medio informativo convencional (E2, E3). El dominio tiene una antigüedad razonable desde 2003 (E1), pero la regla establece que una fecha de registro antigua sola no aprueba. No hay prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad; los verificadores no arrojan resultados (E4), lo cual tampoco es positivo por sí mismo. Además, el titular en E5 parece provenir de otra fuente («Últimas Noticias: El Chubut»), lo que sugiere que Examedia funciona como agregador o plataforma de monitoreo más que como medio editorial propio. Sin pruebas externas concluyentes, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/examedia.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2003-12-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.examedia.com.ar/",
+      "own": true,
+      "text": "título: Examedia — Monitoreo de medios y redes sociales; og:site_name: Examedia; descripción: Monitoreo de medios digitales y redes sociales de todo el país: menciones, sentimiento, temas e informes, en tiempo real. Desde 2003."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.examedia.com.ar/quienes-somos",
+      "own": true,
+      "text": "WhatsApp +54 9 343 4372235 bcuadra@examedia.com.ar 30 de Diciembre de 2026 Menú Acceso clientes INGRESAR Inicio Noticias Quiénes somos Servicios Informes Contacto WhatsApp +54 9 343 4372235 bcuadra@examedia.com.ar Entre Ríos, Argentina Quiénes somos Todo lo que se dice, leído y explicado Examedia monitorea medios digitales y redes sociales de todo el país y convierte lo que se publica en información para decidir. Desde 2003. Pedí una demo Ver servicios Cada punto es una ciudad con medios que leemos todos los días. +20 años de trayectoria +300 medios de todo el país +6,6 M notas en archivo 24/7 monitoreo continuo Nuestra historia Más de veinte años leyendo la conversación pública 2003 En diciembre de 2003 Examedia empieza a monitorear medios. Hoy Un sistema propio lee las notas de más de 30…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22examedia.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta en Chubut: Torres aventaja por casi 24 puntos a Luque en la intención de voto para gobernador - Últimas Noticias: El Chubut"
+    }
+  ],
+  "failures": []
+}

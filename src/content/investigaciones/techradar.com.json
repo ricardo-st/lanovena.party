@@ -1,0 +1,53 @@
+{
+  "domain": "techradar.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que TechRadar es una publicación digital de tecnología propiedad de Future plc, con equipos editoriales en varios países. La web oficial corresponde al dominio techradar.com. Los resultados en Google News (E5) muestran titulares legítimos sin señalamientos de verificadores. Al ser descrito por Wikipedia como publicación en línea con propietario identificado y sin problemas de verificación, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/techradar.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-12-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://global.techradar.com/es-es",
+      "own": true,
+      "text": "título: TechRadar | Los mejores consejos tecnológicos en un solo lugar; og:site_name: TechRadar; descripción: Las últimas noticias de tecnología, análisis, ordenadores, sistemas de entretenimiento, gadgets y más"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/TechRadar",
+      "own": false,
+      "text": "TechRadar. TechRadar es una publicación en línea propiedad de Future y se enfoca en tecnología. Tiene equipos editoriales en los EE. UU., el Reino Unido y Australia y ofrece noticias y reseñas de productos y dispositivos tecnológicos. Fue lanzado en 2008 y se expandió a los EE. UU. en enero de 2012, con una fiesta de lanzamiento ostentosa en el club Tao en The Venetian Hotel durante la feria CES en 2013. Se expandió aún más a Australia en octubre de 2012. Se expandió aún más a Australia en octubre de 2012. Fue el mayor consumidor de tecnología, noticias y sitio de revisión del Reino Unido a partir de 2013."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q611515",
+      "own": false,
+      "text": "TechRadar: British news website focused on technology. Es: sitio web de noticias de videojuegos, revista. Propietario: Future plc. País: Reino Unido. Desde: 2008. Web oficial: https://www.techradar.com/uk (el dominio techradar.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22techradar.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Buenas noticias para los jugadores de World of Warcraft: Forever - Blizzard extendió la beta y abrirá las reservas de nombres antes del lanzamiento del juego en noviembre - TechRadar (TechRadar) | \"El destino definitivo para los fans de Pokémon\": llega la primera tienda permanente de la franquicia fuera de Asia y ya estoy rezando por mi cuenta bancaria - TechRadar (TechRadar) | El falso documental de tres partes de World of Warcraft: Forever, de Blizzard, te invita a explorar el \"extraño y maravilloso mundo\" de Azeroth junto al comediante Bill Bailey - TechRadar (TechRadar) | Horizon Hunters Gathering estaría eliminando sus elementos de servicio en vivo tras recibir “malos comentarios”, según informes - TechRadar (TechRadar) | Review. Nintendo Switch Sports Resort - Sumamente divertido en…"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "DeepSeek's latest open-weight AI tops hacking benchmark with a 23-cent break-in — but 13 frontier models refused to attack"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

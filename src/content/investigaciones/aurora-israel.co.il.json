@@ -1,0 +1,39 @@
+{
+  "domain": "aurora-israel.co.il",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un periódico digital en español sobre Israel y el mundo judío (E1), pero no hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme su identidad ni fiabilidad. El aviso legal (E2) no identifica propietario ni redacción. Los titulares de E2 datan de diciembre de 2026, lo cual es sospechoso. No hay resultados en verificadores (E3), pero la ausencia de estos tampoco avala la fuente. Sin propietario identificado y sin prueba externa que respalde, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.aurora-israel.co.il/",
+      "own": true,
+      "text": "título: Aurora Israel | Noticias de Israel; og:site_name: Aurora Israel Noticias en Español del Mundo Judio; descripción: Aurora Israel es un periódico digital con noticias actualizadas sobre Israel, el Medio Oriente y el mundo judío. Información, análisis y actualidad en español."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.aurora-israel.co.il/cinco-detenidos-disturbios-demolicion-judea-y-samaria/",
+      "own": true,
+      "text": "Skip to content Hoy en Israel Política Diplomacia y Defensa Entrevistas Internacional Medio Oriente Nacional Mundo Judío Antisemitismo Festividades Parashá Paises America Asia Europa Israel y Latinoamérica Opinion Libros Mundo LifeStyle Arte y Espectáculo Ciencia y Tecnología Cultura Deportes Economía Gastronomía Turismo Suscríbete al boletín Nacional Política Punto de Noticias Fuerzas de seguridad detienen a cinco israelíes tras disturbios en un puesto ilegal en Judea y Samaria 29 de diciembre de 2026 Baires 2026 , disturbios , fuerzas de seguridad , Israel , Judea y Samaria , policia de israel , puestos avanzados ilegales , Shin Bet Terreno en Judea y Samaria tras un operativo de desmantelamiento de estructuras no autorizadas. Imagen generada con Inteligencia Artificial - Aurora 2026 Las…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aurora-israel.co.il%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Preocupación en España por el repunte del antisemitismo en Madrid y Barcelona al cierre de 2026"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

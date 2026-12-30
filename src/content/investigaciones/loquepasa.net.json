@@ -1,0 +1,32 @@
+{
+  "domain": "loquepasa.net",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El único indicio de solidez es un registro de dominio antiguo (E1), que por sí solo no prueba nada. No hay verificaciones externas: Google News no devuelve resultados (E2) y no se pudo acceder a la home page (HTTP 403). El titular observado (E3) sugiere contenido sobre política argentina, pero sin propietario, redacción ni verificadores externos que respalden la fuente. La ausencia total de información externa verificable impide cualquier calificación positiva.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/loquepasa.net",
+      "own": false,
+      "text": "Dominio registrado el 2005-08-01."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22loquepasa.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Una encuesta de Haime ubica al peronismo al frente para 2027 y muestra un creciente desgaste de Milei"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

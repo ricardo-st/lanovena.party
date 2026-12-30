@@ -1,0 +1,17 @@
+domain: noticiasrcn.com
+name: 'Noticias RCN'
+status: aprobado
+kind: television
+country: CO
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata lo describen como programa de televisión colombiano con web oficial en este dominio.'
+  - 'Sin señalamientos de verificadores.'
+evidence:
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Noticias_RCN' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6045673' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticiasrcn.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

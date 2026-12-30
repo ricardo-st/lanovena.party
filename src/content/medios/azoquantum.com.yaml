@@ -1,0 +1,16 @@
+domain: azoquantum.com
+name: 'AZoQuantum'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Publicación digital de nicho sobre ciencia cuántica con antigüedad (dominio desde 2007) y equipo editorial declarado.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad; los fact checks no pudieron consultarse.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/azoquantum.com' }
+  - { label: 'Página principal', url: 'https://www.azoquantum.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.azoquantum.com/aboutus.aspx' }
+vettedAt: 2026-12-30
+vettedBy: modelo

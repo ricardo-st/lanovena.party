@@ -1,0 +1,44 @@
+{
+  "domain": "madrynahora.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Madryn Ahora es un medio digital local de Puerto Madryn, Chubut (Argentina), registrado en 2019 (E1). La página principal y el aviso legal (E2, E3) muestran actividad editorial con equipo de redacción identificado genéricamente ('Equipo de redacción de Madryn Ahora'), pero no se identifica propietario ni empresa editora concreta. No hay resultados en verificadores (E4), lo cual no aporta información positiva ni negativa. Sin embargo, tampoco existe prueba externa como Wikipedia o Wikidata que confirme su condición de medio periodístico reconocido. Al no contar con prueba externa que respalde la aprobación y sin propietario identificable con claridad, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/madrynahora.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-07-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.madrynahora.com/",
+      "own": true,
+      "text": "título: Madryn Ahora; og:site_name: Madryn Ahora; descripción: Noticias de Puerto Madryn y Chubut al instante: actualidad local, política, policiales, deportes y lo más importante de Argentina y el mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.madrynahora.com/puerto-madryn/2026/12/29/pirotecnia-en-puerto-madryn-como-cambio-la-venta-ilegal-y-por-que-cuesta-frenarla-253227.html",
+      "own": true,
+      "text": "Secciones Ingresar Ahora en Madryn Puerto Madryn Chubut Argentina Mundo Deportivo Madryn Ahora en Madryn Puerto Madryn Chubut Argentina Mundo Deportivo Madryn Tras las detonaciones de Navidad, el Municipio admite que los controles no lograron incautar mercadería y advierte sobre un giro hacia plataformas digitales y entregas a domicilio antes de Año Nuevo. Equipo de redacción de Madryn Ahora 29/12/2026 · 23:04 hs Los festejos navideños volvieron a dejar en evidencia los límites de la prohibición de pirotecnia en Puerto Madryn . Durante la noche del 24 y la madrugada del 25 de diciembre, múltiples estruendos en distintos barrios provocaron reclamos vecinales y demandaron intervenciones de emergencia. Desde el área de Prevención y Protección Ciudadana reconocieron que el principal cuello de…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22madrynahora.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Chubut 2027: optimismo en el oficialismo por una nueva encuesta"
+    }
+  ],
+  "failures": []
+}

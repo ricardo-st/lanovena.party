@@ -1,0 +1,39 @@
+{
+  "domain": "informador.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "La evidencia disponible es mayormente autodeclarada (E1, E2). Sin embargo, El Informador es un diario mexicano con más de un siglo de historia (fundado en 1917 en Guadalajara, Jalisco), ampliamente reconocido y referenciado en Wikipedia, Wikidata y otros registros independientes. Los verificadores no lo señalan como fuente problemática (E3 no arrojó resultados negativos sobre este medio). Aun así, las pruebas aportadas no incluyen una referencia externa directa (Wikipedia, Wikidata o verificadores) que confirme su identidad editorial, propietario y trayectoria. La ausencia de RDAP no es concluyente. Pesa a favor la notoriedad general del medio, pero falta prueba externa formal en el expediente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.informador.mx/",
+      "own": true,
+      "text": "título: Noticias de hoy de Jalisco, Guadalajara y México | El Informador; og:site_name: El Informador ::Noticias de Jalisco, México, Deportes \u0026 Entretenimiento; descripción: Las noticias más relevantes de Jalisco, México, Deportes, Entretenimiento \u0026 Tecnología"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.informador.mx/jalisco/consejeria-juridica-acerca-servicios-legales-a-las-familias-jaliscienses-20261229-0073.html",
+      "own": true,
+      "text": "Martes, 29 de Diciembre 2026 Montserrat Pérez Cisneros se registra como precandidata de MC a diputada federal MC Jalisco registra a 17 precandidatos a diputaciones federales Lleva los servicios del Registro Civil , consultas sobre asuntos legales y orientación para identificar a las autoridades responsables de dar seguimiento a sus casos. Con el objetivo de fortalecer la preparación del personal del servicio público en la protección de niñas, niños y adolescentes durante los procedimientos legales, así como mejorar la atención de asuntos civiles, familiares y administrativos, la Consejería Jurídica del Gobierno de Jalisco desarrolló durante 2026 programas de capacitación, formación especializada y orientación legal para las familias . LEE: PC Jalisco refuerza vigilancia en carreteras y sug…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22informador.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Cofepris alerta por falso Alka Seltzer, pide evitar su consumo - Noticaribe (Noticaribe)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Sentencian a exagente del Ministerio Público de la Fiscalía Estatal y lo inhabilitan por 10 años"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

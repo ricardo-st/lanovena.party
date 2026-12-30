@@ -1,0 +1,53 @@
+{
+  "domain": "fotocasa.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Fotocasa es un portal inmobiliario digital español con web oficial en fotocasa.es, operando desde 2002. El aviso legal (E2) identifica a Fotocasa Group, S.L.U. como entidad responsable con datos mercantiles completos. No se encontraron señalamientos de verificadores ni granjas de contenido (E5 muestra solo blog profesional inmobiliario). Es una fuente primaria sobre su propio sector: empresa reconocida que publica noticias de vivienda (E6). Al ser la web oficial de una empresa identificada sobre sus propias noticias del sector, procede aprobarla como tipo 'empresa'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.fotocasa.es/es/",
+      "own": true,
+      "text": "título: Fotocasa.es: Alquiler de pisos, compra y venta; descripción: Más de 1.500.000 pisos en venta y alquiler, casas y apartamentos nuevos o de segunda mano. Vende o alquila tu piso en Fotocasa completamente GRATIS!"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.fotocasa.es/es/aviso-legal/ln",
+      "own": true,
+      "text": "Buscar Publica Mis búsquedas Publicar anuncio gratis Acceder Aviso legal Para dar cumplimiento con lo establecido en la Ley 34/2002, de 11 de Julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, a continuación se indican los datos de información general de este sitio web: Identidad: Fotocasa Group, S.L.U. (en adelante, \"la Empresa\"). CIF: B-70677125 Inscrita en el Registro Mercantil de Madrid, M-814608, Tomo: 46379, Folio: 150 Dir. postal: Calle Rosario Pino, 14-16, planta 10, 28020 Madrid. Fax: 93 790 40 76 Para otras dudas o consultas: ayuda@fotocasa.pro Condiciones Generales de Uso del Portal 1 . Objeto 2 . Condiciones de acceso y utilización del portal 3 . Propiedad intelectual e industrial 4 . Exclusión de garantías. Responsabilidad 5 . Contratación con terc…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Fotocasa",
+      "own": false,
+      "text": "Fotocasa. portal inmobiliario digital español. Fotocasa es un portal inmobiliario especializado en la compraventa y alquiler de viviendas de segunda mano y de obra nueva en España y Andorra. Permite publicar y buscar anuncios de inmuebles a través de internet."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17632453",
+      "own": false,
+      "text": "Fotocasa: portal inmobiliario digital español. Es: sitio web, negocio. País: España. Desde: 2002. Web oficial: http://www.fotocasa.es/ (el dominio fotocasa.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22fotocasa.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Responsabilidad legal del uso de IA en anuncios inmobiliarios: riesgos y claves para agencias - fotocasa - blog profesional (fotocasa - blog profesional) | Evitar el riesgo de trabajar con falsos autónomos inmobiliarios - fotocasa - blog profesional (fotocasa - blog profesional) | ¿Qué se considera ocupación inmobiliaria y cómo demostrarla? - fotocasa - blog profesional (fotocasa - blog profesional)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las noticias de vivienda más importantes de 2026: nuevas leyes, ayudas, precios y elecciones"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

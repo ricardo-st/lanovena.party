@@ -1,0 +1,16 @@
+domain: canarias-semanal.org
+name: 'Canarias-semanal.org'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados; el propio medio se autodenomina ''alternativo''.'
+  - 'Ningún resultado en verificadores ni fuentes externas de referencia.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/canarias-semanal.org' }
+  - { label: 'Página principal', url: 'https://canarias-semanal.org/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22canarias-semanal.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

@@ -1,0 +1,38 @@
+{
+  "domain": "roammadrid.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio (E2, E3) se presenta como una guía de eventos y turismo en Madrid, no como un medio informativo ni periodístico. No hay prueba externa (Wikipedia, Wikidata) que lo respalde como medio reconocido (E4 sin resultados). El propietario real no consta en ninguna prueba; solo se sabe que forma parte del proyecto 'Roam City Maps'. Sin criterio editorial periodístico identificable y sin validación externa, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/roammadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2026-11-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://roammadrid.com/",
+      "own": true,
+      "text": "título: What's On in Madrid: Events, Concerts and Things to Do; og:site_name: Roam Madrid; descripción: What's on in Madrid and where: events, gigs and hand-picked places on one map, with neighbourhood guides, and an events calendar."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://roammadrid.com/about/",
+      "own": true,
+      "text": "Skip to content Roam Madrid Map Events Live music Neighbourhoods Guides About ES EN FR DE IT PT 日本語 NL TR 简 Language: EN English Español English Français Deutsch Italiano Português 日本語 Nederlands Türkçe 简体中文 Feedback Weekly email Menu Weekly email Feedback Map Events Live music Neighbourhoods Guides About Feedback and suggestions Spotted a mistake, missed something, or have an idea for the site? Write it here. Leave this empty Your message Your email, for a reply (optional) Messages are kept private. An email address is only used to reply. Send Thanks, the message was sent. Allow Google Analytics to count your visit? It sets a cookie only if you accept. Privacy Reject Accept Explore Madrid travel map Upcoming events This weekend in Madrid New Year’s Eve in Madrid 2026 (41) What's on near y…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22roammadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": []
+}

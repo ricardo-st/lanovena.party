@@ -1,0 +1,1292 @@
+{
+  "day": "2026-12-30",
+  "vetted": [
+    {
+      "domain": "pozueloin.es",
+      "status": "revisar",
+      "reason": "Medio digital local sin propietario ni redacción identificados con claridad."
+    },
+    {
+      "domain": "azoquantum.com",
+      "status": "revisar",
+      "reason": "Publicación digital de nicho sobre ciencia cuántica con antigüedad (dominio desde 2007) y equipo editorial declarado."
+    },
+    {
+      "domain": "elnuevodia.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico puertorriqueño desde 1909 con web oficial en este dominio."
+    },
+    {
+      "domain": "eluniversal.com.mx",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia identifican El Universal como diario mexicano con web oficial en este dominio."
+    },
+    {
+      "domain": "detroitnews.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica el medio como periódico con propietario y fundación en 1873."
+    },
+    {
+      "domain": "computing.es",
+      "status": "revisar",
+      "reason": "Propietario identificado por el propio medio (BPS/Digital360 Iberia), pero sin prueba externa que lo respalde."
+    },
+    {
+      "domain": "infolasrozas.com",
+      "status": "revisar",
+      "reason": "Portal de comunidad vecinal con tablón de anuncios, directorio comercial y cupones, no un medio con redacción identificable."
+    },
+    {
+      "domain": "imagenradio.com.mx",
+      "status": "revisar",
+      "reason": "Solo autodescripción; sin prueba externa (Wikipedia, Wikidata) ni verificadores."
+    },
+    {
+      "domain": "remio.ai",
+      "status": "revisar",
+      "reason": "Dominio reciente sin página legal ni propietario identificable."
+    },
+    {
+      "domain": "madridlowcost.es",
+      "status": "revisar",
+      "reason": "Guía de ocio low cost sin propietario identificado externamente."
+    },
+    {
+      "domain": "alternativo.mx",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia/Wikidata) que confirme la existencia del medio como periódico o diario; la única entrada relevante en Wikipedia es sobre otro tema."
+    },
+    {
+      "domain": "techradar.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican el medio como publicación digital de tecnología propiedad de Future plc."
+    },
+    {
+      "domain": "nuebo.es",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; el aviso legal no aporta datos."
+    },
+    {
+      "domain": "argentarnoticias.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique al medio; solo se conoce su propia web."
+    },
+    {
+      "domain": "rockculture.es",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Alfonso Morales Carrasco."
+    },
+    {
+      "domain": "aurora-israel.co.il",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "ruta66.es",
+      "status": "vetado",
+      "reason": "Sin propietario, sin redacción, sin prueba externa que lo respalde como medio; Wikipedia no lo cubre."
+    },
+    {
+      "domain": "canarias-semanal.org",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificados; el propio medio se autodenomina 'alternativo'."
+    },
+    {
+      "domain": "consalud.es",
+      "status": "revisar",
+      "reason": "Medio se autodescribe como diario digital del sector salud español con estructura editorial definida."
+    },
+    {
+      "domain": "damenoticias.com",
+      "status": "vetado",
+      "reason": "Sin página legal ni propietario identificable; solo se conoce por su propia descripción."
+    },
+    {
+      "domain": "diariodealmeria.es",
+      "status": "aprobado",
+      "reason": "Wikipedia lo describe como periódico español editado en Almería desde 2007."
+    },
+    {
+      "domain": "diariolaopinion.pe",
+      "status": "revisar",
+      "reason": "Medio digital regional peruano sin propietario identificado en las pruebas disponibles."
+    },
+    {
+      "domain": "estapasando.cl",
+      "status": "revisar",
+      "reason": "Fast Check CL desmintió contenido asociado al medio."
+    },
+    {
+      "domain": "examedia.com.ar",
+      "status": "revisar",
+      "reason": "Se define como empresa de monitoreo de medios, no como medio informativo tradicional."
+    },
+    {
+      "domain": "forbes.es",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia confirman que forbes.es es la edición española de la revista Forbes, medio reconocido internacionalmente."
+    },
+    {
+      "domain": "fotocasa.es",
+      "status": "aprobado",
+      "reason": "Portal inmobiliario español identificado por Wikipedia y Wikidata con web oficial en el dominio."
+    },
+    {
+      "domain": "getafecentral.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificables; Wikipedia solo describe una estación de tren homónima, no un medio."
+    },
+    {
+      "domain": "informador.mx",
+      "status": "revisar",
+      "reason": "Medio se identifica como diario de Jalisco con contenido editorial propio, pero sin prueba externa en las evidencias aportadas."
+    },
+    {
+      "domain": "laboratoriodeperiodismo.org",
+      "status": "revisar",
+      "reason": "Propietario identificado (Fundación Luca de Tena) pero sin prueba externa que confirme fiabilidad."
+    },
+    {
+      "domain": "lajornadadeoriente.com.mx",
+      "status": "revisar",
+      "reason": "Medio digital regional de Puebla sin prueba externa (Wikipedia, Wikidata) que confirme propietario ni redacción."
+    },
+    {
+      "domain": "loquepasa.net",
+      "status": "revisar",
+      "reason": "Sin pruebas externas (Wikipedia, Wikidata, verificadores); solo un RDAP antiguo y un titular propio."
+    },
+    {
+      "domain": "madrynahora.com",
+      "status": "revisar",
+      "reason": "Medio digital local activo con redacción propia, pero sin propietario ni empresa editora identificada."
+    },
+    {
+      "domain": "mural.com.mx",
+      "status": "aprobado",
+      "reason": "Wikidata lo vincula a Grupo Reforma, empresa de prensa mexicana desde 1922."
+    },
+    {
+      "domain": "noticia.do",
+      "status": "aprobado",
+      "reason": "Wikidata lo clasifica como periódico digital dominicano con web oficial en este dominio."
+    },
+    {
+      "domain": "noticiasrcn.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo describen como programa de televisión colombiano con web oficial en este dominio."
+    },
+    {
+      "domain": "ntelemicro.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio ni su propietario."
+    },
+    {
+      "domain": "panamaamerica.com.pa",
+      "status": "revisar",
+      "reason": "El medio se identifica como periódico digital panameño con contenido periodístico variado."
+    },
+    {
+      "domain": "prensalibresn.com",
+      "status": "vetado",
+      "reason": "Sin página legal, sin propietario identificable, sin prueba externa (Wikipedia, Wikidata, verificadores) y con perfil de blog sin criterio editorial."
+    },
+    {
+      "domain": "primeralinea.com.mx",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que valide el medio."
+    },
+    {
+      "domain": "raed.academy",
+      "status": "aprobado",
+      "reason": "Academia española verificada en Wikipedia y Wikidata, con web oficial en este dominio."
+    },
+    {
+      "domain": "superregional.com",
+      "status": "revisar",
+      "reason": "Emisora de radio local dominicana sin verificación externa alguna."
+    },
+    {
+      "domain": "roammadrid.com",
+      "status": "revisar",
+      "reason": "Es una web de turismo y agenda, no un medio informativo con redacción identificable."
+    },
+    {
+      "domain": "thewatmag.com",
+      "status": "revisar",
+      "reason": "Propiedad (Webedia) y redacción identificadas en el aviso legal del propio medio."
+    },
+    {
+      "domain": "tribunavalladolid.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la fiabilidad del medio."
+    },
+    {
+      "domain": "tribunazamora.com",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 268,
+      "picked": [
+        {
+          "title": "El debate de investidura de Feijóo se celebrará el martes 12 de enero y se prevé que el jueves 14 ya habrá nuevo Gobierno",
+          "outlet": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzNZV3M2VUtKbXpHSFdUNG1PLXIzQzRsX1BEeDJjYTRYWEh3ejhnUFh2VnlNeGFKeWZFRGlSVGh0Q2ktOFR5bFZxVmN0d0hENXlXYTVCNDRRVkNRMUltYnVQTzU5VlloVkpNSlNidjRBRUV3a3o4Y3NYT0xRQjgybUpnWFpRRmo4RktGb2RSR3BwSUVsR1hhX1VmWmJLQmlQa2h1UmFxbUFnZWlhZlEyRWlDOTk0aTBBNU5jQWxhLXhmNFlrSk14eW5xQ19mUGhZTlNnNDhSLWtjd094MktLbTgwS2R1d9IB6wFBVV95cUxNb09YXzZvejV6aFA0TUdLNlNMSG5jVzNjeDRKTWtLUkxvYmQxYVpKcjg0cUtvTy1scVBMM3dqMy1Qc0VwY0UwOXNaOEgzMWRLU1ZNbVJIbEFCc3FjaWdpUGxHcU55Y202YnN3clRVUXkwUFhkRGh0dUc1Q0FoYUtvZk82TFpST3dVdHF6QjNSblowQzFKdGc5RmFNZGxKZXlwS1Q1ZGVXbjJVcW5KZXNPR3RYbTVRVmttZnpPU2ZySFliSWZ5dUNZRzV3MDNWeW1zM2c3SHkyallZZFk3cm9zTjRkWVRmZEdwLUNj?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "Núñez Feijóo fija el 13 de enero para su investidura sin acuerdo aún con Vox",
+          "outlet": "El Español",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYWTZxcUoxX2JiODBwOXBxSk9ob2RDMXluSndNenNuX3g3azV2U3dhd3pGSk9ZbklDemc2d2N4MVdyOHBFZWNiSE1Zc2RIWDN0WU42VV9SWm5Xc2pFWU0zVnZnM3ozbkJJX0RDU1A0YXZKNVdBcmxRZ2RR?oc=5",
+          "letter": "C"
+        },
+        {
+          "title": "Cayetana Álvarez de Toledo convoca la investidura de Feijóo para el 12 y 13 de enero",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+          "letter": "B"
+        },
+        {
+          "title": "Abascal confirma al Rey su apoyo a Feijóo pero admite que la entrada de Vox en el Gobierno \"está en duda\"",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+          "letter": "B"
+        },
+        {
+          "title": "Lo confirma el BOE: estas familias podrán cobrar hasta 9255,60 euros anuales por un hijo a cargo con discapacidad a partir de enero de 2027",
+          "outlet": "El Cronista",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOR1FDVmVJTExwSFNxS2dwNVZEQkhqNlFJTW9LOENOcTNvejU1eFpvNWZzS1pEYzltLVZaWGs1SnVGWmNsaW9pLU5abGFmSWNXdzhDMjBkaEFOcmRsUnRWM2IwejBqandnR1JrWXVBMnoyVkhNZWdTMHZOeFEyalBrY2h3RWxLXzZnTmoyWnZmb2sycmNFZEN1ZUNkSEsyMU1tREl6LW5OSUJaUnNMMmNQQVlKRVBvNVJLTG45MGVGYzNHenFLWU9ZSlNQWnV3Zm9zVVg5bjVid2dEall4U1VkWHNGbE5VU0packdoZGRMU01DZVp4OXBFQ3FrY1dhV2YwVl8wb1VZTEdsNTRLWF9qMXN1VDYwSEnSAbICQVVfeXFMTnBLQ3lVQy1HTVh3YnVxS3RJT2ZQSHd5ci1IZlVWVVpldlBKWHo5czZiMnJkMXNCSTBvSWplS1lVOXFaU2pPNjNMOWpZdVNkRUpyY0g0Zzh5RmQ1aUpQdlc2cjhlRGFvLUdfUm1NaUtFVENXMXF1Y0xjUk9pVUxoWUxxRm51OUplWXgtUnlOWXEyVlZCc294X2NudzlzZGhlNW9zR1RQSVQtdzNMbWVBVE9fS3JrbF9KQ1VDOFNmU0twQkJ3MjdQekFBMG04bFh3anFxejNDcWpaeXA5WEJPakN1OXc3aXEzT2wwYm9GR1dMajIyM3JLSlZtNWhBeERETVdqZWQ2eG5LcnphMlpmcmtTM3dxQ2JfbndOWjY4SzFpNDRwNmJxSG1WTVhMbGFOcUtR?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Sumario del BOE núm 317 de Miércoles 23 de diciembre de 2026",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/boe/dias/2026/12/23/pdfs/BOE-S-2026-317.pdf",
+          "letter": "A"
+        },
+        {
+          "title": "BOE.es - Sumario del día 29/12/2026",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/diario_boe/ultimo.php",
+          "letter": "A"
+        },
+        {
+          "title": "Disposición 27315 del BOE núm. 321 de 2026",
+          "outlet": "BOE",
+          "url": "https://www.boe.es/boe/dias/2026/12/28/pdfs/BOE-A-2026-27315.pdf",
+          "letter": "A"
+        }
+      ],
+      "gap": {
+        "query": "BOE 30 diciembre 2026 investidura Feijóo decreto recorte nómina funcionarios",
+        "reason": "P1 alta: falta el texto BOE del recorte salarial anunciado ayer sin norma identificada; hoy aparecen varios RD pero no确认",
+        "kind": "primario"
+      },
+      "analysis": {
+        "facts": [
+          {
+            "text": "El 29 de diciembre de 2026, Cayetana Álvarez de Toledo, presidenta del Congreso, convocó el debate de investidura de Alberto Núñez Feijóo, candidato del PP, para el 12 y 13 de enero de 2027. Feijóo pidió someterse a la investidura en la semana del 11 al 15 de enero.",
+            "quote": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo como presidente del Gobierno",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El 29 de diciembre de 2026, Santiago Abascal, presidente de Vox, confirmó al rey Felipe VI que Vox y sus 52 diputados votarán a favor de la investidura de Alberto Núñez Feijóo. Indicó que la presencia de su partido en el futuro Ejecutivo \"es lo que en estos momentos está en duda\" y que las negociaciones programáticas \"progresan poco a poco\".",
+            "quote": "yo voy a votar a favor de la investidura de Alberto Núñez Feijóo, aunque me lance adoquines a la cabeza el día de la investidura",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El sumario del BOE del 29 de diciembre de 2026 incluye la Orden TED/1395/2026, de 23 de diciembre, que fija los precios de los cargos y varios costes regulados del sistema eléctrico para el ejercicio 2027, y la Orden HAC/1394/2026, de 17 de diciembre, sobre precios medios de venta del ITP, AJD, Sucesiones y Donaciones e Impuesto Especial sobre Determinados蒸…",
+            "quote": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [
+        "politica: Hecho 3: 'varios' cantidad vaga, usa la cifra, regla R16"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "reproduce",
+          "quote": "La presidenta del Congreso, la 'popular' Cayetana Álvarez de Toledo, ha convocado para los días 12 y 13 de enero el debate de investidura del líder del PP, Alberto Núñez Feijóo"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Cayetana Álvarez de Toledo ya tiene fecha para el debate de investidura de Alberto Núñez Feijóo: será el 12 y 13 de enero"
+        },
+        {
+          "fact": 1,
+          "outlet": "infoLibre",
+          "stance": "confirma",
+          "quote": "La sesión de investidura en el Congreso del presidente del PP, Alberto Núñez Feijóo, se celebrará los próximos 12 y 13 de enero"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "Feijóo propuso que la investidura se celebrase en la semana del 11 al 15 de enero. […] Álvarez de Toledo ha fijado que sea el martes 12 y miércoles 13 de enero"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "matiza",
+          "quote": "Feijóo y Abascal encaran la investidura con la entrada de Vox en el Gobierno todavía en el aire"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Confidencial",
+          "stance": "matiza",
+          "quote": "He comunicado al Rey que estamos comprometidos por el mandato de las urnas. Vox y sus 52 diputados votarán a favor de la investidura de Alberto Núñez Feijóo"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "confirma",
+          "quote": "la presencia de Vox en el Gobierno \"es lo que en estos momentos está en duda, igual que también está en duda el alcance del cambio\""
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "las negociaciones con el PP \"progresan poco a poco en lo programático\" y al final de las mismas se verá cuál es el \"alcance del apoyo de Vox y su lugar en el futuro\""
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "confirma",
+          "quote": "Abascal ha informado que las negociaciones \"progresan poco a poco\" […] Abascal ha reconocido que la presencia en el Consejo de Ministros está en \"duda\" porque \"también está en duda el alcance del cambio\""
+        },
+        {
+          "fact": 3,
+          "outlet": "El Cronista",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "Los hechos se sostienen; solo se añade en el hecho 1 la fecha exacta (29 de diciembre de 2026) que esa fuente no dice, y el hecho 3 deja el nombre del impuesto especial corrupto/truncado ('Determinados蒸').",
+        "verdict": "mantener",
+        "alternative": "Que Abascal confirme el voto y a la vez deje en el aire el pacto programático y la entrada de Vox puede responder a una maniobra de presión para arrancar concesiones antes del Consejo Europeo del 21 de enero, no a una alineación estable entre PP y Vox.",
+        "missing": "Falta contraste independiente del sumario del BOE (texto completo de las dos Ordenes) y una fuente que fecha expresamente la convocatoria de la investidura; en el hecho 1 no hay contraste sobre el propio anuncio de la女士."
+      },
+      "story": {
+        "title": "Presidenta del Congreso convoca investidura de Feijóo el 12 y 13 de enero",
+        "paragraphs": [
+          [
+            {
+              "text": "elDiario.es informa de que la presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado el debate de investidura de Alberto Núñez Feijóo para el 12 y 13 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/feijoo-presiona-abascal-pide-alvarez-toledo-investido-semana-11-enero_1_13764142.html",
+                  "text": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo"
+                }
+              ]
+            },
+            {
+              "text": "Según Europa Press, Abascal dice que la presencia de Vox en el futuro Ejecutivo está en duda.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Europa Press",
+                  "url": "https://www.europapress.es/nacional/noticia-abascal-confirma-rey-apoyo-investidura-feijoo-mantiene-incognita-si-vox-entrara-gobierno-20261229122525.html",
+                  "text": "la presencia de su partido en el futuro Ejecutivo es lo que en estos momentos está en duda"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El BOE del 29 de diciembre de 2026 publica la Orden TED/1395/2026, que fija los precios de los cargos del sistema eléctrico para 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/ultimo.php",
+                  "text": "BOE.es - Sumario del día 29/12/2026."
+                },
+                {
+                  "outlet": "BOE",
+                  "url": "https://www.boe.es/diario_boe/ultimo.php",
+                  "text": "Orden TED/1395/2026, de 23 de diciembre, por la que se establecen los precios de los cargos del sistema eléctrico y se establecen diversos costes regulados del sistema eléctrico para el ejercicio 2027."
+                }
+              ]
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que Feijóo pidiera someterse a la investidura en esa semana. — Según elDiario.es, Feijóo pidió someterse a la investidura en la semana del 11 al 15 de enero.",
+          "las citas no lo dicen: Que Abascal confirmara el apoyo de Vox al Rey. — Europa Press informa de que Abascal confirma al Rey que Vox y sus 52 diputados votarán a favor de la investidura de Feijóo.",
+          "las citas no lo dicen: Que la declaración sea de Abascal; la cita no atribuye las palabras a nadie. — Abascal dice que las negociaciones entre PP y Vox progresan poco a poco en lo programático.",
+          "no responde a la pregunta — Europa Press informa de que Vox no ha descartado que el debate sea la semana del 18 de enero.",
+          "las citas no lo dicen: Que la Orden HAC/1394/2026 aparezca en el mismo sumario del 29/12/2026. — El mismo sumario incluye la Orden HAC/1394/2026, que aprueba los precios medios de venta aplicables en la gestión de varios impuestos patrimoniales y de transporte."
+        ]
+      },
+      "durations": {
+        "analyse": 128.6,
+        "bodies": 2.5,
+        "contrast": 61.3,
+        "gather": 1.1,
+        "narrate": 48.3,
+        "redteam": 30.4,
+        "triage": 5.8
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 268,
+      "picked": [
+        {
+          "title": "Ferraz, en manos de Anticorrupción: la Fiscalía examina los contratos del \"caso Leire\"",
+          "outlet": "ESdiario",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNEJkRkNwVjdBa2kybTBZSkg2TDBkdTROX3FROWMyb2RIUUtQQmZkWGoxVUhBTUtjRm1kNTZWMHRRNjVnRFM4bGhSR0FXOWZJOUNzcWJrWDVYZlc5OUZRZWNmLVotSmdoY3RCXzZPd2tpdGxfRU1UN2hhdDFWMHRXbGJTbGh5MlJWeDZpNDlTX25ISUNvQTJVTE1NWEE4WkFXRG1pUC1XeGFUOFhZaHVPZ01XU3V2QjlyNEHSAb8BQVVfeXFMTlVGWmRFcHBucHlJWHJxNm9GNnlaNDVucDVfZDVKTk5vOGY5WU1oRDRwTTlrckFSYkxfV3lLVElweXcxX1ZOX3VoTC1FdzRfdjZ5ZW1ndWNuWElkdWdqYXNzejdTRDhzc1NoaFRDaGNEN1pVa0VzdGxmUmluX2pNdVBjb1MzaUtIckx0NHhhRl92bDByMVdKdU1tdVZTazc3ZFhTVFFXRkRFMjZ4VFFVSE9xVXFwNmxmXy1XSzhvNHM?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Anticorrupción examina los contratos del \"caso Leire\", según ESdiario",
+        "bluf": "ESdiario informa el 29 de diciembre de 2026 de que el fiscal Anticorrupción examina los contratos del \"caso Leire\". La fuente no da fechas de resolución, importes ni nombres de investigados.",
+        "facts": [
+          {
+            "text": "ESdiario informa el 29 de diciembre de 2026 de que el fiscal Anticorrupción examina los contratos del \"caso Leire\". La fuente no informa de la fecha de la actuación, del importe ni del nombre de los investigados.",
+            "quote": "Ferraz, en manos de Anticorrupción: la Fiscalía examina los contratos del \"caso Leire\"",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El \"caso Leire\" sigue abierto en la Fiscalía: Anticorrupción revisa los contratos y no se archiva durante el primer trimestre de 2027.",
+        "term": "probable",
+        "assumption": "El titular refleja un estado real del expediente y el \"caso Leire\" es la causa de los pagos a Leire Díez que instruye la Audiencia Nacional.",
+        "answer": {
+          "state": "parcial",
+          "text": "ESdiario informa el 29 de diciembre de 2026 de que el fiscal Anticorrupción examina los contratos del \"caso Leire\". La fuente no da fecha de la actuación, importes, cargos investigados ni partido afectado."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "De ESdiario solo consta el titular: no puede verificarse la fecha (29 de diciembre de 2026) ni que la pieza no aporte fechas, importes ni nombres, y se pierde el encuadre de la fuente (\"Ferraz, en manos de Anticorrupción\").",
+        "verdict": "mantener",
+        "alternative": "Puede tratarse de un pulso informativo sobre los contratos de Ferraz presenting una consulta fiscal ya cerrada o archivada, sin que exista instrucción viva del \"caso Leire\" en Anticorrupción.",
+        "missing": "Cuerpo completo del artículo de ESdiario y confirmación de Fiscalía/Audiencia Nacional; contraste de medios de centro e izquierda (hoy 0)."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "ningún hecho pasa la verificación",
+        "dropped": [
+          "medio no adecuado: Fuente única sin documento oficial ni confirmación, sobre una actuación de la Fiscalía que pide fuente oficial. — ESdiario informa de que la Fiscalía Anticorrupción examina los contratos del \"caso Leire\"."
+        ]
+      },
+      "durations": {
+        "analyse": 30.1,
+        "bodies": 0.5,
+        "contrast": 0.4,
+        "gather": 0.2,
+        "narrate": 17.2,
+        "redteam": 151.4,
+        "triage": 3.6
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 268,
+      "picked": [
+        {
+          "title": "El Rey designa como candidato a la Presidencia a Feijóo y el debate de investidura será el 12 y 13 de enero",
+          "outlet": "20minutos",
+          "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo y Abascal encaran la investidura con la entrada de Vox en el Gobierno todavía en el aire",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjlVRG0taFM5QVpLWVN0Q0IzQl9UclZLbE92ZUpHTGhNMXFPVEJfQ1RDUE9rTlhQbGVLaUd5Vms1STVSS1ZiY3BPWnEtTHRTRlVQRHVrZHdHWmN0QWRMeVFSOFlJOFFKX0NaSWJTMlZtMm10elVxSzh6N3llaHZQMTN5cmVrRVoyRzhwVmF2aUFNaVFJMjEybTdpTkEzenRPOWlEaXAxbWZvd1U5WjBvYnZoZHRzT3lzLW5rS2NTQXg?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo presiona a Vox para acelerar su llegada a la Moncloa mientras Abascal enfría que el acuerdo sea inminente",
+          "outlet": "elDiario.es",
+          "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+          "letter": "B"
+        },
+        {
+          "title": "Túnez suministra el 98 % de las importaciones de aceite de oliva de la UE al amparo del régimen de suspensión de derechos de aduana",
+          "outlet": "Olive Oil Times",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHh4ZkNOdEpsZFJtcW5KM2lFcHNhSFBhdDVFM0NtOVRBdm5KbXNuWnpkZEJVc2hvZlN2dzN4WjhyX19GODB1U3N1eURNWWpWT3h4V25OUDhDS0Z2YUVhbDFJam1pdTUxYjFRdW9iWXZMVzBqc3hlWXBUdmNuZ1JlUmlBNDRjVkdoeWd1WndWY1duVGs1LVpVOXhfb3dzelN1cUliUGZFX01DM3RyM2dXS0NKaHZMU0pJaWc1aE5VZ0JhX180SFhR?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El Rey designa a Feijóo candidato; investidura el 12 y 13 de enero",
+        "bluf": "El Rey designó a Feijóo candidato; investidura el 12 y 13 de enero. Abascal confirmó su voto y condicionó la entrada de Vox al acuerdo programático; la política exterior es un escollo.",
+        "facts": [
+          {
+            "text": "El rey Felipe VI designó el 29 de diciembre de 2026 a Alberto Núñez Feijóo, presidente del PP, candidato a la Presidencia del Gobierno. Cayetana Álvarez de Toledo, presidenta del Congreso, fijó el debate de investidura para el 12 y 13 de enero de 2027. PP, Vox y UPN suman 186 votos, diez más que la mayoría absoluta.",
+            "quote": "El rey Felipe VI ha designado al líder del PP, Alberto Núñez Feijóo , candidato a la Presidencia del Gobierno, una vez constatado que cuenta con los apoyos necesarios para ser investido por las Cortes Generales",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Santiago Abascal, líder de Vox, dijo el 29 de diciembre de 2026 que su posición en el futuro Gobierno dependerá del acuerdo programático con el PP e indicó que uno de los principales escollos es la política exterior. elDiario.es informa de que Feijóo fija el 21 de enero, día del Consejo Europeo del marco presupuestario de la UE, como fecha límite.",
+            "quote": "El líder de Vox planteó este martes que su decisión dependerá del acuerdo alcanzado y reconoció que uno de los principales escollos es la política exterior.",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "Cooperativas Agro-alimentarias de Andalucía declaró el 23 de diciembre de 2026 que había pedido a Bruselas suspender el régimen de perfeccionamiento activo del aceite de oliva. La Comisión Europea dispone de cinco días laborables para decidir desde que un Estado miembro presenta la solicitud.",
+            "quote": "Cooperativas Agro-alimentarias de Andalucía […] declaró el 23 de diciembre que había solicitado a Bruselas la suspensión del régimen de perfeccionamiento activo para el aceite de oliva.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo será investido presidente del Gobierno en la primera votación del 13 de enero de 2027. Vox entrará en el Ejecutivo solo si el acuerdo programático resuelve la política exterior antes del Consejo Europeo del 21 de enero de 2027; si no, Vox apoyará desde fuera.",
+        "term": "muy probable",
+        "assumption": "Ningún diputado de PP, Vox o UPN se abstiene en la votación de investidura del 13 de enero de 2027.",
+        "answer": {
+          "state": "respondida",
+          "text": "España: investidura fijada. Feijóo, designado el 29 de diciembre, se mide el 12 y 13 de enero de 2027 con 186 votos de PP, Vox y UPN; la entrada de Vox depende del acuerdo programático. UE: el 21 de enero, Consejo Europeo del marco presupuestario."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "matiza",
+          "quote": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha convocado para el 12 y 13 de enero el debate de investidura de Alberto Núñez Feijóo como presidente del Gobierno"
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "los 133 diputados del PP, sumados a los 52 de Vox y la de UPN, alcanzan los 186 votos, diez por encima de la mayoría absoluta necesaria"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "confirma",
+          "quote": "Cayetana Álvarez de Toledo, ha fijado los próximos días 12 y 13 de enero para la celebración del debate de investidura de Alberto Núñez Feijóo, candidato a la Presidencia del Gobierno, después de que el Rey lo haya propuesto"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "confirma",
+          "quote": "Feijóo cuenta con 186 votos para la investidura, diez más que la mayoría absoluta, tras recabar el apoyo de Vox y UPN"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "confirma",
+          "quote": "Feijóo y Abascal encaran la investidura con la entrada de Vox en el Gobierno todavía en el aire"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Confidencial",
+          "stance": "confirma",
+          "quote": "Veremos cuál es el alcance del cambio que está dispuesto a liderar el próximo gobierno de España y el lugar de Vox en el futuro […] Precisamente, la política exterior es uno de los escollos"
+        },
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "matiza",
+          "quote": "progresan poco a poco en lo programático. Según ha explicado, en función de ese progreso, verán […] el lugar de Vox en el futuro"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "las negociaciones con el PP progresan poco a poco en lo programático y al final de las mismas se verá cuál es el alcance del apoyo de Vox y su lugar en el futuro"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "contradice",
+          "quote": "Álvarez de Toledo ya tiene fecha para el debate de investidura de Alberto Núñez Feijóo: será el 12 y 13 de enero"
+        }
+      ],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "El acuerdo PP-Vox puede trabarse o cerrarse por otros motivos (reparto de ministerios, calendario o precio político) y Vox entrar o no en el Ejecutivo sin que la política exterior ni el 21 de enero decidan nada.",
+        "missing": "Falta la declaración íntegra de Abascal del 29-D sobre política exterior y la versión de Feijóo/PP sobre el alcance del acuerdo; falta el detalle de Europa Press, que recoge que Abascal niega la fecha límite."
+      },
+      "story": {
+        "title": "Feijóo, candidato a la investidura el 12 y 13 de enero",
+        "paragraphs": [
+          [
+            {
+              "text": "20minutos informa de que el Rey Felipe VI ha designado a Alberto Núñez Feijóo candidato a la Presidencia del Gobierno.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "20minutos",
+                  "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+                  "text": "El rey Felipe VI ha designado al líder del PP, Alberto Núñez Feijóo , candidato a la Presidencia del Gobierno"
+                }
+              ]
+            },
+            {
+              "text": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha fijado el debate de investidura para el 12 y 13 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "20minutos",
+                  "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+                  "text": "Finalmente, Álvarez de Toledo ha fijado que sea el martes 12 y miércoles 13 de enero."
+                }
+              ]
+            },
+            {
+              "text": "Con PP, Vox y UPN, Feijóo sumará 186 votos, diez más que la mayoría absoluta necesaria.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "20minutos",
+                  "url": "https://www.20minutos.es/nacional/rey-designa-feijoo-candidato-presidencia-gobierno_7078627_0.html",
+                  "text": "Con estos tres partidos, el vencedor de las elecciones generales del 29 de noviembre sumará el día de la investidura 186 votos a favor, diez más que la mayoría absoluta necesaria"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Abascal confirma que apoyará a Feijóo y que el lugar de Vox en el Gobierno dependerá del acuerdo programático.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es",
+                  "url": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html",
+                  "text": "Abascal confirma que apoyará a Feijóo"
+                },
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/2026/12/29/6b338172e9cf4a6c238b4584.html",
+                  "text": "las negociaciones con el PP progresan poco a poco en lo programático y al final de las mismas se verá cuál es el alcance del apoyo de Vox y su lugar en el futuro"
+                }
+              ]
+            },
+            {
+              "text": "El Confidencial informa de que la política exterior es uno de los escollos de la negociación.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Confidencial",
+                  "url": "https://www.elconfidencial.com/espana/2026-12-29/abascal-confirma-su-voto-a-favor-de-la-investidura-de-feijoo_4495519/",
+                  "text": "Precisamente, la política exterior es uno de los escollos"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Cooperativas Agro-alimentarias de Andalucía declaró el 23 de diciembre que había solicitado a Bruselas suspender el régimen de perfeccionamiento activo del aceite de oliva.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Olive Oil Times",
+                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHh4ZkNOdEpsZFJtcW5KM2lFcHNhSFBhdDVFM0NtOVRBdm5KbXNuWnpkZEJVc2hvZlN2dzN4WjhyX19GODB1U3N1eURNWWpWT3h4V25OUDhDS0Z2YUVhbDFJam1pdTUxYjFRdW9iWXZMVzBqc3hlWXBUdmNuZ1JlUmlBNDRjVkdoeWd1WndWY1duVGs1LVpVOXhfb3dzelN1cUliUGZFX01DM3RyM2dXS0NKaHZMU0pJaWc1aE5VZ0JhX180SFhR?oc=5",
+                  "text": "Cooperativas Agro-alimentarias de Andalucía, una federación de cooperativas agrícolas del sur de España, declaró el 23 de diciembre que había solicitado a Bruselas la suspensión del régimen de perfeccionamiento activo para el aceite de oliva."
+                }
+              ]
+            },
+            {
+              "text": "Olive Oil Times informa de que la Comisión Europea dispone de cinco días laborables para decidir desde que un Estado miembro presenta una solicitud.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Olive Oil Times",
+                  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHh4ZkNOdEpsZFJtcW5KM2lFcHNhSFBhdDVFM0NtOVRBdm5KbXNuWnpkZEJVc2hvZlN2dzN4WjhyX19GODB1U3N1eURNWWpWT3h4V25OUDhDS0Z2YUVhbDFJam1pdTUxYjFRdW9iWXZMVzBqc3hlWXBUdmNuZ1JlUmlBNDRjVkdoeWd1WndWY1duVGs1LVpVOXhfb3dzelN1cUliUGZFX01DM3RyM2dXS0NKaHZMU0pJaWc1aE5VZ0JhX180SFhR?oc=5",
+                  "text": "Dispone de cinco días laborables para tomar una decisión una vez que un Estado miembro presenta una solicitud."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Feijóo sea investido presidente del Gobierno en la primera votación del 13 de enero, antes del 14 de enero.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que ningún diputado de PP, Vox o UPN se abstiene en la votación de investidura del 13 de enero.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Importa porque determina si el cambio de Gobierno se completa antes del Consejo Europeo del 21 de enero, cuando España negocia el marco presupuestario, y si Vox ocupa carteras.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: La fecha y el contenido del Consejo Europeo son hechos oficiales de la UE, que requieren fuente oficial y no un diario generalista. — elDiario.es informa de que Feijóo tiene marcado el 21 de enero, fecha del Consejo Europeo que debe aprobar el marco presupuestario de la UE."
+        ]
+      },
+      "durations": {
+        "analyse": 230,
+        "bodies": 2.9,
+        "contrast": 12.2,
+        "gather": 0.2,
+        "narrate": 62.1,
+        "redteam": 60.5,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 268,
+      "picked": [
+        {
+          "title": "Presupuestos Generales de la Comunidad de Madrid 2027",
+          "outlet": "Comunidad de Madrid",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQi1OdUtWUTB0MFdSYmVhWkdEYkJfWDlEdnZCVjBVbnEtMXRscEFTU2l2ZVYtaEg0SlViak5Vclo2OC10ZUZFOWdCOG0wVGwzNE1MMi1Vb1dCZVRjNmJGWm5DY3lpTndBTGYyWGU0WElpbS03c0JUQmZGNzU5TWVZV2tFaFRkYVpZXzF1aHlvTQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Más pisos y VPO: tercer intento de Almeida para recalificar las Cocheras de Cuatro Caminos",
+          "outlet": "El Confidencial",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYUhyOFVEbURDeVBldmRpRHdrd19Ed1hUS3Q2WmFIT3VhZEZxZHB5QUV0M3NoWmVjOVFDYTM4QTlKaHkwYkRNV21TZE5NVFQ1TkZ4TFhfa2RPSi1FcXRuSm5DNjNWOERyaVl3c05aUEViTWRnRExCeVpaNE5ibjNjVFhoWTdtTU5VYkJoM2x1eUszR1RDbllvM0xJRE40ekZ1UE5QQ2tCSUR5by1vYjJDXzFDbzl3Z3pZVU9mX1BtanlPN0YwYUJ6R0NwVDc?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Almeida salva la nueva ordenanza de terrazas de Madrid al rechazar la Justicia los recursos vecinales",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-salva-nueva-ordenanza-terrazas-madrid-rechazar-justicia-recursos-vecinales_1_13764263.html",
+          "letter": "B"
+        },
+        {
+          "title": "Luz verde de Almeida al 'flex living' para el \"sector creativo\" que llega a Carabanchel en una antigua fábrica de El Corte Inglés",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbUR4eDVOZzhMb0tmdENBcjVGWVdTczZsME9qRTdMbGNFNjBPR05MSjlUalFwTC16dTRibXdDaXhBZ092Smw3aWZvckpPVVlkcVBxY0Y3ZnQ0a21rbVVNVTBZRklmVkVPaHNaQU5XQjhJbzZ0WmRJazNNRFRTWjl0X0ZrLTVDVFdZMUQxTk44eV9BUHNmbGswVkI4d3Z0VkI4MWthOTFNRDg3RFBnOUdzWjBTbFZoRjdMdThLaDJ0Qi1rbF9YRGduNDJodWNPN1Awa1N4ZkhqbVdzQmtwbGfSAeMBQVVfeXFMTXJUOUg4TjVYWElUUFVOUlBFS2RkclNWanlKam9IalV4SVMxMW1JMC1BQ09RZXI2MzVxN3R3Y2FuZ01PZFZzMUNNaGFRTmJTUVdhR0puZTBQRnNqdDNkek9ybFMtemtQV3BZTjM0bXNfdFJHZWE2Y2pNMDhMZE5BbDNrZUpreU5OdTFiamZUMVE2dUEzYlRIR2R0TFU1U2NUZ3BCT2ZkN3JEYnN4LS02WFREX05qcXhIQld4TERHdW5GWHluSlpVWWJzamczLUl3RnF6QjRfRWI2RXFxdkROeXdCa3c?oc=5",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Almeida presenta un tercer intento de recalificar Cuatro Caminos con más VPO",
+        "bluf": "Almeida abre un tercer intento de recalificar Cuatro Caminos con más VPO y da luz verde al 'flex living' en Carabanchel. El TSJM avala la ordenanza de terrazas. La Comunidad mantiene su página de Presupuestos 2027.",
+        "facts": [
+          {
+            "text": "La Comunidad de Madrid mantiene la página con sus Presupuestos Generales de 2027. La fuente no da importe total, ni reparto por áreas, ni fecha de presentación en la Asamblea.",
+            "quote": "Presupuestos Generales de la Comunidad de Madrid 2027   Comunidad de Madrid |",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Confidencial informa de un tercer intento de José Luis Martínez-Almeida, alcalde de Madrid, para recalificar las Cocheras de Cuatro Caminos con más pisos y VPO. La fuente no da número de viviendas ni calendario.",
+            "quote": "Más pisos y VPO: tercer intento de Almeida para recalificar las Cocheras de Cuatro Caminos",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El Tribunal Superior de Justicia de Madrid dicta dos sentencias que desestiman los recursos de la Federación Regional de Asociaciones Vecinales de Madrid y de la empresa JB Publicidad contra la Ordenanza de Terrazas y Quioscos, aprobada en noviembre de 2025 y publicada en el BOCM de 5 de diciembre de 2025.",
+            "quote": "El Tribunal Superior de Justicia de Madrid (TSJM) ha dado luz verde a la nueva Ordenanza de Terrazas y Quioscos de Madrid al considerar que el Ayuntamiento no vulnera las garantías de participación ciudadana […]",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "elDiario.es informa de que Almeida da luz verde al 'flex living' para el sector creativo en una antigua fábrica de El Corte Inglés en Carabanchel. La fuente no da fecha de la aprobación ni número de viviendas.",
+            "quote": "Luz verde de Almeida al 'flex living' para el \"sector creativo\" que llega a Carabanchel en una antigua fábrica de El Corte Inglés",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Almeida seguirá presentando modificaciones del planeamiento con vivienda protegida en Madrid durante 2027 y, con la ordenanza de terrazas confirmada por el TSJM, sostendrá también el régimen de ocupación de vía pública y de Estudios de Ordenación Conjunta.",
+        "term": "probable",
+        "assumption": "que el tercer intento en Cuatro Caminos y la aprobación de Carabanchel sigan el trámite municipal sin una sentencia que losparen."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 3,
+          "outlet": "elDiario.es",
+          "stance": "reproduce",
+          "quote": "Almeida salva la nueva ordenanza de terrazas de Madrid al rechazar la Justicia los recursos vecinales"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Mundo Madrid",
+          "stance": "matiza",
+          "quote": "ha desestimado los recursos presentados por la Federación de Asociaciones Vecinales de Madrid (FRAVM) y un particular contra la Ordenanza de Terrazas y Quioscos de Hostelería y Restauración del Ayuntamiento de Madrid, publicada el 5 de diciembre de 2025"
+        },
+        {
+          "fact": 3,
+          "outlet": "20minutos",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Debate",
+          "stance": "reproduce",
+          "quote": "La Justicia avala la nueva ordenanza de terrazas de Madrid"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Economista",
+          "stance": "confirma",
+          "quote": "El TSJM avala la nueva ordenanza de terrazas de Almeida que permite que se extiendan por fachadas colindantes"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El tercer intento en Cuatro Caminos puede repetir el final de los anteriores (anulado por la Sala Tercera del Supremo, como ocurrió con la primera ordenanza de veladores) y responder a un caso puntual de suelo, no a una política sistemática de VPO sostenida durante 2027.",
+        "missing": "Falta el texto íntegro de El Confidencial y el elDiario.es (solo hay titulares), el calendario urbanístico municipal 2027 y la postura de la oposición"
+      },
+      "story": {
+        "title": "El TSJM desestima los recursos contra la ordenanza de terrazas de Madrid",
+        "paragraphs": [
+          [
+            {
+              "text": "Según elDiario.es Madrid, el TSJM desestima los recursos de la FRAVM y de JB Publicidad contra la Ordenanza de Terrazas y Quioscos de Madrid.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/almeida-salva-nueva-ordenanza-terrazas-madrid-rechazar-justicia-recursos-vecinales_1_13764263.html",
+                  "text": "Así consta en dos sentencias, a las que tuvo acceso Europa Press, que desestiman los recursos presentados por la Federación Regional de Asociaciones Vecinales de Madrid (FRAVM) y la empresa JB Publicidad"
+                },
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/almeida-salva-nueva-ordenanza-terrazas-madrid-rechazar-justicia-recursos-vecinales_1_13764263.html",
+                  "text": "la nueva Ordenanza de Terrazas y Quioscos de Madrid"
+                }
+              ]
+            },
+            {
+              "text": "La ordenanza fue aprobada en noviembre de 2025 y publicada el 5 de diciembre de 2025.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "elDiario.es Madrid",
+                  "url": "https://www.eldiario.es/madrid/somos/almeida-salva-nueva-ordenanza-terrazas-madrid-rechazar-justicia-recursos-vecinales_1_13764263.html",
+                  "text": "aprobada en noviembre de 2025 y publicada en el Boletín Oficial de la Comunidad de Madrid de 5 de diciembre de 2025"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Confidencial informa de un tercer intento de Almeida para recalificar las Cocheras de Cuatro Caminos con más pisos y VPO.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Confidencial",
+                  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYUhyOFVEbURDeVBldmRpRHdrd19Ed1hUS3Q2WmFIT3VhZEZxZHB5QUV0M3NoWmVjOVFDYTM4QTlKaHkwYkRNV21TZE5NVFQ1TkZ4TFhfa2RPSi1FcXRuSm5DNjNWOERyaVl3c05aUEViTWRnRExCeVpaNE5ibjNjVFhoWTdtTU5VYkJoM2x1eUszR1RDbllvM0xJRE40ekZ1UE5QQ2tCSUR5by1vYjJDXzFDbzl3Z3pZVU9mX1BtanlPN0YwYUJ6R0NwVDc?oc=5",
+                  "text": "Más pisos y VPO: tercer intento de Almeida para recalificar las Cocheras de Cuatro Caminos"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La Comunidad de Madrid mantiene en su web la página de sus Presupuestos Generales de 2027.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Comunidad de Madrid",
+                  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQi1OdUtWUTB0MFdSYmVhWkdEYkJfWDlEdnZCVjBVbnEtMXRscEFTU2l2ZVYtaEg0SlViak5Vclo2OC10ZUZFOWdCOG0wVGwzNE1MMi1Vb1dCZVRjNmJGWm5DY3lpTndBTGYyWGU0WElpbS03c0JUQmZGNzU5TWVZV2tFaFRkYVpZXzF1aHlvTQ?oc=5",
+                  "text": "Presupuestos Generales de la Comunidad de Madrid 2027"
+                }
+              ]
+            },
+            {
+              "text": "Es probable (55–80 %) que Almeida siga presentando modificaciones del planeamiento con vivienda protegida y mantenga la ordenanza de terrazas antes del 31 de diciembre de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el tercer intento en Cuatro Caminos y la aprobación de Carabanchel sigan el trámite municipal sin una sentencia que los pare.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Los Presupuestos autonómicos 2027 no dan importe total, reparto por áreas ni fecha de presentación en la Asamblea, y dejan abierto el coste de esas operaciones.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: El destinatario concreto del 'flex living': el sector creativo. — Según elDiario.es, Almeida da luz verde al 'flex living' para el sector creativo en una antigua fábrica de El Corte Inglés en Carabanchel."
+        ]
+      },
+      "durations": {
+        "analyse": 89,
+        "bodies": 0.9,
+        "contrast": 15.3,
+        "gather": 0.2,
+        "narrate": 50.5,
+        "redteam": 50.5,
+        "triage": 2.6
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T5",
+      "pool": 44,
+      "picked": [
+        {
+          "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+          "letter": "C"
+        },
+        {
+          "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
+          "outlet": "The Quantum Insider",
+          "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "BMPE reduce el error lógico hasta 78 veces en simulaciones de átomos neutros",
+        "bluf": "BMPE, decodificador de simulación, reduce el error lógico 18,7 veces en memoria y 78,1 entre qubits codificados. El dato experimental sigue en Helios: cinco errores por millón, hasta 37 qubits físicos por lógico.",
+        "facts": [
+          {
+            "text": "Investigadores de Carnegie Mellon, QuEra Computing y la Universidad de Michigan informan de un decodificador, Belief-Matching with Pauli Envelopes (BMPE), que en simulaciones de ordenadores de átomos neutros reduce el error lógico un factor 18,7 en pruebas de memoria y 78,1 en operaciones repetidas entre qubits codificados, frente a Envelope-Matching.",
+            "quote": "the algorithm reduced logical error rates by a factor of 18.7 in quantum memory tests and 78.1 in tests involving repeated operations between encoded quantum bits, compared with an existing algorithm called Envelope-Matching.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "The Quantum Insider, en una pieza fechada el 29 de diciembre de 2026, informa de que Quantinuum reportó en octubre unos cinco errores por millón de información almacenada en su ordenador Helios, y de que su récord usó hasta 37 qubits físicos por qubit protegido. Dos años antes, el mejor resultado de Google era de unas 1.400 por millón.",
+            "quote": "In October, Quantinuum reported about five errors per million on its Helios quantum computer. […] Quantinuum’s record took up to 37 physical qubits for each protected one.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "BMPE pasará de la simulación a pruebas en hardware de átomos neutros, con tasas de error lógico medidas en el ordenador físico, antes del 30 de junio de 2027.",
+        "term": "probable",
+        "assumption": "Los equipos de Carnegie Mellon y QuEra siguen el código de superficie en sus propios ordenadores de átomos neutros y publican sus siguientes resultados."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 1 y el resumen dan 18,7× y 78,1× sin la condición de la fuente: solo con pérdida de átomos como única fuente de error; al añadir otros tipos de error las mejoras caen a 3,5–4× y 8,4–16,7×. La fecha 29-DIC-2026 tampoco consta en el texto de la segunda fuente.",
+        "verdict": "rebajar",
+        "alternative": "El BMPE puede quedarse como preprint de simulación: los equipos publican mejoras algorítmicas y de coste computacional, y la validación experimental en硬件 de átomos neutros se retrasa o se hace en otras plataformas.",
+        "missing": "Declara­ciones de los autores del preprint sobre planes de validación en hardware y fuente propia de QuEra/CMU que contraste."
+      },
+      "story": {
+        "title": "Quantinuum informa de cinco errores por millón; BMPE, solo en simulación",
+        "paragraphs": [
+          [
+            {
+              "text": "En octubre, Quantinuum informa de alrededor de cinco errores por millón en su ordenador Helios.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+                  "text": "In October, Quantinuum reported about five errors per million on its Helios quantum computer."
+                }
+              ]
+            },
+            {
+              "text": "Su récord usó hasta 37 qubits físicos por cada qubit protegido.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+                  "text": "Quantinuum’s record took up to 37 physical qubits for each protected one."
+                }
+              ]
+            },
+            {
+              "text": "Dos años antes, el mejor resultado de Google era de alrededor de 1.400 errores por millón.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
+                  "text": "Two years earlier, Google’s best result was about 1,400 in a million"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "En simulaciones donde la pérdida de átomos es la única fuente de error, reduce el error lógico 18,7 veces en memoria.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+                  "text": "In simulations in which atom loss was the only source of error, the algorithm reduced logical error rates by a factor of 18.7 in quantum memory tests"
+                }
+              ]
+            },
+            {
+              "text": "Y 78,1 veces en operaciones repetidas entre qubits codificados, frente a Envelope-Matching.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Quantum Insider",
+                  "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+                  "text": "and 78.1 in tests involving repeated operations between encoded quantum bits, compared with an existing algorithm called Envelope-Matching"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Tan probable como no (45–55 %), BMPE pasará de la simulación a pruebas en hardware de átomos neutros, con tasas de error medidas, antes del 30 de junio de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que los equipos de Carnegie Mellon y QuEra siguen el código de superficie en sus propios ordenadores de átomos neutros y publican sus siguientes resultados.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Importa distinguir qué resultados con qubits lógicos tienen datos medidos en hardware y cuáles quedan en simulación.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: El nombre del decodificador BMPE no aparece en las citas. — The Quantum Insider informa de que Carnegie Mellon, QuEra y la Universidad de Michigan describen en un preprint el decodificador BMPE."
+        ]
+      },
+      "durations": {
+        "analyse": 92.5,
+        "bodies": 0.1,
+        "contrast": 0.6,
+        "gather": 0.2,
+        "narrate": 36.4,
+        "redteam": 46.7,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T6",
+      "pool": 44,
+      "picked": [
+        {
+          "title": "Explicit Circuits for a Quantum BPX Preconditioner and Benchmarks on Solving Poisson Equations",
+          "outlet": "arXiv quant-ph",
+          "url": "https://arxiv.org/abs/2612.45847v1",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "BPX-QSVT reduce el total de puertas frente a QSVT directo en la ecuación de Poisson",
+        "bluf": "Un preprint de arXiv del 29 de diciembre de 2026 informa que BPX-QSVT hace menos consultas a matriz que QSVT directo en la ecuación de Poisson y reduce el total de puertas, según simulaciones de circuito.",
+        "facts": [
+          {
+            "text": "Chuwen Ma y Zihao Tang publican el 29 de diciembre de 2026 en arXiv circuitos cuánticos explícitos para un preconditioner BPX en la ecuación de Poisson d-dimensional: número de condición O(d) uniforme en h=2^-L, O(d^{5/2}√L(L+log d)log(d/ε)) puertas elementales y menos consultas a matriz que QSVT directo.",
+            "quote": "In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Otras simulaciones reproducirán la reducción de recuento de puertas de BPX-QSVT frente a QSVT directo en la ecuación de Poisson y el resultado se extenderá a operadores con coeficientes variables y a mallas más grandes.",
+        "term": "probable",
+        "assumption": "Los recuentos de puertas del preprint usan modelos de coste estándar y sus simulaciones de circuito pueden repetirse de forma independiente."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "unsupported": "(b) La base (hecho 1) solo cubre la ecuación de Poisson con diferencias finitas en malla uniforme y los benchmarks de los propios autores; no aporta ningún elemento sobre operadores con coeficientes variables ni sobre simulaciones independientes que reproduzcan los recuentos, de modo que esa parte del juicio no se sigue de su基地.",
+        "verdict": "retirar",
+        "alternative": "La reducción de puertas puede ser propia de los tamaños de malla, la normalización de coste y la implementación concretos del preprint, y no reproducirse con otros modelos de coste ni al pasar a coeficientes variables.",
+        "missing": "Falta el cuerpo del preprint (protocolo de los benchmarks, mallas y d probados) y alguna reprodución o contraste externo del grupo."
+      },
+      "story": {
+        "title": "BPX–QSVT hace substancialmente menos consultas a la matriz que QSVT directo",
+        "paragraphs": [
+          [
+            {
+              "text": "En sus benchmarks, BPX–QSVT hace substancialmente menos consultas a la matriz que QSVT directo y reduce el total de puertas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "arXiv quant-ph",
+                  "url": "https://arxiv.org/abs/2612.45847v1",
+                  "text": "In our benchmarks, BPX--QSVT makes substantially fewer matrix queries than direct QSVT, reducing their total gate count despite the higher cost per query."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es un preprint sin revisión por pares y una sola fuente, con comparaciones solo entre algoritmos cuánticos y sin cifras de ahorro publicadas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — El 29 de diciembre de 2026, Chuwen Ma y Zihao Tang publican en arXiv un preprint con circuitos cuánticos explícitos para un precondicionador BPX en la ecuación de Poisson.",
+          "no responde a la pregunta — Las simulaciones de circuito muestran convergencia espacial de segundo orden."
+        ]
+      },
+      "durations": {
+        "analyse": 52,
+        "bodies": 2.1,
+        "contrast": 0.3,
+        "gather": 0.1,
+        "narrate": 35.3,
+        "redteam": 50.2,
+        "triage": 2.5
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 37,
+      "picked": [
+        {
+          "title": "Indra acuerda la compra de los activos tecnológicos de Graphext para reforzar su división de inteligencia artificial",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/indra-acuerda-la-compra-de-los-activos-tecnologicos-de-graphext-para-reforzar-su-division-de-inteligencia-artificial/",
+          "letter": "C"
+        },
+        {
+          "title": "The most active acquirers of European startups in 2026",
+          "outlet": "Sifted",
+          "url": "https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Indra acuerda la compra de los activos de Graphext sin importe publicado",
+        "bluf": "Indra Group acordó el 29 de diciembre de 2026 comprar los activos de Graphext, importe sin publicar. Sifted cuenta 704 exits europeos en 2026, un 21% menos. Ninguna fuente informa de rondas de Madrid.",
+        "facts": [
+          {
+            "text": "El Referente informa el 29 de diciembre de 2026 de que Indra Group acordó adquirir, mediante su filial IndraMind, los activos tecnológicos de Graphext, startup de análisis y visualización de datos fundada por Victoriano Izquierdo y Miguel Cantón. La operación incluye el software Graphext, Datoflow, Datocat y Achent y sus derechos de propiedad intelectual.",
+            "quote": "Indra Group ha alcanzado un acuerdo para adquirir, a través de su filial IndraMind, los activos tecnológicos de Graphext […] El importe de la operación no se ha hecho público.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Los datos de Sifted, publicados el 29 de diciembre de 2026, recogen 704 salidas de startups europeas en lo que va de 2026, un 21% menos que las 894 de 2025. La fuente no informa de rondas ni de cierres de startups de Madrid.",
+            "quote": "Sifted data shows 704 exits so far in 2026, down 21% from 894 in 2025.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "assumption": "El acuerdo comunicado se firmará en firme y las partes levantarán la confidencialidad sobre el importe al cerrarlo.",
+        "answer": {
+          "state": "parcial",
+          "text": "Indra Group acordó el 29 de diciembre de 2026 comprar los activos tecnológicos de Graphext, importe sin publicar; la fuente no informa de su sede. Sin rondas de 1 M€ ni cierres de startups de Madrid en las fuentes. Faltan importe y ubicación."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Expansión",
+          "stance": "no-aborda",
+          "quote": "cita no verificada"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "La operación puede ser en realidad un acqui-hire de talento y productos menor, y la caída del 21% en exits puede reflejar lagunas de recogida de datos (el artículo de Sifted está tras muro de pago) más que un enfriamiento real del mercado.",
+        "missing": "Falta el comunicado íntegro de Indra u otra fuente independiente que confirme el acuerdo, y el texto completo del artículo de Sifted (está tras muro de pago)."
+      },
+      "story": {
+        "title": "Indra acuerda comprar los activos tecnológicos de la startup Graphext",
+        "paragraphs": [
+          [
+            {
+              "text": "El Referente informa de que Indra Group ha alcanzado un acuerdo para adquirir, a través de su filial IndraMind, los activos tecnológicos de Graphext.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/indra-acuerda-la-compra-de-los-activos-tecnologicos-de-graphext-para-reforzar-su-division-de-inteligencia-artificial/",
+                  "text": "Indra Group ha alcanzado un acuerdo para adquirir, a través de su filial IndraMind , los activos tecnológicos de Graphext, compañía especializada en análisis y visualización de datos con inteligencia artificial."
+                }
+              ]
+            },
+            {
+              "text": "Según El Referente, el importe de la operación no se ha hecho público.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Referente",
+                  "url": "https://elreferente.es/actualidad/indra-acuerda-la-compra-de-los-activos-tecnologicos-de-graphext-para-reforzar-su-division-de-inteligencia-artificial/",
+                  "text": "El importe de la operación no se ha hecho público."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna de las dos fuentes sitúa a Graphext en Madrid ni informa de rondas o cierres de startups madrileñas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Según Sifted, se han registrado 704 salidas de startups europeas en 2026, un 21 % menos que en 2025."
+        ]
+      },
+      "durations": {
+        "analyse": 141.7,
+        "bodies": 1.4,
+        "contrast": 2.6,
+        "gather": 0,
+        "narrate": 21.6,
+        "redteam": 11.8,
+        "triage": 1.4
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 21,
+      "picked": [],
+      "analysis": {
+        "title": "3 planes para elegir, hasta el 1 ene 2027",
+        "facts": [
+          {
+            "text": "«Circo Price en Navidad» en Teatro Circo Price (Arganzuela), del 31 dic 2026 al 1 ene 2027, precio no indicado: Espectáculo de circo en teatro pequeño, temporada de holidays.",
+            "quote": "Circo Price en Navidad ... Teatro Circo Price Arganzuela",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Conciertos de versiones en Sala Olvido (Usera)» en Sala Olvido (Usera), el 1 ene 2027, precio no indicado: Conciertos en sala pequeña, de 21:30 a 0:30.",
+            "quote": "Conciertos de versiones en Sala Olvido ... Van 21:30 tot 0:30 Sala Olvido Usera",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "«Conciertos de jazz en el Café Central del Ateneo» en Café Central Ateneo (Centro), el 1 ene 2027, precio no indicado: Jazz en vivo, formato club, a las 20:00.",
+            "quote": "Conciertos de jazz en Café Central Ateneo ... 20:00 Café Central Ateneo",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ]
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 94,
+        "triage": 1.5
+      }
+    }
+  ]
+}

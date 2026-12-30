@@ -1,0 +1,17 @@
+domain: argentarnoticias.com.ar
+name: 'Argentar Noticias'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique al medio; solo se conoce su propia web.'
+  - 'No hay página legal ni propietario identificado; la descripción técnica sugiere plantilla genérica sin criterio editorial claro.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/argentarnoticias.com.ar' }
+  - { label: 'Página principal', url: 'https://argentarnoticias.com.ar/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22argentarnoticias.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

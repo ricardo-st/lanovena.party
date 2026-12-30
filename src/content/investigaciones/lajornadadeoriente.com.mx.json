@@ -1,0 +1,33 @@
+{
+  "domain": "lajornadadeoriente.com.mx",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "La evidencia E1 muestra que lajornadadeoriente.com.mx es un medio digital regional dedicado a cubrir noticias de Puebla, México. Sin embargo, no se dispone de pruebas externas (Wikipedia, Wikidata) que confirmen su identidad editorial ni su propietario. No hay página legal accesible y RDAP devolvió 404, lo que impide verificar quién opera el medio. La prueba E2 proviene de Google News sobre un fact-check de Verificado relativo a declaraciones de una autoridad en Puebla, pero no está claro si implica directamente a este medio o a otro. Sin al menos una prueba externa que identifique al medio con propiedad y redacción conocidos, no puedo aprobarlo; las dudas obligan a marcarlo como 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lajornadadeoriente.com.mx/",
+      "own": true,
+      "text": "título: La Jornada de Oriente – Puebla; og:site_name: La Jornada de Oriente; descripción: Las noticias y los acontecimientos más relevantes del estado de Puebla. Política, Estado, Sociedad, Justicia, Economía, Educación, Cultura, Deportes"
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lajornadadeoriente.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Falso que en Puebla no hay crimen organizado y violencia máxima como dijo Miguel Barbosa - Verificado (Verificado)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Miles marchan en Europa en repudio al ataque unilateral de Estados Unidos a Cuba"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

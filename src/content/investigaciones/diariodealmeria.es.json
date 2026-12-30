@@ -1,0 +1,40 @@
+{
+  "domain": "diariodealmeria.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma en Wikipedia que Diario de Almería es un periódico español editado en Almería desde 2007, lo que cumple la regla de aprobación por descripción externa como diario con web oficial en este dominio. E1 muestra que se trata de un medio digital local con cobertura de actualidad. E3 indica que no hay señalamientos en verificadores, aunque su ausencia no prueba fiabilidad. No se ha identificado propietario ni página legal (sin RDAP ni aviso legal accesible), pero la evidencia de Wikipedia es suficiente para aprobarlo. Se le asigna fiabilidad B por ser un medio establecido sin verificaciones negativas pero tampoco con historial amplio documentado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodealmeria.es/",
+      "own": true,
+      "text": "título: Diario de Almería | Noticias de Almería, Andalucía y España, actualidad y última hora; og:site_name: Diario de Almería; descripción: Noticias de Almería y provincia en tiempo real: agricultura, invernaderos, UD Almería, Cabo de Gata y toda la actualidad local. El periódico digital líder en información almeriense."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_Almer%C3%ADa",
+      "own": false,
+      "text": "Diario de Almería. periódico de Almería (2007-). El Diario de Almería, a veces llamado simplemente El Almería, es un diario español editado en la ciudad de Almería."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodealmeria.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Gobierno por estrenar, deberes pendientes"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

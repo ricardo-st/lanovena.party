@@ -1,0 +1,18 @@
+domain: alternativo.mx
+name: 'Alternativo.mx'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia/Wikidata) que confirme la existencia del medio como periódico o diario; la única entrada relevante en Wikipedia es sobre otro tema.'
+  - 'Propietario no identificado con claridad; solo se menciona ''Grupo Anunciart'' sin confirmar relación editorial directa.'
+evidence:
+  - { label: 'Página principal', url: 'https://alternativo.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://alternativo.mx/sobre-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Rock_alternativo' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22alternativo.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

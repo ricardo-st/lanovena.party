@@ -1,0 +1,47 @@
+{
+  "domain": "eluniversal.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que El Universal es un diario mexicano fundado en 1916, con web oficial en el dominio eluniversal.com.mx. Wikipedia (E2) incluye una entrada específica para el periódico de México. La búsqueda de verificadores (E4) no arrojó señalamientos de desinformación contra este medio; los resultados son titulares ordinarios. No se ha identificado propietario concreto en las pruebas disponibles, pero la regla establece que un medio descrito como periódico/diario por Wikidata o Wikipedia con su web oficial en el dominio y sin señalamiento de verificadores puede aprobarse. Se trata de un periódico establecido con más de un siglo de historia, lo que refuerza su fiabilidad. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.eluniversal.com.mx:443/",
+      "own": true,
+      "text": "título: El Universal | El periódico de México líder en noticias y clasificados; og:site_name: El Universal; descripción: Noticias de última hora de México y el mundo. Noticias minuto a minuto de política, economía, deportes y espectáculos."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Universal",
+      "own": false,
+      "text": "El Universal. página de desambiguación de Wikimedia. El término El Universal puede hacer referencia, en esta enciclopedia:a El Universal, un periódico de Colombia; a El Universal, un periódico de México; a El Universal, un periódico de Venezuela; a El Universal (1820-1823), un periódico de Madrid, España; a El Universal (1878-1895), un periódico de Sevilla, España."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1321495",
+      "own": false,
+      "text": "El Universal: periódico mexicano. Es: diario, sitio web de noticias, periódico. País: México. Desde: 1916. Web oficial: http://www.eluniversal.com.mx/ (el dominio eluniversal.com.mx)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eluniversal.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Maíz verde no es de Oaxaca: Denuncian a licoreras de EU por apropiación cultural y desinformación - El Universal Oaxaca (El Universal Oaxaca) | Finanzas - Desinformación, común en los traspasos de Afores - El Universal (El Universal)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Rey Felipe VI encarga a Feijóo formar gobierno en España; Vox garantiza su apoyo al líder de la derecha | Aseguran ketamina y metanfetamina europea oculta en envíos postales de aduana en el AICM"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

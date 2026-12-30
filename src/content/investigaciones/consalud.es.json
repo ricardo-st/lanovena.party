@@ -1,0 +1,39 @@
+{
+  "domain": "consalud.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "ConSalud.es se presenta como un diario digital del sector salud en España (E1, E2), con estructura editorial clara: secciones temáticas, newsletter, opinión, podcasts. Sin embargo, no consta propietario ni empresa editora identificada en ninguna prueba externa. No hay resultados en verificadores (E3), pero la ausencia de resultados no es prueba de fiabilidad. Tampoco se ha podido obtener información RDAP. Al no existir prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad editorial y propietario, no puedo aprobarlo según las reglas establecidas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.consalud.es/",
+      "own": true,
+      "text": "título: ConSalud.es | El Diario Online líder en el sector salud; descripción: Diario digital del sector salud con información sanitaria con noticias y última hora. Sanidad y política sanitaria de máxima actualidad."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.consalud.es/aviso-legal/",
+      "own": true,
+      "text": "Regístrate ÚLTIMAS NOTICIAS 22:30h ¿Adiós a las pruebas invasivas para detectar el alzhéimer?: un análisis de sangre alcanza un 90% de precisión 22:30h El Estatuto Marco vuelve a la casilla de salida: el reto de Feijóo para cerrar la brecha abierta en el SNS 18:10h Consumo ordena retirar más lotes de pimienta rosa de nueve marcas por semillas tóxicas 18:07h Sanidad ofrecerá contratos para retener a los residentes en la Comunitat Valenciana Ver Más \u003e Newsletter Iniciar Sesión Política expand_more Ministerio Sanidad Consejerías Administración Parlamentos Industria expand_more Farmacéutica Sanidad Privada Innovadora Genéricos Biotecnológicos Aseguradoras Medicamentos Formación expand_more MIR EIR FIR PIR Otros FSE Profesionales expand_more Medicina Enfermería Farmacia Psicólogos Otros Profesi…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22consalud.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno de Aragón aprueba dos acuerdos para mejorar las retribuciones de los sanitarios"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,16 @@
+domain: primeralinea.com.mx
+name: 'Primera Línea'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que valide el medio.'
+  - 'Propietario y redacción no identificados; sin página legal accesible.'
+evidence:
+  - { label: 'Página principal', url: 'https://primeralinea.com.mx/web/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22primeralinea.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

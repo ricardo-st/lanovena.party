@@ -1,0 +1,16 @@
+domain: panamaamerica.com.pa
+name: 'Panamá América'
+status: revisar
+kind: digital
+country: PA
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'El medio se identifica como periódico digital panameño con contenido periodístico variado.'
+  - 'Sin pruebas externas (Wikipedia, verificadores) ni datos legales que confirmen propietario o trayectoria.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.panamaamerica.com.pa/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22panamaamerica.com.pa%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

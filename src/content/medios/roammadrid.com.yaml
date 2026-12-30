@@ -1,0 +1,17 @@
+domain: roammadrid.com
+name: 'Roam Madrid'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Es una web de turismo y agenda, no un medio informativo con redacción identificable.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia o Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/roammadrid.com' }
+  - { label: 'Página principal', url: 'https://roammadrid.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://roammadrid.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22roammadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

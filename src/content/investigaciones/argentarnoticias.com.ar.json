@@ -1,0 +1,39 @@
+{
+  "domain": "argentarnoticias.com.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2016 (E1), pero la fecha sola no avala nada. La página principal (E2) apenas ofrece información: el título es 'Inicio - Argentar Noticias' y la descripción es un fragmento técnico ('skip render: ucaddon_post_magazine_grid'), lo que indica una plantilla WordPress sin redacción identificable. No hay página legal (señal de falta de transparencia sobre propietario). No se encontraron resultados en verificadores (E3), pero la ausencia tampoco prueba fiabilidad. Los titulares (E4) son del propio medio. Sin Wikipedia, Wikidata ni ninguna prueba externa que identifique propietario, redacción o trayectoria editorial, las dudas impiden aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/argentarnoticias.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2016-05-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://argentarnoticias.com.ar/",
+      "own": true,
+      "text": "título: Inicio - Argentar Noticias; og:site_name: Argentar Noticias; descripción: skip render: ucaddon_post_magazine_grid"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22argentarnoticias.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¿Camino a la reelección? Una encuesta ubica a Nacho Torres muy por encima de Luque"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

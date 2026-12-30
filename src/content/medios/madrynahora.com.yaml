@@ -1,0 +1,18 @@
+domain: madrynahora.com
+name: 'Madryn Ahora'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital local activo con redacción propia, pero sin propietario ni empresa editora identificada.'
+  - 'Sin verificaciones externas (Wikipedia, Wikidata, verificadores) que avalen su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/madrynahora.com' }
+  - { label: 'Página principal', url: 'https://www.madrynahora.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.madrynahora.com/puerto-madryn/2026/12/29/pirotecnia-en-puerto-madryn-como-cambio-la-venta-ilegal-y-por-que-cuesta-frenarla-253227.html' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madrynahora.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

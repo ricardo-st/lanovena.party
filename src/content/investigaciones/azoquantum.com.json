@@ -1,0 +1,39 @@
+{
+  "domain": "azoquantum.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "AZoQuantum es una publicación digital de ciencia cuántica registrada desde 2007 (E1), con contenido editorial propio: noticias, entrevistas, perfiles de producto y artículos enciclopédicos (E3). Sin embargo, no se dispone de prueba externa que confirme su fiabilidad: no hay entrada en Wikipedia ni Wikidata entre las pruebas, y los verificadores no pudieron consultarse (HTTP 429). El medio pertenece al ecosistema AZoNetwork (editora de varias publicaciones técnicas como AZoM, AZoRobotics, etc.), pero ninguna prueba lo confirma externamente. La ausencia de propietario identificado formalmente y la falta de verificación externa impiden aprobarlo; la naturaleza técnica y el antigüedad del dominio son señales positivas moderadas. Se clasifica como \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/azoquantum.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-05-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.azoquantum.com/",
+      "own": true,
+      "text": "título: Quantum Science Information | AZoQuantum.com; og:site_name: AZoQuantum"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.azoquantum.com/aboutus.aspx",
+      "own": true,
+      "text": "Ask our AI Assistant Search Menu About AZoQuantum AZoQuantum is the leading online publication for the Quantum Science community. Our Mission AZoQuantum aims to disseminate accessible scientific information and provide industry insights to those who can make a difference. Professionals, researchers, and informed readers can access a wealth of open-access content from thought leaders worldwide. What we provide AZoQuantum has a highly experienced editorial team which keeps you up to date with breaking news, research and innovations from the world of Quantum Science. We distribute all of this information using a broad range of content types, including: News, we focus on the latest stories and innovations happening right now around the world. Content rich encyclopedic articles, which cover a r…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Zurich Instruments to Supply ZQCS Quantum Control System in UK ProQure Program as Part of IQM’s FabriQ Consortium"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "domain": "mural.com.mx",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) identifica a Mural como medio informativo perteneciente a Grupo Reforma, empresa de prensa mexicana fundada en 1922 con web oficial en mural.com.mx. La página principal (E1) se presenta como periódico de Jalisco. No hay señalamientos de verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. Grupo Reforma es un grupo mediático consolidado y reconocible en México. Se trata de un diario con propietario y redacción identificados mediante fuente externa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.mural.com.mx/",
+      "own": true,
+      "text": "título: MURAL | Periodismo independiente; descripción: Noticias en tiempo real, contenido multimedia y los mejores editorialistas en la instituci�n informativa con m�s credibilidad y prestigio en Jalisco, M�xico."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3209285",
+      "own": false,
+      "text": "Grupo Reforma: empresa de la prensa escrita mexicana. Es: negocio, medio informativo. País: México. Desde: 1922. Web oficial: https://www.mural.com.mx/ (el dominio mural.com.mx)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mural.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Sentencian a MP por abuso de autoridad; inhabilitado 10 años"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "domain": "pozueloin.es",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E1 y E2 muestran un medio digital local centrado en Pozuelo de Alarcón con secciones variadas. Sin embargo, no se ha podido verificar la identidad del propietario ni del equipo redactor a partir de las pruebas disponibles (el aviso legal solo contiene información genérica sobre protección de datos). No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad; los fact checks no pudieron consultarse (HTTP 429) y el RDAP tampoco está disponible. Los titulares (E3) parecen ser noticias locales legítimas, pero sin una prueba externa que confirme la solidez editorial del medio, no puedo aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://pozueloin.es/",
+      "own": true,
+      "text": "título: Pozuelo IN - Noticias de Pozuelo de Alarcón y actualidad local; descripción: Noticias de Pozuelo de Alarcón hoy: Ayuntamiento, barrios, sucesos, movilidad, vivienda, educación, deporte y agenda local. Información y reportajes de Pozuelo IN."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://pozueloin.es/aviso-legal/",
+      "own": true,
+      "text": "REVISTA POZUELOIN.ES SECCIONES ≡ CATEGORÍAS DE NOTICIAS ▼ POZUELO DE ALARCÓN MADRID ESPAÑA DEPORTES OPINIÓN IN SALUD 🔴 EN DIRECTO ESTILO DE VIDA INTERNACIONAL MÁS CATEGORÍAS Cultura Entretenimiento Economía y Empleo Ciencia\u0026Tecnología Educación Caridad Pozuelo en imágenes #TePrestoMisOjos Tribuna Libre NOTICIAS SERVICIOS DE INTERÉS TABLÓN DE ANUNCIOS MIS ANUNCIOS CONTACTO NOSOTROS Su cuenta Regístrese ¿Olvidó su contraseña? Aviso legal Protección de datos personales 1.1.- Información al usuario de la existencia de fichero y solicitud del consentimiento para el tratamiento automatizado de los datos: En relación con los datos de carácter personal facilitados por el usuario en los formularios que puedan existir en el sitio web, PozueloIN cumple estrictamente la normativa vigente establecida e…"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid invertirá 4,5 millones en impulsar la conexión entre startups, empresas e inversores | Madrid publica sus presupuestos de 2027: comprar vivienda tendrá menos impuestos para los menores de 40 años | Madrid comenzará este miércoles los cortes de tráfico por la San Silvestre Vallecana | La DGT activa la operación salida de Año Nuevo: 6,14 millones de viajes y las horas que conviene evitar | Madrid empezará a incorporar más de 1.460 auxiliares de conversación a partir del 11 de enero | Las uvas de Nochevieja, mejor en cuartos: cómo evitar un atragantamiento infantil | Pozuelo reunirá a expertos internacionales en salud mental para abordar el trauma, el duelo y las emociones | Madrid invertirá 4,5 millones en impulsar la conexión entre startups, empresas e inversores"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,20 @@
+domain: raed.academy
+name: 'Real Academia Europea de Doctores (RAED)'
+status: aprobado
+kind: academico
+country: ES
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Academia española verificada en Wikipedia y Wikidata, con web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/raed.academy' }
+  - { label: 'Página principal', url: 'https://raed.academy/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://raed.academy/textos-legales/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Real_Academia_Europea_de_Doctores' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q24289603' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22raed.academy%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

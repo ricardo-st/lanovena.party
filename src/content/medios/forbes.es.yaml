@@ -1,0 +1,19 @@
+domain: forbes.es
+name: 'Forbes España'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que forbes.es es la edición española de la revista Forbes, medio reconocido internacionalmente.'
+  - 'Los desmentidos encontrados apuntan a suplantaciones del nombre Forbes, no a contenido falso propio del medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://forbes.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://forbes.es/aviso-legal/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Forbes' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q108523161' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22forbes.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

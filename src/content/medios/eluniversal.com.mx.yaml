@@ -1,0 +1,18 @@
+domain: eluniversal.com.mx
+name: 'El Universal (México)'
+status: aprobado
+kind: diario
+country: MX
+language: es
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia identifican El Universal como diario mexicano con web oficial en este dominio.'
+  - 'No se hallaron verificaciones negativas ni señalamientos de desinformación.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.eluniversal.com.mx:443/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Universal' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q1321495' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eluniversal.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

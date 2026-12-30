@@ -1,0 +1,18 @@
+domain: examedia.com.ar
+name: 'Examedia'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se define como empresa de monitoreo de medios, no como medio informativo tradicional.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que avale su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/examedia.com.ar' }
+  - { label: 'Página principal', url: 'https://www.examedia.com.ar/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.examedia.com.ar/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22examedia.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

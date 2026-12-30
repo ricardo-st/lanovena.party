@@ -1,0 +1,39 @@
+{
+  "domain": "diariolaopinion.pe",
+  "status": "revisar",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como 'Diario La Opinión Ica' con eslogan periodístico (E1) y publica noticias locales e internacionales de la región Ica, Perú (E2). Sin embargo, no se ha podido identificar al propietario ni empresa editora a través de ninguna prueba externa. No existe entrada en Wikipedia, Wikidata ni verificadores (E3), por lo que no hay aval externo de fiabilidad. El contenido visible parece ser de una pequeña cabecera regional digital sin estructura editorial clara. Sin pruebas externas que confirmen su legitimidad como medio establecido, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diariolaopinion.pe/",
+      "own": true,
+      "text": "título: Diario La Opinión Ica - La Luz del Periodismo en tiempos de oscuridad; og:site_name: Diario La Opinión Ica; descripción: La Luz del Periodismo en tiempos de oscuridad"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diariolaopinion.pe/",
+      "own": true,
+      "text": "Saltar al contenido Inicio Ica Pisco Chincha Nasca Palpa Córdova Huaytara Santiago de chocorvo Marcona Laramate Puquio Coracora Nacionales Salud Deportes ᕗ Edición Digital Suscripción ¡Tu carrito está actualmente vacío! Buscar Buscar Portada: LO ÚLTIMO: 18:07 Dictan 18 meses de prisión preventiva a policías por cobro ilícito a youtuber surcoreano 18:04 Cancillería monitorea situación de peruanos en Cuba y descarta incidentes hasta el momento 17:51 En distrito chinchano: Fe y devoción en recorrido procesional de la Virgen de El Carmen 17:36 Hermandad del Señor de la Agonía de Pisco participó en jornada de carguío en honor a la Virgen del Carmen 17:25 Ministerio de Trabajo premia a Pluspetrol por generar oportunidades de formación y empleo en Cusco e Ica 17:21 Testigos aseguran que chofer es…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariolaopinion.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dictan 18 meses de prisión preventiva a policías por cobro ilícito a youtuber surcoreano"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

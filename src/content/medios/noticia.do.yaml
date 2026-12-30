@@ -1,0 +1,18 @@
+domain: noticia.do
+name: 'Noticia.do'
+status: aprobado
+kind: digital
+country: DO
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo clasifica como periódico digital dominicano con web oficial en este dominio.'
+  - 'Director identificado (Maxwell Reyes) con trayectoria periodística documentada en medios reconocidos.'
+evidence:
+  - { label: 'Página principal', url: 'https://noticia.do/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://noticia.do/acerca-de-nosotros-noticia-do/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q139254993' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22noticia.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

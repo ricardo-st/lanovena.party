@@ -1,0 +1,16 @@
+domain: diariolaopinion.pe
+name: 'Diario La Opinión Ica'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital regional peruano sin propietario identificado en las pruebas disponibles.'
+  - 'Sin verificación externa (Wikipedia, Wikidata, verificadores) que avale su fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://diariolaopinion.pe/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22diariolaopinion.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

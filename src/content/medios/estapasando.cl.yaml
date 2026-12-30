@@ -1,0 +1,17 @@
+domain: estapasando.cl
+name: 'Está Pasando'
+status: revisar
+kind: digital
+country: CL
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Fast Check CL desmintió contenido asociado al medio.'
+  - 'Sin propietario ni redacción identificables; sin página legal ni RDAP.'
+evidence:
+  - { label: 'Página principal', url: 'https://estapasando.cl/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Est%C3%A1_pasando' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22estapasando.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

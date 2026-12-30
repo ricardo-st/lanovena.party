@@ -1,0 +1,46 @@
+{
+  "domain": "noticia.do",
+  "status": "aprobado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Noticia.do como periódico digital dominicano con sede en Santiago de los Caballeros, fundado en 2013, y confirma la web oficial en el dominio noticia.do. La página 'Quiénes somos' (E2) identifica al fundador y director Maxwell Reyes, periodista con trayectoria verificable en medios dominicanos conocidos (Diario Libre, El Nacional). Los verificadores no arrojaron resultados negativos (E4), aunque su ausencia tampoco prueba fiabilidad. No se ha encontrado información sobre un propietario corporativo concreto; parece una iniciativa personal de Reyes. Al cumplirse la regla de Wikidata que describe al medio como periódico digital con web oficial en este dominio y sin señalamientos de verificadores, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://noticia.do/",
+      "own": true,
+      "text": "título: Noticias de Santiago, Cibao y RD | Noticia.do; og:site_name: Noticia.do; descripción: Últimas noticias de Santiago, el Cibao y República Dominicana. Política, economía, justicia, deportes y diáspora dominicana."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://noticia.do/acerca-de-nosotros-noticia-do/",
+      "own": true,
+      "text": "Saltar al contenido Portada Santiago Cibao Nacionales Economía Política Deportes Opinión Acerca de nosotros| Medio digital de noticias RD Noticia.do es un medio digital de noticias de República Dominicana , fundado en 2013 en Santiago de los Caballeros y dirigido por Maxwell Reyes, periodista dominicano con más de dos décadas de ejercicio profesional en radio, prensa escrita y medios digitales. Quiénes somos Publicamos noticias de República Dominicana con cobertura nacional e internacional. Nuestro enfoque incluye política, economía, justicia, seguridad ciudadana, sucesos, tecnología, deportes, entretenimiento y temas de interés público, con especial atención a Santiago de los Caballeros, la región norte y los principales acontecimientos del país. Nuestro compromiso editorial es informar c…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q139254993",
+      "own": false,
+      "text": "Noticia.do: medio digital dominicano de noticias con sede en Santiago de los Caballeros. Es: periódico digital. País: República Dominicana. Desde: 2013. Web oficial: https://noticia.do/ (el dominio noticia.do)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticia.do%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso SeNaSa: el Ministerio Público pide juicio y decomiso de bienes"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

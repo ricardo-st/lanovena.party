@@ -1,0 +1,16 @@
+domain: lajornadadeoriente.com.mx
+name: 'La Jornada de Oriente'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital regional de Puebla sin prueba externa (Wikipedia, Wikidata) que confirme propietario ni redacción.'
+  - 'Aparece vinculado a un fact-check de Verificado, pero no se confirma implicación directa del medio en contenido falso.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lajornadadeoriente.com.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lajornadadeoriente.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

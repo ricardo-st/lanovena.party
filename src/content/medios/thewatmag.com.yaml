@@ -1,0 +1,19 @@
+domain: thewatmag.com
+name: 'WATmag'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Webedia'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propiedad (Webedia) y redacción identificadas en el aviso legal del propio medio.'
+  - 'Sin verificación externa (Wikipedia, Wikidata o verificadores); la ausencia de resultados no es aval.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/thewatmag.com' }
+  - { label: 'Página principal', url: 'https://www.thewatmag.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.thewatmag.com/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22thewatmag.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "canarias-semanal.org",
+  "status": "vetado",
+  "vettedAt": "2026-12-30",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en 2013 (E1), pero no hay ninguna prueba externa que valide al medio: sin Wikipedia, sin Wikidata, sin verificadores (E3). La propia cabecera lo define como 'informativo alternativo' (E2), lo cual es una señal de alerta. No se ha encontrado página legal ni información sobre propietario o redacción. Los titulares analizados (E4) sugieren una línea editorial con ángulo geopolítico particular. Sin propietario identificado, sin redacción visible, sin verificación externa y con autoadscripción como 'alternativo', no hay elementos para aprobarlo; la ausencia total de trazabilidad editorial lleva a vetar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/canarias-semanal.org",
+      "own": false,
+      "text": "Dominio registrado el 2013-01-07."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://canarias-semanal.org/",
+      "own": true,
+      "text": "título: Canarias-semanal I Digital informativo alternativo de ámbito internacional y actualización diaria; og:site_name: Canarias-semanal.org; descripción: Información internacional alternativa y rigurosa. Análisis y noticias de política, sociedad y cultura. Actualización diaria."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22canarias-semanal.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "SOLIDARIDAD CON CUBA EN MADRID: DENUNCIAN MANIOBRA PARA DESVIAR LA PROTESTA ANTE LA EMBAJADA DE EE.UU."
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

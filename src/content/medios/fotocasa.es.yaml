@@ -1,0 +1,21 @@
+domain: fotocasa.es
+name: 'Fotocasa'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Fotocasa Group, S.L.U.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Portal inmobiliario español identificado por Wikipedia y Wikidata con web oficial en el dominio.'
+  - 'Propietario (Fotocasa Group, S.L.U.) e identidad corporativa verificados en aviso legal.'
+  - 'Sin señalamientos de verificadores ni indicios de contenido falso.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.fotocasa.es/es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.fotocasa.es/es/aviso-legal/ln' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Fotocasa' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q17632453' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22fotocasa.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-30
+vettedBy: modelo
