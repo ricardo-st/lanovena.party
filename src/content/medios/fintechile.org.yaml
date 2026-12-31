@@ -1,0 +1,18 @@
+domain: fintechile.org
+name: 'FinteChile'
+status: aprobado
+kind: organizador
+country: CL
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se identifica como asociación gremial (organizador) de empresas fintech de Chile.'
+  - 'Propietario y redacción identificables a través de su propia descripción institucional.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/fintechile.org' }
+  - { label: 'Página principal', url: 'https://fintechile.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://fintechile.org/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22fintechile.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

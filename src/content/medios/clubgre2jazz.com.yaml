@@ -1,0 +1,17 @@
+domain: clubgre2jazz.com
+name: 'Club Gre2Jazz'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio recién registrado sin propietario identificado ni pruebas externas que avalen su actividad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/clubgre2jazz.com' }
+  - { label: 'Página principal', url: 'https://clubgre2jazz.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://clubgre2jazz.com/es/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clubgre2jazz.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

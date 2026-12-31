@@ -1,0 +1,51 @@
+{
+  "domain": "elidealgallego.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Ideal Gallego como periódico de La Coruña fundado en 1917, con la web oficial en el dominio elidealgallego.com. La propia cabecera (E2, E3) confirma que es un diario local de A Coruña y Galicia, con ediciones impresas asociadas (Diario de Arousa, DXT Campeón, etc.). Los resultados de verificadores (E5) no señalan al medio por contenido falso; los titulares que aparecen son de otros medios del mismo grupo editorial. No hay pruebas de vetos ni de granja de contenidos. Pesa más la descripción externa de Wikidata como periódico consolidado desde 1917. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elidealgallego.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-11-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elidealgallego.com/",
+      "own": true,
+      "text": "título: El Ideal Gallego. Noticias y última hora en A Coruña y comarca, Galicia y España; og:site_name: El Ideal Gallego. Noticias y última hora en A Coruña y comarca, Galicia y España; descripción: Tu periódico local. Te contamos todo lo que sucede en A Coruña, área metropolitana y Galicia."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.elidealgallego.com/pages/aviso-legal.html",
+      "own": true,
+      "text": "Mi cuenta × Identificado con usuario usuario@email.com . Modificar mi perfil o Desconectar Leer edición en PDF Las notificaciones están bloqueadas. ¿Cómo desbloquear? Cambiar la configuración de cookies Inicia sesión Para acceder a todas las funcionalidades, por favor inicia sesión. Entrar con tu cuenta Configurar cookies para acceder a las funcionalidades El Ideal Gallego Fundado en 1917 Mi cuenta × Identificado con usuario usuario@email.com . Modificar mi perfil o Desconectar Leer edición en PDF Las notificaciones están bloqueadas. ¿Cómo desbloquear? Cambiar la configuración de cookies Inicia sesión Para acceder a todas las funcionalidades, por favor inicia sesión. Entrar con tu cuenta Configurar cookies para acceder a las funcionalidades Suscribete El Ideal Gallego Buscar Cerrar Suscrib…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3310972",
+      "own": false,
+      "text": "El Ideal Gallego: periódico de La Coruña (1917-). Es: periódico. País: España. Desde: 1917. Web oficial: https://www.elidealgallego.com/ (el dominio elidealgallego.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elidealgallego.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Desalojan el IES Cabanillas por un falso aviso de bomba y el Asorey recibe otro en la misma mañana - Diario de Arousa (Diario de Arousa) | El 1x1 del Mérida-Fabril: Una salida en falso que empaña la puesta en escena - DXT Campeón (DXT Campeón) | Bulos sobre una posible bomba en la discoteca West de Ferrol obliga al establecimiento de ocio a poner el tema en manos de la Policía Nacional - Diario de Ferrol (Diario de Ferrol) | Los retos de la ONU y opciones profesionales, de la mano de Leticia Álvarez Reguera en el Campus de Ferrol - Diario de Ferrol (Diario de Ferrol) | El día que Aubameyang le pidió a las bolas de dragón un doblete contra Mariano Díaz - DXT Campeón (DXT Campeón)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Patti Smith, 'la madrina del punk', cumple 80 años de poesía, arte y rock 'n' roll"
+    }
+  ],
+  "failures": []
+}

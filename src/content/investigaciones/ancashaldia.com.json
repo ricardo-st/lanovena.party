@@ -1,0 +1,32 @@
+{
+  "domain": "ancashaldia.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El único dato objetivo es una fecha de registro del dominio en 2013 (E1), que por sí sola no prueba nada. No hay página principal accesible, ni verificadores con resultados (E2), ni información sobre propietario o redacción. Los titulares (E3) son los del propio medio y no pueden tomarse como prueba externa. Sin Wikipedia, Wikidata ni ninguna otra fuente que describa este sitio como medio identificable, no se puede aprobar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ancashaldia.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-12-17."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ancashaldia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Yungay: Fiscalía Anticorrupción allana la Municipalidad de Mancos y otros 16 inmuebles en megaoperativo"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://ancashaldia.com/\": context deadline exceeded"
+  ]
+}

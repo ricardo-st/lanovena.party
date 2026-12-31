@@ -1,0 +1,32 @@
+{
+  "domain": "literal.ar",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado el 21 de octubre de 2024 (E1), lo cual es muy reciente. No se pudo acceder a la home page del sitio (context deadline exceeded), por lo que no se puede verificar su contenido ni estructura editorial. E2 parece referirse a un medio distinto (ANR) y no aporta información sobre literal.ar. E3 muestra un titular propio sobre encuestas electorales en Río Negro, pero sin más contexto editorial. No hay pruebas externas como Wikipedia, Wikidata o verificadores que respalden la identidad del medio. Sin propietario identificado, sin redacción confirmada y con imposibilidad de acceder al sitio, las dudas son demasiadas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/literal.ar",
+      "own": false,
+      "text": "Dominio registrado el 2024-10-21."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22literal.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "La justicia investiga una denuncia presentada por un médico: qué dijo la Directora del hospital - ANR :: Agencia de Noticias Roca (ANR :: Agencia de Noticias Roca)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta rumbo a las elecciones en Río Negro: votos “prestados” y una caída inédita"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://literal.ar/\": context deadline exceeded"
+  ]
+}

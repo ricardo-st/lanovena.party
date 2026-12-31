@@ -1,0 +1,17 @@
+domain: resumenlatinoamericano.org
+name: 'Resumen Latinoamericano'
+status: revisar
+kind: digital
+language: es
+orientation: izq
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados por fuentes externas; línea editorial claramente promocional de gobiernos de izquierda.'
+  - 'Verificadores sin resultados, lo cual no acredita fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/resumenlatinoamericano.org' }
+  - { label: 'Página principal', url: 'https://www.resumenlatinoamericano.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.resumenlatinoamericano.org/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22resumenlatinoamericano.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

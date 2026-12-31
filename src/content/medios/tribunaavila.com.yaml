@@ -1,0 +1,19 @@
+domain: tribunaavila.com
+name: 'Tribuna Ávila'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L.'
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Propietario identificado (TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L.) solo por el propio medio.'
+  - 'Sin verificación externa (ni Wikipedia, ni Wikidata, ni verificadores).'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tribunaavila.com' }
+  - { label: 'Página principal', url: 'https://www.tribunaavila.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tribunaavila.com/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tribunaavila.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

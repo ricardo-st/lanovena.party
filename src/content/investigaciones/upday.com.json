@@ -1,0 +1,58 @@
+{
+  "domain": "upday.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen upday como un agregador de noticias desarrollado por Axel Springer SE en colaboración con Samsung, lo que confirma su naturaleza como plataforma de agregación, no como medio editorial propio. El aviso legal (E3) identifica a upday GmbH \u0026 Co. KG con sede en Berlín, bajo el grupo Axel Springer. Al ser un agregador que recopila contenido de otras fuentes, su fiabilidad periodística es limitada: no produce contenido original verificable con la misma rigurosidad que un diario. No hay resultados en verificadores (E6), pero tampoco se le señala negativamente. Pesa más su condición de agregador (E4, E5) sobre la solidez corporativa de Axel Springer. Se aprueba como fuente primaria del propio grupo Axel Springer sobre sus servicios, aunque con fiabilidad moderada al no ser un medio editorial tradicional.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/upday.com",
+      "own": false,
+      "text": "Dominio registrado el 2003-03-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.upday.com/es",
+      "own": true,
+      "text": "título: upday News – Las últimas noticias de España y del mundo; og:site_name: upday; descripción: Las noticias más importantes de España y del mundo: política, tecnología, deporte, economía, medio ambiente, ciencia y cultura. Rápidas, neutrales, claras."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.upday.com/es/aviso-legal",
+      "own": true,
+      "text": "Saltar al contenido upday News Las noticias más importantes en un minuto Abrir Menú Actualidad Política Deportes Economía Entretenimiento Ciencia y Saber Tecnología Elegir edición : es Deutschland United Kingdom France Italia España Polska Nederland Descárgate la app Actualidad Política Deportes Economía Entretenimiento Cultura Ciencia y Saber Música Lifestyle Viajes Tecnología Motor y Coches Las noticias más importantes, breves y neutrales. También como app para iOS y Android. App Store Google Play Secciones Actualidad Política Deportes Economía Entretenimiento Cultura Ciencia y Saber Música Lifestyle Viajes Tecnología Motor y Coches Ediciones Deutschland United Kingdom France Italia España Polska Nederland Información legal Aviso legal Política de privacidad Ajustes de privacidad Aviso l…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Upday",
+      "own": false,
+      "text": "Upday. Agregador de noticias para móvil. Upday es una plataforma de agregación de noticias para teléfonos inteligentes desarrollada por Axel Springer SE en colaboración con Samsung. La sede de SAMAS upday Investment GmbH, en la que se enmarca upday, está localizada en Berlín. Además de la aplicación original, upday también dispone de un portal web de noticias en numerosos idiomas, incluido el castellano."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q91253086",
+      "own": false,
+      "text": "Upday for Samsung: News aggregator. Es: aplicación móvil, agregador de noticias, medio electrónico. Web oficial: https://www.upday.com/ (el dominio upday.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22upday.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Trabajadores tecnológicos extranjeros en EE. UU. posponen comprar casa y evalúan irse | Musk y SpaceX ingresarán dos acciones en las Cuentas Trump de otros 4 millones de niños"
+    }
+  ],
+  "failures": []
+}

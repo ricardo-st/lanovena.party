@@ -1,0 +1,39 @@
+{
+  "domain": "jeccomposites.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) confirma que jeccomposites.com es la web oficial de JEC, organización francesa fundada en 1996, clasificada como 'organization'. El contenido (E4) trata sobre ingeniería y materiales compuestos, coherente con un evento o feria del sector. No hay resultados negativos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. La home page devolvió 403, lo que implica verificar directamente su actividad editorial. Dado que se trata de una organización (probablemente la feria JEC Composite y su plataforma asociada), encaja en la categoría 'organizador', que según los criterios puede aprobarse. Sin embargo, no puedo confirmar con certeza si actúa también como medio editorial o solo como organizador de eventos, y no tengo pruebas externas más allá de Wikidata. Con las dudas existentes, opto por 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/jeccomposites.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-10-22."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q16644257",
+      "own": false,
+      "text": ": organization. Es: organización. País: Francia. Desde: 1996. Web oficial: http://www.jeccomposites.com/ (el dominio jeccomposites.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22jeccomposites.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "NCC secures new project to benchmark frontier AI performance for advanced engineering - JEC"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

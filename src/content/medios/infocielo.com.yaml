@@ -1,0 +1,17 @@
+domain: infocielo.com
+name: 'Infocielo'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin página legal ni propietario identificable.'
+  - 'Sin presencia en Wikipedia, Wikidata ni verificadores externos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/infocielo.com' }
+  - { label: 'Página principal', url: 'https://www.infocielo.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22infocielo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

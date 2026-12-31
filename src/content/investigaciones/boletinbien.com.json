@@ -1,9 +1,9 @@
 {
   "domain": "boletinbien.com",
   "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El dominio está registrado desde abril de 2026 (E1), lo cual es extremadamente reciente. La página se presenta como un agregador de boletines oficiales (subvenciones, oposiciones, contratos) en lenguaje claro (E2, E3), sin identificar propietario ni redacción en ninguna prueba externa. No hay resultados en verificadores (E4), pero la ausencia de verificaciones no avala la fiabilidad. El contenido parece generado o curado a partir de BOE y boletines autonómicos, con rasgos de herramienta SEO/agregador más que de medio periodístico con criterio editorial propio. Sin prueba externa que confirme identidad del responsable editorial ni trayectoria, y con registro tan reciente, no puede aprobarse.",
+  "reasoning": "El dominio fue registrado el 17 de abril de 2026 (E1), lo que indica una web extremadamente nueva. La página principal y el aviso legal (E2, E3) son la única información disponible; no hay prueba externa que confirme propietario, redacción ni trayectoria editorial. Los verificadores no arrojan resultados (E4), pero la ausencia de hallazgos en un medio recién creado no aporta nada positivo. El contenido descrito (agregación de boletines oficiales con lenguaje claro) se asemeja a un proyecto de nicho o incluso potencialmente generado asistido por herramientas automáticas, dado el volumen de 57boletines cubiertos y las actualizaciones horarias. Sin ninguna prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://boletinbien.com/aviso-legal",
       "own": true,
-      "text": "Saltar al contenido Buscar Boletines Boletines · 57 Actualizado hoy 01:57 Busca tu territorio Andalucía Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Aragón Huesca Teruel Zaragoza Asturias Canarias Cantabria Castilla y León Ávila Burgos León Salamanca Segovia Soria Valladolid Zamora Castilla-La Mancha Albacete Ciudad Real Cuenca Guadalajara Cataluña Barcelona Girona Lleida Tarragona Ceuta Comunidad Valenciana Alicante Castellón Valencia Extremadura Badajoz Cáceres Galicia A Coruña Lugo Ourense Pontevedra Illes Balears La Rioja Madrid Melilla Murcia Navarra País Vasco Álava Bizkaia Gipuzkoa Entrar Última actualización: Actualizado hoy a las 01:57 hoy 01:57 . Ver las últimas actualizaciones Últimas actualizaciones hora de Madrid Granada hoy 01:57 Huesca hoy 01:55 Sevilla hoy 01:51 Jaén ho…"
+      "text": "Saltar al contenido Buscar Boletines Boletines · 57 Actualizado hoy 01:55 Busca tu territorio Andalucía Cádiz Córdoba Granada Huelva Jaén Málaga Sevilla Aragón Huesca Teruel Zaragoza Asturias Canarias Cantabria Castilla y León Ávila Burgos León Salamanca Segovia Soria Valladolid Zamora Castilla-La Mancha Albacete Ciudad Real Cuenca Guadalajara Cataluña Barcelona Girona Lleida Tarragona Ceuta Comunitat Valenciana Alicante Castellón Valencia Extremadura Badajoz Cáceres Galicia A Coruña Lugo Ourense Pontevedra Illes Balears La Rioja Madrid Melilla Murcia Navarra País Vasco Álava Bizkaia Gipuzkoa Entrar Última actualización: Actualizado hoy a las 01:55 hoy 01:55 . Ver las últimas actualizaciones Últimas actualizaciones hora de Madrid Sevilla hoy 01:55 Canarias hoy 01:51 Granada hoy 01:49 Huesc…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Huelga de limpieza en Badalona: los servicios mínimos de FCC | Huelga de limpieza en Badalona: los servicios mínimos de FCC"
+      "text": "Ceuta reestructura su RPT en residencias y sanidad animal | Subvenciones a empresas innovadoras en Bizkaia 2027: 4,2 M€ | El Museo de Arte Contemporáneo de Mataró define su plantilla 2027"
     }
   ],
   "failures": []

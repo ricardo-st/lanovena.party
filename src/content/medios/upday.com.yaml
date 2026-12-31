@@ -1,0 +1,21 @@
+domain: upday.com
+name: 'upday News'
+status: aprobado
+kind: agregador
+country: DE
+language: es
+owner: 'Axel Springer SE (SAMAS upday Investment GmbH)'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikipedia y Wikidata confirman que upday es un agregador de noticias de Axel Springer/Samsung, no un medio editorial independiente.'
+  - 'Propiedad identificada: upday GmbH & Co. KG, Axel-Springer-Straße 65, Berlín.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/upday.com' }
+  - { label: 'Página principal', url: 'https://www.upday.com/es' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.upday.com/es/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Upday' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q91253086' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22upday.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

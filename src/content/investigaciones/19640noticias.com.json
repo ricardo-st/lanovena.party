@@ -1,0 +1,32 @@
+{
+  "domain": "19640noticias.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no hay información sobre propietario, redacción ni línea editorial. No existe entrada en Wikipedia ni Wikidata para este medio. El nombre del dominio ('19640noticias') parece corresponder a un número telefónico, lo que sugiere una posible granja de contenido o sitio generado con fines SEO. El titular recogido (E3) habla de política argentina (Tierra del Fuego), pero sin poder verificar quién lo escribe ni desde dónde opera. La ausencia total de verificadores (E2) y la imposibilidad de confirmar identidad editorial llevan al veredicto de vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/19640noticias.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-06-07."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%2219640noticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Martín Perez lidera la intención de voto a gobernador de Tierra del Fuego"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

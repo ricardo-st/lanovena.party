@@ -1,0 +1,16 @@
+domain: gamegpu.com
+name: 'GameGPU'
+status: revisar
+kind: digital
+language: ru
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sitio de nicho sobre hardware/gaming en ruso, sin prueba externa (Wikipedia/Wikidata) que respalde su condición de medio.'
+  - 'No se encontró página legal ni propietario identificado; solo cabeecera propia del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/gamegpu.com' }
+  - { label: 'Página principal', url: 'https://gamegpu.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22gamegpu.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

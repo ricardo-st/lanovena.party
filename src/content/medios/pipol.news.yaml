@@ -1,0 +1,18 @@
+domain: pipol.news
+name: 'Pipol News'
+status: aprobado
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como periódico en línea argentino con web oficial en este dominio; verificadores sin hallazgos negativos.'
+  - 'Incoherencia entre la autodescripción del medio y sus titulares actuales genera dudas menores sobre calidad editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/pipol.news' }
+  - { label: 'Página principal', url: 'https://www.pipol.news/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q142103122' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pipol.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

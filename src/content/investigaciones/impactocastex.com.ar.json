@@ -1,9 +1,9 @@
 {
   "domain": "impactocastex.com.ar",
   "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El dominio impactocastex.com.ar se registró en 2016 (E1) y se autodescribe como un diario digital local de Eduardo Castex, La Pampa (E2). Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad ni fiabilidad. No hay página legal accesible, lo que impide identificar propietario ni equipo redactor. La ausencia de resultados en verificadores (E3) no aporta información positiva. Al no poder aprobar solo con la autodescripción del medio y faltar pruebas externas, corresponde marcar para revisión.",
+  "reasoning": "Se trata de un diario digital local argentino centrado en Eduardo Castex, La Pampa (E2), con dominio registrado desde 2016 (E1). No se ha encontrado página legal ni información sobre propietario o redacción. No hay resultados en verificadores (E3), pero tampoco hay pruebas externas como Wikipedia o Wikidata que confirmen su identidad editorial. Sin al menos una prueba externa que respalde su condición de medio, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Encuesta bonaerense 2027: Kicillof lidera y Santilli se impone"
+      "text": "España fijó para el 12 de enero la investidura de Feijóo"
     }
   ],
   "failures": [

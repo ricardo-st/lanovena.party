@@ -1,9 +1,9 @@
 {
   "domain": "gaceta.es",
   "status": "revisar",
-  "vettedAt": "2026-12-27",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El dominio gaceta.es corresponde a La Gaceta, un diario digital español de línea conservadora. E1 describe 'La Gaceta' de Tucumán (Argentina), no el medio español, por lo que no sirve como prueba externa directa. E2 recoge verificaciones sobre medios distintos llamados 'Gaceta' (Cotejo.info, UNAM, Honduras), sin relación con este dominio. E3 muestra titulares del propio medio en español, consistentes con la cabecera española, pero son autodeclarativos. No se pudo acceder ni al RDAP ni a la home page, y no hay prueba externa (Wikipedia, Wikidata) que confirme propietario ni fiabilidad editorial. Sin verificación externa suficiente, la duda impide aprobar.",
+  "reasoning": "La prueba E1 corresponde a un diario argentino homónimo (La Gaceta de Tucumán), no al medio español gaceta.es, por lo que no sirve como verificación externa. E2 muestra resultados de verificadores sobre medios distintos que también se llaman 'Gaceta' (Cotejo.info, UNAM, Honduras), sin relación con este dominio. E3 sugiere una línea editorial centroderecha en España (menciona a Almeida, alcalde de Madrid), pero es contenido del propio medio y no basta para aprobarlo. La home page devuelve 403 y no hay RDAP ni prueba externa (Wikipedia, Wikidata) que identifique este medio concreto. Sin verificación externa suficiente, la evidencia no permite decidir.",
   "evidence": [
     {
       "id": "E1",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Barrabés se libra del caso Begoña y cierra sus causas en España, pero sigue bajo investigación europea por... | España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000..."
+      "text": "Almeida concede 375.000 euros a nuevos proyectos LGTBI, entre ellos uno del colectivo izquierdista COGAM que..."
     }
   ],
   "failures": [

@@ -1,9 +1,9 @@
 {
   "domain": "noticiastrabajo.es",
   "status": "revisar",
-  "vettedAt": "2026-12-19",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "Wikidata (E3) describe NoticiasTrabajo como periódico digital español desde 2017 con web oficial en este dominio, lo que en principio permitiría aprobarlo. Sin embargo, el aviso legal (E2) revela que la propiedad es de una agencia de SEO y marketing (BECA, S.L.) con domicilio en Roquetas de Mar, lo que apunta fuertemente a un medio operado por una empresa de servicios SEO más que por una redacción periodística tradicional. No se ha podido consultar verificadores externos ni RDAP. La combinación de propietario SEO sin redacción identificable genera dudas razonables sobre su criterio editorial. Con estas dudas, procedo a marcarlo para revisión.",
+  "reasoning": "Wikidata (E3) describe NoticiasTrabajo como periódico digital español desde 2017 con la web oficial en este dominio, lo que según las reglas debería llevar a aprobación. Sin embargo, el aviso legal (E2) revela que la propietaria es 'Agencia SEO y Marketing BECA, S.L.', una empresa de SEO y marketing radicada en Roquetas de Mar (Almería), lo que apunta fuertemente a una operación de granja de contenido o agregador SEO más que a un medio periodístico genuino. La ausencia de resultados en verificadores (E4) no aporta confianza adicional. La discrepancia entre la etiqueta de Wikidata y la naturaleza real del propietario genera dudas razonables; con esas dudas, la decisión prudente es 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -17,7 +17,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.noticiastrabajo.es/aviso-legal/",
       "own": true,
-      "text": "Es noticia: Precio de la luz PGE Mercadona Lotería Navidad Philip Morris Hernández de Cos Hackeo Escudo social Pensión de viuedad Banco de España Ley de empleo de calidad Figaredo Ayudas Precio Gasolina BCE Ofertas de Empleo Oposiciones Derecho Laboral Economía Pensiones Consumo Ahorro e Inversión Declaración de la Renta Agricultura Educación Sociedad Autónomos Política Estilo de vida Cómo Síguenos en: Noticiastrabajo en Facebook Noticiastrabajo en X.com Noticiastrabajo en Instagram Noticiastrabajo en Tiktok Noticiastrabajo en Youtube Noticiastrabajo en Google News Noticiastrabajo ÚLTIMA HORA EMPLEO ECONOMÍA SOCIEDAD EDUCACIÓN ESTILO DE VIDA Seguir Aviso legal Información general Con el fin de cumplir con la legalidad vigente y otorgar seguridad y confianza a todos sus usuarios, le informa…"
+      "text": "Es noticia: Precio de la luz Adamuz IPC Hacienda Gas natural Cuba BCE Pensión media Factura BOE Incapacidad permanente SEPE Ayuda familias Transparencia SMI Revisión vehículos Ingreso Mínimo Vital Ofertas de Empleo Oposiciones Derecho Laboral Economía Pensiones Consumo Ahorro e Inversión Declaración de la Renta Agricultura Educación Sociedad Autónomos Política Estilo de vida Cómo Síguenos en: Noticiastrabajo en Facebook Noticiastrabajo en X.com Noticiastrabajo en Instagram Noticiastrabajo en Tiktok Noticiastrabajo en Youtube Noticiastrabajo en Google News Noticiastrabajo ÚLTIMA HORA EMPLEO ECONOMÍA SOCIEDAD EDUCACIÓN ESTILO DE VIDA Seguir Aviso legal Información general Con el fin de cumplir con la legalidad vigente y otorgar seguridad y confianza a todos sus usuarios, le informamos, en cu…"
     },
     {
       "id": "E3",
@@ -28,13 +28,19 @@
     },
     {
       "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22noticiastrabajo.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Tabla con la subida de las pensiones de viudedad en 2027 y cómo quedan las cuantías mínimas, media y máxima | Tabla con la subida de las pensiones de jubilación en 2027 y cómo quedan las cuantías mínimas, máxima y según tu nómina"
+      "text": "La Seguridad Social subirá el Ingreso Mínimo Vital un 14,1% en enero, pero meses después lo revisará con los ingresos de 2026 y podrá bajarlo o quitarlo"
     }
   ],
   "failures": [
-    "RDAP: HTTP 404",
-    "fact checks: HTTP 429"
+    "RDAP: HTTP 404"
   ]
 }

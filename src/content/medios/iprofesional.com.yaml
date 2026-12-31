@@ -1,0 +1,18 @@
+domain: iprofesional.com
+name: 'iProfesional'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: cen
+admiralty: C
+reasons:
+  - 'Sin prueba externa que identifique propietario ni validez editorial.'
+  - 'Dominio antiguo pero sin verificaciones externas ni presencia en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/iprofesional.com' }
+  - { label: 'Página principal', url: 'https://www.iprofesional.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.iprofesional.com/legales' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22iprofesional.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

@@ -1,0 +1,40 @@
+{
+  "domain": "diariodecadiz.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 confirma en Wikipedia que Diario de Cádiz es un periódico español editado desde 1867, lo que cumple la regla de aprobación por descripción externa como diario con web oficial en este dominio. La prueba E1 muestra coherencia editorial y antigüedad (desde 1867). No hay resultados negativos en verificadores (E3), aunque su ausencia no prueba fiabilidad por sí sola. El propietario no consta en las pruebas disponibles. Pesa más la confirmación externa como periódico consolidado; el veredicto es aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diariodecadiz.es/",
+      "own": true,
+      "text": "título: Diario de Cádiz | Noticias de Cádiz, Andalucía y España, actualidad y última hora; og:site_name: Diario de Cádiz; descripción: Diario de Cádiz: Noticias, actualidad y sucesos de Cádiz y su provincia. Toda la información local, Carnaval, deportes, Cádiz CF, cultura y Semana Santa. El periódico referente en información gaditana desde 1867."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Diario_de_C%C3%A1diz",
+      "own": false,
+      "text": "Diario de Cádiz. periódico andaluz. El Diario de Cádiz es un periódico español editado en Cádiz desde 1867."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diariodecadiz.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España encara 2027 con la última palabra del Tratado de Gibraltar"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

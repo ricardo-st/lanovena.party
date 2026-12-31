@@ -1,0 +1,44 @@
+{
+  "domain": "dailybeirut.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio es reciente (2020, E1) y se describe como medio independiente libanés multilingüe (E2, E3), pero no hay ninguna prueba externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores (E4). El aviso legal (E3) no identifica propietario ni equipo editorial concreto; solo se ve un link genérico a 'globymall tech' como diseñador web. Los titulares (E5) mezclan temas libaneses con tecnología global (Nvidia, Google), lo cual es consistente con una granja de contenido o agregador generado con IA. Sin al menos una prueba externa que acredite criterio editorial, propiedad identificada y trayectoria, no puedo aprobarlo. Veredicto: revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/dailybeirut.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-03-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://dailybeirut.com/",
+      "own": true,
+      "text": "título: دايلي بيروت — اخبار لبنان والعالم; og:site_name: دايلي بيروت - Daily Beirut; descripción: أخبار مستقلة من لبنان والعالم العربي — تحليلات، تقارير، وتغطية مباشرة على مدار الساعة."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://dailybeirut.com/about/",
+      "own": true,
+      "text": "الخميس، ٣١ كانون الأول ٢٠٢٦ dailybeirut.com AR | EN | FR | ES | RU أخبار اخبار لبنان العالم اقتصاد رياضة كرة القدم تكنولوجيا وعلوم الذكاء الإصطناعي مجلة ثقافة ومجتمع لايف ستايل متفرقات صحّة الأقسام ← كرة القدم ← أخبار ← اخبار لبنان ← العالم ← اقتصاد ← رياضة خدماتنا ← بحث ← RSS ← خريطة الموقع ← عاجل عن الموقع ← من نحن ← تواصل معنا ← سياسة الخصوصية ← شروط الاستخدام ← سياسة الكوكيز ← إعدادات ملفات تعريف الارتباط ← إخلاء المسؤولية ← السياسة التحريرية ← معاييرنا التحريرية ← التصحيحات ← فريق التحرير © 2026 Daily Beirut. جميع الحقوق محفوظة . designed by globymall tech"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22dailybeirut.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ejército libanés rechaza cierre carretera aeropuerto | Clientes de Nvidia evalúan chips de Google y AMD | Rahales y Aoun: Rumores de Hezbolá sobre tensiones"
+    }
+  ],
+  "failures": []
+}

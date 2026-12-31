@@ -1,0 +1,18 @@
+domain: dailybeirut.com
+name: 'Daily Beirut'
+status: revisar
+kind: digital
+country: LB
+language: ar
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad del medio.'
+  - 'Propietario y redacción no identificados; mezcla temática sugiere posible agregador o contenido automatizado.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/dailybeirut.com' }
+  - { label: 'Página principal', url: 'https://dailybeirut.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://dailybeirut.com/about/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dailybeirut.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

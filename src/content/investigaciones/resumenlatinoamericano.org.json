@@ -1,0 +1,44 @@
+{
+  "domain": "resumenlatinoamericano.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Resumen Latinoamericano es un medio digital con registro antiguo (E1) y contenido claramente sesgado hacia la izquierda latinoamericana (E3, E5), con cobertura temática en Cuba, Venezuela, Nicaragua y otros gobiernos afines. No se identifica propietario ni redacción en ninguna prueba externa; el aviso legal (E3) no aporta datos de quién lo opera. Los verificadores no arrojan resultados (E4), pero la ausencia de hallazgos no avala fiabilidad. El contenido publicado (E5) sugiere una línea editorial promocional de ciertos Gobiernos. Sin prueba externa que confirme su estatus como medio profesional y sin propietario identificado, corresponde marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/resumenlatinoamericano.org",
+      "own": false,
+      "text": "Dominio registrado el 2005-10-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.resumenlatinoamericano.org/",
+      "own": true,
+      "text": "título: Resumen Latinoamericano -; og:site_name: Resumen Latinoamericano"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.resumenlatinoamericano.org/quienes-somos/",
+      "own": true,
+      "text": "Argentina Chile. Gobierno de Boric. ¿Integración o división en Latinoamérica? (1ra Parte) Colombia.Con Edison Gómez Ortiz ya son 80 los líderes sociales asesinados en 2022 Contacto Diarios de urgencia Enlaces Glory Casino girişi ile şansa adım atın ve büyük kazançlar elde edin! India: Un Dios herido. Ministerio de Salud Pública: Ascienden a 288 los casos de COVID-19 en Cuba Quiénes somos Venezuela. Barcos iraníes asisten al velorio de James Monroe Quiénes somos Contacto Cómo apoyar a Resumen Latinoamericano Diarios de urgencia Enlaces Buscar Temas Pensamiento Crítico Feminismos Disidencias Economía Cultura Cine Libros Ecología Social Agroecología Luchas socioambientales Comunicación Migrantes Paises Nuestramérica Argentina Bolivia Brasil Colombia Cuba Chile Dominica Ecuador El Salvador Gua…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22resumenlatinoamericano.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Estado español. Una marcha desde Atocha reúne a miles de personas en Madrid contra el ataque de EEUU a Cuba: \"Fuera yanquis de América Latina\""
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,16 @@
+domain: luminanoticias.pe
+name: 'Lúmina Noticias'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados; la sección ''quiénes somos'' es plantilla vacía.'
+  - 'Sin verificación externa (Wikipedia, Wikidata o verificadores).'
+evidence:
+  - { label: 'Página principal', url: 'https://luminanoticias.pe/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22luminanoticias.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "bioengineer.org",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad razonable (E1) y la página principal se presenta como sitio de bioingeniería (E2), pero no hay página legal ni propietario identificable. No se ha encontrado ninguna entrada en Wikipedia, Wikidata ni verificadores externos que respalde su fiabilidad periodística (E3). El contenido actual es sobre reinforcement learning aplicado a QAOA (E4), lo cual no confirma perfil editorial serio. Sin prueba externa alguna que avale el medio como fuente confiable, la ausencia de resultados en verificadores no basta para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/bioengineer.org",
+      "own": false,
+      "text": "Dominio registrado el 2002-10-10."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://bioengineer.org/",
+      "own": true,
+      "text": "título: BIOENGINEER.ORG - Bioengineering; og:site_name: BIOENGINEER.ORG; descripción: BIOENGINEER.ORG"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22bioengineer.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Reinforcement Learning Finds Sparse QAOA Circuits for Small MaxCut Graphs"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

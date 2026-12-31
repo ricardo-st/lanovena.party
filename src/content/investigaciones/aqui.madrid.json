@@ -1,9 +1,9 @@
 {
   "domain": "aqui.madrid",
   "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "La prueba E3 muestra un equipo editorial identificable con nombres propios (Rafael Jiménez como editor y director, varios periodistas), lo cual es positivo. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata) que confirme la existencia o fiabilidad del medio; solo tenemos la autodescripción del propio sitio (E2, E3). La ausencia de resultados en verificadores (E4) no aporta nada favorable ni desfavorable. El registro del dominio es de 2019 (E1), pero eso por sí solo no valida al medio. Al faltar pruebas externas que corroboren la identidad y trayectoria del medio, no puedo aprobarlo.",
+  "reasoning": "El medio se presenta como un diario digital independiente centrado en la Comunidad de Madrid (E2). El aviso legal identifica a Rafael Jiménez como editor y director, junto a varios periodistas colaboradores (E3), lo que indica una redacción identificable. Sin embargo, no existe ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio (E4 no aporta resultados). La regla exige al menos una prueba externa para aprobar. Los titulares son de contenido local y cotidiano sin señales de alerta (E5), pero la ausencia de validación externa impide otorgar el visto bueno. Se clasifica como \"revisar\".",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://aqui.madrid/quienes-somos/",
       "own": true,
-      "text": "Facebook Instagram RSS X Youtube Registrarse Madrid España Mundo Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 9.9 C Madrid lunes, diciembre 28, 2026 Registrarse / Unirse Quiénes somos Política editorial Contacto Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Madrid España Mundo Opinión Facebook Instagram RSS X Youtube Aquí Madrid Quiénes somos Conoce a los fundadores y al equipo de colaboradores. Raf…"
+      "text": "Facebook Instagram RSS X Youtube Bluesky Registrarse Madrid España Mundo Opinión Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 6.8 C Madrid jueves, diciembre 31, 2026 Registrarse / Unirse Quiénes somos Política editorial Contacto Registrarse ¡Bienvenido! Ingresa en tu cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? consigue ayuda Política de privacidad Recuperación de contraseña Recupera tu contraseña tu correo electrónico Se te ha enviado una contraseña por correo electrónico. Madrid España Mundo Opinión Facebook Instagram RSS X Youtube Bluesky Aquí Madrid Quiénes somos Conoce a los fundadores y al equipo de c…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Agenda práctica de Madrid 27Dic2026"
+      "text": "Real Decreto 1025/2026: nuevas especialidades y ámbitos de conocimiento del profesorado universitario | Madrid prepara el préstamo de libros de texto para dos cursos más | Logista Leganés: las diferencias salariales llevan el conflicto del convenio a enero"
     }
   ],
   "failures": []

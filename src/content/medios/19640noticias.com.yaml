@@ -1,0 +1,14 @@
+domain: 19640noticias.com
+name: '19640noticias.com'
+status: vetado
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin acceso a la web, sin propietario identificado, sin presencia en Wikipedia/Wikidata y sin resultados en verificadores; el patrón del nombre sugiere posible granja de contenido.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/19640noticias.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%2219640noticias.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

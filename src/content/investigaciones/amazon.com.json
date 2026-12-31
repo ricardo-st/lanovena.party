@@ -1,0 +1,47 @@
+{
+  "domain": "amazon.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "E2 confirma que Amazon es una multinacional tecnológica estadounidense bien identificada. E3 de Wikidata señala amazon.com como su web oficial y lo describe como plataforma de e-commerce, no como medio de comunicación. E4 muestra que los resultados de verificadores son sobre estafas que suplantan a Amazon, no contra Amazon como fuente. Se trata de la web oficial de una empresa sobre sus propias noticias (E5), lo cual encaja en la categoría 'empresa' como fuente primaria sobre sí misma. Por tanto, se aprueba como fuente primaria corporativa.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/amazon.com",
+      "own": false,
+      "text": "Dominio registrado el 1994-11-01."
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Amazon",
+      "own": false,
+      "text": "Amazon. empresa estadounidense multinacional de tecnología. Amazon.com, Inc., más conocida como Amazon, es una multinacional estadounidense con sede en Seattle, Washington. Está especializada en comercio electrónico, servicios de computación en la nube (AWS), inteligencia artificial, streaming digital y dispositivos electrónicos. Se considera una de las cinco grandes empresas estadounidenses de tecnología de la información junto con Apple, Alphabet, Microsoft y Meta Platforms."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q124609769",
+      "own": false,
+      "text": "Amazon.com: e-commerce platform. Es: sitio web, mercado en línea, tienda en línea, plataforma de distribución digital, digital book and audiobook distribution platform. Web oficial: https://www.amazon.com/ (el dominio amazon.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22amazon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sitio falso de Amazon, cómo reconocerlo cuando solo cambia una letra - Pasquale Pillitteri (Pasquale Pillitteri) | Evita las estafas de avisos de retiro de productos - AARP (AARP) | ¿Cómo funciona la estafa del mensaje falso de Amazon? El truco para no perder tu cuenta ni dinero - Revista Mercado (Revista Mercado) | No hay un regalo de Amazon por su 30 aniversario, es phishing - RTVE.es (RTVE.es) | 3 técnicas con las que estafadores se hacen pasar por Amazon y cómo darte cuenta del engaño - Factchequeado (Factchequeado)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 202",
+    "Wikidata Q3884: unexpected end of JSON input"
+  ]
+}

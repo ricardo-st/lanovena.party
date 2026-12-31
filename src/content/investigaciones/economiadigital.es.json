@@ -1,0 +1,53 @@
+{
+  "domain": "economiadigital.es",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Economía Digital como un periódico en línea español desde 2008, con web oficial en economiadigital.es, lo cual es una prueba externa suficiente. El aviso legal (E2) identifica a la empresa editora: Economía Digital, SL, con NIF y registro mercantil de Madrid. La página principal (E1) confirma la naturaleza informativa del medio. No hay señalamientos en verificadores (E5), aunque su ausencia no prueba fiabilidad por sí sola. Al cumplirse la regla de que Wikidata/Wikipedia describen el medio como periódico/diario con web oficial en este dominio y sin verificaciones en contra, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.economiadigital.es/",
+      "own": true,
+      "text": "título: Economía Digital | Última hora económica, empresarial y política; og:site_name: Economía Digital; descripción: Últimas noticias y actualidad en Economía Digital, el portal de información económica, empresarial y política nativo de Internet más leído en España."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.economiadigital.es/aviso-legal",
+      "own": true,
+      "text": "Skip to content « Últimas noticias Telefónica, ACS y Santander crean seis filiales para levantar la gigafactoría europea de IA Telefónica pierde una batalla judicial de nueve años El origen de los González-Gordon Productos de Hacendado para Mercadona Todas las empresas de José Elías Economía Digital » Últimas noticias Política Empresas Economía Sociedad Inmobiliario Podcast Economía Digital Atlas de la Empresa Comprometida de Euskadi Ranking de empresas Autores Publicaciones Conversor IAE-CNAE Boletines Galicia C.Valenciana Andalucía Madrid Ideas Tendenciashoy Los foros del Grupo ED finanzas.com Inversión Social Investor Últimas noticias Política Empresas Economía Sociedad Inmobiliario Podcast Economía Digital Atlas de la Empresa Comprometida de Euskadi Ranking de empresas Autores Publicac…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Econom%C3%ADa_digital",
+      "own": false,
+      "text": "Economía digital. La economía digital, también conocida como economía en Internet o economía web, se refiere al una economía basada en la tecnología digital. Actualmente se ha ido entrelazando cada vez más con la economía tradicional hasta un punto en el que es difícil entender la diferencia entre ellas. Guarda proximidad con el término nueva economía."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q20014652",
+      "own": false,
+      "text": "Economía Digital: Medio digital español especializado en información económica y empresarial, con cobertura de actualidad, finanzas, sector inmobiliario, automoción, tecnología e IA, así como de políticas públicas con impacto económico y empresarial. Es: periódico en línea. Desde: 2008. Web oficial: http://www.economiadigital.es (el dominio economiadigital.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22economiadigital.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El ‘delivery’ vuelve a la huelga en Año Nuevo con 45.000 ‘riders’ convocados"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

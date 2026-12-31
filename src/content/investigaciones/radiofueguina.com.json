@@ -1,0 +1,39 @@
+{
+  "domain": "radiofueguina.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene un registro antiguo (E1, 2007) y la página principal se presenta como medio de noticias locales de Río Grande y Tierra del Fuego con radio en vivo (E2), lo que sugiere una emisora real. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que respalde su identidad ni fiabilidad (E3: sin resultados). No se encontró página legal ni propietario identificado. La regla exige al menos una prueba externa para aprobar; ante la ausencia total de verificación independiente, corresponde marcar 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/radiofueguina.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-08-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.radiofueguina.com/",
+      "own": true,
+      "text": "título: Radio Fueguina | Noticias de Río Grande y Tierra del Fuego; og:site_name: Radio Fueguina; descripción: Noticias locales de Río Grande y Tierra del Fuego, con la credibilidad de Radio Fueguina. Política, economía, actualidad y radio en vivo."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22radiofueguina.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LPO: Martín Perez encabeza la intención de voto en Tierra del Fuego"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

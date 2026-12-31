@@ -1,0 +1,21 @@
+domain: preferente.com
+name: 'Preferente.com'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Grupo Preferente'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican Preferente como revista española de turismo con web oficial en este dominio.'
+  - 'Propietario identificado: Grupo Preferente, con sede en Palma de Mallorca.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/preferente.com' }
+  - { label: 'Página principal', url: 'https://www.preferente.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.preferente.com/aviso-legal' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Revista_Preferente' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q11122841' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22preferente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

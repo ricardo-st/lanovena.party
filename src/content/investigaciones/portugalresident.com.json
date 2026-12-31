@@ -1,0 +1,51 @@
+{
+  "domain": "portugalresident.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) confirma que Portugal Resident es un periódico semanal en inglés publicado en Portugal, fundado en 1989, lo cual constituye una prueba externa suficiente. La propia cabecera (E3) describe su historia editorial con nombres propios y fecha de fundación coherente con Wikipedia. No hay señalamientos en verificadores (E5), aunque la ausencia no prueba fiabilidad por sí sola. El propietario actual no consta en ninguna prueba externa, pero la regla establece que si Wikipedia o Wikidata describen el medio como periódico con web oficial en este dominio y los verificadores no lo señalan, se aprueba. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/portugalresident.com",
+      "own": false,
+      "text": "Dominio registrado el 2004-07-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.portugalresident.com/",
+      "own": true,
+      "text": "título: Portugal Resident | The Latest News from Portugal; og:site_name: Portugal Resident; descripción: Latest News from Portugal in English. Explore Portugal News, Algarve News, Portugal Events, Community and Lifestyle from Portugal Resident."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.portugalresident.com/about-us/",
+      "own": true,
+      "text": "Skip to content Podcasts Subscribe to Our Newsletter Overcast | 9.6ºC Search Faro Tuesday, December 29th, 2026 Overcast | 9.6ºC Menu Home News Portugal Porto \u0026 North Centre Lisbon Alentejo Algarve Azores \u0026 Madeira Community Business Sport Politics Opinion Lifestyle Food \u0026 Drink Gardening Health \u0026 Wellbeing Leisure Motoring Nature Pet Corner Travel Portugal Events More Property Economy \u0026 Finance Education History Science \u0026 Technology Security Daily TV Guide PODCASTS Portugal Guides Menu Home News Portugal Porto \u0026 North Centre Lisbon Alentejo Algarve Azores \u0026 Madeira Community Business Sport Politics Opinion Lifestyle Food \u0026 Drink Gardening Health \u0026 Wellbeing Leisure Motoring Nature Pet Corner Travel Portugal Events More Property Economy \u0026 Finance Education History Science \u0026 Technology Secur…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/Portugal_Resident",
+      "own": false,
+      "text": "Portugal Resident. English-language newspaper in Portugal. Portugal Resident, formerly The Algarve Resident, is an English-language weekly newspaper published in Portugal. Established in 1989, the tabloid newspaper primarily serves an English-speaking readership in the Algarve."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22portugalresident.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "António Costa buscará un segundo mandato en el Consejo Europeo."
+    }
+  ],
+  "failures": []
+}

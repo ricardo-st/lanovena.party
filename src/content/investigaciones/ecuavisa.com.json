@@ -1,0 +1,39 @@
+{
+  "domain": "ecuavisa.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E2) describe a Ecuavisa como cadena de televisión ecuatoriana con web oficial en el dominio ecuavisa.com, lo que cumple la regla de aprobación para medios identificados como cadena de TV con dominio verificado. El registro del dominio es antiguo (E1), aunque por sí solo no bastaría. No hay señalamientos en verificadores (E3). La home page devolvió 403, pero la evidencia externa de Wikidata es suficiente. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ecuavisa.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-09-20."
+    },
+    {
+      "id": "E2",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1282245",
+      "own": false,
+      "text": "Ecuavisa: cadena de televisión ecuatoriana. Es: emisora de televisión. País: Ecuador. Web oficial: https://www.ecuavisa.com/ (el dominio ecuavisa.com)."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ecuavisa.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso Jaque: procesados por corrupción en la ANT podrían quedar libres en enero"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403"
+  ]
+}

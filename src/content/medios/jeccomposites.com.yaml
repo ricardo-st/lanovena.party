@@ -1,0 +1,17 @@
+domain: jeccomposites.com
+name: 'JEC Composites'
+status: revisar
+kind: organizador
+country: FR
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata lo identifica como organización francesa (desde 1996) con este dominio como web oficial.'
+  - 'El contenido publicado parece relates de sector (composites/ingeniería), pero no se pudo acceder a la home page para verificar alcance editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/jeccomposites.com' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q16644257' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22jeccomposites.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

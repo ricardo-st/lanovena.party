@@ -1,0 +1,33 @@
+{
+  "domain": "diarioeuskadi.eus",
+  "status": "vetado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como «egunkari independente» en euskera (E1), pero no hay ninguna prueba externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E2). No se pudo acceder al RDAP ni a página legal. El titular analizado es un supuesto estudio de encuesta sin metodología ni autor identificable (E3), lo cual es característico de sitios generados o de baja fiabilidad. Sin propietario identificado, sin redacción verificable y sin respaldo externo alguno, la fuente no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://diarioeuskadi.eus/",
+      "own": true,
+      "text": "título: Euskadiko albisteak | Diario Euskadi; og:site_name: Diario Euskadi; descripción: Euskadiko albisteak: azken orduko berriak, politika, ekonomia, gizartea eta kirolak. Euskal egunkari independentea, publizitaterik eta cookierik gabe."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioeuskadi.eus%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Encuesta sociológica de Bilbao: valoración ciudadana"
+    }
+  ],
+  "failures": [
+    "RDAP: Get \"https://rdap.nic.eus/domain/diarioeuskadi.eus\": remote error: tls: handshake failure",
+    "legal page: no link found"
+  ]
+}

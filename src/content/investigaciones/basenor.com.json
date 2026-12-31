@@ -1,0 +1,44 @@
+{
+  "domain": "basenor.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Basenor.com es una tienda en línea especializada en accesorios para vehículos Tesla, con secciones de guías y noticias (E2, E3). Es una web comercial que vende productos propios, por lo que funciona como fuente primaria sobre sí misma en el ámbito de accesorios Tesla. No hay resultados negativos en verificadores (E4), pero tampoco hay pruebas externas independientes (Wikipedia, Wikidata) que confirmen su fiabilidad periodística. Su sección editorial ('The Journal', 'Tesla News') no está respaldada por información sobre redacción ni propietario externo. Al ser una empresa que informa sobre su propio nicho de mercado y carecer de validación externa, la evidencia no permite aprobarlo como medio informativo confiable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/basenor.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-08-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.basenor.com/",
+      "own": true,
+      "text": "título: Tesla Accessories for Model Y, 3, S, X \u0026 Cybertruck | BASENOR; og:site_name: BASENOR; descripción: Shop BASENOR Tesla accessories by model and year. Find floor mats, sunshades and cargo organizers. Check fit before you buy. Free shipping in the USA."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.basenor.com/pages/contact-us?fit=juniper\u0026set=daily",
+      "own": true,
+      "text": "Skip to content Free Shipping in the USA - Shop now Shop by Model 2025–2027 Model Y Juniper Refresh 2020–2024 Model Y (Legacy) 2024–2027 Model 3 Highland Refresh 2017–2023 Model 3 (Legacy) Model S Accessories Model S \u0026 Model X Cybertruck Shop by Category Mud Flaps Floor Mats Trunk Organizers Organizers \u0026 Storage Air Filters Kits \u0026 Bundles Bundle Builder Kit Juniper Sunshades Juniper Console Organizers Highland Sunshades Highland Console Organizers Install \u0026 Fitment Delivery Checklist New VIN Decoder Fitment Checker Compatibility Matrix Installation Center Guides \u0026 News Tesla Guides The Journal Tesla News Software Update Tracker Need help? Warranty \u0026 Spare Parts Official Discount Codes Creator \u0026 Affiliate Program support@basenor.com Follow Us Facebook Twitter Instagram YouTube TikTok Back 2…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22basenor.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Musk Opens Grok 5 Beta to Select Users After Tesla, SpaceX Benchmarks"
+    }
+  ],
+  "failures": []
+}

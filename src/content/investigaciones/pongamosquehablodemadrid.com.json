@@ -1,0 +1,51 @@
+{
+  "domain": "pongamosquehablodemadrid.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E4 sobre Wikipedia se refiere a una canción de Joaquín Sabina, no al medio digital. No hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que identifique ni avalé este sitio como medio de comunicación. El aviso legal (E3) menciona 'colaboradores' pero no identifica propietario ni redacción con nombre propio. La fecha de registro (E1) es antigua pero sola no aprueba. Al no haber prueba externa alguna, no puede aprobarse; sin embargo tampoco hay indicios claros de vetación. Se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pongamosquehablodemadrid.com",
+      "own": false,
+      "text": "Dominio registrado el 2014-03-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://pongamosquehablodemadrid.com/",
+      "own": true,
+      "text": "título: La Revista de Madrid | Pongamos que Hablo de Madrid; og:site_name: Pongamos que Hablo de Madrid; descripción: La cabecera de PqHdM, La Revista de Madrid, ya lo dice todo acerca de Pongamos que Hablo de Madrid. Vamos a hablar sobre la ciudad de Madrid"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://pongamosquehablodemadrid.com/colaboradores-pqhdm-quienes-somos/",
+      "own": true,
+      "text": "Tu sitio de referencia para eventos y noticias de Madrid 31 de diciembre de 2026 Más populares Más populares Ahora Semana Mes Todos los barrios de Madrid 21 distritos de Madrid | Datos prácticos Miradas cruzadas. Madrid-Beijing se muestra en Casa de Vacas Riazor Ostia, poema escénico sobre la memoria, en Cuarta Pared Balizas acústicas en plaza de Santa Ana para sincronizar terrazas Acerca de PqHdM Colaboradores PqHdM Contacto PqHdM Patrocinadores PqHdM Entrar / Inscripción Buscar Pongamos que Hablo de Madrid | La Revista de Madrid | Año 13 Portada Madrid Madrid Artículos, eventos y demás noticias sobre la ciudad de Madrid Riazor Ostia, poema escénico sobre la memoria, en Cuarta Pared Miradas cruzadas. Madrid-Beijing se muestra en Casa de Vacas Balizas acústicas en plaza de Santa Ana para s…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Pongamos_que_hablo_de_Madrid",
+      "own": false,
+      "text": "Pongamos que hablo de Madrid. canción de Joaquín Sabina. «Pongamos que hablo de Madrid» es una canción de los cantautores españoles Joaquín Sabina (letra) y Antonio Sánchez (melodía), aparecida por primera vez en el álbum Malas compañías, publicado en 1980."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pongamosquehablodemadrid.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Riazor Ostia, poema escénico sobre la memoria, en Cuarta Pared"
+    }
+  ],
+  "failures": []
+}

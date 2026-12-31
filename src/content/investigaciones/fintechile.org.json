@@ -1,0 +1,44 @@
+{
+  "domain": "fintechile.org",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "FinteChile se identifica como la Asociación de empresas Fintech de Chile (E3), un organizador del sector. Su página principal (E2) y aviso legal (E3) describen una organización gremial con propósito, visión y pilares definidos. No hay pruebas externas que confirmen su estructura ni trayectoria (E4 no arroja resultados en verificadores). Sin embargo, al tratarse de un organizador/gremio que publica contenido sobre su propio ecosistema, encaja en la categoría aprobable. La falta de verificadores no es negativa para este tipo de entidad. Se aprueba como organizador.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/fintechile.org",
+      "own": false,
+      "text": "Dominio registrado el 2017-10-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://fintechile.org/",
+      "own": true,
+      "text": "título: ¡Bienvenidos a FinteChile!; descripción: Potenciamos la industria Fintech de Chile. Buscamos ser el hub de tecnología financiera de la región. #GoFintechGo"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://fintechile.org/nosotros",
+      "own": true,
+      "text": "Inicio Nosotros Fintech al día Eventos Miembros Estudios Mapa Fintech Estudio de Lending Iniciativas LPDP Connect Glosario de Pagos Contacto Sé miembro FinteChile: la Asociación de empresas Fintech de Chile. Sobre Nosotros Somos FinteChile En FinteChile buscamos convertir a Chile en el hub de tecnología financiera de la región. #GoFintechGo Propósito Nuestro propósito es representar y potenciar el crecimiento de la industria Fintech de Chile Visión Nuestra visión es convertir a Chile en el hub Fintech más importante de Latinoamérica Pilares Clave Regulación Sinergias Women in Fintech Pilares estratégicos Gobernanza Robustecimiento interno de la asociación Ecosistema Sinergias y divulgación Promoción de la colaboración en la industria con base en la generación de conocimiento Regulación Par…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22fintechile.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Finanzas Abiertas: diputado RN pide reunión con el fiscal económico y oficiará a la CMF"
+    }
+  ],
+  "failures": []
+}

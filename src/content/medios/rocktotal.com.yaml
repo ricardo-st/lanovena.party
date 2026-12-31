@@ -1,0 +1,16 @@
+domain: rocktotal.com
+name: 'RockTotal.com'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario ni redacción identificados; solo autodescripción.'
+  - 'No hay prueba externa (Wikipedia, Wikidata, verificadores) que avale el medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/rocktotal.com' }
+  - { label: 'Página principal', url: 'https://www.rocktotal.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22rocktotal.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

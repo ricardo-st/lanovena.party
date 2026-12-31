@@ -1,0 +1,18 @@
+domain: capital-cdmx.org
+name: 'Capital CDMX'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital con estructura editorial completa según su propia web, pero sin prueba externa que confirme su identidad.'
+  - 'Sin resultados en verificadores; ausencia de señal negativa pero tampoco validación externa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/capital-cdmx.org' }
+  - { label: 'Página principal', url: 'https://capital-cdmx.org/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://capital-cdmx.org/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22capital-cdmx.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

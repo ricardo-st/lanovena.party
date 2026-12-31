@@ -1,9 +1,9 @@
 {
   "domain": "diariodesanse.com",
   "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como periódico digital local de San Sebastián de los Reyes (E2), pero el aviso legal (E3) menciona una jurisdicción en Aranda de Duero (Burgos), lo que genera dudas sobre la coherencia editorial. No se ha encontrado información externa (Wikipedia, Wikidata) que confirme su identidad ni propietario. Los verificadores no tienen resultados al respecto (E4), pero la ausencia de hallazgos no avala su fiabilidad. El dominio es relativamente reciente (2019, E1). Sin prueba externa que respalde su condición de medio establecido y con incoherencias en el aviso legal, no puede aprobarse.",
+  "reasoning": "El medio se presenta como periódico digital local de San Sebastián de los Reyes (E2), pero el aviso legal sitúa la jurisdicción en Aranda de Duero (Burgos) (E3), lo que genera una incoherencia grave sobre su ubicación real. No se identifica propietario ni empresa editora en ninguna prueba. No existe entrada en Wikipedia, Wikidata ni verificadores externos (E4). La combinación de identidad dudosa, falta total de transparencia corporativa y ausencia de validación externa impide aprobarlo.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.diariodesanse.com/aviso-legal/",
       "own": true,
-      "text": "Facebook Instagram Linkedin Telegram TikTok X WhatsApp Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Search domingo, diciembre 27, 2026 Facebook Instagram Linkedin Telegram TikTok X WhatsApp Sign in Welcome! Log into your account your username your password Forgot your password? Get help Política de privacidad Password recovery Recover your password your email A password will be e-mailed to you. diariodesanse.com PUBLICIDAD Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Home Aviso legal Aviso legal En resumen todo nuestro s…"
+      "text": "Facebook Instagram Linkedin Telegram TikTok X WhatsApp Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Search miércoles, diciembre 30, 2026 Facebook Instagram Linkedin Telegram TikTok X WhatsApp Sign in Welcome! Log into your account your username your password Forgot your password? Get help Política de privacidad Password recovery Recover your password your email A password will be e-mailed to you. diariodesanse.com PUBLICIDAD Todas las noticias Política Sucesos Fiestas Mayores Economía Cultura Deportes Sociedad Más Salud y bienestar Foto denuncia Educación e infancia Opinión La verdad detrás de la guerra Home Aviso legal Aviso legal En resumen todo nuestro…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La vivienda solo protagonizó 2 de las 64 mociones debatidas en el Pleno de Sanse en 2026"
+      "text": "La Línea 10 de Metro llegará desde Sanse hasta Móstoles en 2034"
     }
   ],
   "failures": []

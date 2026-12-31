@@ -1,0 +1,58 @@
+{
+  "domain": "preferente.com",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) confirman que Preferente es una revista española de turismo para profesionales, editada en Palma de Mallorca desde 1991, con web oficial en preferente.com. El aviso legal (E3) remite al Registro Mercantil de Palma como titular, y Wikipedia (E4) identifica al Grupo Preferente como propietario. La prueba E6 sobre Maldita.es parece referirse a un bulo ajeno, no a este medio. Se trata de una publicación especializada y reconocida, sin señalamientos por verificadores.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/preferente.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-10-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.preferente.com/",
+      "own": true,
+      "text": "título: Noticias de Turismo para profesionales | Líder en información turística en España | Preferente.com; og:site_name: Preferente.com; descripción: Diario digital de Turismo líder con noticias de agencias de viajes, noticias de hoteles y noticias de aerolíneas y compañías aéreas. Revista de turismo e información para profesionales."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.preferente.com/aviso-legal",
+      "own": true,
+      "text": "NEWSLETTER | PUBLICIDAD | | VISTA MÓVIL LÍDER MUNDIAL DE AUDIENCIA TURÍSTICA ---\u003e Portada Agencias y B2B Hoteles Aerolíneas Destinos --\u003e Circuitos Seniors Opinión EDICIÓN ESPAÑA Andalucía Baleares Canarias Cataluña C. Valenciana --\u003e Madrid Aviso Legal 1. IDENTIDAD DEL TITULAR DEL WEB La identidad y demás información acerca de la compañía titular del Web se establece en el Registro Mercantil de Palma, Tomo 1048, Libro 0, Sección General 8, Folio 198, Hoja PM-11573. 2. ACEPTACIÓN DE LAS CONDICIONES DE USO Las presentes Condiciones (en adelante denominado como Aviso Legal) tienen por objeto regular el uso de este sitio Web que su titular pone a disposición del público . La utilización del sitio web por un tercero le atribuye la condición de Usuario y, supone la aceptación plena por dicho Usua…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Revista_Preferente",
+      "own": false,
+      "text": "Revista Preferente. Preferente es una revista española de turismo para profesionales editada en Palma de Mallorca. Es propiedad del Grupo Preferente, que también controla otras publicaciones como preferente.com, reportur.com y arecoa.com y la emisora Radio Bellver."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11122841",
+      "own": false,
+      "text": "Preferente. Es: revista. País: España. Desde: 1991. Web oficial: http://www.preferente.com/ (el dominio preferente.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22preferente.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "No hay pruebas de que en España haya 400.000, 470.000, 445.568 o 450.000 políticos cobrando un \"sueldazo\" - Maldita.es (Maldita.es)"
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ola de cancelaciones de Ryanair en Portugal por una huelga"
+    }
+  ],
+  "failures": []
+}

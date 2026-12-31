@@ -1,0 +1,18 @@
+domain: basenor.com
+name: 'BASENOR'
+status: revisar
+kind: digital
+country: US
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Es una tienda online de accesorios Tesla con sección editorial propia; no se identifica propietario ni redacción con fuentes externas.'
+  - 'Sin resultados en verificadores, pero tampoco hay pruebas externas de fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/basenor.com' }
+  - { label: 'Página principal', url: 'https://www.basenor.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.basenor.com/pages/contact-us?fit=juniper&set=daily' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22basenor.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

@@ -1,0 +1,16 @@
+domain: ancashaldia.com
+name: 'Áncash al Día'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin verificación externa: ni Wikipedia, ni Wikidata, ni verificadores respaldan la identidad del medio.'
+  - 'Inaccesible: la página principal no responde, impidiendo confirmar propietario ni línea editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ancashaldia.com' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ancashaldia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

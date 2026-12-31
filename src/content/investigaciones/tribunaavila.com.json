@@ -1,0 +1,44 @@
+{
+  "domain": "tribunaavila.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E3) identifica al propietario como TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L., con NIF y domicilio en Salamanca, lo cual es positivo. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio; no se ha aportado ninguna entrada de Wikipedia ni de Wikidata que describa a Tribuna Ávila como periódico o diario. Los verificadores (E4) no muestran resultados, pero la ausencia de hallazgos no prueba fiabilidad. El dominio tiene antigüedad razonable (E1, 2011) y los titulares (E5) parecen de contenido local normal, pero sin confirmación externa independiente no puedo aprobarlo. Falta corroboración externa del carácter periodístico del medio.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tribunaavila.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-06-21."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.tribunaavila.com/",
+      "own": true,
+      "text": "título: Noticias Ávila - Castilla y León | Tribuna Ávila; og:site_name: Tribuna de Ávila.; descripción: Noticias sobre Ávila y su provincia. Deportes, sucesos, cultura, economía, empresas, en tu periódico digital de Ávila."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.tribunaavila.com/aviso-legal",
+      "own": true,
+      "text": "Menú Buscar Noticias 24h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid jueves, 31 dic Iniciar sesión 24 h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid jueves, 31 de diciembre de 2026 Ávila . 03:20 Actualizado Última hora 03:20 24 horas El primer diario digital de Castilla y León Ávila Provincia Castilla y León Sucesos Ávila Cultura Ávila Deportes Ávila +Universidad +Campo Ávila Universitaria Última hora Powered by Aviso legal Aviso Legal IDENTIFICACIÓN El presente Sitio Web es titularidad de TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L. (en adelante, \" TRIBUNA \"), con ”), con N.I.F.: B37508223 y domicilio en Plaza de España 7-9 oficina A / 37009 / Salamanca El acceso y uso de este sitio web le atribuye la condición de usuario, y acept…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tribunaavila.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Música, ciencia y arte contemporáneo en la agenda cultural de enero en Castilla y León"
+    }
+  ],
+  "failures": []
+}

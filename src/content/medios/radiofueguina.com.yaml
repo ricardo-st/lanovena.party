@@ -1,0 +1,17 @@
+domain: radiofueguina.com
+name: 'Radio Fueguina'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio registrado desde 2007 y se identifica como radio/noticias locales, pero sin prueba externa.'
+  - 'Sin resultados en verificadores ni referencias externas independientes.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/radiofueguina.com' }
+  - { label: 'Página principal', url: 'https://www.radiofueguina.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22radiofueguina.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

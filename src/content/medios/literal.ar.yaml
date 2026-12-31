@@ -1,0 +1,16 @@
+domain: literal.ar
+name: 'Literal.ar'
+status: revisar
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio recién registrado en octubre de 2024, sin historial.'
+  - 'No se pudo acceder a la home page para verificar actividad editorial real.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/literal.ar' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22literal.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

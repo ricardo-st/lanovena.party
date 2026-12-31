@@ -1,9 +1,9 @@
 {
   "domain": "notimerica.com",
   "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El aviso legal (E3) identifica a Europa Press como titular del sitio web, con datos mercantiles completos y estructura accionarial transparente. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio, y solo dispongo de RDAP (E1), autodescripción (E2, E3) y ausencia de resultados en verificadores (E4). Europa Press es una agencia reconocida y Notimérica es su producto digital sobre Iberoamérica, pero sin confirmación externa independiente no puedo aprobarlo. Los titulares analizados (E5) son de contenido normal sin indicios de desinformación. Queda en revisar hasta contar con una fuente externa que confirme la identidad del medio.",
+  "reasoning": "El aviso legal (E3) identifica a Europa Press como titular del sitio web de Notimérica, con datos mercantiles completos y estructura accionarial transparente. Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar un medio; E3 es autodeclaración del propio medio. No hay resultados en Wikipedia ni Wikidata que confirmen externamente la relación entre Notimérica y Europa Press (E4 solo cubre verificadores). Aunque Europa Press es una agencia reconocida y los titulares (E5) son noticiosos y verosímiles, la ausencia de prueba externa impide el visto bueno automático. Pesa más la falta de corroboración independiente que la solidez del contenido autodeclarado. Veredicto: revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La FELGTBI+ resume 2026 entre avances históricos y leyes encalladas y pide a las nuevas Cortes un Pacto contra el odio | El menos 11 muertos en un bombardeo saudí sobre un mercado en Taiz, según los hutíes"
+      "text": "El Constitucional francés valida las principales medidas de los Presupuestos de 2027 | Condenan al expresidente de Panamá Ricardo Martinelli a diez años de prisión por el caso Odebrecht"
     }
   ],
   "failures": []

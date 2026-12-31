@@ -1,0 +1,16 @@
+domain: bioengineer.org
+name: 'Bioengineer.org'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificables; sin página legal.'
+  - 'Ninguna prueba externa (Wikipedia, verificadores) corrobora la fiabilidad del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/bioengineer.org' }
+  - { label: 'Página principal', url: 'https://bioengineer.org/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22bioengineer.org%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

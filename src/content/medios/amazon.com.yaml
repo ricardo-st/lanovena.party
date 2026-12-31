@@ -1,0 +1,19 @@
+domain: amazon.com
+name: 'Amazon.com'
+status: aprobado
+kind: empresa
+country: US
+language: en
+owner: 'Amazon.com, Inc.'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Empresa multinacional identificada con propietario y actividad claros; Wikidata confirma amazon.com como web oficial.'
+  - 'Publica notas sobre sus propios productos y servicios, funcionando como fuente primaria corporativa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/amazon.com' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Amazon' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q124609769' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22amazon.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

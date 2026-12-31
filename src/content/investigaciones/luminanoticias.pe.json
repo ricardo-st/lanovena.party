@@ -1,0 +1,39 @@
+{
+  "domain": "luminanoticias.pe",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "No hay prueba externa (Wikipedia, Wikidata ni verificadores) que confirme la identidad ni la fiabilidad del medio. La página de 'quiénes somos' (E2) no identifica propietario ni equipo editorial concreto; muestra texto de plantilla sin completar ('Company: Quiénes somos', 'See pricing', 'ADADA'). Sin RDAP disponible, tampoco se puede verificar antigüedad del dominio. La ausencia de resultados en verificadores (E3) no es indicativa de fiabilidad. Los criterios exigen al menos una prueba externa para aprobar, y aquí no la hay.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://luminanoticias.pe/",
+      "own": true,
+      "text": "título: Lúmina Noticias | Medio periodístico de la región Áncash; og:site_name: Lúmina Noticias; descripción: Periodismo regional independiente, riguroso y comprometido con la verdad y el desarrollo de la región Áncash y la macrorregión norte."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://luminanoticias.pe/",
+      "own": true,
+      "text": "Registrarse Política Sociedad Economía Medio Ambiente Judiciales Macrorregión Nacional Turismo Registrarse ¡Bienvenido! Ingrese a su cuenta tu nombre de usuario tu contraseña ¿Olvidaste tu contraseña? Recuperación de contraseña Recupera tu contraseña tu correo electrónico Buscar 0 News Política Sociedad Economía Medio Ambiente Judiciales Macrorregión Nacional Turismo Company: Quiénes somos Nuestro equipo Trabaja con nosostros Contacto See pricing Instagram Linkedin X ADADA 0 miércoles, diciembre 30, 2026 0 Mi cuenta Entra en tu cuenta. Iniciar sesión Registrar Subscribe Join our community of SUBSCRIBERS and be part of the conversation. To subscribe, simply enter your email address on our website or click the subscribe button below. Don't worry, we respect your privacy and won't spam your i…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22luminanoticias.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Áncash: Fiscalía Anticorrupción ejecuta allanamiento en Mancos por presuntos servicios fantasma y uso de combustible"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -7,12 +7,12 @@ language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Equipo editorial con nombres identificables según el propio medio, pero sin confirmación externa.'
-  - 'Sin presencia en Wikipedia, Wikidata ni verificadores independientes.'
+  - 'Medio digital con equipo editorial identificado por sus propios medios, pero sin prueba externa.'
+  - 'Sin resultados en verificadores ni referencias externas independientes.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/aqui.madrid' }
   - { label: 'Página principal', url: 'https://aqui.madrid/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://aqui.madrid/quienes-somos/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aqui.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-28
+vettedAt: 2026-12-31
 vettedBy: modelo

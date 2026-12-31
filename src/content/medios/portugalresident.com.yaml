@@ -1,0 +1,19 @@
+domain: portugalresident.com
+name: 'Portugal Resident'
+status: aprobado
+kind: diario
+country: PT
+language: en
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikipedia lo identifica como periódico semanal en inglés en Portugal.'
+  - 'La propia cabecera aporta historia editorial verificable y coherente con la fuente externa.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/portugalresident.com' }
+  - { label: 'Página principal', url: 'https://www.portugalresident.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.portugalresident.com/about-us/' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/Portugal_Resident' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22portugalresident.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

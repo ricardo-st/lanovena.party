@@ -1,0 +1,39 @@
+{
+  "domain": "tucumandespierta.com",
+  "status": "vetado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "No existe ninguna prueba externa (Wikipedia, Wikidata, verificadores) que permita identificar este medio. La propia web (E2) se describe como 'portal de noticias' genérico sin especificar propietario ni equipo editorial. No hay página legal ni aviso legal accesible (según las pruebas recolectadas). El titular analizado (E4) sobre el caso $LIBRA y la fiscalía sugiere una línea editorial política sin contexto verificable. Los verificadores no tienen resultados al respecto (E3), lo cual no aporta fiabilidad. Sin propietario, sin redacción identificada y sin validación externa, el medio entra en la categoría de blog o sitio sin criterio editorial demostrable, por lo que se veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/tucumandespierta.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-03-20."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://tucumandespierta.com/",
+      "own": true,
+      "text": "título: Tucumán Despierta | Portal de noticias de Tucumán. Diario digital de noticias para mantenerte informado con la cobertura de noticias locales, nacionales e internacionales. Desde política y economía hasta tecnología, deportes, y espectáculos, te ofrecemos la información más relevante y actualizada.; og:site_name: Tucumán Despierta; descripción: Portal de noticias de Tucumán. Diario digital de noticias para mantenerte informado con la cobertura de noticias locales, nacionales e internacionales. Desde política y economía hasta tecnología, deportes, y espectáculos, te ofrecemos la información más relevante y actualizada."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tucumandespierta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso $LIBRA: nuevo revés judicial para la fiscalía que busca reabrir la investigación contra Javier Milei"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

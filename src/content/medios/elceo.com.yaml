@@ -1,0 +1,17 @@
+domain: elceo.com
+name: 'EL CEO'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'No se identifica propietario ni redacción; solo autodescripción del medio.'
+  - 'Sin resultados en verificadores externos; falta confirmación independiente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/elceo.com' }
+  - { label: 'Página principal', url: 'https://elceo.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elceo.com/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elceo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

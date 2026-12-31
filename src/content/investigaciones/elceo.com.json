@@ -1,0 +1,44 @@
+{
+  "domain": "elceo.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad razonable (E1), pero esa sola circunstancia no prueba nada. El propio medio se presenta como revista de negocios con secciones variadas (E2, E3), aunque no identifica propietario ni equipo editorial concreto. No hay resultados en verificadores (E4), lo cual tampoco avala su fiabilidad. Tampoco consta descripción externa en Wikipedia o Wikidata que confirme su condición de medio establecido. Sin pruebas externas y sin propietario identificado, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elceo.com",
+      "own": false,
+      "text": "Dominio registrado el 2002-05-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elceo.com/",
+      "own": true,
+      "text": "título: Inicio | EL CEO; og:site_name: EL CEO; descripción: Noticias de negocios, mercados, economía, tecnología y política, la información oportuna para líderes y tomadores de decisiones."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elceo.com/quienes-somos/",
+      "own": true,
+      "text": "© Copyright 2026, Derechos Reservados | EL CEO Facebook X LinkedIn YouTube Instagram Spotify TikTok Back to top button Close Buscar: Negocios Mercados Economía Investigaciones Especiales Revista Opinión Liderazgo Actualidad Tecnología Política Internacional Tu cartera Quiénes Somos Media Kit Foro Mujeres EL CEO 2026 Facebook X LinkedIn YouTube Instagram Spotify TikTok Facebook X LinkedIn YouTube Instagram Spotify TikTok Contacto Newsletter Negocios Mercados Economía Investigaciones Especiales Revista Opinión Liderazgo Actualidad Tecnología Política Internacional Tu cartera Quiénes Somos Media Kit Foro Mujeres EL CEO 2026 EL CEO Close Buscar Close Buscar"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elceo.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Cemex participará en proyecto eólico de 16.6 mde en España con concreto para una plataforma flotante"
+    }
+  ],
+  "failures": []
+}

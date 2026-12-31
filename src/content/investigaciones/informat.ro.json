@@ -1,9 +1,9 @@
 {
   "domain": "informat.ro",
   "status": "revisar",
-  "vettedAt": "2026-12-23",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "La propia descripción del medio (E1) indica que ofrece un 'resumen de noticias de diversas publicaciones', lo que confirma su naturaleza de agregador. La página 'Sobre nosotros' (E2) describe un proyecto mediático sin identificar propietario ni empresa editora concreta, y menciona un equipo con experiencia pero sin nombres verificables. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que respalden la fiabilidad del medio; los verificadores no arrojan resultados (E3), lo cual no es positivo por sí mismo. Sin RDAP y sin identificación de propietario, no se puede aprobar. Al ser esencialmente un agregador de contenido ajeno sin criterio editorial propio claro ni propietario identificable, se deriva a revisar.",
+  "reasoning": "E1 y E2 describen un agregador de noticias: la propia página define su producto como una plataforma que permite ver resúmenes de noticias de diversas publicaciones y comparar puntos de vista. No se identifica propietario ni empresa editora en ninguna prueba externa (E3 no arroja resultados). Sin verificadores que lo avalen ni que lo señalen, pero tampoco hay Wikipedia, Wikidata ni otra fuente externa que confirme su identidad editorial. La descripción de sí mismo como 'proyecto de medios vanguardista' con equipo experimentado (E2) es autopromocional sin corroboración. Al ser un agregador sin propietario identificado y sin prueba externa, corresponde 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El PNL critica el presupuesto de 2027, pero no apoyará la moción de censura | AUR, sin las firmas necesarias para la moción de censura / El partido quiere impugnar ante el Tribunal Constitucional el presupuesto de 2027"
+      "text": "Nicușor Dan presenta el balance de la política exterior de 2026 y las prioridades para el próximo año"
     }
   ],
   "failures": [

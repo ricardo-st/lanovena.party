@@ -1,0 +1,39 @@
+{
+  "domain": "gamegpu.com",
+  "status": "revisar",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "GameGPU es un sitio de hardware y videojuegos en ruso, registrado desde 2015 (E1). La página principal muestra contenido editorial sobre benchmarks y noticias de gaming (E2), y los resultados de Google News muestran titulares propios (E3). Sin embargo, no se ha encontrado ninguna prueba externa como Wikipedia o Wikidata que confirme su condición de medio establecido. No hay página legal accesible (señalada en las pruebas), lo que impide identificar propietario ni redacción. Los titulares de E3 incluyen referencias a rumores y contenidos que podrían ser de baja fiabilidad. La falta de verificación externa y de información sobre propiedad impide aprobarlo con confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/gamegpu.com",
+      "own": false,
+      "text": "Dominio registrado el 2015-11-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://gamegpu.com/",
+      "own": true,
+      "text": "título: Тесты видеокарт, тесты игр, обзоры видеокарт, обзоры игр, железные новости, игровые новости; og:site_name: GameGPU; descripción: Новости игр и ПК-железа, независимые бенчмарки видеокарт и процессоров, тесты игр, технологии RTX, DLSS и FSR, а также сравнения графики на GameGPU."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22gamegpu.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Gamers Nexus revela información falsa Ryzen 7 9800X3D: el interior está vacío - GameGPU (GameGPU) | Han surgido rumores en internet sobre el desarrollo del Prototipo 3. - GameGPU (GameGPU) | Borderlands 4: Lista completa de logros y trofeos - GameGPU (GameGPU) | Se anuncia Moto Rush Reborn: un juego de acción en moto ambientado en el neón de Neo-Tokio - GameGPU (GameGPU) | F1 2016: nuevo tráiler que muestra varias innovaciones del juego - GameGPU (GameGPU)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Old GeForce RTX 3060 12GB delivers 30.7 tokens per second in DeepSeek-V4.1-Flash with Strata 0.2.39"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

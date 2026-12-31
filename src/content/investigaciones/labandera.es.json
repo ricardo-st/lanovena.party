@@ -1,9 +1,9 @@
 {
   "domain": "labandera.es",
-  "status": "revisar",
-  "vettedAt": "2026-12-12",
+  "status": "vetado",
+  "vettedAt": "2026-12-31",
   "vettedBy": "modelo",
-  "reasoning": "El medio se autodenomina «diario digital nacional» (E1), pero el aviso legal/quiénes somos no aporta información identificable sobre propietario ni redacción; solo contiene código JavaScript de widgets financieros (E2). Los titulares analizados (E4) muestran un sesgo claramente derechista y con terminología cargada («proetarras»). Maldita.es aparece vinculado a una verificación sobre contenido relacionado con este ecosistema informativo (E3), aunque no está claro si es contra este medio directamente. Sin prueba externa que confirme la identidad del medio (ni Wikipedia, ni Wikidata, ni verificadores concluyentes), y sin propietario identificado, las dudas son suficientes para no aprobar.",
+  "reasoning": "No hay prueba externa que identifique el medio: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan como fuente legítima. El aviso legal (E2) no muestra propietario ni redacción identificable; solo contiene código JavaScript de widgets financieros, lo cual es un claro indicio de plantilla genérica o granja de contenido. La única mención en Google News (E3) es una verificación de Maldita.es sobre un bulo relacionado con el medio, lo que sugiere que publica contenidos falsos. Sin RDAP y sin información editorial verificable, las dudas son mayúsculas.",
   "evidence": [
     {
       "id": "E1",
@@ -15,7 +15,7 @@
     {
       "id": "E2",
       "label": "Aviso legal / quiénes somos",
-      "url": "https://labandera.es/mc-reclama-el-hospital-naval-para-cartagena-en-2027-y-exige-cerrar-el-centro-de-acogida-de-ilegales-para-abrir-una-residencia-de-mayores/",
+      "url": "https://labandera.es/un-juez-deja-en-libertad-al-inmigrante-ilegal-marroqui-que-incendio-22-vehiculos-en-lorca/",
       "own": true,
       "text": "Ir al contenido ' ); } function buildGenericItem( key, entry ) { var positive = Number( entry.percent_change ) \u003e= 0; var chart = ( entry.sparkline \u0026\u0026 entry.sparkline.length \u003e 1 ) ? sparklineHtml( entry.sparkline, positive ) : rangeBarHtml( entry.low, entry.high, entry.price ); return ( ' ' + ' ' + escapeHtml( entry.name || key ) + ' ' + ' ' + formatNumber( entry.price, 4 ) + ' ' + changeHtml( entry.percent_change, '' ) + chart + ' ' ); } function buildCryptoItem( key, entry ) { var positive = Number( entry.percent_change_24h ) \u003e= 0; return ( ' ' + ' ' + escapeHtml( entry.name || key ) + ' ' + ' ' + escapeHtml( entry.symbol || '' ) + ' ' + ' ' + formatNumber( entry.price, 2 ) + ' €' + ' ' + changeHtml( entry.percent_change_24h, '24h' ) + sparklineHtml( entry.sparkline, positive ) + ' ' + 'C…"
     },
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El Gobierno de Sánchez aprueba destinar más de 18,2 millones de euros para inmigrantes en Canarias y menas en Madrid | Grupos proetarras convocan una marcha a la cárcel de Estremera en Madrid el 26 de diciembre"
+      "text": "Almeida destina 375.000 euros a proyectos LGTBI en Madrid: COGAM recibirá 35.000 euros"
     }
   ],
   "failures": [

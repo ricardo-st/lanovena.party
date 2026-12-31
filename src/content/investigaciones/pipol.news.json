@@ -1,0 +1,46 @@
+{
+  "domain": "pipol.news",
+  "status": "aprobado",
+  "vettedAt": "2026-12-31",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Pipol News como un medio digital y revista de periodismo explicativo de Argentina, clasificado como periódico en línea, con la web oficial en este dominio. La regla establece que si Wikidata o Wikipedia describen el medio como periódico, diario, agencia, revista etc., con la web oficial en este dominio y los verificadores no lo señalan, es aprobado aunque no conste el propietario. Los verificadores (E4) no muestran resultados negativos. Sin embargo, E5 muestra un titular sobre física cuántica que no encaja con la descripción de E2 (misterios, viajes, astrología), lo que genera cierta duda sobre la coherencia editorial. Aun así, la prueba externa de Wikidata es clara y verificable, y no hay señales de vetado. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/pipol.news",
+      "own": false,
+      "text": "Dominio registrado el 2017-12-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.pipol.news/",
+      "own": true,
+      "text": "título: Historias, Enigmas y Guías para Mentes Curiosas — Pipol.News; og:site_name: Pipol.News; descripción: Exploramos el lado fascinante del mundo: investigaciones de misterios, guías de viajes indispensables, astrología y simbolismos."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q142103122",
+      "own": false,
+      "text": "Pipol News: medio digital y revista de periodismo explicativo de Argentina. Es: periódico en línea. País: Argentina. Web oficial: https://www.pipol.news/ (el dominio pipol.news)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22pipol.news%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "One Year After Willow: How Google's Quantum Chip Reshaped the Error Race"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

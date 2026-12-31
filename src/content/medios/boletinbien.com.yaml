@@ -5,14 +5,14 @@ kind: digital
 country: ES
 language: es
 orientation: n/a
-admiralty: F
+admiralty: D
 reasons:
-  - 'Dominio recién registrado (abril 2026) sin propietario ni redacción identificados externamente.'
-  - 'Perfil de agregador/SEO de boletines oficiales, sin criterio editorial visible.'
+  - 'Dominio registrado recientemente (abril 2026), sin trayectoria comprobable.'
+  - 'Sin prueba externa de identidad editorial; los verificadores no tienen registros.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/boletinbien.com' }
   - { label: 'Página principal', url: 'https://boletinbien.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://boletinbien.com/aviso-legal' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22boletinbien.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-28
+vettedAt: 2026-12-31
 vettedBy: modelo

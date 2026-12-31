@@ -1,0 +1,17 @@
+domain: tucumandespierta.com
+name: 'Tucumán Despierta'
+status: vetado
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) ni propietario ni redacción identificados.'
+  - 'El propio medio no facilita página legal ni datos de su estructura editorial.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tucumandespierta.com' }
+  - { label: 'Página principal', url: 'https://tucumandespierta.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tucumandespierta.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2026-12-31
+vettedBy: modelo

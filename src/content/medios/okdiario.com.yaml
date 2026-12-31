@@ -5,14 +5,14 @@ kind: digital
 country: ES
 language: es
 orientation: der
-admiralty: D
+admiralty: C
 reasons:
   - 'Wikidata lo identifica como periódico digital español con web oficial en okdiario.com.'
-  - 'StopFake señala a OkDiario como fuente de noticias falsas sobre Cataluña, lo que compromete su fiabilidad.'
+  - 'StopFake señala a OkDiario como origen de una noticia falsa sobre Azov y Cataluña; hay indicios externos de desinformación.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/okdiario.com' }
   - { label: 'Página principal', url: 'https://okdiario.com/' }
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q30901816' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22okdiario.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-28
+vettedAt: 2026-12-31
 vettedBy: modelo
