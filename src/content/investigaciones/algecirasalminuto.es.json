@@ -1,0 +1,26 @@
+{
+  "domain": "algecirasalminuto.es",
+  "status": "vetado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El medio no tiene página accesible (la home devolvió timeout) ni datos RDAP, lo que impide verificar su existencia real. E2 muestra un único titular local sin contexto editorial verificable. No hay resultados en verificadores (E1), pero la ausencia de página funcional y la falta de cualquier prueba externa (Wikipedia, Wikidata) impiden aprobarlo. Todo apunta a un blog o sitio de nicho sin criterio editorial identificable.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22algecirasalminuto.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Nochevieja solidaria en Algeciras con apoyo de Alejandro Sanz"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://algecirasalminuto.es/\": context deadline exceeded"
+  ]
+}

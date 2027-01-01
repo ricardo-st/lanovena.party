@@ -1,0 +1,39 @@
+{
+  "domain": "contextotucuman.com",
+  "status": "vetado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio está registrado desde 2013 (E1), pero no hay página legal accesible, por lo que no se puede identificar propietario ni redacción. No existe entrada en Wikipedia ni Wikidata que describa este medio como periódico, diario o agencia (E3 solo cubre verificadores). El contenido analizado (E4) presenta afirmaciones sobre encuestas electorales con formulación ambigua que sugiere contenido de baja calidad editorial. Sin prueba externa que valide la identidad ni fiabilidad del medio, y sin posibilidad de verificar quién lo opera, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/contextotucuman.com",
+      "own": false,
+      "text": "Dominio registrado el 2013-02-27."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.contextotucuman.com/",
+      "own": true,
+      "text": "título: ÚLTIMAS NOTICIAS | Contexto Tucumán; descripción: Las noticias de Tucumán. Información las 24 horas. Último minuto en Argentina."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22contextotucuman.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Una nueva encuesta enfrentó a Milei en un balotaje contra Kicillof y Massa: diferencias de 5 y 8 puntos"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

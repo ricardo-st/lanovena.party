@@ -1,0 +1,39 @@
+{
+  "domain": "todoalicante.es",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica al propietario como Corporación de Medios de Alicante, SL, con CIF y datos registrales completos. Sin embargo, no se dispone de pruebas externas (Wikipedia, Wikidata ni verificadores) que corroboren la identidad del medio. La ausencia de resultados en verificadores (E3) no es concluyente. Al faltar prueba externa que respalde los datos declarados por el propio medio, no puedo aprobarlo según las reglas establecidas.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.todoalicante.es/",
+      "own": true,
+      "text": "título: Todo Alicante: Diario digital con todas las noticias de Alicante; og:site_name: TodoAlicante; descripción: Periódico digital de Alicante con toda la actualidad e información de Alicante y su provincia. Noticias de última hora, ocio, sucesos, cultura, deportes..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.todoalicante.es/aviso-legal.html",
+      "own": true,
+      "text": "Borrar Buscar Cancelar Es noticia Tiempo con lluvias y nieve Mejor roscón de Reyes Parque de ocio gratuito Ciudad del Baloncesto 'Call center' sexual Portada Alicante Ciudad Alicante Provincia Elche Comunitat Gastronomía Elche CF Hércules CF Deportes Sucesos Economía Política Mundo Sociedad Educación Sanidad Hogueras de San Juan Culturas Pantallas Tecnología Ciencia English Planes Gente y Estilo Gastronomia Loterias Fotos Videos Premios Alicantinos Podcast Historias visuales Newsletters Servicios Hogueras de San Juan Newsletters Descárgate la App De tiendas El tiempo Podcast Copiloto RSS Hemeroteca Síguenos Facebook X LinkedIn Instagram Iniciar sesión Aviso legal Portada Aviso legal La presente página web, con dirección URL www.todoalicante.es (“Sitio Web”), es operada por la sociedad Corp…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22todoalicante.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El PPCV acusa a Sánchez de acelerar en funciones el Plan Hidrológico del Segura «para imponer su política de recortes hasta 2033»"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

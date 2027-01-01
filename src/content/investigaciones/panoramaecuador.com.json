@@ -1,0 +1,44 @@
+{
+  "domain": "panoramaecuador.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró en marzo de 2023 (E1), lo cual es bastante reciente. El propio medio se describe como 'medio digital independiente' (E3), pero no se identifica propietario ni equipo redactor concreto. No hay verificación externa: Wikipedia, Wikidata ni verificadores independientes lo respaldan (E4). La estructura del sitio con secciones como 'Publirreportaje', 'Servicios' (Pico y Placa, precio de gasolina) y múltiples temas generales recuerda a medios de contenido SEO/agregador. Sin pruebas externas que confirmen su fiabilidad ni identidad editorial, y con dudas razonables sobre su calidad periodística, la decisión es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/panoramaecuador.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-03-06."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://panoramaecuador.com/",
+      "own": true,
+      "text": "título: Noticias de Ecuador | Panorama, Última Hora y Actualidad; og:site_name: Panorama Ecuador Noticias; descripción: Las últimas noticias de Ecuador y el mundo. Mantente informado con Panorama sobre política, economía, seguridad y deportes al minuto."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://panoramaecuador.com/quienes-somos",
+      "own": true,
+      "text": "Ir al contenido X-twitter Instagram Tiktok Telegram-plane Política Economía Seguridad Deportes Ecuador Nacional Quito Guayaquil Santo Domingo Loja Servicios Precio de la Gasolina Pico y Placa Quito Cortes de Luz Feriados 2027 Resultados Loteria Más Automotriz Entretenimiento Internacional Tecnología Salud Social Investigación Publirreportaje Opinión Síguenos en redes sociales Únete a nuestro canal en WhatsApp Servicios Ecuador: Pico y Placa y Cortes Secciones Política Economía Seguridad Deportes Ecuador Nacional Quito Guayaquil Santo Domingo Loja Servicios Precio de la Gasolina Pico y Placa Quito Cortes de Luz Feriados 2027 Resultados Loteria Más Automotriz Entretenimiento Internacional Tecnología Salud Social Investigación Publirreportaje Opinión Buscar Anúnciate / BP 🔥 Tendencias Ecuador…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22panoramaecuador.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Veto UE al gas ruso: España y Naturgy en la mira con 10.950M"
+    }
+  ],
+  "failures": []
+}

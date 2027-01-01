@@ -1,0 +1,19 @@
+domain: emisorasmusicales.net
+name: 'Emisoras Musicales'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Air Waves ADS SL'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Agregador de emisoras de radio; propietario identificado solo por el propio medio.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/emisorasmusicales.net' }
+  - { label: 'Página principal', url: 'https://emisorasmusicales.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://emisorasmusicales.net/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22emisorasmusicales.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

@@ -1,0 +1,22 @@
+domain: ibtimes.com
+name: 'International Business Times'
+status: aprobado
+kind: digital
+country: US
+language: en
+owner: 'IBT Media'
+orientation: cen
+admiralty: B
+reasons:
+  - 'Wikipedia y Wikidata identifican a IBTimes como periódico en línea estadounidense con propietario IBT Media.'
+  - 'Wikidata confirma la web oficial en ibtimes.com y propiedad de IBT Media.'
+  - 'Sin hallazgos negativos en verificadores de hechos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ibtimes.com' }
+  - { label: 'Página principal', url: 'https://www.ibtimes.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ibtimes.com/about-us' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/International_Business_Times' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q6510653' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ibtimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

@@ -1,0 +1,16 @@
+domain: lavozdechihuahua.com.mx
+name: 'La Voz de Chihuahua'
+status: revisar
+kind: digital
+country: MX
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin propietario identificado ni prueba externa que respalde la fuente.'
+  - 'Sin resultados en verificadores, lo que no aporta confianza adicional.'
+evidence:
+  - { label: 'Página principal', url: 'https://lavozdechihuahua.com.mx/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lavozdechihuahua.com.mx%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

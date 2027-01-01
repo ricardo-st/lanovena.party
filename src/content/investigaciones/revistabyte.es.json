@@ -1,0 +1,39 @@
+{
+  "domain": "revistabyte.es",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "La prueba E2 (aviso legal del propio medio) identifica a Informáticas MKM, S.L. como empresa fundadora en 2000 y describe la revista con secciones editoriales definidas (portada, comparativas, tendencias, opinión). E1 confirma que es una publicación especializada en tecnología e informática. Sin embargo, no hay ninguna prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni trayectoria del medio; E3 muestra ausencia de resultados en verificadores, lo cual no prueba fiabilidad por sí solo. Al faltar prueba externa, no puedo aprobarlo según las reglas. Se trata de una revista digital B2B española con propietario identificado pero sin verificación independiente suficiente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://revistabyte.es/",
+      "own": true,
+      "text": "título: Noticias de tecnología, informática y Ciberseguridad | Byte TI; og:site_name: Revista Byte TI; descripción: Revista Byte TI - Noticias de Informática | Noticias de Tecnología | Noticias Ciberseguridad para el CIO, Director de Sistemas y Ciberseguridad"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://revistabyte.es/aviso-legal/",
+      "own": true,
+      "text": "(KIOSKO) -\u003e Descárgate la revista online de Byte TI y accede a todo el contenido Únete a la C omunidad de Directivos de Tecnología, Ciberseguridad e Innovación Byte TI Encontrarás un espacio diseñado para líderes como tú . Únete a la Comunidad Byte TI Ir al contenido Calendario de eventos Kiosko Whitepapers Darse de alta Publicidad Iniciar sesión CIO/CISO en 20 líneas Mujeres TIC Ciberseguridad A fondo Comparativa Tendencias Suscribirse Suscribirse Buscar... Suscribirse Suscribirse Eventos, comunidad y publicidad Calendario de eventos Kiosko Whitepapers Darse de alta Publicidad Iniciar sesión Secciones Un CIO/CISO en 20 líneas Mujeres TIC Ciberseguridad Tema de Portada Comparativa Tendencias TIC Actualidad TI Recomendamos Contenido Destacado Opinión Números Anteriores / Kiosko Revista Byte…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22revistabyte.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ley Cuántica de la UE: de la excelencia investigadora al liderazgo industrial europeo"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

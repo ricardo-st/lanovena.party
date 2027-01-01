@@ -1,0 +1,15 @@
+domain: dealroom.co
+name: 'Dealroom.co'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Plataforma de datos sobre startups; no hay prueba externa (Wikipedia/Wikidata) que confirme identidad ni fiabilidad.'
+  - 'Sin resultados en verificadores ni referencias externas.'
+evidence:
+  - { label: 'Página principal', url: 'https://dealroom.co/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22dealroom.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

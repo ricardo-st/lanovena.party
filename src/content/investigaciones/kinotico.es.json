@@ -1,0 +1,39 @@
+{
+  "domain": "kinotico.es",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El aviso legal (E2) identifica propietario (Empresa Informativa del Sector Audiovisual en Español S.L.), CIF y domicilio social, lo cual es positivo. Sin embargo, no se dispone de prueba externa que confirme la fiabilidad del medio: no hay entrada en Wikipedia ni Wikidata (E3 solo muestra ausencia de resultados en verificadores). El medio se presenta como especialista en industria audiovisual con secciones de actualidad, opinión, vídeo y audio (E1), lo que sugiere una redacción identificable. La falta de verificaciones negativas no prueba fiabilidad. Sin prueba externa corroborante, no puedo aprobarlo; queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://kinotico.es/",
+      "own": true,
+      "text": "título: Kinótico - Cine, series e industria audiovisual | Kinótico; og:site_name: Kinótico; descripción: El medio de referencia en español sobre la industria audiovisual. Actualidad, entrevistas, críticas, podcast..."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://kinotico.es/aviso-legal",
+      "own": true,
+      "text": "Secciones Actualidad Vídeo Audio Opinión Industria Kinótico España Kinótico España España Inicia sesión Suscríbete Suscríbete Abrir menu Terminos, condiciones y aviso legal Términos y condiciones generales de adquisición de artículos, suscripción y otros productos 1.- Condiciones Generales de la contratación e información previa 1.1.- Las presentes condiciones generales de la contratación regularán las relaciones surgidas entre Kinótico, Empresa Informativa del Sector Audiovisual en Español S.L. (en adelante Kinótico S.L.), provista de C.I.F. B72742885, con domicilio social en C/ Santiago Prieto 3, 3B, 28019 de Madrid, y correo electrónico contacto@kinotico.es y los terceros (en adelante el Cliente) que contraten la prestación de servicios o productos ofertados. 1.2.- El redactado de las p…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22kinotico.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Danny Boyle: \"Estoy seguro de que Trump estaría encantado de sustituir a los periodistas por agentes de IA que controlar\""
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "domain": "elespectador.com",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que El Espectador es un periódico colombiano fundado en 1887, con propietario Julio Mario Santo Domingo y web oficial en este dominio. Wikipedia (E4) lo describe como diario colombiano. Los verificadores no señalan nada negativo (E6). El medio se presenta como multiplataforma con presencia impresa y digital (E3). Se trata de uno de los periódicos más antiguos e importantes de Colombia, sin alertas de desinformación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elespectador.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-02-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.elespectador.com/",
+      "own": true,
+      "text": "título: Noticias de hoy en Colombia y el mundo. Última hora | Noticias | EL ESPECTADOR; og:site_name: EL ESPECTADOR; descripción: Últimas noticias de Colombia y el mundo hoy. Información y noticias de última hora de Colombia, Deportes, Bogotá, Mundo, Política y más en El Espectador."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://pauteconnosotros.elespectador.com/?utm_source=interno\u0026utm_medium=boton\u0026utm_campaign=menu_hamburguesa\u0026utm_content=boton_menu_hamburguesa",
+      "own": true,
+      "text": "Paute con nosotros Somos multiplataforma (Impreso + Digital). Uno de los medios más consultados para informarse en Colombia y de los preferidos por los líderes de opinión. Desde 1887 estamos comprometidos con el mejor periodismo al servicio de Colombia Mediakit Digital Descargar Ver más Mediakit Impreso +1.4m Lectores día de ayer +1.5m Lectores última semana +1.9m Lectores últimos 30 días Fuente: TGI Consumer Analysis – Colombia, El Espectador Impreso, últimos 30 días, últimos 7 días y recientemente. Descargar Ver más Audiencia Social El Espectador inspira a las nuevas audiencias a través de formatos innovadores para Facebook, TikTok, Instagram, X y Youtube, permitiendo alcanzar nuevos lectores de una forma única. +5.5M Seguidores +1.1M Seguidores +6.9M Seguidores +2.2M Seguidores +1.3M Se…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Espectador",
+      "own": false,
+      "text": "El Espectador. página de desambiguación de Wikimedia. El espectador puede referirse a:El Espectador (1887), diario colombiano. El Espectador (1922), cadena de radio uruguaya. El Espectador (1821-1823), periódico español. El Espectador (1841-1848), periódico español. El Espetador (2008), álbum de Julio de la Rosa. El Espectador, compendio de artículos del filósofo español José Ortega y Gasset."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1324151",
+      "own": false,
+      "text": "El Espectador: editorial periodística colombiana. Es: periódico. Propietario: Julio Mario Santo Domingo. País: Colombia. Desde: 1887. Web oficial: http://elespectador.com/ (el dominio elespectador.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elespectador.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso Ungrd: fijan fecha para la audiencia preparatoria del juicio contra Sandra Ortiz"
+    }
+  ],
+  "failures": []
+}

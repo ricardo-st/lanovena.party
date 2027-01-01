@@ -1,0 +1,18 @@
+domain: kinotico.es
+name: 'Kinótico'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Empresa Informativa del Sector Audiovisual en Español S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario y CIF identificados en aviso legal propio.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que corrobore fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://kinotico.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://kinotico.es/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22kinotico.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

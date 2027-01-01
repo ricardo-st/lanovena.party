@@ -1,0 +1,32 @@
+{
+  "domain": "juridicas.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1), lo que descarta registros recientes como granjas de contenido. Los resultados de Google News (E2) muestran titulares coherentes con un medio especializado en información jurídica, y los términos 'bulo' aparecen en titulares del propio medio refiriéndose a noticias que verifica, no como señalamiento externo contra él. Sin embargo, no se ha podido acceder a la home page (E3), por lo que no puedo confirmar la identidad editorial ni la estructura del medio. Tampoco consta propietario ni redacción identificada mediante prueba externa. La falta de acceso impide verificar criterios editoriales, por lo que procede marcarlo para revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/juridicas.com",
+      "own": false,
+      "text": "Dominio registrado el 1998-07-29."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22juridicas.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El Supremo desbarata el bulo: cambiar de sexo no sirve para anular una condena por violencia machista - Noticias Jurídicas (Noticias Jurídicas) | Consecuencias jurídicas para quien crea o difunde bulos y vídeos falsos - Noticias Jurídicas (Noticias Jurídicas) | El juez del - Noticias Jurídicas (Noticias Jurídicas) | Legal Management Forum: los bufetes abrazan la inteligencia artificial y la llegada de los fondos - Noticias Jurídicas (Noticias Jurídicas) | La UE aprueba la ley rider europea para controlar plataformas digitales y sus algoritmos - Noticias Jurídicas (Noticias Jurídicas)"
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Ley 12/2026, de 28 de diciembre, de Presupuestos Generales de la Comunidad de Madrid para el año 2027"
+    }
+  ],
+  "failures": [
+    "home page: Get \"https://juridicas.com/\": context deadline exceeded"
+  ]
+}

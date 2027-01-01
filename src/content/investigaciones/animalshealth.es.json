@@ -1,0 +1,39 @@
+{
+  "domain": "animalshealth.es",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un diario digital de veterinaria y salud animal (E1, E2), con secciones editoriales definidas y contenido periodístico. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de medio. Los verificadores no arrojan resultados negativos (E3), pero la ausencia de resultados tampoco avala su fiabilidad. No consta propietario ni empresa editora identificable en las pruebas disponibles. Sin prueba externa confirmatoria, no puedo aprobarlo; sin señales de vetado, no lo veta.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.animalshealth.es/",
+      "own": true,
+      "text": "título: Periódico de veterinaria y salud animal | Animal’s Health; descripción: Diario digital de veterinaria y salud animal. Noticias de sanidad animal, actualidad clínica y novedades del sector para profesionales veterinarios."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.animalshealth.es/",
+      "own": true,
+      "text": "Es Noticia \u003e Las enfermedades animales en Europa en 2026 Balance de la PPA 2026 Ganaderos de Castilla y León respaldan a Consejería Inspecciones en clínicas veterinarias Novedades industria veterinaria 2026 Medicamentos veterinarios en 2026 Sector veterinario 2027 ¿Quién es quién? MENÚ SUSCRÍBETE NEWSLETTER ¿Quién es quién? SUSCRÍBETE EL DIARIO DE LA SALUD ANIMAL POLÍTICA PROFESIONALES MASCOTAS EMPRESAS GANADERÍA ANIMALADAS OPINIÓN ENTREVISTA ¿QUIÉN ES QUIÉN? ÚLTIMA HORA Navarra exime a las granjas de perdices y patos de vacunar contra Newcastle al no haber vacunas autorizadas para estas especies Las enfermedades animales en Europa en 2026: La fiebre aftosa pasa de 12 a 343 focos en la Unión Europea en un año REDACCIÓN | 13:39 In memoriam: los referentes de la veterinaria que nos han dejad…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22animalshealth.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Las enfermedades animales en Europa en 2026: La fiebre aftosa pasa de 12 a 343 focos en la Unión Europea en un año"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

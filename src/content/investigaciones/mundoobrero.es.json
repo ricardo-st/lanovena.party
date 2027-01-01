@@ -1,0 +1,33 @@
+{
+  "domain": "mundoobrero.es",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E1) confirma que Mundo Obrero es el órgano oficial de comunicación del PCE, una publicación periódica con propietario identificado y web oficial en este dominio. La home page devolvió HTTP 403, lo cual impide verificar directamente el contenido actual, pero la identificación externa es sólida. No hay señalamientos en verificadores (E2). Al tratarse de un medio vinculado a un partido político registrado, con propietario claro y trayectoria desde 1931 documentada en Wikidata, se aprueba, aunque su orientación editorial es explícitamente de izquierda.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3310959",
+      "own": false,
+      "text": "Mundo Obrero: órgano oficial de comunicación del Partido Comunista de España (PCE). Es: publicación periódica. Propietario: Partido Comunista de España. Desde: 1931. Web oficial: http://www.mundoobrero.es/ (el dominio mundoobrero.es)."
+    },
+    {
+      "id": "E2",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22mundoobrero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E3",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid sale a la calle para defender el derecho internacional, la paz y la soberanía de Cuba"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: HTTP 403"
+  ]
+}

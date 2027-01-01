@@ -1,0 +1,51 @@
+{
+  "domain": "eldia.com",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) confirma que El Día es un periódico argentino fundado en 1884, con web oficial en el dominio eldia.com. La página principal (E2) y el aviso legal (E3) son coherentes con un diario local de La Plata con contenido editorial propio. Los resultados de verificadores (E5) no señalan al medio por desinformación; las apariciones mencionadas corresponden a otros medios homónimos (Bolivia, República Dominicana). No consta propietario explícito en las pruebas, pero Wikidata lo describe como periódico con identidad estable desde 1884, lo que basta para aprobar según los criterios.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/eldia.com",
+      "own": false,
+      "text": "Dominio registrado el 1996-10-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.eldia.com/",
+      "own": true,
+      "text": "título: Diario El Día de La Plata - Noticias de la ciudad y la provincia de Buenos Aires; og:site_name: El Día de La Plata; descripción: EL DIA, diario de La Plata, Provincia de Buenos Aires, Argentina. Información actualizada de La Plata, de la Argentina y el mundo."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.eldia.com/politica-y-economia/loteos-ilegales-en-la-plata-citan-a-indagatoria-a-julio-garro-y-a-otros-dos-ex-funcionarios-politica-y-economia_1798666217",
+      "own": true,
+      "text": "CERRAR Cerrar Educación Clasificados Fúnebres Mercados Online {{dayName}} {{day}} de {{monthName}} Suscribite Iniciar sesión Ingresar Cerrar sesión Mascotas TEMAS DE HOY: Mascotas Último momento PUBLICIDAD Por Redacción Agregar EL DÍA en Google Agregar en Google El exintendente de La Plata, Julio César Garro, la exsecretaria de Planeamiento Urbano María José Botta y el exsubsecretario de esa área Leandro David Ronga fueron citados a prestar declaración indagatoria en el marco de la causa que investiga presuntas irregularidades en la aprobación de desarrollos inmobiliarios durante la anterior gestión municipal. La convocatoria fue dispuesta para el mes de febrero por el titular de la UFI Nº 5 de La Plata, Juan Ignacio Mennucci, quien les imputa a los exfuncionarios el presunto delito de neg…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3393926",
+      "own": false,
+      "text": "El Día: periódico argentino. Es: periódico. País: Argentina. Desde: 1884. Web oficial: https://www.eldia.com/ (el dominio eldia.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22eldia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Bolívar y Always Ready definen el título por señal abierta y gratuita - EL DÍA - Noticias de Bolivia para el mundo (EL DÍA - Noticias de Bolivia para el mundo) | Policía identifica al hombre acribillado en Bulo Bulo y colecta al menos 19 casquillos - EL DÍA - Noticias de Bolivia para el mundo (EL DÍA - Noticias de Bolivia para el mundo) | Defensa de víctimas de la explosión en San Cristóbal tilda de “falso” el informe del Cuerpo de Bomberos - El Dia.com.do (El Dia.com.do) | Deepfakes y desinformación, la nueva amenaza de la IA a las elecciones - eldia.com.do (eldia.com.do) | La desinformación amenaza los avances logrados en vacunación - El Dia.com.do (El Dia.com.do)"
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Condenan a 25 años al profesor acusado de abusos en La Plata"
+    }
+  ],
+  "failures": []
+}

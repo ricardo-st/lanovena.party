@@ -1,0 +1,17 @@
+domain: aliteq.com
+name: 'Aliteq'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sitio temático de nicho sobre herramientas de IA con fuerte componente SEO, sin propietario identificado.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/aliteq.com' }
+  - { label: 'Página principal', url: 'https://aliteq.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://aliteq.com/about' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22aliteq.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

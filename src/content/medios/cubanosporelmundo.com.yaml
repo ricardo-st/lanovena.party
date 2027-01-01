@@ -1,0 +1,14 @@
+domain: cubanosporelmundo.com
+name: 'Cubanos por el Mundo'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Única prueba externa es una fecha de registro RDAP; no identifica propietario ni redacción.'
+  - 'Titular propio sin verificación externa; no se pudo acceder a la home ni consultar verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cubanosporelmundo.com' }
+vettedAt: 2027-01-01
+vettedBy: modelo

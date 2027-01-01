@@ -1,0 +1,46 @@
+{
+  "domain": "aroundprague.cz",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe Around Prague como un sitio web de noticias checo en ruso, inglés y ucraniano, activo desde 2016, con la web oficial en este dominio. Sin embargo, Wikidata lo clasifica como \"sitio web de noticias\" sin especificar si es un periódico o diario formal, y no hay prueba externa adicional (Wikipedia article, verificadores). No se ha encontrado página legal (aviso legal), por lo que el propietario y la redacción siguen siendo desconocidos. Los verificadores no tienen resultados sobre el medio (E4), lo cual no aporta información positiva ni negativa. La ausencia de propietario identificado y de una clasificación más precisa en fuentes externas impide aprobarlo con confianza.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/aroundprague.cz",
+      "own": false,
+      "text": "Dominio registrado el 2014-03-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://aroundprague.cz/",
+      "own": true,
+      "text": "título: Новости Чехии и Праги сегодня на русском — Around Prague; og:site_name: Around Prague; descripción: Новости Чехии и Праги на русском языке: события дня, происшествия, экономика, жизнь иностранцев. Афиша, места и гиды по стране. Обновляется каждый день с 2016 года."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q141803313",
+      "own": false,
+      "text": "Around Prague: Czech news website in Russian, English and Ukrainian. Es: sitio web de noticias. País: República Checa. Desde: 2016. Web oficial: https://aroundprague.cz/ (el dominio aroundprague.cz)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22aroundprague.cz%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Misiles de Cuba: qué ha hallado realmente la inteligencia de EE. UU"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

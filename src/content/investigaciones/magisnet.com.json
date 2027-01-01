@@ -1,0 +1,44 @@
+{
+  "domain": "magisnet.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Magisnet se presenta como un periódico educativo español con una larga trayectoria desde 1866 (E2), y el dominio tiene más de dos décadas de antigüedad (E1). Sin embargo, no se ha encontrado ninguna entrada en Wikipedia o Wikidata que corrobore externamente su condición de medio (E4 solo refleja ausencia de resultados en verificadores de Google News, lo cual no aporta información positiva ni negativa). Tampoco consta el propietario ni la empresa editora en las pruebas disponibles. La estructura editorial es rica y especializada (E3), pero al no haber prueba externa que confirme su identidad periodística, no puedo aprobarlo según las reglas establecidas. Se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/magisnet.com",
+      "own": false,
+      "text": "Dominio registrado el 2000-02-25."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.magisnet.com/",
+      "own": true,
+      "text": "título: Magisnet - Periódico Magisterio, decano de la prensa educativa española. Desde 1866 informando sobre el sector de la educación.; og:site_name: Magisnet; descripción: Periódico Magisterio, decano de la prensa educativa española. Desde 1866 informando sobre el sector de la educación. Educación para profesores innovadores."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.magisnet.com/aviso-legal-y-condiciones-de-uso/",
+      "own": true,
+      "text": "--\u003e Ventajas de nuestra comunidad Entra en tu cuenta Opinión Tribunas Editoriales Blogs Recursos Experiencias educativas Recursos educativos Biblioteca Quiosco Agenda Podcasts Magisterio en tres minutos La charleta educativa Cómo está el patio ¡Hip, hip, Urra! Orientación para el Siglo XXI ¿Hablas conmigo… DECINE? Voces de la Educación Capacidades Defensa de 3 Ediciones Autonómicas Comunidad de Madrid Comunitat Valenciana Castilla y León Galicia Cantabria Canarias Región de Murcia Baleares Gabinete IA Archivo M Consultorio Urra Rumbo Educativo Recursos educativos Ciencias Sociales Filosofía Matemáticas Religión Ciencias Naturales Dibujo Lengua y Literatura Inglés Tecnología y Programación Buscador Buscar Búsqueda avanzada Acceso gratuito Entra o crea tu cuenta de lector. Es gratis. Entrar…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22magisnet.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Del acuerdo con los rectores a 75 días de huelga: el año de Zarzalejo en Educación"
+    }
+  ],
+  "failures": []
+}

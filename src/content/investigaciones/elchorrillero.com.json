@@ -1,9 +1,9 @@
 {
   "domain": "elchorrillero.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "status": "vetado",
+  "vettedAt": "2027-01-01",
   "vettedBy": "modelo",
-  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no hay información sobre propietario ni redacción. No existe entrada en Wikipedia, Wikidata ni verificadores externos (E2). Los titulares (E3) parecen ser de cobertura judicial local en Argentina, pero sin ninguna prueba externa que respalde la identidad ni fiabilidad del medio. Un dominio registrado desde 2016 (E1) no basta para aprobarlo. Sin verificación externa alguna y sin posibilidad de comprobar su estructura editorial, el veredicto es revisar.",
+  "reasoning": "No se pudo acceder a la home page (HTTP 403), por lo que no hay información sobre propietario ni redacción. No existe entrada en Wikipedia ni Wikidata que respalde su condición de medio. El titular citado en E3 sugiere contenido de farándula judicial argentino, coherente con un sitio de bajo rigor editorial. La ausencia de resultados en verificadores (E2) no aporta confianza. Sin pruebas externas que avalen su fiabilidad y sin posibilidad de verificar estructura editorial, el veredicto es vetado.",
   "evidence": [
     {
       "id": "E1",
@@ -23,7 +23,7 @@
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Prorrogaron las medidas de coerción contra una ex intendenta y el ex director de Vialidad investigados por presunta corrupción | Sobre el cierre del año se realizará la audiencia clave de la causa en la que están imputados los ex ministros Luciano Anastasi, Claudio Latini y “Pipi” Alí de fraude al Estado | Prorrogaron las medidas de coerción contra una ex intendenta y el ex director de Vialidad investigados por presunta corrupción | Sobre el cierre del año se realizará la audiencia clave de la causa en la que están imputados los ex ministros Luciano Anastasi, Claudio Latini y “Pipi” Alí de fraude al Estado"
+      "text": "Otra chicana en la causa de los ex ministros Anastasi, Latini y “Pipi” Alí: recusaron a la fiscal y suspendieron el control de acusación"
     }
   ],
   "failures": [

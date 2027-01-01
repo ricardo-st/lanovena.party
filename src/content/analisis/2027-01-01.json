@@ -1,0 +1,1275 @@
+{
+  "day": "2027-01-01",
+  "vetted": [
+    {
+      "domain": "agenciapi.co",
+      "status": "revisar",
+      "reason": "Aviso legal / quiénes somos vacío; no se identifica propietario ni redacción."
+    },
+    {
+      "domain": "dealroom.co",
+      "status": "revisar",
+      "reason": "Plataforma de datos sobre startups; no hay prueba externa (Wikipedia/Wikidata) que confirme identidad ni fiabilidad."
+    },
+    {
+      "domain": "revistabyte.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (Informáticas MKM, S.L.) solo por el propio medio, sin corroboración externa."
+    },
+    {
+      "domain": "diarimes.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo clasifica como periódico con web oficial en este dominio."
+    },
+    {
+      "domain": "animalshealth.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario digital especializado en veterinaria con redacción visible."
+    },
+    {
+      "domain": "postquantum.com",
+      "status": "revisar",
+      "reason": "Blog personal de un individuo, sin redacción ni equipo editorial."
+    },
+    {
+      "domain": "emisorasmusicales.net",
+      "status": "revisar",
+      "reason": "Agregador de emisoras de radio; propietario identificado solo por el propio medio."
+    },
+    {
+      "domain": "c5n.com",
+      "status": "aprobado",
+      "reason": "Wikidata identifica C5N como cadena de televisión argentina con propietario conocido (Grupo Indalo) y web oficial en este dominio."
+    },
+    {
+      "domain": "sdxcentral.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "kinotico.es",
+      "status": "revisar",
+      "reason": "Propietario y CIF identificados en aviso legal propio."
+    },
+    {
+      "domain": "contextotucuman.com",
+      "status": "vetado",
+      "reason": "Sin página legal ni prueba externa que identifique propietario ni redacción."
+    },
+    {
+      "domain": "techmitra.in",
+      "status": "vetado",
+      "reason": "Dominio recién registrado (junio 2025) y operado por una sola persona sin redacción identificable."
+    },
+    {
+      "domain": "lavozdetomelloso.com",
+      "status": "revisar",
+      "reason": "El aviso legal está en desarrollo con código sin procesar y referencia cruzada a otro medio ('La voz del Ciudadano')."
+    },
+    {
+      "domain": "cubanosporelmundo.com",
+      "status": "revisar",
+      "reason": "Única prueba externa es una fecha de registro RDAP; no identifica propietario ni redacción."
+    },
+    {
+      "domain": "testingcatalog.com",
+      "status": "revisar",
+      "reason": "El propio medio reconoce que parte del contenido se redacta con asistencia de IA."
+    },
+    {
+      "domain": "cubasi.cu",
+      "status": "revisar",
+      "reason": "Medio cubano sin propietario ni redacción identificables."
+    },
+    {
+      "domain": "tikr.com",
+      "status": "revisar",
+      "reason": "El sitio se describe a sí mismo como plataforma de herramientas de inversión, no como medio de comunicación."
+    },
+    {
+      "domain": "cubitanow.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme fiabilidad editorial."
+    },
+    {
+      "domain": "diariodeboadilla.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (Info Madrid Comunicación y Prensa, S.L.) mediante aviso legal."
+    },
+    {
+      "domain": "diarioestrategia.cl",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata lo identifican como periódico chileno con web oficial en este dominio."
+    },
+    {
+      "domain": "ejeprime.com",
+      "status": "revisar",
+      "reason": "Medio digital especializado en sector inmobiliario con contenido editorial identificable."
+    },
+    {
+      "domain": "eldia.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico argentino con web oficial en este dominio desde 1884."
+    },
+    {
+      "domain": "elespectador.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico colombiano con propietario y fecha de fundación."
+    },
+    {
+      "domain": "ellitoral.com.ar",
+      "status": "aprobado",
+      "reason": "Wikidata identifica El Litoral como periódico de Corrientes (Argentina) con web oficial en ellitoral.com.ar; la página principal confirma actividad periodística."
+    },
+    {
+      "domain": "evidencia.pe",
+      "status": "revisar",
+      "reason": "Medio digital peruano con contenidos periodísticos regionales, pero sin prueba externa que confirme su fiabilidad ni propietario identificado."
+    },
+    {
+      "domain": "ibtimes.com",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican a IBTimes como periódico en línea estadounidense con propietario IBT Media."
+    },
+    {
+      "domain": "juridicas.com",
+      "status": "revisar",
+      "reason": "Dominio registrado desde 1998 con titulares coherentes en Google News sobre información jurídica."
+    },
+    {
+      "domain": "lavozdechihuahua.com.mx",
+      "status": "revisar",
+      "reason": "Sin propietario identificado ni prueba externa que respalde la fuente."
+    },
+    {
+      "domain": "leon24horas.net",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio."
+    },
+    {
+      "domain": "magisnet.com",
+      "status": "revisar",
+      "reason": "Se describe como periódico educativo español desde 1866, pero sin prueba externa (Wikipedia, Wikidata) que lo respalde."
+    },
+    {
+      "domain": "mundoobrero.es",
+      "status": "aprobado",
+      "reason": "Wikidata identifica al medio como publicación periódica del PCE con propietario y fecha de inicio claros."
+    },
+    {
+      "domain": "nostalgica.cl",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores); el propio medio no revela propietario ni redacción."
+    },
+    {
+      "domain": "ondalocaldeandalucia.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio; solo se dispone de un titular propio."
+    },
+    {
+      "domain": "panoramaecuador.com",
+      "status": "revisar",
+      "reason": "Dominio registrado en 2023, sin propietario identificado y sin prueba externa (Wikipedia, Wikidata o verificadores) que avale el medio."
+    },
+    {
+      "domain": "periodicocubano.com",
+      "status": "revisar",
+      "reason": "Wikidata confirma existencia como medio digital, pero no consta propietario ni redacción identificados."
+    },
+    {
+      "domain": "semanariodejunin.com.ar",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata) que respalde la identidad del medio."
+    },
+    {
+      "domain": "todoalicante.es",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Corporación de Medios de Alicante, SL."
+    },
+    {
+      "domain": "elchorrillero.com",
+      "status": "vetado",
+      "reason": "Sin acceso a la web, sin propietario identificado, sin respaldo externo (Wikipedia/Wikidata) y sin presencia en verificadores."
+    },
+    {
+      "domain": "boletinbien.com",
+      "status": "revisar",
+      "reason": "Dominio recién registrado (abril 2026), sin historial verificable."
+    },
+    {
+      "domain": "cienradios.com",
+      "status": "revisar",
+      "reason": "El propio medio se identifica como agregador del Grupo Clarín (Radio Mitre), pero falta prueba externa que lo respalde."
+    },
+    {
+      "domain": "aliteq.com",
+      "status": "revisar",
+      "reason": "Sitio temático de nicho sobre herramientas de IA con fuerte componente SEO, sin propietario identificado."
+    },
+    {
+      "domain": "algecirasalminuto.es",
+      "status": "vetado",
+      "reason": "Sin página accesible ni estructura editorial verificable; solo se conoce un titular local."
+    },
+    {
+      "domain": "aroundprague.cz",
+      "status": "revisar",
+      "reason": "Wikidata lo identifica como sitio web de noticias checo pero sin detallar propietario ni tipo exacto de medio."
+    },
+    {
+      "domain": "avi-go.com",
+      "status": "revisar",
+      "reason": "Plataforma comercial de datos para aviación de negocio, no un medio informativo."
+    },
+    {
+      "domain": "ibtimes.com.au",
+      "status": "revisar",
+      "reason": "Medio digital de negocios con propietario declarado (IBTimes LLC), pero sin prueba externa que lo respalde."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 233,
+      "picked": [
+        {
+          "title": "Feijóo inicia el 7 de enero su ronda de contactos para la investidura, con Bildu excluido de las reuniones",
+          "outlet": "Telemadrid",
+          "url": "https://www.telemadrid.es/noticias/nacional/feijoo-inicia-7-enero-ronda-contactos-grupos-parlamentarios-excluye-bildu_1_2899402.html",
+          "letter": "B"
+        },
+        {
+          "title": "ERC no acudirá a la ronda de consultas de Feijóo por el veto a Bildu: \"Ningún partido debería aceptarlo\"",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-erc-no-acudira-ronda-consultas-feijoo-veto-bildu-ningun-partido-deberia-aceptarlo-20261231125732.html",
+          "letter": "B"
+        },
+        {
+          "title": "Feijóo iniciará la ronda de contactos con los grupos parlamentarios de cara a la investidura el 7 de enero",
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/nacional/noticia-feijoo-iniciara-ronda-contactos-grupos-parlamentarios-cara-investidura-enero-20261231093701.html",
+          "letter": "B"
+        },
+        {
+          "title": "Pensión no contributiva de invalidez 2027: el BOE y el Imserso confirman 717,50 euros al mes desde enero",
+          "outlet": "dxtadaptado.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5McUxycEJUcEpjOWVzRnhJR3F0bmFYb3VmMzlvUFYtZk95NUdGUDg2dEVWNzM1T3ljTy1uT1JTaHRzbFBUOFUxUjlaY29oZlZiQnk5Zy1Ed1VRRGdVZ2NRVkw5d1VHMmFaQ18tTnZnZFpsV0RPX0FiTlJHQi1hZw?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Spanish gas stations must display fuel tax discounts from January",
+          "outlet": "International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1McWc2dGdyWndOQksxOE5NTkNqWlQ2SlZnQjhZRmEtQnR5QmJUTmRUdXpET2FqbVhfZFBHRkwxcHJIWm0xcVhuX1ZKNHRzVkMxTnRkVTB6ajZFRDdyZ0xUT3doSlJFeVRRVDctaFoteWJkYzJ2?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Feijóo excluye a Bildu de la ronda del 7 de enero; ERC anuncia su ausencia",
+        "bluf": "Feijóo abre el 7 de enero ronda de contactos sin EH Bildu; ERC anuncia que no acude. Investidura el 12 y 13. El BOE fija 717,50 euros al mes de pensión no contributiva desde enero.",
+        "facts": [
+          {
+            "text": "Alberto Núñez Feijóo, presidente del PP, abrirá el 7 de enero una ronda de contactos con los grupos del Congreso para preparar su investidura, con EH Bildu excluido según fuentes del PP. Telemadrid y La Razón informan el 31 de diciembre de 2026 que la sesión será el 12 y 13 de enero y que el acuerdo de composición con Vox sigue pendiente.",
+            "quote": "Alberto Núñez Feijóo abrirá el próximo 7 de enero una ronda de contactos con los grupos parlamentarios del Congreso para preparar su investidura como presidente del Gobierno.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El BOE y el Imserso confirman una pensión no contributiva de invalidez de 717,50 euros al mes desde enero de 2027, según dxtadaptado.com el 31 de diciembre de 2026. La fuente no informa del número de BOE ni de la fecha de publicación.",
+            "quote": "Pensión no contributiva de invalidez 2027: el BOE y el Imserso confirman 717,50 euros al mes desde enero",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "International Business Times informa el 31 de diciembre de 2026 que las gasolineras españolas deben mostrar los descuentos del impuesto sobre los combustibles desde enero. La fuente no informa del importe ni de la norma que lo regula.",
+            "quote": "Spanish gas stations must display fuel tax discounts from January",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "La ronda del 7 de enero se celebra con ERC ausente y Feijóo llega a la sesión de los días 12 y 13 de enero sin pacto cerrado con Vox sobre la composición del Gobierno.",
+        "term": "probable",
+        "assumption": "Que se mantengan las sesiones previstas el 12 y 13 de enero y que ERC no rectifique su decisión de no acudir.",
+        "answer": {
+          "state": "respondida",
+          "text": "Feijóo inicia el 7 de enero ronda de contactos sin EH Bildu; ERC afirma que no acude. Investidura el 12 y 13 de enero, con pacto con Vox sin cerrar. El BOE y Imserso fijan 717,50 euros al mes de pensión no contributiva desde enero."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "La Voz de Galicia",
+          "stance": "confirma",
+          "quote": "Feijoo abrirá el 7 de enero la ronda de contactos para su investidura, de la que excluye a Bildu"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "iniciará el 7 de enero una ronda de contactos con los representantes de las fuerzas políticas \"con la vista puesta en la investidura\". […] EH Bildu, que no será convocada a la ronda de contactos que Feijóo iniciará la semana que viene \"por no condenar los años de sufrimiento\""
+        },
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "De los encuentros quedará excluido Bildu por \"no condenar los años de sufrimiento que padeció el país por culpa del terrorismo\", según las mismas fuentes"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Confidencial",
+          "stance": "confirma",
+          "quote": "iniciará el próximo a partir del 7 de enero su ronda de contactos con los grupos parlamentarios de cara a la investidura […] De los encuentros quedará excluido Bildu"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "confirma",
+          "quote": "Feijóo se va a dirigir por carta a los grupos parlamentarios excepto a Bildu, que \"no será contactado por no condenar los años de sufrimiento que padeció nuestro país por culpa del terrorismo\""
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "Título y resumen afirman que ERC anuncia que no acude a la ronda, pero ninguna de las fuentes citadas menciona a ERC ni su asistencia; el hecho 1 solo habla de la exclusión de EH Bildu.",
+        "unsupported": "Falla (b): el hecho 1 en el que se apoya no menciona a ERC ni su asistencia, de modo que la mitad del juicio sobre la ausencia de ERC no se sigue de su base; solo se sostiene la parte del pacto con Vox pendiente.",
+        "verdict": "retirar",
+        "alternative": "ERC puede acabar acudiendo a la ronda si rectifica, y el PP y Vox pueden cerrar antes del 12 de enero el pacto de coalición que Feijóo presiona precisamente para conseguirlo.",
+        "missing": "Fuente o declaración concreta de ERC sobre su ausencia, y el texto íntegro del BOE y de la norma de gasolineras (hoy solo hay titulares de webs de baja fiabilidad)."
+      },
+      "story": {
+        "title": "Feijóo abrirá el 7 de enero contactos para su investidura, sin Bildu",
+        "paragraphs": [
+          [
+            {
+              "text": "Telemadrid informa de que Alberto Núñez Feijóo abrirá el 7 de enero una ronda de contactos con los grupos del Congreso para preparar su investidura.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/feijoo-inicia-7-enero-ronda-contactos-grupos-parlamentarios-excluye-bildu_1_2899402.html",
+                  "text": "Alberto Núñez Feijóo abrirá el próximo 7 de enero una ronda de contactos con los grupos parlamentarios del Congreso para preparar su investidura"
+                }
+              ]
+            },
+            {
+              "text": "EH Bildu no será invitado a la ronda, según fuentes del Partido Popular.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/feijoo-inicia-7-enero-ronda-contactos-grupos-parlamentarios-excluye-bildu_1_2899402.html",
+                  "text": "EH Bildu no será invitado a participar en estos encuentros, según han confirmado fuentes del Partido Popular"
+                }
+              ]
+            },
+            {
+              "text": "La investidura de Feijóo se celebrará el 12 y 13 de enero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/feijoo-inicia-7-enero-ronda-contactos-grupos-parlamentarios-excluye-bildu_1_2899402.html",
+                  "text": "La investidura de Feijóo se celebrará el 12 y 13 de enero"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según Telemadrid, Feijóo cuenta con el respaldo anunciado de Vox y UPN, pero el acuerdo sobre la composición del Ejecutivo sigue pendiente.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/nacional/feijoo-inicia-7-enero-ronda-contactos-grupos-parlamentarios-excluye-bildu_1_2899402.html",
+                  "text": "cuenta con el respaldo anunciado de Vox y UPN, aunque todavía está pendiente de cerrar un acuerdo definitivo con la formación de Santiago Abascal sobre la composición del futuro Ejecutivo"
+                }
+              ]
+            },
+            {
+              "text": "El 20 de diciembre, Las Provincias informa de que Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Las Provincias informa el 20 de diciembre de 2026"
+                },
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "Alberto Núñez Feijóo, presidente del PP, busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                }
+              ]
+            },
+            {
+              "text": "Mundiario informa de que el mensaje de Santiago Abascal al rey Felipe VI anticipa una negociación complicada con Feijóo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Mundiario",
+                  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmZ4ZWhwcWZpMHJJZGJWZDQtd3lCWnlDa1NHRmZoWlM4czNVNmE2MGdKTklTcEVRUUZkTzZzaUpoZ0Q1SDdjdnhFSzBiUGl3NG1Gak1EbDVRbUt3dFlWSWZwbElhUGRheWdRdE82Sk9ZR21ZZUdka0F2ZE5iaFFZOW9jTUFOdmFVY3JreWVaMWVyeDJYb0sxUG9sYjJ6Sl9EdnZiREplcXhuVXZwSTcwdFhXT1RTLXdmUWE0M3dKYWZISWg5REYzZNIBzgFBVV95cUxON1BBQ1ltd01fQl93WGZZUUJtWTBtQUlvaEVmcVU1eWtOREMxUXRuR1VEYVIyQlR0WjBKRmlVcUV4WGRoRkJjcjVQcmNPYlZlQVpod3A3aEM3azZteHJoUV9ETXF5MHNhcnVKeklHdGdCUGtzcjVicG9ickFRYkZhUWlBRFQzSzRJTExYUWVvdFRrT3hUSDcwUW9aVkRXUXdVNENlZGE2VFRhOW5ib1RENDdITGUwNWV3Y25JZlpLTEFNMnFfd1hEY2lTV3N4Zw?oc=5",
+                  "text": "Mundiario informa el 31 de diciembre de 2026 que el mensaje de Santiago Abascal, presidente de Vox, al rey Felipe VI anticipa una negociación complicada con Alberto Núñez Feijóo"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Importa porque marca si Feijóo llega a la votación del 12 y 13 de enero con apoyos, y qué medidas de alcance general ya afectan a nóminas y repostaje.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "medio no adecuado: Sitio de nicho sobre discapacidad como fuente secundaria de una norma del BOE; debería citarse el BOE directamente. — Dxtadaptado.com informa de que el BOE y el Imserso confirman una pensión no contributiva de invalidez de 717,50 euros al mes desde enero de 2027.",
+          "medio no adecuado: Medio internacional de negocios en inglés como fuente de una obligación de la normativa española; debe verificarse en el BOE. — International Business Times informa de que las gasolineras españolas deben mostrar los descuentos del impuesto sobre los combustibles desde enero."
+        ]
+      },
+      "durations": {
+        "analyse": 131.7,
+        "bodies": 1.3,
+        "contrast": 10.2,
+        "gather": 0.3,
+        "narrate": 45.1,
+        "redteam": 43.3,
+        "triage": 2.2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 233,
+      "picked": [
+        {
+          "title": "Una empresa de Gibraltar pagaba 2.500 euros al día a un investigado por el rescate de Plus Ultra",
+          "outlet": "Europa Sur",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT2ZCbVJxYkNxclJ5YndhRGhKRXYzWG9aQ0RVQm16UVRFZi1XakpENENFVkhJS1lZQy1tZ3J5NHBvSXc1UTA0Z2x1bWVMRmxnRXAxYWJnVnhzenRNOUVNRENFdnVQNXUtMGZqOWJoX0JKdmRvM1RIeGdBb3V3a3podFdWTElnemNnSl9UZzVVbVBwbHlPcTFEaGFTM0ZCQdIBowFBVV95cUxNVzFMS2VQWWdJeTJQcWlLaGZuV25uWmRPLWlyQUUwb0Z0aFV3WUpTRmpjVWZ1VWNiSkFvU0lDeHNxS21SdlNNN0xER0NidlRocFUwXzc4WXNjRnl2eTNoQ25TbE9VVnJJcDJQZzFPdUViMEljelZKX0VzTGtpQWNFY2NqMVhUdXczZXNJamU5MXpMZHE5akZhYXRhMnRlWmEwTHBF?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "2027, un año de alto voltaje en los tribunales: de Begoña Gómez, Koldo y Zapatero al exnovio de Ayuso, el caso Montoro o la DANA",
+          "outlet": "laSexta",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMUpPQ1pFX3pHYnpTZFFwQ2pMRlZQMjVpREEyaE5DNGFCcGhTR3dlckR1TjZVRlVsTlFnZXpGVXRpcVhlc3RqakM2Sk5wZ1NYd2o0MG1XVlhaWkIzNEl1S20tS0Q0UUlacmgtZlVtd2ZPOTk1UVIxdnFPOFlSSUFLWnhXTWdYMTAxZXZQYVZPYTZXZ0JkOG9XcXNZS3dWZ0F5SUxkWXpYVkhxTmJkanN4QnhlTnpWTVdvZ3d3NFZXUWpjejFUQTFXeDUtb3V2bHJZelhyU0o2QldnMEMzMTk0OEdaVWJaYjFtYkF3NW5kVmtZYXM2dHFULXE0QjJ6d1J4RnfSAYICQVVfeXFMTktvWXBXN3dpaVNuVGktNE5DQ0hFaDNkdWRyaHdYTHczcHlRN00tMGY1ZGwzNENHSEMxMDFqUXFoZTd3aExaMURSN2FLV0hDVGEzSlJ4dHlWRFZlTG5YSEdLWC0tTncxSkY4RWhFbXhVMER3d09VUFVlRlVwSFlzU0NmNTVYWlJWeFhQcmxmOWlqaEpidkZHN2RwT19aeXpBZGR0RmpQUWhJMjlMNXFyNUVFeEpGbEZuOWFUV3pud1RudVhFWkI1OUpYT0Y5bXBiTEtOSEVPOUdCWWFYY2tqWVVVV3d0ck5uOEg5bXNuWldpcFVUSEZUNlNnSTV6MS1hak5B?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El \"comité de crisis\" de Leire Díez para salvar a Sánchez de los casos de corrupción fue \"impuesto por el one\"",
+          "outlet": "Libertad Digital",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcFFvOWhDMUYyNVNQOXdvSlNoTjYtenI1ZUtuWXBvTlExUkZtVVhRSEZVbHBRZ0pzcjhTdnlrMXNoaGZ4RXRmWTJfcjJrZHlKdEI3Y2tBdTBEeG83S2NYUVFVYWw3Y3BDeHVOOWlFemNQbWhKTWl0a0I5XzRLWmEydXU3SE9WU1JiUG9qU1cwMDBKS1F4bXJkb3oybXZsTnNBRC02b1VnemJwelZWOFFQT3VGMVF4ZENKaGFMbmpaQnVYaW5QN2w3QVJfMnlKT041dHVsWGMxNzNnY0k2X0x0WGZLZU1mbDgtSTZyTkl2Y191VFV2WmlRWUpEeWFhUUZGWG9LbNIBjwJBVV95cUxNNGp2RnpNVG1RbEFtMW55bUF5Tm5kSkNzNjlicWpuTDAtQm8tQ1llVHhnYUNxUldDMG5ScDY3RjFtZU9NbXNlT2NSUkc5VzhPNmNBakpvbjN2ZFZ0QkpzRGhRQXlWTnNhV2g1bW5hVjJRZ01rUnluRmpPb1JOcmNUM1NlX2VHNVJKelZTUnlOcktKcVVPTFJ1bTZYT2M5SWFDcVM4dHljVHZJT0tValhINC0xS3BrdzV3QWVQOS1JczZUQWtDNUhtN0dlZFg3WjhLeXhmQUFRay15Z1lKSmhlZWowSVRkVEhPQlFIVm15SlZ1ck1hdGE1Nk1BYXhISktaRF9PNnhBUHhQV081ZkdZ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Una empresa de Gibraltar pagaba 2.500 euros al día a un investigado por Plus Ultra",
+        "bluf": "Europa Sur informa de pagos de 2.500 euros diarios de una empresa de Gibraltar a un investigado por Plus Ultra. laSexta sitúa en 2027 los casos Begoña Gómez, Koldo, Zapatero, Montoro y DANA.",
+        "facts": [
+          {
+            "text": "Europa Sur informa el 31 de diciembre de 2026 de que una empresa de Gibraltar pagaba 2.500 euros al día a un investigado por el rescate de Plus Ultra. La fuente no informa del nombre del investigado ni del juzgado que trata la causa.",
+            "quote": "Una empresa de Gibraltar pagaba 2.500 euros al día a un investigado por el rescate de Plus Ultra",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "laSexta informa el 31 de diciembre de 2026 de que 2027 sitúa en los tribunales los casos de Begoña Gómez, Koldo, Zapatero, el exnovio de Ayuso, el caso Montoro y la DANA. La fuente no informa de fechas de juicio ni de juzgados.",
+            "quote": "2027, un año de alto voltaje en los tribunales: de Begoña Gómez, Koldo y Zapatero al exnovio de Ayuso, el caso Montoro o la DANA",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Libertad Digital informa el 31 de diciembre de 2026 de que el \"comité de crisis\" de Leire Díez, destinado a salvar a Sánchez de los casos de corrupción, fue \"impuesto por el one\" [sic]. La fuente no informa de la identidad de ese \"one\" ni de fechas.",
+            "quote": "El \"comité de crisis\" de Leire Díez para salvar a Sánchez de los casos de corrupción fue \"impuesto por el one\" [sic]",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El caso Plus Ultra y las causas que laSexta sitúa en 2027 (Begoña Gómez, Koldo, Montoro) siguen con instrucción abierta y al menos una recibe señalamiento judicial en el primer semestre de 2027.",
+        "term": "probable",
+        "assumption": "El calendario de laSexta refleja causas con fechas fijadas por los tribunales, no previsiones periodísticas.",
+        "answer": {
+          "state": "parcial",
+          "text": "Europa Sur informa de pagos de 2.500 euros diarios de una empresa de Gibraltar a un investigado por el rescate de Plus Ultra. laSexta sitúa en 2027 los casos Begoña Gómez, Koldo, Zapatero, Montoro y DANA. Ninguna fuente da fecha de juicio, juzgado ni procesamientos nuevos."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P2' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "Europa Press",
+          "stance": "confirma",
+          "quote": "se esperan como arranque del año las declaraciones del exsecretario de Organización del PSOE Santos Cerdán, así como una nueva del expresidente del Gobierno José Luis Rodríguez Zapatero. Además, se prevé que se celebre el juicio con jurado popular contra Begoña Gómez"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Vanguardia",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): los hechos 1 y 2 no dicen que haya instrucción abierta ni señalamiento fijado; el hecho 1 solo describe un pago pasado y el hecho 2 es una lista de casos que laSexta asocia a 2027 sin fechas ni juzgados, de modo que 'señalamiento judicial en el primer semestre de 2027' se apoya en una asunción, no en las fuentes.",
+        "verdict": "retirar",
+        "alternative": "El titular de laSexta puede ser una previsión periodística de casos con actividad esperada en 2027, y el caso Plus Ultra podría estar ya archivado, sobreinvestigado o seguir una pieza relacionada en Gibraltar, sin instrucción abierta ni señalamiento en el primer semestre.",
+        "missing": "Falta el texto completo de laSexta (calendario y fechas/juzgados concretos) y una fuente judicial o española que confirme el estado de instrucción del caso Plus Ultra y la identidad del investigado."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "la sección no cuenta nada nuevo",
+        "dropped": [
+          "medio no adecuado: Medio local de Cádiz que informa de una investigación judicial sin fuente oficial ni documento. — Europa Sur informa de que una empresa de Gibraltar pagaba 2.500 euros al día a un investigado por el rescate de Plus Ultra.",
+          "medio no adecuado: Libertad Digital es un medio de opinión y la afirmación es política, no un avance judicial verificable. — Libertad Digital informa de que el comité de crisis de Leire Díez para salvar a Sánchez de los casos de corrupción fue impuesto por «el one»."
+        ]
+      },
+      "durations": {
+        "analyse": 136.7,
+        "bodies": 1.3,
+        "contrast": 4.4,
+        "gather": 0.2,
+        "narrate": 31.7,
+        "redteam": 13.5,
+        "triage": 2.2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 233,
+      "picked": [
+        {
+          "title": "Lituania toma las riendas de la UE: qué se juega España durante el próximo semestre",
+          "outlet": "Demócrata",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGlEbUJQOWU3VzRzY3VGUlA3QVdwaDh6RmV6Q2FhV3hHTUFnS0RpUDVwUE0zVTZic1JNcmZKenFjWVh3STFBTFNDSEVYMDZUdF8xWFhxQVJyUF9lbHczTXkzTERIQnM4em53VmRuSHRmRm5JU3h0bHF5cHdURThNVkZZMmFDa2NhQXMxTk9qTdIBlAFBVV95cUxNcU5sUmVOSWxuR2MweHlrOElUMXh5b3RCRW5GaHQzT3hSYTRra1dibGxMTUU3Um5IcTh0cTk4NXBOeF9CSHpuWXotbGhKNGIzOE52dVc1Z2h4QWEtR21yWTJMTzZqdVdFYW9BT0NqbjducDFxZ3l1YUk3MGgtblRVeDc5T1VfLWd0M2dwMG1ZS0RyR3Q5?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Lituania espera cerrar pronto el presupuesto de UE para centrarse en la competitividad",
+          "outlet": "HolaNews",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmk3RjAyTHJVN1FPd3EzZHdnNUg4YTNRNVRzN1pmZXAxS2dWVTQ0R01CekRxcWpTdUQwMnprVDN5SVlZOHNMc3hsd1JVd1R1RTZ2RWZRdjAwR0trbDF4YVdKSGQ0M2tDRjUtZ18tZ0pDbFBtR05GaVYtWUt4Zm5HQWphNk5teVQ5V1ViWUhVUGVkNGF5VGI0Ukw3ZUlrXzNKZFhQN2kzc1d6eVZi?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La cumbre envenenada que Pedro Sánchez le dejó a Núñez Feijóo: el presupuesto de la UE, su primera prueba de fuego",
+          "outlet": "El Observador",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQOEFrVmttclJac1BFY2Y1TUc3LTdQamQxLXdMeFlXN212d2FBTTkxUmQ2ZVhFNHF1ZzJRdHZaUGNvaV9fZFpGSnpwODNLN3NDYVVBQzc0X2ZITjlFZFJHZnp1Z1VoT2o3TFNuM2JqNEVodWxUWnEwX251cEpVc3VldHVBeEE0UUVBQ0F6T0Y0OWRtWHNVcl9KY1ZIZ0RuaUpMcVFPZklreXdaOWhKb05Zdnh5eV9BSHc0TGVmZEFET2V3ZDJHalh0VmhZMDBjc0xzdW9kMUdXM1c5c2VESmNuZnJBWHB2bUVXMzJqR3lJWWE0dzRyaHfSAfsBQVVfeXFMT0gtYkVuZjVMYkNuODcxOVpEREZCZkdQbG1BVWRJV1h4OENYLVR5UGxlRWxhT1UwYnFMdS11aHJoZVVQZTh6aFF2TkNrVUpIVHd3UjdCZUVtQ05IQjQ2N3pReWctUFJaM2I0TndCMXJsZGJNOUlqRG5BdWd1T2ExZW5PVUM3QTQ0YzBDVWNiT29NRjBOeld3ZUJnS0NxMEpYV1hjZnJlMEU5bjI4eGhOTm1iNG1jOVd3LTlVeHpRdGQ0eXJ5dFVOR3VxMUc0ZEdDR0d1eWtxb1FQSE1xV3AtclhNY1JsTTZaUXBqdFphUHFEeXBfa1BYckR0LW8?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Lituania asume la presidencia de la UE con el presupuesto como primer expediente",
+        "bluf": "Lituania asume la presidencia de la UE y espera cerrar pronto el presupuesto europeo centrado en competitividad. Ninguna fuente informa de decisiones bloqueadas ni de crisis de gobierno o elecciones.",
+        "facts": [
+          {
+            "text": "Lituania toma las riendas de la UE durante el próximo semestre, periodo en el que España tiene asuntos que jugar, según Demócrata, 31 de diciembre de 2026.",
+            "quote": "Lituania toma las riendas de la UE: qué se juega España durante el próximo semestre",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Lituania espera cerrar pronto el presupuesto de la UE para centrarse en la competitividad, según HolaNews, 31 de diciembre de 2026.",
+            "quote": "Lituania espera cerrar pronto el presupuesto de UE para centrarse en la competitividad",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El presupuesto de la UE es la primera prueba de fuego de Alberto Núñez Feijóo, presidente del PP, heredada de la cumbre de Pedro Sánchez, presidente del Gobierno español, según El Observador, 31 de diciembre de 2026.",
+            "quote": "La cumbre envenenada que Pedro Sánchez le dejó a Núñez Feijóo: el presupuesto de la UE, su primera prueba de fuego",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El cierre del presupuesto de la UE será el primer expediente con efecto en España durante la presidencia lituana y obligará al Gobierno español a fijar posición antes de que Feijóo la discuta desde la oposición.",
+        "term": "probable",
+        "assumption": "Lituania ejerce la presidencia del Consejo en el semestre citado y la negociación del presupuesto sigue abierta.",
+        "answer": {
+          "state": "parcial",
+          "text": "Las fuentes dicen que Lituania toma la presidencia de la UE el próximo semestre, que espera cerrar pronto el presupuesto europeo centrado en la competitividad y que ese presupuesto es la primera prueba de Feijóo. No informan de decisiones bloqueadas, crisis de gobierno ni elecciones."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 3,
+          "outlet": "La Opinión de Murcia",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El título presenta el presupuesto como \"primer expediente\" de la presidencia lituana; las fuentes solo dicen que Lituania \"espera cerrar pronto\" el presupuesto y que este es la \"primera prueba de fuego\" de Feijóo, sin establecer orden de agenda de la Presidencia.",
+        "unsupported": "Falla (b): ninguno de los hechos de la base dice que el presupuesto será el primer expediente con efecto en España ni que \"obligará\" al Gobierno a fijar posición antes de que Feijóo lo discuta; el hecho 3 apunta a lo contrario (Sánchez ya dejó el expediente en la cumbre). Además se redacta como hecho cumplido y sin plazo.",
+        "verdict": "retirar",
+        "alternative": "Otra lectura: la Presidencia lituana priorizaría otros expedientes y el Gobierno español ya llegaría con posición tomada en la cumbre, por lo que el presupuesto no sería el primer asunto ni un debate secuencial previo con Feijóo.",
+        "missing": "Falta el programa oficial de la Presidencia lituana del Consejo y fuentes españolas de contraste (izquierda, centro, derecha) con el calendario real de negociación del presupuesto y la posición del Gobierno."
+      },
+      "story": {
+        "title": "Lituania toma las riendas de la UE; Pedro Sánchez sigue de presidente en funciones",
+        "paragraphs": [
+          [
+            {
+              "text": "Demócrata informa de que Lituania toma las riendas de la UE durante el próximo semestre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Demócrata",
+                  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGlEbUJQOWU3VzRzY3VGUlA3QVdwaDh6RmV6Q2FhV3hHTUFnS0RpUDVwUE0zVTZic1JNcmZKenFjWVh3STFBTFNDSEVYMDZUdF8xWFhxQVJyUF9lbHczTXkzTERIQnM4em53VmRuSHRmRm5JU3h0bHF5cHdURThNVkZZMmFDa2NhQXMxTk9qTdIBlAFBVV95cUxNcU5sUmVOSWxuR2MweHlrOElUMXh5b3RCRW5GaHQzT3hSYTRra1dibGxMTUU3Um5IcTh0cTk4NXBOeF9CSHpuWXotbGhKNGIzOE52dVc1Z2h4QWEtR21yWTJMTzZqdVdFYW9BT0NqbjducDFxZ3l1YUk3MGgtblRVeDc5T1VfLWd0M2dwMG1ZS0RyR3Q5?oc=5",
+                  "text": "Lituania toma las riendas de la UE: qué se juega España durante el próximo semestre"
+                }
+              ]
+            },
+            {
+              "text": "HolaNews informa de que Lituania espera cerrar pronto el presupuesto de la UE para centrarse en la competitividad.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "HolaNews",
+                  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmk3RjAyTHJVN1FPd3EzZHdnNUg4YTNRNVRzN1pmZXAxS2dWVTQ0R01CekRxcWpTdUQwMnprVDN5SVlZOHNMc3hsd1JVd1R1RTZ2RWZRdjAwR0trbDF4YVdKSGQ0M2tDRjUtZ18tZ0pDbFBtR05GaVYtWUt4Zm5HQWphNk5teVQ5V1ViWUhVUGVkNGF5VGI0Ukw3ZUlrXzNKZFhQN2kzc1d6eVZi?oc=5",
+                  "text": "Lituania espera cerrar pronto el presupuesto de UE para centrarse en la competitividad"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las Provincias informa de que la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "la sesión constitutiva de las Cortes Generales es el miércoles 23 de diciembre"
+                }
+              ]
+            },
+            {
+              "text": "La Opinión de Murcia recoge que Pedro Sánchez sigue de presidente en funciones.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Opinión de Murcia",
+                  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUx2TFpKVTRGSGhqek1rSkk3eDBwbll3RGRPN2tmNlpXTGJzSEdjRnZmVWNrR09Yd3RaUW5BM1hKWGU3c29mRkpfUzgzQ3Y5NWZoQlAyTXRRN20yY3lNY3M4V09VSzJkNmFoNGI1ZnF0Qmt5cDRvQ2dUQzRDSVJyakhrWmhfNnRHMjFXVjdCMlVxTjR5M3NDWG5MNkw1OGvSAaQBQVVfeXFMT3dvNUVjT1FfMzVIQjJpamh0UDczd1BUSEJzQ0JDSjF5aWJOS1B0b1VJVm5DSnhRS08wYkNhZ3lfVW1IeUR1ZVlKX3V4SW1DcEUteVNpTExBLUU0czRwNTVXWTM3ZVFCbDIyZHNKWDNtZnNfcklCQkVOb3RadFdYS0NqOXpqblo2RF9zSlNLZE9DdURIeEYwdlJWa2Fta3NTN2RoU2c?oc=5",
+                  "text": "Y Pedro Sánchez sigue, un mes después, de Presidente en funciones."
+                }
+              ]
+            },
+            {
+              "text": "Son tres fuentes sobre el presupuesto, ninguna confirmada por otro medio ni por documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: La cita no nombra a Feijóo ni dice que 'su' se refiera a él; además es una valoración, no una decisión de la UE. — El Observador informa de que el presupuesto de la UE es la primera prueba de fuego de Alberto Núñez Feijóo, presidente del PP.",
+          "las citas no lo dicen: La cita no nombra a Feijóo como sujeto de 'busca cerrar'. Además dice 'primera mitad de enero', y la frase solo dice 'enero'. — Las Provincias informa de que Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en enero de 2027."
+        ]
+      },
+      "durations": {
+        "analyse": 67.2,
+        "bodies": 17.6,
+        "contrast": 50.7,
+        "gather": 0.2,
+        "narrate": 27.6,
+        "redteam": 68.9,
+        "triage": 4.2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 233,
+      "picked": [
+        {
+          "title": "Almeida se atasca en su gran obra: la falta de accesos al túnel de la A-5 genera un \"despropósito\" con el tráfico en Latina",
+          "outlet": "elDiario.es Madrid",
+          "url": "https://www.eldiario.es/madrid/somos/almeida-atasca-gran-obra-falta-accesos-tunel-5-genera-desproposito-trafico-latina_1_13764343.html",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid ampliará a dos carriles varios tramos de la superficie de la A-5 tras las quejas por los atascos",
+          "outlet": "Telemadrid",
+          "url": "https://www.telemadrid.es/noticias/madrid/madrid-ampliara-dos-carriles-superficie-a5-atascos-quejas-vecinos_1_2899670.html",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid disfrutará en 2027 de 14 días festivos (listado completo)",
+          "outlet": "Gacetín Madrid",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXFDc1pCMG1pWmVPUXgyZG5SZWZ5Vl9Zb183MFF3N3hyalM5ejhjdnJWQ2QzNEFwOExNZEJ4bEg4QmJDdUtNRzgyNEpOUWpGaE1qNGgzWWpPUlM5OV81S25JU0NEOVktOVRsaTFhMzl0amxxRDRIQTRKNjZmUEQtd29ZR0FBZDhsaVJwemFZR1REbVdPc19ZdDRR?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Almeida admite limitaciones y el Ayuntamiento anuncia dos carriles en la A-5",
+        "bluf": "Tras atascos con el túnel de la A-5, el Ayuntamiento anuncia dos carriles en Yébenes, San Manuel y Boadilla, con obras hasta 2027. Almeida reconoce limitaciones y cita un 80% menos de coches.",
+        "facts": [
+          {
+            "text": "El Ayuntamiento de Madrid anuncia dos carriles en los accesos de las calles Yébenes y San Manuel y en el vial de Boadilla, señalización nueva y contacto con las operadoras de GPS. José Luis Martínez-Almeida, alcalde de Madrid, reconoció el lunes 28 de diciembre que \"en superficie sigue habiendo limitaciones de movilidad\".",
+            "quote": "El Ayuntamiento de Madrid prepara nuevos cambios en la circulación de la antigua A-5 […] El alcalde de Madrid, José Luis Martínez-Almeida, reconoció el lunes que \"en superficie sigue habiendo limitaciones de movilidad\"",
+            "type": "declaracion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El Ayuntamiento ejecutará de forma progresiva los cambios de carril en la superficie de la A-5 durante 2027 y mantendrá abierto el túnel; Almeida anunciará más medidas de movilidad en esa zona.",
+        "term": "probable",
+        "assumption": "Los cambios que anuncia Urbanismo no exigen una modificación presupuestaria ni la aprobación de terceros organismos.",
+        "answer": {
+          "state": "respondida",
+          "text": "Transporte: el Ayuntamiento anuncia dos carriles en los accesos de Yébenes y San Manuel y en el vial de Boadilla, señalización nueva y aviso a las operadoras de GPS. Las obras son progresivas y en el Paseo Verde del Suroeste se prolongan durante 2027."
+        }
+      },
+      "lint": [
+        "politica: Título: 'admite' verbo cargado que ninguna cita tiene, regla R6"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "elDiario.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Español",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "elDiario.es Madrid",
+          "stance": "matiza",
+          "quote": "Citan entre ellas la ampliación a dos carriles del vial procedente de Boadilla, para que los vehículos…"
+        },
+        {
+          "fact": 1,
+          "outlet": "El País",
+          "stance": "reproduce",
+          "quote": "Almeida amplía a dos carriles varios puntos de la superficie de la A-5 tras las quejas por los atascos"
+        }
+      ],
+      "redteam": {
+        "headline": "El resumen añade \"obras hasta 2027\" y un \"80% menos de coches\" que no figuran en el texto de la fuente, que solo habla de actuaciones progresivas y de una configuración \"todavía no definitiva\".",
+        "unsupported": "(b): la base (hecho 1) no contiene ni el plazo de 2027 ni la continuidad del túnel; un lector que solo acepte ese hecho no puede derivar esas dos partes del juicio.",
+        "verdict": "retirar",
+        "alternative": "Los atascos pueden deberse en buena medida a que los GPS no han actualizado la apertura del túnel, por lo que bastaría corregir rutas y señalización sin alterar los carriles de superficie.",
+        "missing": "Faltan datos de plazos, coste y aprobación presupuestaria de las obras, y la versión del área de Movilidad y de los vecinos; ninguna fuente de centro o derecha."
+      },
+      "story": {
+        "title": "El Ayuntamiento prepara cambios en la antigua A-5 para reducir atascos",
+        "paragraphs": [
+          [
+            {
+              "text": "Telemadrid informa de que el Ayuntamiento de Madrid prepara nuevos cambios en la antigua A-5 para reducir los atascos.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/madrid/madrid-ampliara-dos-carriles-superficie-a5-atascos-quejas-vecinos_1_2899670.html",
+                  "text": "El Ayuntamiento de Madrid prepara nuevos cambios en la circulación de la antigua A-5 para intentar reducir los atascos"
+                }
+              ]
+            },
+            {
+              "text": "Las calles Yébenes y San Manuel tendrán dos carriles, y el acceso desde Boadilla también.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/madrid/madrid-ampliara-dos-carriles-superficie-a5-atascos-quejas-vecinos_1_2899670.html",
+                  "text": "Las calles Yébenes y San Manuel tendrán dos carriles"
+                },
+                {
+                  "outlet": "Telemadrid",
+                  "url": "https://www.telemadrid.es/noticias/madrid/madrid-ampliara-dos-carriles-superficie-a5-atascos-quejas-vecinos_1_2899670.html",
+                  "text": "Acceso desde Boadilla: el vial dispondrá de dos carriles para evitar que los vehículos que giran a la derecha bloqueen a quienes continúan recto."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "La decisión pendiente es si se corrige el diseño del soterramiento o se mantiene la capacidad reducida en superficie.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: que las indicaciones de GPS dirijan vehículos al túnel — El Consistorio ha contactado con las compañías de GPS para que actualicen sus indicaciones y dirijan vehículos al túnel.",
+          "no responde a la pregunta — El alcalde, José Luis Martínez-Almeida, afirma el lunes que «en superficie sigue habiendo limitaciones de movilidad».",
+          "no responde a la pregunta — El PSOE considera que los vecinos de Campamento, Lucero, Batán y Puerta del Ángel siguen sin acceso directo al túnel."
+        ]
+      },
+      "durations": {
+        "analyse": 221.2,
+        "bodies": 0.7,
+        "contrast": 4.9,
+        "gather": 0.1,
+        "narrate": 36.8,
+        "redteam": 51.6,
+        "triage": 3.1
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T1",
+      "pool": 39,
+      "picked": [
+        {
+          "title": "b13870",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870",
+          "letter": "A"
+        },
+        {
+          "title": "v1.3.0",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "letter": "A"
+        },
+        {
+          "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50262v1",
+          "letter": "F"
+        },
+        {
+          "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50264v1",
+          "letter": "F"
+        },
+        {
+          "title": "Cross-modal drifting",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50266v1",
+          "letter": "F"
+        },
+        {
+          "title": "A Maxwell-Like Hydrodynamic Description of Rotation-Velocity Patterns in Spiral Galaxies",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50268v1",
+          "letter": "F"
+        },
+        {
+          "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50269v1",
+          "letter": "F"
+        },
+        {
+          "title": "Rotational nonlinear Schrödinger equation with damping",
+          "outlet": "arxiv-search",
+          "url": "https://arxiv.org/abs/2612.50270v1",
+          "letter": "F"
+        }
+      ],
+      "gap": {
+        "query": "llama.cpp v1.3.0 release notes model sizes benchmarks MoE active parameters",
+        "reason": "El release v1.3.0 lista modelos nuevos pero falta tamaño de pesos, benchmarks y detalles de si caben en 128 GB unificada",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "llama.cpp 1.3.0 añade Relic-Y2K-20B-Chat, BitNet 2B4T y MoE cache en disco",
+        "bluf": "llama.cpp 1.3.0 añade soporte de Relic-Y2K-20B-Chat y BitNet b1.58 2B4T. La MoE cache gana nivel en disco con ajuste automático y en GPU integrada; Vulkan añade lookup, fill y book.",
+        "facts": [
+          {
+            "text": "llama.cpp publica el 31 de diciembre de 2026 la versión 1.3.0 y añade soporte de Relic-Y2K-20B-Chat (20B) y de BitNet b1.58 2B4T, entre otros modelos; la MoE cache gana un nivel de host en disco, warmup y --moe-cache-fit automático, con ajuste en GPU integrada.",
+            "quote": "Add Microsoft Aion Instruct and Relic-Y2K-20B-Chat via the Aion architecture ( #34205 , #35159 ) […] Add Microsoft BitNet b1.58 2B4T activation and conversion support ( #36177 ) […] MoE cache: add disk-backed host tier, warmup and automatic --moe-cache-fit",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Sale un modelo que cabe en 128 GB: los 20B de Relic-Y2K-20B-Chat entran en Q4 y la MoE cache con nivel en disco y ajuste en GPU integrada extiende la memoria para MoEs mayores; los benchmarks de esos modelos no salen en esta versión.",
+        "term": "probable",
+        "assumption": "Los nombres Relic-Y2K-20B-Chat y BitNet b1.58 2B4T corresponden a modelos con pesos descargables y con esos tamaños totales.",
+        "answer": {
+          "state": "parcial",
+          "text": "llama.cpp 1.3.0, del 31 de diciembre de 2026, añade Relic-Y2K-20B-Chat (20B) y BitNet b1.58 2B4T, con MoE cache de nivel en disco, ajuste automático y en GPU integrada. La fuente no informa de pesos abiertos ni de benchmarks."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El hecho 1 data la publicación en 31 de diciembre de 2026 y el extracto de la fuente no menciona fecha alguna; el resumen afirma 'Vulkan añade lookup, fill y book', que no figura en el texto fuente; el '20B' solo se deduce del nombre del modelo.",
+        "verdict": "mantener",
+        "alternative": "El nivel en disco de la MoE cache puede estar pensado para descargar RAM o para despliegues multihost sin ganar capacidad útil en un solo equipo (el I/O lastraría el rendimiento), y un 20B en Q4 (~12-14 GB) ya cabría en 128 GB sin necesidad de esa cache.",
+        "missing": "Falta el changelog completo de la v1.3.0 con su fecha real y las entradas de Vulkan/benchmarks, y la ficha del modelo Relic-Y2K-20B-Chat que confirme tamaño y pesos."
+      },
+      "story": {
+        "title": "llama.cpp v1.3.0 añade soporte de Relic-Y2K-20B-Chat y BitNet b1.58 2B4T",
+        "paragraphs": [
+          [
+            {
+              "text": "Según las notas de la versión de llama.cpp, v1.3.0 añade soporte de Relic-Y2K-20B-Chat y de BitNet b1.58 2B4T.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+                  "text": "Add Microsoft Aion Instruct and Relic-Y2K-20B-Chat via the Aion architecture"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+                  "text": "Add Microsoft BitNet b1.58 2B4T activation and conversion support"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que salga un modelo que quepa en 128 GB antes del 30 de abril de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Relic-Y2K-20B-Chat y BitNet b1.58 2B4T tienen pesos descargables y los tamaños indicados.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "Solo S1 nombra estos modelos y ninguna fuente da benchmarks; S2 y S3 tratan activaciones BF16 en Vulkan y no informan de cifras medidas.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — La caché MoE gana un nivel de host en disco, warmup y --moe-cache-fit automático, con ajuste en GPU integrada."
+        ]
+      },
+      "durations": {
+        "analyse": 225.5,
+        "bodies": 2.3,
+        "contrast": 0.5,
+        "gather": 1.7,
+        "narrate": 26.8,
+        "redteam": 101.6,
+        "triage": 4.3
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T2",
+      "pool": 39,
+      "picked": [
+        {
+          "title": "b13879",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+          "letter": "A"
+        },
+        {
+          "title": "b13874",
+          "outlet": "llama.cpp releases",
+          "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+          "letter": "A"
+        }
+      ],
+      "analysis": {
+        "title": "llama.cpp b13879 añade arenas de grafo por topología y deshabilita ROCm en Ubuntu x64",
+        "bluf": "llama.cpp publica b13879 el 1 de enero de 2027 con arenas de grafo por topología. Mantiene binarios Vulkan y deshabilita el ROCm 10.0 de Ubuntu x64. Ningún cambio cita gfx1151 ni da cifras de velocidad.",
+        "facts": [
+          {
+            "text": "La release b13879 de llama.cpp, publicada el 1 de enero de 2027, añade arenas de grafo por topología con planificadores que comparten los búferes de cálculo (PR 31156). La release lista binarios Vulkan para Ubuntu x64 y arm64 y para Windows x64 y arm64. El binario Ubuntu x64 con ROCm 10.0 aparece deshabilitado; el de Windows x64 con ROCm 10.0, disponible.",
+            "quote": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156) […] - Ubuntu x64 (ROCm 10.0) [DISABLED] […] - Windows x64 (ROCm 10.0)",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La release b13874 de llama.cpp, del 31 de diciembre de 2026, corrige la constante de arquitectura Xe2 en el shader de multiplicación de matrices int8 coopmat de Vulkan (PR 36405). La corrección nombra Xe2. La fuente no da cifras de velocidad ni menciona gfx1151.",
+            "quote": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader ( #36405 )",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Quien ejecute gfx1151 en Linux con llama.cpp seguirá usando el backend Vulkan o compilando ROCm por su cuenta, porque la release b13879 deja el binario Ubuntu x64 con ROCm 10.0 deshabilitado.",
+        "term": "probable",
+        "assumption": "El deshabilitado del binario ROCm 10.0 de Ubuntu x64 responde a un fallo de empaquetado, no a un cambio de política de soporte.",
+        "answer": {
+          "state": "parcial",
+          "text": "llama.cpp b13879 (1 de enero de 2027) añade arenas de grafo por topología; mantiene binarios Vulkan para Ubuntu y Windows y deshabilita el ROCm 10.0 de Ubuntu x64. b13874 corrige la constante Xe2 en el shader int8 coopmat. Sin cifras ni gfx1151."
+        }
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El texto fuente de b13879 se corta en CUDA y no muestra la línea de ROCm ni la de Windows, y la release anterior (b13874) ya listaba 'Ubuntu x64 (ROCm 10.0) DISABLED'; el título lo presenta como acción de b13879 y omite que es una 'Pre-release'.",
+        "verdict": "rebajar",
+        "alternative": "El binario ROCm 10.0 de Ubuntu x64 puede seguir deshabilitado por un fallo de empaquetado ya anterior (como en b13874) y reactivarse pronto, o gfx1151 puede no estar cubierto ni por ese binario ni por ROCm 10.0.",
+        "missing": "El listado completo de binarios de b13879 (ROCm y Windows) y una fuente que ligue gfx1151 con ROCm o con Vulkan en Linux."
+      },
+      "story": {
+        "title": "llama.cpp b13879 incluye binarios Vulkan para Ubuntu y su binario ROCm 10.0 está deshabilitado",
+        "paragraphs": [
+          [
+            {
+              "text": "La release incluye binarios Vulkan para Ubuntu x64 y Ubuntu arm64.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+                  "text": "[Ubuntu x64 (Vulkan)](https://github.com/ggml-org/llama.cpp/releases/download/b13879/llama-b13879-bin-ubuntu-vulkan-x64.tar.gz)"
+                },
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+                  "text": "[Ubuntu arm64 (Vulkan)](https://github.com/ggml-org/llama.cpp/releases/download/b13879/llama-b13879-bin-ubuntu-vulkan-arm64.tar.gz)"
+                }
+              ]
+            },
+            {
+              "text": "El binario Ubuntu x64 con ROCm 10.0 figura DISABLED en la release b13879.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+                  "text": "Ubuntu x64 (ROCm 10.0) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/35094)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna de las tres fuentes da cifras de velocidad ni menciona gfx1151.",
+              "kind": "nota"
+            },
+            {
+              "text": "El 19 de diciembre de 2026, la release b13523 añade bfloat16 para Vulkan en MUL_MAT y MUL_MAT_ID.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "llama.cpp releases",
+                  "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+                  "text": "La versión b13523 de llama.cpp, del 19 de diciembre de 2026, añade en Vulkan bfloat16 para MUL_MAT y MUL_MAT_ID, activaciones y destino bfloat16"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %) que quien ejecute gfx1151 en Linux siga usando Vulkan o compilando ROCm antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que el binario ROCm 10.0 deshabilitado responde a un fallo de empaquetado, no a un cambio de política de soporte.",
+              "kind": "asuncion"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: El año 2027 no aparece en las citas; solo figura \"01 Jan\". — El 1 de enero de 2027, llama.cpp publica la release b13879, que añade arenas de grafo por topología con planificadores que comparten los búferes de cálculo.",
+          "las citas no lo dicen: La cita no vincula el cambio de Xe2 con la release b13874. — La release b13874 corrige la constante de arquitectura Xe2 en el shader int8 coopmat de Vulkan.",
+          "las citas no lo dicen: La cita no dice que el binario ROCm 10.0 deshabilitado sea de la release b13523. — En esa release, ROCm 10.0 en Ubuntu x64 figura DISABLED."
+        ]
+      },
+      "durations": {
+        "analyse": 79.9,
+        "bodies": 3.6,
+        "contrast": 0.4,
+        "gather": 0.2,
+        "narrate": 40.4,
+        "redteam": 49.3,
+        "triage": 1.8
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 39,
+      "picked": [
+        {
+          "title": "Grok 5 and River-1-Base",
+          "outlet": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "River libera pesos abiertos de 2,66T parámetros el mismo día del Grok 5 cerrado",
+        "bluf": "SpaceX Super Intelligence lanzó Grok 5, 1,8T parámetros en beta cerrada, 60 en Artificial Analysis. River publicó el mismo día River-1-Base: 2,66T parámetros (52,8B activos), pesos abiertos en Hugging Face, 7,5 M$ de coste.",
+        "facts": [
+          {
+            "text": "El 31 de diciembre de 2026 SpaceX Super Intelligence anunció Grok 5: 1,8 billones de parámetros, 100 billones de tokens, 220.000 GPUs NVIDIA en 11 días, en beta cerrada; Artificial Analysis le da 60. River publicó el mismo día River-1-Base: 2,66T parámetros (52,8B activos, 1M de contexto), pesos abiertos en Hugging Face.",
+            "quote": "Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. […] River-1-Base is a “2.66T-parameter open-weight model (52.8B active, 1M context)”",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "River-1-Base llegará a una variante afinada por instrucciones accesible por API antes del 31 de marzo de 2027; Grok 5 seguirá sin pesos disponibles mientras permanezca en beta cerrada.",
+        "term": "probable",
+        "assumption": "River publica una variante instruct de su modelo base, el uso que espera Simon Willison."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "verdict": "rebajar",
+        "alternative": "Otra lectura: 'River-1-Base' es el producto de un equipo de 4 en ~60 días y podría no tener línea instruct propia; el acceso por API podría quedarlo terceros (p. ej. OpenRouter) sin que River publique nada.",
+        "missing": "Falta el anuncio/roadmap de River como fuente primaria y cualquier fuente que confirme plan de serving/API; solo hay un blog personal."
+      },
+      "story": {
+        "title": "Grok 5 iguala a Gemini 4 Neon, 25 puntos por encima de Grok 4.7",
+        "paragraphs": [
+          [
+            {
+              "text": "Artificial Analysis sitúa a Grok 5 a la par de Gemini 4 Neon, justo por detrás de los mejores modelos de OpenAI y Anthropic.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Simon Willison",
+                  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+                  "text": "Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models."
+                }
+              ]
+            },
+            {
+              "text": "La puntuación de 60 supera en 25 puntos al modelo anterior de SpaceX, Grok 4.7.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Simon Willison",
+                  "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+                  "text": "Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es tan probable como no (45–55 %), antes del 31 de marzo de 2027, que River-1-Base tenga una variante accesible por API y que Grok 5 siga sin pesos.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que River publica una variante instruct de su modelo base, el uso que espera Simon Willison.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Una sola fuente, sin documento oficial ni confirmación de otro medio; el análisis lo liga a qué modelo abierto puede correrse en un Strix Halo de 128 GB.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que el anunciante sea SpaceX Super Intelligence; las citas no nombran a quien hace el anuncio. — Según Simon Willison, SpaceX Super Intelligence anunció Grok 5, de 1,8 billones de parámetros, aún en beta cerrada.",
+          "las citas no lo dicen: Que River publique el modelo el mismo día que Grok 5; las citas no lo dicen. — El mismo día, River publica River-1-Base: 2,66 billones de parámetros, 52,8 mil millones activos y pesos abiertos en Hugging Face."
+        ]
+      },
+      "durations": {
+        "analyse": 136.8,
+        "bodies": 0.2,
+        "contrast": 0.4,
+        "gather": 0.2,
+        "narrate": 35.1,
+        "redteam": 68.8,
+        "triage": 1.7
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 55,
+      "picked": [
+        {
+          "title": "The funding records broken by European startups in 2026",
+          "outlet": "Sifted",
+          "url": "https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/",
+          "letter": "B"
+        },
+        {
+          "title": "El CDTI cierra las convocatorias 2026 de NEOTEC, Cervera y Misiones: 259 millones y un 57% para defensa",
+          "outlet": "Merca2.es",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkQ0TU8yNmdGazIxNkh6RS1MVm5vXzFlOU5QOU1ZTHhKNG55Ql9ZNHVTbzJWWTVJeTJBVDRBbjZRQXR2aTNWXzVVQkFpZ2laZVBsaVBaSUlCUkoyMEFwRHZyRTBrbVdOQm94eF96ZTc2OFNGVHZQdnQ0Zk9udTJBWWdCY2g0UjA?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El CDTI cierra las convocatorias 2026 de NEOTEC, Cervera y Misiones: 259 millones",
+        "bluf": "Sifted cifra en 81.000 millones la financiación de startups europeas en 2026. El CDTI cierra sus convocatorias 2026 de NEOTEC, Cervera y Misiones con 259 millones. Ninguna fuente informa de rondas de Madrid.",
+        "facts": [
+          {
+            "text": "Las startups europeas levantaron 81.000 millones de euros en 2026, el segundo mejor año de financiación registrado, según datos de Sifted publicados el 31 de diciembre de 2026.",
+            "quote": "Startups in Europe have raised €81bn in 2026 in what has been the second-best year on record for funding, according to Sifted data.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El CDTI cierra las convocatorias 2026 de NEOTEC, Cervera y Misiones con 259 millones y un 57% para defensa, informa Merca2.es el 31 de diciembre de 2026. La fuente no da reparto territorial ni rondas individuales.",
+            "quote": "El CDTI cierra las convocatorias 2026 de NEOTEC, Cervera y Misiones: 259 millones y un 57% para defensa",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las convocatorias del CDTI que publique en 2027 repartirán ayuda entre startups con sede en Madrid, siguiendo el alcance estatal de las convocatorias 2026 de NEOTEC, Cervera y Misiones.",
+        "term": "probable",
+        "assumption": "Que las convocatorias del CDTI mantienen alcance estatal y que hay candidaturas de startups con sede en Madrid.",
+        "answer": {
+          "state": "parcial",
+          "text": "Ninguna fuente informa de rondas de 1 M€ o más, adquisiciones o cierres de startups de Madrid. Sifted cifra en 81.000 millones de euros la financiación de las startups europeas en 2026; Merca2.es informa del cierre por el CDTI de las convocatorias 2026 de NEOTEC, Cervera y Misiones, 259 millones con 57% para defensa."
+        }
+      },
+      "lint": [
+        "startups: Respuesta 1: 'S1' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Referente",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la base (hecho 2) no dice nada del alcance territorial ni de candidaturas de Madrid; de hecho señala que la fuente no da reparto territorial, así que un lector de esa base no ve por qué las convocatorias de 2027 beneficiarán a startups madrileñas.",
+        "verdict": "retirar",
+        "alternative": "\"Cierra las convocatorias\" puede referirse solo al cierre de plazo y a la dotación anunciada, y las convocatorias de 2027 podrían tener alcance, requisitos o comunidad autónoma distinta, sin que la nota de Merca2.es lo determine.",
+        "missing": "Falta la convocatoria oficial del CDTI (BOE) con alcance territorial, plazos y dotación, y el texto íntegro de la nota de Merca2.es, no solo su titular."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "Ninguna fuente informa de rondas, adquisiciones ni cierres de startups de Madrid: S1 y S5 son datos europeos o agregados, S4 es un dato estatal del CDTI sin reparto territorial, y S6 trata de una empresa de Teruel."
+      },
+      "durations": {
+        "analyse": 51.6,
+        "bodies": 2.2,
+        "contrast": 6.4,
+        "gather": 0.1,
+        "narrate": 3.4,
+        "redteam": 23.6,
+        "triage": 2.4
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 19,
+      "picked": [
+        {
+          "title": "Fundación Sandretto Carabanchel: así será el nuevo centro de arte contemporáneo que abre en Madrid",
+          "outlet": "Qué!",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44R09wT1p4YWthS1pIcGhpVXdpZEpvbEl6dWZhZ3Z6RmRNTUcydHoxTUNzbUVZZnJnMmlLVk5vZTE1bU5VQmlYaHYzMGlCbS11QlhJTldPMkVhOGk2WHhTNHRWTUJqMV9iRmQzd2h2c1luS3hBbDY2MWpSLTVjNFk?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 98.9,
+        "triage": 1.4
+      }
+    }
+  ]
+}

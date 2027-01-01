@@ -1,0 +1,16 @@
+domain: animalshealth.es
+name: 'Animal''s Health'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Se identifica como diario digital especializado en veterinaria con redacción visible.'
+  - 'Sin resultados en verificadores, pero tampoco hay prueba externa (Wikipedia/Wikidata) que confirme su estatus de medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.animalshealth.es/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22animalshealth.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

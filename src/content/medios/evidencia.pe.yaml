@@ -1,0 +1,17 @@
+domain: evidencia.pe
+name: 'Evidencia.pe'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital peruano con contenidos periodísticos regionales, pero sin prueba externa que confirme su fiabilidad ni propietario identificado.'
+  - 'Sin resultados en verificadores de hechos, lo que no aporta confianza adicional.'
+evidence:
+  - { label: 'Página principal', url: 'https://evidencia.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22evidencia.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

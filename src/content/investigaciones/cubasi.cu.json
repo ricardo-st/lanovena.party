@@ -1,0 +1,39 @@
+{
+  "domain": "cubasi.cu",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "CubaSí (cubasi.cu) es un medio digital cubano sin propietario identificable en las pruebas (E2 no aporta datos del aviso legal). Cuba es un país sin prensa libre, y este medio opera en el ecosistema informativo estatal cubano. No se ha encontrado ninguna entrada en Wikipedia o Wikidata que lo describa como medio con criterio editorial verificable. La prueba E3 muestra contextos de desinformación en el entorno mediático cubano pero no señala específicamente a CubaSí. Sin embargo, al ser un medio de un Estado sin prensa libre, la regla indica 'revisar' antes que 'vetado', aunque su nivel de fiabilidad es muy bajo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://cubasi.cu/",
+      "own": true,
+      "text": "título: CubaSí; og:site_name: CubaSí; descripción: Noticias de Cuba y el mundo."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cubasi.cu/sobre-nosotros",
+      "own": true,
+      "text": "Pasar al contenido principal"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cubasi.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Grupo Gaviota desmiente bulo sobre negativa de entrada a cubanos - Adelante - Inicio (Adelante - Inicio) | Antonio Pacheco: de héroe a «oportunista» - Cubanet (Cubanet) | Muerte del papa provoca ola de desinformación - periodicovictoria.cu (periodicovictoria.cu) | Desinformación y discursos de odio en redes alimentan bulos racistas en países europeos - periodicovictoria.cu (periodicovictoria.cu) | Desmiente Etecsa mensaje falso en redes sociales - Victoria (Victoria)"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Madrid visibiliza más a Cuba por agresión de EEUU"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

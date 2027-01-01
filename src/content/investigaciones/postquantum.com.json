@@ -1,0 +1,39 @@
+{
+  "domain": "postquantum.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Según E2 y E3, PostQuantum.com es un blog personal de Marin Ivezic, fundador y CEO de Cryptosec. El propio medio lo describe como «my personal blog» con opiniones propias (E3). Aunque Ivezic tiene trayectoria profesional reconocible en el sector criptográfico y cuántico, se trata de un blog individual sin redacción ni equipo editorial. No hay prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad como medio de referencia; los fact checks no pudieron consultarse (HTTP 429). La antigüedad del dominio (E1) no aporta valor probatorio por sí sola. Al ser un blog personal de nicho sin criterio editorial colectivo, no cumple los requisitos para aprobación.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/postquantum.com",
+      "own": false,
+      "text": "Dominio registrado el 2007-08-19."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://postquantum.com/",
+      "own": true,
+      "text": "título: Post-Quantum, Quantum Computing, Quantum Security, PQC; og:site_name: PostQuantum.com; descripción: PostQuantum.com - Marin Ivezic - Articles and news on Quantum Computing, Quantum Security, Post-Quantum, Q-Day, Quantum Cybersecurity"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://postquantum.com/marin-ivezic/",
+      "own": true,
+      "text": "Marin Ivezic I’m Marin Ivezic. I came to quantum computing in the early 2000s through my work protecting critical infrastructure. I started out trying to understand the risks quantum computers might pose. Somewhere along the way, I became just as interested in building them. I’m the founder and CEO of Cryptosec and the founder of Applied Quantum . PostQuantum.com is my personal blog. The views I express here are my own. What I work on today At Cryptosec, we run cryptography as a managed service for large organizations. We can operate a specific service, such as code signing, or take on the day-to-day work of an enterprise cryptography department. Our clients keep custody of their keys and approve every production change. We also build and staff in-house cryptography departments, help organ…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Is the Quantum Threat Still Relevant After AI?"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

@@ -1,0 +1,18 @@
+domain: magisnet.com
+name: 'Magisnet'
+status: revisar
+kind: diario
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Se describe como periódico educativo español desde 1866, pero sin prueba externa (Wikipedia, Wikidata) que lo respalde.'
+  - 'No se identifica propietario ni empresa editora; verificadores no aportan datos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/magisnet.com' }
+  - { label: 'Página principal', url: 'https://www.magisnet.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.magisnet.com/aviso-legal-y-condiciones-de-uso/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22magisnet.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

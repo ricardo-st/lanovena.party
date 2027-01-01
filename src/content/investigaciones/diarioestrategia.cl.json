@@ -1,0 +1,53 @@
+{
+  "domain": "diarioestrategia.cl",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E3) y Wikidata (E4) confirman que Estrategia es un periódico chileno especializado en negocios y economía, con fundación en 1978 y web oficial en diarioestrategia.cl. E3 indica que forma parte de Editorial Gestión. Los verificadores no arrojaron resultados negativos (E5). El propio medio (E1, E2) describe una estructura editorial clara con secciones definidas y columnistas. Cumple los criterios de aprobación por ser un diario reconocido externamente.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.diarioestrategia.cl/",
+      "own": true,
+      "text": "título: Diario Estrategia; og:site_name: Diario Estrategia; descripción: El Diario de Negocios Independiente de Chile. Lider en Noticias de Negocios."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diarioestrategia.cl/estatica/quienes-somos",
+      "own": true,
+      "text": "viernes , 1 de enero de 2027, 00:03 Inicio » Avisos Legales Suscriptores Estrategia Data Inserciones Cifras al Cierre Automotriz Negocios \u0026 Empresas » Innovación \u0026 Emprendimiento Mercados \u0026 Tendencias Gente Minería Economía \u0026 Finanzas » Libre Competencia Banca Dinero \u0026 Inversión Estrategia Legal Internacional EstrategiaTech » Videos Destacados Ciencia \u0026 Salud » Cultura \u0026 Educación País » Compromiso Social Columnistas » Cartas al Director 48 años apoyando en la toma de decisiones de los ejecutivos y profesionales de Chile. Diario Estrategia se ganó la confianza de sus lectores gracias a su total independencia y objetividad en la información que entrega. Hoy diarioestrategia.cl ofrece información de calidad relevante y oportuna a todo el país de manera eficiente teniendo un contacto directo…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Estrategia_(diario)",
+      "own": false,
+      "text": "Estrategia (diario). Estrategia es un periódico chileno especializado en negocios y economía. Desde su fundación forma parte de Editorial Gestión."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5849564",
+      "own": false,
+      "text": "Estrategia (diario). Es: publicación periódica. Desde: 1978. Web oficial: https://www.diarioestrategia.cl/ (el dominio diarioestrategia.cl)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarioestrategia.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Condenan al expresidente de Panamá Ricardo Martinelli a diez años de prisión por el caso Odebrecht"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

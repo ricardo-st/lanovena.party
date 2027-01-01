@@ -1,0 +1,39 @@
+{
+  "domain": "ejeprime.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "EjePrime se presenta como un medio digital especializado en noticias económicas del sector inmobiliario (E2), con contenido editorial propio como titulares sobre planes de vivienda municipal (E4). El dominio está registrado desde 2016 (E1), lo que indica cierta trayectoria. Sin embargo, no se ha podido acceder a la página legal, por lo que no se conoce el propietario ni la identidad de la redacción. No hay resultados en verificadores (E3) ni referencias externas como Wikipedia o Wikidata que corroboren su fiabilidad. Al no poder identificar propietario ni redacción, y carecer de prueba externa que confirme su condición de medio periodístico establecido, no procede aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ejeprime.com",
+      "own": false,
+      "text": "Dominio registrado el 2016-08-02."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ejeprime.com/",
+      "own": true,
+      "text": "título: EjePrime | Noticias económicas del sector inmobiliario; descripción: Noticias económicas del negocio inmobiliario. Información de empresas, operaciones, inversión y los principales actores del sector."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ejeprime.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Ayuntamiento de Madrid presenta un nuevo plan para 614 viviendas en las cocheras del Metro"
+    }
+  ],
+  "failures": [
+    "legal page: no text"
+  ]
+}

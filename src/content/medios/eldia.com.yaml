@@ -1,0 +1,19 @@
+domain: eldia.com
+name: 'El Día de La Plata'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikidata lo identifica como periódico argentino con web oficial en este dominio desde 1884.'
+  - 'No aparece en listas de verificadores por desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/eldia.com' }
+  - { label: 'Página principal', url: 'https://www.eldia.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.eldia.com/politica-y-economia/loteos-ilegales-en-la-plata-citan-a-indagatoria-a-julio-garro-y-a-otros-dos-ex-funcionarios-politica-y-economia_1798666217' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3393926' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22eldia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

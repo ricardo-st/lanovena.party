@@ -1,0 +1,58 @@
+{
+  "domain": "ibtimes.com",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) y Wikidata (E5) describen International Business Times como un periódico en línea estadounidense, con propietario identificado (IBT Media) y web oficial en ibtimes.com. La regla establece que si Wikipedia o Wikidata describen el medio como periódico, diario, agencia de noticias o revista, con la web oficial en este dominio y sin señalamiento de verificadores, es aprobado aunque no conste el propietario por otras vías. Aquí sí consta propietario (E5). No hay resultados negativos en verificadores (E6), lo cual no prueba fiabilidad pero tampoco genera veto. El dominio tiene antigüedad desde 2005 (E1). Se trata de un medio digital de negocios con ediciones múltiples países; la orientación es céntrica al ser un medio de finanzas y negocios sin alineación política marcada. Veredicto: aprobado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ibtimes.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-12-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ibtimes.com/",
+      "own": true,
+      "text": "título: International Business Times - Business News, Financial news; og:site_name: International Business Times; descripción: International Business Times is the leading provider of business news and financial news from the US and around the world."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.ibtimes.com/about-us",
+      "own": true,
+      "text": "Editions Australia Edition Korea Edition Japan Edition India Edition Singapore Edition United Kingdom United States About us Contact us Terms \u0026 Conditions Privacy Policy Cookie Policy Advertise with us Editorial guidelines About Us Launched in 2006, International Business Times (IBT) is a modern digital business publication that provides global coverage of business, markets, technology, and world affairs with accuracy, fairness, and independence. In addition to the U.S. edition, IBT is currently published in four other countries, each through an independently operated national edition. Follow us on Facebook: @IBTimes Our Mission International Business Times seeks to be a trusted global authority in business journalism—illuminating how economic power, markets, technology, and institutions s…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/International_Business_Times",
+      "own": false,
+      "text": "International Business Times. periódico en línea estadounidense. El International Business Times o IBTimes es un periódico digital estadounidense de noticias y opinión sobre el comercio, negocio y el mundo empresarial. El periódico tiene cinco ediciones en inglés: Australia, Estados Unidos, la India, Reino Unido y Singapur. El periódico recibe más de 40 millones de lectores al mes. En 2013 tuvo ganancias de $21 millones (USD)."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6510653",
+      "own": false,
+      "text": "International Business Times: periódico en línea estadounidense. Es: periódico en línea. Propietario: IBT Media. Desde: 2005. Web oficial: https://www.ibtimes.com/ (el dominio ibtimes.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ibtimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Spanish gas stations must display fuel tax discounts from January"
+    }
+  ],
+  "failures": []
+}

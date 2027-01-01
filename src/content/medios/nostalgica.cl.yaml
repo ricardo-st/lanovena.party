@@ -1,0 +1,16 @@
+domain: nostalgica.cl
+name: 'Nostálgica CL'
+status: revisar
+kind: radio
+country: CL
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores); el propio medio no revela propietario ni redacción.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.nostalgica.cl/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.nostalgica.cl/quienes-somos/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22nostalgica.cl%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

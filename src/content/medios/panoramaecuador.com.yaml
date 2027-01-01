@@ -1,0 +1,18 @@
+domain: panoramaecuador.com
+name: 'Panorama Ecuador'
+status: revisar
+kind: digital
+country: EC
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Dominio registrado en 2023, sin propietario identificado y sin prueba externa (Wikipedia, Wikidata o verificadores) que avale el medio.'
+  - 'La estructura del sitio sugiere posible medio SEO/agregador; no hay verificaciones externas disponibles.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/panoramaecuador.com' }
+  - { label: 'Página principal', url: 'https://panoramaecuador.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://panoramaecuador.com/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22panoramaecuador.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

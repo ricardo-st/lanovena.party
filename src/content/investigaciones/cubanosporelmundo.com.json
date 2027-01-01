@@ -1,0 +1,26 @@
+{
+  "domain": "cubanosporelmundo.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Solo se dispone de una fecha de registro del dominio (E1), lo cual no basta para aprobar. El titular propio (E2) sugiere contenido periodístico sobre la diáspora cubana, pero no permite identificar propietario ni redacción. La home page devolvió 403 y los verificadores un 429, por lo que no hay pruebas externas (Wikipedia, Wikidata, verificadores). Sin criterio editorial verificable y sin propietario identificado, la decisión es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cubanosporelmundo.com",
+      "own": false,
+      "text": "Dominio registrado el 2011-12-01."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mag Jorge Castro denuncia agresión en una marcha por Cuba"
+    }
+  ],
+  "failures": [
+    "home page: HTTP 403",
+    "fact checks: HTTP 429"
+  ]
+}

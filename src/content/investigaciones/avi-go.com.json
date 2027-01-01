@@ -1,0 +1,44 @@
+{
+  "domain": "avi-go.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio avi-go.com es una plataforma comercial de datos e inteligencia para la aviación de negocio (E2, E3), registrada en agosto de 2023 (E1). No es un medio de comunicación ni una empresa que hable de sí misma, sino un agregador/plataforma de datos del sector aeronáutico. Sin embargo, el titular encontrado en E5 habla de aeropuertos de Oriente Medio y tráfico de Año Nuevo, lo cual no encaja con una plataforma de datos B2B de aviación de negocio; parece contenido editorial o generado sin criterio editorial claro. No hay verificaciones externas (E4) ni prueba externa alguna que respalde su fiabilidad como fuente informativa. Al no ser un medio de comunicación reconocido y publicar contenido que no corresponde a su actividad principal, se califica como revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/avi-go.com",
+      "own": false,
+      "text": "Dominio registrado el 2023-08-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://avi-go.com/",
+      "own": true,
+      "text": "título: Business Aviation Intelligence Platform | AI \u0026 Real-Time Data | Avi-Go; descripción: Discover Avi-Go — the next-gen AI-powered data platform for business aviation. From OEMs and operators to airports and MROs, access real-time insights and analytics to make faster, smarter decisions."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://avi-go.com/about-us",
+      "own": true,
+      "text": "AviNews New Dashboard Avi AI Avi-Go AI Avi Market Aircraft Search Empty Legs Trip Board Avi Data Live Flight Tracking Aviation Lookup Fold Menu Demo Insights Pricing Company ... Platform Demo Insights Pricing Company Log in Start Free Trial On a Rocketship to Success the Avi-Go Way 10000 + Members 100 + Countries 15 + Years of Experience Revolutionize Your Air Charter Business with an Innovative Marketplace Avi-Go endeavors to fulfill the business aviation industry's growing need for digitalization, automation, transparency, and enhanced security. Partnership Network Avi-Go is dedicated to broadening its network of aviation professionals, including operators, brokers, and suppliers worldwide. This expansion strengthens Avi-Go's value proposition for users, reinforcing its position as an in…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22avi-go.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los aeropuertos de Dubái y Doha operan casi con normalidad y el de Riad solo parcialmente, mientras los hubs de Oriente Medio atienden el tráfico de Año Nuevo"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,18 @@
+domain: ibtimes.com.au
+name: 'International Business Times Australia'
+status: revisar
+kind: digital
+country: AU
+language: en
+owner: 'IBTimes LLC'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital de negocios con propietario declarado (IBTimes LLC), pero sin prueba externa que lo respalde.'
+  - 'Sin resultados en verificadores; ausencia de verificación no equivale a fiabilidad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.ibtimes.com.au/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.ibtimes.com.au/about-us' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ibtimes.com.au%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

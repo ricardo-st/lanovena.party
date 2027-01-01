@@ -1,0 +1,51 @@
+{
+  "domain": "diarimes.com",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Diari Més como un periódico gratuito de Tarragona con web oficial en diarimes.com, lo que satisface el criterio de aprobación por prueba externa. El aviso legal (E3) identifica al propietario TAMEDIAXA, S.A., con datos registrales completos. La página principal (E2) confirma la línea editorial como diario digital local. No hay señalamientos en verificadores (E5). Se trata de un medio regional establecido desde 2004 con identidad corporativa transparente, aunque su fiabilidad periodística no puede evaluarse a fondo sin más contexto.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/diarimes.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-01-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.diarimes.com/",
+      "own": true,
+      "text": "título: Diari Més - El diari del Camp de Tarragona; og:site_name: diarimes.com; descripción: Les notícies més destacades al diari digital del Camp de Tarragona. Actualitat, última hora i esports"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.diarimes.com/ca/avis-legal.html",
+      "own": true,
+      "text": "\\\\n En compliment del deure d\\u2019informar recollit en article 10 de la Llei 34\\/2002, d'11 de juliol, de Serveis de la Societat de la Informaci\\u00f3 i del Comer\\u00e7 Electr\\u00f2nic, a continuaci\\u00f3 es reflecteixen les seg\\u00fcents dades:\\\\n \\\\n Empresa titular: \\\\n \\\\n TAMEDIAXA, S.A. \\\\n \\\\n C.I.F.: A-43.926.682\\\\n \\\\n Domicili: MANUEL DE FALLA, 12. Baixos \\u2013 43005 TARRAGONA \\\\n \\\\n Dades registrals: Registre Mercantil de Tarragona, Tom 2368, Foli 156, Fulla T-37553, Inscripci\\u00f3 1\\u00b0, Data 06\\/11\\/2007\\\\n \\\\n Tel\\u00e8fon: 977 211 154\\\\n \\\\n Correu electr\\u00f2nic: rgpd@mestarragona.com \\\\n OBJECTE \\\\n El responsable posa a disposici\\u00f3 dels usuaris el present document amb el qual pret\\u00e9n donar compliment del que disposa la normativa vigent en mat\\u00e8ria de pr…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17023774",
+      "own": false,
+      "text": "Diari Més: medio de comunicación gratuito de Tarragona. Es: periódico. Desde: 2004. Web oficial: https://www.diarimes.com/ (el dominio diarimes.com)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22diarimes.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El reusense Oriol Enguany expondrá en Bélgica y en la feria ARCO de Madrid"
+    }
+  ],
+  "failures": []
+}

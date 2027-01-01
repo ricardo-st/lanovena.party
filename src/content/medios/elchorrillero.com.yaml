@@ -1,16 +1,15 @@
 domain: elchorrillero.com
 name: 'El Chorrillero'
-status: revisar
+status: vetado
 kind: digital
 country: AR
 language: es
 orientation: n/a
 admiralty: F
 reasons:
-  - 'Sin pruebas externas (Wikipedia, verificadores) que confirmen identidad ni fiabilidad.'
-  - 'Home page inaccesible; no se puede verificar propietario ni redacción.'
+  - 'Sin acceso a la web, sin propietario identificado, sin respaldo externo (Wikipedia/Wikidata) y sin presencia en verificadores.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/elchorrillero.com' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elchorrillero.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-28
+vettedAt: 2027-01-01
 vettedBy: modelo

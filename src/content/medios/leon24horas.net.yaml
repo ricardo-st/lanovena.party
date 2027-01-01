@@ -1,0 +1,17 @@
+domain: leon24horas.net
+name: 'León 24 Horas'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio.'
+  - 'No se ha podido acceder a la página legal; propietario y redacción desconocidos.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/leon24horas.net' }
+  - { label: 'Página principal', url: 'https://www.leon24horas.net/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22leon24horas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

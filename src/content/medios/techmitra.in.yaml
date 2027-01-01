@@ -1,0 +1,19 @@
+domain: techmitra.in
+name: 'TechMitra'
+status: vetado
+kind: blog
+country: IN
+language: en
+owner: 'Ayush Singhal'
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Dominio recién registrado (junio 2025) y operado por una sola persona sin redacción identificable.'
+  - 'Sin verificaciones externas ni presencia en Wikipedia/Wikidata; perfil de blog de nicho o granja SEO.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/techmitra.in' }
+  - { label: 'Página principal', url: 'https://techmitra.in/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://techmitra.in/about-us/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22techmitra.in%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

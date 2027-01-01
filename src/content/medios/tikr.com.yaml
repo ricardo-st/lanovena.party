@@ -1,0 +1,17 @@
+domain: tikr.com
+name: 'TIKR.com'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: F
+reasons:
+  - 'El sitio se describe a sí mismo como plataforma de herramientas de inversión, no como medio de comunicación.'
+  - 'No hay resultados en verificadores ni referencias externas que avalen su condición de medio informativo.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/tikr.com' }
+  - { label: 'Página principal', url: 'https://www.tikr.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.tikr.com/about-us' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tikr.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

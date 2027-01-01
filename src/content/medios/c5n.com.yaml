@@ -1,0 +1,19 @@
+domain: c5n.com
+name: 'C5N'
+status: aprobado
+kind: television
+country: AR
+language: es
+owner: 'Grupo Indalo'
+orientation: cen-der
+admiralty: B
+reasons:
+  - 'Wikidata identifica C5N como cadena de televisión argentina con propietario conocido (Grupo Indalo) y web oficial en este dominio.'
+  - 'Los verificadores no señalan al medio como fuente sistemática de desinformación.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/c5n.com' }
+  - { label: 'Página principal', url: 'https://www.c5n.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5030977' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22c5n.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

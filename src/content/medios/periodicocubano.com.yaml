@@ -1,0 +1,20 @@
+domain: periodicocubano.com
+name: 'Periódico Cubano'
+status: revisar
+kind: digital
+country: US
+language: es
+orientation: cen-der
+admiralty: C
+reasons:
+  - 'Wikidata confirma existencia como medio digital, pero no consta propietario ni redacción identificados.'
+  - 'Medio centrado en Cuba, país sin prensa libre; no se puede descartar influencia estatal.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/periodicocubano.com' }
+  - { label: 'Página principal', url: 'https://www.periodicocubano.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.periodicocubano.com/politica-de-colaboracion/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Granma_(peri%C3%B3dico)' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q132677613' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22periodicocubano.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

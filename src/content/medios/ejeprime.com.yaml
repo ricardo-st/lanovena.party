@@ -1,0 +1,17 @@
+domain: ejeprime.com
+name: 'EjePrime'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Medio digital especializado en sector inmobiliario con contenido editorial identificable.'
+  - 'No se ha identificado propietario ni redacción; sin prueba externa (Wikipedia, verificadores) que respalde su fiabilidad.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ejeprime.com' }
+  - { label: 'Página principal', url: 'https://www.ejeprime.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ejeprime.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

@@ -1,0 +1,39 @@
+{
+  "domain": "evidencia.pe",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "E1 y E2 muestran un medio peruano con contenidos de política, medio ambiente y sucesos en Arequipa y otras regiones. E2 menciona a una autora (Carol Cahuaya del Castillo), lo que sugiere al menos una redacción mínima, pero no se identifica propietario ni empresa editora. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fiabilidad del medio; E3 confirma ausencia de resultados en verificadores, lo cual no es positivo por sí solo. El contenido parece legítimo (periodismo regional), pero sin verificación externa ni información de propiedad clara, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://evidencia.pe/",
+      "own": true,
+      "text": "título: Inicio - Evidencia.pe; og:site_name: Evidencia.pe; descripción: Search for: Buscar Search Arequipa Política Portada Comuna provincial firmó contrato con joven de 20"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://evidencia.pe/madre-de-dios-operativo-mineria-ilegal-inambari-perdidas-23-millones/",
+      "own": true,
+      "text": "Saltar al contenido TAMBIEN PUEDES LEER Activan búsqueda nacional por turista estadounidense desaparecida en Cusco A estos equipos se suman tres motocicletas, miles de metros de mangueras y tuberías, además de diversos materiales empleados en las labores de extracción aurífera. Avanza hacia zonas protegidas Pese a las constantes operaciones de interdicción, la pérdida de bosques por la actividad minera sigue incrementándose en Madre de Dios, región que acumula 147 mil 599 hectáreas deforestadas y concentra el 96.5% de la superficie afectada por la extracción aurífera en la Amazonía peruana, según información difundida por CooperAcción en diciembre de 2026. Solo entre enero y septiembre de este año se perdieron 7 mil 306 hectáreas, superando la extensión deforestada durante todo 2025. De es…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22evidencia.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Construyen velatorios donde debían ejecutarse canchas deportivas en Juliaca"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

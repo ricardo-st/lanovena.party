@@ -1,0 +1,19 @@
+domain: ellitoral.com.ar
+name: 'El Litoral'
+status: aprobado
+kind: diario
+country: AR
+language: es
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata identifica El Litoral como periódico de Corrientes (Argentina) con web oficial en ellitoral.com.ar; la página principal confirma actividad periodística.'
+  - 'Sin hallazgos negativos en verificadores.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/ellitoral.com.ar' }
+  - { label: 'Página principal', url: 'https://www.ellitoral.com.ar/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Litoral' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q2834221' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22ellitoral.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

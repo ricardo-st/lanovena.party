@@ -1,0 +1,16 @@
+domain: agenciapi.co
+name: 'Agencia de Periodismo Investigativo (Agenciapi.co)'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Aviso legal / quiénes somos vacío; no se identifica propietario ni redacción.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que avale el medio.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.agenciapi.co/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.agenciapi.co/quienes-somos' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22agenciapi.co%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

@@ -1,0 +1,16 @@
+domain: sdxcentral.com
+name: 'SDxCentral'
+status: revisar
+kind: digital
+language: en
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la identidad del medio.'
+  - 'Dominio registrado desde 2013, pero la fecha sola no aprueba.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/sdxcentral.com' }
+  - { label: 'Página principal', url: 'https://www.sdxcentral.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22sdxcentral.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

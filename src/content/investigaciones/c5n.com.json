@@ -1,0 +1,46 @@
+{
+  "domain": "c5n.com",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) confirma que C5N es un canal de televisión argentino propiedad de Grupo Indalo, con web oficial en c5n.com, lo que satisface el criterio de aprobación por ser un medio descrito como cadena de televisión con dominio verificado. La página principal (E2) muestra actividad editorial activa y titulares reales (E5). El registro del dominio es antiguo (E1, 2006). Los verificadores (E4) no señalan al medio como fuente de desinformación; los resultados citados son sobre fact-checking en general y una nota específica de Chequeado, pero no indican patrones de contenido falso repetido atribuidos a C5N como medio. Al ser un canal de noticias tradicional con propietario identificado y respaldo externo, se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/c5n.com",
+      "own": false,
+      "text": "Dominio registrado el 2006-03-29."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.c5n.com/",
+      "own": true,
+      "text": "título: Todas las noticias de Argentina y el mundo | c5n.com; descripción: Conocé las últimas novedades al instante. Con la mejor información y periodistas especializados las 24 horas"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5030977",
+      "own": false,
+      "text": "C5N: canal de noticias de Argentina. Es: emisora de televisión, canal de televisión temático. Propietario: Grupo Indalo. País: Argentina. Desde: 2007. Web oficial: https://www.c5n.com/ (el dominio c5n.com)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22c5n.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Es falso que C5N publicó la noticia del atentado a Cristina Fernández de Kirchner antes de que ocurriera - Chequeado (Chequeado) | Reverso 2025: vuelve la alianza cívico-periodística contra la desinformación electoral en Argentina - Chequeado (Chequeado)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Qué se viene en el mundo en 2027: la agenda internacional, mes a mes"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

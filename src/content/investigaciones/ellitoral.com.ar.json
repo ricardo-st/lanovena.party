@@ -1,0 +1,53 @@
+{
+  "domain": "ellitoral.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Litoral como periódico de Corrientes, Argentina, con web oficial en ellitoral.com.ar, lo que coincide con el dominio evaluado. La página principal (E2) muestra contenido periodístico regional coherente. No se encontró página legal ni propietario identificado, pero la regla establece que si Wikidata o Wikipedia describen el medio como periódico con la web oficial en este dominio y los verificadores no lo señalan, es aprobado. Los verificadores (E5) no muestran resultados negativos. Se aprueba.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/ellitoral.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2015-11-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.ellitoral.com.ar/",
+      "own": true,
+      "text": "título: El Litoral | Novedades de Corrientes; og:site_name: El Litoral; descripción: Explorá la actualidad de la región del Litoral Argentino. Reportajes, noticias y novedades que capturan la esencia única de nuestra tierra."
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/El_Litoral",
+      "own": false,
+      "text": "El Litoral. página de desambiguación de Wikimedia. El Litoral puede referirse a:"
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2834221",
+      "own": false,
+      "text": "El Litoral: newspaper of Corrientes, Argentina. Es: periódico. Web oficial: http://www.ellitoral.com.ar/ (el dominio ellitoral.com.ar)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22ellitoral.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Caso Niño Rayo: se confirmó el juicio contra el psicólogo acusado de abuso sexual infantil"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

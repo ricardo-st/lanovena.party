@@ -1,0 +1,39 @@
+{
+  "domain": "leon24horas.net",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio fue registrado en 2019 (E1) y la propia web se presenta como medio de noticias local de León (E2), pero no hay página legal accesible ni propietario identificable. No existe entrada en Wikipedia, Wikidata ni verificadores (E3), por lo que no se puede confirmar su condición de medio con criterio editorial ni descartar que sea una operación SEO o granja de contenido. El titular de E4 sugiere un tono muy personal/editorialista, no periodístico neutro. Sin prueba externa alguna que respalde su fiabilidad y sin posibilidad de verificar propiedad ni redacción, la decisión es \"revisar\".",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/leon24horas.net",
+      "own": false,
+      "text": "Dominio registrado el 2019-10-24."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.leon24horas.net/",
+      "own": true,
+      "text": "título: Noticias de León | León24horas — Actualidad, sucesos y deportes; og:site_name: León 24 Horas; descripción: Últimas noticias de León y provincia: actualidad, sucesos, deportes, cultura y opinión. Información veraz y actualizada las 24 horas del día."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22leon24horas.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "¡Viva el vino! Un retrato, abrazos, brindis y una comida ¿para festejar la corrupción?"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

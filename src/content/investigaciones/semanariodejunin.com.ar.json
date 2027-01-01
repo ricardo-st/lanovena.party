@@ -1,0 +1,39 @@
+{
+  "domain": "semanariodejunin.com.ar",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un semanario digital regional con sede en Junín, provincia de Buenos Aires (E2, E3). Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su existencia ni trayectoria. El aviso legal es autodeclarado y no identifica propietario ni equipo redactor concreto (E3). Los verificadores no pudieron consultarse (HTTP 429), por lo que no se puede confirmar ni que sea fiable ni que tenga problemas. La antigüedad del dominio (E1) sola no basta para aprobar. Sin prueba externa y sin propietario identificado, la decisión es revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/semanariodejunin.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2016-03-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://semanariodejunin.com.ar/",
+      "own": true,
+      "text": "título: Semanario de Junín; og:site_name: Semanario de Junín"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://semanariodejunin.com.ar/quienes-somos/",
+      "own": true,
+      "text": "viernes 1 de enero de 2027 PORTADA LOCALES MUNICIPIO BONAERENSES NACIONALES INTERNACIONALES POLICIALES OPINIÓN CULTURA HUMOR POLÍTICO DEPORTES SERVICIOS A LA COMUNIDAD 1/1/27 --\u003e PORTADA LOCALES MUNICIPIO BONAERENSES NACIONALES INTERNACIONALES POLICIALES OPINIÓN CULTURA HUMOR POLÍTICO DEPORTES SERVICIOS A LA COMUNIDAD --\u003e Quiénes somos Cuando un tema de mucho que hablar, leé todo lo que haya que decir. Periodismo de largo aliento. Semanario de Junín es uno de los medios de comunicación y periódicos periodísticos de mayor trayectoria e influencia regional en el partido de Junín y el noroeste de la provincia de Buenos Aires. Perfil y Características Principales Línea editorial: Se caracteriza por un periodismo de investigación, análisis político local y provincial, denuncias comunitarias y s…"
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El año que sacudió a Junín: un femicidio conmocionante y un escándalo en la fuerza"
+    }
+  ],
+  "failures": [
+    "fact checks: HTTP 429"
+  ]
+}

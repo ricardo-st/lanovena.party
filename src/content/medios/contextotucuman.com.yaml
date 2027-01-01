@@ -1,0 +1,17 @@
+domain: contextotucuman.com
+name: 'Contexto Tucumán'
+status: vetado
+kind: digital
+country: AR
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin página legal ni prueba externa que identifique propietario ni redacción.'
+  - 'No aparece en Wikipedia ni Wikidata como medio reconocido.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/contextotucuman.com' }
+  - { label: 'Página principal', url: 'https://www.contextotucuman.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22contextotucuman.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

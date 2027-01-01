@@ -1,0 +1,44 @@
+{
+  "domain": "cubitanow.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "CubitaNOW es un portal digital centrado en la comunidad cubana, registrado desde 2017 (E1). El propio medio describe su misión y valores editoriales (E2, E3), pero no se identifica propietario ni equipo redactor con nombres propios. No hay pruebas externas de verificadores (Maldita, Newtral, EFE Verifica) ni de Wikipedia o Wikidata que corroboren su fiabilidad editorial. Los titulares encontrados en Google News (E4) son notas policiales ordinarias donde 'falso' forma parte del contenido noticiado, no verificaciones sobre el medio. Al carecer de prueba externa que respalde su credibilidad, y dado que solo consta lo que el medio dice de sí mismo, no puede aprobarse; se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/cubitanow.com",
+      "own": false,
+      "text": "Dominio registrado el 2017-03-13."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://cubitanow.com/",
+      "own": true,
+      "text": "título: CubitaNOW - Noticias de Cuba, EE.UU. y el Mundo; og:site_name: CubitaNOW; descripción: Portal de noticias líder en información sobre Cuba, Estados Unidos, Internacional, Deportes y Entretenimiento."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://cubitanow.com/nosotros",
+      "own": true,
+      "text": "CubitaNOW 🔍 ☰ Cuba Miami Arte y Cultura Deportes Venezuela América Latina Estados Unidos Europa Tecnología Ciencia y Salud Lo más leído El Tiempo Descarga la App 🔍 Nosotros Conectando a los cubanos alrededor del mundo Nuestra Misión CubitaNOW es un espacio dedicado a todos los cubanos con el fin de la unión a través del debate con respeto, el entretenimiento y la nostalgia en momentos difíciles para el pueblo de Cuba. Nuestra misión es informar y entretener a cada cubano alrededor del mundo, creando un puente de comunicación que trasciende fronteras y distancias. Nos comprometemos a mantener viva la esencia de nuestra cultura y tradiciones mientras mantenemos a nuestra comunidad informada sobre los acontecimientos más relevantes. Nuestra Visión Aspiramos a ser el medio de comunicación digi…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22cubitanow.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Estafan a familia de inmigrantes en Texas con falso abogado creado con IA - CubitaNOW (CubitaNOW) | Falso trabajador social entra a la casa de una jubilada en Cárdenas y le roba comida y dinero - CubitaNOW (CubitaNOW) | Alertan en Santiago de Cuba sobre falso babalawo que pide prendas de valor - CubitaNOW (CubitaNOW) | Falso agente de ICE vuelve a caer; operativo SWAT sorprende a hombre acusado de amenazar a comerciante(Video) - CubitaNOW (CubitaNOW) | Detectan billete falso de 5.000 pesos en un comercio de Manzanillo - CubitaNOW (CubitaNOW)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Periodista cubano denuncia golpes y empujones en protesta de la izquierda en Madrid(Video)"
+    }
+  ],
+  "failures": []
+}

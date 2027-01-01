@@ -1,0 +1,58 @@
+{
+  "domain": "periodicocubano.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E5) confirma que Periódico Cubano es un sitio web de noticias con dominio periodicocubano.com, pero no lo describe como periódico tradicional sino como plataforma digital. No hay entrada en Wikipedia sobre este medio; la referencia a Granma (E4) es irrelevante para este dominio. El aviso legal (E3) no identifica propietario ni redacción. Los titulares (E3, E7) sugieren una línea editorial derechista y crítica con el régimen cubano, con contenido sensacionalista. Al ser un medio centrado en Cuba —país sin prensa libre— y no poder determinar si es financiado o influenciado por actores gubernamentales, se aplica la regla de 'revisar' para medios de Estados sin prensa libre.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/periodicocubano.com",
+      "own": false,
+      "text": "Dominio registrado el 2012-05-14."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.periodicocubano.com/",
+      "own": true,
+      "text": "título: Periódico Cubano: Noticias de Cuba; og:site_name: Periódico Cubano; descripción: Noticias de Cuba ¡Cancelan el parole humanitario! Nuevas opciones para los cubanos. Últimas medidas del gobierno de Miguel Díaz-Canel."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.periodicocubano.com/politica-de-colaboracion/",
+      "own": true,
+      "text": "Saltar al contenido Publicidad CUBA EEUU MUNDO FARÁNDULA DEPORTES OPINIÓN VERIFICACIÓN CHARADA TASA CONFIRMADO Instalan misiles en las lomas de Bejucal apuntando hacia EEUU Menú PORTADA NOTICIAS DE CUBA ESTADOS UNIDOS PAROLE HUMANITARIO LEY DE NIETOS ESPAÑA FARÁNDULA CHARADA CUBANA TASA DE CAMBIO MUNDO DEPORTES OBITUARIO HORÓSCOPO OPINIÓN COCINA CUBANA EL TIEMPO EN CUBA DESCARGAR APLICACIÓN Buscar noticias Buscar noticias Buscar Noticias destacadas Díaz-Canel pide diálogo a EEUU al finalizar el año, pero fija sus condiciones Periódico Cubano · 31 diciembre 2026 2:15 pm Movilización militar en La Habana: blindados en la Plaza de la Revolución y soldados en otros puntos de la capital Periódico Cubano · 31 diciembre 2026 12:19 pm Últimas noticias EEUU emite alerta de seguridad para todo el Ca…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Granma_(peri%C3%B3dico)",
+      "own": false,
+      "text": "Granma (periódico). diario cubano, órgano oficial del Comité Central del Partido Comunista de Cuba. Granma es un periódico cubano fundado en 1965, que es el Órgano Oficial del Comité Central del Partido Comunista de Cuba. Su nombre proviene del yate que transportó desde México a Fidel Castro y otros ochenta y dos expedicionarios a las costas cubanas en 1956, dando inicio a una guerra civil de dos años que culminaría con el triunfo de la Revolución cubana el 1 de enero de 1959. La palabra granma proviene de una informal corrupción gráfica y fonética de la palabra grandma, diminutivo en inglés de grandmother."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q132677613",
+      "own": false,
+      "text": "Periódico Cubano: Plataforma digital de noticias enfocada en Cuba. Es: sitio web de noticias, medio informativo, empresa de medios. Web oficial: https://www.periodicocubano.com/ (el dominio periodicocubano.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22periodicocubano.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Mag Jorge Castro denuncia golpes y empujones de simpatizantes del régimen cubano en España"
+    }
+  ],
+  "failures": []
+}

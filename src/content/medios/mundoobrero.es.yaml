@@ -1,0 +1,17 @@
+domain: mundoobrero.es
+name: 'Mundo Obrero'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Partido Comunista de España'
+orientation: izq
+admiralty: B
+reasons:
+  - 'Wikidata identifica al medio como publicación periódica del PCE con propietario y fecha de inicio claros.'
+  - 'Sin señalamientos en verificadores de hechos.'
+evidence:
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q3310959' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22mundoobrero.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

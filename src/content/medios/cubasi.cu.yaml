@@ -1,0 +1,17 @@
+domain: cubasi.cu
+name: 'CubaSí'
+status: revisar
+kind: digital
+country: CU
+language: es
+orientation: n/a
+admiralty: E
+reasons:
+  - 'Medio cubano sin propietario ni redacción identificables.'
+  - 'Opera desde Cuba, país sin prensa libre; se aplica criterio de revisión para medios estatales de regímenes sin libertad de prensa.'
+evidence:
+  - { label: 'Página principal', url: 'https://cubasi.cu/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cubasi.cu/sobre-nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cubasi.cu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

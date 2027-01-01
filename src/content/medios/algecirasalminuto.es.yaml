@@ -1,0 +1,15 @@
+domain: algecirasalminuto.es
+name: 'Algeciras al Minuto'
+status: vetado
+kind: blog
+country: ES
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin página accesible ni estructura editorial verificable; solo se conoce un titular local.'
+  - 'Sin presencia en verificadores ni en fuentes externas de referencia.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22algecirasalminuto.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "techmitra.in",
+  "status": "vetado",
+  "vettedAt": "2027-01-01",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio se registró el 11 de junio de 2025 (E1), lo cual es muy reciente. La página describe a TechMitra como una plataforma independiente fundada y gestionada por una sola persona, Ayush Singhal (E3), quien actúa como fundador, editor y redactor. El contenido mezcla noticias, tutoriales, reseñas y prompts de IA, con un estilo que recuerda a un blog personal o granja de contenido SEO (E2, E3). No hay resultados en verificadores (E4) ni referencias externas (Wikipedia, Wikidata) que avalen su criterio editorial. Se trata de un sitio de nicho sin equipo redaccional identificable más allá del propietario, registrado hace poco, con estructura típica de blog/SEO. Sin pruebas externas que lo respalden como medio fiable, la calificación es vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/techmitra.in",
+      "own": false,
+      "text": "Dominio registrado el 2025-06-11."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://techmitra.in/",
+      "own": true,
+      "text": "título: TechMitra: Latest Tech News, Tech Guides, Fixes \u0026 Tested Reviews; og:site_name: techmitra.in; descripción: Practical tech guides, fixes and hands-on reviews for Indian users. AI tools, hosting, web tips and solar, tested by me. Latest tech News only when verified."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://techmitra.in/about-us/",
+      "own": true,
+      "text": "Skip to content Home Tools हिन्दी Services Contact US Home Tools हिन्दी Services Contact US Our Categories Mobile \u0026 Telecom Latest AI News Tech Innovations News Press Releases AI Tutorials \u0026 Deep-Dive Case Studies Ready To Use AI Prompts Buying Guides \u0026 Reviews Tech How-To Guides \u0026 Everyday Explanations Website Knowledge \u0026 Tips Global Tech News Green Tech Mobile \u0026 Telecom Latest AI News Tech Innovations News Press Releases AI Tutorials \u0026 Deep-Dive Case Studies Ready To Use AI Prompts Buying Guides \u0026 Reviews Tech How-To Guides \u0026 Everyday Explanations Website Knowledge \u0026 Tips Global Tech News Green Tech About Us Last Updated: July 2026 TechMitra is an independent technology news and insights platform founded and managed by Ayush Singhal. Our mission is simple — to make technology easier, cle…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22techmitra.in%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Open Weight Language Models: What They Are \u0026 Why They Matter"
+    }
+  ],
+  "failures": []
+}

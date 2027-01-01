@@ -1,0 +1,18 @@
+domain: cubitanow.com
+name: 'CubitaNOW'
+status: revisar
+kind: digital
+country: US
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme fiabilidad editorial.'
+  - 'No se identifica propietario ni redacción con nombres propios.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/cubitanow.com' }
+  - { label: 'Página principal', url: 'https://cubitanow.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://cubitanow.com/nosotros' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cubitanow.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-01
+vettedBy: modelo

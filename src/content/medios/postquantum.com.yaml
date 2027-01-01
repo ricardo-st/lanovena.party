@@ -1,0 +1,17 @@
+domain: postquantum.com
+name: 'PostQuantum.com'
+status: revisar
+kind: blog
+language: en
+owner: 'Marin Ivezic'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Blog personal de un individuo, sin redacción ni equipo editorial.'
+  - 'Sin prueba externa (Wikipedia, verificadores) que avale la fuente.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/postquantum.com' }
+  - { label: 'Página principal', url: 'https://postquantum.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://postquantum.com/marin-ivezic/' }
+vettedAt: 2027-01-01
+vettedBy: modelo
