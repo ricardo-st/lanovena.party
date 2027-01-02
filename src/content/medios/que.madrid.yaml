@@ -4,14 +4,14 @@ status: revisar
 kind: digital
 country: ES
 language: es
-orientation: n/a
-admiralty: F
+orientation: cen-der
+admiralty: D
 reasons:
-  - 'Sin prueba externa (Wikipedia, Wikidata) que identifique el medio ni propietario conocido.'
-  - 'Sin página legal accesible ni información de redacción.'
+  - 'Sin prueba externa de identidad editorial; titular duplicado sugiere posible contenido copiado o generado.'
+  - 'Sin página legal ni propietario identificado.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/que.madrid' }
   - { label: 'Página principal', url: 'https://www.que.madrid/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22que.madrid%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-25
+vettedAt: 2027-01-02
 vettedBy: modelo

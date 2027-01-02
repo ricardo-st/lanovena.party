@@ -1,9 +1,9 @@
 {
   "domain": "estenerife.com",
   "status": "revisar",
-  "vettedAt": "2026-12-18",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El dominio se registró en 2020 (E1) y la web se presenta como medio de noticias de Tenerife y Canarias (E2, E3), pero no hay ninguna prueba externa que lo respalde: ni Wikipedia, ni Wikidata, ni verificadores. La ausencia de resultados en verificadores (E4) no es indicativa de fiabilidad. El aviso legal (E3) muestra una estructura editorial elaborada con secciones bien definidas, pero tampoco revela propietario ni equipo redactor identificable. Sin al menos una prueba externa que confirme la existencia y seriedad del medio, no puedo aprobarlo; sin embargo, tampoco hay indicios claros de granja de contenido o desinformación que justifiquen el veto. Queda en revisión.",
+  "reasoning": "El medio se presenta como un diario digital de noticias locales de Tenerife y Canarias (E2, E3), con contenido editorial variado (sucesos, política, meteorología, deportes). Sin embargo, no hay ninguna prueba externa que lo respalde: no consta en Wikipedia ni Wikidata (E4 solo muestra ausencia de resultados en verificadores, lo cual no es positivo ni negativo por sí mismo). El aviso legal (E3) no revela propietario ni equipo editorial identificable. La fecha de registro del dominio es de 2020 (E1), lo cual es demasiado reciente y por sí solo no aporta fiabilidad. Sin verificación externa, sin propietario conocido y sin redacción identificable, no puedo aprobarlo; pero tampoco hay pruebas de que sea una granja de contenido o un bulo. Queda en revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://estenerife.com/aviso-legal/",
       "own": true,
-      "text": "Saltar al contenido Viernes, 18 de diciembre de 2026 · 03:07 · Santa Cruz de Tenerife 18° El tiempo 2,0 Terremotos Gasolineras Horóscopos Juegos ⌘K Leve Moderado Fuerte Mayor Nw Gáldar hace 8 h · 11 km 30 en 10 días Calima Buena Buena Moderada Alta Episodio TF 7 GC 10 FV 12 03:05 Canarias Canarias La actualidad del archipiélago. Toda la sección → Sociedad El rescate de un velero polaco en Canarias que acabó en los tribunales Astronomía La ‘Luna Fría’ de Nochebuena será la superluna más brillante y grande desde 2018 Política Vox y la ‘remigración’: PP y Coalición Canaria exigen una definición clara del concepto Cultura Quevedo recibe ofertas de balcones históricos en Canarias para su próximo concierto íntimo Arico Arico aprueba una subida del 92% en la tasa de basura: de 60 a 115 euros en 2…"
+      "text": "Saltar al contenido Sábado, 2 de enero de 2027 · 03:05 · Santa Cruz de Tenerife 18° El tiempo 1,5 Terremotos Gasolineras Horóscopos Juegos ⌘K Leve Moderado Fuerte Mayor Sw Guía De Isora hace 7 h · 19 km 30 en 10 días Calima Buena Buena Moderada Alta Episodio TF 15 GC 19 FV 28 03:04 Canarias Canarias La actualidad del archipiélago. Toda la sección → Meteorología La AEMET eleva al 70% la probabilidad de lluvia en la cabalgata de Reyes de Lanzarote y Fuerteventura Salud Camellos en Canarias: los anticuerpos del MERS que reabren el debate sanitario Internacional Canarias propone a la UE una alianza portuaria con Canadá para reforzar su papel en el Atlántico Sucesos Muere un joven de 21 años en la TF-5 tras volcar su turismo en La Laguna Cine Prime Video estrena mañana En la zona gris en Teneri…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Las pensiones mínimas suben hasta un 14,2% en 2027: consulta las nuevas cuantías del BOE"
+      "text": "Feijóo, a un paso de La Moncloa: 186 votos y la coalición con Vox en el aire #Investidura2027"
     }
   ],
   "failures": []

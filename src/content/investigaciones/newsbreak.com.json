@@ -1,0 +1,58 @@
+{
+  "domain": "newsbreak.com",
+  "status": "vetado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "Wikipedia (E4) describe NewsBreak como una plataforma de agregación de noticias locales fundada en 2015, y Wikidata (E5) lo confirma como 'agregador de noticias'. Lo más grave es que la propia Wikipedia señala que Reuters y NBC News criticaron a NewsBreak por contener historias generadas por IA y erróneas, lo que encaja directamente con el criterio de vetado para granjas de contenido o agregadores escritos con IA. El propio medio se presenta como un agregador que recopila contenidos de terceros (E3), no como redacción propia con periodistas identificables. La ausencia de resultados en verificadores (E6) no compensa las críticas documentadas por medios de referencia. Veredicto: vetado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/newsbreak.com",
+      "own": false,
+      "text": "Dominio registrado el 1997-09-03."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.newsbreak.com/",
+      "own": true,
+      "text": "título: NewsBreak: Local News \u0026 Alerts; og:site_name: NewsBreak; descripción: NewsBreak is the best local source for news, videos, and information on safety, accidents, sports, business, celebrity updates, stock market trends, and more."
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.newsbreak.com/about",
+      "own": true,
+      "text": "Company What we do Who We Are Careers Contributors Publishers Advertisers Partners Contributors Publishers Advertisers Advertisers Resources Podcasts Blog Scroll down Get the app The best news publications across the country. All in one place No need to waste time jumping around to different websites and newspapers — NewsBreak has all the news you need from the publishers you trust. News by your zipcode All your local and breaking news, right at your fingertips. See why 50M readers have made NewsBreak their go-to source for all things local. Original content — powered by trusted local voices Top independent journalists, subject-matter experts, and local voices from around the country come together on NewsBreak to help fill the voids created by local news deserts. Over 50 Million Users Welc…"
+    },
+    {
+      "id": "E4",
+      "label": "Wikipedia (en)",
+      "url": "https://en.wikipedia.org/wiki/NewsBreak",
+      "own": false,
+      "text": "NewsBreak. News aggregation platform. NewsBreak is a local news aggregation platform founded in 2015. It provides a mobile app and website to deliver geographically specific news to users. The company is headquartered in Mountain View, California, with offices in New York, Beijing and Shanghai. NewsBreak is only available in the United States. The app has been criticized by Reuters and NBC News for containing AI generated and erroneous stories."
+    },
+    {
+      "id": "E5",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q128164716",
+      "own": false,
+      "text": "NewsBreak: news aggregation app. Es: agregador de noticias. Web oficial: https://www.newsbreak.com/ (el dominio newsbreak.com)."
+    },
+    {
+      "id": "E6",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22newsbreak.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E7",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Dogecoin, Shiba Inu Lost Nearly $50B in 2 Years: What Is Going On?"
+    }
+  ],
+  "failures": []
+}

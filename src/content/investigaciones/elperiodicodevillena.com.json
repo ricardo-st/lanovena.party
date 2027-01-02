@@ -1,0 +1,44 @@
+{
+  "domain": "elperiodicodevillena.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene registro desde 2005 (E1) y se presenta como diario digital local de Villena (E2), pero no hay prueba externa que lo respalde: no consta en Wikipedia, Wikidata ni verificadores (E4). El aviso legal (E3) no identifica propietario ni empresa editora con nombre concreto. Sin verificación externa y sin propietario identificado, la evidencia es insuficiente para aprobarlo. Se deriva a revisión.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/elperiodicodevillena.com",
+      "own": false,
+      "text": "Dominio registrado el 2005-08-01."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://elperiodicodevillena.com/",
+      "own": true,
+      "text": "título: El Periódico de Villena; og:site_name: El Periódico de Villena; descripción: Diario digital de la ciudad de Villena (Alicante, España)"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elperiodicodevillena.com/aviso-legal/",
+      "own": true,
+      "text": "(Votos: 0 Promedio: 0 ) El periódico Quiénes somos Política editorial Correcciones y rectificaciones Publicidad Contacta con nosotros ☎︎ 630 692 537 ✉︎ redaccion@epdv.es Información legal Aviso legal Política de privacidad Política de cookies Copyright 2027 - Todos los derechos reservados Aviso Legal Política de cookies Facebook X YouTube Instagram Botón volver arriba Cerrar Facebook X YouTube Instagram Buscar:"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22elperiodicodevillena.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Historias olvidadas (VII): “Escándalo en el Teatro Chapí”"
+    }
+  ],
+  "failures": []
+}

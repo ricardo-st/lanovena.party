@@ -1,17 +1,17 @@
 domain: pasqualepillitteri.it
-name: 'Pasquale Pillitteri'
-status: revisar
+name: 'pasqualepillitteri.it'
+status: vetado
 kind: blog
 country: IT
 language: it
 orientation: n/a
-admiralty: C
+admiralty: D
 reasons:
-  - 'Es la web personal de un ingeniero informático, no un medio con redacción identificada.'
-  - 'Sin presencia en verificadores ni prueba externa de actividad periodística.'
+  - 'Es la web personal de un ingeniero informático, no un medio de comunicación.'
+  - 'El contenido es variado y orientado a SEO, típico de blog personal sin redacción.'
 evidence:
   - { label: 'Página principal', url: 'https://pasqualepillitteri.it/' }
   - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q139076500' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pasqualepillitteri.it%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-26
+vettedAt: 2027-01-02
 vettedBy: modelo

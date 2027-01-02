@@ -1,0 +1,16 @@
+domain: razonysaber.com
+name: 'Razón y Saber'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad.'
+  - 'Propietario y redacción no identificados; sin página legal accesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/razonysaber.com' }
+  - { label: 'Página principal', url: 'https://www.razonysaber.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22razonysaber.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

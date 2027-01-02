@@ -5,12 +5,12 @@ kind: digital
 country: AR
 language: es
 orientation: n/a
-admiralty: D
+admiralty: F
 reasons:
-  - 'Dominio recién registrado en octubre de 2024, sin historial.'
-  - 'No se pudo acceder a la home page para verificar actividad editorial real.'
+  - 'Dominio recién registrado en octubre 2024, sin trayectoria editorial.'
+  - 'La página no es accesible; no se puede verificar propietario ni redacción.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/literal.ar' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22literal.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-31
+vettedAt: 2027-01-02
 vettedBy: modelo

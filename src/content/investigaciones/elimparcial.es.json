@@ -1,9 +1,9 @@
 {
   "domain": "elimparcial.es",
   "status": "revisar",
-  "vettedAt": "2026-12-25",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El propio medio se identifica como «diario liberal e independiente» (E1) y su aviso legal muestra una redacción encabezada por José Varela Ortega como editor, Luis María Anson como presidente y Joaquín Vila como director (E2), lo que indica una estructura editorial real. Sin embargo, no se ha podido confirmar la titularidad de la empresa editora (el aviso legal deja el hueco sin completar). No hay pruebas externas: RDAP no disponible, sin resultados en verificadores (E3), y no se aporta Wikipedia ni Wikidata. La regla exige al menos una prueba externa para aprobar; con dudas, corresponde «revisar». La orientación derechista es coherente con la autodescripción liberal (E1) pero no contrastada externamente.",
+  "reasoning": "El propio medio se identifica como diario liberal e independiente presidido por Luis María Anson (E1, E2), lo que indica una publicación establecida y de orientación derechista. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que confirme su condición de periódico ni identifique al propietario o empresa editora; el aviso legal deja en blanco la titularidad (E2). Los verificadores no arrojaron resultados (E3), pero la ausencia de hallazgos no avala fiabilidad. La falta de prueba externa impide aprobarlo según las reglas.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Adelante Andalucía se une a Bildu, Junts, ERC y BNG y no asistirá a las consultas para la investidura de Feijóo - El Imparcial"
+      "text": "Calendario laboral de 2027 en Madrid - El Imparcial"
     }
   ],
   "failures": [

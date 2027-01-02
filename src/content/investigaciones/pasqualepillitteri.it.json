@@ -1,9 +1,9 @@
 {
   "domain": "pasqualepillitteri.it",
-  "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "status": "vetado",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "La evidencia E2 confirma que Pasquale Pillitteri es una persona real (ingeniero informático italiano), y E1 muestra que el sitio es su web personal como profesional. Sin embargo, no hay prueba externa de que funcione como medio de comunicación con redacción identificable; parece un blog personal o portfolio profesional donde publica contenido técnico. No hay página legal ni RDAP disponible, lo que impide verificar la estructura editorial. La ausencia de resultados en verificadores (E3) no aporta información positiva ni negativa. Al ser un blog individual sin criterio editorial verificable como medio, se clasifica como 'revisar'.",
+  "reasoning": "Wikidata (E2) confirma que Pasquale Pillitteri es un ingeniero informático italiano, no un medio de comunicación. La página principal (E1) describe un sitio personal de servicios profesionales: desarrollo de software, IA, ciberseguridad y pericias informáticas. Los titulares (E4) son de contenido variado y de tipo SEO (precios de gasolina, tarifas de gas, tutoriales de IA), lo cual es consistente con un blog personal optimizado para buscadores, no con un medio editorial. No hay verificaciones externas (E3) y no se encontró página legal ni RDAP. Al ser un sitio personal/blog sin redacción identificable ni criterio editorial claro, no cumple los requisitos para ser aprobado como fuente.",
   "evidence": [
     {
       "id": "E1",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Frontier AI arrives on a MacBook 11 months later, Epoch AI finds"
+      "text": "La gasolina pierde 5 céntimos de rebaja en enero, confirma el BOE | Tarifa de gas TUR en enero de 2027, cuánto pagas por kWh y qué límite tiene la subida | How to start with local AI in 2027 and why now is the time"
     }
   ],
   "failures": [

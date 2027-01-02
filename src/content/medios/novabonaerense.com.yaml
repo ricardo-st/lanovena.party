@@ -1,17 +1,18 @@
 domain: novabonaerense.com
 name: 'NOVA Bonaerense'
-status: revisar
+status: vetado
 kind: digital
 country: AR
 language: es
 orientation: n/a
-admiralty: D
+admiralty: F
 reasons:
-  - 'Sin página legal ni prueba externa (Wikipedia, Wikidata) que identifique propietario ni redacción.'
-  - 'No aparece en verificadores; la ausencia no avala fiabilidad.'
+  - 'Sin propietario ni redacción identificables; secciones y estructura sugieren blog de nicho o granja de contenido.'
+  - 'No existe prueba externa (Wikipedia, Wikidata, verificadores) que avale la fiabilidad del medio.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/novabonaerense.com' }
   - { label: 'Página principal', url: 'https://novabonaerense.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://novabonaerense.com/nota.asp?n=2027_1_2&id=94069&id_tiponota=120' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22novabonaerense.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-22
+vettedAt: 2027-01-02
 vettedBy: modelo

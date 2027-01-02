@@ -1,0 +1,19 @@
+domain: elheraldodesaltillo.mx
+name: 'El Heraldo de Saltillo'
+status: aprobado
+kind: diario
+country: MX
+language: es
+owner: 'Alpha División Internacional SA de CV'
+orientation: n/a
+admiralty: B
+reasons:
+  - 'Wikidata y Wikipedia lo describen como periódico mexicano con web oficial en este dominio.'
+  - 'Propietario (Alpha División Internacional SA de CV) y redacción identificados en aviso legal.'
+evidence:
+  - { label: 'Página principal', url: 'https://elheraldodesaltillo.mx/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://elheraldodesaltillo.mx/acerca-de-nosotros/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Francisco_de_la_Pe%C3%B1a' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q87116222' }
+vettedAt: 2027-01-02
+vettedBy: modelo

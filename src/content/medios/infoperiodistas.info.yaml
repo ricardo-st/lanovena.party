@@ -1,0 +1,17 @@
+domain: infoperiodistas.info
+name: 'Infoperiodistas'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide al medio.'
+  - 'Propietario no identificado; solo se conoce la autodescripción del medio.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/infoperiodistas.info' }
+  - { label: 'Página principal', url: 'https://diario.infoperiodistas.info/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22infoperiodistas.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

@@ -1,18 +1,17 @@
 domain: explainx.ai
 name: 'explainx.ai'
-status: revisar
+status: vetado
 kind: digital
 language: en
-owner: 'AISOLO Technologies Pvt Ltd'
 orientation: n/a
 admiralty: F
 reasons:
-  - 'Plataforma de aprendizaje de IA y noticias generadas; sin verificación externa (sin Wikipedia, Wikidata ni verificadores).'
-  - 'Dominio reciente (2023) y sin presencia en Google News; no hay prueba independiente de fiabilidad.'
+  - 'Dominio reciente (2023), sin propietario ni redacción identificables, con estructura masiva de SEO típica de granja de contenido generado con IA.'
+  - 'No existe prueba externa (Wikipedia, Wikidata, verificadores) que avale la fiabilidad del medio.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/explainx.ai' }
   - { label: 'Página principal', url: 'https://explainx.ai/' }
-  - { label: 'Aviso legal / quiénes somos', url: 'https://explainx.ai/about' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://explainx.ai/workshops/ai-roadmap-2027' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22explainx.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-08
+vettedAt: 2027-01-02
 vettedBy: modelo

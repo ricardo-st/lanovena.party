@@ -5,13 +5,14 @@ kind: blog
 language: en
 owner: 'Marin Ivezic'
 orientation: n/a
-admiralty: C
+admiralty: D
 reasons:
-  - 'Blog personal de un individuo, sin redacción ni equipo editorial.'
-  - 'Sin prueba externa (Wikipedia, verificadores) que avale la fuente.'
+  - 'El propio medio se identifica como blog personal de Marin Ivezic, sin redacción ni equipo editorial.'
+  - 'Sin resultados en verificadores ni referencias externas que avalen su fiabilidad.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/postquantum.com' }
   - { label: 'Página principal', url: 'https://postquantum.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://postquantum.com/marin-ivezic/' }
-vettedAt: 2027-01-01
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22postquantum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
 vettedBy: modelo

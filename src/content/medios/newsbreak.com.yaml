@@ -1,0 +1,20 @@
+domain: newsbreak.com
+name: 'NewsBreak'
+status: vetado
+kind: agregador
+country: US
+language: en
+orientation: n/a
+admiralty: E
+reasons:
+  - 'Agregador de noticias según Wikipedia y Wikidata, no un medio con redacción propia.'
+  - 'Criticado por Reuters y NBC News por publicar contenido generado por IA e historias erróneas.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/newsbreak.com' }
+  - { label: 'Página principal', url: 'https://www.newsbreak.com/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.newsbreak.com/about' }
+  - { label: 'Wikipedia (en)', url: 'https://en.wikipedia.org/wiki/NewsBreak' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q128164716' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22newsbreak.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

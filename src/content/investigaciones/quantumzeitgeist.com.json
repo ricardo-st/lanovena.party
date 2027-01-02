@@ -1,9 +1,9 @@
 {
   "domain": "quantumzeitgeist.com",
-  "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "status": "vetado",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como publicación independiente sobre tecnología cuántica (E3), pero no hay ninguna prueba externa que lo respalde: sin Wikipedia, sin Wikidata, sin verificadores con resultados (E4). El dominio tiene registro de 2019 (E1) y el contenido parece centrado en noticias agregadas/reescritas del sector cuántico (E2, E5), lo que recuerda a una operación SEO/agregador. No se identifica propietario ni redacción con pruebas externas. Sin verificación externa alguna, la evidencia no permite aprobarlo.",
+  "reasoning": "No se dispone de prueba externa alguna: ni Wikipedia, ni Wikidata, ni verificadores lo mencionan (E2). La home page devuelve 403, por lo que no puede confirmarse propietario ni redacción. Los titulares (E3) parecen cubrir noticias de física cuántica, posiblemente agregadas o generadas, pero sin evidencia editorial ni transparencia sobre quién opera el sitio. Una fecha de registro antigua (E1) no aporta credibilidad por sí sola. Sin ninguna prueba externa que respalde la fiabilidad del medio y con imposibilidad de verificar su origen, corresponde vetar.",
   "evidence": [
     {
       "id": "E1",
@@ -14,31 +14,19 @@
     },
     {
       "id": "E2",
-      "label": "Página principal",
-      "url": "https://quantumzeitgeist.com/",
-      "own": true,
-      "text": "título: Latest Quantum Computing News \u0026 Breakthroughs | Quantum Zeitgeist; og:site_name: Quantum Zeitgeist; descripción: Daily quantum computing news covering IBM, Google, IonQ, Quantinuum and 1000+ companies. Breakthroughs, funding rounds, and analysis, updated every day."
-    },
-    {
-      "id": "E3",
-      "label": "Aviso legal / quiénes somos",
-      "url": "https://quantumzeitgeist.com/about-us/",
-      "own": true,
-      "text": "Skip to content Independent quantum technology journalism The quantum industry, reported without compromise. Quantum Zeitgeist is an independent publication covering quantum computing, quantum networking and quantum security. Founded in 2018, we publish daily news, company analysis, market intelligence and long-form features for researchers, engineers, investors, policymakers and technology leaders worldwide. 2018 Founded 940+ Companies tracked 80+ Reader countries 18,000+ Articles published What We Cover How We Work Our Team Standards FAQ Work With Us Quantum Zeitgeist has had one goal since 2018: trusted, expert quantum technology news written by people who know the field. We are independent. We are free to read. And we are not going anywhere. What We Cover Quantum Zeitgeist covers the q…"
-    },
-    {
-      "id": "E4",
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22quantumzeitgeist.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
       "text": "Sin resultados."
     },
     {
-      "id": "E5",
+      "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Fault Tolerance Road Map Separates Quantum Needs From Hardware Limits Now | Fault Tolerance Road Map Separates Quantum Needs From Hardware Limits Now"
+      "text": "Boson Sampling Maps Out Paths Towards Scalable Photonic Computation | Syndrome Method Cuts Quantum Sample Needs By Billions For Low Errors | Machine Learning Decoder May Cut Quantum Errors By Estimating Faults | Quantum Surface Code Syndrome Sampling Cuts Errors By Up To 77% | New Atom-loss Decoder Cuts Quantum Logic Errors By Up To 5.6X | Boson Sampling Moves From Theory To Demonstration Of Quantum Computation | Critical Resonators Could Sense Faint Signals Even With Noisy Detectors | Multi-qubit Circuits Run Up To Seven Times Faster With New Compilation Method"
     }
   ],
-  "failures": []
+  "failures": [
+    "home page: HTTP 403"
+  ]
 }

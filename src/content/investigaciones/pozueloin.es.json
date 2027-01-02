@@ -1,9 +1,9 @@
 {
   "domain": "pozueloin.es",
   "status": "revisar",
-  "vettedAt": "2026-12-31",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "Pozuelo IN se presenta como un medio digital de noticias locales de Pozuelo de Alarcón (E1, E2), con secciones variadas y titulares que cubren temas generales de Madrid además de la localidad (E4). Sin embargo, no se ha encontrado ninguna prueba externa (Wikipedia, Wikidata) que confirme su identidad ni trayectoria periodística. El aviso legal (E2) no identifica propietario ni equipo redactor de forma clara. Los verificadores no tienen resultados sobre este medio (E3), lo cual no aporta información positiva. RDAP tampoco disponible. Al faltar pruebas externas que respalden su condición de medio editorial, la decisión es 'revisar'.",
+  "reasoning": "El aviso legal (E2) identifica al propietario como Meiga Media, S.L., con NIF y datos registrales completos, lo cual es positivo. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad del medio ni su fiabilidad; solo hay autodeclaración en E1 y E2. La búsqueda en Google News (E3) no arroja resultados, lo que indica falta de presencia mediática reconocida pero tampoco señalamientos negativos. Los titulares (E4) son de contenido local y político sin señales alarmantes. Al faltar una prueba externa independiente, no puedo aprobarlo según las reglas, aunque tampoco hay motivos para vetarlo. Se clasifica como 'revisar'.",
   "evidence": [
     {
       "id": "E1",
@@ -17,7 +17,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://pozueloin.es/aviso-legal/",
       "own": true,
-      "text": "REVISTA POZUELOIN.ES SECCIONES ≡ CATEGORÍAS DE NOTICIAS ▼ POZUELO DE ALARCÓN MADRID ESPAÑA DEPORTES OPINIÓN IN SALUD 🔴 EN DIRECTO ESTILO DE VIDA INTERNACIONAL MÁS CATEGORÍAS Cultura Entretenimiento Economía y Empleo Ciencia\u0026Tecnología Educación Caridad Pozuelo en imágenes #TePrestoMisOjos Tribuna Libre NOTICIAS AGENDA SERVICIOS DE INTERÉS TABLÓN DE ANUNCIOS MIS ANUNCIOS CONTACTO NOSOTROS Su cuenta Regístrese ¿Olvidó su contraseña? AGENDA · PLANES IN Aviso legal Protección de datos personales 1.1.- Información al usuario de la existencia de fichero y solicitud del consentimiento para el tratamiento automatizado de los datos: En relación con los datos de carácter personal facilitados por el usuario en los formularios que puedan existir en el sitio web, PozueloIN cumple estrictamente la norma…"
+      "text": "REVISTA POZUELOIN.ES SECCIONES ≡ CATEGORÍAS DE NOTICIAS ▼ POZUELO DE ALARCÓN MADRID ESPAÑA DEPORTES OPINIÓN IN SALUD 🔴 EN DIRECTO ESTILO DE VIDA INTERNACIONAL MÁS CATEGORÍAS Cultura Entretenimiento Economía y Empleo Ciencia\u0026Tecnología Educación Caridad Pozuelo en imágenes #TePrestoMisOjos Tribuna Libre NOTICIAS AGENDA SERVICIOS DE INTERÉS TABLÓN DE ANUNCIOS MIS ANUNCIOS CONTACTO NOSOTROS Su cuenta Regístrese ¿Olvidó su contraseña? AGENDA · PLANES IN Aviso legal Identificación del titular Pozuelo IN (pozueloin.es) es un medio de comunicación editado por Meiga Media, S.L. , con NIF B86634979, domicilio social en Paseo de la Castellana, 166, escalera 2, 3.ª planta, 28046 Madrid (España), e inscrita en el Registro Mercantil de Madrid, tomo 30606, folio 85, sección 8, hoja M-550829. Correo de c…"
     },
     {
       "id": "E3",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La huelga docente de Madrid llega a enero sin acuerdo y con las dos partes enfrentadas | Muere una mujer de 30 años tras una presunta agresión en un hotel de Tetuán | Una explosión en una vivienda de Carabanchel deja nueve personas atendidas y una mujer hospitalizada | Madrid invertirá 4,5 millones en impulsar la conexión entre startups, empresas e inversores | Amper, con sede en Pozuelo, cierra el año con nuevos contratos millonarios en Omán y Alemania"
+      "text": "VÍDEO | Ayuso llama a afrontar 2027 «sin miedo» y reivindica el papel de Madrid en el cambio político de España | Los peajes de la AP-6 y los taxis se encarecen desde hoy: cómo afecta al noroeste de Madrid | Madrid abre el plazo para solicitar hasta 3.000 euros de ayuda a la formación de jóvenes desempleados | AEMET avisa de fuertes vientos en la Sierra madrileña y de nieve a partir de 900 metros el domingo | Madrid invertirá 4,5 millones en impulsar la conexión entre startups, empresas e inversores | Amper, con sede en Pozuelo, cierra el año con nuevos contratos millonarios en Omán y Alemania | Madrid abre el plazo para solicitar hasta 3.000 euros de ayuda a la formación de jóvenes desempleados"
     }
   ],
   "failures": [

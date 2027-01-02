@@ -1,9 +1,9 @@
 {
   "domain": "edatv.news",
-  "status": "revisar",
-  "vettedAt": "2026-12-17",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El aviso legal (E3) identifica propietario concreto (EDA TV Consulting SL, NIF B88605266), domicilio y datos de contacto, lo cual es un punto positivo. Wikidata (E4) confirma que edatv.news es un medio de comunicación español fundado en 2020, aunque lo denomina «Estado de Alarma TV» como nombre alternativo. Sin embargo, no hay verificadores externos que avalen su fiabilidad (E5), y el titular analizado (E6) apunta a contenido sesgado o de opinión dura. La denominación divergente entre Wikidata («Estado de Alarma TV») y la marca comercial («EDA TV News») genera incertidumbre sobre la identidad real del medio. Sin pruebas externas suficientes para aprobarlo ni señales claras de vetarlo, se deriva a revisión.",
+  "reasoning": "La prueba E4 (Wikidata) confirma que edatv.news es un medio de comunicación con propietario identificado (Javier Negre), web oficial en este dominio y fundación en 2020. Sin embargo, la entrada de Wikidata aparece bajo el nombre «Estado de Alarma TV», lo que sugiere una posible rebranding o confusión que no queda del todo aclarada. El aviso legal (E3) identifica como titular a EDA TV Consulting SL con datos registrales completos. No hay resultados en verificadores (E5), pero tampoco hay pruebas externas adicionales (Wikipedia, etc.) que confirmen la identidad actual del medio bajo este nombre exacto. La discrepancia entre el nombre en Wikidata y el nombre comercial genera dudas razonables. Se aprueba con fiabilidad moderada dado que Wikidata respalda la existencia del medio y el propietario, aunque con la salvedad del cambio de nombre.",
   "evidence": [
     {
       "id": "E1",
@@ -31,7 +31,7 @@
       "label": "Wikidata",
       "url": "https://www.wikidata.org/wiki/Q136950057",
       "own": false,
-      "text": "Estado de Alarma TV: medio de comunicación fundado en 2020. Es: medio de comunicación de masas. País: España. Desde: 2020. Web oficial: https://edatv.news (el dominio edatv.news)."
+      "text": "Estado de Alarma TV: medio de comunicación fundado en 2020. Es: medio de comunicación de masas, empresa de medios. Propietario: Javier Negre. País: España. Desde: 2020. Web oficial: https://edatv.news (el dominio edatv.news)."
     },
     {
       "id": "E5",
@@ -44,7 +44,7 @@
       "id": "E6",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Tezanos podría afrontar hasta 15 años de cárcel si prosperan las acusaciones por su gestión al frente del CIS"
+      "text": "Accidentes, corrupción y sin Presupuestos: así cierra Pedro Sánchez 2026"
     }
   ],
   "failures": []

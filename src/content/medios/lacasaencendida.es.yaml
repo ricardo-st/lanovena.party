@@ -1,0 +1,20 @@
+domain: lacasaencendida.es
+name: 'La Casa Encendida'
+status: aprobado
+kind: organizador
+country: ES
+language: es
+owner: 'Fundación Obra Social y Monte de Piedad de Madrid (Fundación Montemadrid)'
+orientation: n/a
+admiralty: A
+reasons:
+  - 'Centro cultural con propietario identificado (Fundación Montemadrid), confirmado por Wikipedia y Wikidata.'
+  - 'Clasificado como organizador/sala; su web oficial es fuente primaria sobre su propia actividad.'
+evidence:
+  - { label: 'Página principal', url: 'https://www.lacasaencendida.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lacasaencendida.es/aviso-legal-terminos-condiciones-uso-web' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/La_Casa_Encendida' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q5962732' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lacasaencendida.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

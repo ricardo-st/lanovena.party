@@ -1,22 +1,22 @@
 {
   "domain": "emprendedores.es",
   "status": "revisar",
-  "vettedAt": "2026-12-26",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El sitio web no está accesible (HTTP 403) y RDAP devuelve 404, lo que impide verificar su existencia como medio activo. No se dispone de pruebas externas (Wikipedia, Wikidata, verificadores) que identifiquen al medio ni avalen su fiabilidad. Los titulares disponibles en E2 son genéricos y no aportan información sobre la línea editorial ni el propietario. Las verificaciones en E1 no mencionan este dominio. Sin ninguna prueba externa ni capacidad de acceso al contenido, no es posible aprobarlo.",
+  "reasoning": "No se pudo acceder ni a la home (403) ni al RDAP (404), por lo que no hay información externa verificable. E2 muestra titulares del propio sitio sobre startups y pymes españolas, consistente con un medio digital de emprendimiento, pero son autodeclaraciones sin confirmación externa. E1 devuelve verificaciones de otros medios sobre temas ajenos (Ecuador, Paraguay, Banderas) sin relación con este dominio, por lo que no aporta nada concluyente. Sin prueba externa como Wikipedia o Wikidata que confirme la identidad, propietario o trayectoria editorial del medio, no es posible aprobarlo.",
   "evidence": [
     {
       "id": "E1",
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22emprendedores.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Anuncio de incremento en los créditos del MIES es de 2025 - Ecuador Chequea (Ecuador Chequea) | Tributo a William Baumol: de la enfermedad de los costes a los tipos de emprendedores - Sintetia (Sintetia) | El 75% de los datos del discurso de Antonio Banderas sobre los emprendedores son falsos - Xataka (Xataka) | Si piensa abrir una empresa en Estados unidos, que los mitos no lo frenen - Revista Semana (Revista Semana) | Es falsa la oferta de préstamos de BanEcuador - Ecuador Chequea (Ecuador Chequea)"
+      "text": "Anuncio de incremento en los créditos del MIES es de 2025 - Ecuador Chequea (Ecuador Chequea) | El 75% de los datos del discurso de Antonio Banderas sobre los emprendedores son falsos - Xataka (Xataka) | Es falsa la oferta de préstamos de BanEcuador - Ecuador Chequea (Ecuador Chequea) | “Es totalmente falso”, funcionario de Cancillería responde a publicación de sobresueldo - Diario HOY – En Paraguay y el Mundo (Diario HOY – En Paraguay y el Mundo)"
     },
     {
       "id": "E2",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "La contabilidad de Abast pasa a manos de Ayuda T Pymes | La contabilidad de Abast pasa a manos de Ayuda T Pymes"
+      "text": "El CDTI se lo quiere poner más fácil a las pymes que nunca le han pedido dinero | Dos rondas para cerrar el año: Telara Pharma y Glow White | Más de 5.000 millones para las startups españolas: las grandes operaciones de 2026"
     }
   ],
   "failures": [

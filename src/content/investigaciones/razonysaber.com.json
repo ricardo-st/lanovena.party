@@ -1,0 +1,39 @@
+{
+  "domain": "razonysaber.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "El medio se presenta como un sitio de noticias con análisis y reportajes (E2), pero no hay ninguna prueba externa que lo respalde: no aparece en Wikipedia ni en Wikidata, no hay página legal accesible, y los verificadores no tienen resultados sobre él (E3). El titular analizado (E4) parece plausible pero no es suficiente para validar la fiabilidad general del medio. Sin propietario identificado, sin redacción verificable y sin aval externo, las pruebas no permiten aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/razonysaber.com",
+      "own": false,
+      "text": "Dominio registrado el 2019-09-30."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.razonysaber.com/",
+      "own": true,
+      "text": "título: Portada | Razón y Saber; og:site_name: Razón y Saber; descripción: Razón y Saber: noticias, análisis, reportes especiales, videos y contenidos de Mundo empresarial."
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22razonysaber.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "España cierra 2026 con 52 mujeres asesinadas por sus parejas o exparejas"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

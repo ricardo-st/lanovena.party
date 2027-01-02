@@ -1,14 +1,15 @@
 domain: emprendedores.es
-name: 'emprendedores.es'
+name: 'Emprendedores.es'
 status: revisar
 kind: digital
+country: ES
 language: es
 orientation: n/a
-admiralty: F
+admiralty: D
 reasons:
-  - 'Web inaccesible (HTTP 403) y sin registro RDAP; no se puede confirmar actividad ni identidad editorial.'
-  - 'Sin pruebas externas (Wikipedia, verificadores) que respalden la fiabilidad del medio.'
+  - 'Titulares propios coherentes con un medio digital español de emprendimiento, pero sin verificación externa.'
+  - 'Las verificaciones encontradas no son de este medio ni lo mencionan; no aportan evidencia positiva ni negativa.'
 evidence:
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22emprendedores.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-26
+vettedAt: 2027-01-02
 vettedBy: modelo

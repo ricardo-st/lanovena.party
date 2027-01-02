@@ -1,0 +1,53 @@
+{
+  "domain": "legrandcontinent.eu",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe Le Grand Continent como un journal/revista con sede en París, Francia, fundado en 2019, y confirma que legrandcontinent.eu es su web oficial. Wikipedia en español (E3) lo corrobora como revista de geopolítica y debate intelectual. Los verificadores no muestran señalamientos negativos (E5). La prueba externa de Wikidata y Wikipedia satisface el criterio para aprobar un medio descrito como periódico o revista con web oficial en este dominio. Se trata de una publicación de análisis estratégico con perfil centrado, sin sesgo ideológico marcado.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://legrandcontinent.eu/es/",
+      "own": true,
+      "text": "título: Portada - El Grand Continent; og:site_name: El Grand Continent; descripción: Construir un debate estratégico, político e intelectual a la escala pertinente"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://legrandcontinent.eu/es/about/",
+      "own": true,
+      "text": "Français Español Italiano Análisis Doctrinas Eventos Edición Española Français Italiano Mi espacio personal Login Oferta El Grand Continent Focus on ARCHIVES Regiones Áfricas subsaharianas Américas Asia Central Asia Oriental Asia Septentrional Europa Indopacífico Magreb Mediterráneo Mundo Nórdicos Temas Actas Coloquio Sorbona Antropología Arte Boletín de las elecciones de la Unión Europea Capitalismos políticos en guerra Ciencia Covid-19 Demografía Deporte Derecho Digital Doctrinas de la China de Xi Jinping Economía Elecciones Energía y medio ambiente Género Guerra Historia In Memoriam Lecturas Libros Los datos que lo cambian todo Mediterráneo Poderes de la IA Política Premio Grand Continent Religión Revue européenne du droit Salud pública Seguridad Sures Tendencias 2024 Formatos Piezas de…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Le_Grand_Continent",
+      "own": false,
+      "text": "Le Grand Continent. El Grand Continent es una revista fundada en 2019 dedicada a la geopolítica, los asuntos europeos y el derecho, así como al debate intelectual y artístico que tiene como objetivo «construir un debate estratégico, político e intelectual a la escala pertinente »."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q101599109",
+      "own": false,
+      "text": "Le Grand Continent: Journal based in Paris, France. Es: revista en línea. País: Francia. Desde: 2019. Web oficial: https://legrandcontinent.eu/fr/ (el dominio legrandcontinent.eu)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22legrandcontinent.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E6",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El calendario geopolítico imprescindible de 2027"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

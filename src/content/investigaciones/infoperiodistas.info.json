@@ -1,0 +1,44 @@
+{
+  "domain": "infoperiodistas.info",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene una antigüedad considerable (E1) y el medio se presenta como fuente de información sobre medios de comunicación (E2, E3). Sin embargo, no hay prueba externa independiente (Wikipedia, Wikidata o verificadores) que confirme su fiabilidad. Los resultados en Google News (E4) son titulares propios del medio, no verificaciones externas. La ausencia de propietario identificado y la falta de validación por fuentes externas impiden aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/infoperiodistas.info",
+      "own": false,
+      "text": "Dominio registrado el 2002-04-18."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://diario.infoperiodistas.info/",
+      "own": true,
+      "text": "título: INFOPERIODISTAS - Somos líderes en información de medios de comunicación; og:site_name: INFOPERIODISTAS; descripción: Somos líderes en información de medios de comunicación"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://diario.infoperiodistas.info/",
+      "own": true,
+      "text": "Sugerencias Medios Empresas Nombramientos Entrevista Valores INFOPERIODISTAS Somos líderes en información de medios de comunicación Entrar Portada Medios Empresas Salud Valores Agencias Formación Servicios Plataforma Infoperiodistas Guía de medios Comunidad Expertos Libros Contacto INFOPERIODISTAS ÚLTIMAS NOTICIAS Los jóvenes cuestionan la fiabilidad de la información que ofrece la inteligencia artificial Quiénes son los jóvenes talentos seleccionados para el Tour c de c 2027 Un estudio busca desarrollar alimentos funcionales frente a la obesidad La SEPI sale de la comisión que organizaría la sucesión de Murtra en Telefónica La incubadora líquida de Fetalife, un hito en salud de 2026 IBERIFIER analiza el papel de los medios frente a la desinformación electoral Las televisiones autonómicas…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22infoperiodistas.info%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "IBERIFIER analiza el papel de los medios frente a la desinformación electoral - infoperiodistas (infoperiodistas) | Los jóvenes cuestionan la fiabilidad de la información que ofrece la inteligencia artificial - infoperiodistas (infoperiodistas) | El Barómetro UTECA sitúa a los periodistas por delante de los influencers - infoperiodistas (infoperiodistas) | FAPE y APM condenan las prácticas intimidatorias denunciadas contra Okdiario - infoperiodistas (infoperiodistas) | La CNMC recordó las reglas de la publicidad política - infoperiodistas (infoperiodistas)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Los jóvenes cuestionan la fiabilidad de la información que ofrece la inteligencia artificial"
+    }
+  ],
+  "failures": []
+}

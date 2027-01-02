@@ -6,12 +6,12 @@ language: en
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Medio digital especializado en criptoactivos activo desde 2017, pero sin prueba externa que confirme propietario ni redacción.'
-  - 'Sin resultados en verificadores externos; la ausencia no confirma fiabilidad.'
+  - 'Medio digital activo desde 2017 con secciones editoriales, pero sin propietario identificado.'
+  - 'Sin resultados en verificadores; no hay prueba externa que respalde fiabilidad.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/cryptobriefing.com' }
   - { label: 'Página principal', url: 'https://cryptobriefing.com/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://cryptobriefing.com/about/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22cryptobriefing.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-08
+vettedAt: 2027-01-02
 vettedBy: modelo

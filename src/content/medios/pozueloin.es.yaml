@@ -4,14 +4,15 @@ status: revisar
 kind: digital
 country: ES
 language: es
+owner: 'Meiga Media, S.L.'
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Medio local sin propietario ni redacción identificados en sus propias páginas.'
-  - 'Sin verificaciones externas (Wikipedia, Wikidata) ni resultados en verificadores de hecho.'
+  - 'Propietario identificado (Meiga Media, S.L.) solo por autodeclaración en aviso legal.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que respalde la fuente.'
 evidence:
   - { label: 'Página principal', url: 'https://pozueloin.es/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://pozueloin.es/aviso-legal/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22pozueloin.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-31
+vettedAt: 2027-01-02
 vettedBy: modelo

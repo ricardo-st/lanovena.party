@@ -4,14 +4,14 @@ status: revisar
 kind: diario
 country: ES
 language: es
-orientation: der
+orientation: cen-der
 admiralty: C
 reasons:
-  - 'Redacción identificada con nombres propios (editor, presidente, director) según el propio medio.'
-  - 'Sin pruebas externas (RDAP no disponible, sin resultados en verificadores, sin Wikipedia/Wikidata).'
+  - 'Se identifica como diario con redacción y presidentes conocidos, pero sin prueba externa.'
+  - 'El aviso legal no especifica la empresa titular del sitio.'
 evidence:
   - { label: 'Página principal', url: 'https://www.elimparcial.es/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.elimparcial.es/condiciones_uso.asp' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elimparcial.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-25
+vettedAt: 2027-01-02
 vettedBy: modelo

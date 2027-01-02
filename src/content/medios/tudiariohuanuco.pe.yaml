@@ -1,0 +1,17 @@
+domain: tudiariohuanuco.pe
+name: 'Tu Diario Huánuco'
+status: revisar
+kind: digital
+country: PE
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Medio digital peruano de alcance regional sin prueba externa que confirme su identidad ni trayectoria.'
+  - 'Sin resultados en verificadores; no hay señal de fiables ni de vetos.'
+evidence:
+  - { label: 'Página principal', url: 'https://tudiariohuanuco.pe/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://tudiariohuanuco.pe/nacional/sucamec-retira-15-toneladas-pirotecnia-ilegal-ano-nuevo/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22tudiariohuanuco.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

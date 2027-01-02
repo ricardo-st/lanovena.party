@@ -4,13 +4,14 @@ status: revisar
 kind: diario
 country: ES
 language: es
-orientation: cen
-admiralty: C
+orientation: n/a
+admiralty: B
 reasons:
-  - 'Se identifica como diario canario con titular propio claro.'
-  - 'Sin resultados en verificadores, pero tampoco se halló prueba externa (Wikipedia/Wikidata) que confirme su condición de medio.'
+  - 'Se identifica como diario canario con cobertura general de noticias.'
+  - 'No se hallan alertas de verificadores contra el medio.'
+  - 'Falta prueba externa (Wikipedia, Wikidata) y datos de propietario/editor.'
 evidence:
   - { label: 'Página principal', url: 'https://www.laprovincia.es/' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22laprovincia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-28
+vettedAt: 2027-01-02
 vettedBy: modelo

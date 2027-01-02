@@ -1,18 +1,18 @@
 domain: elconstitucional.es
-name: 'ElConstitucional.es'
+name: 'El Constitucional'
 status: revisar
 kind: digital
 country: ES
 language: es
-orientation: cen-izq
-admiralty: C
+orientation: cen
+admiralty: D
 reasons:
-  - 'Se identifica como periódico digital español con amplia sección editorial.'
-  - 'Wikipedia describe un periódico histórico distinto (1837-1843), no confirma el medio actual.'
-  - 'Sin prueba externa que valide propietario ni fiabilidad; falta verificación independiente.'
+  - 'Medio nuevo sin propietario ni redacción claramente identificados en su propia web.'
+  - 'La entrada de Wikipedia corresponde a un periódico homónimo del siglo XIX, no al medio actual.'
 evidence:
   - { label: 'Página principal', url: 'https://www.elconstitucional.es/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://www.elconstitucional.es/es/juicio-expres' }
   - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/El_Constitucional' }
-vettedAt: 2026-12-29
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elconstitucional.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
 vettedBy: modelo

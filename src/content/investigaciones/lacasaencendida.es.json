@@ -1,0 +1,47 @@
+{
+  "domain": "lacasaencendida.es",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "Las pruebas E1 y E2 identifican claramente a La Casa Encendida como un centro cultural dependiente de la Fundación Montemadrid, con propietario y redacción identificados. Wikipedia (E3) y Wikidata (E4) confirman externamente que es un centro cultural y social en Madrid, perteneciente a Fundación Montemadrid, activo desde 2002, con el dominio lacasaencendida.es como web oficial. No es un medio de comunicación sino un organizador/centro cultural cuya web publica información sobre su propia programación. Los verificadores no arrojaron resultados negativos (E5). Al tratarse de una sala/centro cultural con web oficial, cumple los criterios de 'aprobado' bajo la categoría 'organizador'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://www.lacasaencendida.es/",
+      "own": true,
+      "text": "título: La Casa Encendida; og:site_name: La Casa Encendida; descripción: Seas como seas, La Casa Encendida te da la bienvenida. Centro cultural en Madrid. Exposiciones, cursos, conciertos, cine, biblioteca, terraza - bar. Compra de entradas."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.lacasaencendida.es/aviso-legal-terminos-condiciones-uso-web",
+      "own": true,
+      "text": "Cesta Seguir comprando La Casa Encendida Proyecto Política y gestión ambiental Edificio e historia Transparencia Preséntanos tu propuesta Programación Exposiciones Actividades Ver todas Exposiciones Conciertos Encuentros En Familia Intervención Proyecto Biblioteca Online Ciclo Cursos Ver todos Cultura Sociedad Pedagogía y Educación Medio Ambiente Online Idiomas Calendario Convocatorias Biblioteca Radio La Casa On Publicaciones Visita Información general Horarios y entradas Contacto / Cómo llegar Visita sostenible Servicios Cafetería - Refugio Terraza Biblioteca José Guirao Alquiler de espacios ESPAÑOL ENGLISH Aviso legal La organización titular del presente sitio web es Fundación Obra Social y Monte de Piedad de Madrid (en adelante Fundación Montemadrid) con CIF G-86610144. Fundación Monte…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/La_Casa_Encendida",
+      "own": false,
+      "text": "La Casa Encendida. centro social y cultural de Madrid (España). La Casa Encendida es un centro cultural y social ubicado en la ciudad de Madrid, en la Ronda de Valencia, 2, perteneciente a la Fundación Montemadrid, que inició sus actividades en diciembre de 2002. En ella se realizan exposiciones de arte vanguardistas, cursos y talleres en el área de medio ambiente y la solidaridad. La programación cultural ofrece artes escénicas, cine, exposiciones y otras manifestaciones de la creación contemporánea. Nació como un lugar de apoyo a jóvenes artistas."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5962732",
+      "own": false,
+      "text": "La Casa Encendida: centro social y cultural de Madrid (España). Es: centro cultural, centro comunitario, museo. País: España. Desde: 2002. Web oficial: http://www.lacasaencendida.es (el dominio lacasaencendida.es)."
+    },
+    {
+      "id": "E5",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lacasaencendida.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}

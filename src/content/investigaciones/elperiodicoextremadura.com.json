@@ -1,9 +1,9 @@
 {
   "domain": "elperiodicoextremadura.com",
   "status": "revisar",
-  "vettedAt": "2026-12-24",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El dominio tiene registro desde 2000 (E1) y su contenido es claramente el de un diario regional con secciones estructuradas, editorial identificada (Carmen Martínez-Fortún) y cobertura local detallada (E2, E3). Sin embargo, no consta propietario ni empresa editora en ninguna prueba externa. No hay resultados en verificadores (E4), lo cual no aporta información positiva ni negativa. Al faltar una prueba externa que confirme la identidad del medio (Wikipedia, Wikidata o verificadores) y conocer el propietario, no puedo aprobarlo según las reglas; la calidad editorial visible sugiere un medio legítimo pero la documentación insuficiente obliga a revisar.",
+  "reasoning": "El dominio está registrado desde 2000 (E1) y la propia web se identifica como un diario regional de Extremadura con secciones editoriales amplias (E2, E3). Sin embargo, no se dispone de prueba externa que confirme su identidad ni propietario: no hay entrada de Wikipedia ni Wikidata en las pruebas aportadas. Los verificadores no tienen resultados sobre este medio (E4), lo cual no es indicativo de fiabilidad. La regla exige al menos una prueba externa para aprobar; sin ella, la decisión es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -22,7 +22,7 @@
     {
       "id": "E3",
       "label": "Aviso legal / quiénes somos",
-      "url": "https://www.elperiodicoextremadura.com/extremadura/2026/12/22/emocionado-hubiera-tocado-137745819.html",
+      "url": "https://www.elperiodicoextremadura.com/economia/2027/01/01/novedades-jubilacion-2027-edad-calculo-pension-137972718.html",
       "own": true,
       "text": "Saltar al contenido principal Saltar al pie de página Secciones Extremadura Extremadura Cáceres Badajoz Mérida Plasencia Municipios Extremadura Agraria Cáceres Cáceres Cáceres Agenda cultural Plasencia Navalmoral Coria Provincia de Cáceres Plasencia Plasencia Valle del Jerte Feria de Plasencia Provincia de Cáceres Mérida Mérida Feria de Mérida Festival Internacional de Teatro Clásico de Mérida Badajoz Badajoz Vegas Altas Almdendralejo Provincia de Badajoz Deportes Deportes Fútbol Primera FED Tercera FED Segunda FEB Liga Challenge Primera Federación Femenina Resultados Opinión Opinión Cartas a la director Editorial Carmen Martínez-Fortún Víctor Bermúdez Sucesos Sucesos Tribunales Investigación Violencia machista Desaparecidos Delitos informáticos Cultura Cultura abril Agenda Música Más noti…"
     },
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Fiestón en la Asamblea de Extremadura: el PP celebra los presupuestos de 2027 al ritmo de 'Palillos y Panderos' | Fiestón en la Asamblea de Extremadura: el PP celebra los presupuestos de 2027 al ritmo de 'Palillos y Panderos'"
+      "text": "Abascal, ante el dilema de seguir siendo un azote político o mancharse con la acción de gobierno"
     }
   ],
   "failures": []

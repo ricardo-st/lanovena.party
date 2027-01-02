@@ -1,33 +1,39 @@
 {
   "domain": "lavx.hu",
-  "status": "revisar",
-  "vettedAt": "2026-12-10",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "La evidencia E1 y E2 indican que LavX Managed Systems es una empresa de ingeniería con sede en Budapest, especializada en sistemas AI y LLMOps. Sin embargo, la E3 muestra que publica titulares sobre noticias tecnológicas ajenas (Google DeepMind, MIT), lo cual no es coherente con ser simplemente el sitio corporativo de una empresa sobre sus propios servicios. No hay pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen su identidad ni su función editorial. La RDAP falló y los fact-checkers no respondieron. Al no poder determinar con certeza si es un sitio corporativo legítimo o un agregador/blog sin criterio editorial claro, se deriva a revisión.",
+  "reasoning": "Las pruebas E1 y E2 identifican claramente a LavX Managed Systems como una empresa de ingeniería con sede en Budapest dedicada a sistemas de IA, RAG, LLMOps e integración de software. No es un medio de comunicación tradicional sino una empresa tecnológica que publica contenido técnico y noticias de su sector. La subdominio news.lavx.hu aparece en E3 con titulares de tecnología/ciberseguridad, lo que sugiere una sección editorial paralela. Al ser la web oficial de una empresa sobre sus propias actividades y servicios, encaja en la categoría 'empresa' como fuente primaria sobre sí misma. Sin embargo, no hay prueba externa (Wikipedia, Wikidata) que respalde su identidad ni verificadores que la avalen como medio informativo; dado que su función principal es corporativa y no periodística, se aprueba como empresa.",
   "evidence": [
     {
       "id": "E1",
       "label": "Página principal",
       "url": "https://lavx.hu/",
       "own": true,
-      "text": "título: Production AI for European business | LavX Managed Systems; og:site_name: LavX Managed Systems; descripción: Retrieval-grounded AI assistants and LLMOps for EU companies. EU data residency on request, GDPR and AI Act from day one, no vendor lock-in. In production since 2023."
+      "text": "título: Production AI for European business | LavX Managed Systems; og:site_name: LavX Managed Systems; descripción: Retrieval-grounded AI assistants, high-volume OCR, custom MCP servers and system integration for EU companies. EU data residency on request, GDPR and AI Act from day one, no vendor lock-in. In production since 2023."
     },
     {
       "id": "E2",
       "label": "Aviso legal / quiénes somos",
       "url": "https://lavx.hu/company",
       "own": true,
-      "text": "Case studies Research Whitepapers Knowledge Open source Trust Center Company About Workshop Contact EN | HU Get in touch We use cookies to keep this site working, remember your language, and (if you opt in) measure how it's used. You decide. Reject all Customize Accept all ▸ ask the console Ctrl K LavX Managed Systems EU-resident AI engineering for European business. RAG, LLMOps, agents, custom software. Model-agnostic, no vendor lock-in. Budapest, EU, EU-resident AI engineering Product Platform Solutions Proof Case studies Research Whitepapers Open source Trust Center Company About Workshop Contact © 2026 LavX Managed Systems · Budapest · EU Privacy policy Imprint Brand EN | HU Company Budapest · EU Company We design, build and run your system. Inside the EU. LavX Managed Systems (LMS) is…"
+      "text": "Case studies Research Whitepapers Knowledge Open source Trust Center Company About Workshop Contact EN | HU Get in touch We use cookies to keep this site working, remember your language, and (if you opt in) measure how it's used. You decide. Reject all Customize Accept all ▸ ask the console Ctrl K LavX Managed Systems EU-resident AI engineering for European business. RAG, LLMOps, agents, custom software. Model-agnostic, no vendor lock-in. Budapest, EU, EU-resident AI engineering Product Platform Solutions Proof Case studies Research Whitepapers Knowledge Open source Trust Center Company About Workshop Contact © 2026 LavX Managed Systems, Budapest, EU Privacy policy Imprint Brand EN | HU We design, build and run your system. Inside the EU. LavX Managed Systems (LMS) is an EU-resident engine…"
     },
     {
       "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22lavx.hu%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Los hackers inundan Hugging Face y GitHub con malware falso para hacer trampas en videojuegos - news.lavx.hu (news.lavx.hu) | El 'malware' ladrón de datos para iPhone oculta sus servidores de control dentro de imágenes de logotipos de marcas, según iVerify - CEO Economy (CEO Economy) | 1Password abandona los dispositivos Linux corporativos tras una brecha causada por una falsa entrevista de trabajo - news.lavx.hu (news.lavx.hu) | Imagen invisible de 1 píxel activa un skimmer de tarjeta de crédito disfrazado de fuente CSS - news.lavx.hu (news.lavx.hu) | La sonda de Goodfire sugiere que los modelos saben cuándo hacen trampa - news.lavx.hu (news.lavx.hu)"
+    },
+    {
+      "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "MIT to host Google quantum computer in new Quantum Systems Laboratory | Google DeepMind launches Nano Banana 3, an editing-first image model that splits flat images into editable layers and outputs SVG"
+      "text": "Simon Willison's 2026 LLM review: agents, code, and a trillion-dollar IPO"
     }
   ],
   "failures": [
-    "RDAP: HTTP 404",
-    "fact checks: HTTP 429"
+    "RDAP: HTTP 404"
   ]
 }

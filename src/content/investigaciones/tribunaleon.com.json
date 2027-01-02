@@ -1,9 +1,9 @@
 {
   "domain": "tribunaleon.com",
   "status": "revisar",
-  "vettedAt": "2026-12-22",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El aviso legal (E3) identifica como titular a TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L., con NIF y domicilio en Salamanca, lo que da propietario y empresa editora. La página principal (E2) se presenta como periódico digital de León con secciones variadas. Sin embargo, no hay prueba externa (Wikipedia, Wikidata o verificadores) que corrobore la identidad ni la fiabilidad del medio; los verificadores no tienen resultados sobre él (E4), pero la ausencia de resultados no prueba fiabilidad. Al faltar una prueba externa que confirme que es un diario legítimo, no puedo aprobarlo y lo remito a revisión.",
+  "reasoning": "El aviso legal (E3) identifica como titular a TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L., con NIF y domicilio en Salamanca, lo que apunta a una empresa real del grupo Tribuna (Salamanca). Sin embargo, la regla exige al menos una prueba externa (Wikipedia, Wikidata o verificadores) para aprobar; aquí solo hay RDAP (E1), auto-declaración (E2, E3) y ausencia de resultados en verificadores (E4), que no prueba fiabilidad. La parte editorial se describe como redacción temática local (sucesos, deportes, cultura) sin firmantes identificables en las pruebas. Al faltar confirmación externa, la decisión prudente es revisar.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://www.tribunaleon.com/aviso-legal",
       "own": true,
-      "text": "Menú Buscar Noticias 24h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid martes, 22 dic Iniciar sesión 24 h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid martes, 22 de diciembre de 2026 León . 03:48 Actualizado Última hora 03:48 24 horas El primer diario digital de Castilla y León Provincia León Castilla y León Sucesos León Cultura León Deportes León +Universidad Última hora Powered by Aviso legal Aviso Legal IDENTIFICACIÓN El presente Sitio Web es titularidad de TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L. (en adelante, \" TRIBUNA \"), con ”), con N.I.F.: B37508223 y domicilio en Plaza de España 7-9 oficina A / 37009 / Salamanca El acceso y uso de este sitio web le atribuye la condición de usuario, y acepta, desde dicho acceso y/o uso, e…"
+      "text": "Menú Buscar Noticias 24h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid sábado, 2 ene Iniciar sesión 24 h Ávila Burgos León Palencia Salamanca Segovia Soria Valladolid Zamora Madrid sábado, 2 de enero de 2027 León . 03:42 Actualizado Última hora 03:42 24 horas El primer diario digital de Castilla y León Provincia León Castilla y León Sucesos León Cultura León Deportes León +Universidad Última hora Powered by Aviso legal Aviso Legal IDENTIFICACIÓN El presente Sitio Web es titularidad de TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L. (en adelante, \" TRIBUNA \"), con ”), con N.I.F.: B37508223 y domicilio en Plaza de España 7-9 oficina A / 37009 / Salamanca El acceso y uso de este sitio web le atribuye la condición de usuario, y acepta, desde dicho acceso y/o uso, el actu…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El MUSAC refuerza su oferta de visitas guiadas durante la Navidad en torno a la exposición 'Spazio Libero'"
+      "text": "De Rabat a Nueva York, los destinos que esperan a Feijóo si abre la puerta de la Moncloa"
     }
   ],
   "failures": []

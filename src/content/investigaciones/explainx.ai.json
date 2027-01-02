@@ -1,9 +1,9 @@
 {
   "domain": "explainx.ai",
-  "status": "revisar",
-  "vettedAt": "2026-12-08",
+  "status": "vetado",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "E2 y E3 muestran que explainx.ai es una plataforma comercial de aprendizaje de IA (cursos, bootcamps, workshops) propiedad de AISOLO Technologies Pvt Ltd, no un medio de comunicación con redacción periodística. Aunque menciona 'AI News Today' y un blog, su función principal es educativa/comercial, no informativa. No hay verificaciones externas (E4) ni pruebas de Wikipedia o Wikidata que respalden su fiabilidad como fuente de información. La ausencia de verificadores no prueba nada favorable. Sin propietario anónimo —se identifica— pero tampoco hay criterio editorial periodístico demostrable. Se califica como empresa de tecnología educativa, no como medio de prensa.",
+  "reasoning": "El dominio se registró en julio de 2023 (E1) y la web se presenta como plataforma de aprendizaje de IA con cursos, talleres y noticias diarias sobre IA (E2, E3). No se identifica propietario ni redacción. La enorme cantidad de secciones SEO (directorios de agentes, MCP servers, prompt library, AI dictionary, AGI tracker, etc.) combinada con titulares que mezclan referencias académicas (CACM) con eventos geopolíticos sugiere un agregador de contenido generado o amplificado con IA. No hay prueba externa (Wikipedia, Wikidata, verificadores) que respalde su fiabilidad; las únicas verificaciones encontradas no son sobre este medio (E4). Sin propietario identificable, sin redacción visible y con rasgos claros de granja SEO/IA, el medio debe vetarse.",
   "evidence": [
     {
       "id": "E1",
@@ -17,21 +17,27 @@
       "label": "Página principal",
       "url": "https://explainx.ai/",
       "own": true,
-      "text": "título: explainx.ai: Free personalized AI learning, workshops & bootcamps; og:site_name: explainx.ai; descripción: Free personalized AI learning for you and your team: adaptive pathways with an AI tutor, live workshops, and 20+ hands-on bootcamps from instructors who've taught 350,000+ students. Plus Sentinel for AI agent safety monitoring, 100k+ tools, 10k+ agent skills, and 50+ self-paced courses."
+      "text": "título: Learn AI for Work: Free Lessons \u0026 Live Workshops | explainx; og:site_name: explainx.ai; descripción: Learn how to use AI at work. Get a free first lesson and a plan for your job, plus live AI workshops from instructors who've taught 350,000+ students."
     },
     {
       "id": "E3",
       "label": "Aviso legal / quiénes somos",
-      "url": "https://explainx.ai/about",
+      "url": "https://explainx.ai/workshops/ai-roadmap-2027",
       "own": true,
-      "text": "350K+ learn from us AI News Today Explainx for Business Explore Pricing explainx.ai Upskill in AI — 16 free pathways, live workshops & bootcamps, and 50+ courses from practitioners. Plus the skills, tools, and MCP servers to practice on. follow us follow on google Add explainx.ai as a preferred source corporate training support@explainx.ai get started Find your path Take Free Evaluation community Join the community learn mind: share how you think pathways — start free workshops courses compare Explainx certifications mock tests explainx university corporate training learn skills & mcp discover skills mcp servers explainx mcp estack tools mdx reader agents llms designs dictionary people agi tracker felony bench ranks company about vision mission team instructors teach on explainx partnershi…"
+      "text": "350K+ learn from us Workshops AI News Today Learn For Business Explore Pricing explainx.ai Learn how to use AI at work. 16 free AI courses, live AI workshops, corporate AI training for teams, and daily AI news in plain English, taught by practitioners. Plus the agent skills, tools and MCP servers to practice on. follow us follow on google Add explainx.ai as a preferred source corporate training support@explainx.ai get started Find your path Take free evaluation community Join the community learn AI AI Mind: share how you think Free AI courses Live AI workshops AI courses online Compare AI learning platforms AI certifications AI certification mock tests explainx university Corporate AI training Agent skills \u0026 MCP course AI directory AI agent skills MCP servers directory explainx MCP server…"
     },
     {
       "id": "E4",
       "label": "Verificaciones (Google News)",
-      "url": "https://news.google.com/rss/search?q=%22explainx.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es",
+      "url": "https://news.google.com/rss/search?q=%22explainx.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Sin resultados."
+      "text": "Escáner de LLM garak de NVIDIA: instalación, sondas, primera ejecución - OrcaRouter (OrcaRouter)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "LLM Inference Energy: 65× Gap Across 30 Models (CACM) | ABForge: LLM Ablation Design on 80k Papers | Grok 5 Rival Ban: Musk vs SpaceXSI Terms (2027)"
     }
   ],
   "failures": []

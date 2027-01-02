@@ -1,0 +1,19 @@
+domain: lacomarca.net
+name: 'La Comarca'
+status: revisar
+kind: digital
+country: ES
+language: es
+owner: 'Promotora Cultural del Bajo Aragón, S.L.'
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Propietario identificado en aviso legal: Promotora Cultural del Bajo Aragón, S.L.'
+  - 'Sin verificación externa (Wikipedia, Wikidata ni verificadores); no se puede aprobar sin prueba ajena.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/lacomarca.net' }
+  - { label: 'Página principal', url: 'https://www.lacomarca.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.lacomarca.net/aviso-legal/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22lacomarca.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

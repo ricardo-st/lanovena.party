@@ -1,9 +1,9 @@
 {
   "domain": "literal.ar",
   "status": "revisar",
-  "vettedAt": "2026-12-31",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El dominio fue registrado el 21 de octubre de 2024 (E1), lo cual es muy reciente. No se pudo acceder a la home page del sitio (context deadline exceeded), por lo que no se puede verificar su contenido ni estructura editorial. E2 parece referirse a un medio distinto (ANR) y no aporta información sobre literal.ar. E3 muestra un titular propio sobre encuestas electorales en Río Negro, pero sin más contexto editorial. No hay pruebas externas como Wikipedia, Wikidata o verificadores que respalden la identidad del medio. Sin propietario identificado, sin redacción confirmada y con imposibilidad de acceder al sitio, las dudas son demasiadas.",
+  "reasoning": "El dominio fue registrado el 21 de octubre de 2024 (E1), lo cual es muy reciente. La página no respondió al intento de acceso, lo que impide verificar su contenido actual ni su estructura editorial. E2 parece referirse a otro medio (ANR) y no aporta información sobre literal.ar. E3 muestra un titular propio del medio, pero sin contexto adicional. No se dispone de pruebas externas como Wikipedia, Wikidata o verificadores que avalen la fiabilidad de este medio. Al ser una web nueva, inaccesible y sin verificación externa alguna, no puede aprobarse.",
   "evidence": [
     {
       "id": "E1",

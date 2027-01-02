@@ -1,0 +1,46 @@
+{
+  "domain": "surenio.com.ar",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E3) describe a El Sureño como un diario argentino, periódico en línea, con fecha de inicio en 1991 y señala surenio.com.ar como su web oficial. La página principal (E2) confirma el nombre 'Diario El Sureño'. El RDAP (E1) muestra un registro del dominio desde 2009, coherente con la antigüedad declarada. No se encontraron verificaciones negativas (E4), aunque su ausencia no prueba fiabilidad por sí sola. Según las reglas, si Wikidata o Wikipedia describen el medio como diario con la web oficial en este dominio y los verificadores no lo señalan, es aprobado aunque no conste el propietario.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/surenio.com.ar",
+      "own": false,
+      "text": "Dominio registrado el 2009-10-12."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.surenio.com.ar/",
+      "own": true,
+      "text": "título: Home - Diario El Sureño; og:site_name: Diario El Sureño"
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q98515337",
+      "own": false,
+      "text": "El Sureño: diario argentino. Es: diario, periódico en línea. País: Argentina. Desde: 1991. Web oficial: https://www.surenio.com.ar/ (el dominio surenio.com.ar)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22surenio.com.ar%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Intendente de Río Grande encabeza la intención de voto en Tierra del Fuego"
+    }
+  ],
+  "failures": [
+    "legal page: no link found"
+  ]
+}

@@ -1,0 +1,1437 @@
+{
+  "day": "2027-01-02",
+  "vetted": [
+    {
+      "domain": "campodegibraltarsigloxxi.com",
+      "status": "revisar",
+      "reason": "Propietario identificado (Juan José Téllez Rubio) en aviso legal."
+    },
+    {
+      "domain": "estrategia.net",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados; aviso legal genérico."
+    },
+    {
+      "domain": "elperiodicodevillena.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata o verificadores); el propio medio se describe como diario digital local pero no consta aval independiente."
+    },
+    {
+      "domain": "elburgado.com",
+      "status": "revisar",
+      "reason": "Dominio reciente, web inaccesible, sin propietario identificado ni prueba externa que respalde su fiabilidad."
+    },
+    {
+      "domain": "lacomarca.net",
+      "status": "revisar",
+      "reason": "Propietario identificado en aviso legal: Promotora Cultural del Bajo Aragón, S.L."
+    },
+    {
+      "domain": "elheraldodesaltillo.mx",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia lo describen como periódico mexicano con web oficial en este dominio."
+    },
+    {
+      "domain": "infoperiodistas.info",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que valide al medio."
+    },
+    {
+      "domain": "legrandcontinent.eu",
+      "status": "aprobado",
+      "reason": "Wikipedia y Wikidata identifican El Grand Continent como revista/journal francés con web oficial en este dominio."
+    },
+    {
+      "domain": "murciaeconomia.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio."
+    },
+    {
+      "domain": "noticias24hrs.com.ve",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que identifique el medio ni confirme su fiabilidad."
+    },
+    {
+      "domain": "prensasocial.es",
+      "status": "revisar",
+      "reason": "Web inaccesible, sin prueba externa de identidad ni propietario, sin resultados en verificadores."
+    },
+    {
+      "domain": "psoe.es",
+      "status": "aprobado",
+      "reason": "Wikidata y Wikipedia confirman que psoe.es es la web oficial del PSOE, partido político español."
+    },
+    {
+      "domain": "razonysaber.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme identidad ni fiabilidad."
+    },
+    {
+      "domain": "surenio.com.ar",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como diario argentino con web oficial en este dominio."
+    },
+    {
+      "domain": "tudiariohuanuco.pe",
+      "status": "revisar",
+      "reason": "Medio digital peruano de alcance regional sin prueba externa que confirme su identidad ni trayectoria."
+    },
+    {
+      "domain": "novabonaerense.com",
+      "status": "vetado",
+      "reason": "Sin propietario ni redacción identificables; secciones y estructura sugieren blog de nicho o granja de contenido."
+    },
+    {
+      "domain": "edatv.news",
+      "status": "aprobado",
+      "reason": "Wikidata (E4) confirma medio de comunicación con propietario (Javier Negre) y web oficial en este dominio; aviso legal (E3) da datos registrales de la empresa titular."
+    },
+    {
+      "domain": "pozueloin.es",
+      "status": "revisar",
+      "reason": "Propietario identificado (Meiga Media, S.L.) solo por autodeclaración en aviso legal."
+    },
+    {
+      "domain": "adelanteespana.com",
+      "status": "revisar",
+      "reason": "Sin propietario ni redacción identificados por fuentes externas."
+    },
+    {
+      "domain": "elperiodicoextremadura.com",
+      "status": "revisar",
+      "reason": "Medio con antigüedad y estructura editorial visible, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad y propietario."
+    },
+    {
+      "domain": "literal.ar",
+      "status": "revisar",
+      "reason": "Dominio recién registrado en octubre 2024, sin trayectoria editorial."
+    },
+    {
+      "domain": "clm24.es",
+      "status": "revisar",
+      "reason": "Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio."
+    },
+    {
+      "domain": "aqui.madrid",
+      "status": "revisar",
+      "reason": "Equipo editorial identificado con nombres propios en aviso legal."
+    },
+    {
+      "domain": "lasillarota.com",
+      "status": "revisar",
+      "reason": "Medio digital mexicano con estructura editorial identificable y dominio activo desde 2010."
+    },
+    {
+      "domain": "tribunaleon.com",
+      "status": "revisar",
+      "reason": "Propietario identificado por aviso legal: TRIBUNA GRUPO CONTENIDOS DIGITALES, S.L."
+    },
+    {
+      "domain": "madridinforma.es",
+      "status": "vetado",
+      "reason": "Sin prueba externa de identidad; solo se conoce por su propia web."
+    },
+    {
+      "domain": "elimparcial.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario con redacción y presidentes conocidos, pero sin prueba externa."
+    },
+    {
+      "domain": "pasqualepillitteri.it",
+      "status": "vetado",
+      "reason": "Es la web personal de un ingeniero informático, no un medio de comunicación."
+    },
+    {
+      "domain": "elconstitucional.es",
+      "status": "revisar",
+      "reason": "Medio nuevo sin propietario ni redacción claramente identificados en su propia web."
+    },
+    {
+      "domain": "estenerife.com",
+      "status": "revisar",
+      "reason": "Medio digital local de Tenerife sin propietario ni redacción identificados externamente."
+    },
+    {
+      "domain": "transporteprofesional.es",
+      "status": "revisar",
+      "reason": "Medio especializado de transporte y logística con contenido editorial identificable."
+    },
+    {
+      "domain": "laprovincia.es",
+      "status": "revisar",
+      "reason": "Se identifica como diario canario con cobertura general de noticias."
+    },
+    {
+      "domain": "quantumzeitgeist.com",
+      "status": "vetado",
+      "reason": "Sin prueba externa (ni Wikipedia, ni Wikidata, ni verificadores); solo se observan titulares propios."
+    },
+    {
+      "domain": "opentools.ai",
+      "status": "revisar",
+      "reason": "Se autodefine como directorio de herramientas de IA y newsletter, no como medio periodístico."
+    },
+    {
+      "domain": "postquantum.com",
+      "status": "revisar",
+      "reason": "El propio medio se identifica como blog personal de Marin Ivezic, sin redacción ni equipo editorial."
+    },
+    {
+      "domain": "explainx.ai",
+      "status": "vetado",
+      "reason": "Dominio reciente (2023), sin propietario ni redacción identificables, con estructura masiva de SEO típica de granja de contenido generado con IA."
+    },
+    {
+      "domain": "cryptobriefing.com",
+      "status": "revisar",
+      "reason": "Medio digital activo desde 2017 con secciones editoriales, pero sin propietario identificado."
+    },
+    {
+      "domain": "lavx.hu",
+      "status": "aprobado",
+      "reason": "Empresa de ingeniería de IA identificada con propietario, ubicación y actividad clara."
+    },
+    {
+      "domain": "emprendedores.es",
+      "status": "revisar",
+      "reason": "Titulares propios coherentes con un medio digital español de emprendimiento, pero sin verificación externa."
+    },
+    {
+      "domain": "boletinbien.com",
+      "status": "revisar",
+      "reason": "Dominio recién registrado (abril 2026); sin historial verificable."
+    },
+    {
+      "domain": "lacasaencendida.es",
+      "status": "aprobado",
+      "reason": "Centro cultural con propietario identificado (Fundación Montemadrid), confirmado por Wikipedia y Wikidata."
+    },
+    {
+      "domain": "madridpress.com",
+      "status": "aprobado",
+      "reason": "Wikidata lo identifica como periódico digital español con web oficial en este dominio."
+    },
+    {
+      "domain": "newsbreak.com",
+      "status": "vetado",
+      "reason": "Agregador de noticias según Wikipedia y Wikidata, no un medio con redacción propia."
+    },
+    {
+      "domain": "que.madrid",
+      "status": "revisar",
+      "reason": "Sin prueba externa de identidad editorial; titular duplicado sugiere posible contenido copiado o generado."
+    },
+    {
+      "domain": "territoriofintech.com",
+      "status": "revisar",
+      "reason": "Sin prueba externa de identidad; no se pudo acceder a la web; verificadores sin resultados."
+    }
+  ],
+  "units": [
+    {
+      "topic": "politica",
+      "pir": "P1",
+      "pool": 217,
+      "picked": [
+        {
+          "title": "El PSOE participará en la ronda de contactos abierta por Feijóo; Junts y ERC, no irán",
+          "outlet": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+          "letter": "B"
+        },
+        {
+          "title": "El BOE confirma las cuotas de los autónomos para 2027: cuánto tendrán que pagar a partir de enero",
+          "outlet": "Las Provincias",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2hNUEV2OEttTmhNLWphaTFIV0Z5VHRTejNKTDJJbi1CWHc5QTZsMGFkN2FvX1d6VlFsRHItUF9nTjNNR2Eyc283LVpKODRkSmUwc1BuOVowdHpUd2FKek9mRHZ4N0xDWHpwUW90YVdqbWwyekFvTGMyQ0xZdkdpNElEeDJTX3h4UGdMMWtLOTRtNWxLTzhKX0tOaFVRQjlpS3oxSVJVb2dLbUR5UmNMU2JWOWxOOXfSAbwBQVVfeXFMTXVxV2RxbWtVWVZkYTZ1VmZtZndYSGk1RnlOMjBnak5oNFh3U09mZ3A4VXhDVDlOVXNGNExLTWphUm0weVRaTVZnNDdiRU9seTd4MjJuenduaFFaMVUwYldkVkZtSlFVaTgyNmliWjBETVBPeGpHQjhMTUpwRy1xa3hfaGRYejFpQlRPa0lYcGk1b2JYOW5GRjFrNm9JUC1NMnk0cGxnUDZCOXpvVFdUSzJBc1V0cy12RkxwcW0?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Francina Armengol: “El PSOE no apoyará un gobierno retrógrado del PP y Vox”",
+          "outlet": "PSOE",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMm82SXUwd3ZrS1FkU2xBQ19xanRQZmpUcWNsSmVXTzFwMjFNSjRHOFF1ejJIOXlYNGJ4aHIycWFRYm1DQVVpeWh2WWxkSk1KeWVLV2l0anByazZWMVVIZVh3ak1QNmc4ZnY3dEtTS0xRSEN5M3YtX2JUS0FUMG1BTXh2WHZsWk9ZUXZZU090VW0tRXZDQmFFcGxBcnM5THp5dElid1VicS1hMEhsaEE0cTh3X1p3S3dzc3NmaQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Tres de cada cuatro votantes de Abascal piden que Vox entre en el Gobierno del PP",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
+          "letter": "B"
+        },
+        {
+          "title": "Prestación por hijo a cargo con discapacidad en 2027: el BOE y la Seguridad Social fijan 514,30 euros al mes",
+          "outlet": "dxtadaptado.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlNxYkVQQm5vcVlycnF2RWtsQUFSeXdoNVlldGhMT05IcTRYeVRyQWRZTjZ2MVFpRDFKMGxjZEdrb2t5OVFUQ0RnNVhubDhXYzFWUlFHOXBwY0NYVlVnSjZpcnkzZzJtME44Nlg5UWlsTlh4dnFXMkdaR3padFdESQ?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "El PSOE participará en la ronda de Feijóo y no apoyará al PP y Vox",
+        "bluf": "Feijóo se investe el 13 de enero. El PSOE entra en la ronda; Armengol dice que no apoya al PP y Vox. El BOE fija 514,30 euros la prestación por hijo a cargo.",
+        "facts": [
+          {
+            "text": "La Vanguardia informa el 1 de enero de 2027 de que Alberto Núñez Feijóo, candidato a la presidencia del Gobierno, invitó por carta a todos los grupos del Congreso a reunirse con él antes del 13 de enero, fecha de su investidura, y de que el PSOE sí participará en esa ronda.",
+            "quote": "El líder del PP ha invitado por carta a todos los grupos parlamentarios […] a reunirse con él antes del día 13 […] El PSOE sí participará a la ronda de contactos",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Francina Armengol, presidenta del Congreso y dirigente del PSOE, afirma el 1 de enero de 2027, en una publicación del PSOE, que el PSOE no apoyará un gobierno del PP y Vox.",
+            "quote": "El PSOE no apoyará un gobierno retrógrado del PP y Vox",
+            "type": "declaracion",
+            "unverified": false
+          },
+          {
+            "text": "El Mundo informa el 1 de enero de 2027 de que Vox negocia con el PP un pacto programático y condiciona su entrada en el Gobierno a su alcance; Santiago Abascal, líder de Vox, situó esa opción en un 33% de probabilidad. Un sondeo de Sigma Dos sitúa en 76,9% a los votantes de Vox que quieren que su partido gobierne.",
+            "quote": "los dirigentes de Vox […] condicionan su entrada en el Gobierno al «alcance del cambio» que sellen con el PP en el pacto programático que están negociando […] el 76,9% de quienes cogieron la papeleta de Abascal el 29-N",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "dxtadaptado.com informa el 1 de enero de 2027 de que el BOE y la Seguridad Social fijan en 514,30 euros al mes la prestación por hijo a cargo con discapacidad para 2027. La fuente no informa del número de BOE ni de la fecha de publicación.",
+            "quote": "Prestación por hijo a cargo con discapacidad en 2027: el BOE y la Seguridad Social fijan 514,30 euros al mes",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Feijóo será investido presidente del Gobierno el 13 de enero de 2027 y formará un Ejecutivo monocolor del PP, porque Vox negocia el pacto programático y lo condiciona a su alcance.",
+        "term": "probable",
+        "assumption": "Que la votación del 13 de enero se celebre con el apoyo de Vox y de UPN y que el pacto programático PP-Vox no se cierre antes de la investidura.",
+        "answer": {
+          "state": "respondida",
+          "text": "Sí. El pleno de investidura de Feijóo será el 13 de enero, con el PSOE en la ronda y sin apoyo socialista al Ejecutivo PP-Vox. El BOE fija 514,30 euros al mes para la prestación por hijo a cargo con discapacidad en 2027."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Europa Press",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "20minutos",
+          "stance": "matiza",
+          "quote": "El PSOE ha confirmado que se reunirá con Feijóo, mientras que ERC, Compromís y BNG han rehusado acudir a sus consultas"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Cierre Digital",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Cierre Digital",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "Las Provincias",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 3 atribuye a Abascal un 33% a «condicionar la entrada», pero en la fuente ese 33% se concede a uno de los tres escenarios planteados (pacto con Vox en el Gobierno, Gobierno monocolor o negociar ley a ley), no a la condición en sí.",
+        "verdict": "rebajar",
+        "alternative": "Otra lectura de los mismos hechos: el pacto programático alcanza el «cambio» que exige Vox y este entra en el Gobierno, o se arranca la legislatura sin pacto negociando ley a ley.",
+        "missing": "Faltan declaraciones de Feijóo y de dirigentes de Vox sobre el alcance del pacto y sobre la composición final del Consejo de Ministros."
+      },
+      "story": {
+        "title": "Feijóo invita por carta a todos los grupos salvo Bildu antes de su investidura",
+        "paragraphs": [
+          [
+            {
+              "text": "La Vanguardia informa de que Feijóo ha invitado por carta a todos los grupos salvo Bildu a reunirse con él antes del día 13.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+                  "text": "El líder del PP ha invitado por carta a todos los grupos parlamentarios salvo a Bildu a reunirse con él antes del día 13, fecha de su investidura"
+                }
+              ]
+            },
+            {
+              "text": "La Vanguardia informa de que el PSOE participará en esa ronda, aunque la formación se muestra escéptica sobre su resultado.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "La Vanguardia",
+                  "url": "https://www.lavanguardia.com/politica/20270101/11720604/psoe-participara-ronda-contactos-abierta-feijoo-junts-erc-iran.html",
+                  "text": "El PSOE sí participará a la ronda de contactos convocada por el candidato a la investidura, Alberto Núñez Feijóo, aunque la formación socialista se muestra escéptica respecto del resultado de estas conversaciones."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "El Mundo informa de que Vox negocia con el PP un pacto programático y condiciona su entrada en el Gobierno al alcance de ese pacto.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
+                  "text": "Choca de alguna manera este pronunciamiento demoscópico con el discurso que sostienen los dirigentes de Vox, que condicionan su entrada en el Gobierno al «alcance del cambio» que sellen con el PP en el pacto programático que están negociando."
+                }
+              ]
+            },
+            {
+              "text": "Según El Mundo, Abascal concedió un 33 % de probabilidad a que Vox entre en el Gobierno.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3791b4fc6c83435d8b456e.html",
+                  "text": "El líder de Vox, sin embargo, a esta opción solo le concedió el martes un 33% de probabilidad."
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las Provincias informa de que Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            },
+            {
+              "text": "Es tan probable como no (45–55 %) que Feijóo sea investido el 13 de enero de 2027 y forme un Ejecutivo monocolor del PP antes del 31 de enero de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que la votación del 13 de enero cuente con el apoyo de Vox y de UPN y que el pacto programático PP-Vox no se cierre antes de la investidura.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "La fuente no da número ni fecha de publicación del BOE, y ninguna otra fuente confirma esa cifra; el BOE marca importes que llegan a los hogares desde enero.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que el sondeo sea de Sigma Dos para El Mundo; las citas no lo atribuyen a Sigma Dos. — Un sondeo de Sigma Dos para El Mundo sitúa en 76,9 % a los votantes de Vox que quieren que el partido entre en el Gobierno.",
+          "las citas no lo dicen: Que la afirmación sea de Francina Armengol; la cita es un comunicado del PSOE sin atribuir a ella. — Francina Armengol, presidenta del Congreso y dirigente del PSOE, afirma que el PSOE no apoyará un gobierno del PP y Vox.",
+          "medio no adecuado: Una web de contenidos para personas con discapacidad no es fuente oficial para una cuantía que fija el BOE; la cifra no está confirmada por el BOE ni por otra fuente. — dxtadaptado.com informa de que el BOE y la Seguridad Social fijan en 514,30 euros al mes la prestación por hijo a cargo con discapacidad en 2027."
+        ]
+      },
+      "durations": {
+        "analyse": 206.4,
+        "bodies": 0.9,
+        "contrast": 7.6,
+        "gather": 0.2,
+        "narrate": 56.9,
+        "redteam": 110.7,
+        "triage": 2.9
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P2",
+      "pool": 217,
+      "picked": [
+        {
+          "title": "El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+          "outlet": "ABC",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmdIMVFOYU5sUU52MFVadGxBZ2V5bnZobnMxQ3RCRUdLUC1yYnU2d3dVaTFHbnVTXy1pbmVxVkxZb0x4U2hfc1FpQ29rTko3VkdMZ0l6ODdhb3l4YzNTcWZUN1M5ejdPUmtNMDkxYXJGa0VZajJzbVZJOC1JV0lBUWlDVndPbDk0SWRLMUMyakJqWUpWdk9pb0JYZEtvMFQyejBwZNIBqgFBVV95cUxPYVpsakJ1QnlRVWxKdDNMdHhkN1pKc3pYZnp3Q1VTMUdTX1NIczZVOHIzVVJjN1VQZF9abUdIVloxVTVfSTFPOWYtTlIybUlBOFBpblJqOGFPYnlnVTFYcVl1Ukp2NWZJaU13MUlVek5kSkhIMFlVdEYyYVhHdXhPbXRHbTJTX0V0YjMyMy10V2xkQTVHSTNubGpSaGFDWFhyR2dLS1c1NGpMdw?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Tras oír a Cerdán, llegará el momento de que Pedraz decida sobre Sánchez",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZW0yMEtDUlRib2dkbUJhSTRQcTV6WkxvNHVtSmxyQ29uUjBTZk5Ea0VrLTNWamRxWjZVblRxeUZVUVpvdlY2dTZoaE80bTRjQS1QUXdSTjRtcFQ4UUg4SWczVEVRUmdSeTRiLVAtbWgzVFp5ekQtMUw0Sk1QOWs4bFJkSDJ3MjgzazB2c0xLUnY3RGZaODBkbzVJc0xGa0lQeDRwN1FRWGhRMjE2dmRZOE5haHlTSUZ3d0lsdtIB0AFBVV95cUxPbVdNMmhXRUJGQ3p1dHpLNnEyYjNIX0hDUHp6ckxKV2p3eThDYWQzUGViZTF5bmZlMk9BZ1ZqcnQ4S1VaRTBuSTFPZmxEZENxQkdwTWNTUS1rLU1EVUNnSjd1V1VaSFA4dV96djctTDhoVHRlMUx5TzlfcGhFZTBTVDhLTTQ2dEpOd29SWldHOEwtRXZtdzFzcENIalU4Uy1uOUNiV0NNNjRYRzRhZkpHUHQ4ZUpVSm03c0puNnhqQzMzWHNvY2pnakNPTTNFSE95?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "De la posible imputación de Sánchez al juicio de Begoña Gómez: las citas judiciales que marcarán 2027",
+          "outlet": "Onda Cero",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZl9wa2lUZ3R5STZwemFJRmxGNWlBbng3dzE3dDZxeGxsVWRMQVlhbnJlSXBQSUxaNW9UTTRHVVFrcWdJWTBrdnY2Qm1LTzI5WWlQZ1VHa3B6bnFHRjZiOEllbWxLZjh5c3otOFJQUWJuajFVWndnaHFFX2cyZ2hER1NBWGhwbmwwMzNVUHRMbE5tTGZMUTZHVTJNcDl2VEJNeEFzYlk5alF6REhLR1ZJQ3NkTE1qM21VLXAyenM2ZGw2Z2FVa0FWczJkdUpCSjgtaHNJYnZUWmdLbml4aFZVNXRBdjVraUNIc1RERllwSWPSAfABQVVfeXFMTVFPN0ExVkNOOENIWm5LS2FFM0JjN3hXNDJwakg5dGNidlJia3lRbWh5Y0tiSUJQcmF1TjQyTDZoZGliRnhWZ3oxQ21NSWVJZzF5eHJmT1dwNmVrUzdUN19NbmMxTTROSVl2bzhjM1QteGtTQ0tIRFY2ZG9YUE1sN3lsYWdTNGRLYmJHamk0dzczZFZ4c0cyS2NFckJZVXdud0d0UHB5bDdYTVk1QjR2Q2wtdDFuVlNla2VJX2hzNkI4Z2VEcHpWSGlHeTQ1WWxic0VPMmNueTRvUTZZTm9taUJMZmJtU1Z5akVVUHNfc3Zk?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Las causas del 2027: de los interrogatorios de Cerdán y Zapatero a los juicios de Begoña Gómez y el caso 3%",
+          "outlet": "El Nacional.cat",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTUZGeFhCc21uMlVUcUFsaEhsZVJyU0hwcVR1WFkzSlNWbkFhbmNlNGt4bHdHUGJOVTVhVG94dlRWTmNDcUU1N2JJNlcxa3VkNHZPSWZVbTBiUVJpaW5sTnJUTzBNTW9BVk9QSzFhUjl3OWFSZVJGMkNwSFc2dkVzT3JiLVBBVi1DQ202Um91eVV0SEFEM09rbG9kOF8wRDloSnljcGxwM1dzajJ6OXVwTUcwYlNxSnRtRl9xR2RUdndjbkVteVFLWlcxRENvZEhDeFk0?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "El juez cierra la vía a una intervención de Ábalos o Koldo García en el rescate de Plus Ultra al archivar la causa al letrado Palomero",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/juez-cierra-via-intervencion-abalos-koldo-garcia-20270102015915-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Plus Ultra: Anti-Corruption wants to remove the judge José Luis Calama | Demócrata",
+          "outlet": "Demócrata",
+          "url": "https://www.democrata.es/en/politics/plus-ultra-anti-corruption-wants-to-remove-judge-jose-luis-calama",
+          "letter": "B"
+        },
+        {
+          "title": "La última cena de Bolaños: de la celebración del indulto de García Ortiz al bloqueo del Supremo por la puerta de atrás",
+          "outlet": "El Debate",
+          "url": "https://www.eldebate.com/espana/20261227/ultima-cena-bolanos-celebracion-indulto-garcia-ortiz-bloqueo-supremo-puerta-atras_495567.html",
+          "letter": "B"
+        },
+        {
+          "title": "Zapatero prepara una nueva declaración por el 'caso Plus Ultra' en pleno pulso entre el juez y la Fiscalía | Líder en Información Social | Servimedia",
+          "outlet": "Servimedia",
+          "url": "https://www.servimedia.es/noticias/zapatero-prepara-una-nueva-declaracion-caso-plus-ultra-pleno-pulso-entre-juez-fiscalia/1413762793",
+          "letter": "A"
+        }
+      ],
+      "gap": {
+        "query": "auto archivo causa Palomero Plus Ultra juez instrucción 2027",
+        "reason": "ABC informa del archivo de la causa al letrado Palomero pero falta el texto del auto judicial que confirma el sobreseím.",
+        "kind": "primario"
+      },
+      "analysis": {
+        "title": "Anticorrupción pide al juez Calama salir del caso Plus Ultra de Zapatero",
+        "bluf": "Anticorrupción pidió al juez Calama dejar el caso Plus Ultra y que vuelva a Ismael Moreno; Zapatero está investigado por organización criminal. ABC sitúa el juicio a Begoña Gómez en 2027 y la imputación de Pedro Sánchez sin resolver.",
+        "facts": [
+          {
+            "text": "El Debate informa el 27 de diciembre de 2026 de que Anticorrupción pidió al juez José Luis Calama, del Juzgado Central de Instrucción 4, dejar el caso Plus Ultra, en el que se investiga a José Luis Rodríguez Zapatero, expresidente del Gobierno, por organización criminal, y que se plantea recurrir ante la Sala de lo Penal de la Audiencia Nacional.",
+            "quote": "la Fiscalía Anticorrupción ha pedido que el juez José Luis Calama […] deje de instruir el caso Plus Ultra, en el que se investiga al expresidente socialista José Luis Rodríguez Zapatero por, entre otras cuestiones, organización criminal",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Servimedia informa el 27 de diciembre de 2026 de que Anticorrupción pide que el caso Plus Ultra vuelva al juez Ismael Moreno, que se abstuvo por su relación previa con el abogado Miguel Palomero, y sostiene que ese motivo desapareció con el archivo provisional de Palomero, solicitado por la propia Fiscalía. La causa está prorrogada hasta el 28 de mayo.",
+            "quote": "Anticorrupción ha pedido que regrese al juez Ismael Moreno, quien se abstuvo por su relación previa con uno de los investigados, el abogado Miguel Palomero. […] en una causa prorrogada hasta el 28 de mayo",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ABC informa el 2 de enero de 2027 de que el juez archivó la causa al letrado Palomero en el caso Plus Ultra y que con ello cierra la vía a una intervención de Ábalos o de Koldo García en el rescate de la aerolínea. La fuente no informa del juzgado ni de si el archivo es provisional.",
+            "quote": "El juez cierra la vía a una intervención de Ábalos o Koldo García en el rescate de Plus Ultra al archivar la causa al letrado Palomero […] «Necesitamos llegar a Ábalos, a su mano derecha»",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "ABC informa el 2 de enero de 2027 de que el juicio contra Begoña Gómez está en el horizonte de 2027 y de que la imputación del PSOE y de Pedro Sánchez está «en el aire». La fuente no da la fecha del juicio, el juzgado ni el estado procesal de esa imputación.",
+            "quote": "El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "El caso Plus Ultra llega a 2027 sin instructor fijado: si Calama no cede, la Fiscalía Anticorrupción lleva el conflicto a la Sala de lo Penal de la Audiencia Nacional y la causa contra José Luis Rodríguez Zapatero sigue abierta dentro de la prórroga hasta el 28 de mayo de 2027.",
+        "term": "probable",
+        "assumption": "Anticorrupción no retira su petición ni desiste del recurso y Calama sigue practicando diligencias; la prórroga de la causa hasta el 28 de mayo se mantiene.",
+        "answer": {
+          "state": "respondida",
+          "text": "Anticorrupción pidió al juez Calama cesar en el caso Plus Ultra y que vuelva a Ismael Moreno; Zapatero está investigado por organización criminal, causa prorrogada al 28 de mayo. ABC sitúa el juicio a Begoña Gómez en 2027 y la imputación de Pedro Sánchez sin resolver."
+        }
+      },
+      "lint": [
+        "politica: Respuesta 1: 'P2' más de 45 palabras, regla R24"
+      ],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Servimedia",
+          "stance": "matiza",
+          "quote": "Anticorrupción ha pedido que regrese al juez Ismael Moreno, quien se abstuvo por su relación previa con uno de los investigados"
+        },
+        {
+          "fact": 1,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Demócrata",
+          "stance": "matiza",
+          "quote": "The judicial investigation related to Plus Ultra has opened a new disagreement between the Anti-Corruption Prosecutor's Office and the magistrate José Luis Calama"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "infoLibre",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 3,
+          "outlet": "Servimedia",
+          "stance": "contradice",
+          "quote": "El Ministerio Público sostiene que ese motivo desapareció con el archivo provisional para el letrado, que había solicitado la propia Fiscalía."
+        },
+        {
+          "fact": 4,
+          "outlet": "El Correo de Andalucía",
+          "stance": "confirma",
+          "quote": "el 2027 estará protagonizado por el todavía presidente en funciones, Pedro Sánchez, y su esposa, Begoña Gómez […] el juez de la Audiencia Nacional Santiago Pedraz tendrá que decidir si debe ser investigado y, en el de ella, por la celebración del juicio que tiene pendiente"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Nacional.cat",
+          "stance": "confirma",
+          "quote": "Las causas del 2027: de los interrogatorios de Cerdán y Zapatero a los juicios de Begoña Gómez y el caso 3%"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Periódico",
+          "stance": "confirma",
+          "quote": "el 2027 estará protagonizado por el todavía presidente en funciones, Pedro Sánchez, y su esposa, Begoña Gómez […] el juez de la Audiencia Nacional Santiago Pedraz tendrá que decidir si debe ser investigado y, en el de ella, por la celebración del juicio que tiene pendiente"
+        },
+        {
+          "fact": 4,
+          "outlet": "Onda Cero",
+          "stance": "confirma",
+          "quote": "De la posible imputación de Sánchez al juicio de Begoña Gómez: las citas judiciales que marcarán 2027"
+        },
+        {
+          "fact": 4,
+          "outlet": "Infobae",
+          "stance": "confirma",
+          "quote": "los juicios a Begoña Gómez y al exnovio de Ayuso, la posible imputación de Sánchez y las explicaciones decisivas de Zapatero"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 1 añade que Anticorrupción \"se plantea recurrir ante la Sala de lo Penal\", algo que no aparece en el texto de El Debate ni en Servimedia (esta última solo pide la devolución a Moreno); título y resumen, en cambio, se sostienen.",
+        "verdict": "rebajar",
+        "alternative": "El pulso puede resolverse sin recurso: Calama mantiene la instrucción, Moreno vuelve a abstenerse de nuevo y la causa queda paralizada o se reasigna por otra vía, con la prórroga hasta mayo de 2027 sin cambios.",
+        "missing": "Falta la resolución de Calama y una fuente oficial (Poder Judicial, Anticorrupción o Moreno) sobre un eventual recurso; no hay fuentes de izquierda ni de centro."
+      },
+      "story": {
+        "title": "Anticorrupción pide apartar a Calama del caso Plus Ultra y devolverlo a Moreno",
+        "paragraphs": [
+          [
+            {
+              "text": "El Debate informa de que Anticorrupción pide al juez José Luis Calama dejar el caso Plus Ultra, que investiga a José Luis Rodríguez Zapatero por organización criminal.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Debate",
+                  "url": "https://www.eldebate.com/espana/20261227/ultima-cena-bolanos-celebracion-indulto-garcia-ortiz-bloqueo-supremo-puerta-atras_495567.html",
+                  "text": "la Fiscalía Anticorrupción ha pedido que el juez José Luis Calama, titular del Juzgado Central de Instrucción número 4, deje de instruir el caso Plus Ultra"
+                },
+                {
+                  "outlet": "El Debate",
+                  "url": "https://www.eldebate.com/espana/20261227/ultima-cena-bolanos-celebracion-indulto-garcia-ortiz-bloqueo-supremo-puerta-atras_495567.html",
+                  "text": "en el que se investiga al expresidente socialista José Luis Rodríguez Zapatero por, entre otras cuestiones, organización criminal"
+                }
+              ]
+            },
+            {
+              "text": "Según Servimedia, Anticorrupción pide que la causa vuelva al juez Ismael Moreno, que se abstuvo por su relación previa con el abogado Miguel Palomero.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Servimedia",
+                  "url": "https://www.servimedia.es/noticias/zapatero-prepara-una-nueva-declaracion-caso-plus-ultra-pleno-pulso-entre-juez-fiscalia/1413762793",
+                  "text": "Anticorrupción ha pedido que regrese al juez Ismael Moreno, quien se abstuvo por su relación previa con uno de los investigados, el abogado Miguel Palomero"
+                }
+              ]
+            },
+            {
+              "text": "Servimedia añade que el Ministerio Público sostiene que ese motivo desapareció con el archivo provisional de Palomero, pedido por la propia Fiscalía.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Servimedia",
+                  "url": "https://www.servimedia.es/noticias/zapatero-prepara-una-nueva-declaracion-caso-plus-ultra-pleno-pulso-entre-juez-fiscalia/1413762793",
+                  "text": "El Ministerio Público sostiene que ese motivo desapareció con el archivo provisional para el letrado, que había solicitado la propia Fiscalía"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Calama ha avanzado, según Servimedia, que defenderá en una resolución motivada que le corresponde seguir con la instrucción.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Servimedia",
+                  "url": "https://www.servimedia.es/noticias/zapatero-prepara-una-nueva-declaracion-caso-plus-ultra-pleno-pulso-entre-juez-fiscalia/1413762793",
+                  "text": "Calama ya ha avanzado que defenderá en una resolución motivada que le corresponde seguir con la instrucción"
+                }
+              ]
+            },
+            {
+              "text": "La causa contra Zapatero está prorrogada hasta el 28 de mayo.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "Servimedia",
+                  "url": "https://www.servimedia.es/noticias/zapatero-prepara-una-nueva-declaracion-caso-plus-ultra-pleno-pulso-entre-juez-fiscalia/1413762793",
+                  "text": "en una causa prorrogada hasta el 28 de mayo"
+                }
+              ]
+            },
+            {
+              "text": "Es tan probable como no (45–55 %) que, si Calama no cede, la Fiscalía lleve el conflicto a la Sala de lo Penal antes del 28 de mayo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que Anticorrupción no retira su petición ni desiste del recurso, y que Calama sigue practicando diligencias.",
+              "kind": "asuncion"
+            }
+          ],
+          [
+            {
+              "text": "ABC informa de que el juicio contra Begoña Gómez está en el horizonte de 2027, con la imputación del PSOE y de Pedro Sánchez en el aire.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmdIMVFOYU5sUU52MFVadGxBZ2V5bnZobnMxQ3RCRUdLUC1yYnU2d3dVaTFHbnVTXy1pbmVxVkxZb0x4U2hfc1FpQ29rTko3VkdMZ0l6ODdhb3l4YzNTcWZUN1M5ejdPUmtNMDkxYXJGa0VZajJzbVZJOC1JV0lBUWlDVndPbDk0SWRLMUMyakJqWUpWdk9pb0JYZEtvMFQyejBwZNIBqgFBVV95cUxPYVpsakJ1QnlRVWxKdDNMdHhkN1pKc3pYZnp3Q1VTMUdTX1NIczZVOHIzVVJjN1VQZF9abUdIVloxVTVfSTFPOWYtTlIybUlBOFBpblJqOGFPYnlnVTFYcVl1Ukp2NWZJaU13MUlVek5kSkhIMFlVdEYyYVhHdXhPbXRHbTJTX0V0YjMyMy10V2xkQTVHSTNubGpSaGFDWFhyR2dLS1c1NGpMdw?oc=5",
+                  "text": "El 2027 arranca con el juicio contra Begoña Gómez en el horizonte y la imputación del PSOE y Pedro Sánchez en el aire"
+                }
+              ]
+            },
+            {
+              "text": "El pulso decide quién investiga la causa que afecta a Zapatero y cuánto se retrasa; la base es de tres fuentes originales, sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ]
+      },
+      "durations": {
+        "analyse": 283.8,
+        "bodies": 2.5,
+        "contrast": 21.6,
+        "gather": 1.2,
+        "narrate": 43.9,
+        "redteam": 43.1,
+        "triage": 5
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P3",
+      "pool": 217,
+      "picked": [
+        {
+          "title": "Lituania asume presidencia del Consejo de UE con la defensa y la economía como prioridades",
+          "outlet": "HolaNews",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOWlvZ1ZBdUs5d2Mta3M0NEMtZWZ0OXQwV2FLVnhDd29WUmdMSlJNR1QxSWxaeWpYRkZiTU00RE5zb0RfVTgyemdhWldvQUppOEs2TjViVlFfcFZVM0xzNXc0aXFoaW1NSmlQZFhmWFZldXZGN2Q3blZFRzNDd20zMDNmd05hdFZYeEVYMjZYQ2F2UHRla01xeU1mQ2Q1Y0FaR1MtcUVCb0hWdHduY1U3TXln?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "Grecia prohíbe las redes sociales a los menores de 15 años y Europa estudia cómo y cuándo seguir sus pasos",
+          "outlet": "RTVE.es",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNlJGS3pLVWF1X0VaSFRMbE1JLWJxM21GRjhWSWVqdWhLOWlqMlJ4VlZjZUpFWGlHcWUyRTUyVDVFd1BLU3lQdDVaQUg3TldRcFZCWG9udnU1b0poOUVTZTR2QVd6ei1wcmhzWXI0R0NBMWJrYk1WbVNGRkMxMDBRb3prdEhRWVJTOWhHbDNnZmpEYWk2TEVUVjNfenVMWk5BelpGVHM1OFg3WUExaUUtSmprRENZZDdPUm9kV0dOVF94SmxK?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La intensa agenda que espera a Feijóo: diez cumbres europeas, Marruecos y su debut en la ONU",
+          "outlet": "La Razón",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWTNYNmVmaG52M2dLTUsydFZQb0NZYmQ4T0diWkxTME1kcnVCazNOSXpHNXo1ckZlOGpMTzJzX1U3UFFoekhIcEI1QTVNSVRVeWswOERQaEFfNHRNaTJqYkhpSmNfMU1xNzMxNGFUbHdidEctdUJyVWRPZ3FRUXNSOVhRV3dCMGdoVFREdkxGdVVkN200OGY3T2xfU0ljaG5xNDd6ZWd3aTdSc0EtNTBMMVJmdlBJa3NYWnZQLVlOeVdiLW8xdS1lWDhQelNCaFctVHBjcGVBRnZCZ9IB7gFBVV95cUxOd1k0UUxWVjlUWUxQQnk0ZUlSLVFERmFiZGYxSXRjdEU2QWtITEdUOUJ5NUZ4UDdHVTV1OUUtcS1HS05TZ2REUTVHZ05hT1ZweG1zWlNEODk4YWw1VWVpWGxhZ3J0M1FVRzlnWC1QbUk3TFJ4NWd6ZC1rcmd1YlNKZEU2Sk1KSVJNZ09YU1dvYlRYV3NmX3lXT0dXLU95LWdmRlZ4ak5ySjZvOUFDNVprWU1vRkRxbkNzSlh4Y3dRZURwWjlUd2NwRGNLZk12aEZCSWlaNElIN1RvVG1raTBGV1l2eFlFaHc3YjNWbDRn?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Lituania asume la presidencia del Consejo de la UE con defensa y economía",
+        "bluf": "Lituania asume la presidencia del Consejo de la UE: defensa y economía. Europa estudia la prohibición griega de redes a menores de 15 años. La Razón lista diez cumbres europeas en la agenda de Feijóo.",
+        "facts": [
+          {
+            "text": "Lituania asume la presidencia del Consejo de la Unión Europea, con la defensa y la economía como prioridades, según informa HolaNews el 1 de enero de 2027.",
+            "quote": "Lituania asume presidencia del Consejo de UE con la defensa y la economía como prioridades",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Grecia prohíbe las redes sociales a los menores de 15 años y otros países europeos estudian cómo y cuándo seguir sus pasos, según RTVE.es, 1 de enero de 2027.",
+            "quote": "Grecia prohíbe las redes sociales a los menores de 15 años y Europa estudia cómo y cuándo seguir sus pasos",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "La Razón, 1 de enero de 2027, da a Alberto Núñez Feijóo, presidente del PP, una agenda con diez cumbres europeas, un viaje a Marruecos y su debut en la ONU. La fuente no informa de la fecha de esa agenda.",
+            "quote": "La intensa agenda que espera a Feijóo: diez cumbres europeas, Marruecos y su debut en la ONU",
+            "type": "intencion",
+            "unverified": false
+          }
+        ],
+        "judgment": "Bajo la presidencia lituana del Consejo, las decisiones europeas que afectan a España en el primer semestre de 2027 salen de los ejes defensa y economía, y Feijóo las encuentra en diez cumbres europeas; ninguna fuente informa de crisis de gobierno ni de elecciones en un Estado grande.",
+        "term": "probable",
+        "assumption": "La presidencia lituana mantiene defensa y economía como prioridades durante su semestre y esas prioridades se tratan en las cumbres europeas de la agenda de Feijóo."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "RTVE.es",
+          "stance": "matiza",
+          "quote": "Lituania asume la presidencia de la UE con la prioridad de reforzar la defensa ante Rusia"
+        },
+        {
+          "fact": 1,
+          "outlet": "La Razón",
+          "stance": "matiza",
+          "quote": "Lituania asume la presidencia del Consejo de la UE con la prioridad de reforzar la defensa: \"Rusia trata de debilitarnos\""
+        },
+        {
+          "fact": 2,
+          "outlet": "El Confidencial",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo",
+          "stance": "confirma",
+          "quote": "Grecia prohíbe desde este 1 de enero las cuentas en redes sociales a menores de 15 años"
+        },
+        {
+          "fact": 2,
+          "outlet": "La Región",
+          "stance": "confirma",
+          "quote": "Grecia se convierte en el primer país de la Unión Europea en prohibir las redes sociales a menores de 15 años"
+        },
+        {
+          "fact": 3,
+          "outlet": "El Español",
+          "stance": "matiza",
+          "quote": "La agenda internacional que espera a Feijóo: 10 cumbres europeas, cita con Trump y visitas a Rabat, Lisboa y París"
+        }
+      ],
+      "redteam": {
+        "unsupported": "Falla (b): la base (prioridades lituanas y la lista de La Razón, sin fechas) no sostiene que las decisiones europeas que afectan a España en el primer semestre salgan de esos dos ejes ni que Feijóo las encuentre en esas diez cumbres; además el cierre sobre crisis y elecciones es un silencio dado como hecho.",
+        "verdict": "retirar",
+        "alternative": "Que la presidencia lituana marque un giro en defensa (ante Rusia) y que la agenda de Feijóo sea una lista de cumbres sin fecha, sin que quepa vincularla al semestre lituano ni a las decisiones que afectan a España.",
+        "missing": "Faltan fuentes de izquierda y centro, el programa oficial del semestre lituano y cualquier fuente que feche la agenda de Feijóo."
+      },
+      "story": {
+        "title": "Lituania asume la presidencia del Consejo de la UE",
+        "paragraphs": [
+          [
+            {
+              "text": "Según HolaNews, Lituania asume la presidencia del Consejo de la UE con la defensa y la economía como prioridades.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "HolaNews",
+                  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOWlvZ1ZBdUs5d2Mta3M0NEMtZWZ0OXQwV2FLVnhDd29WUmdMSlJNR1QxSWxaeWpYRkZiTU00RE5zb0RfVTgyemdhWldvQUppOEs2TjViVlFfcFZVM0xzNXc0aXFoaW1NSmlQZFhmWFZldXZGN2Q3blZFRzNDd20zMDNmd05hdFZYeEVYMjZYQ2F2UHRla01xeU1mQ2Q1Y0FaR1MtcUVCb0hWdHduY1U3TXln?oc=5",
+                  "text": "Lituania asume presidencia del Consejo de UE con la defensa y la economía como prioridades"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las Provincias informa de que Feijóo busca cerrar con Vox un acuerdo programático antes de Nochebuena, con investidura prevista en la primera mitad de enero de 2027.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "busca cerrar con Vox un acuerdo programático antes de Nochebuena"
+                },
+                {
+                  "outlet": "Las Provincias",
+                  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlV1VHRMQkM3cVA3MEVmNTRJck1PU0FjcW9EbmtiZGVVLUVOZkJGV0p2MG51SUMyTG1mNEMxd0V2ZGloVl85bUswTzRXdUZ3aVVTTWwteHZmbTMxMXE5T3NKWHNZeHZwZTEwQzJUZmFVWjBmQkc0TWVFOWRKdnN5RGh4cGNYQjNST3VVMVoyMlpiYjdfRGZkSGJIckYxakYya0s2WjNKYnJXTlVLNzVBdnVDaU9VaVlFNHhvSkpIYw?oc=5",
+                  "text": "con investidura en la primera mitad de enero de 2027"
+                }
+              ]
+            },
+            {
+              "text": "El Mundo informa de que Disenso, la fundación de Vox, insta al futuro Gobierno a contar con lo que Vox aporta.",
+              "kind": "contexto",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+                  "text": "Disenso, la fundación de Vox, insta al futuro Gobierno a contar con lo que Vox aporta"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Ninguna fuente informa de crisis de gobierno ni de elecciones en un Estado grande, y la base son tres medios sin documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — RTVE.es informa de que Grecia prohíbe las redes sociales a los menores de 15 años y Europa estudia cómo y cuándo seguir sus pasos.",
+          "las citas no lo dicen: el viaje a Marruecos: la cita solo menciona a Marruecos, no que Feijóo vaya a viajar allí — La Razón recoge una agenda para Feijóo con diez cumbres europeas, un viaje a Marruecos y su debut en la ONU."
+        ]
+      },
+      "durations": {
+        "analyse": 46.9,
+        "bodies": 0.6,
+        "contrast": 166.7,
+        "gather": 0.3,
+        "narrate": 41.5,
+        "redteam": 18.8,
+        "triage": 2
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P4",
+      "pool": 217,
+      "picked": [
+        {
+          "title": "De Castellana a Ventas y el metro del futuro: los proyectos que transformarán Madrid en 2027",
+          "outlet": "ABC",
+          "url": "https://www.abc.es/espana/madrid/linea-ventas-proyectos-transformaran-madrid-2027-20270102024442-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "2027 empieza en Madrid con rebajas fiscales y subidas del agua y los taxis",
+          "outlet": "ABC Madrid",
+          "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+          "letter": "B"
+        },
+        {
+          "title": "Madrid pone fecha a la apertura del parque de 16.370 m2 sobre la M-30 y a los 2.800 m2 de jardines verticales",
+          "outlet": "El Debate",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTk41MW1oVlFmS1RySW1SY1VXT0RhM2FiX1I3ZWxPTVlYbHBwdFd6RlZIRXBBNU53eDZCdldtTXpnVXVjVmtaNEIyMWoxY0ZmdDA0TEVQMjUwS1drZFJfVHRNMThxN3JPTl85d1MxTDViVTRkT2dEbXk1N2MzTVdySmtGN1ZxR29uTWF4aU82c2ROa3pfaWdOcHZPTDY3eHphYlpUMkN2aG1wb0VHcTF6SktMa2lFSTQ1VllvTm12V25TODRGWjltVXJRLVpCLVFPMllYNk1Xa9IB3AFBVV95cUxOcDdqVnNHU2ZZWWFRaGhKVU9fUnFJY3d6Rm9jRElwbk1sa2EwTXowUmo3Tkl2NjBraG10Ql9tcF9lVmRMQm5DV25fRmNlUlg1aERzY0ZySzFvazY5bkxKSDc1UG0tenlIeDNLTXhNemVyQ1Fsem03bGhxbDRNS1k4NW5nQVVPbGxYeV9OU2tmMk11cVlybU94NjJpdlNfWlloWlVFUGFibk1ZZXljdDZkbVBRRkVneWRkQ1pMbVVsWnh0c3NWZmRkNWIzUGhvbDJrdjZKNDhCYVY3b295?oc=5",
+          "letter": "F"
+        }
+      ],
+      "analysis": {
+        "title": "Madrid baja el ITP a menores de 40 años y el IBI al 0,4%",
+        "bluf": "El 1 de enero de 2027 rige en Madrid el ITP del 4% para menores de 40 años y el IBI en 0,4%. El taxi sube 4,83%; billete de Metro en zona A, 1,50 euros.",
+        "facts": [
+          {
+            "text": "ABC informa de que el Ayuntamiento de Madrid finalizará en 2027 el Parque Ventas, con 78,9 millones de euros y cierre previsto en marzo de 2027, y el Parque Castellana, y de que la Comunidad de Madrid completará los intercambiadores de Alcalá de Henares y Conde de Casal.",
+            "quote": "El Ayuntamiento finalizará proyectos como Parque Ventas y Parque Castellana, la remodelación de la calle Alcalá entre Cibeles e Independencia y las reformas de Jacinto Benavente, Alonso Cano y el casco histórico de Barajas.",
+            "type": "intencion",
+            "unverified": false
+          },
+          {
+            "text": "El 1 de enero de 2027 entra en vigor el ITP del 4%, frente al 6%, para menores de 40 años que compran vivienda de segunda mano de hasta 450.000 euros; el AJD baja del 0,75% al 0,4%. El IBI municipal baja al 0,4%, el billete de Metro en zona A cuesta 1,50 euros y el taxi un 4,83%.",
+            "quote": "Este viernes ha entrado en vigor un tipo reducido del 4% (frente al 6% general) en el Impuesto sobre Transmisiones Patrimoniales (ITP) para aquellos menores de 40 años […] siempre y cuando no supere los 450.000 euros.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Debate informa de que Madrid pone fecha a la apertura del parque de 16.370 metros cuadrados sobre la M-30 y a los 2.800 metros cuadrados de jardines verticales. La fuente no da la fecha ni el órgano que la fija.",
+            "quote": "Madrid pone fecha a la apertura del parque de 16.370 m2 sobre la M-30 y a los 2.800 m2 de jardines verticales",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Almeida y Ayuso sostienen en 2027 la agenda que ya han publicado: aplican las rebajas fiscales vigentes desde el 1 de enero y el calendario de obras, sin anunciar medidas nuevas de vivienda, sanidad o educación en el primer trimestre.",
+        "term": "probable",
+        "assumption": "Que las ordenanzas fiscales y el calendario de obras publicados el 1 de enero de 2027 se mantienen sin modificaciones antes del final del primer trimestre."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "ABC Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Telemadrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Antena 3",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "ABC",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "El Mundo Madrid",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "Que ya figuren publicadas rebajas fiscales y un calendario de obras no impide que Ayuntamiento y Comunidad anuncien en el primer trimestre planes nuevos de vivienda, sanidad o educación, como ha hecho en ejercicios anteriores.",
+        "missing": "Falta la fuente oficial (Ayuntamiento/Comunidad) que publica ordenanzas y calendario de obras, y prensa de izquierda o centro; El Debate solo aporta un titular sin fecha ni órgano."
+      },
+      "story": {
+        "title": "Rebajas del IBI y del ITP, y billete de Metro a 1,50 euros",
+        "paragraphs": [
+          [
+            {
+              "text": "ABC Madrid informa de que entra en vigor un ITP del 4 % para menores de 40 años que compran vivienda de segunda mano de hasta 450.000 euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+                  "text": "un tipo reducido del 4% (frente al 6% general) en el Impuesto sobre Transmisiones Patrimoniales (ITP) para aquellos menores de 40 años que adquieran un inmueble de segunda mano"
+                },
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+                  "text": "siempre y cuando no supere los 450.000 euros"
+                }
+              ]
+            },
+            {
+              "text": "ABC Madrid recoge que el Ayuntamiento baja el IBI hasta el mínimo legal del 0,4 %, con un ahorro de 31 millones de euros para los contribuyentes.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+                  "text": "baja hasta el mínimo legal del 0,4%"
+                },
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+                  "text": "los contribuyentes se ahorrarán un total de 31 millones de euros respecto al recibo de 2026"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Según ABC, la Comunidad centrará su trabajo en completar los intercambiadores de Alcalá de Henares y Conde de Casal.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC",
+                  "url": "https://www.abc.es/espana/madrid/linea-ventas-proyectos-transformaran-madrid-2027-20270102024442-nt.html",
+                  "text": "Por su parte, la Comunidad de Madrid centrará su trabajo en completar los intercambiadores de Alcalá de Henares y Conde de Casal"
+                }
+              ]
+            },
+            {
+              "text": "Según ABC Madrid, el billete sencillo de Metro en la zona A pasa a costar 1,50 euros.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "ABC Madrid",
+                  "url": "https://www.abc.es/espana/madrid/2027-empieza-madrid-rebajas-fiscales-subidas-agua-20270101184111-nt.html",
+                  "text": "billete sencillo de Metro en la zona A, que pasa a tener un precio único de 1,50 euros"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Es probable (55–80 %) que Almeida y Ayuso mantengan su agenda publicada sin anunciar medidas nuevas de vivienda, sanidad o educación antes del 31 de marzo de 2027.",
+              "kind": "juicio"
+            },
+            {
+              "text": "Eso supone que las ordenanzas fiscales y el calendario de obras publicados el 1 de enero de 2027 se mantienen sin modificaciones hasta el 31 de marzo.",
+              "kind": "asuncion"
+            },
+            {
+              "text": "Importa porque las ordenanzas fijan el coste de comprar vivienda y moverse en Madrid; la base es baja: tres fuentes y ningún documento oficial.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Que la cita se refiere al intercambiador de Conde de Casal; la cita no lo nombra. — El de Conde de Casal tiene prevista su puesta en servicio en el segundo semestre de 2027.",
+          "las citas no lo dicen: Que la actuación es el Parque Ventas y que la promueve el Ayuntamiento; la cita no los nombra. — ABC recoge que el Ayuntamiento finalizará el Parque Ventas con una inversión de 78,9 millones de euros y finalización prevista en marzo de 2027.",
+          "las citas no lo dicen: Que la inauguración es del Parque Castellana y en 2027; la cita no nombra el parque ni el año. — El Parque Castellana tiene la inauguración prevista para primavera, según ABC."
+        ]
+      },
+      "durations": {
+        "analyse": 96.7,
+        "bodies": 0.5,
+        "contrast": 98.7,
+        "gather": 0.1,
+        "narrate": 54.5,
+        "redteam": 56.9,
+        "triage": 2.1
+      }
+    },
+    {
+      "topic": "politica",
+      "pir": "P5",
+      "pool": 217,
+      "picked": [
+        {
+          "title": "Una nómina de 300 euros y un solo tema de conversación: cuando compartes con tu pareja la huelga educativa de Madrid",
+          "outlet": "elDiario.es",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYnRZY2JFU053b19WdmlxMVBmel9KOXJ0QUQ5WXJnVEhFNGFyNjkyaUJ4alNkb1NvdGkteG9CaTVGOGdrbHRBbnc2VlNSZENmLW15VWliRXM5UE1oem4zY0FJWFBxdlplOG5ONUtMMXhtMWJBdXB0b3FkTUdkb3FQb3ZQVlNaUEtjWUduRnlTWDNEOElldldPVlBkSl9TWlRZVnNmSnFscE9DeGw0Z2VONDhCbTYtb29zbl8wRzBMLVBOQdIBxwFBVV95cUxPNUNUQ2o4dGo5c2lzSjdYSXhFallVaDVOWUlPb3ZNWXMwUmpHSHMwU2Vvbk9tQV9oQjJqZ3pCcGpSUlB0UXZWRU4wclZ5OGdEM0xHeUQwWHdXejFteEh3dVRtb3BTdmdvNEVySGVkLUV4aWJJVko3enBtVXZwYkVwSVhCSjlyQy01N0hYQk1jcDJLMjVLb1l4UWE5ZU1TRlJRbkE3Z0dhRjZUR1VXWjY0ek91Z3NJRUNwb3prMDlRX185RWFVZ1pJ?oc=5",
+          "letter": "B"
+        },
+        {
+          "title": "Encuestas de las elecciones en Catalunya: así están los sondeos",
+          "outlet": "El Periódico",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSHMxMjk1U1JRRHRtbS1DTUUyOWhtR3A5ZjlUZTZPbHNKZnlTRzZRNnVudzQzNzFjaFl3MFBOSl9CNFVTenVvZHVVREJqUG92YzBDT3BLNVRGM1J2cFRWYkNqZy1QbVdEZWtuLThVSjNfa3JUaDUwLVNMOEl4RElhMExON2U0RU1BNWhrQVVmM1o1SVBCUnVKSTJSSmhZaTAtR1BSbmdEQVJGQQ?oc=5",
+          "letter": "F"
+        },
+        {
+          "title": "La inmigración preocupa más a los votantes de PP y Vox que el acceso a la vivienda",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+          "letter": "B"
+        },
+        {
+          "title": "Más del 85% de los votantes de PP y Vox confían en Álvarez de Toledo para presidir el Congreso",
+          "outlet": "El Mundo",
+          "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+          "letter": "B"
+        }
+      ],
+      "analysis": {
+        "title": "Sigma Dos sitúa la vivienda primero (52,7%) y hay huelga educativa en Madrid",
+        "bluf": "Sigma Dos (22-28 de diciembre de 2026, 2.239 entrevistas): vivienda urgente para el 52,7%, inmigración para el 32,9%. elDiario.es informa de huelga educativa en Madrid; El Periódico anuncia sondeos catalanes sin cifras.",
+        "facts": [
+          {
+            "text": "elDiario.es informa el 1 de enero de 2027 de una huelga educativa en Madrid.",
+            "quote": "Una nómina de 300 euros y un solo tema de conversación: cuando compartes con tu pareja la huelga educativa de Madrid",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Periódico informa el 1 de enero de 2027 de sondeos sobre las elecciones de Catalunya; la fuente no da porcentajes ni fechas de campo.",
+            "quote": "Encuestas de las elecciones en Catalunya: así están los sondeos",
+            "type": "ausencia",
+            "unverified": false
+          },
+          {
+            "text": "Una encuesta de Sigma Dos para EL MUNDO, con campo del 22 al 28 de diciembre de 2026 y 2.239 entrevistas, sitúa la vivienda como asunto más urgente para el 52,7% de los españoles, la inmigración en el cuarto puesto con 32,9%, el coste de la vida con 41,8% y la sanidad con 36,5%.",
+            "quote": "Para la mayoría de los españoles (52,7%), el tema más urgente a abordar cuando un nuevo Gobierno aterrice en La Moncloa es la vivienda.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El mismo trabajo de campo de Sigma Dos para EL MUNDO (22 a 28 de diciembre de 2026, 2.239 entrevistas) mide la confianza en Cayetana Álvarez de Toledo, presidenta del Congreso: 85,3% entre votantes del PP, 86,7% entre los de Vox y 11,4% entre los del PSOE; el 46,1% de los españoles cree que reúne las cualidades para el cargo y el 45,9%, lo contrario.",
+            "quote": "Mientras la diputada del PP suscita mucha o bastante confianza para el 85,3% de los votantes de su partido e incluso el 86,7% de los de Vox",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "El conflicto de la huelga educativa en Madrid se prolonga con nuevas jornadas de paro y movilizaciones durante enero de 2027.",
+        "term": "probable",
+        "assumption": "Que la administración y los sindicatos no cierran un acuerdo que levante la huelga en esas fechas."
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 2,
+          "outlet": "Diario de Sevilla",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 4,
+          "outlet": "El Cierre Digital",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "headline": "El hecho 1 fecha la información el 1 de enero de 2027, fecha que la fuente no da, y su texto es un titular de columna social que da por supuesta la huelga sin informar de su curso; los hechos 3 y 4 atribuyen a El Mundo el campo (22-28/12/2026) y las 2.239 entrevistas, datos ausentes en ese texto.",
+        "unsupported": "(b) La base solo acredita que una columna social menciona de pasada la huelga educativa; no dice nada sobre jornadas de paro ni calendario en enero, y el juicio depende de la asunción añadida de que no habrá acuerdo.",
+        "verdict": "retirar",
+        "alternative": "La huelga pudo quedar resuelta o suspendida tras las fiestas, y el artículo de elDiario.es ser solo una anécdota de pareja sobre el debate social del paro, sin información sobre su duración ni sobre nuevas movilizaciones.",
+        "missing": "Faltan notas de sindicatos y de la Consejería madrileña con el calendario de jornadas de paro, y otra fuente que cubra el conflicto con datos, no un titular de columna."
+      },
+      "story": {
+        "title": "Confianza en Cayetana Álvarez de Toledo: 85,3 % del PP, 11,4 % del PSOE",
+        "paragraphs": [
+          [
+            {
+              "text": "El Mundo informa de un sondeo de Sigma Dos con trabajo de campo entre el 22 y el 28 de diciembre y 2.239 entrevistas.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b379334fdddffdb0e8b459f.html",
+                  "text": "según el último sondeo de Sigma Dos para EL MUNDO"
+                },
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+                  "text": "elaborado entre el 22 y el 28 de diciembre con una muestra de 2.239 entrevistas"
+                }
+              ]
+            },
+            {
+              "text": "La confianza en Cayetana Álvarez de Toledo, presidenta del Congreso, va del 85,3 % de los votantes del PP al 11,4 % de los del PSOE.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+                  "text": "la elección de Cayetana de Álvarez de Toledo como presidenta del Congreso"
+                },
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+                  "text": "suscita mucha o bastante confianza para el 85,3% de los votantes de su partido"
+                },
+                {
+                  "outlet": "El Mundo",
+                  "url": "https://www.elmundo.es/espana/encuestas/2027/01/01/6b3793adfdddffe12c8b45c3.html",
+                  "text": "sólo el 11,4% de los que en las últimas elecciones generales metieron la papeleta del PSOE en la urna se fía de la tercera autoridad del Estado"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Las fuentes son una sola medición, sin serie temporal, y no dan cifras de la huelga ni de los sondeos catalanes, así que no se ve si la opinión cambia.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "las citas no lo dicen: Las citas no dan el 41,8 % del coste de la vida ni atribuyen el 36,5 % a la sanidad; la cita del 36,5 % habla de \"esta cuestión\" sin nombrarla. — Para el 52,7 % de los españoles, la vivienda es el asunto más urgente; siguen el coste de la vida (41,8 %) y la sanidad (36,5 %).",
+          "las citas no lo dicen: Las citas no dan la fecha de publicación (1 de enero de 2027) ni dicen que la pieza informe de la huelga; solo aparece una frase suelta sin contexto. — elDiario.es publica el 1 de enero de 2027 una pieza sobre la huelga educativa de Madrid."
+        ]
+      },
+      "durations": {
+        "analyse": 149.7,
+        "bodies": 0.7,
+        "contrast": 58.2,
+        "gather": 0.1,
+        "narrate": 38.4,
+        "redteam": 39.6,
+        "triage": 3.2
+      }
+    },
+    {
+      "topic": "tecnologia",
+      "pir": "T4",
+      "pool": 13,
+      "picked": [
+        {
+          "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "letter": "C"
+        },
+        {
+          "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+          "outlet": "The Decoder",
+          "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "Grok 5 marca 60 en el Intelligence Index, detrás de Claude Opus 5.6",
+        "bluf": "Grok 5 suma 60 en el Intelligence Index, detrás de Claude Opus 5.6 (65), y sube al 68% en Terminal-Bench 4.1. River AI libera River-1-Base con pesos abiertos, 2,66 billones de parámetros.",
+        "facts": [
+          {
+            "text": "El 1 de enero de 2027, The Decoder informa: Grok 5, en beta, marca 60 puntos en el Intelligence Index de Artificial Analysis, 25 más que Grok 4.7, un punto por delante de Gemini 4 Neon y uno por detrás de GPT-6.3 Astra; Claude Opus 5.6 lidera con 65. Artificial Analysis mide 6% de tasa de alucinación en AA-Omniscience.",
+            "quote": "With a 25-point jump over Grok 4.7, Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm Artificial Analysis. […] Artificial Analysis recorded a hallucination rate of just 6 percent on AA-Omniscience, one of the lowest in the field.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Grok 5 resuelve el 68% de las tareas de Terminal-Bench 4.1, frente al 25% de Grok 4.7, y supera a GPT-6.3 Astra (66,2%) y Gemini 4 Neon (65,2%); Claude Opus 5.6 marca 73,7%. En HLE-Diamond, Grok 5 marca 60,2% frente al 75,9% de Claude Opus 5.6.",
+            "quote": "Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1 […] Grok 5 still trails Claude Opus 5.6 (73.7 percent) but has pulled ahead of GPT-6.3 Astra (66.2 percent) and Gemini 4 Neon (65.2 percent). […] Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent)",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "Grok 5 lidera FrontierRSI v1.2, que mide investigación e ingeniería para mejorar modelos de lenguaje: 83,44 sobre 150 puntos, por delante de GPT-6.3 Astra (80,41), Claude Opus 5.6 (63,45, con restricciones deliberadas) y Gemini 4 Neon (53,76).",
+            "quote": "Grok 5 currently leads FrontierRSI v1.2, a benchmark that tests the research and engineering skills needed to improve language models […] It scored 83.44 out of a possible 150 points, narrowly edging out OpenAI's GPT-6.3 Astra at 80.41.",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "River AI libera antes del 30 de junio de 2027 un River-1 post-entrenado con pesos y cifras de benchmark, y ese modelo queda por debajo de los cerrados de cabeza en conocimiento académico.",
+        "term": "probable",
+        "assumption": "River AI mantiene el post-entrenamiento en curso y publica pesos con cifras comparables en el mismo índice."
+      },
+      "lint": [],
+      "contrast": [],
+      "redteam": {
+        "headline": "El resumen afirma que River AI libera River-1-Base con pesos abiertos y 2,66 billones de parámetros, y el hecho 3 cita un ranking FrontierRSI v1.2 (83,44/150); nada de eso aparece en la fuente, que solo trata de Grok 5.",
+        "unsupported": "Falla (b): los hechos de la base (1 y 2) son solo benchmarks de Grok 5 y no mencionan River AI ni River-1, de modo que nada en la base sostiene la liberación prevista ni su posición en conocimiento académico.",
+        "verdict": "retirar",
+        "alternative": "River AI podría anunciar el base model sin publicar luego un post-entrenamiento con pesos, reservarlo para empresas o publicarlo sin cifras comparables, dejando el rendimiento real en conocimiento académico sin saber.",
+        "missing": "Ninguna fuente sobre River AI, River-1-Base ni su licencia y hoja de ruta; la única fuente (The Decoder, C) cubre Grok 5 y no incluye el ranking FrontierRSI."
+      },
+      "story": {
+        "title": "Grok 5 marca 60 puntos en el índice y queda tras Claude Opus 5.6",
+        "paragraphs": [
+          [
+            {
+              "text": "Según The Decoder, Grok 5 marca 60 puntos en el Intelligence Index de Artificial Analysis, y Claude Opus 5.6 lidera con 65.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "Grok 5 scored 60 on the Intelligence Index compiled by independent benchmarking firm Artificial Analysis"
+                },
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "Anthropic's Claude Opus 5.6 leads the field with 65 points"
+                }
+              ]
+            },
+            {
+              "text": "Grok 5 resuelve el 68 % de las tareas de Terminal-Bench 4.1, frente al 25 % de su predecesor.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "Grok 5 solved 68 percent of the tasks on Terminal-Bench 4.1, up from just 25 percent for its predecessor"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "En HLE-Diamond, Grok 5 marca 60,2 % frente al 75,9 % de Claude Opus 5.6.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "Grok 5 scored just 60.2 percent, well behind Claude Opus 5.6 (75.9 percent)"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Grok 5 lidera FrontierRSI v1.2, un benchmark de investigación e ingeniería para mejorar modelos de lenguaje, con 83,44 puntos sobre 150.",
+              "kind": "hecho",
+              "quotes": [
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "Grok 5 currently leads FrontierRSI v1.2, a benchmark that tests the research and engineering skills needed to improve language models"
+                },
+                {
+                  "outlet": "The Decoder",
+                  "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+                  "text": "It scored 83.44 out of a possible 150 points, narrowly edging out OpenAI's GPT-6.3 Astra at 80.41"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": "Para el análisis importa elegir entre un modelo cerrado y un peso abierto, pero la base es una sola fuente sin confirmar y no incluye modelos abiertos.",
+              "kind": "nota"
+            }
+          ]
+        ],
+        "dropped": [
+          "no responde a la pregunta — Artificial Analysis mide una tasa de alucinación del 6 % en AA-Omniscience.",
+          "no responde a la pregunta — Claude Opus 5.6 marca 63,45 puntos, sujeto a restricciones deliberadas, y Gemini 4 Neon 53,76."
+        ]
+      },
+      "durations": {
+        "analyse": 255.5,
+        "bodies": 0.4,
+        "contrast": 0.4,
+        "gather": 0.2,
+        "narrate": 37.7,
+        "redteam": 15.4,
+        "triage": 2.8
+      }
+    },
+    {
+      "topic": "startups",
+      "pir": "S1",
+      "pool": 48,
+      "picked": [
+        {
+          "title": "España bate su récord histórico de inversión en empresas tech con más de 5.000 millones de euros en 2026",
+          "outlet": "El Referente",
+          "url": "https://elreferente.es/actualidad/espana-bate-su-record-historico-de-inversion-en-empresas-tech-con-mas-de-5-000-millones-de-euros-en-2026/",
+          "letter": "C"
+        }
+      ],
+      "analysis": {
+        "title": "El Referente informa de 5.033 millones invertidos en startups españolas en 2026",
+        "bluf": "El Referente eleva la inversión en empresas españolas a 5.033,53 millones en 316 operaciones en 2026, importe medio 15,93 millones. Nombra operaciones de 49 a 300 millones, sin indicar su sede.",
+        "facts": [
+          {
+            "text": "El Referente informa el 1 de enero de 2027, con datos de su plataforma Scoutyn, de 5.033,53 millones de euros en 316 operaciones de financiación de empresas españolas en 2026, frente a 3.210,73 millones en 327 operaciones en 2025. El importe medio por operación pasó de 9,82 millones a 15,93 millones.",
+            "quote": "El ecosistema emprendedor español cierra 2026 con 5.033 millones de euros repartidos en 316 operaciones de financiación, un 56,8% más que en 2025.",
+            "type": "afirmado",
+            "unverified": false
+          },
+          {
+            "text": "El Referente lista operaciones de 2026 con participación de organismos públicos: Open Cosmos 300 millones de euros, PLD Space 288, Xoople 115, Ona Therapeutics 74,2, Universal DX 62 y Anaconda BioMed 49. La fuente no informa de la sede de esas operaciones ni de adquisiciones o cierres.",
+            "quote": "Entre las mayores operaciones con participación pública destacan las protagonizadas por Open Cosmos (300 millones de euros), PLD Space (288 millones), Xoople (115 millones), Ona Therapeutics (74,2 millones), Universal DX (62 millones) y Anaconda BioMed (49 millones).",
+            "type": "afirmado",
+            "unverified": false
+          }
+        ],
+        "judgment": "Las startups con sede en Madrid captaron en 2026 rondas iguales o superiores a 1 M€, porque el país registró 316 operaciones con un importe medio de 15,93 millones y operaciones de hasta 300 millones. El desglose territorial no está publicado.",
+        "term": "probable",
+        "assumption": "Entre las 316 operaciones nacionales de 2026 hay compañías con sede en Madrid; la fuente no da sede.",
+        "answer": {
+          "state": "parcial",
+          "text": "El Referente informa de 316 operaciones por 5.033,53 millones en España en 2026, importe medio 15,93 millones. Nombra operaciones de 49 a 300 millones (Open Cosmos, PLD Space, Xoople) sin sede indicada. No hay información de reparto por comunidad, adquisiciones ni cierres en Madrid."
+        }
+      },
+      "lint": [],
+      "contrast": [
+        {
+          "fact": 1,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 1,
+          "outlet": "Merca2.es",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Expansión",
+          "stance": "no-aborda"
+        },
+        {
+          "fact": 2,
+          "outlet": "Merca2.es",
+          "stance": "no-aborda"
+        }
+      ],
+      "redteam": {
+        "verdict": "mantener",
+        "alternative": "El récord puede deberse a unas pocas megarondas concentradas fuera de Madrid (aeroespacial, deeptech, fintech), por lo que las rondas con sede en Madrid podrían ser escasas o de importe inferior a lo que sugiere la media nacional de 15,93 M€.",
+        "missing": "Falta el desglose territorial de Scoutyn (sede de las operaciones) y una segunda fuente de datos (Dealroom, Crunchbase) para contrastar cifras y sede."
+      },
+      "story": {
+        "title": "",
+        "paragraphs": null,
+        "skip": "ningún hecho pasa la verificación",
+        "dropped": [
+          "las citas no lo dicen: el año 2026 (la cita no lo menciona) — El Referente informa de que el ecosistema español registró en 2026 5.033,53 millones de euros en 316 operaciones de financiación.",
+          "no responde a la pregunta — El importe medio por operación pasó de 9,82 a 15,93 millones de euros, según El Referente."
+        ]
+      },
+      "durations": {
+        "analyse": 84.7,
+        "bodies": 0.2,
+        "contrast": 3.3,
+        "gather": 0.1,
+        "narrate": 20.9,
+        "redteam": 16.6,
+        "triage": 1.8
+      }
+    },
+    {
+      "topic": "planes-madrid",
+      "pir": "V1+V2+V3+V4",
+      "pool": 21,
+      "picked": [],
+      "analysis": {
+        "facts": []
+      },
+      "lint": [],
+      "contrast": [],
+      "durations": {
+        "agenda": 44.5,
+        "triage": 1.3
+      }
+    }
+  ]
+}

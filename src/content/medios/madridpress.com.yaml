@@ -1,0 +1,19 @@
+domain: madridpress.com
+name: 'MadridPress'
+status: aprobado
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: C
+reasons:
+  - 'Wikidata lo identifica como periódico digital español con web oficial en este dominio.'
+  - 'Sin hallazgos en verificadores, pero tampoco se confirma fiabilidad.'
+  - 'No se pudo acceder a la página legal; propietario y redacción no identificados.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/madridpress.com' }
+  - { label: 'Página principal', url: 'https://madridpress.com/' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q142594948' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22madridpress.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

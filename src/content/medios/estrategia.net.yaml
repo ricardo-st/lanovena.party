@@ -1,0 +1,17 @@
+domain: estrategia.net
+name: 'Estrategia Empresarial'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Sin propietario ni redacción identificados; aviso legal genérico.'
+  - 'Única prueba externa es un registro RDAP antiguo y ausencia de resultados en verificadores, insuficiente para aprobar.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/estrategia.net' }
+  - { label: 'Página principal', url: 'https://estrategia.net/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://estrategia.net/aviso-legal' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22estrategia.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

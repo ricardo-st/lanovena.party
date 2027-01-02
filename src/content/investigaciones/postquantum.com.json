@@ -1,9 +1,9 @@
 {
   "domain": "postquantum.com",
   "status": "revisar",
-  "vettedAt": "2027-01-01",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "Según E2 y E3, PostQuantum.com es un blog personal de Marin Ivezic, fundador y CEO de Cryptosec. El propio medio lo describe como «my personal blog» con opiniones propias (E3). Aunque Ivezic tiene trayectoria profesional reconocible en el sector criptográfico y cuántico, se trata de un blog individual sin redacción ni equipo editorial. No hay prueba externa (Wikipedia, Wikidata o verificadores) que respalde su fiabilidad como medio de referencia; los fact checks no pudieron consultarse (HTTP 429). La antigüedad del dominio (E1) no aporta valor probatorio por sí sola. Al ser un blog personal de nicho sin criterio editorial colectivo, no cumple los requisitos para aprobación.",
+  "reasoning": "Según E3, el propio medio declara ser un blog personal de Marin Ivezic ('PostQuantum.com is my personal blog'). Aunque Ivezic tiene un perfil profesional relevante en criptografía y computación cuántica (E3), se trata explícitamente de un blog personal sin redacción ni equipo editorial. No hay verificaciones externas (E4) ni referencias en Wikipedia o Wikidata que lo respalden como medio de referencia. La antigüedad del dominio (E1, 2007) no es suficiente para aprobarlo. Al tratarse de un blog individual de nicho sin criterio editorial colectivo, no cumple los requisitos para 'aprobado', pero tampoco hay indicios de desinformación deliberada que lleven a 'vetado'. Se clasifica como 'revisar' por falta de pruebas suficientes.",
   "evidence": [
     {
       "id": "E1",
@@ -28,12 +28,17 @@
     },
     {
       "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22postquantum.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Is the Quantum Threat Still Relevant After AI?"
+      "text": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates"
     }
   ],
-  "failures": [
-    "fact checks: HTTP 429"
-  ]
+  "failures": []
 }

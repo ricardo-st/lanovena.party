@@ -1,23 +1,23 @@
 {
   "domain": "transporteprofesional.es",
   "status": "revisar",
-  "vettedAt": "2026-12-20",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "E1 y E2 identifican el medio como una revista digital española especializada en transporte de mercancías por carretera y logística, con contenido vinculado a CETM y CEFTRAL. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata) que corrobore su identidad ni su trayectoria editorial. E3 muestra que no hay resultados en verificadores, lo cual no confirma fiabilidad pero tampoco la desmiente. El propietario o empresa editora concreto no queda identificado en las pruebas disponibles. La ausencia de veredicto externo impide aprobarlo con seguridad.",
+  "reasoning": "El sitio se presenta como revista digital y portal de noticias del sector del transporte por carretera y logística en España (E1, E2). Sin embargo, no se ha podido identificar al propietario ni empresa editora a través de ninguna prueba externa. No hay resultados en RDAP ni verificaciones externas (E3). La página parece ser un medio especializado con contenido editorial estructurado, pero sin pruebas externas que confirmen su fiabilidad ni su identidad corporativa. Al no poder verificar propietario ni contar con validación externa, la decisión es revisar.",
   "evidence": [
     {
       "id": "E1",
       "label": "Página principal",
       "url": "https://transporteprofesional.es/",
       "own": true,
-      "text": "título: Noticias de Transporte - Transporte Profesional; og:site_name: Transporte Profesional; descripción: TRANSPORTE PROFESIONAL - Noticias e información del Transporte de Mercancias por carretera y la Logística. Actualidad de CETM y CEFTRAL, Formación y cursos. La industria Auxiliar del camión"
+      "text": "título: Noticias de Transporte | Transporte Profesional; og:site_name: Transporte Profesional; descripción: Noticias de transporte por carretera y logística en España. Actualidad diaria de CETM, normativa, pruebas de camiones, furgonetas y reportajes"
     },
     {
       "id": "E2",
       "label": "Aviso legal / quiénes somos",
-      "url": "https://transporteprofesional.es/noticias-cetm/asociaciones-transporte/froet-murcia/froet-facilita-la-incorporacion-de-conductores-extranjeros-con-un-nuevo-servicio-de-extranjeria",
+      "url": "https://transporteprofesional.es/quienes-somos",
       "own": true,
-      "text": "Domingo, 20 Diciembre 2026 Acceso Contacto Login Registro Login No tienes una cuenta Todavía? Registrese ahora! Usuario Password * Recordarme Olvidó su password? Olvidó su usuario? Crear una cuenta Los campos marcados con un asterisco (*) son obligatorios. Nombre Usuario Password * Verificar password * Email * Verificar email * Captcha * Reload Captcha Registrar REVISTA TRANSPORTE PROFESIONAL Noticias del Transporte de Mercancias por carretera y la Logística. Actualidad de CETM y CEFTRAL, Formación y cursos. Carreras de Camiones © 2026 - Revista Transporte Profesional Inicio CETM Actualidad Legislación Reportajes Fabricantes Industria Auxiliar Multimodal Opinión × × Este sitio Web usa Cookies. Al hacer clic en \"ACEPTAR\", usted acepta el uso de cookies en el sitio web. Más información ACEPT…"
+      "text": "Saltar al contenido principal Última Hora La DGT actualiza su situación sobre el ciberataque sufrido en sus sistemas informáticos ‹ › Alertas Sábado, 2 de enero de 2027 2 ene 2027 Noticias diarias de Transporte y Logística Revista Digital Publicidad Contacto CETM Asociaciones Nacionales y Especialidades › ACTE CETM CETM animales vivos CETM Cisternas CETM Frigoríficos CETM Multimodal CETM Portavehículos CEFTRAL Formación CONETRANS FEDAT FEDEM FEDGLP Asociaciones CETM Territoriales Provinciales › ASETRA Segovia FVET Actm Castellón ASETRA Valladolid ASETRANS Gerona ASETRANSPO ASETRAVI ASOTRAMER ASTOTRANS Toledo CETCAT CETM Guadalajara FEAT FETHUESCA FETRAZ TRANSCALIT Asociaciones CETM Autonómicas › AETRAC Cantabria ANET Navarra ASEMTRAEX Extremadura ASETRA Asturias ATRADICE Madrid CETM Andalu…"
     },
     {
       "id": "E3",
@@ -30,7 +30,7 @@
       "id": "E4",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "Bruselas denunciará a España por prorrogar los peajes de la AP-9 y la AP-66 | Bruselas denunciará a España por prorrogar los peajes de la AP-9 y la AP-66"
+      "text": "El Ayuntamiento de Madrid asegura que estudiará una moratoria para los vehículos de distribución de mercancías | Los sindicatos plantean convocar una huelga general el 8 de marzo"
     }
   ],
   "failures": [

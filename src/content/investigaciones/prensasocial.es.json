@@ -1,0 +1,26 @@
+{
+  "domain": "prensasocial.es",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "La web no responde (E2), lo que impide verificar su actividad actual. No hay resultados en verificadores (E1), pero tampoco hay pruebas externas como Wikipedia o Wikidata que identifiquen al medio, su propietario ni su línea editorial. El único titular disponible (E2) es del propio medio y no aporta información verificable sobre quien lo opera. Sin propietario identificado, sin redacción confirmada, sin prueba externa y con la web inaccesible, no hay elementos para aprobarlo.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22prensasocial.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E2",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "El Gobierno ultima una aplicación para que personas con discapacidad contacten con el 112"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "home page: Get \"https://prensasocial.es/\": context deadline exceeded"
+  ]
+}

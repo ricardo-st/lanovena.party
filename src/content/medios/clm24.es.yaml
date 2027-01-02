@@ -1,5 +1,5 @@
 domain: clm24.es
-name: 'CLM24'
+name: 'CLM24 (Castilla-La Mancha 24)'
 status: revisar
 kind: digital
 country: ES
@@ -7,10 +7,11 @@ language: es
 orientation: n/a
 admiralty: D
 reasons:
-  - 'Sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme la existencia y fiabilidad del medio.'
-  - 'Propietario y redacción no identificados; sin página legal ni RDAP accesible.'
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad del medio.'
+  - 'Propietario y redacción no identificados en las pruebas disponibles.'
 evidence:
   - { label: 'Página principal', url: 'https://www.clm24.es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.clm24.es/opinion/rafael-torres/ia-es-lista-estupidos/20261231094413487640.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22clm24.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-27
+vettedAt: 2027-01-02
 vettedBy: modelo

@@ -1,9 +1,9 @@
 {
   "domain": "laprovincia.es",
   "status": "revisar",
-  "vettedAt": "2026-12-28",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "E1 muestra que laprovincia.es se presenta como 'Diario de Canarias', un medio con identidad editorial clara centrado en Las Palmas de Gran Canaria y Canarias. Sin embargo, no se dispone de prueba externa (Wikipedia, Wikidata) que confirme su condición de diario ni su propietario; el RDAP devolvió 404 y no hay página legal accesible. E2 indica que los verificadores no lo señalan, pero la ausencia de resultados no prueba fiabilidad. Al faltar una prueba externa que respalde la condición de medio establecido, y dado que las reglas exigen al menos una prueba externa para aprobar, el veredicto es 'revisar'.",
+  "reasoning": "E1 muestra que laprovincia.es se presenta como «Diario de Canarias» con cobertura de actualidad general, lo que indica un medio editorial establecido. E2 (búsqueda en Google News sobre verificaciones) no devuelve ninguna señal negativa vinculada a este medio. Sin embargo, no se ha podido obtener la página legal ni datos RDAP, y tampoco se cuenta con una entrada de Wikipedia o Wikidata que confirme externamente la identidad del diario ni su propietario. La ausencia de prueba externa impide aprobarlo con confianza; la falta de problemas en verificadores no basta por sí sola.",
   "evidence": [
     {
       "id": "E1",
@@ -17,13 +17,13 @@
       "label": "Verificaciones (Google News)",
       "url": "https://news.google.com/rss/search?q=%22laprovincia.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
       "own": false,
-      "text": "Sin resultados."
+      "text": "El INCIBE avisa a los tinerfeños que venden por Wallapop: cuidado con este estafa que utiliza un falso comprador para vaciar las cuentas bancarias - Eldía (Eldía)"
     },
     {
       "id": "E3",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "2026: un año de corrupción, investigaciones y crisis institucional"
+      "text": "Feijóo contacta con los nacionalistas canarios para negociar su investidura"
     }
   ],
   "failures": [

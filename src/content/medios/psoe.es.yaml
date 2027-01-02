@@ -1,0 +1,19 @@
+domain: psoe.es
+name: 'PSOE'
+status: aprobado
+kind: digital
+country: ES
+language: es
+owner: 'Partido Socialista Obrero Español'
+orientation: cen-izq
+admiralty: A
+reasons:
+  - 'Wikidata y Wikipedia confirman que psoe.es es la web oficial del PSOE, partido político español.'
+  - 'El contenido publicado corresponde a comunicados y notas de prensa del propio partido (fuente primaria).'
+evidence:
+  - { label: 'Página principal', url: 'https://psoe.es/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Partido_Socialista_de_Cantabria-PSOE' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q138198' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22psoe.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

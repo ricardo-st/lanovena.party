@@ -1,9 +1,9 @@
 {
   "domain": "adelanteespana.com",
   "status": "revisar",
-  "vettedAt": "2026-12-11",
+  "vettedAt": "2027-01-02",
   "vettedBy": "modelo",
-  "reasoning": "El medio se presenta como un diario digital español con línea conservadora y católica (E2, E3), pero no consta propietario ni empresa editora identificada en ninguna prueba externa. No hay entrada en Wikipedia ni Wikidata que respalde su condición de medio establecido (E4 solo indica ausencia de resultados en verificadores). Los titulares analizados (E5) muestran un sesgo político marcado. Sin verificación externa que confirme identidad editorial ni fiabilidad, y sin propietario conocido, las pruebas no permiten aprobarlo.",
+  "reasoning": "El medio se presenta como digital español con línea conservadora (E2, E3), pero no consta propietario ni redacción identificada en ninguna prueba externa. No hay entrada en Wikipedia ni Wikidata que lo respalde como medio establecido. Los verificadores no tienen resultados sobre él (E4), lo cual no es positivo ni negativo per se. El titular de muestra (E5) usa un tono loaded ('regala') que apunta a contenido de opinión/fuente primaria sesgada más que periodístico neutro. Sin prueba externa que confirme identidad editorial ni fiabilidad, y con orientaciones editoriales muy marcadas hacia el nacionalcatolicismo, no procede aprobarlo; se remite a revisión.",
   "evidence": [
     {
       "id": "E1",
@@ -24,7 +24,7 @@
       "label": "Aviso legal / quiénes somos",
       "url": "https://adelanteespana.com/aviso-legal",
       "own": true,
-      "text": "Saltar al contenido Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Editoriales Editorial Opinión Colaboradores Pío Moa Amadeo A. Valladares Álvarez Luis Losada Steven Mosher Eusebio Alonso José María Romero Otros colaboradores Alicia Beatriz Montes Carlos Polo Alfonso P. Sanz Mariano Martínez-Aedo Mariano Urdiales Viedma Jacinto Seara Javier Toledano Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Editoriales Editorial Opinión Colaboradores Pío Moa Amadeo A…"
+      "text": "Saltar al contenido Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Editoriales Editorial Opinión Colaboradores Pío Moa Amadeo A. Valladares Álvarez Luis Losada Steven Mosher Eusebio Alonso José María Romero Otros colaboradores Alicia Beatriz Montes Carlos Polo Alfonso P. Sanz Mariano Martínez-Aedo Mariano Urdiales Viedma Jacinto Seara Javier Toledano Facebook-f Twitter Youtube Instagram Buscar Diario Online Nacional Política Regiones Internacional Geopolítica Europa Mundo Sociedad Familia, Vida, Demografía Libertad expresión, educativa Catolicismo Islam Economía Entrevistas Ciencia Cultura Píldoras de Historia Novedades Ed…"
     },
     {
       "id": "E4",
@@ -37,7 +37,7 @@
       "id": "E5",
       "label": "Titulares de esta ejecución",
       "own": true,
-      "text": "El cerco al PSOE se sigue estrechando: 15 imputados a los que Pedraz investigará por formar las cloacas del PSOE"
+      "text": "Almeida regala 375.000 euros a colectivos LGTBI"
     }
   ],
   "failures": []

@@ -1,0 +1,47 @@
+{
+  "domain": "psoe.es",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "E3 confirma en Wikidata que psoe.es es la web oficial del Partido Socialista Obrero Español, un partido político español fundado en 1879. E2 lo respalda desde Wikipedia como el PSOE a nivel nacional. No se trata de un medio de comunicación sino del sitio web institucional de un partido político, donde publica notas de prensa y comunicados propios (E5). Los resultados de verificadores en E4 no señalan al PSOE como fuente problemática; los bulos detectados son ajenos o referidos al partido como objeto de desinformación, no como emisor. Al ser la web oficial de una organización sobre sus propias noticias, encaja en la categoría 'empresa' (fuente primaria sobre sí misma) o, más ajustadamente, como un portal institucional de partido. Dado que no hay página legal accesible ni información de redacción periodística, pero sí se trata de la fuente primaria del propio partido, se aprueba con Admiralty A por ser fuente primaria inequívoca.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://psoe.es/",
+      "own": true,
+      "text": "sin título ni descripción"
+    },
+    {
+      "id": "E2",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Partido_Socialista_de_Cantabria-PSOE",
+      "own": false,
+      "text": "Partido Socialista de Cantabria-PSOE. federación del PSOE en Cantabria. El Partido Socialista de Cantabria-PSOE (PSC-PSOE) es la federación del Partido Socialista Obrero Español (PSOE) en Cantabria. Tiene un carácter socialdemócrata."
+    },
+    {
+      "id": "E3",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138198",
+      "own": false,
+      "text": "Partido Socialista Obrero Español: partido político español. Es: partido político de España, partido político. País: España. Desde: 1879. Web oficial: https://www.psoe.es (el dominio psoe.es)."
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22psoe.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "El PSPV-PSOE reclama la comparecencia del secretario autonómico de Comunicación para aclarar el reparto del Consell de más de un millón de euros en publicidad a pseudomedios que ampararon el «relato falso» de Mazón y Pérez Llorca con la DANA - PSPV PSOE (PSPV PSOE) | El vídeo de un marroquí diciendo que por 50 euros fue inscrito en el censo de Melilla y votó al PSOE es IA - Newtral (Newtral) | No, este vídeo de una entrevista a \"jóvenes marroquíes\" explicando que les ofrecieron 50 euros para incluirlos en el censo de Melilla y votar al PSOE no es real: se ha generado con IA - Maldita.es (Maldita.es) | 'Le Monde' no ha publicado estas encuestas que dan la victoria al PSOE, es falso - RTVE.es (RTVE.es) | Exterminar al adversario - EL PAÍS (EL PAÍS)"
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Francina Armengol: “El PSOE no apoyará un gobierno retrógrado del PP y Vox”"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "legal page: no link found"
+  ]
+}

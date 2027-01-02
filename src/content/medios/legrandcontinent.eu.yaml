@@ -1,0 +1,19 @@
+domain: legrandcontinent.eu
+name: 'El Grand Continent'
+status: aprobado
+kind: digital
+country: FR
+language: fr
+orientation: cen
+admiralty: A
+reasons:
+  - 'Wikipedia y Wikidata identifican El Grand Continent como revista/journal francés con web oficial en este dominio.'
+  - 'Sin resultados negativos en verificadores de hechos.'
+evidence:
+  - { label: 'Página principal', url: 'https://legrandcontinent.eu/es/' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://legrandcontinent.eu/es/about/' }
+  - { label: 'Wikipedia (es)', url: 'https://es.wikipedia.org/wiki/Le_Grand_Continent' }
+  - { label: 'Wikidata', url: 'https://www.wikidata.org/wiki/Q101599109' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22legrandcontinent.eu%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

@@ -7,12 +7,11 @@ language: es
 orientation: n/a
 admiralty: C
 reasons:
-  - 'Medio con estructura editorial clara de diario regional español, con fecha de registro antigua.'
-  - 'Sin pruebas externas (Wikipedia, Wikidata, verificadores) que confirmen la identidad ni el propietario.'
+  - 'Medio con antigüedad y estructura editorial visible, pero sin prueba externa (Wikipedia, Wikidata o verificadores) que confirme su identidad y propietario.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/elperiodicoextremadura.com' }
   - { label: 'Página principal', url: 'https://www.elperiodicoextremadura.com/' }
-  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elperiodicoextremadura.com/extremadura/2026/12/22/emocionado-hubiera-tocado-137745819.html' }
+  - { label: 'Aviso legal / quiénes somos', url: 'https://www.elperiodicoextremadura.com/economia/2027/01/01/novedades-jubilacion-2027-edad-calculo-pension-137972718.html' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22elperiodicoextremadura.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-24
+vettedAt: 2027-01-02
 vettedBy: modelo

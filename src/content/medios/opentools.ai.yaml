@@ -1,18 +1,18 @@
 domain: opentools.ai
 name: 'OpenTools'
 status: revisar
-kind: agregador
+kind: digital
 country: CA
 language: en
 orientation: n/a
 admiralty: D
 reasons:
-  - 'El medio se autodefine como directorio/agregador de herramientas de IA, no como periódico ni agencia.'
-  - 'No hay pruebas externas (Wikipedia, verificadores) que avalen su condición de medio informativo.'
+  - 'Se autodefine como directorio de herramientas de IA y newsletter, no como medio periodístico.'
+  - 'Sin resultados en verificadores ni fuentes externas que corroboren su fiabilidad editorial.'
 evidence:
   - { label: 'RDAP', url: 'https://rdap.org/domain/opentools.ai' }
   - { label: 'Página principal', url: 'https://opentools.ai/' }
   - { label: 'Aviso legal / quiénes somos', url: 'https://opentools.ai/about' }
   - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22opentools.ai%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
-vettedAt: 2026-12-26
+vettedAt: 2027-01-02
 vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "estrategia.net",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "El dominio tiene un registro antiguo (E1), pero esa fecha por sí sola no avala la fiabilidad. El aviso legal (E3) es una plantilla genérica de privacidad sin identificar propietario, equipo redactor ni ningún responsable del contenido. No hay ninguna prueba externa (Wikipedia, Wikidata, verificadores) que confirme que se trata de un medio con criterio editorial; los verificadores no arrojan resultados (E4), lo cual tampoco es indicativo de fiabilidad. Los titulares (E5) son de contenido empresarial menor. Sin propietario identificable, sin redacción y sin validación externa, no puede aprobarse.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/estrategia.net",
+      "own": false,
+      "text": "Dominio registrado el 1998-06-17."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://estrategia.net/",
+      "own": true,
+      "text": "título: Estrategia Empresarial | Inicio"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://estrategia.net/aviso-legal",
+      "own": true,
+      "text": "Aviso legal Estrategia Empresarial está comprometida a proteger su privacidad y la tecnología de desarrollo que le brinda la experiencia en línea más potente y segura. Esta Declaración de Privacidad está relacionada con el sitio Web de Estrategia Empresarial y abarca la recolección de datos y su uso. Al utilizar el sitio Estrategia Empresarial , Usted acepta las prácticas utilizadas en relación a los datos que se describen en esta declaración. Recolección de su Información Personal Estrategia Empresarial recolecta información de identificación personal, como su dirección de correo electrónico (e-mail), nombre, dirección del trabajo o de su casa, o su número telefónico. Estrategia Empresarial también recaba información demográfica anónima, en el sentido que no es aplicable sólo a Usted, com…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22estrategia.net%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "La aceleradora de startups BerriUp supera la veintena de convocatorias"
+    }
+  ],
+  "failures": []
+}

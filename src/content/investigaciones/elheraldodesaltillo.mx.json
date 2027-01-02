@@ -1,0 +1,47 @@
+{
+  "domain": "elheraldodesaltillo.mx",
+  "status": "aprobado",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "Wikidata (E4) describe El Heraldo de Saltillo como un sitio web de noticias y periódico mexicano, con la web oficial en este dominio, fundado en 1963. La prueba E3 confirma en Wikipedia que Francisco de la Peña fundó el medio. El aviso legal (E2) identifica al propietario (Alpha División Internacional SA de CV), directorio y datos de contacto. Los verificadores no pudieron consultarse (HTTP 429), pero la ausencia de resultados no es negativa por sí sola. Cumple los criterios de aprobación: medio descrito como periódico en Wikidata/Wikipedia, propietario identificado y redacción visible.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://elheraldodesaltillo.mx/",
+      "own": true,
+      "text": "título: El Heraldo de Saltillo; og:site_name: El Heraldo de Saltillo; descripción: El periódico de mayor tradición en Saltillo. Noticias de Saltillo, Coahuila, México y el mundo"
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://elheraldodesaltillo.mx/acerca-de-nosotros/",
+      "own": true,
+      "text": "Facebook Instagram X Youtube SALTILLO COAHUILA MEXICO EL MUNDO ACONTECER OPINIÓN TORREÓN RAMOS ARIZPE SEGURIDAD DEPORTES TRENDY VIDEOS ESPECTÁCULOS TECNOLOGÍA TRAVEL BIENESTAR Y SALUD CULTURA INSÓLITO Buscar El Heraldo de Saltillo Desde 1963 miércoles, diciembre 23, 2026 PORTADA UNIVERSITARIOS SOCIALES CARTELERA OBITUARIO EDICTOS ACERCA DE NOSOTROS Facebook Instagram X Vimeo Youtube Heraldo de Saltillo Desde 1963 SALTILLO COAHUILA MEXICO EL MUNDO ACONTECER OPINIÓN TORREÓN RAMOS ARIZPE SEGURIDAD DEPORTES TRENDY VIDEOS ESPECTÁCULOS TECNOLOGÍA TRAVEL BIENESTAR Y SALUD CULTURA INSÓLITO Inicio ACERCA DE NOSOTROS ACERCA DE NOSOTROS El Heraldo de Saltillo se publica todos los días en sus diferentes plataformas digitales . Número de Reserva otorgado por el Instituto Nacional de Derechos de Autor 0…"
+    },
+    {
+      "id": "E3",
+      "label": "Wikipedia (es)",
+      "url": "https://es.wikipedia.org/wiki/Francisco_de_la_Pe%C3%B1a",
+      "own": false,
+      "text": "Francisco de la Peña. periodista mexicano. Francisco José de la Peña Dávila fue un periodista, conocido por fundar El Heraldo de Saltillo y ser diputado local."
+    },
+    {
+      "id": "E4",
+      "label": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q87116222",
+      "own": false,
+      "text": "El Heraldo de Saltillo: Mexican news website. Es: sitio web de noticias, periódico. País: México. Desde: 1963. Web oficial: http://www.elheraldodesaltillo.mx/ (el dominio elheraldodesaltillo.mx)."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Tiene Coahuila nuevos diputados; entra en funciones la LXIV Legislatura"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404",
+    "fact checks: HTTP 429"
+  ]
+}

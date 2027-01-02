@@ -1,0 +1,13 @@
+domain: prensasocial.es
+name: 'Prensa Social'
+status: revisar
+kind: digital
+language: es
+orientation: n/a
+admiralty: F
+reasons:
+  - 'Web inaccesible, sin prueba externa de identidad ni propietario, sin resultados en verificadores.'
+evidence:
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22prensasocial.es%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

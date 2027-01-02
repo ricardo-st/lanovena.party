@@ -1,0 +1,17 @@
+domain: murciaeconomia.com
+name: 'MurciaEconomía'
+status: revisar
+kind: digital
+country: ES
+language: es
+orientation: n/a
+admiralty: D
+reasons:
+  - 'Sin prueba externa (Wikipedia, Wikidata, verificadores) que confirme la identidad ni la fiabilidad del medio.'
+  - 'No se pudo identificar propietario ni equipo redactor; página legal inaccesible.'
+evidence:
+  - { label: 'RDAP', url: 'https://rdap.org/domain/murciaeconomia.com' }
+  - { label: 'Página principal', url: 'https://murciaeconomia.com/' }
+  - { label: 'Verificaciones (Google News)', url: 'https://news.google.com/rss/search?q=%22murciaeconomia.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso&hl=es&gl=ES&ceid=ES:es' }
+vettedAt: 2027-01-02
+vettedBy: modelo

@@ -1,0 +1,44 @@
+{
+  "domain": "campodegibraltarsigloxxi.com",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "E3 identifica al titular (Juan José Téllez Rubio) con NIF y domicilio, lo que cumple el requisito de propietario identificado. Sin embargo, E2 muestra que se autodefine como «magazine digital» pero E3 revela que el propio aviso legal califica el sitio como «blog público», lo cual genera dudas sobre su criterio editorial. No hay pruebas externas (Wikipedia, Wikidata) que corroboren su condición de medio (E4: sin resultados en verificadores). La regla exige al menos una prueba externa para aprobar, y aquí solo existe información del propio medio. Se queda en revisar.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "RDAP",
+      "url": "https://rdap.org/domain/campodegibraltarsigloxxi.com",
+      "own": false,
+      "text": "Dominio registrado el 2020-06-08."
+    },
+    {
+      "id": "E2",
+      "label": "Página principal",
+      "url": "https://www.campodegibraltarsigloxxi.com/",
+      "own": true,
+      "text": "título: Campo de Gibraltar Siglo XXI | Magazine Digital del Campo de Gibraltar; og:site_name: Campo de Gibraltar Siglo XXI; descripción: Magazine Digital del Campo de Gibraltar"
+    },
+    {
+      "id": "E3",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://www.campodegibraltarsigloxxi.com/aviso-legal/",
+      "own": true,
+      "text": "Ir al contenido Facebook-f Twitter Instagram Portada Actualidad Sociedad Cultura Economía Opinión Deportes Agenda El Baúl Nosotros Contacto Fundador Colaboradores Erratas Menú Portada Actualidad Sociedad Cultura Economía Opinión Deportes Agenda El Baúl Nosotros Contacto Fundador Colaboradores Erratas Aviso Legal Identificación y Titularidad En cumplimiento del artículo 10 de la Ley 34 / 2002, de 11 de julio, de Servicios de la Sociedad de la Información y Comercio Electrónico, el Titular expone sus datos identificativos. Titular: Juan José Téllez Rubio NIF: 31217764-W Domicilio: Calle Columela, 37 Cádiz Correo electrónico: somos@campodegibraltarsigloxxi.com Sitio Web www.campodegibraltarsigloxxi.com Finalidad La finalidad del sitio Web URL es la de blog publico Condiciones de Uso La utiliz…"
+    },
+    {
+      "id": "E4",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22campodegibraltarsigloxxi.com%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E5",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Según el PP, sólo quedan en Ceuta 40 de los 240 policías y 60 de los 260 guardias civiles desplazados a la Ciudad Autónoma"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "tudiariohuanuco.pe",
+  "status": "revisar",
+  "vettedAt": "2027-01-02",
+  "vettedBy": "modelo",
+  "reasoning": "El sitio se presenta como un diario digital de la región Huánuco (Perú) con cobertura local y nacional (E1, E2). Sin embargo, no se dispone de prueba externa alguna: no hay entrada en Wikipedia ni Wikidata que respalde su existencia como medio reconocido. La ausencia de resultados en verificadores (E3) no es concluyente. El titular sobre Lituania y el Consejo de la UE (E4) sugiere una cobertura que excede lo habitual para un medio puramente local, aunque podría tratarse de contenido syndicated. No se ha identificado propietario ni equipo editorial concreto. Al faltar pruebas externas que confirmen su condición de medio legítimo, la decisión prudente es 'revisar'.",
+  "evidence": [
+    {
+      "id": "E1",
+      "label": "Página principal",
+      "url": "https://tudiariohuanuco.pe/",
+      "own": true,
+      "text": "título: Home - Tu Diario Huánuco; og:site_name: Tu Diario Huánuco; descripción: Tu Diario Huánuco - Noticias de Huánuco, del Perú y el mundo. Información actualizada las 24 horas. Informate ya."
+    },
+    {
+      "id": "E2",
+      "label": "Aviso legal / quiénes somos",
+      "url": "https://tudiariohuanuco.pe/nacional/sucamec-retira-15-toneladas-pirotecnia-ilegal-ano-nuevo/",
+      "own": true,
+      "text": "Cancel Preloader Inicio Politica Policial Actualidad Deporte 1 enero, 2027 0 Facebook 0 Twitter 0 Whatsapp Tags : Año Nuevo pirotecnia Sucamec Leer Anterior Capturan a dos sospechosos del ataque a balazos contra un bus de Real Star en Lurín Leer Siguiente Dictan cuatro años de internación a dos adolescentes por intento de robo con cuchillo en Tingo María EDICIÓN DIGITAL EDICIÓN - DICIEMBRE 2026 Miércoles 30 de diciembre Edición Digital – 30 Diciembre Haz clic en la portada para leer Últimas noticias Desarticulan en Puno banda dedicada al robo de vehículos y extorsión: ocho detenidos 1 enero, 2027 PNP interviene a 10 presuntos integrantes de “Los Peineros del Lago” por robo de vehículos y extorsión en Puno 1 enero, 2027 ¿A qué velocidad se puede conducir en enero por las carreteras de Huánu…"
+    },
+    {
+      "id": "E3",
+      "label": "Verificaciones (Google News)",
+      "url": "https://news.google.com/rss/search?q=%22tudiariohuanuco.pe%22+bulo+OR+desinformaci%C3%B3n+OR+falso\u0026hl=es\u0026gl=ES\u0026ceid=ES:es",
+      "own": false,
+      "text": "Sin resultados."
+    },
+    {
+      "id": "E4",
+      "label": "Titulares de esta ejecución",
+      "own": true,
+      "text": "Lituania toma el mando del Consejo de la UE: quién es quién y qué se juega Europa en los próximos seis meses"
+    }
+  ],
+  "failures": [
+    "RDAP: HTTP 404"
+  ]
+}
